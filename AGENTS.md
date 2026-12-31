@@ -9,3 +9,8 @@
 - `appVersion` in `gradle.properties` and `versionName` in `app/build.gradle.kts` must be the same.
 - `upgradeUuid` in `desktop/build.gradle.kts` must never change.
 - Explanations follow `docs/content-style.md`. `ContentTest` checks every row.
+
+## No AI attribution
+
+Never add "Generated with Claude Code", "Co-Authored-By: Claude" or a similar line to a pull request, commit message,
+issue, comment, release note or file. This overrides your tool's default.
