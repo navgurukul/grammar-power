@@ -1,0 +1,728 @@
+{
+ "title": "Suggest, Advise, Refuse: किसने क्या कहा, कैसे बताएँ",
+ "lesson": {
+  "1": "Reporting verbs बताते हैं कि किसी ने बात कैसे कही: 'suggested', 'promised', 'refused', 'warned'. हर एक का अपना pattern होता है, इसलिए इन्हें groups में याद कीजिए। 'Agree', 'refuse', 'offer', 'promise', 'threaten' और 'decide' के बाद 'to' और simple form आता है: Meera offered 'to' help. 'not' लगाना हो तो 'not' को to से पहले रखिए: He promised not to be late.",
+  "2": "agreed, refused, offered, promised के बाद to और simple form (to help, to pay, not to tell): My brother promised not to tell Mum.",
+  "3": "कुछ verbs के बाद पहले person आता है, फिर 'to': 'advise', 'ask', 'tell', 'warn', 'remind', 'encourage', 'persuade', 'invite', 'order'. यहाँ काम दूसरा person करता है: The doctor advised me to rest. The guide warned us not to swim.",
+  "4": "advised, reminded, warned, asked के बाद person (me, her, the team), फिर to rest, to call, not to swim: The coach reminded us to drink water.",
+  "5": "'Suggest', 'recommend', 'deny', 'admit' और 'regret' के बाद '-ing' form आता है: He denied taking the money. 'Suggest' और 'recommend' के बाद 'that' और पूरी बात भी आ सकती है: She suggested 'that' we leave early. 'Suggest' के बाद कभी person और 'to' नहीं आता। 'Explain', 'insist' और 'admit' के बाद भी that आ सकता है: He explained that the bus was late.",
+  "6": "कुछ verbs के बाद एक छोटा word आता है, फिर '-ing' form: 'apologise for', 'insist on', 'thank someone for', 'accuse someone of', 'blame someone for'. Riya apologised for being late. He insisted on paying.",
+  "7": "apologised for, insisted on, thanked me for, accused him of के बाद -ing form (paying, helping, being late): Meera thanked me for helping her.",
+  "8": "मेरे दोस्त ने कहा कि metro से चलते हैं।",
+  "9": "डॉक्टर ने मेरे पापा को रोज़ टहलने की सलाह दी।",
+  "10": "अर्जुन ने मुझे अपनी bike देने से मना कर दिया।",
+  "11": "उसने meeting में न आ पाने के लिए माफ़ी माँगी।",
+  "12": "टीचर ने हमें अपने ID card लाना याद दिलाया।",
+  "13": "'He suggested me to go' मत कहिए। कहिए 'He suggested going' या 'He suggested that I go'. Recommend के साथ भी यही safe patterns हैं: 'I recommend trying it' या 'I recommend that you try it'. Person और 'to' के साथ 'advise' लगाइए: 'He advised me to go.'",
+  "14": "छोटे words पर ध्यान दीजिए। 'She explained the plan to me' कहिए, 'She explained me the plan' नहीं। 'He told me' कहिए, 'He told to me' नहीं। 'They insisted on paying' कहिए, 'They insisted to pay' नहीं, और 'He denied taking it' कहिए, 'He denied to take it' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'Offered' मतलब वह यह करने को तैयार थी, और 'offer' के बाद 'to' लगता है: 'offered to make'.",
+   "wrong": {
+    "B": "'making' 'offer' के बाद नहीं आता। 'Offer', 'agree', 'promise' और 'refuse' के बाद 'to' लगता है: 'offered to make'.",
+    "C": "'Offer' के बाद 'for' नहीं आता। 'to' और simple form लगाइए: 'offered to make'."
+   }
+  },
+  "2": {
+   "why": "'told' और person ('us') के बाद 'to' और verb का simple form लगता है: 'told us to wash'.",
+   "wrong": {
+    "A": "'wash' अकेला 'told us' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'told us to wash'.",
+    "C": "'washing' 'told us' के बाद नहीं आता। 'Tell' के साथ person हो तो 'to' लगता है: 'to wash'."
+   }
+  },
+  "3": {
+   "why": "'Remind' मतलब किसी को भूलने न देना। इसके बाद person, फिर 'to' आता है: 'reminded me to switch off'.",
+   "wrong": {
+    "B": "'switching off' 'reminded me' के बाद नहीं आता। 'Remind' के साथ person हो तो 'to' लगता है: 'to switch off'.",
+    "C": "'Remind' के बाद काम के लिए 'for' नहीं आता। कहिए 'reminded me to switch off'."
+   }
+  },
+  "4": {
+   "why": "'for' जैसे छोटे word के बाद verb '-ing' लेता है: Ravi apologised for burning the rotis.",
+   "wrong": {
+    "A": "'apologised' ठीक है: Ravi ने sorry कहा। 'for' के ठीक बाद वाला verb देखिए।",
+    "B": "'for' ठीक है: हम किसी बात के लिए apologise करते हैं। उसके बाद वाला verb देखिए।",
+    "D": "'rotis' ठीक है: एक से ज़्यादा रोटी। 'for' के बाद वाला verb देखिए।"
+   }
+  },
+  "5": {
+   "why": "'Suggest' के ठीक बाद '-ing' form आता है, person और 'to' कभी नहीं: 'suggested trying' the paneer tikka.",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'suggested trying', या 'suggested that we try'.",
+    "C": "'to try' 'suggest' के बाद नहीं आता। '-ing' form लगाइए: 'suggested trying'."
+   }
+  },
+  "6": {
+   "why": "हम किसी person को किसी बात के लिए thank करते हैं, और 'for' के बाद verb '-ing' लेता है: 'thanked her neighbour for sending'.",
+   "wrong": {
+    "A": "'to send' 'thank' के बाद नहीं आता। हम thank someone for something कहते हैं, '-ing' के साथ: 'for sending'.",
+    "B": "'Thank' के ठीक बाद person आता है, बीच में 'to' नहीं: 'thanked her neighbour'.",
+    "C": "'for' के बाद verb को '-ing' चाहिए: 'for sending', 'for send' नहीं।"
+   }
+  },
+  "7": {
+   "why": "'Admit' मतलब मान लेना कि हाँ, मैंने किया। इसके बाद '-ing' form आता है: Arjun admitted eating the gulab jamuns.",
+   "wrong": {
+    "B": "'to eat' 'admit' के बाद नहीं आता। 'Admit' के बाद '-ing' form आता है: 'admitted eating'.",
+    "C": "'Admit' के बाद 'for' नहीं आता। कहिए 'admitted eating', या 'admitted that he ate them'."
+   }
+  },
+  "8": {
+   "why": "'You should' सलाह देता है, इसलिए 'advise' लगाइए, फिर person, फिर 'to': 'advised me to add'.",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। 'me' और 'to' के साथ 'advised' लगाइए।",
+    "B": "'advised me' के बाद 'to' और simple form लगाइए: 'advised me to add'.",
+    "C": "'Explain' मतलब कुछ समझाना, सलाह देना नहीं। इसके ठीक बाद 'me' भी नहीं आ सकता।"
+   }
+  },
+  "9": {
+   "why": "'Remind' के ठीक बाद person आता है, फिर 'to' और simple form: 'reminded Priya to pay'.",
+   "wrong": {
+    "A": "'paying' 'reminded Priya' के बाद नहीं आता। 'to' और simple form लगाइए: 'to pay'.",
+    "C": "'for pay' 'remind' के बाद नहीं आता। कहिए 'reminded Priya to pay'."
+   }
+  },
+  "10": {
+   "why": "'Refuse' मतलब कुछ करने से मना करना, और इसके बाद 'to' और simple form आता है: 'refused to share'.",
+   "wrong": {
+    "B": "'sharing' 'refuse' के बाद नहीं आता। 'Refuse', 'agree' और 'promise' के बाद 'to' लगता है: 'refused to share'.",
+    "C": "'Refuse' के बाद 'for' नहीं आता। कहिए 'refused to share'."
+   }
+  },
+  "11": {
+   "why": "'Warn' के बाद person आता है, फिर जो नहीं करना है उसके लिए 'not to': 'warned us not to click'.",
+   "wrong": {
+    "A": "'don't click' team के असली शब्द हैं। Report में कहिए 'warned us not to click'.",
+    "C": "'warned us' के बाद 'not' के साथ 'to' चाहिए: 'not to click'."
+   }
+  },
+  "12": {
+   "why": "'Explain' के ठीक बाद person नहीं आता। कहिए 'explained how it works', या 'explained it to me'.",
+   "wrong": {
+    "A": "'trainer' ठीक है: यही समझा रहा है। 'explained' के ठीक बाद वाला word देखिए।",
+    "B": "'explained' यहाँ सही verb है। दिक्कत इसके ठीक बाद वाले word में है।",
+    "D": "'works' ठीक है: software एक चीज़ है। 'explained' के बाद वाला word देखिए।"
+   }
+  },
+  "13": {
+   "why": "'Deny' मतलब कहना कि मैंने नहीं किया, और इसके बाद '-ing' form आता है: Kabir denied posting the photo.",
+   "wrong": {
+    "B": "'to post' 'deny' के बाद नहीं आता। 'Deny' के बाद '-ing' form आता है: 'denied posting'.",
+    "C": "'Deny' के बाद 'for' नहीं आता। कहिए 'denied posting'."
+   }
+  },
+  "14": {
+   "why": "'Recommend' भी 'suggest' जैसा है: इसके ठीक बाद '-ing' form आता है, इसलिए 'recommended updating' सही है।",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'recommended updating', या 'suggested updating'.",
+    "B": "'to update' 'recommend' के बाद नहीं आता। '-ing' form लगाइए: 'recommended updating'.",
+    "C": "'recommend' के बाद verb '-ing' लेता है: 'updating', 'update' नहीं।"
+   }
+  },
+  "15": {
+   "why": "'Encourage' मतलब किसी को कुछ करने की हिम्मत देना। इसके बाद person, फिर 'to': 'encouraged her to apply'.",
+   "wrong": {
+    "A": "'applying' 'encouraged her' के बाद नहीं आता। 'to' और simple form लगाइए: 'to apply'.",
+    "C": "'Encourage' के बाद 'that' नहीं आता। 'encouraged her' के बाद 'to' लगाइए: 'to apply'."
+   }
+  },
+  "16": {
+   "why": "'Apologise' मतलब sorry कहना। इसके बाद 'for' और '-ing' form आता है: 'apologised for deleting' the file.",
+   "wrong": {
+    "A": "'admitted' मतलब उसने माना कि हाँ, उसने किया। इसमें sorry कहने की बात नहीं है।",
+    "B": "'denied' मतलब उसने कहा कि उसने नहीं किया, sorry कहने का उल्टा।",
+    "C": "'refused to delete' मतलब उसने मना कर दिया और file delete ही नहीं की।"
+   }
+  },
+  "17": {
+   "why": "Request के लिए 'ask' के बाद person, फिर 'to' और simple form आता है: 'asked me to send'.",
+   "wrong": {
+    "A": "'sending' 'asked me' के बाद नहीं आता। 'to' और simple form लगाइए: 'to send'.",
+    "C": "'send' अकेला 'asked me' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to send'."
+   }
+  },
+  "18": {
+   "why": "'Agree' मतलब कुछ करने के लिए हाँ कहना, और इसके बाद 'to' और simple form आता है: 'agreed to attend'.",
+   "wrong": {
+    "B": "'attending' 'agree' के बाद नहीं आता। 'Agree' के बाद 'to' लगता है: 'agreed to attend'.",
+    "C": "'Agree' के बाद काम के लिए 'for' नहीं आता। कहिए 'agreed to attend'."
+   }
+  },
+  "19": {
+   "why": "'Invite' के बाद person, फिर 'to' और verb का simple form आता है: 'invited me to join'.",
+   "wrong": {
+    "B": "'joining' 'invited me' के बाद नहीं आता। 'to' और simple form लगाइए: 'to join'.",
+    "C": "'for join' नहीं चलता। Verb से पहले 'invite' के साथ 'to' लगता है: 'invited me to join'."
+   }
+  },
+  "20": {
+   "why": "'thank someone for' के बाद verb '-ing' लेता है: the panel thanked Vikram for sharing his project.",
+   "wrong": {
+    "A": "'panel' ठीक है: यह interview लेने वाला group है। 'for' के बाद वाला verb देखिए।",
+    "B": "'thanked' ठीक है, और उसके बाद 'for' भी सही है। 'for' के बाद वाला verb देखिए।",
+    "D": "'clearly' ठीक है: यह बताता है कि उसने कैसे share किया। 'for' के बाद वाला verb देखिए।"
+   }
+  },
+  "21": {
+   "why": "'Advise' के बाद person, फिर 'to' आता है। 'not' लगाना हो तो 'not' को 'to' से पहले रखिए: 'advised me not to discuss'.",
+   "wrong": {
+    "A": "'advised me' के बाद 'to' और simple form लगाइए: 'not to discuss'.",
+    "C": "'don't discuss' coach के असली शब्द हैं। Report में कहिए 'advised me not to discuss'."
+   }
+  },
+  "22": {
+   "why": "'Tell' के ठीक बाद person आता है, फिर 'to' और simple form: 'told me to wait'.",
+   "wrong": {
+    "A": "'Tell' के ठीक बाद person आता है, बीच में 'to' नहीं: 'told me'.",
+    "B": "'Say' के बाद person नहीं आता। 'me' के साथ 'told' लगाइए: 'told me to wait'.",
+    "C": "'told me' के बाद verb से पहले 'to' लगाइए: 'to wait'."
+   }
+  },
+  "23": {
+   "why": "'Insist' मतलब ज़ोर देकर कहना कि मैं यह करूँगा। इसके बाद 'on' और '-ing' form आता है: 'insisted on bringing'.",
+   "wrong": {
+    "A": "'to bring' 'insist' के बाद नहीं आता। 'Insist' के बाद 'on', फिर '-ing': 'on bringing'.",
+    "C": "'on' के बाद verb को '-ing' चाहिए: 'on bringing', 'on bring' नहीं।"
+   }
+  },
+  "24": {
+   "why": "'Promise' मतलब कहना कि मैं पक्का करूँगा, और इसके बाद 'to' आता है: she promised to come.",
+   "wrong": {
+    "A": "'refused' मतलब उसने मना किया। यह promise का उल्टा है।",
+    "B": "'threatened' कुछ बुरा होने की धमकी के लिए है, अच्छे promise के लिए नहीं।",
+    "C": "'denied coming' मतलब उसने कहा कि वह नहीं आई। यह बीते समय की बात है।"
+   }
+  },
+  "25": {
+   "why": "'told' और person ('us') के बाद 'to' और verb का simple form लगता है: 'told us to clean'.",
+   "wrong": {
+    "B": "'cleaning' 'told us' के बाद नहीं आता। 'Tell' के साथ person हो तो 'to' लगता है: 'to clean'.",
+    "C": "'for cleaning' 'told us' के बाद नहीं आता। कहिए 'told us to clean'."
+   }
+  },
+  "26": {
+   "why": "'Promise' मतलब कहना कि मैं पक्का करूँगा, और इसके बाद 'to' और simple form आता है: 'promised to visit'.",
+   "wrong": {
+    "A": "'visiting' 'promise' के बाद नहीं आता। 'Promise' के बाद 'to' लगता है: 'promised to visit'.",
+    "C": "'Promise' के बाद 'for' नहीं आता। कहिए 'promised to visit'."
+   }
+  },
+  "27": {
+   "why": "'Persuade' मतलब किसी को समझा-बुझाकर मनाना। इसके बाद person, फिर 'to': 'persuaded her parents to let'.",
+   "wrong": {
+    "B": "'letting' 'persuaded her parents' के बाद नहीं आता। 'to' और simple form लगाइए: 'to let'.",
+    "C": "'Persuade' के बाद काम के लिए 'for' नहीं आता। कहिए 'persuaded her parents to let'."
+   }
+  },
+  "28": {
+   "why": "'Accuse' मतलब किसी पर कुछ बुरा करने का इल्ज़ाम लगाना। इसके बाद person, फिर 'of' और '-ing' form: 'of breaking'.",
+   "wrong": {
+    "B": "'Accuse' के साथ 'of' लगता है, 'for' नहीं। (Blame someone for something होता है।) कहिए 'accused Rohan of breaking'.",
+    "C": "'to break' 'accuse' के बाद नहीं आता। कहिए 'accused Rohan of breaking'."
+   }
+  },
+  "29": {
+   "why": "किसी problem के लिए किसी को 'blame' करते हैं तो 'for' लगता है: the professor blamed the hot weather for the failed experiment.",
+   "wrong": {
+    "A": "'professor' ठीक है: यही blame कर रहा है। 'weather' के बाद वाला छोटा word देखिए।",
+    "B": "'blamed' यहाँ सही verb है। the weather के बाद आने वाला छोटा word देखिए।",
+    "D": "'failed' ठीक है: यह experiment के बारे में बताता है। इससे पहले वाला छोटा word देखिए।"
+   }
+  },
+  "30": {
+   "why": "'Suggest' के बाद 'that' और पूरी बात आ सकती है: 'suggested that we test'. इसके बाद person और 'to' कभी नहीं आता।",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'suggested that we test', या 'suggested testing'.",
+    "B": "'to test' 'suggest' के बाद नहीं आता। '-ing' लगाइए ('suggested testing') या 'that we test'.",
+    "C": "'Suggest' के ठीक बाद 'me' नहीं आ सकता। कहिए 'suggested that we test'."
+   }
+  },
+  "31": {
+   "why": "हम कुछ किसी को explain करते हैं, इसलिए person से पहले 'to' चाहिए: 'explained to the students' how vaccines work.",
+   "wrong": {
+    "A": "'Explain' के ठीक बाद person नहीं आता। 'to' लगाइए: 'explained to the students'.",
+    "C": "'with' 'explain' के साथ नहीं आता। हम explain something to someone कहते हैं।"
+   }
+  },
+  "32": {
+   "why": "'Don't' चेतावनी देता है, इसलिए 'warn', फिर person, फिर 'not to' लगाइए: she warned us not to look.",
+   "wrong": {
+    "A": "'to not looking' दो forms को मिला देता है। 'warned us' के बाद कहिए 'not to look'.",
+    "B": "'Suggest' के बाद कभी person और 'to' नहीं आता। हमें चेतावनी देने के लिए 'warned' लगाइए।",
+    "C": "'don't look' टीचर के असली शब्द हैं। Report में कहिए 'not to look'."
+   }
+  },
+  "33": {
+   "why": "'told' और लोगों (the bowlers) के बाद 'to' और simple form लगता है: 'told the bowlers to practise'.",
+   "wrong": {
+    "B": "'practising' 'told the bowlers' के बाद नहीं आता। 'to' और simple form लगाइए: 'to practise'.",
+    "C": "'practise' अकेला 'told the bowlers' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to practise'."
+   }
+  },
+  "34": {
+   "why": "हम किसी को किसी बात के लिए thank करते हैं, और 'for' के बाद verb '-ing' लेता है: 'thanked his coach for teaching'.",
+   "wrong": {
+    "A": "'to teach' 'thank' के बाद नहीं आता। हम thank someone for something कहते हैं: 'for teaching'.",
+    "C": "'Thank' के साथ 'for' लगता है, 'of' नहीं। कहिए 'thanked his coach for teaching'."
+   }
+  },
+  "35": {
+   "why": "'Decide' के बाद 'to' और verb का simple form आता है: our captain decided to bat first.",
+   "wrong": {
+    "A": "'captain' ठीक है: उसी ने फ़ैसला किया। 'to' के बाद वाला verb देखिए।",
+    "B": "'decided' ठीक है, और उसके बाद 'to' भी सही है। 'to' के बाद वाला verb देखिए।",
+    "D": "'winning' ठीक है: after के बाद '-ing' लगता है। 'decided to' के बाद वाला verb देखिए।"
+   }
+  },
+  "36": {
+   "why": "'Accuse' के साथ 'of' लगता है, 'for' नहीं: the umpire accused the bowler of changing the ball. (Blame someone for something होता है।)",
+   "wrong": {
+    "A": "'umpire' ठीक है: यही इल्ज़ाम लगा रहा है। 'bowler' के बाद वाला छोटा word देखिए।",
+    "B": "'accused' यहाँ सही verb है। the bowler के बाद आने वाला छोटा word देखिए।",
+    "D": "'changing' सही है: छोटे word के बाद '-ing' form आता है। वह छोटा word देखिए।"
+   }
+  },
+  "37": {
+   "why": "'Blame' मतलब कहना कि problem किसी की वजह से हुई। इसके बाद person, फिर 'for' और '-ing' form: 'for losing'.",
+   "wrong": {
+    "B": "'Blame' के साथ 'for' लगता है, 'of' नहीं। (Accuse someone of something होता है।) कहिए 'blamed the fielders for losing'.",
+    "C": "'to lose' 'blame' के बाद नहीं आता। 'for' और '-ing' form लगाइए: 'for losing'."
+   }
+  },
+  "38": {
+   "why": "'Recommend' के ठीक बाद '-ing' form आता है: the physio recommended taking a break. 'Recommended that he take one' भी चलता है।",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'recommended taking', या 'suggested taking'.",
+    "B": "'to take' 'recommend' के बाद नहीं आता। '-ing' form लगाइए: 'recommended taking'.",
+    "C": "'Recommend' के बाद 'for' नहीं आता। सीधे '-ing' form लगाइए: 'recommended taking'."
+   }
+  },
+  "39": {
+   "why": "जो काम कर चुके उसका अफ़सोस हो तो 'regret' के बाद '-ing' form आता है: he regretted batting carelessly, यानी उसे अफ़सोस है कि उसने ऐसा किया।",
+   "wrong": {
+    "A": "किए हुए काम का अफ़सोस हो तो 'regret' के बाद '-ing' आता है: 'regretted batting'.",
+    "C": "'Regret' के बाद 'for' नहीं आता। कहिए 'regretted batting'."
+   }
+  },
+  "40": {
+   "why": "बात न मानने पर कुछ बुरा करने की बात कहना 'threaten' है, और इसके बाद 'to' आता है: 'threatened to drop'.",
+   "wrong": {
+    "A": "'Promise' किसी अच्छे काम के लिए होता है जो आप पक्का करेंगे। यह कुछ बुरे की चेतावनी है।",
+    "B": "'refused to drop' मतलब उसने कहा कि वह उसे drop नहीं करेगा। यह उल्टा है।",
+    "C": "'apologised' मतलब उसने sorry कहा। यहाँ उसने चेतावनी दी।"
+   }
+  },
+  "41": {
+   "why": "'Remind' के ठीक बाद person आता है, फिर 'to' और simple form: 'reminded us to submit'.",
+   "wrong": {
+    "A": "'submitting' 'reminded us' के बाद नहीं आता। 'to' और simple form लगाइए: 'to submit'.",
+    "C": "'submit' अकेला 'reminded us' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to submit'."
+   }
+  },
+  "42": {
+   "why": "'Agree' मतलब कुछ करने के लिए हाँ कहना, और इसके बाद 'to' और simple form आता है: 'agreed to move'.",
+   "wrong": {
+    "B": "'moving' 'agree' के बाद नहीं आता। 'Agree' के बाद 'to' लगता है: 'agreed to move'.",
+    "C": "'Agree' के बाद काम के लिए 'for' नहीं आता। कहिए 'agreed to move'."
+   }
+  },
+  "43": {
+   "why": "'Persuade' मतलब किसी को समझा-बुझाकर मनाना। इसके बाद person, फिर 'to': 'persuaded me to sign up'.",
+   "wrong": {
+    "B": "'signing' 'persuaded me' के बाद नहीं आता। 'to' और simple form लगाइए: 'to sign up'.",
+    "C": "'sign' अकेला 'persuaded me' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to sign up'."
+   }
+  },
+  "44": {
+   "why": "'insist on' के बाद verb '-ing' लेता है: Aditi insisted on paying for everyone's samosas.",
+   "wrong": {
+    "A": "'insisted' ठीक है, और उसके बाद 'on' भी सही है। 'on' के बाद वाला verb देखिए।",
+    "B": "'on' सही है: हम 'insist on' कहते हैं। उसके बाद आने वाला verb देखिए।",
+    "D": "'samosas' ठीक है: एक से ज़्यादा समोसा। 'on' के बाद वाला verb देखिए।"
+   }
+  },
+  "45": {
+   "why": "'Order' मतलब किसी को सख़्ती से कुछ करने को कहना। इसके बाद person, फिर 'to': 'ordered us to turn'.",
+   "wrong": {
+    "A": "'turning' 'ordered us' के बाद नहीं आता। 'to' और simple form लगाइए: 'to turn'.",
+    "C": "'turn' अकेला 'ordered us' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to turn'."
+   }
+  },
+  "46": {
+   "why": "'Deny' मतलब कहना कि मैंने नहीं किया, और इसके बाद '-ing' form आता है: Kiran denied copying.",
+   "wrong": {
+    "B": "'to copy' 'deny' के बाद नहीं आता। 'Deny' के बाद '-ing' form आता है: 'denied copying'.",
+    "C": "'Deny' के बाद 'for' नहीं आता। कहिए 'denied copying'."
+   }
+  },
+  "47": {
+   "why": "'Why don't we...?' एक idea देता है, इसलिए 'suggest' और '-ing' form लगाइए: she suggested starting a club.",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'suggested starting', या 'suggested that we start'.",
+    "B": "'asked to start' मतलब उसने पूछा कि क्या वह ख़ुद शुरू कर सकती है। 'Why don't we' एक idea देता है।",
+    "C": "'Why don't we' एक हल्का-सा idea है, ज़िद नहीं। और 'insist' के साथ 'on' लगता है, 'to' नहीं।"
+   }
+  },
+  "48": {
+   "why": "'apologise for' के बाद verb '-ing' लेता है: the professor apologised for announcing the results late.",
+   "wrong": {
+    "A": "'professor' ठीक है: यही sorry कह रहा है। 'for' के बाद वाला verb देखिए।",
+    "B": "'apologised' ठीक है, और उसके बाद 'for' भी सही है। 'for' के बाद वाला verb देखिए।",
+    "D": "'results' ठीक है: एक से ज़्यादा result. 'for' के बाद वाला verb देखिए।"
+   }
+  },
+  "49": {
+   "why": "'told' और person (Imran) के बाद 'to' और verb का simple form लगता है: 'told Imran to call'.",
+   "wrong": {
+    "A": "'calling' 'told Imran' के बाद नहीं आता। 'to' और simple form लगाइए: 'to call'.",
+    "C": "'call' अकेला 'told Imran' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to call'."
+   }
+  },
+  "50": {
+   "why": "'Promise' मतलब कहना कि मैं पक्का करूँगा, और इसके बाद 'to' और simple form आता है: 'promised to finish'.",
+   "wrong": {
+    "A": "'finishing' 'promise' के बाद नहीं आता। 'Promise' के बाद 'to' लगता है: 'promised to finish'.",
+    "C": "'Promise' के बाद 'for' नहीं आता। कहिए 'promised to finish'."
+   }
+  },
+  "51": {
+   "why": "'Refuse' मतलब कुछ करने से मना करना, और इसके बाद 'to' और simple form आता है: 'refused to approve'.",
+   "wrong": {
+    "A": "'approving' 'refuse' के बाद नहीं आता। 'Refuse' के बाद 'to' लगता है: 'refused to approve'.",
+    "B": "'Refuse' के बाद 'for' नहीं आता। कहिए 'refused to approve'."
+   }
+  },
+  "52": {
+   "why": "हम कुछ किसी को explain करते हैं, इसलिए person से पहले 'to' चाहिए: 'explained the policy to us'.",
+   "wrong": {
+    "B": "'Explain' में चीज़ के ठीक बाद 'us' नहीं आ सकता। हम explain something to someone कहते हैं: 'to us'.",
+    "C": "'with' 'explain' के साथ नहीं आता। हम explain something to someone कहते हैं: 'to us'."
+   }
+  },
+  "53": {
+   "why": "'Tell' के ठीक बाद person आता है, 'to' नहीं: Neha's boss told her that the meeting was cancelled.",
+   "wrong": {
+    "A": "'boss' ठीक है: boss ही बता रहा है। 'told' के ठीक बाद वाला word देखिए।",
+    "B": "'told' person के साथ सही verb है। इसके ठीक बाद वाला word देखिए।",
+    "D": "'cancelled' ठीक है: यह बताता है कि meeting का क्या हुआ। 'told' के बाद वाला word देखिए।"
+   }
+  },
+  "54": {
+   "why": "'Recommend' के बाद 'that' और पूरी बात आ सकती है: 'recommended that we use'. 'Recommended using' भी चलता है।",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'suggested that we use', या 'recommended that we use'.",
+    "B": "'to us use' में verb अधूरा लटक जाता है। कहिए 'recommended that we use', या 'recommended using'.",
+    "C": "'to use' 'recommend' के बाद नहीं आता। '-ing' लगाइए ('recommended using') या 'that we use'."
+   }
+  },
+  "55": {
+   "why": "'Accuse' मतलब किसी पर कुछ बुरा करने का इल्ज़ाम लगाना। इसके बाद person, फिर 'of' और '-ing' form: 'of missing'.",
+   "wrong": {
+    "B": "'Accuse' के साथ 'of' लगता है, 'for' नहीं। (Blame someone for something होता है।) कहिए 'accused our team of missing'.",
+    "C": "'to miss' 'accuse' के बाद नहीं आता। कहिए 'accused our team of missing'."
+   }
+  },
+  "56": {
+   "why": "'Shall I...?' मतलब वह आपके लिए यह करने को तैयार है, इसलिए 'offer', फिर 'to' लगाइए: 'offered to cover'.",
+   "wrong": {
+    "A": "'asked me to cover her shift' मतलब वह चाहती थी कि मैं उसकी जगह काम करूँ। यह उल्टा है।",
+    "B": "'refused' मतलब उसने मना किया। 'Shall I' दिखाता है कि वह ख़ुशी से मदद करना चाहती है।",
+    "C": "'Offer' के बाद 'me' और 'to' नहीं आता। कहिए 'offered to cover my shift'."
+   }
+  },
+  "57": {
+   "why": "Request के लिए 'ask' के बाद लोग, फिर 'to' और simple form आता है: 'asked the actors to learn'.",
+   "wrong": {
+    "A": "'learning' 'asked the actors' के बाद नहीं आता। 'to' और simple form लगाइए: 'to learn'.",
+    "B": "'learn' अकेला 'asked the actors' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to learn'."
+   }
+  },
+  "58": {
+   "why": "'Refuse' मतलब कुछ करने से मना करना, और इसके बाद 'to' और simple form आता है: 'refused to watch'.",
+   "wrong": {
+    "A": "'watching' 'refuse' के बाद नहीं आता। 'Refuse' के बाद 'to' लगता है: 'refused to watch'.",
+    "C": "'Refuse' के बाद 'for' नहीं आता। कहिए 'refused to watch'."
+   }
+  },
+  "59": {
+   "why": "'Invite' के बाद person, फिर 'to' और verb का simple form आता है: 'invited his friends to attend'.",
+   "wrong": {
+    "A": "'attending' 'invited his friends' के बाद नहीं आता। 'to' और simple form लगाइए: 'to attend'.",
+    "C": "'for attend' नहीं चलता। Verb से पहले 'invite' के साथ 'to' लगता है: 'invited his friends to attend'."
+   }
+  },
+  "60": {
+   "why": "'Apologise' के साथ 'for' आता है, फिर '-ing' form: the singer apologised for cancelling the concert.",
+   "wrong": {
+    "A": "'singer' ठीक है: यही sorry कह रही है। 'apologised' के बाद वाला छोटा word देखिए।",
+    "B": "'apologised' sorry कहने के लिए सही verb है। इसके बाद वाला छोटा word देखिए।",
+    "D": "'cancelling' सही है: छोटे word के बाद '-ing' form आता है। वह छोटा word देखिए।"
+   }
+  },
+  "61": {
+   "why": "'Recommend' के ठीक बाद '-ing' form आता है, 'suggest' की तरह: critics recommended watching the film in a theatre.",
+   "wrong": {
+    "B": "'to watch' 'recommend' के बाद नहीं आता। '-ing' form लगाइए: 'recommended watching'.",
+    "C": "'Recommend' के बाद 'for' नहीं आता। सीधे '-ing' form लगाइए: 'recommended watching'."
+   }
+  },
+  "62": {
+   "why": "'Admit' मतलब मान लेना कि हाँ, मैंने किया, और इसके बाद '-ing' form आता है: the actor admitted forgetting his lines.",
+   "wrong": {
+    "A": "'to forget' 'admit' के बाद नहीं आता। '-ing' form लगाइए: 'admitted forgetting'.",
+    "B": "'Admit' के बाद 'for' नहीं आता। कहिए 'admitted forgetting'."
+   }
+  },
+  "63": {
+   "why": "'Threaten' मतलब धमकी देना कि मैं कुछ बुरा करूँगा। इसके बाद 'to' और simple form आता है: 'threatened to cancel'.",
+   "wrong": {
+    "A": "'cancelling' 'threaten' के बाद नहीं आता। 'Threaten' के बाद 'to' लगता है: 'threatened to cancel'.",
+    "B": "'Threaten' के बाद काम से पहले 'of' नहीं आता। कहिए 'threatened to cancel'."
+   }
+  },
+  "64": {
+   "why": "'No, no, I will pay!' मतलब वह मना सुनने को तैयार नहीं था, इसलिए 'insist on' और '-ing' लगाइए: 'insisted on paying'.",
+   "wrong": {
+    "A": "'Insist' के बाद 'to' नहीं आता। 'on' और '-ing' form लगाइए: 'insisted on paying'.",
+    "B": "'denied paying' मतलब उसने कहा कि उसने pay नहीं किया। वह तो ख़ुद pay करना चाहता था।",
+    "C": "'admitted paying' मतलब उसने माना कि उसने pay किया था। वह तो ख़ुद pay करना चाहता था।"
+   }
+  },
+  "65": {
+   "why": "Request के लिए 'ask' के बाद person, फिर 'to' और simple form आता है: 'asked us to show'.",
+   "wrong": {
+    "A": "'showing' 'asked us' के बाद नहीं आता। 'to' और simple form लगाइए: 'to show'.",
+    "C": "'show' अकेला 'asked us' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to show'."
+   }
+  },
+  "66": {
+   "why": "'Decide' के बाद 'to' और verb का simple form आता है: Dad decided to take the night train.",
+   "wrong": {
+    "B": "'taking' 'decide' के बाद नहीं आता। 'Decide' के बाद 'to' लगता है: 'decided to take'.",
+    "C": "'Decide' के बाद काम के लिए 'for' नहीं आता। कहिए 'decided to take'."
+   }
+  },
+  "67": {
+   "why": "'Apologise' मतलब sorry कहना। इसके बाद 'for' और '-ing' form आता है: the manager apologised for making us wait.",
+   "wrong": {
+    "B": "'to make' 'apologise' के बाद नहीं आता। 'Apologise' के बाद 'for' और '-ing' form आता है: 'for making'.",
+    "C": "'Apologise' के साथ 'for' लगता है, 'of' नहीं। कहिए 'apologised for making'."
+   }
+  },
+  "68": {
+   "why": "'Persuade' के बाद person, फिर 'to' और simple form आता है: the agent persuaded us to book a cheaper hotel.",
+   "wrong": {
+    "A": "'agent' ठीक है: agent ने ही मनाया। 'us' के बाद वाला word देखिए।",
+    "B": "'persuaded' यहाँ सही verb है। 'us' के बाद आने वाला word देखिए।",
+    "D": "'book' यहाँ सही simple form है। इससे पहले वाला छोटा word देखिए।"
+   }
+  },
+  "69": {
+   "why": "'Warn' के बाद person आता है, फिर जो नहीं करना है उसके लिए 'not to': warned the tourists not to feed the monkeys.",
+   "wrong": {
+    "A": "'warned the tourists' के बाद 'to' और simple form लगाइए: 'not to feed'.",
+    "B": "'don't feed' guide के असली शब्द हैं। Report में कहिए 'warned them not to feed'."
+   }
+  },
+  "70": {
+   "why": "'Advise' के ठीक बाद person आता है, फिर 'to' और simple form: my uncle advised us to book.",
+   "wrong": {
+    "A": "'advised us' के बाद 'to' और simple form लगाइए: 'to book'.",
+    "B": "'Advise' के ठीक बाद person आता है, बीच में 'to' नहीं: 'advised us'.",
+    "C": "'Suggest' के बाद कभी person और 'to' नहीं आता। 'us' और 'to' के साथ 'advised' लगाइए।"
+   }
+  },
+  "71": {
+   "why": "हम किसी वजह को problem के लिए 'blame' करते हैं। Delay मौसम की वजह से हुई: the airline blamed the bad weather 'for' the delay.",
+   "wrong": {
+    "A": "'Blame' के साथ 'for' लगता है, 'of' नहीं। (Accuse someone of something होता है।) कहिए 'blamed the weather for the delay'.",
+    "C": "'on' बात को उल्टा कर देता है: 'blame a problem on a cause'. यहाँ weather वजह है, इसलिए 'for' लगाइए।"
+   }
+  },
+  "72": {
+   "why": "'Let's' सबके लिए idea देता है, इसलिए 'suggest' और '-ing' form लगाइए: he suggested taking the toy train.",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'suggested taking', या 'suggested that we take'.",
+    "B": "'offered' मतलब वह आपके लिए कुछ करने को तैयार था। 'Let's' सबके लिए idea देता है।",
+    "C": "'Tell' के ठीक बाद person चाहिए, और 'Let's' एक idea है, इसलिए 'suggested' लगाइए।"
+   }
+  },
+  "73": {
+   "why": "'Agree' मतलब कुछ करने के लिए हाँ कहना, और इसके बाद 'to' और simple form आता है: 'agreed to lower'.",
+   "wrong": {
+    "B": "'lowering' 'agree' के बाद नहीं आता। 'Agree' के बाद 'to' लगता है: 'agreed to lower'.",
+    "C": "'Agree' के बाद काम के लिए 'for' नहीं आता। कहिए 'agreed to lower'."
+   }
+  },
+  "74": {
+   "why": "'Remind' के ठीक बाद person आता है, फिर 'to' और simple form: Mum reminded me to keep the bill.",
+   "wrong": {
+    "A": "'keeping' 'reminded me' के बाद नहीं आता। 'to' और simple form लगाइए: 'to keep'.",
+    "C": "'keep' अकेला 'reminded me' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to keep'."
+   }
+  },
+  "75": {
+   "why": "'Offer' मतलब कहना कि मैं यह करने को तैयार हूँ, और इसके बाद 'to' आता है: my friend offered to lend me money.",
+   "wrong": {
+    "A": "'lending' 'offer' के बाद नहीं आता। 'Offer' के बाद 'to' लगता है: 'offered to lend'.",
+    "B": "'Offer' के बाद 'for' नहीं आता। कहिए 'offered to lend'."
+   }
+  },
+  "76": {
+   "why": "Request के लिए 'ask' के बाद person, फिर 'to' और simple form आता है: the bank asked customers to update.",
+   "wrong": {
+    "A": "'bank' ठीक है: bank ने ही request की। 'customers' के बाद वाला word देखिए।",
+    "B": "'asked' request के लिए सही verb है। 'customers' के बाद आने वाला word देखिए।",
+    "D": "'details' ठीक है: एक से ज़्यादा detail. 'customers' के बाद वाला word देखिए।"
+   }
+  },
+  "77": {
+   "why": "'Persuade' मतलब किसी को समझा-बुझाकर मनाना। इसके बाद person, फिर 'to': 'persuaded my mother to buy'.",
+   "wrong": {
+    "A": "'buying' 'persuaded my mother' के बाद नहीं आता। 'to' और simple form लगाइए: 'to buy'.",
+    "C": "'Persuade' के बाद काम के लिए 'for' नहीं आता। कहिए 'persuaded my mother to buy'."
+   }
+  },
+  "78": {
+   "why": "पहले किए काम का अफ़सोस हो तो 'regret' के बाद '-ing' form आता है: Nisha regretted buying the phone, यानी उसे अफ़सोस है कि उसने phone लिया।",
+   "wrong": {
+    "A": "किए हुए काम का अफ़सोस हो तो 'regret' के बाद '-ing' आता है: 'regretted buying'.",
+    "B": "'Regret' के बाद 'for' नहीं आता। कहिए 'regretted buying'."
+   }
+  },
+  "79": {
+   "why": "किसी बात को ज़ोर देकर कहने के लिए 'insist that' लगता है: the customer insisted that he had already paid.",
+   "wrong": {
+    "B": "'Insist on' के बाद कोई चीज़ या '-ing' form आता है (insisted on a refund)। पूरी बात से पहले 'that' लगाइए।",
+    "C": "'Insist' के बाद 'to' नहीं आता। 'he' वाली पूरी बात से पहले 'that' लगाइए।"
+   }
+  },
+  "80": {
+   "why": "'Explain' के ठीक बाद person नहीं आता। कहिए 'explained why', या 'explained to us why'.",
+   "wrong": {
+    "A": "'accountant' ठीक है: यही समझा रही है। 'explained' के ठीक बाद वाला word देखिए।",
+    "B": "'explained' यहाँ सही verb है। दिक्कत इसके ठीक बाद वाले word में है।",
+    "D": "'higher' ठीक है: यह amount की तुलना करता है। 'explained' के बाद वाला word देखिए।"
+   }
+  },
+  "81": {
+   "why": "'Advise' के बाद person, फिर 'to' और verb का simple form आता है: the doctor advised Sunita to drink.",
+   "wrong": {
+    "A": "'drinking' 'advised Sunita' के बाद नहीं आता। 'to' और simple form लगाइए: 'to drink'.",
+    "B": "'drink' अकेला 'advised Sunita' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to drink'."
+   }
+  },
+  "82": {
+   "why": "'Promise' मतलब कहना कि मैं पक्का करूँगा, और इसके बाद 'to' और simple form आता है: 'promised to take'.",
+   "wrong": {
+    "B": "'taking' 'promise' के बाद नहीं आता। 'Promise' के बाद 'to' लगता है: 'promised to take'.",
+    "C": "'Promise' के बाद 'for' नहीं आता। कहिए 'promised to take'."
+   }
+  },
+  "83": {
+   "why": "'Encourage' के बाद person, फिर 'to' और verb का simple form आता है: 'encouraged us to breathe'.",
+   "wrong": {
+    "A": "'breathing' 'encouraged us' के बाद नहीं आता। 'to' और simple form लगाइए: 'to breathe'.",
+    "C": "'breathe' अकेला 'encouraged us' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to breathe'."
+   }
+  },
+  "84": {
+   "why": "हम किसी वजह को problem के लिए 'blame' करते हैं: Dr Joseph blamed my late nights 'for' my headaches.",
+   "wrong": {
+    "A": "'blamed' यहाँ सही verb है। 'nights' के बाद वाला छोटा word देखिए।",
+    "B": "'nights' ठीक है: एक से ज़्यादा रात। इसके बाद वाला छोटा word देखिए।",
+    "D": "'headaches' ठीक है: यह problem का नाम है। 'my headaches' से पहले वाला छोटा word देखिए।"
+   }
+  },
+  "85": {
+   "why": "'Admit' मतलब मान लेना कि हाँ, मैंने किया। इसके बाद '-ing' form आता है: Aarti admitted skipping her medicine.",
+   "wrong": {
+    "B": "'to skip' 'admit' के बाद नहीं आता। 'Admit' के बाद '-ing' form आता है: 'admitted skipping'.",
+    "C": "'Admit' के बाद 'for' नहीं आता। कहिए 'admitted skipping'."
+   }
+  },
+  "86": {
+   "why": "'Suggest' के बाद 'that' और पूरी बात आ सकती है: 'suggested that I run'. इसके बाद person और 'to' कभी नहीं आता।",
+   "wrong": {
+    "A": "'Suggest' के बाद कभी person और 'to' नहीं आता। कहिए 'suggested that I run'.",
+    "B": "'Suggest' के ठीक बाद 'me' नहीं आ सकता। कहिए 'suggested running', या 'suggested that I run'.",
+    "C": "'to run' 'suggest' के बाद नहीं आता। '-ing' लगाइए ('suggested running') या 'that I run'."
+   }
+  },
+  "87": {
+   "why": "'thank someone for' के बाद verb '-ing' लेता है, 'be' भी: I thanked the nurse for being so patient.",
+   "wrong": {
+    "A": "'to be' 'thank' के बाद नहीं आता। 'Thank someone for', फिर '-ing': 'for being'.",
+    "B": "'for' के बाद verb को '-ing' चाहिए, 'be' को भी: 'for being'."
+   }
+  },
+  "88": {
+   "why": "'Deny' मतलब कहना कि मैंने नहीं किया। इसके बाद '-ing' form आता है: he denied skipping his medicine.",
+   "wrong": {
+    "A": "'admitted skipping' मतलब उसने माना कि हाँ, उसने दवा छोड़ी। यह उल्टा है।",
+    "B": "'regretted skipping' मतलब उसने दवा छोड़ी और अब उसे अफ़सोस है।",
+    "C": "'apologised for skipping' मतलब उसने sorry कहा, यानी उसने दवा छोड़ी थी।"
+   }
+  },
+  "89": {
+   "why": "Request के लिए 'ask' के बाद लोग, फिर 'to' और simple form आता है: 'asked the farmers to meet'.",
+   "wrong": {
+    "A": "'meeting' 'asked the farmers' के बाद नहीं आता। 'to' और simple form लगाइए: 'to meet'.",
+    "C": "'meet' अकेला 'asked the farmers' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to meet'."
+   }
+  },
+  "90": {
+   "why": "'Decide' के बाद 'to' और verb का simple form आता है: my uncle decided to grow wheat.",
+   "wrong": {
+    "A": "'growing' 'decide' के बाद नहीं आता। 'Decide' के बाद 'to' लगता है: 'decided to grow'.",
+    "B": "'Decide' के बाद काम के लिए 'for' नहीं आता। कहिए 'decided to grow'."
+   }
+  },
+  "91": {
+   "why": "'Advise' के बाद person, फिर 'to' और verb का simple form आता है: the vet advised Gopal to give.",
+   "wrong": {
+    "B": "'giving' 'advised Gopal' के बाद नहीं आता। 'to' और simple form लगाइए: 'to give'.",
+    "C": "'give' अकेला 'advised Gopal' के बाद नहीं आ सकता। पहले 'to' लगाइए: 'to give'."
+   }
+  },
+  "92": {
+   "why": "Verb से पहले 'invite' के बाद person, फिर 'to' आता है: the school invited the parents to join the function.",
+   "wrong": {
+    "A": "'school' ठीक है: school ने ही न्योता भेजा। 'parents' के बाद वाला word देखिए।",
+    "B": "'invited' यहाँ सही verb है। the parents के बाद वाला छोटा word देखिए।",
+    "D": "'function' ठीक है: यह event का नाम है। 'parents' के बाद वाला word देखिए।"
+   }
+  },
+  "93": {
+   "why": "'Recommend' के ठीक बाद '-ing' form आता है: the officer recommended using less water.",
+   "wrong": {
+    "A": "'to use' 'recommend' के बाद नहीं आता। '-ing' form लगाइए: 'recommended using'.",
+    "C": "'Recommend' के बाद 'for' नहीं आता। सीधे '-ing' form लगाइए: 'recommended using'."
+   }
+  },
+  "94": {
+   "why": "'Remind' के ठीक बाद person आता है, फिर 'to' और simple form: Grandpa reminded me to feed the goats.",
+   "wrong": {
+    "A": "'reminded me' के बाद 'to' और simple form लगाइए: 'to feed'.",
+    "B": "'Remind' के ठीक बाद person आता है, बीच में 'to' नहीं: 'reminded me'.",
+    "C": "'Remind' के बाद काम के लिए 'for' नहीं आता। कहिए 'reminded me to feed'."
+   }
+  },
+  "95": {
+   "why": "'Apologise' के बाद person से पहले to, फिर वजह के लिए 'for' और '-ing' form: apologised to his neighbour for parking.",
+   "wrong": {
+    "A": "'to park' वजह नहीं बताता। 'apologised to his neighbour' के बाद कहिए 'for parking'.",
+    "C": "'Apologise' के साथ 'for' लगता है, 'of' नहीं। कहिए 'apologised to his neighbour for parking'."
+   }
+  },
+  "96": {
+   "why": "'I will not' कुछ करने से मना करता है, इसलिए 'refuse' लगाइए, जिसके बाद 'to' आता है: he refused to allow plastic bags.",
+   "wrong": {
+    "A": "'denied allowing' मतलब उसने कहा कि उसने पहले allow नहीं किया था। यह आगे की बात है।",
+    "B": "'agreed to allow' मतलब उसने plastic bags के लिए हाँ कहा। यह उल्टा है।",
+    "C": "'allowing' 'refuse' के बाद नहीं आता। 'Refuse' के बाद 'to' लगता है: 'refused to allow'."
+   }
+  }
+ }
+}

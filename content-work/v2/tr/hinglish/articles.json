@@ -1,0 +1,827 @@
+{
+ "title": "Articles: a, an, the kab lagayein",
+ "lesson": {
+  "1": "Ek ginne wali cheez ke liye 'a' ya 'an' lagate hain, jiska matlab hai 'ek' ya 'koi bhi ek': jab uski pehli baar baat karein, ya woh koi khaas cheez na ho. Kisi ka kaam batane ke liye bhi lagta hai: She is a doctor.",
+  "2": "'a' ya 'an' agle word ki pehli awaaz se chuno, pehle letter se nahin. Vowel ki awaaz se pehle 'an': 'an apple', 'an egg', 'an hour' ('h' bola nahin jaata), 'an MBA'. Baaki awaazon se pehle 'a': 'a book', 'a university' ('yoo' se shuru hota hai), 'a one-rupee coin' ('w' se shuru hota hai).",
+  "3": "Consonant ki awaaz wale word (book, uniform, university) se pehle a: My brother studies at a university in Pune.",
+  "4": "Vowel ki awaaz wale word (apple, egg, hour, MBA) se pehle an: Arjun waited for an hour at the bus stop.",
+  "5": "'the' tab lagate hain jab sunne wala jaanta ho ki kaunsi cheez: jiski baat pehle ho chuki hai, jo ek hi hai ('the sun', 'the moon', 'the internet', 'the Ganga', 'the Taj Mahal'), aur 'best', 'longest', 'first', 'last' se pehle.",
+  "6": "Pehle batayi gayi cheez, moon, best, first se pehle the: I bought a pen and a notebook. The pen is blue.",
+  "7": "Logon, shehron, states aur zyadatar deshon ke naam se pehle 'a', 'an' ya 'the' nahin lagta: Riya, Mumbai, Kerala, India.",
+  "8": "Riya ne ek pen aur ek rubber khareeda. Pen neela hai.",
+  "9": "Arjun ke papa engineer hain.",
+  "10": "Taj Mahal Agra mein hai.",
+  "11": "Kya station ke paas koi ATM hai?",
+  "12": "Hindi, Marathi aur Gujarati mein 'a' ya 'an' jaisa koi shabd nahin hota, isliye ise chhod dena aasaan hai. 'She is a doctor' bolo, 'She is doctor' nahin.",
+  "13": "Letter nahin, awaaz suno: 'an hour' ('h' bola nahin jaata), lekin 'a university' ('yoo' ki awaaz se shuru hota hai)."
+ },
+ "questions": {
+  "1": {
+   "why": "'Apple' vowel ki awaaz se shuru hota hai, aur woh koi bhi ek apple khaati hai, isliye 'an apple'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai (a banana). 'Apple' vowel ki awaaz se shuru hota hai.",
+    "C": "'the' kisi ek khaas apple ki baat karta hai. Yahan roz subah koi bhi apple hai."
+   }
+  },
+  "2": {
+   "why": "Aasmaan mein chaand ek hi hai, isliye sab jaante hain kaunsa: 'the moon'.",
+   "wrong": {
+    "A": "'a moon' matlab kai chaandon mein se ek. Hum ek hi chaand dekhte hain, isliye 'the' lagao.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai, aur chaand ek hi hai: 'the moon'."
+   }
+  },
+  "3": {
+   "why": "'hour' mein 'h' bola nahin jaata, isliye word vowel ki awaaz ('our') se shuru hota hai: 'an hour'.",
+   "wrong": {
+    "B": "'a' consonant ki awaaz se pehle lagta hai. 'hour' mein 'h' bola nahin jaata, isliye yeh vowel ki awaaz se shuru hota hai.",
+    "C": "'the hour' kisi ek khaas ghante ki baat karta hai. Yahan bas lagbhag saath minute ki baat hai."
+   }
+  },
+  "4": {
+   "why": "'ATM' ko 'ay-tee-em' bolte hain, jo vowel ki awaaz se shuru hota hai, aur yeh koi bhi ATM hai: 'an ATM'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. 'ATM' vowel ki awaaz 'ay' se shuru hota hai.",
+    "B": "'Is there' poochhta hai ki koi hai bhi ya nahin, isliye yeh koi khaas ATM nahin ho sakta."
+   }
+  },
+  "5": {
+   "why": "'honest' mein 'h' bola nahin jaata, isliye word vowel ki awaaz ('on') se shuru hota hai: 'an honest girl'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai, par 'honest' mein 'h' bola nahin jaata.",
+    "C": "'a' ya 'an' describe karne wale word se pehle aata hai, baad mein nahin: 'an honest girl'."
+   }
+  },
+  "6": {
+   "why": "Ek job ke liye 'a' ya 'an' chahiye. 'Doctor' consonant ki awaaz ('d') se shuru hota hai, isliye 'a doctor'.",
+   "wrong": {
+    "A": "Hindi mein yahan 'a' ki zaroorat nahin, par English mein ek job se pehle 'a' chahiye: 'a doctor'.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai. 'Doctor' 'd' se shuru hota hai, jo consonant ki awaaz hai."
+   }
+  },
+  "7": {
+   "why": "'Engineer' vowel ki awaaz ('e') se shuru hota hai, isliye usse pehle 'an' hona chahiye: 'an engineer'.",
+   "wrong": {
+    "A": "'My' theek hai: yeh batata hai kiska bhai. 'engineer' se pehle wala word dekho.",
+    "B": "'brother' theek hai: isi ki baat ho rahi hai. 'engineer' se pehle wala word dekho.",
+    "D": "'engineer' theek hai. Yeh vowel ki awaaz se shuru hota hai, isliye usse pehle wala word check karo."
+   }
+  },
+  "8": {
+   "why": "Book ki baat pehle sentence mein ho chuki hai, isliye ab pata hai kaunsi: 'the book'.",
+   "wrong": {
+    "A": "'A book' matlab koi aur book. Is book ki baat hum pehle hi kar chuke hain.",
+    "C": "'An' vowel ki awaaz se pehle lagta hai, aur is book ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "9": {
+   "why": "'University' 'yoo' ki awaaz se shuru hota hai, jo consonant ki awaaz maani jaati hai, isliye 'a university'.",
+   "wrong": {
+    "A": "'University' letter 'u' se shuru hota hai, par awaaz 'yoo' hai, isliye 'a' lagao.",
+    "C": "'a' matlab ek, isliye uske baad wale word par '-s' nahin lagta: 'a university'."
+   }
+  },
+  "10": {
+   "why": "'Longest' sirf ek nadi ko chunta hai, sabse lambi wali, isliye 'the' chahiye: 'the longest river'.",
+   "wrong": {
+    "A": "'a longest' nahin chalta: sabse lambi nadi ek hi ho sakti hai, isliye 'the' lagao.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai, aur 'longest' ke saath 'the' lagta hai."
+   }
+  },
+  "11": {
+   "why": "'Riya' ek insaan ka naam hai, aur logon ke naam se pehle 'a', 'an' ya 'the' nahin lagate.",
+   "wrong": {
+    "B": "'Riya' theek hai: yeh uska naam hai. Iske theek pehle wala word dekho.",
+    "C": "'my' theek hai: yeh batata hai kiska dost. Pehla word dekho.",
+    "D": "'friend' theek hai. Sentence ka pehla word check karo."
+   }
+  },
+  "12": {
+   "why": "'Ek chhata' matlab ek 'umbrella', aur umbrella vowel ki awaaz se shuru hota hai ('u' jaise up mein): 'an umbrella'.",
+   "wrong": {
+    "A": "Hindi mein yahan koi word nahin chahiye, par English mein ek umbrella se pehle 'an' chahiye.",
+    "B": "'a' consonant ki awaaz se pehle lagta hai. 'Umbrella' vowel ki awaaz se shuru hota hai.",
+    "C": "'the umbrellas' matlab kuch khaas umbrellas, ek se zyada. 'Ek chhata' bas ek umbrella hai."
+   }
+  },
+  "13": {
+   "why": "'European' 'yoo' ki awaaz se shuru hota hai, jo consonant ki awaaz maani jaati hai, isliye 'a European'.",
+   "wrong": {
+    "B": "'European' letter 'e' se shuru hota hai, par awaaz 'yoo' hai, isliye 'a' lagao.",
+    "C": "'There is' kisi naye insaan ki baat shuru karta hai, isliye yeh koi khaas insaan nahin: 'a'."
+   }
+  },
+  "14": {
+   "why": "'Mumbai' ek shehar ka naam hai, aur shehron ke naam se pehle 'the' nahin lagate: 'to Mumbai'.",
+   "wrong": {
+    "A": "'travelled' theek hai: last Diwali past mein hai. 'Mumbai' se pehle wala word dekho.",
+    "C": "'Mumbai' theek hai: yeh shehar ka naam hai. Iske theek pehle wala word dekho.",
+    "D": "'last' theek hai: last Diwali batata hai kab. 'Mumbai' se pehle wala word check karo."
+   }
+  },
+  "15": {
+   "why": "'One' ko 'wun' bolte hain, yaani yeh 'w' ki awaaz se shuru hota hai, jo consonant ki awaaz hai: 'a one-rupee coin'.",
+   "wrong": {
+    "A": "'One' letter 'o' se shuru hota hai, par iski awaaz 'wun' jaisi hai, isliye 'a' lagao.",
+    "C": "'Do you have one?' dikhata hai ki koi bhi coin chalega, koi khaas nahin: 'a'."
+   }
+  },
+  "16": {
+   "why": "'Egg' vowel ki awaaz (e) se shuru hota hai, aur recipe mein koi bhi ek egg chahiye: 'an egg'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. 'Egg' vowel ki awaaz se shuru hota hai.",
+    "C": "'the egg' kisi ek khaas egg ki baat karta hai. Recipe ko bas koi bhi egg chahiye."
+   }
+  },
+  "17": {
+   "why": "Yahan cook unka kaam hai, aur ek job ke liye 'a' ya 'an' chahiye. 'Cook' consonant ki awaaz se shuru hota hai: 'a cook'.",
+   "wrong": {
+    "A": "Hindi mein job se pehle 'a' nahin lagta, par English mein lagta hai: 'a cook'.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai. 'Cook' 'k' ki awaaz se shuru hota hai, jo consonant hai."
+   }
+  },
+  "18": {
+   "why": "Mango ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsa: 'the mango'.",
+   "wrong": {
+    "B": "'a mango' matlab koi aur mango. Hum jaante hain kaunsa, isliye 'the' bolo.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur is mango ki baat pehle ho chuki hai: 'the mango'."
+   }
+  },
+  "19": {
+   "why": "'Hyderabad' ek shehar ka naam hai, aur shehron ke naam ke saath 'the' nahin lagta: 'in Hyderabad'.",
+   "wrong": {
+    "A": "'runs' theek hai: uncle ek insaan hain. 'Hyderabad' se pehle wala word dekho.",
+    "B": "'a' theek hai: is shop ki baat pehli baar ho rahi hai. 'Hyderabad' se pehle wala word dekho.",
+    "C": "'shop' theek hai. Shehar ke naam ke theek pehle wala word check karo."
+   }
+  },
+  "20": {
+   "why": "'What' ke baad 'a' ya 'an' lagta hai, aur agla word 'amazing' vowel ki awaaz se shuru hota hai: 'an'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. Agla word 'amazing' vowel ki awaaz se shuru hota hai.",
+    "B": "Hairaani wale 'What ...!' sentence mein 'a' ya 'an' lagta hai, 'the' nahin."
+   }
+  },
+  "21": {
+   "why": "'Best' sirf ek dosa ko chunta hai, sabse badhiya wala, isliye 'the' chahiye: 'the best dosa'.",
+   "wrong": {
+    "B": "'a best' nahin chalta: sabse badhiya dosa ek hi ho sakta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'best' ke saath 'the' lagta hai."
+   }
+  },
+  "22": {
+   "why": "'hour' mein 'h' bola nahin jaata, isliye 'an hour'. 'Pressure' 'p' se shuru hota hai, jo consonant ki awaaz hai: 'a pressure cooker'.",
+   "wrong": {
+    "A": "'a hour' mein silent 'h' chhoot gaya. 'Hour' vowel ki awaaz se shuru hota hai: 'an hour'.",
+    "B": "'an pressure' nahin chalta. 'Pressure' 'p' se shuru hota hai, jo consonant ki awaaz hai.",
+    "D": "Yahan akela 'hour' nahin chalta. Ek ghante ke liye English mein 'an' chahiye: 'an hour'."
+   }
+  },
+  "23": {
+   "why": "'The chai you made this morning' ek aisi chai ki baat hai jo dono log jaante hain, isliye 'the' lagta hai.",
+   "wrong": {
+    "A": "'a cup of chai' matlab koi bhi cup, aisi chai nahin jo dono jaante hon.",
+    "B": "Yeh har jagah ki chai ki aam baat hai, kisi ek khaas cup ki nahin."
+   }
+  },
+  "24": {
+   "why": "'OTP' ko 'oh-tee-pee' bolte hain, jo vowel ki awaaz se shuru hota hai, aur 'There is' nayi cheez ki baat shuru karta hai: 'an OTP'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. 'OTP' vowel ki awaaz 'oh' se shuru hota hai.",
+    "C": "'There is' kisi nayi cheez ki baat shuru karta hai, isliye yeh koi jaani-pehchaani cheez nahin ho sakti."
+   }
+  },
+  "25": {
+   "why": "'App' vowel ki awaaz ('a') se shuru hota hai, isliye usse pehle 'an' hona chahiye: 'an app developer'.",
+   "wrong": {
+    "A": "'cousin' theek hai: yeh batata hai Tenzin kaun hai. 'app' se pehle wala word dekho.",
+    "B": "'is' ek insaan ke liye theek hai. 'app' se pehle wala chhota word dekho.",
+    "D": "'app' theek hai. Yeh vowel ki awaaz se shuru hota hai, isliye usse pehle wala word check karo."
+   }
+  },
+  "26": {
+   "why": "Internet ek hi hai jo sab milkar use karte hain, isliye 'the' chahiye: 'the internet'.",
+   "wrong": {
+    "A": "'A internet' matlab kai internets mein se ek. Internet ek hi hai.",
+    "B": "'An internet' matlab kai mein se ek. Internet ek hi hai, isliye 'the' lagao."
+   }
+  },
+  "27": {
+   "why": "'SIM' 's' ki awaaz se aur 'USB' 'yoo' ki awaaz se shuru hota hai. Dono consonant ki awaazein hain, isliye dono ke saath 'a'.",
+   "wrong": {
+    "B": "'USB' letter 'u' se shuru hota hai, par awaaz 'yoo' jaisi hai, isliye 'a' lagao.",
+    "C": "'SIM' ko 'sim' bolte hain, 's' ki awaaz se, jo consonant ki awaaz hai: 'a SIM card'."
+   }
+  },
+  "28": {
+   "why": "Camera ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsa: 'the camera'.",
+   "wrong": {
+    "A": "'A camera' kisi naye camera ki baat karega. Is camera ki baat hum kar chuke hain.",
+    "C": "'An' vowel ki awaaz se pehle lagta hai, aur is camera ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "29": {
+   "why": "'a' ka matlab ek, par 'words' ek se zyada hain, isliye ise hata do: 'in simple words'.",
+   "wrong": {
+    "A": "'an' theek hai: AI vowel ki awaaz 'ay' se shuru hota hai. 'simple' se pehle wala word dekho.",
+    "B": "'AI' theek hai: yeh woh tool hai jo usne use kiya. 'simple' se pehle wala word dekho.",
+    "C": "'explain' 'to' ke baad theek hai. 'simple words' se pehle wala chhota word check karo."
+   }
+  },
+  "30": {
+   "why": "'Most popular' sabse upar walon ko chunta hai, isliye 'the' chahiye: 'one of the most popular ways'.",
+   "wrong": {
+    "B": "'a most popular' nahin chalta. 'Most popular' sabse upar walon ko batata hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'most popular' ke saath the lagta hai."
+   }
+  },
+  "31": {
+   "why": "'IT' ko 'eye-tee' bolte hain, vowel ki awaaz, isliye 'an IT engineer'. 'Big' 'b' se shuru hota hai, isliye 'a big company'.",
+   "wrong": {
+    "A": "'IT' vowel ki awaaz 'eye' se shuru hota hai, isliye 'an' chahiye, 'a' nahin.",
+    "B": "Hindi mein hum ise chhod dete hain, par English mein ek job se pehle 'an' chahiye: 'an IT engineer'.",
+    "C": "'an big' nahin chalta. 'Big' 'b' se shuru hota hai, jo consonant ki awaaz hai: 'a big company'."
+   }
+  },
+  "32": {
+   "why": "'MBA' ko 'em-bee-ay' bolte hain, jo vowel ki awaaz (e) se shuru hota hai, isliye 'an MBA'.",
+   "wrong": {
+    "A": "'MBA' letter 'M' se shuru hota hai, par awaaz 'em' hai, jo vowel ki awaaz hai: 'an'.",
+    "B": "'the MBA' kisi jaane-pehchaane MBA ki baat karta hai. Aap yeh pehli baar bata rahe ho."
+   }
+  },
+  "33": {
+   "why": "Ek insaan ke job ya role ke liye 'a' ya 'an' chahiye. 'Team' 't' se shuru hota hai, jo consonant ki awaaz hai: 'a team leader'.",
+   "wrong": {
+    "B": "Hindi mein job se pehle 'a' nahin lagta, par English mein lagta hai: 'a team leader'.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai. 'Team' 't' se shuru hota hai, jo consonant ki awaaz hai."
+   }
+  },
+  "34": {
+   "why": "Email ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsa: 'the email'.",
+   "wrong": {
+    "A": "'An email' kisi naye email ki baat karega. Is email ki baat hum kar chuke hain.",
+    "C": "'A' consonant ki awaaz se pehle lagta hai, aur is email ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "35": {
+   "why": "'Teacher' 't' se shuru hota hai, jo consonant ki awaaz hai, isliye usse pehle 'a' hona chahiye: 'a teacher'.",
+   "wrong": {
+    "A": "'father' theek hai: yeh batata hai kaun. 'teacher' se pehle wala word dekho.",
+    "B": "'a farmer' theek hai: farmer f se shuru hota hai, jo consonant ki awaaz hai. 'teacher' se pehle wala word dekho.",
+    "C": "'farmer' theek hai. 'teacher' se pehle wala chhota word check karo."
+   }
+  },
+  "36": {
+   "why": "'Best' matlab aapke saare offers mein sabse badhiya, isliye 'the' chahiye: 'the best job offer'.",
+   "wrong": {
+    "B": "'a best' nahin chalta: sabse badhiya offer ek hi ho sakta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'best' ke saath 'the' lagta hai."
+   }
+  },
+  "37": {
+   "why": "'Year' 'y' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a year'.",
+   "wrong": {
+    "A": "'Year' ki awaaz 'yeer' jaisi hai, yaani yeh consonant ki awaaz se shuru hota hai: 'a', 'an' nahin.",
+    "C": "'the year' kisi khaas saal ki baat karta hai. Yahan bas ek saal ka samay hai."
+   }
+  },
+  "38": {
+   "why": "'One' ko 'wun' bolte hain, jo 'w' ki awaaz se shuru hota hai, ek consonant ki awaaz: 'a one-year course'.",
+   "wrong": {
+    "A": "'completed' theek hai: yeh past mein poora hua kaam hai. 'one-year' se pehle wala word dekho.",
+    "C": "'course' theek hai: yeh batata hai aapne kya poora kiya. 'one-year' se pehle wala word check karo.",
+    "D": "'Pune' theek hai: shehron ke naam ke saath article nahin lagta. 'one-year' se pehle wala word dekho."
+   }
+  },
+  "39": {
+   "why": "'Hard' aur 'quick' dono consonant ki awaaz se shuru hote hain ('hard' mein 'h' bola jaata hai), isliye dono ke saath 'a'.",
+   "wrong": {
+    "A": "'Quick' 'k' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a quick learner'.",
+    "B": "Ek insaan ke liye 'hard worker' se pehle bhi English mein 'a' chahiye: 'a hard worker'.",
+    "C": "Hard mein 'h' bola jaata hai, 'hour' ki tarah nahin, isliye 'a' lagao: 'a hard worker'."
+   }
+  },
+  "40": {
+   "why": "Earth ek hi hai, hamara grah, isliye 'the' chahiye: 'the Earth'.",
+   "wrong": {
+    "A": "'A Earth' matlab kai Earths mein se ek. Earth ek hi hai, isliye 'the' lagao.",
+    "C": "'An Earth' matlab kai Earths mein se ek. Earth naam ka grah ek hi hai."
+   }
+  },
+  "41": {
+   "why": "Agla word 'very' 'v' se shuru hota hai, jo consonant ki awaaz hai, aur trunk ek hai: 'a very long trunk'.",
+   "wrong": {
+    "A": "'an' vowel ki awaaz se pehle lagta hai. Agla word 'very' 'v' se shuru hota hai.",
+    "B": "'the' kisi jaane-pehchaane khaas trunk ki baat karta hai. Yahan bas ek trunk ke baare mein bata rahe hain."
+   }
+  },
+  "42": {
+   "why": "'Owl' vowel ki awaaz ('ow') se shuru hota hai, isliye ek owl ke saath 'an': An owl.",
+   "wrong": {
+    "B": "'A' consonant ki awaaz se pehle lagta hai. 'Owl' vowel ki awaaz se shuru hota hai.",
+    "C": "Yahan ek owl se pehle English mein ek word chahiye: An owl."
+   }
+  },
+  "43": {
+   "why": "'First' sirf ek mission ko chunta hai, jo sabse pehle hua, isliye 'the' chahiye: 'the first'.",
+   "wrong": {
+    "A": "'a first mission' nahin chalta: pehla mission ek hi ho sakta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'first' ke saath 'the' lagta hai."
+   }
+  },
+  "44": {
+   "why": "'Natural' 'n' se shuru hota hai, jo consonant ki awaaz hai, isliye usse pehle 'a' hona chahiye: 'a natural satellite'.",
+   "wrong": {
+    "A": "'The' theek hai: Moon ek hi hai. 'natural' se pehle wala word dekho.",
+    "B": "'Moon' theek hai: isi ke baare mein bata rahe hain. 'natural' se pehle wala word check karo.",
+    "D": "'natural' theek hai. Yeh 'n' se shuru hota hai, isliye usse pehle wala word dekho."
+   }
+  },
+  "45": {
+   "why": "'Unusual' 'un' ki awaaz se shuru hota hai, jo vowel ki awaaz hai, isliye 'an unusual insect'.",
+   "wrong": {
+    "B": "'a' consonant ki awaaz se pehle lagta hai. 'Unusual' 'un' se shuru hota hai, jo vowel ki awaaz hai.",
+    "C": "'the' kisi jaani-pehchaani cheez ke liye hai. Yeh keeda kahani mein naya hai."
+   }
+  },
+  "46": {
+   "why": "Ganga nadi ek hi hai aur Himalayas pahadon ki ek hi range hai, isliye dono naamon ke saath 'the' lagta hai.",
+   "wrong": {
+    "A": "Ganga ek hi hai, ek mashhoor nadi, isliye uske naam ke saath 'the' chahiye: 'the Ganga'.",
+    "C": "Himalayas ek hi hain, pahadon ki ek mashhoor range, isliye 'the' chahiye."
+   }
+  },
+  "47": {
+   "why": "'Useful' 'yoo' ki awaaz se shuru hota hai, jo consonant ki awaaz maani jaati hai, isliye 'a useful app'.",
+   "wrong": {
+    "A": "'Useful' letter 'u' se shuru hota hai, par awaaz 'yoo' jaisi hai, isliye 'a' lagao."
+   }
+  },
+  "48": {
+   "why": "'What' ke baad 'a' ya 'an' lagta hai, aur 'over' vowel ki awaaz ('o') se shuru hota hai: What an over!",
+   "wrong": {
+    "B": "'a' consonant ki awaaz se pehle lagta hai. 'Over' vowel ki awaaz se shuru hota hai.",
+    "C": "Hairaani wale 'What ...!' sentence mein 'a' ya 'an' lagta hai, 'the' nahin."
+   }
+  },
+  "49": {
+   "why": "'Umpire' vowel ki awaaz ('um') se shuru hota hai, isliye usse pehle 'an' hona chahiye: 'an umpire'.",
+   "wrong": {
+    "A": "'uncle' theek hai: inhi ki baat ho rahi hai. 'umpire' se pehle wala word dekho.",
+    "C": "'umpire' theek hai. Yeh vowel ki awaaz se shuru hota hai, isliye usse pehle wala word check karo.",
+    "D": "'club' theek hai: yeh batata hai woh kahan kaam karte hain. 'umpire' se pehle wala word dekho."
+   }
+  },
+  "50": {
+   "why": "Six ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsa: 'the six'.",
+   "wrong": {
+    "A": "'A six' matlab koi naya six. Is six ki baat ho chuki hai, isliye 'the' lagao.",
+    "B": "'An' vowel ki awaaz se pehle lagta hai, aur is six ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "51": {
+   "why": "'Last' yahan aakhri match hai, sirf ek, isliye 'the' chahiye: 'the last match'.",
+   "wrong": {
+    "B": "'a last match' nahin chalta: aakhri match ek hi hota hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'last' ke saath 'the' lagta hai."
+   }
+  },
+  "52": {
+   "why": "'All-rounder' vowel ki awaaz se shuru hota hai, isliye 'an all-rounder'. 'Fast' 'f' se shuru hota hai, isliye 'a fast bowler'.",
+   "wrong": {
+    "A": "'All-rounder' vowel ki awaaz se shuru hota hai, isliye 'an' chahiye, 'a' nahin.",
+    "C": "'Fast' 'f' se shuru hota hai, jo consonant ki awaaz hai, isliye 'a fast bowler', 'an' nahin."
+   }
+  },
+  "53": {
+   "why": "'Best' sirf ek batter ko chunta hai, isliye 'a' nahin, 'the' chahiye: 'the best batter'.",
+   "wrong": {
+    "A": "'Neha' theek hai: naam ke saath article nahin lagta. 'best' se pehle wala word dekho.",
+    "C": "'best' theek hai. Iske theek pehle wala chhota word check karo.",
+    "D": "'team' theek hai: yeh batata hai woh kahan khelti hai. 'best' se pehle wala word dekho."
+   }
+  },
+  "54": {
+   "why": "2011 World Cup ek hi tha, ek khaas event jise sab jaante hain, isliye 'the' lagta hai.",
+   "wrong": {
+    "B": "'a 2011 World Cup' aisa lagta hai jaise kai mein se ek ho. Woh ek hi tha, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur yeh ek khaas World Cup hai: 'the'."
+   }
+  },
+  "55": {
+   "why": "Ek ticket ke liye 'a', aur 'first' sirf ek match ko chunta hai, isliye 'the' chahiye: 'the first IPL match'.",
+   "wrong": {
+    "A": "English mein ek ticket se pehle 'a' chahiye: 'a ticket'. Hindi mein aisa koi word nahin hota.",
+    "B": "'First' sirf ek match ko chunta hai, isliye 'the' chahiye: 'the first match'.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai. 'Ticket' 't' se shuru hota hai: 'a ticket'."
+   }
+  },
+  "56": {
+   "why": "'hostel' mein 'h' bola jaata hai, isliye yeh consonant ki awaaz se shuru hota hai: 'a hostel'.",
+   "wrong": {
+    "A": "'hour' ki tarah nahin, 'hostel' mein 'h' bola jaata hai, isliye 'a' lagao, 'an' nahin.",
+    "B": "'Is there' poochhta hai ki koi hai bhi ya nahin, isliye yeh koi khaas hostel nahin ho sakta."
+   }
+  },
+  "57": {
+   "why": "'Student' 's' se shuru hota hai, jo consonant ki awaaz hai, aur woh ek student hai: 'a student'.",
+   "wrong": {
+    "B": "'an' vowel ki awaaz se pehle lagta hai. 'Student' 's' se shuru hota hai.",
+    "C": "Hindi mein hum ise chhod dete hain, par English mein ek student se pehle 'a' chahiye: 'a student'."
+   }
+  },
+  "58": {
+   "why": "Dono dost jaante hain kaunsi library, unke college wali, isliye 'the' chahiye: 'the library'.",
+   "wrong": {
+    "A": "'a library' matlab koi bhi library. Dost ko pata hona chahiye ki kahan jaana hai.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur yahan ek khaas library ki baat hai: 'the'."
+   }
+  },
+  "59": {
+   "why": "'B.Com' ko 'bee-com' bolte hain, jo consonant ki awaaz ('b') se shuru hota hai, isliye 'a B.Com'.",
+   "wrong": {
+    "A": "'doing' is ke baad theek hai. 'B.Com' se pehle wala word dekho.",
+    "C": "'college' theek hai: iski baat pehli baar ho rahi hai. 'B.Com' se pehle wala word dekho.",
+    "D": "'Surat' theek hai: shehron ke naam ke saath article nahin lagta. 'B.Com' se pehle wala word check karo."
+   }
+  },
+  "60": {
+   "why": "'Smartest' sirf ek student ko chunta hai, sabse upar wala, isliye 'the' chahiye: 'the smartest student'.",
+   "wrong": {
+    "B": "'a smartest' nahin chalta: sabse smart student ek hi ho sakta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'smartest' ke saath 'the' lagta hai."
+   }
+  },
+  "61": {
+   "why": "'800' ko 'eight hundred' bolte hain, jo vowel ki awaaz (ay) se shuru hota hai, isliye 'an 800-word essay'.",
+   "wrong": {
+    "A": "Number nahin, awaaz dekho: 'eight' vowel ki awaaz se shuru hota hai, isliye 'an' lagao.",
+    "C": "Har student apna essay likhta hai, koi ek khaas essay nahin jise hum jaante hain."
+   }
+  },
+  "62": {
+   "why": "'In our college' se yeh ek khaas canteen ban jaati hai, 'best' ke saath 'the' lagta hai, aur shehar ke naam 'Pune' ke saath kuch nahin lagta.",
+   "wrong": {
+    "A": "Yahan ek khaas canteen ki baat hai, hamare college wali, isliye 'the' chahiye.",
+    "B": "'Best' sabse upar walon ko chunta hai, isliye 'the' chahiye: 'the best samosas'.",
+    "D": "'Pune' ek shehar ka naam hai, aur shehron ke naam ke saath 'the' nahin lagta."
+   }
+  },
+  "63": {
+   "why": "'a hostel' matlab koi bhi hostel jismein achha mess ho, koi jaana-pehchaana khaas hostel nahin.",
+   "wrong": {
+    "B": "'The hostel near the gate' ek khaas hostel ki baat karta hai.",
+    "C": "'The hostel warden' ek jaane-pehchaane hostel ke warden ki baat karta hai."
+   }
+  },
+  "64": {
+   "why": "'Engineer' vowel ki awaaz ('e') se shuru hota hai, aur yeh koi bhi ek engineer hai: 'an engineer'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. 'Engineer' vowel ki awaaz se shuru hota hai.",
+    "C": "'the' kisi jaane-pehchaane engineer ki baat karta hai. Company ne abhi kisi ko chuna nahin hai."
+   }
+  },
+  "65": {
+   "why": "'Office' vowel ki awaaz ('o') se shuru hota hai, isliye usse pehle 'an' hona chahiye: 'an office'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye theek hai. 'office' se pehle wala word dekho.",
+    "B": "'an accountant' theek hai: accountant vowel ki awaaz se shuru hota hai. 'office' se pehle wala word dekho.",
+    "C": "'accountant' theek hai. 'office' se pehle wala chhota word check karo."
+   }
+  },
+  "66": {
+   "why": "Meeting ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsi: 'the meeting'.",
+   "wrong": {
+    "B": "'A meeting' kisi nayi meeting ki baat karega. Is meeting ki baat hum kar chuke hain.",
+    "C": "'An' vowel ki awaaz se pehle lagta hai, aur is meeting ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "67": {
+   "why": "'Meeting' 'm' se shuru hota hai, jo consonant ki awaaz hai: 'a meeting room'. 'hour' mein 'h' bola nahin jaata: 'an hour'.",
+   "wrong": {
+    "A": "'Meeting' 'm' se shuru hota hai, jo consonant ki awaaz hai, isliye 'a meeting room'.",
+    "C": "'hour' mein 'h' bola nahin jaata, isliye 'hour' ke saath 'an': 'an hour'."
+   }
+  },
+  "68": {
+   "why": "'Most hard-working' sirf ek insaan ko chunta hai, sabse upar wala, isliye 'the' chahiye.",
+   "wrong": {
+    "A": "'a most hard-working' nahin chalta. 'Most' sabse upar wale ko chunta hai, isliye the lagao.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai, aur 'most hard-working' ke saath the lagta hai."
+   }
+  },
+  "69": {
+   "why": "'First' sirf ek floor ko chunta hai, isliye 'the' chahiye: 'the first floor'.",
+   "wrong": {
+    "A": "'team' theek hai: yeh batata hai kaun milta hai. 'first' se pehle wala word dekho.",
+    "B": "'the conference room' theek hai: yeh ek khaas room hai. 'first' se pehle wala word dekho.",
+    "C": "'room' theek hai. 'first' se pehle wala chhota word check karo."
+   }
+  },
+  "70": {
+   "why": "'Eight' vowel ki awaaz (ay) se shuru hota hai, isliye 'an eight-hour shift'. 'Call' 'k' ki awaaz se shuru hota hai, isliye 'a call centre'.",
+   "wrong": {
+    "A": "'Eight' vowel ki awaaz 'ay' se shuru hota hai, isliye 'an' chahiye, 'a' nahin.",
+    "C": "'Call' 'k' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a call centre'."
+   }
+  },
+  "71": {
+   "why": "'The report I asked for' ek aisi khaas report ki baat karta hai jo dono jaante hain, isliye 'the' lagta hai.",
+   "wrong": {
+    "A": "'a report' matlab sales par koi bhi report, ek nayi report, jaani-pehchaani nahin.",
+    "B": "'a report each month' matlab har mahine koi bhi ek report, baar baar."
+   }
+  },
+  "72": {
+   "why": "'English' vowel ki awaaz ('i') se shuru hota hai, aur 'Is there' koi bhi ek version poochh raha hai: 'an English version'.",
+   "wrong": {
+    "B": "'a' consonant ki awaaz se pehle lagta hai. 'English' vowel ki awaaz se shuru hota hai.",
+    "C": "'Is there' poochhta hai ki koi hai bhi ya nahin, isliye yeh koi khaas version nahin ho sakta."
+   }
+  },
+  "73": {
+   "why": "'Actor' vowel ki awaaz ('a') se shuru hota hai, isliye usse pehle 'an' hona chahiye: 'an actor'.",
+   "wrong": {
+    "A": "'cousin' theek hai: yeh batata hai kaun. 'actor' se pehle wala word dekho.",
+    "C": "'actor' theek hai. Yeh vowel ki awaaz se shuru hota hai, isliye usse pehle wala word check karo.",
+    "D": "'films' theek hai: yeh batata hai woh kahan acting karta hai. 'actor' se pehle wala word dekho."
+   }
+  },
+  "74": {
+   "why": "Film ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsi: 'the film'.",
+   "wrong": {
+    "A": "'A film' kisi nayi film ki baat karega. Is film ki baat hum kar chuke hain.",
+    "B": "'An' vowel ki awaaz se pehle lagta hai, aur is film ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "75": {
+   "why": "'Best' sirf ek gaane ko chunta hai, sabse badhiya wala, isliye 'the' chahiye: 'the best song'.",
+   "wrong": {
+    "B": "'a best' nahin chalta: sabse badhiya gaana ek hi ho sakta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'best' ke saath 'the' lagta hai."
+   }
+  },
+  "76": {
+   "why": "'OTT' vowel ki awaaz 'oh' se shuru hota hai, isliye 'an OTT'. 'YouTube' 'y' ki awaaz se shuru hota hai, isliye 'a YouTube'.",
+   "wrong": {
+    "A": "'OTT' ko 'oh-tee-tee' bolte hain, vowel ki awaaz, isliye iske saath 'an' lagta hai.",
+    "C": "'YouTube' 'y' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a YouTube channel'."
+   }
+  },
+  "77": {
+   "why": "'Kerala' ek state ka naam hai, aur states ke naam ke saath 'the' nahin lagta: 'in Kerala'.",
+   "wrong": {
+    "A": "'favourite' theek hai: yeh film ke baare mein batata hai. 'Kerala' se pehle wala word dekho.",
+    "B": "'film' theek hai. State ke naam ke theek pehle wala word check karo.",
+    "C": "'shot' theek hai: was shot matlab kisi ne ise film kiya. 'Kerala' se pehle wala word dekho."
+   }
+  },
+  "78": {
+   "why": "'honour' mein 'h' bola nahin jaata, isliye yeh vowel ki awaaz ('on') se shuru hota hai: 'an honour'.",
+   "wrong": {
+    "B": "'a' consonant ki awaaz se pehle lagta hai, par 'honour' mein 'h' bola nahin jaata.",
+    "C": "Garv mehsoos hua, yeh kehne ka aam tareeka 'It was an honour' hai. 'The honour' yahan fit nahin hota."
+   }
+  },
+  "79": {
+   "why": "'Most famous' sabse upar wali films ko chunta hai, isliye 'the' chahiye. 'India' ek desh ka naam hai, isliye uske saath kuch nahin.",
+   "wrong": {
+    "A": "'Most famous' sabse upar wali films ko chunta hai, isliye 'the' chahiye.",
+    "B": "'India' ek desh ka naam hai, aur uske saath koi article nahin lagta: 'in India'.",
+    "C": "'a most famous' nahin chalta. 'Most famous' sabse upar walon ko batata hai, isliye 'the' lagao."
+   }
+  },
+  "80": {
+   "why": "'Umbrella' vowel ki awaaz se shuru hota hai ('u' jaise up mein), aur koi bhi umbrella chalega: 'an umbrella'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. 'Umbrella' vowel ki awaaz se shuru hota hai.",
+    "B": "'the umbrella' matlab ek khaas umbrella. Wahan bas koi bhi umbrella chahiye."
+   }
+  },
+  "81": {
+   "why": "'Shimla' ek shehar ka naam hai, aur shehron ke naam ke saath 'the' nahin lagta: 'to Shimla'.",
+   "wrong": {
+    "A": "'took' theek hai: yeh poori ho chuki trip hai. 'Shimla' se pehle wala word dekho.",
+    "B": "'a toy train' theek hai: iski baat pehli baar ho rahi hai. 'Shimla' se pehle wala word dekho.",
+    "C": "'train' theek hai. Shehar ke naam ke theek pehle wala word check karo."
+   }
+  },
+  "82": {
+   "why": "Duniya mein Taj Mahal ek hi hai, isliye uske naam ke saath 'the': 'the Taj Mahal'.",
+   "wrong": {
+    "A": "'A Taj Mahal' matlab kai mein se ek. Taj Mahal ek hi hai.",
+    "C": "'An' vowel ki awaaz se pehle lagta hai, aur Taj Mahal ek hi hai: 'the'."
+   }
+  },
+  "83": {
+   "why": "'AC' ko 'ay-see' bolte hain, jo vowel ki awaaz se shuru hota hai, isliye 'an AC sleeper'.",
+   "wrong": {
+    "A": "'AC' vowel ki awaaz 'ay' se shuru hota hai, isliye iske saath 'an', 'a' nahin.",
+    "B": "'Always' aur 'long trips' ka matlab koi bhi AC sleeper ticket, koi ek khaas nahin."
+   }
+  },
+  "84": {
+   "why": "Red Fort ek hi hai, isliye uske saath 'the'. 'Delhi' ek shehar ka naam hai, isliye uske saath kuch nahin.",
+   "wrong": {
+    "B": "Red Fort ek hi hai, isliye uske naam ke saath 'the' chahiye: 'the Red Fort'.",
+    "C": "'Delhi' ek shehar ka naam hai, aur shehron ke naam ke saath 'the' nahin lagta."
+   }
+  },
+  "85": {
+   "why": "'Coolest' sabse upar wali jagahon ko chunta hai, isliye 'the' chahiye: 'one of the coolest places'.",
+   "wrong": {
+    "A": "'a coolest' nahin chalta. 'Coolest' sabse upar walon ko chunta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'coolest' ke saath 'the' lagta hai."
+   }
+  },
+  "86": {
+   "why": "'hour' mein 'h' bola nahin jaata, isliye 'hour' vowel ki awaaz se shuru hota hai: 'half an hour'.",
+   "wrong": {
+    "A": "'bus' theek hai: yahi ruki thi. 'hour' se pehle wala word dekho.",
+    "B": "'stopped' theek hai: yeh poora ho chuka kaam hai. 'hour' se pehle wala word dekho.",
+    "C": "'half' theek hai: half an hour matlab tees minute. Iske baad wala word check karo."
+   }
+  },
+  "87": {
+   "why": "Himalayas pahadon ki ek mashhoor range hai, isliye uske saath 'the'. 'India' ek desh ka naam hai, isliye uske saath kuch nahin.",
+   "wrong": {
+    "B": "Himalayas pahadon ki ek mashhoor range hai, akeli wahi, isliye 'the' chahiye.",
+    "C": "'India' ek desh ka naam hai, aur uske saath 'the' nahin lagta."
+   }
+  },
+  "88": {
+   "why": "'Account' vowel ki awaaz ('a') se shuru hota hai, aur iski baat pehli baar ho rahi hai: 'an account'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. 'Account' vowel ki awaaz se shuru hota hai.",
+    "C": "'the account' kisi jaane-pehchaane account ki baat karta hai. Yeh account kahani mein naya hai."
+   }
+  },
+  "89": {
+   "why": "'hundred' mein 'h' bola jaata hai, isliye yeh consonant ki awaaz se shuru hota hai: 'a hundred rupees'.",
+   "wrong": {
+    "A": "'hour' ki tarah nahin, 'hundred' mein 'h' bola jaata hai, isliye 'a' lagao: 'a hundred'.",
+    "B": "'the hundred rupees' kuch khaas, jaane-pehchaane noton ki baat karta hai. Daam bas a hundred hai."
+   }
+  },
+  "90": {
+   "why": "'Electric' vowel ki awaaz ('e') se shuru hota hai, isliye usse pehle 'an' hona chahiye: 'an electric scooter'.",
+   "wrong": {
+    "A": "'wants' theek hai: Lakshmi ek insaan hai. 'electric' se pehle wala word dekho.",
+    "B": "'buy' 'to' ke baad theek hai. 'electric' se pehle wala word dekho.",
+    "D": "'scooter' theek hai. 'electric' se pehle wala chhota word check karo."
+   }
+  },
+  "91": {
+   "why": "Shirt ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsi: 'the shirt'.",
+   "wrong": {
+    "A": "'A shirt' kisi nayi shirt ki baat karega. Is shirt ki baat hum kar chuke hain.",
+    "C": "'An' vowel ki awaaz se pehle lagta hai, aur is shirt ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "92": {
+   "why": "'Easiest' sirf ek tareeke ko chunta hai, sabse aasaan wala, isliye 'the' chahiye: 'the easiest way'.",
+   "wrong": {
+    "A": "'a easiest' nahin chalta: sabse aasaan tareeka ek hi ho sakta hai, isliye 'the' lagao.",
+    "B": "'an easiest' nahin chalta: easiest sirf ek tareeke ko chunta hai, isliye 'the' lagao."
+   }
+  },
+  "93": {
+   "why": "'FD' ko 'ef-dee' bolte hain, jo vowel ki awaaz ('e') se shuru hota hai, isliye 'an' chahiye: 'an FD'.",
+   "wrong": {
+    "A": "'father' theek hai: inhi ki baat ho rahi hai. 'FD' se pehle wala word dekho.",
+    "B": "'has' ek insaan ke liye theek hai. 'FD' se pehle wala word dekho.",
+    "D": "'bank' theek hai: his bank batata hai kaunsa. 'FD' se pehle wala word check karo."
+   }
+  },
+  "94": {
+   "why": "'One' ki awaaz 'wun' jaisi hai aur 'ten' 't' se shuru hota hai: dono consonant ki awaazein hain, isliye dono ke saath 'a'.",
+   "wrong": {
+    "A": "'One' letter 'o' se shuru hota hai, par iski awaaz 'wun' jaisi hai, isliye 'a' lagao.",
+    "C": "'Ten' 't' se shuru hota hai, jo consonant ki awaaz hai, isliye 'a ten-rupee note'."
+   }
+  },
+  "95": {
+   "why": "'15th' ko 'fifteenth' bolte hain. 'first' ya 'last' ki tarah yeh ek khaas din ko chunta hai, isliye 'the' chahiye.",
+   "wrong": {
+    "A": "'a 15th' nahin chalta: date ek khaas din hoti hai, isliye 'the' lagao.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai, aur 'the 15th' jaisi date ke saath 'the' lagta hai."
+   }
+  },
+  "96": {
+   "why": "'Egg' vowel ki awaaz (e) se shuru hota hai, aur matlab hai roz koi bhi ek egg: 'an egg a day'.",
+   "wrong": {
+    "B": "'a' consonant ki awaaz se pehle lagta hai. 'Egg' vowel ki awaaz se shuru hota hai.",
+    "C": "'the egg' kisi ek khaas egg ki baat karta hai. Doctor ka matlab roz koi bhi ek egg hai."
+   }
+  },
+  "97": {
+   "why": "'Nurse' unka kaam hai, aur ek job ke liye 'a' ya 'an' chahiye. 'Nurse' 'n' se shuru hota hai, jo consonant ki awaaz hai: 'a nurse'.",
+   "wrong": {
+    "A": "Hindi mein hum ise chhod dete hain, par English mein ek job se pehle 'a' chahiye: 'a nurse'.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai. 'Nurse' 'n' se shuru hota hai, jo consonant ki awaaz hai."
+   }
+  },
+  "98": {
+   "why": "'X-ray' ko 'eks-ray' bolte hain, jo vowel ki awaaz ('e') se shuru hota hai, isliye 'an X-ray'.",
+   "wrong": {
+    "A": "'X' consonant letter hai, par uski awaaz 'e' se shuru hoti hai, jo vowel ki awaaz hai: 'an X-ray'.",
+    "B": "'the X-ray' kisi jaane-pehchaane X-ray ki baat karta hai. Iski baat pehli baar ho rahi hai."
+   }
+  },
+  "99": {
+   "why": "'Useful' 'yoo' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye usse pehle 'a' hona chahiye: 'a useful one'.",
+   "wrong": {
+    "A": "'Running' subject ke roop mein theek hai. 'useful' se pehle wala word dekho.",
+    "B": "'a healthy habit' theek hai: healthy mein h bola jaata hai. 'useful' se pehle wala word dekho.",
+    "D": "'useful' theek hai. Yeh 'yoo' ki awaaz se shuru hota hai, isliye usse pehle wala word check karo."
+   }
+  },
+  "100": {
+   "why": "'Best' sirf ek dawa ko chunta hai, sabse badhiya wali, isliye 'the' chahiye: 'the best medicine'.",
+   "wrong": {
+    "A": "'a best' nahin chalta: sabse badhiya cheez ek hi ho sakti hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'best' ke saath 'the' lagta hai."
+   }
+  },
+  "101": {
+   "why": "Yoga class ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsi: 'the yoga class'.",
+   "wrong": {
+    "A": "'A yoga class' kisi nayi class ki baat karega. Is class ki baat hum kar chuke hain.",
+    "B": "'An' vowel ki awaaz se pehle lagta hai, aur is class ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "102": {
+   "why": "'Run' 'r' se shuru hota hai, jo consonant ki awaaz hai, isliye 'a run'. 'hour' mein 'h' bola nahin jaata, isliye 'half an hour'.",
+   "wrong": {
+    "B": "'Run' 'r' se shuru hota hai, jo consonant ki awaaz hai, isliye 'a run'.",
+    "C": "'hour' mein 'h' bola nahin jaata, isliye 'hour' ke saath 'an': 'half an hour'."
+   }
+  },
+  "103": {
+   "why": "'the gym' matlab ek khaas gym jise dono dost jaante hain, jahan woh jaate hain.",
+   "wrong": {
+    "A": "'a gym near my house' matlab ghar ke paas koi bhi gym, koi jaana-pehchaana nahin.",
+    "C": "'a gym in every mall' matlab koi bhi gym, har mall mein ek."
+   }
+  },
+  "104": {
+   "why": "Agla word 'old' vowel ki awaaz ('o') se shuru hota hai, isliye 'an old tractor'.",
+   "wrong": {
+    "A": "'a' consonant ki awaaz se pehle lagta hai. Agla word 'old' vowel ki awaaz se shuru hota hai.",
+    "B": "'the' kisi jaani-pehchaani cheez ke liye hai. Yeh tractor kahani mein naya hai."
+   }
+  },
+  "105": {
+   "why": "'Nashik' ek shehar ka naam hai, aur shehron ke naam ke saath 'the' nahin lagta: 'near Nashik'.",
+   "wrong": {
+    "A": "'farmer' theek hai: farmer hona unka kaam hai. 'Nashik' se pehle wala word dekho.",
+    "B": "'small' theek hai: yeh village ke baare mein batata hai. 'Nashik' se pehle wala word dekho.",
+    "C": "'village' theek hai. Shehar ke naam ke theek pehle wala word check karo."
+   }
+  },
+  "106": {
+   "why": "School ki baat pehle sentence mein ho chuki hai, isliye pata hai kaunsa: 'the school'.",
+   "wrong": {
+    "A": "'A school' kisi naye school ki baat karega. Is school ki baat hum kar chuke hain.",
+    "C": "'An' vowel ki awaaz se pehle lagta hai, aur is school ki baat pehle ho chuki hai: 'the'."
+   }
+  },
+  "107": {
+   "why": "'Ox' vowel ki awaaz se shuru hota hai, isliye 'an ox'. 'Cow' 'k' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a cow'.",
+   "wrong": {
+    "A": "'Ox' vowel ki awaaz ('o') se shuru hota hai, isliye 'an' chahiye: 'an ox'.",
+    "B": "'Cow' 'k' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a cow'."
+   }
+  },
+  "108": {
+   "why": "'Biggest' sirf ek event ko chunta hai, sabse bada wala, isliye 'the' chahiye: 'the biggest event'.",
+   "wrong": {
+    "B": "'a biggest' nahin chalta: sabse bada event ek hi ho sakta hai, isliye 'the' lagao.",
+    "C": "'an' vowel ki awaaz se pehle lagta hai, aur 'biggest' ke saath 'the' lagta hai."
+   }
+  },
+  "109": {
+   "why": "'Only' ka matlab yahan hai ki wahan woh akeli mahila hain, isliye 'an' nahin, 'the' chahiye: 'the only woman'.",
+   "wrong": {
+    "A": "'Sunita' theek hai: naam ke saath article nahin lagta. 'only' se pehle wala word dekho.",
+    "C": "'woman' theek hai. 'only woman' se pehle wala chhota word check karo.",
+    "D": "'the panchayat' theek hai: yeh hamare gaon wali panchayat hai. 'only' se pehle wala word dekho."
+   }
+  },
+  "110": {
+   "why": "Ganga ek hi hai, ek mashhoor nadi, isliye uske naam ke saath 'the': 'the Ganga'.",
+   "wrong": {
+    "A": "'a Ganga' matlab kai Gangaon mein se ek. Ganga nadi ek hi hai.",
+    "B": "'an' vowel ki awaaz se pehle lagta hai, aur Ganga ek hi hai: 'the Ganga'."
+   }
+  },
+  "111": {
+   "why": "Agla word dekho: 'old' vowel ki awaaz se shuru hota hai ('an old'), 'young' 'y' ki awaaz se ('a young').",
+   "wrong": {
+    "A": "'Old' vowel ki awaaz ('o') se shuru hota hai, isliye 'an' chahiye: 'an old buffalo'.",
+    "B": "'Young' 'y' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye 'a young one'.",
+    "C": "Yahan 'one' matlab ek bhains, isliye uske pehle bhi 'a' chahiye: 'a young one'."
+   }
+  }
+ }
+}

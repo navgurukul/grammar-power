@@ -1,0 +1,715 @@
+{
+ "title": "Good At, Interested In: kis word ke saath kaunsa preposition",
+ "lesson": {
+  "1": "Bahut saare adjectives, verbs aur nouns ke baad hamesha ek fixed chhota word (preposition) aata hai: 'good at', 'interested in', 'afraid of', 'proud of', 'married to', 'depend on', 'wait for', 'belong to', 'the reason for', 'a solution to'. Inhe jodi mein yaad karo, kyunki Hindi ke 'se', 'mein' aur 'par' inse ek-ek karke match nahin karte.",
+  "2": "Kisi cheez ya insaan se pehle good at, interested in, afraid of, proud of, famous for: Meera is good at maths and interested in science.",
+  "3": "Kisi cheez ya insaan se pehle depend on, listen to, wait for, apply for, belong to, believe in: We are waiting for the bus.",
+  "4": "Kisi cheez se pehle the reason for, a solution to, an increase in, an effect on: We found a solution to the problem.",
+  "5": "Kuch words aage kya aata hai uske hisaab se badalte hain. Insaan ke saath 'angry with', cheez ke saath 'angry about'. Insaan ke saath 'agree with', plan ya date ke saath 'agree on'. Station ya airport jaisi jagah ke liye 'arrive at', par shehar ya desh ke liye 'arrive in'.",
+  "6": "Kuch verbs ke baad koi chhota word nahin aata: 'discuss the plan', 'enter the room', 'reach the station', 'marry someone', 'request leave', 'attend a class', 'emphasise a point'. Inke baad 'about', 'into', 'to', 'with' ya 'for' mat lagao.",
+  "7": "In chhote words ke baad verb hamesha '-ing' form mein aata hai: 'good at cooking', 'interested in joining', 'insist on paying', 'succeed in getting a job'.",
+  "8": "Meri behen drawing mein bahut achhi hai.",
+  "9": "Arjun ki shaadi Pune ki ek doctor se hui hai.",
+  "10": "Humne meeting mein project par baat ki.",
+  "11": "Sab kuch kal ke mausam par depend karta hai.",
+  "12": "Der hone ki wajah kya hai?",
+  "13": "'married with', 'angry on' ya 'depend of' mat bolo. Bolo 'married to', 'angry with someone' aur 'depend on'.",
+  "14": "'discuss', 'enter' ya 'reach' ke baad chhota word mat lagao. Bolo 'We reached the station', 'We reached to the station' nahin, aur 'discuss the plan', 'discuss about the plan' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "Kisi skill ke liye English mein 'good at' lagta hai, aur 'at' ke baad verb '-ing' form mein aata hai: 'good at making'.",
+   "wrong": {
+    "A": "'good in' Hindi ke 'mein' se aata hai. Skill ke liye English mein 'good at' bolte hain.",
+    "B": "'good on' skill ke liye nahin lagta. Jo kaam aap achha karte ho, uske liye 'good at' bolo.",
+    "C": "'good with' logon ya tools ke liye hai ('good with children'). Skill ke liye 'good at' bolo."
+   }
+  },
+  "2": {
+   "why": "'Afraid' ke saath English mein hamesha 'of' lagta hai: 'afraid of the whistle', 'afraid of dogs'.",
+   "wrong": {
+    "A": "Hindi mein 'se darna' bolte hain, isliye 'from' lagane ka mann karta hai. English mein 'afraid of' bolte hain.",
+    "B": "'afraid with' use nahin hota. Darr ke saath hamesha 'of' lagta hai: 'afraid of'."
+   }
+  },
+  "3": {
+   "why": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye iske baad koi chhota word nahin aata: 'discuss the menu'.",
+   "wrong": {
+    "B": "'menu' theek hai: isi ke baare mein baat karni hai. Uske pehle wala word dekho.",
+    "C": "'Diwali' theek hai: ye tyohaar ka naam hai. discuss ke theek baad wala word dekho.",
+    "D": "'dinner' theek hai: the Diwali dinner. discuss ke theek baad wala word dekho."
+   }
+  },
+  "4": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'the taste depends on the rice'.",
+   "wrong": {
+    "A": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "C": "'depend from' use nahin hota. English mein ek cheez doosri cheez par 'depends on' hoti hai."
+   }
+  },
+  "5": {
+   "why": "'Interested' ke saath hamesha 'in' lagta hai, aur 'in' ke baad verb '-ing' form mein aata hai: 'interested in becoming'.",
+   "wrong": {
+    "A": "'interested on' use nahin hota. English mein 'interested in' bolte hain.",
+    "B": "'interested for' use nahin hota. English mein 'interested in' bolte hain, phir '-ing' form."
+   }
+  },
+  "6": {
+   "why": "Jis cheez se koi jagah jaani jaati hai, uske saath 'famous for' lagta hai: 'famous for its fish curry'.",
+   "wrong": {
+    "A": "'famous of' use nahin hota. Jagah us cheez ke liye 'famous for' hoti hai jisse log use jaante hain.",
+    "C": "'famous with' wajah batane ke liye nahin lagta. Bolo 'famous for' its fish curry."
+   }
+  },
+  "7": {
+   "why": "'Insist' ke saath hamesha 'on' lagta hai, aur 'on' ke baad verb '-ing' form mein aata hai: 'insisted on serving'.",
+   "wrong": {
+    "B": "'insisted to serve' log aksar bol dete hain. 'Insist' ke saath 'on', phir '-ing' form.",
+    "C": "'insist for' use nahin hota. 'Insist' ke saath 'on' lagta hai: 'insisted on serving'."
+   }
+  },
+  "8": {
+   "why": "Problem ke liye 'a solution to' bolte hain, bilkul jaise sawaal ke liye an answer to.",
+   "wrong": {
+    "A": "'solution of' Hindi ke 'ka hal' se aata hai. Problem ke hal ke liye English mein solution to bolte hain.",
+    "B": "'solution on' use nahin hota. Problem ke saath solution to lagta hai."
+   }
+  },
+  "9": {
+   "why": "Cheez kiski hai, ye batane ke liye 'belong to' lagta hai: 'the charger belongs to my sister'.",
+   "wrong": {
+    "B": "'belong with' ka matlab hai saath mein theek lagna. Maalik batane ke liye 'belongs to' bolo.",
+    "C": "'belong for' use nahin hota. Maalik batane ke liye English mein 'belong to' bolte hain."
+   }
+  },
+  "10": {
+   "why": "Jis cheez ka intezaar hai, usse pehle 'wait' ke saath 'for' lagta hai: 'waiting for the update'.",
+   "wrong": {
+    "A": "'wait to' ke baad verb chahiye ('wait to see'). Kisi cheez se pehle 'wait for' bolo.",
+    "C": "'wait from' use nahin hota. Jiska intezaar hai, uske liye 'wait for' lagta hai."
+   }
+  },
+  "11": {
+   "why": "'Enter' ka matlab hi 'andar jaana' hai, isliye iske baad koi chhota word nahin aata: 'enter the server room'.",
+   "wrong": {
+    "B": "'server' theek hai: ye batata hai kaunsa room. enter ke baad wala word dekho.",
+    "C": "'room' theek hai: isi jagah ke andar jaana hai. enter ke baad wala word dekho.",
+    "D": "'card' theek hai: an ID card. enter ke theek baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "Jo kaam ya zimmedari aapki hai, uske liye 'responsible for' bolte hain: 'responsible for the website'.",
+   "wrong": {
+    "A": "'responsible of' use nahin hota. Kaam ya zimmedari ke saath 'for' lagta hai: 'responsible for'.",
+    "B": "'responsible on' use nahin hota. Jo kaam aap sambhalte ho, uske liye 'responsible for' bolo."
+   }
+  },
+  "13": {
+   "why": "Jo cheez badalti hai, usse pehle 'an effect on' bolte hain: 'an effect on the way students study'.",
+   "wrong": {
+    "A": "'effect to' use nahin hota. Ek cheez ka doosri cheez par effect on hota hai.",
+    "C": "'effect at' use nahin hota. Jo cheez badalti hai, wo 'on' ke baad aati hai."
+   }
+  },
+  "14": {
+   "why": "'Listen' ke baad, sunne wali cheez se pehle hamesha 'to' lagta hai: 'listen to the instructions'.",
+   "wrong": {
+    "A": "'Listen' ke baad, sunne wali cheez se pehle 'to' chahiye: 'listen to the instructions'.",
+    "B": "'listen at' use nahin hota. Jo sunte ho, wo 'to' ke baad aata hai."
+   }
+  },
+  "15": {
+   "why": "Standard English mein 'aware' ke saath hamesha 'of' lagta hai: 'aware of the dangers'.",
+   "wrong": {
+    "B": "'aware about' India mein bahut bola jaata hai. Standard English mein 'aware of' bolte hain.",
+    "C": "'aware from' use nahin hota. Kisi cheez ke baare mein pata hona matlab 'aware of'."
+   }
+  },
+  "16": {
+   "why": "'Succeed' ke saath 'in' lagta hai, phir '-ing' form: 'succeeded in fixing the bug'.",
+   "wrong": {
+    "A": "'Our' theek hai: ye batata hai kiski team. succeeded ke baad wala word dekho.",
+    "B": "'team' theek hai: team ne hi kaam kiya. succeeded ke baad wala word dekho.",
+    "C": "'succeeded' sahi verb hai. Uske baad wala chhota word check karo."
+   }
+  },
+  "17": {
+   "why": "'Interested' ke saath hamesha 'in' lagta hai: 'interested in this job', 'interested in music'.",
+   "wrong": {
+    "A": "'interested for' use nahin hota, bhale hi job ke liye 'apply for' bolte hain. Bolo 'interested in'.",
+    "B": "'interested on' use nahin hota. English mein 'interested in' bolte hain.",
+    "C": "'interested about' use nahin hota. English mein 'interested in' bolte hain."
+   }
+  },
+  "18": {
+   "why": "Likh kar job maangne ke liye English mein 'apply for' bolte hain: 'applied for three jobs'.",
+   "wrong": {
+    "A": "'apply on' job ke liye nahin lagta. Job, loan ya visa ke liye 'apply for' karte hain.",
+    "C": "'apply of' use nahin hota. Jo cheez chahiye, wo 'for' ke baad aati hai: 'apply for a job'."
+   }
+  },
+  "19": {
+   "why": "'Reach' ka matlab hi 'pahunchna' ('arrive at') hai, isliye iske baad koi chhota word nahin aata: 'reach the office'.",
+   "wrong": {
+    "B": "'office' theek hai: ye jagah hai. Uske pehle wala word dekho.",
+    "C": "'your' theek hai: ye batata hai kiska interview. reach ke theek baad wala word dekho.",
+    "D": "'interview' theek hai: your interview. reach ke theek baad wala word dekho."
+   }
+  },
+  "20": {
+   "why": "Skill ke liye 'good at' bolte hain, phir '-ing' form: 'good at working in a team'.",
+   "wrong": {
+    "B": "'good in' Hindi ke 'mein' se aata hai. Skill ke liye English mein 'good at' bolte hain.",
+    "C": "'good with' logon ya tools ke liye hai ('good with children'). Skill ke liye 'good at' bolo."
+   }
+  },
+  "21": {
+   "why": "Kisi cheez ya ghatna se pehle 'reason' ke saath 'for' lagta hai: 'the reason for my gap year'.",
+   "wrong": {
+    "A": "'reason of' Hindi ke 'ka kaaran' se aata hai. English mein 'the reason for' bolte hain.",
+    "B": "'reason to' ke baad verb chahiye ('a reason to smile'). Kisi cheez se pehle 'reason for' bolo."
+   }
+  },
+  "22": {
+   "why": "Do cheezein ek jaisi nahin hain, ye tulna karke batane ke liye 'different from' bolte hain.",
+   "wrong": {
+    "B": "'different with' use nahin hota. Tulna ke liye English mein 'different from' bolte hain.",
+    "C": "'different of' use nahin hota. Do cheezon ki tulna mein 'different from' bolo."
+   }
+  },
+  "23": {
+   "why": "'Emphasise' ke baad koi chhota word nahin aata: 'emphasised my skills'. Sirf noun ke saath 'on' lagta hai: 'put emphasis on'.",
+   "wrong": {
+    "A": "'answer' theek hai: ye batata hai kahan bola. emphasised ke baad wala word dekho.",
+    "B": "'I' theek hai: aap hi bol rahe ho. emphasised ke baad wala word dekho.",
+    "C": "'emphasised' sahi verb hai. Dikkat uske baad wale chhote word mein hai."
+   }
+  },
+  "24": {
+   "why": "Kisi ko kisi baat ke liye congratulate karne mein 'on' lagta hai, aur on ke baad verb '-ing' form mein: 'on clearing'.",
+   "wrong": {
+    "A": "'congratulate to' use nahin hota. Congratulate ke saath on lagta hai, phir '-ing' form.",
+    "C": "'congratulate about' use nahin hota. English mein 'congratulate someone on' something bolte hain."
+   }
+  },
+  "25": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'plants depend on sunlight'.",
+   "wrong": {
+    "B": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "C": "'depend from' use nahin hota. English mein jeev kisi cheez par 'depend on' karte hain."
+   }
+  },
+  "26": {
+   "why": "Do cheezein ek jaisi nahin hain, ye tulna karke batane ke liye 'different from' bolte hain.",
+   "wrong": {
+    "A": "'different with' use nahin hota. Tulna ke liye English mein 'different from' bolte hain.",
+    "B": "'different of' use nahin hota. Do cheezon ki tulna mein 'different from' bolo."
+   }
+  },
+  "27": {
+   "why": "Talk ya class 'attend' karne mein koi chhota word nahin lagta. 'Attend to' ka matlab hai kisi cheez ka dhyan rakhna.",
+   "wrong": {
+    "A": "'class' theek hai: humari class hi gayi thi. attended ke baad wala word dekho.",
+    "B": "'attended' sahi verb hai. Dikkat uske baad wale chhote word mein hai.",
+    "D": "'scientist' theek hai: wahi talk de rahe the. attended ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "Jis cheez se koi mashhoor hua, uske saath 'famous for' lagta hai: 'famous for her work'.",
+   "wrong": {
+    "A": "'famous of' use nahin hota. Koi insaan apne kaam ke liye 'famous for' hota hai.",
+    "C": "'famous with' wajah batane ke liye nahin lagta. Bolo 'famous for' her work."
+   }
+  },
+  "29": {
+   "why": "Jo cheez badalti hai, usse pehle 'an effect on' bolte hain: 'an effect on your eyes'.",
+   "wrong": {
+    "A": "'effect to' use nahin hota. Ek cheez ka doosri cheez par effect on hota hai.",
+    "B": "'effect at' use nahin hota. Jo cheez badalti hai, wo 'on' ke baad aati hai."
+   }
+  },
+  "30": {
+   "why": "Problem ke liye 'a solution to' bolte hain, bilkul jaise sawaal ke liye an answer to.",
+   "wrong": {
+    "A": "'solution of' Hindi ke 'ka hal' se aata hai. Problem ke saath solution to lagta hai.",
+    "C": "'solution on' use nahin hota. Problem ke saath solution to lagta hai."
+   }
+  },
+  "31": {
+   "why": "Kisi idea par bharosa batane ke liye 'believe in' lagta hai, phir '-ing' form: 'believes in learning'.",
+   "wrong": {
+    "B": "'believe on' use nahin hota. Kisi idea par bharose ke liye 'in' lagta hai: 'believe in'.",
+    "C": "'believe to' yahan nahin lagta. Jis idea par bharosa hai, uske liye 'believe in', phir '-ing'."
+   }
+  },
+  "32": {
+   "why": "Jo cheez badhti hai, usse pehle 'an increase in' bolte hain: 'an increase in the number of cars'.",
+   "wrong": {
+    "A": "'increase on' use nahin hota. Kisi cheez ke badhne ko increase in bolte hain.",
+    "C": "'increase at' use nahin hota. Jo cheez badhti hai, wo 'in' ke baad aati hai."
+   }
+  },
+  "33": {
+   "why": "Insaan ke saath 'angry' 'with' lagta hai: 'angry with us'. Cheez ke saath angry 'about'.",
+   "wrong": {
+    "A": "'angry on' Hindi ke 'par gussa' se aata hai. Insaan ke saath English mein 'angry with' bolte hain.",
+    "C": "'angry to' use nahin hota. Insaan ke saath 'angry with' bolo."
+   }
+  },
+  "34": {
+   "why": "Skill ke liye 'good at' bolte hain, phir '-ing' form: 'good at bowling'.",
+   "wrong": {
+    "A": "'good in' Hindi ke 'mein' se aata hai. Skill ke liye English mein 'good at' bolte hain.",
+    "B": "'good on' skill ke liye nahin lagta. Jo kaam aap achha karte ho, uske liye 'good at' bolo."
+   }
+  },
+  "35": {
+   "why": "'Reach' ka matlab hi 'pahunchna' ('arrive at') hai, isliye iske baad koi chhota word nahin aata: 'reached the stadium'.",
+   "wrong": {
+    "A": "'team' theek hai: ye batata hai kaunsi bus. reached ke baad wala word dekho.",
+    "B": "'bus' theek hai: team bus hi pahunchi. reached ke baad wala word dekho.",
+    "C": "'reached' sahi verb hai. Dikkat uske baad wale chhote word mein hai."
+   }
+  },
+  "36": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'the result depends on the last two overs'.",
+   "wrong": {
+    "B": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "C": "'depend from' use nahin hota. English mein ek cheez doosri cheez par 'depends on' hoti hai."
+   }
+  },
+  "37": {
+   "why": "Hotel ya station jaisi building ya jagah ke liye 'arrive at' bolte hain: 'arrived at the hotel'.",
+   "wrong": {
+    "A": "'arrive to' use nahin hota, bhale hi 'go to' bolte hain. Jagah ke liye 'arrive at' bolo.",
+    "B": "'arrive on' dinon ke liye hai ('arrive on Monday'), hotel jaisi jagah ke liye nahin."
+   }
+  },
+  "38": {
+   "why": "'Proud' ke saath English mein hamesha 'of' lagta hai: 'proud of his team'.",
+   "wrong": {
+    "A": "'proud on' Hindi ke 'par garv' se aata hai. English mein 'proud of' bolte hain.",
+    "B": "'proud with' use nahin hota. Garv ke saath hamesha 'of': 'proud of'.",
+    "C": "'proud for' use nahin hota. Garv ke saath hamesha 'of': 'proud of'."
+   }
+  },
+  "39": {
+   "why": "Kisi problem ki shikayat 'complain about' se karte hain: 'complained about the high prices'.",
+   "wrong": {
+    "B": "'complain on' use nahin hota. Problem ki shikayat 'complain about' se karte hain.",
+    "C": "'complain for' use nahin hota. Problem 'about' ke baad aati hai."
+   }
+  },
+  "40": {
+   "why": "'Capable' ke saath hamesha 'of' lagta hai, aur 'of' ke baad verb '-ing' form mein: 'capable of bowling'.",
+   "wrong": {
+    "A": "'capable to' log aksar bol dete hain. 'Capable' ke saath 'of', phir '-ing' form.",
+    "C": "'capable for' use nahin hota. 'Capable' ke saath 'of' lagta hai: 'capable of bowling'."
+   }
+  },
+  "41": {
+   "why": "'Interested' ke saath hamesha 'in' lagta hai, aur 'in' ke baad verb '-ing' form mein aata hai: 'interested in joining'.",
+   "wrong": {
+    "B": "'interested on' use nahin hota. English mein 'interested in' bolte hain.",
+    "C": "'interested for' use nahin hota. English mein 'interested in' bolte hain, phir '-ing' form."
+   }
+  },
+  "42": {
+   "why": "Insaan ke saath 'agree' ke baad 'with' lagta hai: I 'agree with' you.",
+   "wrong": {
+    "A": "'agree to' kisi plan ya offer ko maanne ke liye hai, insaan ke liye nahin. Bolo 'agree with' you.",
+    "B": "'agree on' plan ya date ke liye hai, insaan ke liye nahin. Bolo 'agree with' you."
+   }
+  },
+  "43": {
+   "why": "'Enter' ka matlab hi 'andar jaana' hai, isliye iske baad koi chhota word nahin aata: 'entered the hall'.",
+   "wrong": {
+    "B": "'hall' theek hai: ye jagah hai. Uske pehle wala word dekho.",
+    "C": "'sat' theek hai: ye sit ka past form hai. entered ke baad wala word dekho.",
+    "D": "'quietly' theek hai: ye batata hai kaise baithe. entered ke baad wala word dekho."
+   }
+  },
+  "44": {
+   "why": "Lagbhag ek jaisi cheezon ke liye 'similar to' bolte hain: 'similar to mine'.",
+   "wrong": {
+    "A": "'similar with' log aksar bol dete hain. English mein 'similar to' bolte hain.",
+    "B": "'from' 'different' ke saath lagta hai. Lagbhag ek jaisi cheezon ke liye 'similar to' bolo.",
+    "C": "'similar as' use nahin hota. Bolo 'similar to', ya 'the same as'."
+   }
+  },
+  "45": {
+   "why": "Kaam ya zimmedari ke liye 'responsible for' bolte hain, phir '-ing' form: 'responsible for organising'.",
+   "wrong": {
+    "A": "'responsible of' use nahin hota. Kaam ya zimmedari ke saath 'for' lagta hai: 'responsible for'.",
+    "C": "'responsible on' use nahin hota. Jo kaam aap sambhalte ho, uske liye 'responsible for' bolo."
+   }
+  },
+  "46": {
+   "why": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye topic seedha iske baad aata hai: 'discussed our project'.",
+   "wrong": {
+    "A": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye iske saath 'about' nahin lagta.",
+    "B": "'Discuss' ke baad koi chhota word nahin aata, isliye 'on' hata do.",
+    "C": "'Discuss' ke baad 'regarding' ya 'about' jaisa word nahin chahiye. Topic seedha iske baad aata hai."
+   }
+  },
+  "47": {
+   "why": "'Succeed' ke saath 'in' lagta hai, aur 'in' ke baad verb '-ing' form mein: 'succeeded in getting'.",
+   "wrong": {
+    "A": "'succeed to' yahan nahin lagta. 'Succeed' ke saath 'in', phir '-ing' form.",
+    "B": "'succeed on' use nahin hota. 'Succeed' ke saath 'in' lagta hai: 'succeeded in getting'."
+   }
+  },
+  "48": {
+   "why": "Kisi cheez ya ghatna se pehle 'reason' ke saath 'for' lagta hai: 'the reason for the change'.",
+   "wrong": {
+    "B": "'reason of' Hindi ke 'ka kaaran' se aata hai. English mein 'the reason for' bolte hain.",
+    "C": "'reason on' use nahin hota. Kisi cheez ya ghatna se pehle 'reason for' bolo."
+   }
+  },
+  "49": {
+   "why": "Jis cheez ka intezaar hai, usse pehle 'wait' ke saath 'for' lagta hai: 'waiting for my manager's reply'.",
+   "wrong": {
+    "A": "'wait to' ke baad verb chahiye ('wait to hear'). Kisi cheez se pehle 'wait for' bolo.",
+    "C": "'wait from' use nahin hota, bhale hi reply unki taraf se aayega. Bolo 'wait for'."
+   }
+  },
+  "50": {
+   "why": "Cheez kiski hai, ye batane ke liye 'belong to' lagta hai: 'belongs to the IT team'.",
+   "wrong": {
+    "A": "'belong with' ka matlab hai saath mein theek lagna. Maalik batane ke liye 'belongs to' bolo.",
+    "B": "'belong for' use nahin hota. Maalik batane ke liye English mein 'belong to' bolte hain."
+   }
+  },
+  "51": {
+   "why": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye iske baad koi chhota word nahin aata: 'discuss the budget'.",
+   "wrong": {
+    "A": "'discuss' sahi verb hai. Dikkat uske baad wale chhote word mein hai.",
+    "C": "'budget' theek hai: isi ke baare mein baat karni hai. Uske pehle wala word dekho.",
+    "D": "'Friday' theek hai: before Friday deadline batata hai. discuss ke baad wala word dekho."
+   }
+  },
+  "52": {
+   "why": "Kisi cheez ya ghatna ke saath 'angry' 'about' lagta hai: 'angry about the delay'. Insaan ke saath angry 'with'.",
+   "wrong": {
+    "B": "'angry on' Hindi ke 'par gussa' se aata hai. Cheez ke saath English mein 'angry about' bolte hain.",
+    "C": "'angry to' use nahin hota. Delay jaisi cheez ke saath 'angry about' bolo."
+   }
+  },
+  "53": {
+   "why": "Verb 'request' ke baad koi chhota word nahin aata: 'requested two days of leave'. Noun ke saath 'for' lagta hai: 'a request for leave'.",
+   "wrong": {
+    "A": "Verb 'request' ke saath 'for' nahin lagta. Sirf noun ke saath lagta hai: 'a request for leave'.",
+    "B": "Verb 'request' ke baad koi chhota word nahin aata. Jo maang rahe ho, wo seedha iske baad aata hai."
+   }
+  },
+  "54": {
+   "why": "Problem ke liye 'a solution to' bolte hain, bilkul jaise sawaal ke liye an answer to.",
+   "wrong": {
+    "A": "'solution of' Hindi ke 'ka hal' se aata hai. Problem ke saath solution to lagta hai.",
+    "C": "'solution on' use nahin hota. Problem ke saath solution to lagta hai."
+   }
+  },
+  "55": {
+   "why": "Jab log milkar kuch tay karte hain, jaise date ya plan, to 'agree on' bolte hain.",
+   "wrong": {
+    "A": "'agree with' insaan ke liye hai ('agree with Priya'). Date ya plan ke liye 'agree on' bolo.",
+    "B": "'agree for' use nahin hota. Jab log milkar date tay karte hain, to 'agree on' bolte hain."
+   }
+  },
+  "56": {
+   "why": "Kisi ko kisi achhi baat ke liye congratulate karne mein on lagta hai: 'congratulated Priya on her promotion'.",
+   "wrong": {
+    "B": "'congratulate to' use nahin hota. Congratulate ke saath on lagta hai.",
+    "C": "'congratulate about' use nahin hota. Khushi wali baat 'on' ke baad aati hai."
+   }
+  },
+  "57": {
+   "why": "'Listen' ke baad, sunne wali cheez se pehle hamesha 'to' lagta hai: 'listening to old songs'.",
+   "wrong": {
+    "B": "'listen on' device ke liye hai ('listen on headphones'). Jo sunte ho, usse pehle 'to' bolo.",
+    "C": "'listen with' sunne wali cheez ke liye nahin lagta. Bolo 'listen to'."
+   }
+  },
+  "58": {
+   "why": "Jis cheez se koi mashhoor hua, uske saath 'famous for' lagta hai: 'famous for his dance moves'.",
+   "wrong": {
+    "A": "'famous of' use nahin hota. Koi insaan us cheez ke liye 'famous for' hota hai jo wo achha karta hai.",
+    "B": "'famous with' wajah batane ke liye nahin lagta. Bolo 'famous for' his dance moves."
+   }
+  },
+  "59": {
+   "why": "'Marry' ke baad koi chhota word nahin aata: 'marries a girl'. 'Married to' bolte hain, 'married with' kabhi nahin.",
+   "wrong": {
+    "A": "'film' theek hai: ye batata hai ye kahan ho raha hai. marries ke baad wala word dekho.",
+    "B": "'hero' theek hai: wahi shaadi kar raha hai. marries ke baad wala word dekho.",
+    "C": "'marries' sahi verb hai. Dikkat uske baad wale chhote word mein hai."
+   }
+  },
+  "60": {
+   "why": "'Interested' ke saath hamesha 'in' lagta hai, aur 'in' ke baad verb '-ing' form mein aata hai: 'interested in watching'.",
+   "wrong": {
+    "A": "'interested on' use nahin hota. English mein 'interested in' bolte hain.",
+    "C": "'interested for' use nahin hota. English mein 'interested in' bolte hain, phir '-ing' form."
+   }
+  },
+  "61": {
+   "why": "Do cheezein ek jaisi nahin hain, ye tulna karke batane ke liye 'different from' bolte hain.",
+   "wrong": {
+    "B": "'different with' use nahin hota. Tulna ke liye English mein 'different from' bolte hain.",
+    "C": "'different of' use nahin hota. Do cheezon ki tulna mein 'different from' bolo."
+   }
+  },
+  "62": {
+   "why": "Kisi ka pati ya patni kaun hai, ye batane ke liye 'is married to' bolte hain.",
+   "wrong": {
+    "B": "'married with' Hindi ke 'ke saath shaadi' se aata hai. English mein 'married to' bolte hain.",
+    "C": "'married to' se pehle 'is' ya 'got' chahiye. Unke bina bolo 'she married a coach'."
+   }
+  },
+  "63": {
+   "why": "'Insist' ke saath hamesha 'on' lagta hai, aur 'on' ke baad verb '-ing' form mein aata hai: 'insisted on hearing'.",
+   "wrong": {
+    "A": "'insisted to hear' log aksar bol dete hain. 'Insist' ke saath 'on', phir '-ing' form.",
+    "B": "'insist for' use nahin hota. 'Insist' ke saath 'on' lagta hai: 'insisted on hearing'."
+   }
+  },
+  "64": {
+   "why": "Noun 'interest' ke saath bhi adjective ki tarah 'in' lagta hai: 'interest in Korean dramas'.",
+   "wrong": {
+    "A": "'interest on' wo paisa hai jo bank deta hai. Kisi cheez ka shauk 'interest in' hota hai.",
+    "B": "'interest for' use nahin hota. Jo cheez pasand hai, wo 'in' ke baad aati hai.",
+    "C": "'interest about' use nahin hota. Jo cheez pasand hai, wo 'in' ke baad aati hai."
+   }
+  },
+  "65": {
+   "why": "Airport ya station jaisi building ya jagah ke liye 'arrive at' bolte hain.",
+   "wrong": {
+    "B": "'arrive to' use nahin hota, bhale hi 'go to' bolte hain. Jagah ke liye 'arrive at' bolo.",
+    "C": "'arrive on' dinon ke liye hai ('arrive on Monday'), airport jaisi jagah ke liye nahin."
+   }
+  },
+  "66": {
+   "why": "Jis cheez ka intezaar hai, usse pehle 'wait' ke saath 'for' lagta hai: 'waited for the bus'.",
+   "wrong": {
+    "A": "'wait to' ke baad verb chahiye ('wait to board'). Kisi cheez se pehle 'wait for' bolo.",
+    "B": "'wait from' use nahin hota. Jiska intezaar hai, uske liye 'wait for' lagta hai."
+   }
+  },
+  "67": {
+   "why": "'Reach' ka matlab hi 'pahunchna' ('arrive at') hai, isliye iske baad koi chhota word nahin aata: 'reached Manali'.",
+   "wrong": {
+    "A": "'reached' sahi verb hai. Dikkat uske baad wale chhote word mein hai.",
+    "C": "'Manali' theek hai: ye jagah hai. Uske pehle wala word dekho.",
+    "D": "'night' theek hai: late at night time batata hai. reached ke baad wala word dekho."
+   }
+  },
+  "68": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'the price depends on the season'.",
+   "wrong": {
+    "A": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "C": "'depend from' use nahin hota. English mein ek cheez doosri cheez par 'depends on' hoti hai."
+   }
+  },
+  "69": {
+   "why": "Problem ke liye 'a solution to' bolte hain, bilkul jaise sawaal ke liye an answer to.",
+   "wrong": {
+    "A": "'solution of' Hindi ke 'ka hal' se aata hai. Problem ke saath solution to lagta hai.",
+    "B": "'solution on' use nahin hota. Problem ke saath solution to lagta hai."
+   }
+  },
+  "70": {
+   "why": "Shehar, state ya desh ke liye 'arrive in' bolte hain: 'arrived in Goa'.",
+   "wrong": {
+    "A": "'arrive to' use nahin hota, bhale hi 'go to' Goa bolte hain. Bolo 'arrive in'.",
+    "C": "'arrive on' dinon ke liye hai ('arrive on Monday'), jagah ke liye nahin."
+   }
+  },
+  "71": {
+   "why": "'Afraid' ke saath 'of' lagta hai, aur 'of' ke baad verb '-ing' form mein: 'afraid of flying'.",
+   "wrong": {
+    "B": "Hindi mein 'se darna' bolte hain, isliye 'from' lagane ka mann karta hai. English mein 'afraid of' bolte hain.",
+    "C": "'afraid to' ke baad verb ka simple form aata hai ('afraid to fly'). Flying ke saath 'afraid of' bolo."
+   }
+  },
+  "72": {
+   "why": "Standard English mein 'aware' ke saath hamesha 'of' lagta hai: 'aware of the new rules'.",
+   "wrong": {
+    "A": "'aware about' India mein bahut bola jaata hai. Standard English mein 'aware of' bolte hain.",
+    "C": "'aware from' use nahin hota. Kisi cheez ke baare mein pata hona matlab 'aware of'."
+   }
+  },
+  "73": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'saving depends on spending'.",
+   "wrong": {
+    "A": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "B": "'depend from' use nahin hota. English mein ek cheez doosri cheez par 'depends on' hoti hai."
+   }
+  },
+  "74": {
+   "why": "'Proud' ke saath English mein hamesha 'of' lagta hai: 'proud of his shop'.",
+   "wrong": {
+    "A": "'proud on' Hindi ke 'par garv' se aata hai. English mein 'proud of' bolte hain.",
+    "C": "'proud for' use nahin hota. Garv ke saath hamesha 'of': 'proud of'."
+   }
+  },
+  "75": {
+   "why": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye iske baad koi chhota word nahin aata: 'discuss our budget'.",
+   "wrong": {
+    "A": "'discuss' sahi verb hai. Dikkat uske baad wale chhote word mein hai.",
+    "C": "'budget' theek hai: isi ke baare mein baat karni hai. discuss ke baad wala word check karo.",
+    "D": "'month' theek hai: next month. discuss ke theek baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "Jo cheez upar jaati hai, usse pehle 'an increase in' bolte hain: 'an increase in the price'.",
+   "wrong": {
+    "B": "'increase on' use nahin hota. Kisi cheez ke badhne ko increase in bolte hain.",
+    "C": "'increase at' use nahin hota. Jo cheez badhti hai, wo 'in' ke baad aati hai."
+   }
+  },
+  "77": {
+   "why": "Likh kar kuch maangne ke liye, jaise loan, English mein 'apply for' bolte hain.",
+   "wrong": {
+    "A": "'apply on' loan ke liye nahin lagta. Loan, job ya visa ke liye 'apply for' karte hain.",
+    "B": "'apply of' use nahin hota. Jo cheez chahiye, wo 'for' ke baad aati hai."
+   }
+  },
+  "78": {
+   "why": "Kisi problem ki shikayat 'complain about' se karte hain: 'complained about the late delivery'.",
+   "wrong": {
+    "A": "'complain on' use nahin hota. Problem ki shikayat 'complain about' se karte hain.",
+    "C": "'complain for' use nahin hota. Problem 'about' ke baad aati hai."
+   }
+  },
+  "79": {
+   "why": "Kisi cheez ya ghatna se pehle 'reason' ke saath 'for' lagta hai: 'the reason for the rise'.",
+   "wrong": {
+    "A": "'reason of' Hindi ke 'ka kaaran' se aata hai. English mein 'the reason for' bolte hain.",
+    "C": "'reason to' ke baad verb chahiye ('a reason to buy'). Kisi cheez se pehle 'reason for' bolo."
+   }
+  },
+  "80": {
+   "why": "Standard English mein 'aware' ke saath 'of' lagta hai: 'aware of the hidden charges'.",
+   "wrong": {
+    "A": "'shoppers' theek hai: inhi logon ki baat ho rahi hai. aware ke baad wala word dekho.",
+    "B": "'aware' sahi word hai. Uske baad aane wala chhota word check karo.",
+    "D": "'charges' theek hai: the hidden charges. aware ke baad wala word dekho."
+   }
+  },
+  "81": {
+   "why": "Hindi mein 'se' lagta hai, phir bhi English mein 'afraid' ke saath hamesha 'of' aata hai: 'afraid of injections'.",
+   "wrong": {
+    "A": "Hindi mein 'se darna' bolte hain, isliye 'from' lagane ka mann karta hai. English mein 'afraid of' bolte hain.",
+    "C": "'afraid with' use nahin hota. Darr ke saath hamesha 'of' lagta hai: 'afraid of'."
+   }
+  },
+  "82": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'health depends on sleep and food'.",
+   "wrong": {
+    "A": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "B": "'depend from' use nahin hota. English mein ek cheez doosri cheez par 'depends on' hoti hai."
+   }
+  },
+  "83": {
+   "why": "Class 'attend' karne mein koi chhota word nahin lagta. 'Attend to' ka matlab hai kisi cheez ka dhyan rakhna.",
+   "wrong": {
+    "A": "'attend' sahi verb hai. Dikkat uske baad wale chhote word mein hai.",
+    "C": "'class' theek hai: a yoga class. attend ke theek baad wala word dekho.",
+    "D": "'morning' theek hai: every morning aadat batata hai. attend ke baad wala word dekho."
+   }
+  },
+  "84": {
+   "why": "Jo cheez badalti hai, usse pehle 'an effect on' bolte hain: 'a good effect on your mood'.",
+   "wrong": {
+    "B": "'effect to' use nahin hota. Ek cheez ka doosri cheez par effect on hota hai.",
+    "C": "'effect at' use nahin hota. Jo cheez badalti hai, wo 'on' ke baad aati hai."
+   }
+  },
+  "85": {
+   "why": "Kisi skill ya sport ke liye 'good at' bolte hain: 'good at long-distance running'.",
+   "wrong": {
+    "A": "'good in' Hindi ke 'mein' se aata hai. Skill ya sport ke liye English mein 'good at' bolte hain.",
+    "C": "'good on' skill ke liye nahin lagta. Jo kaam aap achha karte ho, uske liye 'good at' bolo."
+   }
+  },
+  "86": {
+   "why": "Kisi cheez ke kaam karne ya achha hone par bharosa batane ke liye 'believe in' lagta hai.",
+   "wrong": {
+    "A": "'believe on' use nahin hota. Kisi idea par bharose ke liye 'in' lagta hai: 'believe in'.",
+    "B": "'believe to' use nahin hota. Koi cheez kaam karti hai, is bharose ke liye 'believe in' bolo."
+   }
+  },
+  "87": {
+   "why": "Kisi ko kisi baat ke liye congratulate karne mein 'on' lagta hai, aur on ke baad verb '-ing' form mein: 'on losing'.",
+   "wrong": {
+    "B": "'congratulate to' use nahin hota. 'Congratulate' ke saath 'on' lagta hai, phir '-ing' form.",
+    "C": "'congratulate about' use nahin hota. Achhi khabar 'on' ke baad aati hai: 'on losing'."
+   }
+  },
+  "88": {
+   "why": "Jo cheez badhti hai, usse pehle 'an increase in' bolte hain: 'an increase in diabetes'.",
+   "wrong": {
+    "A": "'increase on' use nahin hota. Kisi cheez ke badhne ko increase in bolte hain.",
+    "B": "'increase at' use nahin hota. Jo cheez badhti hai, wo 'in' ke baad aati hai."
+   }
+  },
+  "89": {
+   "why": "Cheez kiski hai, ye batane ke liye 'belong to' lagta hai: 'the cows belong to my uncle'.",
+   "wrong": {
+    "A": "'belong with' ka matlab hai saath mein theek lagna. Maalik batane ke liye 'belong to' bolo.",
+    "C": "'belong for' use nahin hota. Maalik batane ke liye English mein 'belong to' bolte hain."
+   }
+  },
+  "90": {
+   "why": "Jis cheez se koi jagah jaani jaati hai, uske saath 'famous for' lagta hai: 'famous for its orchards'.",
+   "wrong": {
+    "B": "'famous of' use nahin hota. Jagah us cheez ke liye 'famous for' hoti hai jisse log use jaante hain.",
+    "C": "'famous with' wajah batane ke liye nahin lagta. Bolo 'famous for' its orchards."
+   }
+  },
+  "91": {
+   "why": "'Reach' ka matlab hi 'pahunchna' ('arrive at') hai, isliye iske baad koi chhota word nahin aata: 'reached the mandi'.",
+   "wrong": {
+    "A": "'farmers' theek hai: kaam inhone hi kiya. reached ke baad wala word dekho.",
+    "B": "'reached' sahi verb hai. Dikkat uske baad wale chhote word mein hai.",
+    "D": "'mandi' theek hai: ye jagah hai. Uske pehle wala word dekho."
+   }
+  },
+  "92": {
+   "why": "'Depend' ke saath English mein hamesha 'on' lagta hai: 'the crop depends on the rains'.",
+   "wrong": {
+    "A": "'depend of' log aksar bol dete hain. 'Depend' ke saath hamesha 'on' lagta hai.",
+    "B": "'depend from' use nahin hota. English mein ek cheez doosri cheez par 'depends on' hoti hai."
+   }
+  },
+  "93": {
+   "why": "Insaan ke saath 'angry' 'with' lagta hai: 'angry with his neighbour'. Cheez ke saath angry 'about'.",
+   "wrong": {
+    "B": "'angry on' Hindi ke 'par gussa' se aata hai. Insaan ke saath English mein 'angry with' bolte hain.",
+    "C": "'angry to' use nahin hota. Insaan ke saath 'angry with' bolo."
+   }
+  },
+  "94": {
+   "why": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye topic seedha iske baad aata hai: 'discussed the new road'.",
+   "wrong": {
+    "A": "'Discuss' ka matlab hi 'ke baare mein baat karna' hai, isliye iske saath 'about' nahin lagta.",
+    "B": "'Discuss' ke baad koi chhota word nahin aata, isliye 'on' hata do.",
+    "C": "'Discuss' ke baad 'regarding' ya 'about' jaisa word nahin chahiye. Topic seedha iske baad aata hai."
+   }
+  },
+  "95": {
+   "why": "'Succeed' ke saath 'in' lagta hai, aur 'in' ke baad verb '-ing' form mein: 'succeeded in building'.",
+   "wrong": {
+    "A": "'succeed to' yahan nahin lagta. 'Succeed' ke saath 'in', phir '-ing' form.",
+    "C": "'succeed on' use nahin hota. 'Succeed' ke saath 'in' lagta hai: 'succeeded in building'."
+   }
+  },
+  "96": {
+   "why": "Noun 'interest' ke saath bhi adjective ki tarah 'in' lagta hai: 'interest in drip irrigation'.",
+   "wrong": {
+    "A": "'interest on' wo paisa hai jo bank deta hai. Kisi cheez ko pasand karna ya chahna 'interest in' hai.",
+    "B": "'interest for' use nahin hota. Jis cheez ke baare mein jaanna chahte ho, wo 'in' ke baad aati hai."
+   }
+  }
+ }
+}

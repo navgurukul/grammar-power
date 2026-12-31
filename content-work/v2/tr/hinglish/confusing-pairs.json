@@ -1,0 +1,722 @@
+{
+ "title": "Say ya Tell? Confusing Pairs: milte-julte words",
+ "lesson": {
+  "1": "'Tell' ke turant baad woh insaan aata hai jisse aap baat kar rahe ho: tell me, tell Riya. 'Say' ke saath aisa nahi hota: say that, say hello, say sorry to her. Hum tell the truth, a lie aur a story bhi bolte hain. Languages ke liye 'speak' (speak Tamil); baatcheet ke liye 'talk' (talk to a friend), aur 'a talk' ek bhaashan hai jo koi deta hai.",
+  "2": "tell ke baad insaan (me, Riya, them), phir that, the news, the truth; say ke baad seedha that, hello, something: Imran told me the bus was late, and he said sorry.",
+  "3": "'Lend' matlab thodi der ke liye dena; 'borrow' matlab thodi der ke liye lena: Can you lend me your pen? Can I borrow your pen? 'Bring' cheez ko bolne wale ki taraf laata hai (Bring the plates here); 'take' usse door le jaata hai (Take your umbrella when you go out). Isliye bolo 'I will drop you at the station', 'bring you to the station' nahi.",
+  "4": "'Raise' aur 'lay' ke baad koi cheez aati hai: raise your hand, lay the plates on the table, hens lay eggs. 'Rise' aur 'lie' ke baad nahi: prices rise, the sun rises, I lie down. 'Lose' (ek 'o') matlab kuch kho dena: lose a match, lose your phone. 'Loose' (do o) matlab dheela: a loose shirt.",
+  "5": "Kuch pairs ek jaise sunai dete hain. 'It's' = 'it is'; 'its' = uska (cheez ka). 'You're' = 'you are'; 'your' = tumhara. 'There' = koi jagah, ya 'there is'; 'their' = unka. 'Fewer' un cheezon ke liye jo gin sakte hain (fewer buses); 'less' unke liye jo nahi gin sakte (less time). 'Between' do ke beech; 'among' do se zyada ke group mein.",
+  "6": "advice, practice, effect cheez ka naam hai; advise, practise, affect kaam (action) hai, Indian aur British spelling mein: The doctor's advice was to practise yoga daily.",
+  "7": "lend me / lend him ke baad your pen, ₹100 (maalik deta hai); borrow ke baad your pen, a book, phir from you (aap lete ho): Can I borrow your charger?",
+  "8": "Kya tum exam ke liye mujhe apna calculator de sakte ho?",
+  "9": "Office aate waqt apna Aadhaar card zaroor lekar aana.",
+  "10": "Monsoon mein sabziyon ke daam hamesha badh jaate hain.",
+  "11": "Billi ko uska khaana dene ka time ho gaya hai.",
+  "12": "Inaam ke paise paanchon jeetne walon mein baant diye gaye.",
+  "13": "'He told that he was late' mat bolo. Bolo 'He said that he was late' ya 'He told me that he was late.'",
+  "14": "'Can you borrow me your pen?' mat bolo. Bolo 'Can you lend me your pen?' ya 'Can I borrow your pen?'"
+ },
+ "questions": {
+  "1": {
+   "why": "Cooker thodi der ke liye aap le rahe ho, isliye 'borrow': Can I borrow your cooker?",
+   "wrong": {
+    "A": "'lend' matlab thodi der ke liye dena. Maalik lend karta hai; aap 'borrow' karte ho.",
+    "B": "'borrowed' past form hai. Can I ke baad simple form aata hai: 'borrow'."
+   }
+  },
+  "2": {
+   "why": "'Here' matlab bolne wale ki taraf, isliye 'bring': bring the plates here.",
+   "wrong": {
+    "A": "'take' cheez ko bolne wale se door le jaata hai. 'Here' ke saath 'bring' lagta hai.",
+    "C": "'lend' matlab thodi der ke liye dena. Plates ko bas yahan aana hai."
+   }
+  },
+  "3": {
+   "why": "Oil ek-ek karke gina nahi jaata, isliye 'less': 'less oil'.",
+   "wrong": {
+    "B": "'fewer' ginne wali cheezon ke liye hai (fewer chillies). Oil aise nahi gina jaata.",
+    "C": "'few' ginne wali cheezon ke liye hai (a few chillies). Oil ke liye 'less' lagao."
+   }
+  },
+  "4": {
+   "why": "Lid cooker ka hai, isliye 'its' chahiye, bina apostrophe. 'It's' matlab 'it is'.",
+   "wrong": {
+    "A": "'old' theek hai: yeh cooker ke baare mein batata hai. Whistle aur lid se pehle wale words dekho.",
+    "B": "'its whistle' sahi hai: whistle cooker ki hai. Lid se pehle wala word dekho.",
+    "D": "'fits' theek hai: lid ek cheez hai. Lid se pehle wala word check karo."
+   }
+  },
+  "5": {
+   "why": "s wala 'advise' action word hai, isliye uska past 'advised'. c wala 'advice' woh cheez hai jo di jaati hai.",
+   "wrong": {
+    "A": "c wala 'advice' cheez hai, action nahi. Action 'advise' hai, uska past 'advised'.",
+    "B": "'advise' action word hai. Cheez 'advice' hai, aur hum some 'advice' bolte hain, an 'advice' nahi.",
+    "C": "'advice' ka plural nahi hota. Bolo a lot of 'advice' ya some 'advice'."
+   }
+  },
+  "6": {
+   "why": "Dough khud upar uthta hai, verb ke baad koi cheez nahi, isliye 'rise'. Dough ek cheez hai: 'rises'.",
+   "wrong": {
+    "A": "'raises' ke baad koi cheez chahiye (raises the price). Dough khud upar uthta hai.",
+    "B": "Dough ek cheez hai, isliye action word ko '-s' lagta hai: 'rises'.",
+    "C": "'is' aur 'raise' saath nahi aate, aur dough khud upar uthta hai: 'rises'."
+   }
+  },
+  "7": {
+   "why": "Nani apne shareer ko aaraam de rahi hain, verb ke baad koi cheez nahi, isliye 'lie': 'lie down'.",
+   "wrong": {
+    "A": "'lay' ke baad koi cheez chahiye (lay the plates). Khud letne ke liye 'lie' down.",
+    "C": "to ke baad action word simple rehta hai: to 'lie', to 'lies' nahi."
+   }
+  },
+  "8": {
+   "why": "'Say' ke turant baad insaan nahi aata. us ke saath 'told' lagao: The chef told us the secret.",
+   "wrong": {
+    "A": "'chef' theek hai: bolne wala wahi hai. Chef ke baad wala word dekho.",
+    "C": "'secret' theek hai: yahi usne bataya. us se pehle wala word check karo.",
+    "D": "'famous' theek hai: yeh uski dish ke baare mein hai. us se pehle wala word dekho."
+   }
+  },
+  "9": {
+   "why": "Blank ke turant baad insaan (me) hai, isliye 'tell': tell me the password.",
+   "wrong": {
+    "B": "'say' ke turant baad insaan nahi aata. me ke saath 'tell' lagao.",
+    "C": "'speak' baatcheet ya languages ke liye hai, kisi ko jaankari dene ke liye nahi. Tell me bolo."
+   }
+  },
+  "10": {
+   "why": "Phone aapka hai, isliye 'your'. 'You're' matlab 'you are'.",
+   "wrong": {
+    "A": "'You're' matlab 'you are': 'you are phone' ka koi matlab nahi. Kiska hai, yeh batane ke liye 'your'.",
+    "B": "'You' insaan hai, kiska hai yeh nahi batata. Kiska phone, iske liye 'your'."
+   }
+  },
+  "11": {
+   "why": "Ek o wala 'lose' matlab kuch kho dena: don't lose your phone.",
+   "wrong": {
+    "A": "Do o wala 'loose' matlab dheela, jaise a 'loose' shirt. Phone kho jaane ke liye 'lose'.",
+    "C": "don't ke baad action word simple rehta hai: don't 'lose', don't 'lost' nahi."
+   }
+  },
+  "12": {
+   "why": "can ke baad action word chahiye, aur 'affect' action hai: kisi cheez ko badalna.",
+   "wrong": {
+    "A": "'effect' cheez hai, yaani result (a bad effect). can ke baad action word 'affect' lagao.",
+    "B": "'effects' matlab ek se zyada results. can ke baad action word 'affect' lagao."
+   }
+  },
+  "13": {
+   "why": "Yahan matlab 'it is' time hai, isliye apostrophe wala short form: It's time.",
+   "wrong": {
+    "B": "'time' theek hai: 'It's time to' normal phrase hai. Pehla word dekho.",
+    "C": "to ke baad 'update' theek hai. Pehla word check karo: uska matlab 'it is' hona chahiye.",
+    "D": "'version' theek hai: matlab app ka naya roop. Pehla word dekho."
+   }
+  },
+  "14": {
+   "why": "Apps gin sakte hain, isliye 'fewer' apps. Battery ki power ek-ek karke nahi ginte, isliye 'less' battery.",
+   "wrong": {
+    "B": "'less apps' aur 'fewer battery' mein dono words ulte ho gaye. Apps: 'fewer'. Battery: 'less'.",
+    "C": "'fewer battery' nahi chalega: battery power ek-ek karke nahi ginte. 'less' battery bolo.",
+    "D": "'less apps' fit nahi hota: apps ek-ek karke gin sakte hain. 'fewer' apps bolo."
+   }
+  },
+  "15": {
+   "why": "Maalik thodi der ke liye deta hai, isliye maalik lend karta hai: Could you lend me your laptop?",
+   "wrong": {
+    "B": "'borrow me' nahi chalta: 'borrow' kisi se kiya jaata hai. Maalik aapko lend karta hai.",
+    "C": "'lend' matlab dena. Laptop aap le rahe ho, isliye bolo Could I 'borrow'."
+   }
+  },
+  "16": {
+   "why": "Language ke saath 'speak' lagta hai, 'talk' nahi: it can speak eleven languages.",
+   "wrong": {
+    "A": "'assistant' theek hai: kaam wahi kar raha hai. Action word dekho.",
+    "B": "'can' sahi hai: yeh kar sakne ki baat batata hai. Uske baad wala word check karo.",
+    "D": "'languages' theek hai: gyarah hain. Usse pehle wala action word dekho."
+   }
+  },
+  "17": {
+   "why": "Blank ke turant baad insaan (me) hai, isliye 'tell': Tell me about yourself.",
+   "wrong": {
+    "A": "'say' ke turant baad insaan nahi aata. me ke saath 'tell' lagao.",
+    "B": "'speak' ke baad insaan se pehle to chahiye (speak to me). 'me about yourself' ke liye 'tell'."
+   }
+  },
+  "18": {
+   "why": "Yahan action word chahiye, aur Indian aur British spelling mein action 'practise' hai, s ke saath.",
+   "wrong": {
+    "A": "c wala 'practice' cheez hai (daily practice). Action ke liye 'practise' lagao.",
+    "C": "'-s' sirf he, she, it ke liye hai. I ke saath '-s' nahi: 'practise'."
+   }
+  },
+  "19": {
+   "why": "Résumé aapka hai, isliye 'your'. 'You're' matlab 'you are'.",
+   "wrong": {
+    "B": "'you're' matlab 'you are', jo résumé se pehle fit nahi hota. Kiska hai, iske liye 'your'.",
+    "C": "'yours' akela aata hai (this is yours). Résumé jaisi cheez se pehle 'your' lagao."
+   }
+  },
+  "20": {
+   "why": "some useful ke baad cheez chahiye, isliye c wala 'advice'.",
+   "wrong": {
+    "A": "s wala 'advise' action word hai (I advise you). Yahan cheez chahiye: 'advice'.",
+    "B": "'advice' ka plural nahi hota, chahe bahut saari ho. Bolo some 'advice'."
+   }
+  },
+  "21": {
+   "why": "'Tell' ke turant baad insaan aata hai: told me. 'Say' ke baad insaan nahi: said that.",
+   "wrong": {
+    "A": "'said' ke turant baad insaan nahi aata. told me bolo, ya said to me.",
+    "C": "'told' ke baad insaan chahiye (told me). Insaan nahi hai to 'said' lagao."
+   }
+  },
+  "22": {
+   "why": "Job offers sirf do hain, isliye 'between': choose between two job offers.",
+   "wrong": {
+    "A": "'Fatima' theek hai: chun wahi rahi hai. choose ke baad wala word dekho.",
+    "B": "had to ke baad 'choose' theek hai. Uske turant baad wala word check karo.",
+    "D": "'offers' theek hai: do offers hain. two se pehle wala word dekho."
+   }
+  },
+  "23": {
+   "why": "'a big' ke baad cheez chahiye, yaani result, isliye 'effect': a big effect on the result.",
+   "wrong": {
+    "B": "'affect' action word hai (it affects the result). a big ke baad cheez lagao: 'effect'.",
+    "C": "'a' matlab ek, isliye 'effects' (ek se zyada) fit nahi hota. Bolo 'a big effect'."
+   }
+  },
+  "24": {
+   "why": "'Their' matlab unka: turn candidates ka hai.",
+   "wrong": {
+    "B": "'Their are' ki jagah 'There are' hona chahiye, jo batata hai ki kuch hai. 'Their' matlab unka.",
+    "C": "'sit their' ki jagah sit there, yaani ek jagah. 'Their' matlab unka."
+   }
+  },
+  "25": {
+   "why": "Sooraj khud upar uthta hai, verb ke baad koi cheez nahi, isliye 'rise': 'the sun rises'.",
+   "wrong": {
+    "A": "'raises' ke baad koi cheez chahiye (raises a hand). Sooraj khud upar uthta hai.",
+    "C": "Sooraj ek cheez hai, isliye action word ko '-s' lagta hai: 'rises'."
+   }
+  },
+  "26": {
+   "why": "Skin saanp ki hai, isliye 'its', bina apostrophe.",
+   "wrong": {
+    "A": "'it's' matlab 'it is': 'it is skin' fit nahi hota. Kiska hai, iske liye 'its'.",
+    "B": "'their' ek se zyada ke liye hai. Saanp ek jaanwar hai, isliye 'its'."
+   }
+  },
+  "27": {
+   "why": "Sunlight ek-ek karke nahi ginte, isliye 'less': 'less sunlight'.",
+   "wrong": {
+    "A": "'fewer' ginne wali cheezon ke liye hai (fewer leaves). Sunlight ginti nahi hoti, isliye 'less'.",
+    "B": "'lesser' matlab kam zaroori (a lesser problem). Matra ke liye 'less' lagao."
+   }
+  },
+  "28": {
+   "why": "Verb ke baad eggs, yaani ek cheez, aati hai, isliye 'lay': turtles lay their eggs.",
+   "wrong": {
+    "B": "'lie' ke baad koi cheez nahi aati (lie down). Yahan eggs aate hain, isliye 'lay'.",
+    "C": "Turtles ek se zyada hain, isliye '-s' nahi: 'lay'."
+   }
+  },
+  "29": {
+   "why": "Yahan action word chahiye, kisi cheez ko badalna, isliye 'affects': pollution affects the health of birds.",
+   "wrong": {
+    "A": "'Scientists' theek hai: study wahi karte hain. pollution ke baad wala action word dekho.",
+    "B": "'study' theek hai: scientists ek se zyada hain. pollution ke baad wala word check karo.",
+    "C": "'pollution' theek hai: kaam wahi kar raha hai. Uske baad wala word dekho."
+   }
+  },
+  "30": {
+   "why": "'Their' matlab unka (their experiment). 'There' matlab jagah (over there).",
+   "wrong": {
+    "A": "'there experiment' aur 'over their' mein words ulte ho gaye. Unka: their; jagah: there.",
+    "B": "'over their' ki jagah jagah wala word chahiye: over there. 'Their' matlab unka.",
+    "C": "'they're' matlab 'they are': 'they are experiment' ka koi matlab nahi. 'their' lagao."
+   }
+  },
+  "31": {
+   "why": "Do planets hain, Earth aur Jupiter, isliye 'between'.",
+   "wrong": {
+    "A": "'among' do se zyada ke group ke liye hai. Yahan sirf do planets hain.",
+    "C": "and se jude do jagahon ke saath 'in' fit nahi hota. 'between' lagao."
+   }
+  },
+  "32": {
+   "why": "Temperature khud upar jaata hai, uske baad koi cheez nahi, isliye 'rises'.",
+   "wrong": {
+    "A": "'summer' theek hai: yeh batata hai kab. Action word dekho.",
+    "B": "'temperature' theek hai: yahi upar jaata hai. Action word check karo.",
+    "D": "'degrees' theek hai: 45 ek se zyada hai. Action word dekho."
+   }
+  },
+  "33": {
+   "why": "Ek o wala 'lose' matlab haar jaana. 'If we lose' match ke result ki baat karta hai.",
+   "wrong": {
+    "B": "Do o wala 'loose' matlab dheela (a loose grip). Match ke liye 'lose'.",
+    "C": "'lost' 'we are out' ke saath fit nahi hota. Abhi ke possible result ke liye bolo if we 'lose'."
+   }
+  },
+  "34": {
+   "why": "Blank ke baad koi insaan nahi, sirf anything, isliye 'say': didn't 'say' anything.",
+   "wrong": {
+    "A": "'tell' ke baad insaan chahiye (tell us anything). Yahan koi insaan nahi.",
+    "C": "Hum anything 'speak' nahi karte; language 'speak' karte hain ya kisi se 'speak' karte hain. 'say' anything bolo."
+   }
+  },
+  "35": {
+   "why": "'When you go to the ground' matlab bolne wale se door jaana, isliye 'take'.",
+   "wrong": {
+    "A": "'bring' cheez ko bolne wale ki taraf laata hai. Kabir door ja raha hai, isliye 'take'.",
+    "B": "'borrow' matlab kisi se thodi der ke liye lena. Bottle to Kabir ki apni hai."
+   }
+  },
+  "36": {
+   "why": "Indian aur British spelling mein cheez 'practice' hai (net practice) aur action 'practise' (we practise).",
+   "wrong": {
+    "B": "Dono spellings ulti ho gayi. Session 'practice' hai; action 'practise' hai.",
+    "C": "'net practise' session hai, ek cheez, isliye c lagega: 'net practice'.",
+    "D": "'we practice' action hai, isliye Indian spelling mein s lagega: 'we practise'."
+   }
+  },
+  "37": {
+   "why": "Arjun ne gloves Imran se thodi der ke liye liye, isliye borrowed.",
+   "wrong": {
+    "A": "'lent' matlab thodi der ke liye diya. Imran ne 'lent' kiya; Arjun ne usse borrow kiya.",
+    "B": "'lend' matlab dena, aur baat past ki hai. Arjun ne liye: 'borrowed'."
+   }
+  },
+  "38": {
+   "why": "Prices khud upar jaate hain, verb ke baad koi cheez nahi, isliye 'rise'. Prices bahut hain: 'rise'.",
+   "wrong": {
+    "A": "'raise' ke baad koi cheez chahiye (raise the prices). Yahan prices khud badhte hain.",
+    "B": "Prices ek se zyada hain, isliye '-s' nahi: 'rise'.",
+    "C": "'are' aur 'raise' saath nahi aate, aur prices khud badhte hain: 'rise'."
+   }
+  },
+  "39": {
+   "why": "First match team ka hai, isliye 'its' chahiye, bina apostrophe. 'It's' matlab 'it is'.",
+   "wrong": {
+    "A": "'team' theek hai: khelne wali wahi hai. first se pehle wala word dekho.",
+    "B": "'lost' sahi hai: yeh ek o wale 'lose' ka past hai. Uske baad wala word check karo.",
+    "D": "'won' theek hai: yeh win ka past hai. first se pehle wala word dekho."
+   }
+  },
+  "40": {
+   "why": "Language ke saath 'speak' lagta hai: speak Tamil, speak English.",
+   "wrong": {
+    "A": "Language ke naam ke saath 'talk' nahi lagta. Logon se 'talk' karte hain, par language 'speak' karte hain.",
+    "C": "'tell' ke baad insaan chahiye aur yeh language ke saath nahi aata. 'speak' lagao."
+   }
+  },
+  "41": {
+   "why": "Bags students ke hain, isliye 'their'.",
+   "wrong": {
+    "B": "'there' jagah ke liye hai (over there) ya 'there is' ke liye. Kiska hai, iske liye 'their'.",
+    "C": "'they're' matlab 'they are', jo bags se pehle fit nahi hota. 'their' lagao."
+   }
+  },
+  "42": {
+   "why": "Aapne library se books thodi der ke liye li, isliye 'borrowed'.",
+   "wrong": {
+    "A": "'lent' matlab diya. Library ne books 'lent' ki; aapne borrow ki.",
+    "B": "'lend' matlab dena, aur 'last week' ke liye past chahiye. Aapne li: 'borrowed'."
+   }
+  },
+  "43": {
+   "why": "Yahan matlab 'you are' the topper hai, isliye apostrophe wala short form: You're.",
+   "wrong": {
+    "A": "'Your' matlab tumhara, par yahan 'you are' chahiye. 'You're' lagao.",
+    "C": "'You the topper' mein are missing hai. 'You're' bolo, yaani 'you are'."
+   }
+  },
+  "44": {
+   "why": "Yahan card kho gaya hai, isliye ek o wala 'lose'. Do o wala 'loose' matlab dheela.",
+   "wrong": {
+    "B": "'card' theek hai: yahi kho sakta hai. If you ke baad wala action word dekho.",
+    "C": "'pay' theek hai: yeh batata hai kya karna padega. If you ke baad wala word check karo.",
+    "D": "'fine' yahan matlab rule todne par bharne wale paise. If you ke baad wala word dekho."
+   }
+  },
+  "45": {
+   "why": "Hostel students ek bada group hai, do se zyada, isliye 'among'.",
+   "wrong": {
+    "B": "'between' do logon ya cheezon ke liye hai. Students bada group hain: 'among'.",
+    "C": "'in between' do cheezon ke beech wali cheez ke liye hai. Group ke liye 'among'."
+   }
+  },
+  "46": {
+   "why": "Language ke saath 'speak' lagta hai: 'speak' Marathi. can ke baad action word simple rehta hai.",
+   "wrong": {
+    "A": "Language ke naam ke saath 'talk' nahi lagta. Language 'speak' karte hain.",
+    "B": "can ke baad action word ko '-s' nahi lagta: can 'speak'."
+   }
+  },
+  "47": {
+   "why": "s wala 'advise' action word hai, isliye uska past 'advised': advised us to start.",
+   "wrong": {
+    "A": "c wala 'advice' cheez hai. Action 'advise' hai, uska past 'advised'.",
+    "B": "'advise' action word hai, aur cheez ('advice') ke saath 'an' nahi lagta. Bolo some advice.",
+    "C": "'advice' woh cheez hai jo di jaati hai, action nahi. 'advised' lagao."
+   }
+  },
+  "48": {
+   "why": "Students ek-ek karke gin sakte hain, isliye 'fewer': 'fewer students came'.",
+   "wrong": {
+    "A": "'year' theek hai: yeh batata hai kab. students se pehle wala word dekho.",
+    "C": "'students' theek hai: bahut saare hain. Usse pehle wala word check karo.",
+    "D": "'fest' theek hai: wahin aaye the. students se pehle wala word dekho."
+   }
+  },
+  "49": {
+   "why": "Blank ke baad koi insaan nahi, sirf that, isliye 'said'.",
+   "wrong": {
+    "A": "'told' ke baad insaan chahiye (told me that). Yahan koi nahi, isliye 'said'.",
+    "C": "'spoke' kisi ki baat that ke saath nahi batata. 'said' that bolo."
+   }
+  },
+  "50": {
+   "why": "Files bolne wale se door, doosre office ja rahi hain, isliye 'take'.",
+   "wrong": {
+    "B": "'bring' cheezon ko bolne wale ki taraf laata hai. Files door ja rahi hain: take.",
+    "C": "'borrow' matlab thodi der ke liye lena. Yahan aap files le ja rahe ho: take."
+   }
+  },
+  "51": {
+   "why": "Yahan matlab 'it is' already 6 p.m. hai, isliye apostrophe wala short form: It's.",
+   "wrong": {
+    "A": "'Its' matlab uska. Yahan 'it is' chahiye: It's.",
+    "B": "'It already 6 p.m.' mein is missing hai. 'It's' bolo, yaani 'it is'."
+   }
+  },
+  "52": {
+   "why": "Verb ke baad our salaries, yaani ek cheez, aati hai, isliye 'raise': 'raise our salaries'.",
+   "wrong": {
+    "B": "'rise' ke baad koi cheez nahi aati (salaries rise). Yahan boss salaries ke saath kuch karta hai.",
+    "C": "to ke baad action word simple rehta hai, aur baad mein cheez ho to 'raise' chahiye."
+   }
+  },
+  "53": {
+   "why": "will ke baad action word chahiye, aur action 'affect' hai: will 'affect' everyone.",
+   "wrong": {
+    "A": "'rule' theek hai: kaam wahi kar raha hai. will ke baad wala word dekho.",
+    "C": "'everyone' theek hai: yeh batata hai kis par asar hoga. will ke baad wala word check karo.",
+    "D": "'shift' theek hai: night shift matlab raat ko kaam. will ke baad wala word dekho."
+   }
+  },
+  "54": {
+   "why": "Aap thodi der ke liye le rahe ho, isliye 'borrow': Can I borrow your charger?",
+   "wrong": {
+    "B": "'borrow me' nahi chalta. Maalik lend karta hai: Can you lend me...? Aap borrow karte ho.",
+    "C": "'lend' matlab dena. Lene wale aap ho, isliye 'borrow' bolo.",
+    "D": "'borrow ... to me' nahi chalta. Maalik aapko lend karta hai; aap usse 'borrow' karte ho."
+   }
+  },
+  "55": {
+   "why": "Holidays gin sakte hain, isliye 'fewer' holidays. Free time ek-ek karke nahi ginte, isliye 'less' time.",
+   "wrong": {
+    "A": "Dono words ulte ho gaye. Holidays: 'fewer'. Time: 'less'.",
+    "C": "'lesser' matlab kam zaroori. Kam holidays ke liye 'fewer' lagao."
+   }
+  },
+  "56": {
+   "why": "'Advice' woh cheez hai jo koi deta hai, aur iska plural nahi hota: good 'advice'.",
+   "wrong": {
+    "A": "'advice' cheez hai. Action ke liye 'advise': our manager 'advised' us.",
+    "B": "'advices' nahi bolte: 'advice' ka plural nahi hota. Bolo a lot of 'advice'."
+   }
+  },
+  "57": {
+   "why": "English mein hum hamesha 'tell the truth', 'tell a story', 'tell a lie' bolte hain. Isliye: the hero tells the truth.",
+   "wrong": {
+    "A": "'says' truth ke saath nahi aata. English mein hum tell the truth bolte hain.",
+    "C": "'talks' ke saath about ya to chahiye (talks about the truth). Hum tell the truth bolte hain."
+   }
+  },
+  "58": {
+   "why": "Ticket aapka hai, isliye 'your'. 'You're' matlab 'you are'.",
+   "wrong": {
+    "B": "'you're' matlab 'you are': 'you are ticket' ka koi matlab nahi. Kiska hai, iske liye 'your'.",
+    "C": "'you' insaan hai, kiska hai yeh nahi batata. Kiska ticket, iske liye 'your'."
+   }
+  },
+  "59": {
+   "why": "Do o wala 'loose' matlab dheela. Kurta bahut bada hai, isliye 'loose'.",
+   "wrong": {
+    "B": "Ek o wala 'lose' matlab kuch kho dena. Kapdon ke liye 'loose'.",
+    "C": "'lost' 'lose' ka past hai. Dheele kapdon ke liye 'loose'."
+   }
+  },
+  "60": {
+   "why": "'a short' ke baad cheez chahiye, aur woh cheez 'a talk' hai. 'Speak' aur 'say' sirf action words hain.",
+   "wrong": {
+    "A": "'speak' sirf action word hai. a short ke baad cheez lagao: a talk.",
+    "B": "'say' sirf action word hai. Logon ke saamne di jaane wali cheez ke liye a talk."
+   }
+  },
+  "61": {
+   "why": "Fans actors ke hain, isliye 'their'. 'There' matlab jagah.",
+   "wrong": {
+    "A": "'actors' theek hai: bahut saare hain. fans se pehle wala word dekho.",
+    "B": "'thanked' theek hai: yeh thank ka past hai. fans se pehle wala word check karo.",
+    "D": "'concert' theek hai: yeh batata hai kab. fans se pehle wala word dekho."
+   }
+  },
+  "62": {
+   "why": "'Affect' action word hai: ending ne logon ki feelings badal di, isliye affected everyone.",
+   "wrong": {
+    "A": "'effected' mein 'effect' hai, jo cheez hai. Feelings badalne ke action ke liye 'affected'.",
+    "C": "'a big affect' mein cheez chahiye, action nahi: a big 'effect'."
+   }
+  },
+  "63": {
+   "why": "Yahan action word hai, isliye Indian spelling mein s lagta hai, aur dancers bahut hain: 'practise'.",
+   "wrong": {
+    "B": "c wala 'practice' cheez hai (dance practice). Action ke liye 'practise'.",
+    "C": "Dancers ek se zyada hain, isliye '-s' nahi: 'practise'."
+   }
+  },
+  "64": {
+   "why": "Yahan verb ke baad kuch nahi aata; hero khud letta hai, isliye 'lie': to lie on the track.",
+   "wrong": {
+    "A": "'scene' theek hai: film ka hissa hai. to ke baad wala action word dekho.",
+    "B": "'hero' theek hai: karne wala wahi hai. to ke baad wala word check karo.",
+    "D": "'track' theek hai: wahi jagah hai. to ke baad wala word dekho."
+   }
+  },
+  "65": {
+   "why": "'When you go' bolne wale se door jaana dikhata hai, isliye 'take'.",
+   "wrong": {
+    "A": "'bring' cheez ko bolne wale ki taraf laata hai. Aap door ja rahe ho, isliye 'take'.",
+    "B": "'borrow' matlab kisi se thodi der ke liye lena. Aap apna hi umbrella le ja rahe ho."
+   }
+  },
+  "66": {
+   "why": "Yeh ek jagah, Shimla, ki baat hai, isliye 'there'.",
+   "wrong": {
+    "A": "'their' matlab unka. Jagah ke liye 'there'.",
+    "C": "'they're' matlab 'they are'. Jagah ke liye 'there'."
+   }
+  },
+  "67": {
+   "why": "Ek o wala 'lose' matlab kisi ko ya kuch kho dena. Haath pakdo taaki woh kho na jaaye: don't 'lose' her.",
+   "wrong": {
+    "A": "Do o wala 'loose' matlab dheela. Kisi ke kho jaane ke liye 'lose'.",
+    "C": "don't ke baad action word simple rehta hai: don't 'lose'."
+   }
+  },
+  "68": {
+   "why": "Uncle ne apni car thodi der ke liye di, isliye 'lent'.",
+   "wrong": {
+    "B": "'borrowed' matlab kisi se liya. Humne borrow kiya; uncle ne 'lent' kiya.",
+    "C": "'last month' ke liye past form chahiye. 'lend' ka past 'lent' hai."
+   }
+  },
+  "69": {
+   "why": "'Told' ke baad insaan chahiye. Yahan koi insaan nahi, isliye 'said': The ticket checker said that...",
+   "wrong": {
+    "A": "'checker' theek hai: khabar usi ne di. Uske baad wala word dekho.",
+    "C": "'train' theek hai: baat usi ki ho rahi hai. Baat batane wala word check karo.",
+    "D": "'late' theek hai: yeh batata hai train kaisi thi. Baat batane wala word dekho."
+   }
+  },
+  "70": {
+   "why": "Balloon khud upar gaya, uske baad koi cheez nahi, isliye 'rise'. Uska past 'rose' hai.",
+   "wrong": {
+    "A": "'raised' ke baad koi cheez chahiye (raised the flag). Balloon khud upar gaya.",
+    "B": "Past mein 'rise' ko '-d' nahi lagta. Uska past form 'rose' hai."
+   }
+  },
+  "71": {
+   "why": "Mumbai aur Mangaluru and se jude do jagah hain, isliye 'between'.",
+   "wrong": {
+    "B": "'among' do se zyada ke group ke liye hai. Yahan sirf do shehar hain.",
+    "C": "'between' ke saath and aata hai, to nahi. Bolo 'between' Mumbai and Mangaluru."
+   }
+  },
+  "72": {
+   "why": "Yahan matlab 'you are' going hai, isliye apostrophe wala short form: you're going.",
+   "wrong": {
+    "B": "you are ke baad 'going' theek hai. Usse pehle wala word dekho.",
+    "C": "'carry' theek hai: yeh ek instruction hai. If ke baad wala word check karo.",
+    "D": "'warm' theek hai: yeh kapdon ke baare mein batata hai. If ke baad wala word dekho."
+   }
+  },
+  "73": {
+   "why": "Aap maalik se thodi der ke liye paise dene ko keh rahe ho, aur blank ke baad me hai: 'lend' me.",
+   "wrong": {
+    "A": "'borrow' matlab kisi se lena. Paise dene wala lend karta hai.",
+    "C": "Can you ke baad action word simple rehta hai. Aur dene wala 'lend' karta hai: lend me."
+   }
+  },
+  "74": {
+   "why": "Cash ek-ek karke nahi ginte (notes ginte hain), isliye 'less': 'less cash'.",
+   "wrong": {
+    "A": "'fewer' ek-ek karke ginne wali cheezon ke liye hai (fewer notes). Cash ke liye 'less'.",
+    "B": "'few' ginne wali cheezon ke liye hai (a few notes). Cash ke liye 'less'."
+   }
+  },
+  "75": {
+   "why": "Kuch hai, yeh batane ke liye 'There is' lagta hai: There is a big sale.",
+   "wrong": {
+    "A": "'Their' matlab unka. Kuch hai, yeh batane ke liye 'There is'.",
+    "C": "'They're' matlab 'they are': 'they are is' ka koi matlab nahi. 'There' lagao."
+   }
+  },
+  "76": {
+   "why": "I ke baad action word chahiye, aur action s wala 'advise' hai.",
+   "wrong": {
+    "B": "c wala 'advice' cheez hai (good advice). I ke baad action word lagao: 'advise'.",
+    "C": "'advice' cheez hai aur iska plural nahi hota. Action word 'advise' hai."
+   }
+  },
+  "77": {
+   "why": "Prices khud upar gaye, verb ke baad koi cheez nahi, isliye 'rose': prices rose by two rupees.",
+   "wrong": {
+    "A": "'Petrol' theek hai: yeh batata hai kaun se prices. Action word dekho.",
+    "B": "'prices' theek hai: yahi upar gaye. Action word check karo.",
+    "D": "'week' theek hai: yeh batata hai kab. prices ke baad wala action word dekho."
+   }
+  },
+  "78": {
+   "why": "'It's' matlab 'it is' (It's a good phone). 'Its' matlab uska (its price).",
+   "wrong": {
+    "A": "'Its a good phone' mein 'it is' chahiye, aur 'it's price' mein uska. Dono ulte ho gaye.",
+    "C": "'it's price' matlab 'it is price'. Phone ki price ke liye 'its'.",
+    "D": "'Its a good phone' mein 'it is' chahiye: It's, apostrophe ke saath."
+   }
+  },
+  "79": {
+   "why": "Group ki auratein bahut saari hain, do se zyada, isliye 'among'.",
+   "wrong": {
+    "A": "'between' do logon ya cheezon ke liye hai. Self-help group mein bahut auratein hain: 'among'.",
+    "B": "'shared in the women' nahi chalta. Group ke andar baantne ke liye 'among'."
+   }
+  },
+  "80": {
+   "why": "Yahan paise chale gaye, isliye ek o wala 'lose'. 'Loose' matlab dheela.",
+   "wrong": {
+    "A": "'people' theek hai: nuksaan unhi ka hota hai. Uske baad wala action word dekho.",
+    "C": "'money' theek hai: yahi kho jaata hai. Usse pehle wala word check karo.",
+    "D": "don't ke baad 'check' theek hai. people ke baad wala word dekho."
+   }
+  },
+  "81": {
+   "why": "Aap khud let rahe ho aur verb ke baad koi cheez nahi, isliye 'lie': lie on the bed.",
+   "wrong": {
+    "A": "'lay' ke baad koi cheez chahiye (lay the sheet). Khud letne ke liye 'lie'.",
+    "C": "to ke baad action word simple rehta hai: to 'lie', to 'lying' nahi."
+   }
+  },
+  "82": {
+   "why": "Yahan action word hai, isliye Indian spelling mein 'practise', aur Meera ek insaan hai: 'practises'.",
+   "wrong": {
+    "B": "c wala 'practice' cheez hai (yoga practice). Action ke liye 'practises'.",
+    "C": "Meera ek insaan hai, isliye action word ko '-s' lagta hai: 'practises'."
+   }
+  },
+  "83": {
+   "why": "Yahan matlab 'you are' looking tired hai, isliye short form: you're.",
+   "wrong": {
+    "A": "'your' matlab tumhara. Yahan 'you are' chahiye: you're.",
+    "B": "'you looking' mein are missing hai. 'you're' bolo, yaani 'you are'."
+   }
+  },
+  "84": {
+   "why": "the doctor's ke baad cheez chahiye, isliye c wala 'advice'.",
+   "wrong": {
+    "B": "'advise' action word hai (she advised me). Yahan cheez chahiye: 'advice'.",
+    "C": "'advice' ka plural nahi hota. Doctor ne ek salaah di."
+   }
+  },
+  "85": {
+   "why": "Sweets gin sakte hain, isliye 'fewer' sweets. Cola ek-ek karke nahi ginte, isliye 'less' cola.",
+   "wrong": {
+    "A": "Dono words ulte ho gaye. Sweets: 'fewer'. Cola ek drink hai: 'less'.",
+    "C": "'fewer cola' fit nahi hota: drink ek-ek karke nahi ginte. 'less' cola bolo."
+   }
+  },
+  "86": {
+   "why": "'a bad' ke baad cheez chahiye, yaani result, isliye 'effect': a bad effect on your mood.",
+   "wrong": {
+    "A": "'sleep' theek hai: neend ki kami hi wajah hai. bad ke baad wala word dekho.",
+    "B": "'bad' theek hai: yeh result ke baare mein batata hai. Uske baad wala word check karo.",
+    "D": "'mood' theek hai: yahi badalta hai. bad ke baad wala word dekho."
+   }
+  },
+  "87": {
+   "why": "Verb ke baad your arms aate hain, jinhe aap hilate ho, isliye 'raise': 'raise both arms'.",
+   "wrong": {
+    "A": "'rise' ke baad koi cheez nahi aati (the sun rises). Aap arms uthate ho: 'raise'.",
+    "B": "Instruction mein simple form aata hai: 'raise', 'rising' nahi."
+   }
+  },
+  "88": {
+   "why": "'Told' ke baad insaan chahiye. Yahan koi insaan nahi, isliye 'said': The doctor said that...",
+   "wrong": {
+    "A": "'doctor' theek hai: salaah unhone di. Baat batane wala word dekho.",
+    "C": "'should' theek hai: yeh salaah deta hai. doctor ke baad wala word check karo.",
+    "D": "'hours' theek hai: eight ek se zyada hai. doctor ke baad wala word dekho."
+   }
+  },
+  "89": {
+   "why": "Nadi khud upar aati hai, uske baad koi cheez nahi, isliye 'rise'. Nadi ek hai: 'rises'.",
+   "wrong": {
+    "A": "'raises' ke baad koi cheez chahiye (raises the price). Nadi khud upar aati hai.",
+    "B": "Nadi ek cheez hai, isliye action word ko '-s' lagta hai: 'rises'."
+   }
+  },
+  "90": {
+   "why": "Dadi chahti hain doodh unke paas aaye, bolne wale ki taraf, isliye 'bring': 'Bring me'.",
+   "wrong": {
+    "B": "'Take' cheez ko bolne wale se door le jaata hai. Dadi ko doodh apne paas chahiye: 'Bring'.",
+    "C": "'Lend' matlab thodi der ke liye dena. Doodh wapas nahi hota; Dadi ko woh laakar chahiye."
+   }
+  },
+  "91": {
+   "why": "Wheat farmers ka hai, isliye 'their'.",
+   "wrong": {
+    "A": "'there' jagah ke liye hai (over there) ya 'there is' ke liye. Kiska hai, iske liye 'their'.",
+    "C": "'they're' matlab 'they are', jo wheat se pehle fit nahi hota. 'their' lagao."
+   }
+  },
+  "92": {
+   "why": "Verb ke baad pipes aate hain, jo neeche rakhe ja rahe hain, isliye 'lay': 'lay the pipes'.",
+   "wrong": {
+    "B": "'lie' ke baad koi cheez nahi aati (lie down). Yahan verb ke baad pipes hain: 'lay'.",
+    "C": "will ke baad simple form: 'lay'. 'Laid' uska past hai."
+   }
+  },
+  "93": {
+   "why": "Farmers ek bada group hain, do se zyada, isliye 'among': popular among the farmers.",
+   "wrong": {
+    "A": "'seed' theek hai: yahi popular hai. popular ke baad wala word dekho.",
+    "B": "'popular' theek hai: bahut log ise pasand karte hain. Uske baad wala word check karo.",
+    "D": "'district' theek hai: yeh batata hai kahan. popular ke baad wala word dekho."
+   }
+  },
+  "94": {
+   "why": "Do o wala 'loose' matlab dheela. Isiliye bakri ko kaskar baandhna hai.",
+   "wrong": {
+    "A": "Ek o wala 'lose' action word hai: kuch kho dena. Dheele ke liye 'loose'.",
+    "B": "'losed' koi word nahi; 'lose' ka past 'lost' hai. Yahan 'loose' chahiye, yaani dheela."
+   }
+  },
+  "95": {
+   "why": "will ke baad action word chahiye, aur action 'affect' hai: kisi cheez ko badalna.",
+   "wrong": {
+    "A": "'effect' cheez hai, yaani result (a bad effect). will ke baad 'affect' lagao.",
+    "C": "'effects' matlab ek se zyada results, action nahi. will ke baad 'affect' lagao."
+   }
+  },
+  "96": {
+   "why": "'It's' matlab 'it is' (it is waiting). 'Its' matlab uska (its food).",
+   "wrong": {
+    "A": "Dono words ulte ho gaye: 'its waiting' mein 'it is' chahiye, aur 'it's food' mein 'its'.",
+    "B": "'it's food' matlab 'it is food'. Khaana gaay ka hai: its food."
+   }
+  }
+ }
+}

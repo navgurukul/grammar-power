@@ -1,0 +1,837 @@
+{
+ "title": "साधा भूतकाळ",
+ "lesson": {
+  "1": "जे काम past मध्ये सुरू झालं आणि संपलंही, त्यासाठी past simple वापरतात. बरोबर अनेकदा 'yesterday', 'last week', 'in 2020' किंवा 'two days ago' असा वेळ सांगणारा word असतो. Arjun played cricket yesterday.",
+  "2": "बहुतेक verbs ना '-ed' लावून past form बनतो: 'play' चं 'played', 'watch' चं 'watched'. Verb च्या शेवटी 'e' असेल तर फक्त '-d' लावा: 'like' चं 'liked'. 'Study' चं 'studied' ('y' ऐवजी 'i' येतो), आणि 'stop' सारख्या छोट्या words मध्ये शेवटचं letter double होतं: 'stopped'.",
+  "3": "बऱ्याच common verbs चं स्वतःचं वेगळं past form असतं, ते लक्षात ठेवावं लागतं: 'go' चं 'went', 'eat' चं 'ate', 'see' चं 'saw', 'buy' चं 'bought'. Past form सगळ्यांसाठी सारखाच असतो: I went, she went, they went.",
+  "4": "I, she, we, they सगळ्यांसोबत एकच past form (played, went, ate), आणि बरोबर yesterday, last week, two days ago: We went to Jaipur last Diwali.",
+  "5": "'Not' म्हणायचं असेल तर verb च्या simple form आधी 'didn't' लावा. प्रश्न विचारायचा असेल तर 'Did' ने सुरुवात करा. 'Did' आणि 'didn't' आधीच past दाखवतात, म्हणून त्यांच्यानंतर verb simple राहतो: She didn't go. Did you eat?",
+  "6": "didn't किंवा Did नंतर verb चं simple form (go, eat, come): Did you watch the match last night?",
+  "7": "अर्जुन काल क्रिकेट खेळला.",
+  "8": "आम्ही मागच्या दिवाळीत जयपूरला गेलो.",
+  "9": "तू नाश्ता केलास का? नाही, मी नाश्ता केला नाही.",
+  "10": "मीराने दोन आठवड्यांपूर्वी नवीन फोन घेतला.",
+  "11": "Past फक्त एकदाच दाखवा. 'Did she go?' म्हणा, 'Did she went?' नाही, आणि 'He didn't come' म्हणा, 'He didn't came' नाही.",
+  "12": "'Yesterday' किंवा 'last year' सारख्या संपलेल्या वेळेसोबत 'has' किंवा 'have' वापरू नका: 'I saw him yesterday' म्हणा, 'I have seen him yesterday' नाही. आणि 'two days ago' म्हणा, 'before two days' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "'Yesterday' ही past मधली संपलेली वेळ आहे, म्हणून 'play' ला '-ed' लागतो: 'played'.",
+   "wrong": {
+    "A": "'play' आत्तासाठी किंवा 'did' नंतर येतं. 'Yesterday' सोबत past form लागतो.",
+    "B": "'plays' आत्ताच्या सवयीसाठी आहे (he plays every day). 'Yesterday' म्हणजे past.",
+    "D": "'playing' च्या आधी 'was' लागतं. एकटं हे verb चं काम करू शकत नाही."
+   }
+  },
+  "2": {
+   "why": "'Last year' ही संपलेली वेळ आहे, म्हणून past form लागतो. 'Go' चं स्वतःचं past form आहे: 'went'.",
+   "wrong": {
+    "B": "'go' आत्तासाठी किंवा सवयींसाठी आहे. 'Last year' म्हणजे past, म्हणून 'went' म्हणा.",
+    "C": "'goes' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'We' आणि 'last year' सोबत 'went' म्हणा.",
+    "D": "'gone' 'have' किंवा 'has' नंतर येतं (we have gone). इथे ते एकटं येऊ शकत नाही."
+   }
+  },
+  "3": {
+   "why": "'Last week' ही संपलेली वेळ आहे, म्हणून past form वापरतो. 'Write' चं स्वतःचं past form आहे: 'wrote'.",
+   "wrong": {
+    "A": "'write' हे simple form आहे, आत्तासाठी किंवा 'did' नंतर. 'Last week' सोबत 'wrote'.",
+    "C": "'written' 'has', 'have' किंवा 'had' नंतर येतं. एकटं असताना past आहे 'wrote'.",
+    "D": "'writes' आत्ताच्या सवयीसाठी आहे. 'Last week' म्हणजे past."
+   }
+  },
+  "4": {
+   "why": "'Two days ago' past दाखवतं. 'Lose' ला '-ed' लागत नाही; त्याचं past form 'lost' आहे.",
+   "wrong": {
+    "A": "'losed' मध्ये '-ed' लावलं, पण 'lose' चं स्वतःचं past form आहे: 'lost'.",
+    "B": "'lose' आत्तासाठी किंवा सवयींसाठी आहे. 'Two days ago' सोबत past form लागतो."
+   }
+  },
+  "5": {
+   "why": "'Did' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: Did you watch?",
+   "wrong": {
+    "A": "'watched' past दोनदा दाखवतं. 'Did' हे काम आधीच करतं, म्हणून 'watch' वापरा.",
+    "C": "'watching' 'did' नंतर येऊ शकत नाही. Did नंतर simple form: 'watch'.",
+    "D": "'watches' ला '-s' आहे, पण 'did' नंतर verb ला कोणतंही ending लागत नाही."
+   }
+  },
+  "6": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: 'didn't come'.",
+   "wrong": {
+    "B": "'came' past दोनदा दाखवतं. 'Didn't' हे काम आधीच करतं, म्हणून 'come' वापरा.",
+    "C": "'comes' ला '-s' आहे, पण 'didn't' नंतर verb ला कोणतंही ending लागत नाही.",
+    "D": "'coming' 'didn't' नंतर येऊ शकत नाही. Simple form वापरा: 'come'."
+   }
+  },
+  "7": {
+   "why": "'Yesterday' म्हणजे past, म्हणून प्रश्नात 'did' येतं, मग simple form: 'did you reach'.",
+   "wrong": {
+    "A": "'do' आत्ताबद्दल किंवा सवयींबद्दल विचारतं. 'Yesterday' सोबत 'did'.",
+    "C": "'does' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'You' आणि 'yesterday' सोबत 'did' वापरा.",
+    "D": "'have' नंतर 'reached' लागतं, आणि ते 'yesterday' सोबत जात नाही. 'Did' वापरा."
+   }
+  },
+  "8": {
+   "why": "'Buy' ला '-ed' लागत नाही. त्याचं स्वतःचं past form 'bought' आहे, म्हणून she bought a new dress.",
+   "wrong": {
+    "A": "'buyed' मध्ये '-ed' लावलं, पण 'buy' चं स्वतःचं past form आहे: 'bought'.",
+    "B": "'boughted' past दोनदा दाखवतं. 'Bought' आधीच past आहे, म्हणून '-ed' नको."
+   }
+  },
+  "9": {
+   "why": "Past चा प्रश्न 'Did' ने सुरू होतो, आणि 'did' नंतर verb simple राहतो: 'go'.",
+   "wrong": {
+    "A": "'went' past दोनदा दाखवतं. 'Did' नंतर simple form वापरा: 'go'.",
+    "C": "'Does' आत्तासाठी आहे, आणि 'went' past आहे. दोन्ही एकत्र येऊ शकत नाहीत.",
+    "D": "'goes' ला '-s' आहे, पण 'did' नंतर verb ला कोणतंही ending लागत नाही."
+   }
+  },
+  "10": {
+   "why": "'Yesterday' ही संपलेली वेळ आहे, म्हणून 'meet' चं past form लागेल: 'met'.",
+   "wrong": {
+    "A": "'Yesterday' बरोबर आहे: तेच सांगतं की गोष्ट past ची आहे. Verb बघा.",
+    "C": "'old' बरोबर आहे: ते friend बद्दल सांगतं. 'I' नंतरचा verb बघा.",
+    "D": "'station' बरोबर आहे: ते कुठे ते सांगतं. 'I' नंतरचा verb बघा."
+   }
+  },
+  "11": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: 'didn't see'.",
+   "wrong": {
+    "A": "'They' बरोबर आहे: तीच माणसं आहेत. Didn't नंतरचा word बघा.",
+    "C": "'the' 'film' च्या आधी बरोबर आहे. 'Didn't' नंतरचा verb बघा.",
+    "D": "'film' बरोबर आहे: काय पाहिलं ते सांगतं. Didn't नंतरचा word बघा."
+   }
+  },
+  "12": {
+   "why": "'Teach' ला '-ed' लागत नाही. त्याचं past form 'taught' आहे: My father taught me.",
+   "wrong": {
+    "A": "'My' बरोबर आहे: कोणाचे father ते सांगतं. Verb बघा.",
+    "B": "'father' बरोबर आहे: तेच शिकवणारे आहेत. त्यांच्यानंतरचा verb बघा.",
+    "D": "'ride' बरोबर आहे: 'to' नंतर simple form च येतं. 'Teached' कडे बघा."
+   }
+  },
+  "13": {
+   "why": "'कल ... नहीं पी' म्हणजे कालची गोष्ट, म्हणून 'not' साठी 'didn't', मग simple form: 'didn't drink'.",
+   "wrong": {
+    "A": "'don't' आत्तासाठी किंवा सवयींसाठी आहे. 'Yesterday' सोबत 'didn't'.",
+    "C": "'drank' past दोनदा दाखवतं. 'Didn't' नंतर 'drink' वापरा.",
+    "D": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'drink'."
+   }
+  },
+  "14": {
+   "why": "'Sing' चं स्वतःचं past form आहे, 'sang'. 'Sung' फक्त 'has', 'have' किंवा 'had' नंतर येतं.",
+   "wrong": {
+    "B": "'sung' च्या आधी 'has', 'have' किंवा 'had' लागतं (she has sung). एकटं असताना past आहे 'sang'.",
+    "C": "'singed' मध्ये '-ed' लावलं, पण 'sing' चं स्वतःचं past form आहे: 'sang'.",
+    "D": "Has नंतर 'sung' लागतं ('has' sung), आणि ते past simple नाही. एकच word वापरा: 'sang'."
+   }
+  },
+  "15": {
+   "why": "'Last night' ही संपलेली वेळ आहे, म्हणून past simple वापरतो: 'finished', 'have' शिवाय.",
+   "wrong": {
+    "A": "'have finished' past ला आत्ताशी जोडतं, म्हणून 'last night' सारख्या संपलेल्या वेळेसोबत येत नाही.",
+    "B": "'finish' आत्तासाठी किंवा सवयींसाठी आहे. 'Last night' सोबत '-ed' वाला form लागतो.",
+    "C": "'had finish' दोन forms मिसळतं, आणि इथे 'had' ची गरज नाही. फक्त 'finished' म्हणा."
+   }
+  },
+  "16": {
+   "why": "'Yesterday' ही संपलेली वेळ आहे, म्हणून 'cook' ला '-ed' लागतो: 'cooked'.",
+   "wrong": {
+    "A": "'cook' आत्तासाठी किंवा 'did' नंतर येतं. 'Yesterday' सोबत past form लागतो.",
+    "B": "'cooks' आत्ताच्या सवयीसाठी आहे (she cooks every day). 'Yesterday' म्हणजे past."
+   }
+  },
+  "17": {
+   "why": "'Last night' म्हणजे past. 'Drink' ला '-ed' लागत नाही; त्याचं past form 'drank' आहे.",
+   "wrong": {
+    "B": "'drinked' मध्ये '-ed' लावलं, पण 'drink' चं स्वतःचं past form आहे: 'drank'.",
+    "C": "'drink' आत्तासाठी किंवा सवयींसाठी आहे. 'Last night' सोबत 'drank'."
+   }
+  },
+  "18": {
+   "why": "'Made' सांगतं की गोष्ट past ची आहे. 'Fry' च्या शेवटी consonant + 'y' आहे, म्हणून 'y' ऐवजी 'i' येतो: 'fried'.",
+   "wrong": {
+    "A": "'fry' आत्तासाठी 'I', 'you', 'we', 'they' सोबत येतं. 'Made' सांगतं की गोष्ट past ची आहे.",
+    "B": "'fryed' मध्ये 'y' तसाच राहिला. Consonant नंतर '-ed' च्या आधी 'y' चा 'i' करा: 'fried'."
+   }
+  },
+  "19": {
+   "why": "'Last Diwali' म्हणजे past. 'Make' ला '-ed' लागत नाही; त्याचं past form 'made' आहे.",
+   "wrong": {
+    "A": "'Dadi' बरोबर आहे: त्याच स्वयंपाक करणाऱ्या आहेत. Verb बघा.",
+    "C": "'halwa' बरोबर आहे: तेच त्यांनी बनवलं. Dadi नंतरचा word बघा.",
+    "D": "'last' बरोबर आहे: 'last Diwali' past दाखवतं. Verb बघा."
+   }
+  },
+  "20": {
+   "why": "'Before you served it' ही past ची गोष्ट आहे, म्हणून प्रश्न 'Did' ने सुरू होतो, मग simple form: 'add'.",
+   "wrong": {
+    "A": "'Do' आत्ताबद्दल किंवा सवयींबद्दल विचारतं. 'Served' दाखवतं की हे past आहे, म्हणून 'Did'.",
+    "B": "'Does' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'You' सोबत, past मध्ये, 'Did' वापरा."
+   }
+  },
+  "21": {
+   "why": "Past मध्ये 'not' साठी 'didn't' वापरतात, आणि 'didn't' नंतर verb simple राहतो: 'didn't like'.",
+   "wrong": {
+    "A": "'liked' past दोनदा दाखवतं. 'Didn't' नंतर 'like' वापरा.",
+    "B": "'don't' आत्तासाठी आहे, आणि 'liked' past आहे. दोन्ही एकत्र येऊ शकत नाहीत.",
+    "C": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'like'."
+   }
+  },
+  "22": {
+   "why": "'Last Sunday' एक संपलेली वेळ सांगतं, आणि 'baked' हे past form आहे, म्हणून हे past simple आहे.",
+   "wrong": {
+    "B": "'has baked' past ला आत्ताशी जोडतं आणि कोणतीही संपलेली वेळ सांगत नाही.",
+    "C": "'bakes' आणि 'every Sunday' म्हणजे ही तिच्या आत्ताच्या आयुष्यातली सवय आहे."
+   }
+  },
+  "23": {
+   "why": "गोष्ट past मध्ये आहे ('turned'), म्हणून 'whistle' लाही '-d' लागेल: the cooker whistled.",
+   "wrong": {
+    "B": "'times' बरोबर आहे: three times, एकापेक्षा जास्त. पहिला verb बघा.",
+    "C": "'turned' बरोबर आहे: ते गोष्टीसारखंच past मध्ये आहे. पहिला verb बघा.",
+    "D": "'gas' बरोबर आहे: मी काय बंद केलं ते सांगतं. 'Cooker' नंतरचा word बघा."
+   }
+  },
+  "24": {
+   "why": "'Last night' ही संपलेली वेळ आहे, म्हणून 'download' ला '-ed' लागतो: 'downloaded'.",
+   "wrong": {
+    "B": "'downloads' आत्ताच्या सवयीसाठी आहे. 'Last night' म्हणजे past.",
+    "C": "'download' आत्तासाठी किंवा 'did' नंतर येतं. 'Last night' सोबत '-ed' वाला form लागतो."
+   }
+  },
+  "25": {
+   "why": "'Broke' दाखवतं की हे past आहे. 'Drop' सारख्या छोट्या words मध्ये '-ed' च्या आधी शेवटचं letter double होतं: 'dropped'.",
+   "wrong": {
+    "A": "'drop' आत्तासाठी किंवा 'did' नंतर येतं. 'Broke' दाखवतं की हे past आहे.",
+    "B": "'droped' मध्ये 'p' double झाला नाही. 'Drop' आणि 'stop' सारख्या छोट्या words मध्ये तो double होतो: 'dropped'."
+   }
+  },
+  "26": {
+   "why": "'Yesterday' म्हणजे past. 'Send' ला '-ed' लागत नाही; त्याचं past form 'sent' आहे.",
+   "wrong": {
+    "A": "'Yesterday' बरोबर आहे: तोच past चा clue आहे. Verb बघा.",
+    "C": "'file' बरोबर आहे: तीच 'Kabir' ने पाठवली. Kabir नंतरचा word बघा.",
+    "D": "'WhatsApp' बरोबर आहे: कसं ते सांगतं. 'Kabir' नंतरचा verb बघा."
+   }
+  },
+  "27": {
+   "why": "'Last week' म्हणजे past. 'Write' चं स्वतःचं past form आहे: 'wrote'.",
+   "wrong": {
+    "A": "'writes' आत्ताच्या सवयीसाठी आहे. 'Last week' सोबत past form लागतो.",
+    "B": "'writed' मध्ये '-ed' लावलं, पण 'write' चं स्वतःचं past form आहे: 'wrote'."
+   }
+  },
+  "28": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: 'start'.",
+   "wrong": {
+    "B": "'started' past दोनदा दाखवतं. 'Didn't' नंतर 'start' वापरा.",
+    "C": "'starts' ला '-s' आहे, पण 'didn't' नंतर verb ला कोणतंही ending लागत नाही."
+   }
+  },
+  "29": {
+   "why": "Past चा प्रश्न 'Did' ने सुरू होतो, आणि 'Did' नंतर verb simple राहतो: Did you pay?",
+   "wrong": {
+    "A": "'paid' past दोनदा दाखवतं. 'Did' हे काम आधीच करतं, म्हणून 'pay' वापरा.",
+    "B": "'Do' आत्तासाठी आहे, आणि 'paid' past आहे. दोन्ही एकत्र येऊ शकत नाहीत.",
+    "C": "'payed' मध्ये दोन अडचणी आहेत: 'Did' नंतर 'pay' लागतं, आणि तसंही 'pay' चं past 'paid' आहे."
+   }
+  },
+  "30": {
+   "why": "'Forget' चं स्वतःचं past form आहे, 'forgot'. 'Forgotten' फक्त 'has', 'have' किंवा 'had' नंतर येतं.",
+   "wrong": {
+    "A": "'forgetted' मध्ये '-ed' लावलं, पण 'forget' चं स्वतःचं past form आहे: 'forgot'.",
+    "C": "'forgotten' च्या आधी 'has' किंवा 'had' लागतं. एकटं असताना past आहे 'forgot'."
+   }
+  },
+  "31": {
+   "why": "'Two hours ago' ही संपलेली वेळ आहे, म्हणून फक्त past simple: Ananya fixed, 'has' शिवाय.",
+   "wrong": {
+    "B": "'fixed' हे बरोबर past form आहे. अडचण त्याच्या आधीच्या word मध्ये आहे.",
+    "C": "'router' बरोबर आहे: तिने काय दुरुस्त केलं ते सांगतं. 'Ananya' नंतरचा word बघा.",
+    "D": "'hours' बरोबर आहे: 'two hours ago' हा वेळेचा clue आहे. 'Ananya' नंतरचा word बघा."
+   }
+  },
+  "32": {
+   "why": "'In 2023' ही संपलेली वेळ आहे, म्हणून 'complete' ला '-d' लागतो: 'completed'.",
+   "wrong": {
+    "A": "'completes' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'I' आणि '2023' सोबत 'completed' म्हणा.",
+    "B": "'complete' आत्तासाठी किंवा 'did' नंतर येतं. 'In 2023' म्हणजे past."
+   }
+  },
+  "33": {
+   "why": "'Last year' ही संपलेली वेळ आहे, म्हणून 'work' ला '-ed' लागतो: 'worked'.",
+   "wrong": {
+    "B": "'works' त्याच्या आत्ताच्या नोकरीसाठी आहे. 'Last year' म्हणजे past.",
+    "C": "'working' च्या आधी 'was' लागतं. एकटं हे verb चं काम करू शकत नाही."
+   }
+  },
+  "34": {
+   "why": "'Last month' म्हणजे past. 'Give' चं स्वतःचं past form आहे: 'gave'.",
+   "wrong": {
+    "A": "'Last' बरोबर आहे: 'last month' हा वेळेचा clue आहे. Verb बघा.",
+    "C": "'first' बरोबर आहे: कोणता interview ते सांगतं. 'I' नंतरचा word बघा.",
+    "D": "'company' बरोबर आहे: कुठे ते सांगतं. 'I' नंतरचा verb बघा."
+   }
+  },
+  "35": {
+   "why": "'Yesterday' ही past मधली संपलेली वेळ आहे, म्हणून 'ask' ला '-ed' लागतो: 'asked'.",
+   "wrong": {
+    "B": "'ask' आत्तासाठी किंवा 'did' नंतर येतं. 'Yesterday' सोबत 'asked'.",
+    "C": "'asks' आत्ताच्या सवयीसाठी आहे. 'Yesterday' सोबत past form लागतो."
+   }
+  },
+  "36": {
+   "why": "मागची job सोडणं past मध्ये संपलं आहे, म्हणून प्रश्नात 'did', मग simple form: 'leave'.",
+   "wrong": {
+    "A": "'do' आत्ताच्या सवयींबद्दल विचारतं. मागची job सोडणं ही past ची गोष्ट आहे.",
+    "B": "'does' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'You' सोबत, past मध्ये, 'did' वापरा."
+   }
+  },
+  "37": {
+   "why": "'Last year' म्हणजे past. 'Lead' चं स्वतःचं past form आहे, 'led' (हा 'red' सारखा उच्चारतात).",
+   "wrong": {
+    "B": "'leaded' मध्ये '-ed' लावलं, पण 'lead' चं स्वतःचं past form आहे: 'led'.",
+    "C": "'lead' आत्तासाठी आहे. 'Last year' सोबत past form लागतो: 'led'."
+   }
+  },
+  "38": {
+   "why": "'In May' ही एक संपलेली वेळ आहे, म्हणून उत्तर past simple मध्ये: I finished, 'have' शिवाय.",
+   "wrong": {
+    "A": "'have finished' 'in May' सारख्या संपलेल्या वेळेसोबत येत नाही.",
+    "C": "'finish' आत्तासाठी किंवा सवयींसाठी आहे. प्रश्न past बद्दल आहे."
+   }
+  },
+  "39": {
+   "why": "प्रश्न 'Did' ने सुरू होतो, जो आधीच past दाखवतो, म्हणून verb simple राहतो: 'tell'.",
+   "wrong": {
+    "A": "'Did' past च्या प्रश्नासाठी बरोबर आहे. अडचण 'interviewer' नंतरच्या verb मध्ये आहे.",
+    "B": "'interviewer' बरोबर आहे: आपण त्याच्याबद्दल विचारतोय. 'Told' कडे बघा.",
+    "D": "'same' बरोबर आहे: 'the same day' कधी ते सांगतं. Verb बघा."
+   }
+  },
+  "40": {
+   "why": "'In 2023' ही संपलेली वेळ आहे, म्हणून 'land' ला '-ed' लागतो: 'landed'.",
+   "wrong": {
+    "A": "'land' आत्तासाठी किंवा 'did' नंतर येतं. '2023' सोबत past form लागतो.",
+    "B": "'lands' आत्तासाठी किंवा सवयीसाठी आहे. 'In 2023' म्हणजे past."
+   }
+  },
+  "41": {
+   "why": "'Last month' म्हणजे past, म्हणून 'plant' ला '-ed' लागतो: 'planted', अगदी 'watched' सारखं.",
+   "wrong": {
+    "B": "'plant' आत्तासाठी किंवा 'did' नंतर येतं. 'Watched' दाखवतं की गोष्ट past ची आहे.",
+    "C": "'plants' आत्ताच्या सवयीसाठी आहे. 'Last month' म्हणजे past."
+   }
+  },
+  "42": {
+   "why": "'Yesterday' ही past मधली संपलेली वेळ आहे, म्हणून 'rain' ला '-ed' लागतो: it rained.",
+   "wrong": {
+    "A": "'Yesterday' बरोबर आहे: तोच past चा clue आहे. Verb बघा.",
+    "C": "'heavily' बरोबर आहे: कसं ते सांगतं. It नंतरचा word बघा.",
+    "D": "'hours' बरोबर आहे: six म्हणजे एकापेक्षा जास्त. Verb बघा."
+   }
+  },
+  "43": {
+   "why": "गोष्ट past मध्ये आहे ('saw'). 'Think' चं स्वतःचं past form आहे: 'thought'.",
+   "wrong": {
+    "A": "'thinked' मध्ये '-ed' लावलं, पण 'think' चं स्वतःचं past form आहे: 'thought'.",
+    "B": "'thinks' आत्तासाठी आहे. 'Saw' दाखवतं की गोष्ट past ची आहे."
+   }
+  },
+  "44": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: 'find'.",
+   "wrong": {
+    "B": "'found' past दोनदा दाखवतं. 'Didn't' नंतर 'find' वापरा.",
+    "C": "'finding' 'didn't' नंतर येऊ शकत नाही. Simple form वापरा: 'find'."
+   }
+  },
+  "45": {
+   "why": "'Yesterday' म्हणजे past. 'Study' च्या शेवटी consonant + 'y' आहे, म्हणून '-ed' च्या आधी 'y' ऐवजी 'i': 'studied'.",
+   "wrong": {
+    "A": "'studyed' मध्ये 'y' तसाच राहिला. Consonant नंतर 'y' चा 'i' करा: 'studied'.",
+    "B": "'study' आत्तासाठी किंवा सवयींसाठी आहे. 'Yesterday' सोबत past form लागतो.",
+    "C": "'did studied' past दोनदा दाखवतं. एक past word पुरे: 'studied'."
+   }
+  },
+  "46": {
+   "why": "Past च्या प्रश्नात the rocket च्या आधी 'did' लागतं, आणि मग simple form: 'go'.",
+   "wrong": {
+    "A": "हिंदी-मराठीत प्रश्नातही नेहमीचा क्रम राहतो, पण English मध्ये the rocket च्या आधी 'did' लागतं.",
+    "C": "'did ... went' past दोनदा दाखवतं. 'Did' नंतर 'go' वापरा."
+   }
+  },
+  "47": {
+   "why": "'Did' आधीच past दाखवतं, म्हणून verb simple राहतो: When did she fly?",
+   "wrong": {
+    "A": "'When' बरोबर आहे: ते वेळ विचारतं. नावानंतरचा verb बघा.",
+    "B": "'did' past च्या प्रश्नासाठी बरोबर आहे. अडचण 'Kalpana Chawla' नंतरच्या word मध्ये आहे.",
+    "D": "'first' बरोबर आहे: 'the first time' बरोबर आहे. 'Flew' कडे बघा."
+   }
+  },
+  "48": {
+   "why": "'In 2011' ही संपलेली वेळ आहे. 'Win' चं स्वतःचं past form आहे: 'won'.",
+   "wrong": {
+    "B": "'win' आत्तासाठी किंवा 'did' नंतर येतं. '2011' म्हणजे past.",
+    "C": "'wins' आत्ताच्या सवयीसाठी किंवा fact साठी आहे. '2011' सोबत 'won'."
+   }
+  },
+  "49": {
+   "why": "'Raised' हे 'raise' चं past form आहे (raise + d), म्हणून ते आधीच घडलेली गोष्ट सांगतं.",
+   "wrong": {
+    "A": "'raises' present आहे: umpire आत्ता किंवा नेहमी काय करतो.",
+    "C": "'is raising' म्हणजे तो आत्ता हे करतोय."
+   }
+  },
+  "50": {
+   "why": "'Last night' म्हणजे past. 'Take' चं स्वतःचं past form आहे: 'took'.",
+   "wrong": {
+    "A": "'Last' बरोबर आहे: 'last night' past दाखवतं. Verb बघा.",
+    "C": "'wickets' बरोबर आहे: four म्हणजे एकापेक्षा जास्त. 'Bowler' नंतरचा word बघा.",
+    "D": "'overs' बरोबर आहे: two म्हणजे एकापेक्षा जास्त. Verb बघा."
+   }
+  },
+  "51": {
+   "why": "'Yesterday' म्हणजे past. 'Hit' past मध्येही तसाच राहतो: 'hit' today, 'hit' yesterday.",
+   "wrong": {
+    "A": "'hits' आत्ताच्या सवयीसाठी आहे. 'Yesterday' सोबत past form लागतो.",
+    "B": "'hitted' मध्ये '-ed' लावलं, पण 'hit' past मध्ये बदलत नाही: 'hit'."
+   }
+  },
+  "52": {
+   "why": "'Yesterday' म्हणजे past, म्हणून प्रश्न 'Did' ने सुरू होतो, मग simple form: 'bowl'.",
+   "wrong": {
+    "A": "'Do' आत्तासाठी 'I', 'you', 'we', 'they' सोबत येतं. 'Harpreet' आणि 'yesterday' सोबत 'Did'.",
+    "B": "'Does' आत्ताच्या सवयींबद्दल विचारतं. 'Yesterday' सोबत 'Did'."
+   }
+  },
+  "53": {
+   "why": "Past मध्ये 'not' साठी 'didn't' वापरतात, आणि त्यानंतर verb simple राहतो: 'didn't win'.",
+   "wrong": {
+    "A": "'won' past दोनदा दाखवतं. 'Didn't' नंतर 'win' वापरा.",
+    "B": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'win'.",
+    "C": "'doesn't' आत्तासाठी आहे, आणि 'won' past आहे. Past चं 'not' म्हणजे 'didn't win'."
+   }
+  },
+  "54": {
+   "why": "जेव्हा 'who' च काम करणारा असतो, तेव्हा 'did' ची गरज नाही: Who scored the most runs?",
+   "wrong": {
+    "A": "'did scored' past दोनदा दाखवतं, आणि runs काढणाऱ्याबद्दलच्या 'who'-प्रश्नात 'did' लागत नाही.",
+    "B": "'score' हे simple form आहे, आत्तासाठी. कालच्या match साठी 'scored' लागतं."
+   }
+  },
+  "55": {
+   "why": "हिंदीत 'do saal pehle' (दोन वर्षांपूर्वी) म्हणतात, पण English मध्ये वेळेनंतर 'ago' येतं: 'two years ago'.",
+   "wrong": {
+    "B": "'cousin' बरोबर आहे: तोच खेळणारा आहे. सुरुवातीचे वेळेचे words बघा.",
+    "C": "'played' हे बरोबर past form आहे. पहिला word बघा.",
+    "D": "'team' बरोबर आहे: तो कोणासाठी खेळला ते सांगतं. पहिला word बघा."
+   }
+  },
+  "56": {
+   "why": "'Had to go back' past दाखवतं. 'Leave' चं स्वतःचं past form आहे: 'left'.",
+   "wrong": {
+    "A": "'leaved' मध्ये '-ed' लावलं, पण 'leave' चं स्वतःचं past form आहे: 'left'.",
+    "C": "'leaves' आत्ताच्या सवयीसाठी आहे. 'Had to go back' म्हणजे past."
+   }
+  },
+  "57": {
+   "why": "'Last Friday' म्हणजे past. 'Dance' च्या शेवटी 'e' आहे, म्हणून फक्त '-d' लागतो: 'danced'.",
+   "wrong": {
+    "A": "'dance' आत्तासाठी किंवा 'did' नंतर येतं. 'Last Friday' सोबत past form लागतो.",
+    "B": "'dances' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'We' आणि 'last Friday' सोबत 'danced' म्हणा."
+   }
+  },
+  "58": {
+   "why": "'Yesterday' म्हणजे past. 'Study' च्या शेवटी consonant + 'y' आहे, म्हणून त्याचं 'studied' होतं.",
+   "wrong": {
+    "A": "'Ayesha' बरोबर आहे: तीच अभ्यास करणारी आहे. Verb बघा.",
+    "C": "'hours' बरोबर आहे: six म्हणजे एकापेक्षा जास्त. 'Ayesha' नंतरचा word बघा.",
+    "D": "'exam' बरोबर आहे: ती कशाची तयारी करत होती ते सांगतं. Verb बघा."
+   }
+  },
+  "59": {
+   "why": "Past मध्ये 'not' साठी 'didn't' वापरतात, आणि didn't नंतर verb simple राहतो: 'didn't sell'.",
+   "wrong": {
+    "B": "'sold' past दोनदा दाखवतं. 'Didn't' नंतर 'sell' वापरा.",
+    "C": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'sell'."
+   }
+  },
+  "60": {
+   "why": "'Yesterday' म्हणजे past. 'Stop' सारख्या छोट्या words मध्ये '-ed' च्या आधी शेवटचं letter double होतं: 'stopped'.",
+   "wrong": {
+    "A": "'stoped' मध्ये 'p' double झाला नाही. 'Stop' आणि 'plan' सारख्या छोट्या words मध्ये तो double होतो: 'stopped'.",
+    "B": "'stop' आत्तासाठी किंवा 'did' नंतर येतं. 'Yesterday' सोबत 'stopped'."
+   }
+  },
+  "61": {
+   "why": "Past चा प्रश्न बनवताना 'Kiran' च्या आधी 'Did' लावा आणि simple form वापरा: Did Kiran pass?",
+   "wrong": {
+    "A": "हिंदी-मराठीत प्रश्नातही नेहमीचा क्रम राहतो, पण English मध्ये 'Kiran' च्या आधी 'Did' येतं.",
+    "B": "'Does' आत्तासाठी आहे, आणि 'passed' past आहे. दोन्ही एकत्र येऊ शकत नाहीत.",
+    "C": "'passed' past दोनदा दाखवतं. 'Did' नंतर 'pass' वापरा."
+   }
+  },
+  "62": {
+   "why": "'Two days ago' ही संपलेली वेळ आहे, म्हणून past simple: 'met', 'have' शिवाय.",
+   "wrong": {
+    "A": "'have met' past ला आत्ताशी जोडतं, म्हणून 'two days ago' सोबत येत नाही.",
+    "C": "'meet' आत्तासाठी किंवा 'did' नंतर येतं. 'Ago' सोबत past form लागतो."
+   }
+  },
+  "63": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून verb simple राहतो: 'didn't go'.",
+   "wrong": {
+    "A": "'roommate' बरोबर आहे: कोण ते सांगतं. Didn't नंतरचा word बघा.",
+    "C": "'home' बरोबर आहे: 'go home' मध्ये 'to' लागत नाही. Verb बघा.",
+    "D": "'exams' बरोबर आहे: कारण सांगतं. Didn't नंतरचा word बघा."
+   }
+  },
+  "64": {
+   "why": "'Yesterday' ही संपलेली वेळ आहे, म्हणून 'start' ला '-ed' लागतो: 'started'.",
+   "wrong": {
+    "B": "'start' आत्तासाठी किंवा 'did' नंतर येतं. 'Yesterday' सोबत past form लागतो.",
+    "C": "'starts' आत्ताच्या timetable किंवा सवयीसाठी आहे. 'Yesterday' म्हणजे past."
+   }
+  },
+  "65": {
+   "why": "'Last Monday' म्हणजे past. 'Send' चं स्वतःचं past form आहे: 'sent'.",
+   "wrong": {
+    "B": "'send' आत्तासाठी किंवा 'did' नंतर येतं. 'Last Monday' सोबत 'sent'.",
+    "C": "'sended' मध्ये '-ed' लावलं, पण 'send' चं स्वतःचं past form आहे: 'sent'."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' ही past मधली संपलेली वेळ आहे, म्हणून 'reach' ला '-ed' लागतो: I reached.",
+   "wrong": {
+    "A": "'reach' आत्तासाठी किंवा सवयींसाठी आहे. 'Yesterday' सोबत past form लागतो.",
+    "B": "'reaches' आत्तासाठी 'he', 'she', 'it' सोबत येतं, आणि 'yesterday' सोबत past form लागतो."
+   }
+  },
+  "67": {
+   "why": "'Went to spam' past दाखवतं. Past चं 'not' म्हणजे 'didn't', मग simple form: 'didn't see'.",
+   "wrong": {
+    "A": "'saw' past दोनदा दाखवतं. 'Didn't' नंतर 'see' वापरा.",
+    "C": "'don't' आत्तासाठी आहे, आणि 'saw' past आहे. दोन्ही एकत्र येऊ शकत नाहीत."
+   }
+  },
+  "68": {
+   "why": "'Last year's party' ही past ची गोष्ट आहे, म्हणून प्रश्नात 'did', मग simple form: 'spend'.",
+   "wrong": {
+    "A": "'does' आत्ताबद्दल किंवा सवयींबद्दल विचारतं. मागच्या वर्षीच्या party साठी 'did'.",
+    "B": "'was' सोबत '-ing' वाला word लागतो (was spending). 'Spend' सोबत 'did' ने विचारा."
+   }
+  },
+  "69": {
+   "why": "'Plan' हा छोटा word आहे ज्याच्या शेवटी एक vowel + 'n' आहे, म्हणून '-ed' च्या आधी 'n' double होतो: 'planned'.",
+   "wrong": {
+    "A": "'team' बरोबर आहे: तीच planning करणारी आहे. Verb बघा.",
+    "C": "'launch' बरोबर आहे: त्यांनी काय plan केलं ते सांगतं. Verb बघा.",
+    "D": "'weeks' बरोबर आहे: three म्हणजे एकापेक्षा जास्त. 'Team' नंतरचा word बघा."
+   }
+  },
+  "70": {
+   "why": "'In 2022' ही संपलेली वेळ आहे, म्हणून past simple: 'joined', 'has' शिवाय.",
+   "wrong": {
+    "B": "'has joined' past ला आत्ताशी जोडतं, म्हणून '2022' सारख्या संपलेल्या वर्षासोबत येत नाही.",
+    "C": "'joins' आत्तासाठी किंवा एखाद्या plan साठी आहे. '2022' म्हणजे past."
+   }
+  },
+  "71": {
+   "why": "आत्तापासून मागे मोजताना English मध्ये वेळेनंतर 'ago' येतं: 'two months ago'.",
+   "wrong": {
+    "A": "हिंदीत 'do mahine pehle' (दोन महिन्यांपूर्वी) म्हणतात, पण English मध्ये 'two months ago' म्हणतात, 'before two months' नाही.",
+    "B": "'since' सोबत सुरुवातीचा point लागतो (since March), आणि ते 'has' किंवा 'have' सोबत येतं, 'got' सोबत नाही."
+   }
+  },
+  "72": {
+   "why": "'Last Sunday' म्हणजे past. 'See' चं स्वतःचं past form आहे: 'saw'.",
+   "wrong": {
+    "B": "'see' आत्तासाठी किंवा 'did' नंतर येतं. 'Last Sunday' सोबत 'saw'.",
+    "C": "'seen' 'has', 'have' किंवा 'had' नंतर येतं. एकटं असताना past आहे 'saw'."
+   }
+  },
+  "73": {
+   "why": "'Sang' दाखवतं की गोष्ट past ची आहे. 'Clap' सारख्या छोट्या words मध्ये शेवटचं letter double होतं: 'clapped'.",
+   "wrong": {
+    "A": "'clap' आत्तासाठी किंवा 'did' नंतर येतं. 'Sang' दाखवतं की हे past आहे.",
+    "B": "'claps' आत्तासाठी आहे. 'Sang' मुळे गोष्ट past मध्ये आहे."
+   }
+  },
+  "74": {
+   "why": "'Last night' ही past मधली संपलेली वेळ आहे, म्हणून 'watch' ला '-ed' लागतो: 'watched'.",
+   "wrong": {
+    "A": "'Last' बरोबर आहे: 'last night' हा past चा clue आहे. Verb बघा.",
+    "C": "'episodes' बरोबर आहे: three म्हणजे एकापेक्षा जास्त. 'Sister' नंतरचा word बघा.",
+    "D": "'show' बरोबर आहे: तिने काय पाहिलं ते सांगतं. Verb बघा."
+   }
+  },
+  "75": {
+   "why": "'Yesterday' म्हणजे past. 'Sing' चं स्वतःचं past form आहे: 'sang'.",
+   "wrong": {
+    "B": "'singed' मध्ये '-ed' लावलं, पण 'sing' चं स्वतःचं past form आहे: 'sang'.",
+    "C": "'sings' आत्ताच्या सवयीसाठी आहे. 'Yesterday' सोबत 'sang'."
+   }
+  },
+  "76": {
+   "why": "'Last night' म्हणजे past, म्हणून प्रश्न 'Did' ने सुरू होतो, मग simple form: 'enjoy'.",
+   "wrong": {
+    "A": "'Do' आत्ताच्या सवयींबद्दल विचारतं. 'Last night' सोबत 'Did'.",
+    "B": "'Are' सोबत '-ing' वाला word येतो आणि त्याचा अर्थ आत्ता असा होतो. 'Last night' सोबत 'Did'."
+   }
+  },
+  "77": {
+   "why": "Past मध्ये 'not' साठी 'didn't' वापरतात, आणि didn't नंतर verb simple राहतो: 'didn't release'.",
+   "wrong": {
+    "B": "'released' past दोनदा दाखवतं. 'Didn't' नंतर 'release' वापरा.",
+    "C": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'release'."
+   }
+  },
+  "78": {
+   "why": "Past च्या प्रश्नात 'you' च्या आधी 'did' येतं, आणि verb simple राहतो: 'watch'.",
+   "wrong": {
+    "A": "हिंदी-मराठीत प्रश्नातही नेहमीचा क्रम राहतो, पण English मध्ये 'you' च्या आधी 'did' येतं.",
+    "C": "'did ... watched' past दोनदा दाखवतं. 'Did' नंतर 'watch' वापरा."
+   }
+  },
+  "79": {
+   "why": "'In 2019' ही संपलेली वेळ आहे, म्हणून फक्त past simple: the director won, 'has' शिवाय.",
+   "wrong": {
+    "A": "'director' बरोबर आहे: कोणी जिंकलं ते सांगतं. त्यानंतरचा word बघा.",
+    "C": "'award' बरोबर आहे: काय जिंकलं ते सांगतं. 2019 च्या जवळचे words बघा.",
+    "D": "'film' बरोबर आहे: 'this film' बरोबर आहे. 'Won' च्या आधीचे words बघा."
+   }
+  },
+  "80": {
+   "why": "'Last month' म्हणजे past. 'Take' चं स्वतःचं past form आहे: 'took'.",
+   "wrong": {
+    "B": "'taked' मध्ये '-ed' लावलं, पण 'take' चं स्वतःचं past form आहे: 'took'.",
+    "C": "'take' आत्तासाठी किंवा 'did' नंतर येतं. 'Last month' सोबत 'took'."
+   }
+  },
+  "81": {
+   "why": "'Last winter' म्हणजे past. 'Stay' च्या शेवटी vowel + 'y' आहे, म्हणून 'y' तसाच राहतो आणि '-ed' लागतो: 'stayed'.",
+   "wrong": {
+    "A": "'stays' आत्ताच्या सवयीसाठी आहे. 'Last winter' सोबत 'stayed'.",
+    "C": "'staied' मध्ये 'y' चा 'i' केला, पण vowel ('a', 'e', 'o') नंतर 'y' तसाच राहतो: 'stayed'."
+   }
+  },
+  "82": {
+   "why": "'Yesterday' म्हणजे past. 'Leave' चं स्वतःचं past form आहे: 'left'.",
+   "wrong": {
+    "A": "'leaved' मध्ये '-ed' लावलं, पण 'leave' चं स्वतःचं past form आहे: 'left'.",
+    "B": "'leaves' आत्ताच्या timetable साठी आहे. 'Yesterday' सोबत past form लागतो."
+   }
+  },
+  "83": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: 'didn't catch'.",
+   "wrong": {
+    "A": "'caught' past दोनदा दाखवतं. 'Didn't' नंतर 'catch' वापरा.",
+    "C": "'catched' असं English मध्ये रूपच नाही, आणि 'didn't' नंतर simple form लागतो: 'catch'."
+   }
+  },
+  "84": {
+   "why": "'Last year' म्हणजे past, म्हणून प्रश्नात 'did', मग simple form: 'travel'.",
+   "wrong": {
+    "A": "'do' आत्ताच्या सवयींबद्दल विचारतं. 'Last year' सोबत 'did'.",
+    "B": "'have' नंतर 'travelled' लागतं आणि ते 'last year' सोबत येत नाही. 'Did' वापरा."
+   }
+  },
+  "85": {
+   "why": "'Fly' चं स्वतःचं past form आहे, 'flew': My parents flew to Goa.",
+   "wrong": {
+    "A": "'parents' बरोबर आहे: तेच प्रवास करणारे आहेत. Verb बघा.",
+    "C": "'Goa' बरोबर आहे: कुठे ते सांगतं. Verb बघा.",
+    "D": "'anniversary' बरोबर आहे: कारण सांगतं. 'Parents' नंतरचा word बघा."
+   }
+  },
+  "86": {
+   "why": "'Two days ago' ही संपलेली वेळ आहे, म्हणून past simple वापरतो, आणि 'ago' वेळेनंतर येतं.",
+   "wrong": {
+    "A": "'have reached' past ला आत्ताशी जोडतं, म्हणून 'two days ago' सोबत येत नाही.",
+    "B": "'reach' आत्तासाठी किंवा सवयींसाठी आहे. 'Two days ago' सोबत 'reached'.",
+    "C": "हिंदीत 'do din pehle' (दोन दिवसांपूर्वी) म्हणतात, पण English मध्ये 'two days ago' म्हणतात, 'before two days' नाही."
+   }
+  },
+  "87": {
+   "why": "'Last summer' ही संपलेली वेळ आहे, आणि 'Did' past बद्दल विचारतं: Did you go?",
+   "wrong": {
+    "B": "'Do you go ... every summer' आत्ताच्या सवयीबद्दल विचारतं.",
+    "C": "'Are you going this summer' पुढच्या plan बद्दल विचारतं."
+   }
+  },
+  "88": {
+   "why": "'Yesterday' म्हणजे past. 'Spend' चं स्वतःचं past form आहे: 'spent'.",
+   "wrong": {
+    "B": "'spend' आत्तासाठी किंवा 'did' नंतर येतं. 'Yesterday' सोबत 'spent'.",
+    "C": "'spended' मध्ये '-ed' लावलं, पण 'spend' चं स्वतःचं past form आहे: 'spent'."
+   }
+  },
+  "89": {
+   "why": "'Last night' म्हणजे past. 'Pay' चं स्वतःचं past form आहे: 'paid'.",
+   "wrong": {
+    "A": "'payed' regular वाटतं, पण 'pay' चं past 'paid' आहे, 'i' सोबत.",
+    "B": "'pays' आत्ताच्या सवयीसाठी आहे. 'Last night' सोबत 'paid'."
+   }
+  },
+  "90": {
+   "why": "'Last week' म्हणजे past. 'Save' च्या शेवटी 'e' आहे, म्हणून फक्त '-d' लागतो: 'saved'.",
+   "wrong": {
+    "A": "'Last' बरोबर आहे: 'last week' हा वेळेचा clue आहे. Verb बघा.",
+    "C": "'rupees' बरोबर आहे: 500 म्हणजे एकापेक्षा जास्त. 'Neha' नंतरचा word बघा.",
+    "D": "'money' बरोबर आहे: 'pocket money' पैसे कुठून आले ते सांगतं. Verb बघा."
+   }
+  },
+  "91": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून त्यानंतर verb simple राहतो: 'accept'.",
+   "wrong": {
+    "A": "'accepted' past दोनदा दाखवतं. 'Didn't' नंतर 'accept' वापरा.",
+    "C": "'accepting' 'didn't' नंतर येऊ शकत नाही. Simple form वापरा: 'accept'."
+   }
+  },
+  "92": {
+   "why": "'Last week' म्हणजे past, म्हणून प्रश्नात 'did', मग simple form: 'pay'.",
+   "wrong": {
+    "A": "'do' आत्ताबद्दल किंवा सवयींबद्दल विचारतं. 'Last week' सोबत 'did'.",
+    "B": "'does' आत्तासाठी 'he', 'she', 'it' सोबत येतं. 'You' आणि 'last week' सोबत 'did' वापरा."
+   }
+  },
+  "93": {
+   "why": "'Last month' ही संपलेली वेळ आहे. 'Buy' चं स्वतःचं past form आहे, 'bought', आणि 'has' ची गरज नाही.",
+   "wrong": {
+    "B": "'buyed' मध्ये '-ed' लावलं, पण 'buy' चं स्वतःचं past form आहे: 'bought'.",
+    "C": "'has bought' past ला आत्ताशी जोडतं, म्हणून 'last month' सोबत येत नाही."
+   }
+  },
+  "94": {
+   "why": "'Didn't' आधीच past दाखवतं, म्हणून verb simple राहतो: 'didn't reduce'.",
+   "wrong": {
+    "A": "'bargained' हे बरोबर past form आहे. 'Didn't' नंतरचा word बघा.",
+    "B": "'seller' बरोबर आहे: तोच माणूस आहे. Didn't नंतरचा word बघा.",
+    "D": "'price' बरोबर आहे: काय कमी झालं नाही ते सांगतं. त्याच्या आधीचा word बघा."
+   }
+  },
+  "95": {
+   "why": "Short answer मध्ये main verb नाही, 'did' पुन्हा येतं: Yes, I did.",
+   "wrong": {
+    "A": "'Yes, I got' मध्ये काय मिळालं ते सांगितलं नाही. Short answer मध्ये 'did' वापरतात.",
+    "C": "'did got' past दोनदा दाखवतं. Short answer 'did' वरच थांबतं."
+   }
+  },
+  "96": {
+   "why": "'Yesterday' म्हणजे past. 'Run' चं स्वतःचं past form आहे: 'ran'.",
+   "wrong": {
+    "B": "'runs' आत्ताच्या सवयीसाठी आहे. 'Yesterday' सोबत 'ran'.",
+    "C": "'run' हे simple form आहे, आत्तासाठी किंवा 'did' नंतर. 'Yesterday' सोबत 'ran'."
+   }
+  },
+  "97": {
+   "why": "'Last night' म्हणजे past. 'Sleep' चं स्वतःचं past form आहे: 'slept'.",
+   "wrong": {
+    "A": "'sleeped' मध्ये '-ed' लावलं, पण 'sleep' चं स्वतःचं past form आहे: 'slept'.",
+    "B": "'sleep' आत्तासाठी किंवा 'did' नंतर येतं. 'Last night' सोबत 'slept'."
+   }
+  },
+  "98": {
+   "why": "'Yesterday' ही past मधली संपलेली वेळ आहे, म्हणून 'walk' ला '-ed' लागतो: Dad walked.",
+   "wrong": {
+    "B": "'walks' आत्ताच्या रोजच्या सवयीसाठी आहे. 'Yesterday' सोबत past form लागतो.",
+    "C": "'walk' आत्तासाठी 'I', 'you', 'we', 'they' सोबत येतं. 'Yesterday' सोबत 'walked'."
+   }
+  },
+  "99": {
+   "why": "'Hurt' past मध्येही तसाच राहतो: Harpreet hurt her ankle last week.",
+   "wrong": {
+    "A": "'Harpreet' बरोबर आहे: तीच ती व्यक्ती आहे. Verb बघा.",
+    "C": "'ankle' बरोबर आहे: कुठे लागलं ते सांगतं. 'Harpreet' नंतरचा word बघा.",
+    "D": "'practice' बरोबर आहे: कधी ते सांगतं. Verb बघा."
+   }
+  },
+  "100": {
+   "why": "Past चं 'not' म्हणजे 'didn't', आणि didn't नंतर verb simple राहतो: 'didn't sleep'.",
+   "wrong": {
+    "A": "'slept' past दोनदा दाखवतं. 'Didn't' नंतर 'sleep' वापरा.",
+    "B": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'sleep'."
+   }
+  },
+  "101": {
+   "why": "'Did' आधीच past दाखवतं, म्हणून verb simple राहतो: Did you go?",
+   "wrong": {
+    "A": "'Did' संपलेल्या class बद्दलच्या प्रश्नासाठी बरोबर आहे. Verb बघा.",
+    "C": "'yoga' बरोबर आहे: कोणता class ते सांगतं. 'You' नंतरचा word बघा.",
+    "D": "'morning' बरोबर आहे: 'this morning' वेळ सांगतं. 'You' नंतरचा word बघा."
+   }
+  },
+  "102": {
+   "why": "'Last month' ही संपलेली वेळ आहे. 'Give' चं स्वतःचं past form आहे, म्हणून 'give up' चं 'gave up' होतं.",
+   "wrong": {
+    "B": "'gived' मध्ये '-ed' लावलं, पण 'give' चं स्वतःचं past form आहे: 'gave'.",
+    "C": "'has given up' past ला आत्ताशी जोडतं, म्हणून 'last month' सोबत येत नाही."
+   }
+  },
+  "103": {
+   "why": "Past साठी 'doesn't' ऐवजी 'didn't' येतं, आणि verb simple राहतो: 'didn't eat'.",
+   "wrong": {
+    "A": "'ate' past दोनदा दाखवतं. 'Didn't' नंतर 'eat' वापरा.",
+    "B": "'doesn't' अजून present च आहे. त्याचं 'didn't' करा, आणि 'eat' तसंच ठेवा."
+   }
+  },
+  "104": {
+   "why": "'Last July' ही past मधली संपलेली वेळ आहे, म्हणून 'rain' ला '-ed' लागतो: it rained.",
+   "wrong": {
+    "B": "'rains' नेहमी घडणाऱ्या गोष्टीसाठी आहे. 'Last July' सोबत past form लागतो.",
+    "C": "'rain' आत्तासाठी किंवा 'did' नंतर येतं. 'Last July' सोबत 'rained'."
+   }
+  },
+  "105": {
+   "why": "'Last week' म्हणजे past. 'Sell' चं स्वतःचं past form आहे: 'sold'.",
+   "wrong": {
+    "A": "'selled' मध्ये '-ed' लावलं, पण 'sell' चं स्वतःचं past form आहे: 'sold'.",
+    "C": "'sells' आत्ताच्या सवयीसाठी आहे. 'Last week' सोबत 'sold'."
+   }
+  },
+  "106": {
+   "why": "'Yesterday' म्हणजे past. 'Eat' चं स्वतःचं past form आहे: 'ate'.",
+   "wrong": {
+    "A": "'Yesterday' बरोबर आहे: तोच past चा clue आहे. Verb बघा.",
+    "B": "'cows' बरोबर आहे: एकापेक्षा जास्त गायी. त्यानंतरचा word बघा.",
+    "D": "'grass' बरोबर आहे: तेच त्यांनी खाल्लं. Verb बघा."
+   }
+  },
+  "107": {
+   "why": "'Last month' म्हणजे past. 'Carry' च्या शेवटी consonant + 'y' आहे, म्हणून '-ed' च्या आधी 'y' ऐवजी 'i': 'carried'.",
+   "wrong": {
+    "A": "'carryed' मध्ये 'y' तसाच राहिला. Consonant नंतर 'y' चा 'i' करा: 'carried'.",
+    "C": "'carries' आत्तासाठी 'he', 'she', 'it' सोबत येतं, आणि farmers अनेक आहेत."
+   }
+  },
+  "108": {
+   "why": "'Last year's monsoon' म्हणजे past, म्हणून प्रश्न 'Did' ने सुरू होतो, मग simple form: 'fix'.",
+   "wrong": {
+    "A": "'Does' आत्ताच्या सवयींबद्दल विचारतं. मागच्या वर्षीच्या monsoon साठी 'Did'.",
+    "B": "'Has' नंतर 'fixed' लागतं आणि ते 'last year' सोबत येत नाही. 'Did' वापरा."
+   }
+  },
+  "109": {
+   "why": "'Break' चं स्वतःचं past form आहे, 'broke', म्हणून 'break down' चं 'broke down' होतं.",
+   "wrong": {
+    "A": "'breaked' मध्ये '-ed' लावलं, पण 'break' चं स्वतःचं past form आहे: 'broke'.",
+    "B": "'broken' च्या आधी 'has' किंवा 'had' लागतं. एकटं असताना past आहे 'broke'."
+   }
+  },
+  "110": {
+   "why": "'Last year' म्हणजे past. Past चं 'not' म्हणजे 'didn't', मग simple form: 'didn't bring'.",
+   "wrong": {
+    "A": "'brought' past दोनदा दाखवतं. 'Didn't' नंतर 'bring' वापरा.",
+    "B": "'not' verb च्या आधी एकटं काम करत नाही. 'Didn't' वापरा, मग 'bring'.",
+    "C": "'don't' आत्तासाठी 'I', 'you', 'we', 'they' सोबत येतं. Past साठी 'didn't' वापरा."
+   }
+  },
+  "111": {
+   "why": "आत्तापासून मागे मोजताना English मध्ये वेळेनंतर 'ago' येतं: 'two weeks ago'.",
+   "wrong": {
+    "B": "हिंदीत 'do hafte pehle' (दोन आठवड्यांपूर्वी) म्हणतात, पण English मध्ये 'two weeks ago' म्हणतात, 'before two weeks' नाही.",
+    "C": "'since' सोबत सुरुवातीचा point लागतो (since March), आणि ते 'has' किंवा 'have' सोबत येतं."
+   }
+  }
+ }
+}

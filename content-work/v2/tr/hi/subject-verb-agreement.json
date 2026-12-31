@@ -1,0 +1,833 @@
+{
+ "title": "कर्ता और क्रिया का मेल",
+ "lesson": {
+  "1": "Verb को उस व्यक्ति या चीज़ से match करना होता है जिसके बारे में sentence है (यानी subject)। एक व्यक्ति या चीज़ के साथ 'is', 'was', 'has', या '-s' वाला verb लगता है: Riya plays. एक से ज़्यादा के साथ 'are', 'were', 'have', और बिना '-s' का verb: the boys play.",
+  "2": "he, she, it, Riya, my phone जैसे एक व्यक्ति या चीज़ के साथ is, was, has, plays: My phone is new.",
+  "3": "we, you, they, the boys, Riya and Arjun के साथ are, were, have, play: Riya and Arjun are good friends.",
+  "4": "पहले असली subject ढूँढो। 'The box of sweets is on the table' में subject 'box' है, 'sweets' नहीं। 'of the ...', 'in the ...', 'along with' और 'as well as' जैसे extra words बीच में आ जाते हैं, पर subject नहीं बदलते।",
+  "5": "'and' से जुड़े दो subjects एक से ज़्यादा बनते हैं: Riya and Arjun are. 'either ... or' और 'neither ... nor' में verb के पास वाला subject देखो: Neither Riya nor her brothers are ready.",
+  "6": "कुछ subjects के साथ हमेशा 'is', 'has' या '-s' वाला verb लगता है: 'each', 'every', 'everyone', 'everybody', 'nobody' और 'one of my friends'। 'news', 'Mathematics' और 'Physics' जैसे subjects, और पैसे, time या दूरी की एक amount के साथ भी: Ten kilometres is a long walk.",
+  "7": "each student, everyone, one of my friends के साथ एक वाला verb, जैसे is, has, lives: Everyone in my class has a phone.",
+  "8": "रिया और अर्जुन अच्छे दोस्त हैं।",
+  "9": "हर student के पास library card है।",
+  "10": "न teacher late आए, न ही students.",
+  "11": "मेरा एक दोस्त पुणे में रहता है।",
+  "12": "Results के बारे में खबर अच्छी है।",
+  "13": "सबसे पास वाले word से धोखा मत खाओ। 'The price of onions is high' बोलो, 'The price of onions are high' नहीं। Price एक चीज़ है।",
+  "14": "'People' और 'children' का मतलब पहले से ही एक से ज़्यादा है, '-s' के बिना भी। 'People are waiting' बोलो, 'People is waiting' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "Riya एक व्यक्ति है ('she'), और 'every morning' रोज़ की आदत है, इसलिए verb में '-s' लगता है: 'drinks'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'drink' 'I', 'you', 'we', 'they' के लिए है। Riya एक व्यक्ति है।",
+    "C": "'drinking' से पहले 'is' चाहिए, और इसका मतलब है अभी। 'Every morning' आदत है।"
+   }
+  },
+  "2": {
+   "why": "'Children' का मतलब पहले से ही एक से ज़्यादा बच्चे है, इसलिए verb 'are' है: the children are playing.",
+   "wrong": {
+    "B": "'is' एक व्यक्ति या चीज़ के लिए है। 'Children' मतलब बहुत सारे, '-s' के बिना भी।",
+    "C": "'was' एक व्यक्ति या चीज़ के लिए है। 'Children' बहुत सारे हैं, तो past में 'were' होता।",
+    "D": "'has' एक व्यक्ति के लिए है, और यहाँ 'playing' से पहले नहीं आ सकता। 'are' लगाओ।"
+   }
+  },
+  "3": {
+   "why": "Arjun and his sister दो लोग हैं जो and से जुड़े हैं, इसलिए 'are' लगता है।",
+   "wrong": {
+    "A": "'is' एक व्यक्ति के लिए है। Arjun and his sister दो लोग हैं।",
+    "B": "'was' एक व्यक्ति के लिए है, और past की बात करता है। दो लोगों के लिए 'are' चाहिए।",
+    "D": "'has' का मतलब किसी के पास कुछ होना है, और यह एक व्यक्ति के लिए है। यहाँ 'are' चाहिए।"
+   }
+  },
+  "4": {
+   "why": "'Everyone' मतलब हर एक इंसान, इसलिए यह he या she की तरह चलता है: everyone loves.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'love' 'they' के लिए है। 'Everyone' he या she की तरह चलता है, इसलिए '-s' लगाओ।",
+    "C": "'are' एक से ज़्यादा के लिए है, और 'love' एक feeling है, इसलिए यहाँ '-ing' नहीं लगाते।",
+    "D": "'have' एक से ज़्यादा के लिए है। 'Everyone' he या she की तरह चलता है, तो 'has' होता।"
+   }
+  },
+  "5": {
+   "why": "'One of' group में से एक को चुनता है। Group में '-s' है ('friends'), पर verb एक के लिए है: 'lives'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'live' बहुत सारों के साथ जाता है। Subject एक friend है, इसलिए 'lives' बोलो।",
+    "B": "'one of' के बाद group में '-s' चाहिए: 'one of my friends'.",
+    "D": "यहाँ दो चीज़ें ठीक करनी हैं: 'one of my friends' बोलो, और एक के लिए verb 'lives' है।"
+   }
+  },
+  "6": {
+   "why": "असली subject 'box' है, जो एक चीज़ है। 'Of sweets' बस बताता है अंदर क्या है, इसलिए: 'is'.",
+   "wrong": {
+    "A": "'are' 'sweets' से match करता है, पर 'sweets' subject नहीं है। Box एक चीज़ है।",
+    "B": "'were' एक से ज़्यादा के लिए है, और past की बात करता है। Box एक चीज़ है।",
+    "C": "'have' एक से ज़्यादा के लिए है और इसका मतलब किसी के पास होना है। Box कहाँ है, यह बताने के लिए 'is' लगाओ।"
+   }
+  },
+  "7": {
+   "why": "असली subject 'price' है, एक चीज़। 'Of these mangoes' इसे नहीं बदलता, इसलिए 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'these' ठीक है: 'mangoes' एक से ज़्यादा हैं। mangoes के बाद वाला verb देखो।",
+    "B": "'mangoes' ठीक है, पर यह subject नहीं है। 'price' का verb देखो।",
+    "D": "'high' ठीक है: यह price के बारे में बताता है। 'very' से पहले वाला verb check करो।"
+   }
+  },
+  "8": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। Her brothers एक से ज़्यादा हैं, इसलिए: 'are'.",
+   "wrong": {
+    "A": "'is' 'Riya' से match करता है, पर verb पास वाले subject, 'her brothers', के हिसाब से चलता है।",
+    "B": "'was' एक के लिए है और 'Riya' से match करता है। पास वाले subject, 'her brothers', को 'are' चाहिए।",
+    "D": "'has' 'ready' से पहले नहीं आ सकता, और यह एक के लिए है। Her brothers को 'are' चाहिए।"
+   }
+  },
+  "9": {
+   "why": "'either ... or' में verb पास वाले subject से match करता है। My uncle एक व्यक्ति हैं, इसलिए: 'is coming'.",
+   "wrong": {
+    "B": "'are' 'my parents' से match करता है, पर verb पास वाले subject, 'my uncle', के हिसाब से चलता है।",
+    "C": "'were' एक से ज़्यादा के लिए है, past में। पास वाला subject, 'my uncle', एक है।",
+    "D": "'have' यहाँ 'coming' से पहले नहीं आ सकता, और यह एक से ज़्यादा के लिए है। 'is' लगाओ।"
+   }
+  },
+  "10": {
+   "why": "'Each' मतलब हर एक, अलग-अलग, इसलिए verb एक के लिए है: 'has'. 'of the' के बाद group में '-s' रहता है: 'players'.",
+   "wrong": {
+    "B": "'have' बहुत सारों के साथ जाता है, पर 'each' मतलब एक-एक करके। 'has' बोलो।",
+    "C": "'each of the' के बाद group में '-s' चाहिए: 'the players'.",
+    "D": "यहाँ दो चीज़ें ठीक करनी हैं: group में '-s' चाहिए ('players'), और 'each' के साथ 'has' लगता है।"
+   }
+  },
+  "11": {
+   "why": "'Mathematics' के end में '-s' है, पर यह एक subject है, इसलिए 'is' लगता है, 'Physics' और 'Economics' की तरह।",
+   "wrong": {
+    "A": "'Mathematics' ठीक है। इसके end में '-s' है, पर यह एक subject है। Verb check करो।",
+    "C": "'my' ठीक है: यह बताता है किसका subject। 'Mathematics' के बाद वाला verb देखो।",
+    "D": "'favourite' ठीक है: यह subject के बारे में बताता है। Verb देखो।"
+   }
+  },
+  "12": {
+   "why": "'News' के end में '-s' है, पर यह एक चीज़ है जिसका plural नहीं होता, इसलिए 'was' लगता है। 'Results' subject नहीं है।",
+   "wrong": {
+    "A": "'were' 'results' से match करता है, पर subject 'news' है, जिसके साथ हमेशा 'is' या 'was' लगता है।",
+    "B": "'are' 'results' से match करता है, पर subject 'news' है, और उसके साथ 'is' या 'was' लगता है।",
+    "D": "'have been' एक से ज़्यादा के लिए है। 'News' एक चीज़ है, तो 'has been' होता।"
+   }
+  },
+  "13": {
+   "why": "'Every' हर एक लड़के को अलग देखता है, इसलिए noun में '-s' नहीं और verb एक के लिए है: every boy has.",
+   "wrong": {
+    "A": "'have' एक से ज़्यादा के लिए है। Every boy मतलब हर एक, इसलिए 'has' बोलो।",
+    "B": "'every' के बाद noun single रहता है: 'every boy', 'every boys' नहीं।",
+    "C": "'are' बहुत सारों के लिए है, और किसी चीज़ का होना अभी चल रहा काम नहीं है। 'has' बोलो।"
+   }
+  },
+  "14": {
+   "why": "Ten kilometres दूरी की एक amount है, इसलिए इसे एक चीज़ मानकर 'is' लगाते हैं।",
+   "wrong": {
+    "A": "'kilometres' की वजह से 'are' ठीक लगता है, पर दूरी की एक amount के साथ 'is' लगता है।",
+    "C": "'were' एक से ज़्यादा के लिए है, और past की बात करता है। एक दूरी, अभी की बात: 'is'.",
+    "D": "'have' यहाँ fit नहीं होता: हम बता रहे हैं कि दूरी क्या है। 'is' लगाओ।"
+   }
+  },
+  "15": {
+   "why": "'Along with her students' extra है। असली subject 'the teacher' है, एक व्यक्ति, इसलिए 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'teacher' ठीक है: वही असली subject है। उसके साथ वाला verb देखो।",
+    "B": "'students' ठीक है, पर यह commas के बीच वाले extra हिस्से में है। Verb check करो।",
+    "D": "'going' 'is' या 'are' के बाद ठीक है। इसके ठीक पहले वाला word देखो।"
+   }
+  },
+  "16": {
+   "why": "असली subject 'the spices' है, एक से ज़्यादा चीज़ें, इसलिए verb 'are' है।",
+   "wrong": {
+    "B": "'is' 'biryani' से match करता है, पर subject spices है, और वे बहुत सारे हैं।",
+    "C": "'am' सिर्फ़ 'I' के साथ लगता है। Spices एक से ज़्यादा हैं, इसलिए 'are' लगाओ।"
+   }
+  },
+  "17": {
+   "why": "Riya and her brother दो लोग हैं जो and से जुड़े हैं, इसलिए verb में '-s' नहीं: 'make'.",
+   "wrong": {
+    "B": "'-s' एक व्यक्ति के लिए है। Riya and her brother दो लोग हैं।",
+    "C": "'is' एक व्यक्ति के लिए है, और 'every Sunday' आदत है, अभी की बात नहीं।"
+   }
+  },
+  "18": {
+   "why": "This pressure cooker एक चीज़ है ('it'), इसलिए 'have' नहीं, 'has' बोलते हैं।",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' या बहुत सारी चीज़ों के लिए है। Cooker एक चीज़ है।",
+    "C": "'are' एक से ज़्यादा के लिए है, और इसका मतलब किसी के पास होना नहीं है। 'has' लगाओ।"
+   }
+  },
+  "19": {
+   "why": "असली subject 'taste' है, एक चीज़। 'Of these pickles' extra है, इसलिए 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'taste' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "B": "'these' ठीक है: 'pickles' एक से ज़्यादा हैं। pickles के बाद वाला verb देखो।",
+    "C": "'pickles' ठीक है, पर यह subject नहीं है। 'taste' का verb देखो।"
+   }
+  },
+  "20": {
+   "why": "'Everyone' मतलब हर एक इंसान, इसलिए यह he या she की तरह चलता है: everyone has to bring.",
+   "wrong": {
+    "B": "'have' 'they' के साथ जाता है। 'Everyone' he या she की तरह चलता है, इसलिए 'has' बोलो।",
+    "C": "'are' एक से ज़्यादा के लिए है। 'Everyone' के साथ 'is' या 'has' लगता है।"
+   }
+  },
+  "21": {
+   "why": "'fills' का match the smell से है, जो एक चीज़ है, इसलिए '-s' लगा है। 'Of fresh rotis' बस बताता है कैसी smell.",
+   "wrong": {
+    "A": "'rotis' verb के ठीक पहले है, पर यह बस बताता है किसकी smell है।",
+    "C": "'kitchen' वह जगह है जो भर रही है, भरने वाली चीज़ नहीं।"
+   }
+  },
+  "22": {
+   "why": "'Along with my aunts' extra है। असली subject 'Dadi' हैं, एक व्यक्ति, इसलिए verb में '-s' लगता है: 'cooks'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'cook' 'my aunts' से match करता है, पर असली subject 'Dadi' हैं, एक व्यक्ति।",
+    "B": "'are' 'my aunts' से match करता है, पर असली subject 'Dadi' हैं, और वे एक व्यक्ति हैं।",
+    "C": "'have' 'my aunts' से match करता है, पर Dadi एक व्यक्ति हैं, तो 'has' cooked होता।"
+   }
+  },
+  "23": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। His helpers एक से ज़्यादा हैं, इसलिए: 'speak'.",
+   "wrong": {
+    "B": "'speaks' 'the chef' से match करता है, पर verb पास वाले subject, 'his helpers', के हिसाब से चलता है।",
+    "C": "'is' एक व्यक्ति के लिए है। पास वाला subject, 'his helpers', एक से ज़्यादा है।"
+   }
+  },
+  "24": {
+   "why": "These earphones एक से ज़्यादा चीज़ें हैं, इसलिए 'cost' में '-s' नहीं: 'they cost'.",
+   "wrong": {
+    "A": "'-s' एक चीज़ के लिए है। 'Earphones' में '-s' है और मतलब एक से ज़्यादा।",
+    "C": "'is' एक चीज़ के लिए है, और price अभी चल रहा कोई काम नहीं है।"
+   }
+  },
+  "25": {
+   "why": "Ananya एक व्यक्ति है ('she'), और channel उसका है, इसलिए 'have' की जगह 'has'.",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' के लिए है। Ananya एक व्यक्ति है, इसलिए 'has' लगाओ।",
+    "B": "'having' यहाँ अकेला verb नहीं बन सकता। किसी चीज़ के होने के लिए 'has' लगाओ।"
+   }
+  },
+  "26": {
+   "why": "and से जुड़े laptop और phone दो चीज़ें हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "B": "'is' एक चीज़ के लिए है। Laptop और phone दो चीज़ें हैं।",
+    "C": "'was' past में एक चीज़ के लिए है। 'Right now' और दो चीज़ों के लिए 'are' चाहिए।"
+   }
+  },
+  "27": {
+   "why": "असली subject 'the apps' है, एक से ज़्यादा, इसलिए verb 'are' है। 'On my phone' बस बताता है कहाँ।",
+   "wrong": {
+    "A": "'is' 'phone' से match करता है, पर subject apps है, और वे बहुत सारे हैं।",
+    "C": "'was' past में एक चीज़ के लिए है। Apps बहुत सारे हैं, और यह हर हफ़्ते होता है।"
+   }
+  },
+  "28": {
+   "why": "'One of my friends' मतलब एक व्यक्ति, इसलिए verb में '-s' लगता है: 'writes'.",
+   "wrong": {
+    "A": "'One' ठीक है: यह दिखाता है कि बात एक friend की है। Verb देखो।",
+    "B": "'friends' ठीक है: 'one of my' के बाद group में '-s' होता है। Verb check करो।",
+    "D": "'startup' ठीक है: यह बताता है friend कहाँ काम करता है। Verb check करो।"
+   }
+  },
+  "29": {
+   "why": "'Every' हर एक student को अलग देखता है, इसलिए noun में '-s' नहीं और verb एक के लिए है: 'has'.",
+   "wrong": {
+    "A": "'every' के बाद noun single रहता है: 'every student', 'every students' नहीं।",
+    "B": "'have' एक से ज़्यादा के लिए है। Every student मतलब हर एक, इसलिए 'has' बोलो।",
+    "C": "'are' बहुत सारों के लिए है, और किसी चीज़ का होना अभी चल रहा काम नहीं है। 'has' बोलो।"
+   }
+  },
+  "30": {
+   "why": "'either ... or' में verb पास वाले subject से match करता है। The cables एक से ज़्यादा हैं, इसलिए: 'are causing'.",
+   "wrong": {
+    "B": "'is' 'the router' से match करता है, पर verb पास वाले subject, 'the cables', के हिसाब से चलता है।",
+    "C": "'has' 'causing' से पहले नहीं आ सकता। पास वाले subject, 'the cables', को 'are' चाहिए।"
+   }
+  },
+  "31": {
+   "why": "असली subject 'list' है, एक चीज़। 'Of passwords on your laptop' extra है, इसलिए 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'list' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "B": "'passwords' ठीक है, पर यह subject नहीं है। 'list' का verb देखो।",
+    "C": "'laptop' ठीक है: यह बताता है passwords कहाँ हैं। Verb check करो।"
+   }
+  },
+  "32": {
+   "why": "'My strengths' में '-s' है और मतलब एक से ज़्यादा, इसलिए verb 'are' है।",
+   "wrong": {
+    "A": "'is' एक चीज़ के लिए है। Strengths मतलब एक से ज़्यादा।",
+    "C": "'am' सिर्फ़ 'I' के साथ लगता है। Strengths एक से ज़्यादा हैं, इसलिए 'are' लगाओ।"
+   }
+  },
+  "33": {
+   "why": "The HR manager एक व्यक्ति है, और यह हर Monday होता है, इसलिए verb में '-s' लगता है: 'takes'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'take' 'I', 'you', 'we', 'they' के लिए है। HR manager एक व्यक्ति है।",
+    "B": "'taking' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "34": {
+   "why": "Imran and Priya दो लोग हैं जो and से जुड़े हैं, इसलिए 'has' नहीं, 'have' बोलते हैं।",
+   "wrong": {
+    "B": "'has' एक व्यक्ति के लिए है। Imran and Priya दो लोग हैं।",
+    "C": "'having' से पहले 'are' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "35": {
+   "why": "'Each' मतलब एक-एक करके, इसलिए noun में '-s' नहीं और verb एक के लिए है: 'gets'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'get' बहुत सारों के साथ जाता है। Each candidate एक व्यक्ति है, इसलिए 'gets' बोलो।",
+    "C": "'each' के बाद noun single रहता है: 'each candidate', 'each candidates' नहीं।"
+   }
+  },
+  "36": {
+   "why": "असली subject 'the questions' है, एक से ज़्यादा। 'In the HR round' extra है, इसलिए 'was' की जगह 'were' आएगा।",
+   "wrong": {
+    "A": "'questions' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "B": "'HR' ठीक है: यह बताता है कौन-सा round. 'questions' का verb देखो।",
+    "C": "'round' ठीक है, पर यह subject नहीं है। 'questions' का verb देखो।"
+   }
+  },
+  "37": {
+   "why": "'Nobody' मतलब एक भी इंसान नहीं, इसलिए यह he या she की तरह चलता है: nobody has.",
+   "wrong": {
+    "A": "'have' 'they' के लिए है। 'Nobody' he या she की तरह चलता है, इसलिए 'has' लगाओ।",
+    "B": "'are' एक से ज़्यादा के लिए है, और इसका मतलब किसी के पास होना नहीं है। 'has' लगाओ।"
+   }
+  },
+  "38": {
+   "why": "'As well as my marks' extra है। असली subject 'my experience' है, एक चीज़, इसलिए: 'makes'.",
+   "wrong": {
+    "B": "'make' 'marks' से match करता है, पर असली subject 'my experience' है, एक चीज़।",
+    "C": "'are' 'marks' से match करता है, पर subject 'my experience' है, और वह एक चीज़ है।"
+   }
+  },
+  "39": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। My brothers एक से ज़्यादा हैं, इसलिए: 'work'.",
+   "wrong": {
+    "A": "'works' 'my father' से match करता है, पर verb पास वाले subject, 'my brothers', के हिसाब से चलता है।",
+    "C": "'is' एक व्यक्ति के लिए है, पर पास वाला subject, 'my brothers', एक से ज़्यादा है।"
+   }
+  },
+  "40": {
+   "why": "Plants एक से ज़्यादा हैं, और यह एक fact है, इसलिए 'need' में '-s' नहीं।",
+   "wrong": {
+    "A": "'-s' एक चीज़ के लिए है। Plants बहुत सारे हैं, इसलिए '-s' नहीं।",
+    "B": "'needing' अकेला verb नहीं बन सकता। Fact के लिए simple verb चाहिए: 'need'."
+   }
+  },
+  "41": {
+   "why": "The human heart एक चीज़ है ('it'), इसलिए 'have' की जगह 'has'.",
+   "wrong": {
+    "B": "'have' 'I', 'you', 'we', 'they' या बहुत सारी चीज़ों के लिए है। Heart एक है।",
+    "C": "'are' एक से ज़्यादा के लिए है, और इसका मतलब parts होना नहीं है। 'has' लगाओ।"
+   }
+  },
+  "42": {
+   "why": "'Physics' के end में '-s' है, पर यह एक subject है, इसलिए 'is' लगता है।",
+   "wrong": {
+    "A": "'-s' की वजह से 'are' ठीक लगता है, पर 'Physics' एक subject है।",
+    "C": "'am' सिर्फ़ 'I' के साथ लगता है। 'Physics' एक subject है, इसलिए 'is' लगाओ।"
+   }
+  },
+  "43": {
+   "why": "असली subject 'the planets' है, एक से ज़्यादा, इसलिए 'move' में '-s' नहीं। 'In our solar system' extra है।",
+   "wrong": {
+    "A": "'moves' 'solar system' से match करता है, पर subject planets है, और वे बहुत सारे हैं।",
+    "B": "'is' एक चीज़ के लिए है। Planets बहुत सारे हैं, और यह एक fact है।"
+   }
+  },
+  "44": {
+   "why": "'Each' मतलब एक-एक student, इसलिए verb एक के लिए है: 'has'.",
+   "wrong": {
+    "A": "'Each' ठीक है: इसका मतलब हर एक student. Verb देखो।",
+    "B": "'students' ठीक है: 'each of the' के बाद group में '-s' होता है। Verb check करो।",
+    "D": "'microscope' ठीक है: यह वह चीज़ है जो हर एक के पास है। Verb check करो।"
+   }
+  },
+  "45": {
+   "why": "The scientists एक से ज़्यादा हैं, इसलिए verb 'are' है: 'are testing'. 'At ISRO' बस बताता है कहाँ।",
+   "wrong": {
+    "B": "'is' 'ISRO' से match करता है, पर असली subject 'the scientists' है, एक से ज़्यादा।",
+    "C": "'testing' से पहले 'are' चाहिए। उसके बिना sentence में पूरा verb नहीं है।"
+   }
+  },
+  "46": {
+   "why": "'Like other mammals' extra है। असली subject 'a bat' है, एक जानवर, इसलिए verb में '-s' लगता है: 'gives'.",
+   "wrong": {
+    "A": "'give' 'mammals' से match करता है, पर असली subject 'a bat' है, एक जानवर।",
+    "C": "'are' 'mammals' से match करता है, पर bat एक जानवर है, और यह एक fact है।"
+   }
+  },
+  "47": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। The planets एक से ज़्यादा हैं, इसलिए: 'make'.",
+   "wrong": {
+    "A": "'Moon' subject के रूप में ठीक है। पर verb पास वाले subject, 'planets', के हिसाब से चलता है।",
+    "B": "'planets' ठीक है: यही पास वाला subject है। इसके बाद वाला verb check करो।",
+    "D": "'light' ठीक है: यह वह चीज़ है जो वे नहीं बनाते। Verb देखो।"
+   }
+  },
+  "48": {
+   "why": "The players एक से ज़्यादा हैं, और yesterday past है, इसलिए verb 'were' है।",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। Players बहुत सारे हैं, इसलिए 'were' लगाओ।",
+    "C": "'has' यहाँ 'tired' से पहले नहीं आ सकता। Past में बहुत सारे players के लिए 'were' बोलो।"
+   }
+  },
+  "49": {
+   "why": "Our captain एक व्यक्ति है, और 'always' आदत दिखाता है, इसलिए verb में '-s' लगता है: 'bats'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'bat' 'I', 'you', 'we', 'they' के लिए है। Captain एक व्यक्ति है।",
+    "C": "'batting' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "50": {
+   "why": "Rahul and Imran दो लोग हैं जो and से जुड़े हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "B": "'is' एक व्यक्ति के लिए है। Rahul and Imran दो लोग हैं।",
+    "C": "'am' सिर्फ़ 'I' के साथ लगता है। दो लोगों के लिए 'are' चाहिए।"
+   }
+  },
+  "51": {
+   "why": "'Every player' मतलब हर एक player, इसलिए verb एक के लिए है: 'has'.",
+   "wrong": {
+    "A": "'Every' ठीक है: इसका मतलब हर एक player. Verb देखो।",
+    "B": "'player' ठीक है: every के बाद noun single रहता है। Verb check करो।",
+    "C": "'team' ठीक है: यह बताता है कौन-से players. इसके बाद वाला verb देखो।"
+   }
+  },
+  "52": {
+   "why": "असली subject 'the fans' है, एक से ज़्यादा, इसलिए 'are' shouting बोलते हैं। 'In the stadium' बस बताता है कहाँ।",
+   "wrong": {
+    "A": "'is' 'stadium' से match करता है, पर subject fans है, और वे बहुत सारे हैं।",
+    "C": "'was' एक व्यक्ति या चीज़ के लिए है। Fans बहुत सारे हैं।"
+   }
+  },
+  "53": {
+   "why": "'One of the umpires' मतलब एक व्यक्ति, इसलिए verb 'is' है। 'of the' के बाद group में '-s' रहता है।",
+   "wrong": {
+    "A": "'are' 'umpires' से match करता है, पर subject उनमें से एक है, इसलिए 'is' लगाओ।",
+    "B": "'one of the' के बाद group में '-s' चाहिए: 'one of the umpires'."
+   }
+  },
+  "54": {
+   "why": "Three hours यहाँ time की एक amount है, इसलिए इसे एक चीज़ मानकर 'is' लगाते हैं।",
+   "wrong": {
+    "B": "'hours' की वजह से 'are' ठीक लगता है, पर time की एक amount के साथ 'is' लगता है।",
+    "C": "'were' एक से ज़्यादा के लिए है, और past की बात करता है। Time की एक amount के साथ 'is'."
+   }
+  },
+  "55": {
+   "why": "'As well as the bowlers' extra है। असली subject 'the captain' है, एक व्यक्ति, इसलिए 'were' की जगह 'was' आएगा।",
+   "wrong": {
+    "A": "'captain' ठीक है: वही असली subject है। उसका verb देखो।",
+    "B": "'bowlers' ठीक है, पर यह commas के बीच वाले extra हिस्से में है। Verb check करो।",
+    "D": "'pitch' ठीक है: यह वह चीज़ है जो उन्हें पसंद आई। Verb देखो।"
+   }
+  },
+  "56": {
+   "why": "My hostel room एक चीज़ है ('it'), इसलिए 'have' की जगह 'has'.",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' या बहुत सारी चीज़ों के लिए है। Room एक है।",
+    "C": "'are' एक से ज़्यादा के लिए है, और इसका मतलब कुछ होना (having) नहीं है। 'has' लगाओ।"
+   }
+  },
+  "57": {
+   "why": "असली subject 'the samosas' है, एक से ज़्यादा, इसलिए 'cost' में '-s' नहीं।",
+   "wrong": {
+    "B": "'costs' 'canteen' से match करता है, पर subject samosas है, और वे बहुत सारे हैं।",
+    "C": "'is' और 'cost' साथ नहीं आ सकते। Samosas के लिए बस cost चाहिए।"
+   }
+  },
+  "58": {
+   "why": "Meera and Fatima दो लोग हैं जो and से जुड़े हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "A": "'is' एक व्यक्ति के लिए है। Meera and Fatima दो लोग हैं।",
+    "C": "'was' एक व्यक्ति के लिए है। and से जुड़े दो लोगों के लिए 'are' चाहिए।"
+   }
+  },
+  "59": {
+   "why": "'Everybody' मतलब हर एक इंसान, इसलिए यह he या she की तरह चलता है: 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'Everybody' subject के रूप में ठीक है। पर यह 'he' की तरह चलता है, इसलिए verb check करो।",
+    "B": "'my' ठीक है: यह बताता है किसकी 'class'. class के बाद वाला verb देखो।",
+    "C": "'class' ठीक है: यह बताता है कौन लोग। इसके बाद वाला verb देखो।"
+   }
+  },
+  "60": {
+   "why": "'Economics' के end में '-s' है, पर यह एक subject है, इसलिए 'is' लगता है।",
+   "wrong": {
+    "A": "'-s' की वजह से 'are' ठीक लगता है, पर 'Economics' एक subject है।",
+    "B": "'have' एक से ज़्यादा के लिए है और इसका मतलब किसी के पास होना है। 'Economics' एक subject है: 'is'."
+   }
+  },
+  "61": {
+   "why": "असली subject 'the students' है, एक से ज़्यादा, इसलिए verb 'are' है। 'In the last row' बस बताता है कहाँ।",
+   "wrong": {
+    "B": "'is' 'row' से match करता है, पर subject students है, और वे बहुत सारे हैं।",
+    "C": "'talks' में एक के लिए '-s' है, पर students बहुत सारे हैं, तो 'talk' होता।"
+   }
+  },
+  "62": {
+   "why": "'either ... or' में verb पास वाले subject से match करता है। The teachers एक से ज़्यादा हैं, इसलिए: 'are going'.",
+   "wrong": {
+    "A": "'is' 'the principal' से match करता है, पर verb पास वाले subject, 'the teachers', के हिसाब से चलता है।",
+    "C": "'has' यहाँ 'going' से पहले नहीं आ सकता। Teachers के लिए 'are' चाहिए।"
+   }
+  },
+  "63": {
+   "why": "असली subject 'the marks' है, एक से ज़्यादा। 'Of every student in our class' extra है, इसलिए 'is' की जगह 'are' आएगा।",
+   "wrong": {
+    "A": "'marks' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "B": "'student' ठीक है: every के बाद noun single रहता है। Verb देखो।",
+    "D": "'board' ठीक है: यह बताता है कहाँ। 'on' से पहले वाला verb देखो।"
+   }
+  },
+  "64": {
+   "why": "Our manager एक व्यक्ति है, और यह रोज़ की आदत है, इसलिए verb में '-s' लगता है: 'reads'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'read' 'I', 'you', 'we', 'they' के लिए है। Manager एक व्यक्ति है।",
+    "C": "'reading' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "65": {
+   "why": "Lakshmi and Joseph दो लोग हैं जो and से जुड़े हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "A": "'is' एक व्यक्ति के लिए है। Lakshmi and Joseph दो लोग हैं।",
+    "C": "'was' एक व्यक्ति के लिए है। and से जुड़े दो लोगों के लिए 'are' चाहिए।"
+   }
+  },
+  "66": {
+   "why": "My salary एक चीज़ है ('it'), और यह हर महीने होता है, इसलिए 'come' में '-s' लगता है: 'comes'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'come' 'I', 'you', 'we', 'they' के लिए है। My salary एक चीज़ है।",
+    "B": "'coming' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "67": {
+   "why": "असली subject 'the reports' है, एक से ज़्यादा, इसलिए verb 'are' है। 'On Joseph's desk' बस बताता है कहाँ।",
+   "wrong": {
+    "B": "'is' 'desk' से match करता है, पर subject reports है, और वे बहुत सारी हैं।",
+    "C": "'has' 'ready' से पहले नहीं आ सकता। बहुत सारी reports के लिए 'are' लगाओ।"
+   }
+  },
+  "68": {
+   "why": "'Everyone' मतलब हर एक इंसान, इसलिए यह he या she की तरह चलता है: everyone has.",
+   "wrong": {
+    "A": "'have' 'they' के साथ जाता है। 'Everyone' he या she की तरह चलता है, इसलिए 'has' बोलो।",
+    "C": "'are' एक से ज़्यादा के लिए है। 'Everyone' के साथ 'is' या 'has' लगता है।"
+   }
+  },
+  "69": {
+   "why": "असली subject 'the rules' है, एक से ज़्यादा। 'For new staff' extra है, इसलिए 'is' की जगह 'are' आएगा।",
+   "wrong": {
+    "A": "'leave' ठीक है: यह बताता है कौन-से 'rules'. rules का verb check करो।",
+    "B": "'rules' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "C": "'staff' ठीक है, पर यह subject नहीं है। 'rules' का verb देखो।"
+   }
+  },
+  "70": {
+   "why": "Five hundred rupees पैसों की एक amount है, इसलिए इसे एक चीज़ मानकर 'is' लगाते हैं।",
+   "wrong": {
+    "A": "'rupees' की वजह से 'are' ठीक लगता है, पर पैसों की एक amount के साथ 'is' लगता है।",
+    "B": "'were' एक से ज़्यादा के लिए है, और past की बात करता है। एक amount के साथ 'is' लगता है।"
+   }
+  },
+  "71": {
+   "why": "'either ... or' में verb पास वाले subject से match करता है। His colleagues एक से ज़्यादा हैं, इसलिए: 'have'.",
+   "wrong": {
+    "B": "'has' 'Ravi' से match करता है, पर verb पास वाले subject, 'his colleagues', के हिसाब से चलता है।",
+    "C": "'is' एक व्यक्ति के लिए है, और किसी चीज़ का होना अभी चल रहा काम नहीं है। 'have' लगाओ।"
+   }
+  },
+  "72": {
+   "why": "असली subject 'the songs' है, एक से ज़्यादा, इसलिए verb 'are' है। 'In this film' बस बताता है कहाँ।",
+   "wrong": {
+    "A": "'is' 'film' से match करता है, पर subject songs है, और वे बहुत सारे हैं।",
+    "C": "'was' एक चीज़ के लिए है। Songs बहुत सारे हैं।"
+   }
+  },
+  "73": {
+   "why": "My cousin एक व्यक्ति है, इसलिए 'watch' में '-es' लगता है: 'watches'.",
+   "wrong": {
+    "A": "बिना '-es' वाला 'watch' 'I', 'you', 'we', 'they' के लिए है। My cousin एक व्यक्ति है।",
+    "B": "'watching' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "74": {
+   "why": "Shreya and her friends एक से ज़्यादा लोग हैं, and से जुड़े, इसलिए 'have' बोलते हैं।",
+   "wrong": {
+    "B": "'has' एक व्यक्ति के लिए है। Shreya and her friends बहुत सारे हैं।",
+    "C": "'having' अकेला verb नहीं बन सकता। Tickets होने के लिए 'have' लगाओ।"
+   }
+  },
+  "75": {
+   "why": "असली subject 'story' है, एक चीज़। 'Of these two brothers' extra है, इसलिए 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'story' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "B": "'two' ठीक है: 'brothers' दो हैं। brothers के बाद वाला verb देखो।",
+    "C": "'brothers' ठीक है, पर यह subject नहीं है। 'story' का verb देखो।"
+   }
+  },
+  "76": {
+   "why": "'Each' मतलब एक-एक actor, इसलिए verb एक के लिए है: 'has'.",
+   "wrong": {
+    "A": "'have' बहुत सारों के साथ जाता है, पर 'each' मतलब एक-एक करके। 'has' बोलो।",
+    "C": "'are' बहुत सारों के लिए है, और fans होना अभी चल रहा काम नहीं है। 'has' लगाओ।"
+   }
+  },
+  "77": {
+   "why": "'Nobody' मतलब एक भी इंसान नहीं, इसलिए यह he या she की तरह चलता है: nobody likes.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'like' 'they' के साथ जाता है। 'Nobody' he या she की तरह चलता है, इसलिए '-s' लगाओ।",
+    "B": "'are' एक से ज़्यादा के लिए है, और 'like' एक feeling है, इसलिए यहाँ '-ing' नहीं।"
+   }
+  },
+  "78": {
+   "why": "'neither ... nor' में verb पास वाले subject, 'the actors', से match करता है। एक से ज़्यादा, और past में: 'were'.",
+   "wrong": {
+    "B": "'was' 'the director' से match करता है, पर verb पास वाले subject, 'the actors', के हिसाब से चलता है।",
+    "C": "'is' एक के लिए और अभी के लिए है। Yesterday और the actors के लिए 'were' चाहिए।"
+   }
+  },
+  "79": {
+   "why": "'Together with his three friends' extra है। असली subject 'the hero' है, एक व्यक्ति, इसलिए 'go' की जगह 'goes' आएगा।",
+   "wrong": {
+    "A": "'hero' ठीक है: वही असली subject है। उसका verb देखो।",
+    "B": "'friends' ठीक है, पर यह commas के बीच वाले extra हिस्से में है। Verb check करो।",
+    "D": "'trip' ठीक है: यह बताता है वे कहाँ जाते हैं। Verb देखो।"
+   }
+  },
+  "80": {
+   "why": "The Shatabdi एक train है ('it'), और यह उसका timetable है, इसलिए 'stop' में '-s' लगता है: 'stops'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'stop' बहुत सारी trains के लिए है। Shatabdi एक train है।",
+    "C": "'stopping' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "81": {
+   "why": "My bags एक से ज़्यादा चीज़ें हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "B": "'is' एक चीज़ के लिए है। 'Bags' में '-s' है और मतलब एक से ज़्यादा।",
+    "C": "'has' 'too heavy' से पहले नहीं आ सकता। बहुत सारे bags के लिए 'are' लगाओ।"
+   }
+  },
+  "82": {
+   "why": "Tenzin and his sister दो लोग हैं जो and से जुड़े हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "A": "'is' एक व्यक्ति के लिए है। Tenzin and his sister दो लोग हैं।",
+    "C": "'was' एक व्यक्ति के लिए है। and से जुड़े दो लोगों के लिए 'are' चाहिए।"
+   }
+  },
+  "83": {
+   "why": "असली subject 'the view' है, एक चीज़। 'From the hotel rooms' बस बताता है कहाँ से, इसलिए: 'is'.",
+   "wrong": {
+    "A": "'are' 'rooms' से match करता है, पर subject view है, और वह एक चीज़ है।",
+    "B": "'have' 'amazing' से पहले नहीं आ सकता, और यह एक से ज़्यादा के लिए है। 'is' लगाओ।"
+   }
+  },
+  "84": {
+   "why": "'Every bus' मतलब हर एक bus, इसलिए verb एक के लिए है: 'leaves'.",
+   "wrong": {
+    "A": "'Every' ठीक है: इसका मतलब हर एक bus. Verb देखो।",
+    "B": "'bus' ठीक है: every के बाद noun single रहता है। Verb check करो।",
+    "D": "'ISBT' ठीक है: यह बताता है buses कहाँ से चलती हैं। Verb देखो।"
+   }
+  },
+  "85": {
+   "why": "असली subject 'the tickets' है, एक से ज़्यादा, इसलिए verb 'are' है: 'are booked'.",
+   "wrong": {
+    "B": "'is' 'trip' से match करता है, पर subject tickets है, और वे बहुत सारे हैं।",
+    "C": "'has booked' का मतलब होता कि tickets ने booking की, और 'has' एक के लिए है।"
+   }
+  },
+  "86": {
+   "why": "'As well as my uncle' extra है। असली subject 'my parents' है, एक से ज़्यादा, इसलिए: 'are coming'.",
+   "wrong": {
+    "A": "'is' 'my uncle' से match करता है, पर वे extra हिस्से में हैं। Subject my parents है।",
+    "C": "'has' यहाँ 'coming' से पहले नहीं आ सकता। My parents के लिए 'are' चाहिए।"
+   }
+  },
+  "87": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। My cousins एक से ज़्यादा हैं, इसलिए 'has' की जगह 'have' आएगा।",
+   "wrong": {
+    "A": "'brother' subject के रूप में ठीक है। पर verb पास वाले subject, 'cousins', के हिसाब से चलता है।",
+    "B": "'cousins' ठीक है: यही पास वाला subject है। इसके बाद वाला verb check करो।",
+    "D": "'passport' ठीक है: यह वह चीज़ है जो उनके पास नहीं है। Verb देखो।"
+   }
+  },
+  "88": {
+   "why": "This shirt एक चीज़ है ('it'), इसलिए 'cost' में '-s' लगता है: 'costs'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'cost' बहुत सारी चीज़ों के लिए है। यह shirt एक चीज़ है।",
+    "C": "'costing' अकेला verb नहीं बन सकता। Price के लिए costs चाहिए।"
+   }
+  },
+  "89": {
+   "why": "My parents दो लोग हैं ('they'), इसलिए 'use' में '-s' नहीं।",
+   "wrong": {
+    "A": "'-s' एक व्यक्ति के लिए है। My parents दो लोग हैं।",
+    "C": "'using' से पहले 'are' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "90": {
+   "why": "Priya एक व्यक्ति है ('she'), और account उसका है, इसलिए 'have' की जगह 'has'.",
+   "wrong": {
+    "B": "'have' 'I', 'you', 'we', 'they' के लिए है। Priya एक व्यक्ति है, इसलिए 'has' लगाओ।",
+    "C": "'are' एक से ज़्यादा के लिए है, और इसका मतलब किसी के पास होना नहीं है। 'has' लगाओ।"
+   }
+  },
+  "91": {
+   "why": "असली subject 'the price' है, एक चीज़। 'Of onions' extra है, इसलिए: 'has gone up'.",
+   "wrong": {
+    "A": "'have' 'onions' से match करता है, पर subject price है, और वह एक चीज़ है।",
+    "C": "'are' 'onions' से match करता है, और यहाँ 'gone' से पहले 'has' या 'have' चाहिए।"
+   }
+  },
+  "92": {
+   "why": "'Everyone' मतलब हर एक इंसान, इसलिए यह he या she की तरह चलता है: 'are' की जगह 'is' आएगा।",
+   "wrong": {
+    "A": "'Everyone' subject के रूप में ठीक है। पर यह 'he' की तरह चलता है, इसलिए verb check करो।",
+    "B": "'queue' ठीक है: यह बताता है कौन लोग। इसके बाद वाला verb देखो।",
+    "D": "'ATM' ठीक है: लोग इसका इंतज़ार कर रहे हैं। Verb check करो।"
+   }
+  },
+  "93": {
+   "why": "A thousand rupees पैसों की एक amount है, इसलिए इसे एक चीज़ मानकर 'is' लगाते हैं।",
+   "wrong": {
+    "B": "'rupees' की वजह से 'are' ठीक लगता है, पर पैसों की एक amount के साथ 'is' लगता है।",
+    "C": "a thousand के बाद पैसे वाले word में '-s' चाहिए: 'a thousand rupees'."
+   }
+  },
+  "94": {
+   "why": "'One of the shopkeepers' मतलब एक व्यक्ति, इसलिए verb में '-s' लगता है: 'takes'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'take' 'shopkeepers' से match करता है, पर subject उनमें से एक है।",
+    "C": "'are' 'shopkeepers' से match करता है, पर subject एक व्यक्ति है, तो 'is' होता।"
+   }
+  },
+  "95": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। The shops एक से ज़्यादा हैं, इसलिए: 'are'.",
+   "wrong": {
+    "A": "'is' 'the bank' से match करता है, पर verb पास वाले subject, 'the shops', के हिसाब से चलता है।",
+    "B": "'opens' में एक के लिए '-s' है, पर पास वाला subject, 'the shops', एक से ज़्यादा है।"
+   }
+  },
+  "96": {
+   "why": "Yoga एक चीज़ है ('it'), इसलिए 'help' में '-s' लगता है: 'helps'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'help' 'I', 'you', 'we', 'they' के लिए है। Yoga एक चीज़ है।",
+    "C": "'helping' से पहले 'is' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "97": {
+   "why": "Green vegetables एक से ज़्यादा चीज़ें हैं, इसलिए verb 'are' है।",
+   "wrong": {
+    "A": "'is' एक चीज़ के लिए है। 'Vegetables' में '-s' है और मतलब एक से ज़्यादा।",
+    "C": "'am' सिर्फ़ 'I' के साथ लगता है। Vegetables के लिए 'are' चाहिए।"
+   }
+  },
+  "98": {
+   "why": "Harpreet and her brother दो लोग हैं जो and से जुड़े हैं, इसलिए 'run' में '-s' नहीं।",
+   "wrong": {
+    "A": "'-s' एक व्यक्ति के लिए है। Harpreet and her brother दो लोग हैं।",
+    "B": "'running' से पहले 'are' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "99": {
+   "why": "असली subject 'the muscles' है, एक से ज़्यादा, इसलिए 'get' में '-s' नहीं। 'In your legs' बस बताता है कहाँ।",
+   "wrong": {
+    "B": "'gets' में एक चीज़ के लिए '-s' है, पर muscles बहुत सारे हैं।",
+    "C": "'is' एक चीज़ के लिए है। Muscles बहुत सारे हैं।"
+   }
+  },
+  "100": {
+   "why": "'Each of my friends' मतलब एक-एक friend, इसलिए 'go' में '-es' लगता है: 'goes'.",
+   "wrong": {
+    "A": "'Each' ठीक है: इसका मतलब हर एक friend. Verb देखो।",
+    "B": "'my' ठीक है: यह बताता है किसके 'friends'. friends के बाद वाला verb check करो।",
+    "C": "'friends' ठीक है: 'each of my' के बाद group में '-s' होता है। Verb check करो।"
+   }
+  },
+  "101": {
+   "why": "'Every runner' मतलब हर एक runner, इसलिए यह he या she की तरह चलता है और 'has' लेता है।",
+   "wrong": {
+    "A": "'My brothers' एक से ज़्यादा लोग हैं, इसलिए उनके साथ 'have' लगता है।",
+    "C": "'Priya and Imran' दो लोग हैं जो and से जुड़े हैं, इसलिए उनके साथ 'have' लगता है।"
+   }
+  },
+  "102": {
+   "why": "'Along with two nurses' extra है। असली subject 'the doctor' है, एक व्यक्ति, इसलिए 'check' में '-s' लगता है।",
+   "wrong": {
+    "A": "बिना '-s' वाला 'check' 'nurses' से match करता है, पर असली subject 'the doctor' है।",
+    "B": "'are' 'nurses' से match करता है, पर doctor एक व्यक्ति है, और यह रोज़ की आदत है।"
+   }
+  },
+  "103": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। Oily snacks एक से ज़्यादा हैं, इसलिए 'is' की जगह 'are' आएगा।",
+   "wrong": {
+    "A": "'sugar' subject के रूप में ठीक है। पर verb पास वाले subject, 'snacks', के हिसाब से चलता है।",
+    "B": "'snacks' ठीक है: यही पास वाला subject है। इसके बाद वाला verb check करो।",
+    "D": "'good' ठीक है: यह उनके बारे में बताता है। 'good' से पहले वाला verb देखो।"
+   }
+  },
+  "104": {
+   "why": "My grandfather एक व्यक्ति हैं ('he'), इसलिए 'have' की जगह 'has'.",
+   "wrong": {
+    "B": "'have' 'I', 'you', 'we', 'they' के लिए है। My grandfather एक व्यक्ति हैं।",
+    "C": "'are' एक से ज़्यादा के लिए है, और इसका मतलब किसी के पास होना नहीं है। 'has' लगाओ।"
+   }
+  },
+  "105": {
+   "why": "असली subject 'the farmers' है, एक से ज़्यादा, इसलिए 'grow' में '-s' नहीं।",
+   "wrong": {
+    "A": "'grows' 'village' से match करता है, पर subject farmers है, और वे बहुत सारे हैं।",
+    "C": "'growing' से पहले 'are' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "106": {
+   "why": "Lakshmi and her mother दो लोग हैं जो and से जुड़े हैं, इसलिए 'go' में '-es' नहीं।",
+   "wrong": {
+    "B": "'-es' एक व्यक्ति के लिए है। Lakshmi and her mother दो लोग हैं।",
+    "C": "'going' से पहले 'are' चाहिए। अकेले यह verb नहीं बन सकता।"
+   }
+  },
+  "107": {
+   "why": "असली subject 'the mangoes' है, एक से ज़्यादा। 'From our orchard' extra है, इसलिए 'is' की जगह 'are' आएगा।",
+   "wrong": {
+    "A": "'mangoes' ठीक है: वही असली subject है। उसके साथ वाला verb check करो।",
+    "B": "'our' ठीक है: यह बताता है किसका 'orchard'. orchard के बाद वाला verb देखो।",
+    "C": "'orchard' ठीक है, पर यह subject नहीं है। 'mangoes' का verb देखो।"
+   }
+  },
+  "108": {
+   "why": "'Everybody' मतलब हर एक इंसान, इसलिए यह he या she की तरह चलता है: everybody comes.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'come' 'they' के साथ जाता है। 'Everybody' he या she की तरह चलता है।",
+    "C": "'are' एक से ज़्यादा के लिए है। 'Everybody' के साथ 'is', 'has' या '-s' वाला verb लगता है।"
+   }
+  },
+  "109": {
+   "why": "'Each' मतलब एक-एक family, इसलिए noun में '-s' नहीं और verb एक के लिए है: 'has'.",
+   "wrong": {
+    "A": "'have' बहुत सारों के साथ जाता है, पर 'each' मतलब एक-एक करके। 'has' बोलो।",
+    "B": "'each' के बाद noun single रहता है: 'each family', 'each families' नहीं।"
+   }
+  },
+  "110": {
+   "why": "'neither ... nor' में verb पास वाले subject से match करता है। The water pumps एक से ज़्यादा हैं, इसलिए: 'are'.",
+   "wrong": {
+    "B": "'is' 'the tractor' से match करता है, पर verb पास वाले subject, 'the pumps', के हिसाब से चलता है।",
+    "C": "'was' past में एक चीज़ के लिए है। Today और the pumps के लिए 'are' चाहिए।"
+   }
+  },
+  "111": {
+   "why": "'Along with two members' extra है। असली subject 'the sarpanch' है, एक व्यक्ति, इसलिए 'visit' में '-s' लगता है।",
+   "wrong": {
+    "A": "बिना '-s' वाला 'visit' 'members' से match करता है, पर असली subject 'the sarpanch' है।",
+    "C": "'are' 'members' से match करता है, पर sarpanch एक व्यक्ति हैं, तो 'is' होता।"
+   }
+  }
+ }
+}

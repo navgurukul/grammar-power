@@ -1,0 +1,842 @@
+{
+ "title": "Present Simple: roz ki baatein",
+ "lesson": {
+  "1": "Present simple un baaton ke liye hai jo baar-baar hoti hain (aadatein, roz ka routine) aur jo hamesha sach hoti hain (facts). I drink chai every morning. Water boils at 100 degrees.",
+  "2": "Jab kaam karne wala he, she, it ya koi ek insaan ya cheez ho (Riya, my father, the train), to verb par '-s' ya '-es' lagta hai: 'work' se 'works', 'watch' se 'watches', 'go' se 'goes', 'study' se 'studies'. 'Have' ban jaata hai 'has'.",
+  "3": "I, you, we, they ke saath play, eat, go jaisa simple verb, bina -s: We play cricket on Sundays.",
+  "4": "he, she, it ya Riya jaise ek insaan ke saath verb par -s ya -es (plays, eats, goes): Riya plays badminton.",
+  "5": "'Not' kehne ke liye verb se pehle 'don't' (I, you, we, they) ya 'doesn't' (he, she, it) lagao. Sawaal poochhne ke liye 'Do' ya 'Does' se shuru karo. 'don't', 'doesn't', 'do' aur 'does' ke baad verb par '-s' nahin lagta: She doesn't like tea. Does he play?",
+  "6": "doesn't ya Does ke baad like, play, go bina -s ke: Does your brother play cricket?",
+  "7": "Woh har Sunday cricket khelti hai.",
+  "8": "Suraj poorab mein ugta hai.",
+  "9": "Mere papa coffee nahin peete.",
+  "10": "Kya tum college metro se jaate ho?",
+  "11": "Hindi mein '-s' jaisa koi ending nahin hota, isliye ise bhoolna aasaan hai. 'He works' bolo, 'He work' nahin. Par 'does' ya 'doesn't' ke baad '-s' hat jaata hai: 'Does he work?', 'Does he works?' nahin.",
+  "12": "Aadat ke liye '-ing' form mat lagao. 'I go to the gym daily' ek aadat hai. 'I am going to the gym' ka matlab hai abhi ja raha hoon."
+ },
+ "questions": {
+  "1": {
+   "why": "'Every day' aadat batata hai, aur she ek insaan hai, isliye verb par '-es' lagta hai: 'goes'.",
+   "wrong": {
+    "A": "'go' I, you, we, they ke saath aata hai. She ke saath '-es' lagao.",
+    "C": "'going' se pehle 'is' ya 'am' chahiye, aur iska matlab hai abhi. 'Every day' aadat hai.",
+    "D": "'gone' 'has' ya 'have' ke baad aata hai (she has gone). Yahan yeh akela nahin aa sakta."
+   }
+  },
+  "2": {
+   "why": "'Every morning' aadat batata hai, aur I ke saath verb simple rehta hai, bina '-s': I drink.",
+   "wrong": {
+    "B": "'-s' sirf he, she, it ya ek insaan ke liye hai. I ke saath '-s' nahin.",
+    "C": "'drinking' se pehle 'am' chahiye, aur iska matlab hai abhi. 'Every morning' aadat hai."
+   }
+  },
+  "3": {
+   "why": "'After dinner' uska roz ka routine hai, aur Arjun ek insaan (he) hai, isliye 'do' ban jaata hai 'does'.",
+   "wrong": {
+    "A": "'doing' se pehle 'is' chahiye aur iska matlab hai abhi. Yeh uska roz ka routine hai.",
+    "B": "'do' I, you, we, they ke liye hai. Arjun he hai, isliye 'does' lagao."
+   }
+  },
+  "4": {
+   "why": "Yeh hamesha sach rehne wali baat hai, aur water ek cheez (it) hai, isliye verb par '-s' lagta hai: 'boils'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'boil' I, you, we, they ke liye hai. Water it hai, isliye '-s' lagao.",
+    "C": "'boiling' se pehle 'is' chahiye, aur iska matlab hai abhi. Yeh hamesha sach rehne wali baat hai.",
+    "D": "'is' aur 'boil' saath nahin aate. Fact ke liye sirf '-s' wala verb chahiye."
+   }
+  },
+  "5": {
+   "why": "'My parents' matlab do log (they), isliye verb par '-s' nahin lagta: 'work'.",
+   "wrong": {
+    "A": "'-s' sirf ek insaan ya cheez ke liye hai. My parents do log hain, isliye '-s' nahin.",
+    "C": "'working' se pehle 'are' chahiye ('are working'). Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "6": {
+   "why": "Riya ek insaan hai, isliye verb par '-s' chahiye. 'Study' mein y ko i karke '-es' lagao: 'studies'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'study' I, you, we, they ke liye hai. Riya she hai, isliye '-s' chahiye.",
+    "B": "'studys' mein '-s' laga hai, par study jaise words mein pehle y ko i karte hain: 'studies', 'carries', 'tries'."
+   }
+  },
+  "7": {
+   "why": "He ek insaan hai, isliye 'not' ke liye 'doesn't' lagta hai. 'doesn't' ke baad verb par '-s' nahin: 'like'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they ke liye hai. He ke saath 'doesn't' bolo.",
+    "B": "'doesn't likes' mein '-s' do baar aa gaya. 'doesn't' ke baad simple form: 'like'.",
+    "D": "English mein yahan akela 'not' nahin chalta. He ke saath like se pehle 'doesn't' lagao."
+   }
+  },
+  "8": {
+   "why": "Your brother ek insaan (he) hai, aur 'play' par '-s' nahin hai, isliye sawaal 'Does' se shuru hota hai.",
+   "wrong": {
+    "A": "'Do' I, you, we, they ke liye hai. Your brother he hai, isliye 'Does' lagao.",
+    "C": "'Is' ke saath '-ing' wala word aata hai (Is he playing?), jiska matlab hai abhi. 'Play' ke saath 'Does' lagao.",
+    "D": "'Are' you, we, they ke liye hai aur iske saath '-ing' word aata hai. Your brother ek insaan hai."
+   }
+  },
+  "9": {
+   "why": "My sister she hai, aur 'every night' aadat hai, isliye 'watch' par '-es' lagta hai: 'watches'.",
+   "wrong": {
+    "A": "'My' theek hai: yeh batata hai kiski sister. Verb ko dekho.",
+    "C": "'TV' theek hai: yahi woh dekhti hai. My sister ke baad wala verb check karo.",
+    "D": "'night' theek hai: 'every night' aadat batata hai. Verb ko dekho."
+   }
+  },
+  "10": {
+   "why": "Sawaal 'Does' se shuru hota hai, jismein pehle se '-s' hai, isliye verb simple rehta hai: 'live'.",
+   "wrong": {
+    "A": "'Does' Arjun (ek insaan) ke liye sahi hai. Problem verb par lage '-s' mein hai.",
+    "B": "'Arjun' theek hai: isi ke baare mein poochh rahe hain. 'lives' ko dekho.",
+    "D": "'near' theek hai: yeh jagah batata hai. 'Arjun' ke baad wala verb check karo."
+   }
+  },
+  "11": {
+   "why": "'Roz jaata hai' uski aaj ki zindagi ki aadat hai, aur he ek insaan hai, isliye 'goes' bolte hain.",
+   "wrong": {
+    "A": "'go' I, you, we, they ke liye hai. He ke saath '-es' lagao: 'goes'.",
+    "B": "'is going' ka matlab hai abhi. 'Roz jaata hai' roz ki aadat hai.",
+    "C": "'went' beete samay ki baat hai (jaata tha). 'Jaata hai' uski aaj ki zindagi ki baat hai."
+   }
+  },
+  "12": {
+   "why": "Har subah dohraaya jaane wala timetable present simple leta hai, aur the train it hai, isliye 'leaves'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'leave' I, you, we, they ya kai trains ke liye hai. The train it hai.",
+    "C": "'leaving' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "13": {
+   "why": "Riya and Meena do log (they) hain, isliye sawaal 'Do' se, aur verb bina '-s': 'live'.",
+   "wrong": {
+    "B": "'Does' ek insaan ke liye hai. Riya aur Meena do hain, isliye 'Do' lagao.",
+    "C": "'Do' ke baad verb par '-s' nahin lagta: 'live', 'lives' nahin.",
+    "D": "'Does' ek insaan ke liye hai, aur 'lives' mein extra '-s' hai. 'Do' logon ke liye Do ... live."
+   }
+  },
+  "14": {
+   "why": "Yeh 'not' wali aadat hai. We ke saath 'don't', phir verb ka simple form: 'don't go'.",
+   "wrong": {
+    "A": "'doesn't' he, she, it ke liye hai. We ke saath 'don't' lagao.",
+    "B": "'aren't' go jaise simple verb se pehle nahin aata. Aadat ke liye 'don't' lagao.",
+    "D": "'don't' ke baad verb par '-s' nahin lagta: 'go', 'goes' nahin."
+   }
+  },
+  "15": {
+   "why": "'Everyone' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai, aur verb par '-s' lagta hai: 'gets up'.",
+   "wrong": {
+    "A": "'Everyone' subject ke roop mein theek hai. Par yeh he ki tarah chalta hai, isliye verb ko dekho.",
+    "B": "'family' theek hai: yeh batata hai kiski family. Iske baad wala verb dekho.",
+    "D": "'six' theek hai: yeh time batata hai. 'family' ke baad wala verb check karo."
+   }
+  },
+  "16": {
+   "why": "My mother she hai, aur 'every night' aadat hai, isliye verb par '-s' lagta hai: 'makes'.",
+   "wrong": {
+    "B": "'make' I, you, we, they ke liye hai. My mother she hai, isliye '-s' lagao.",
+    "C": "'making' se pehle 'is' chahiye aur iska matlab hai abhi. Yeh roz raat hota hai."
+   }
+  },
+  "17": {
+   "why": "'Always' aadat batata hai, aur my brothers ek se zyada (they) hain, isliye verb par '-s' nahin: 'drink'.",
+   "wrong": {
+    "B": "'-s' sirf ek insaan ya cheez ke liye hai. My brothers ek se zyada hain.",
+    "C": "'drinking' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "18": {
+   "why": "Yeh aam fact hai, aur rice ek cheez (it) hai, isliye verb par '-s' lagta hai: 'takes'.",
+   "wrong": {
+    "A": "'is' aur 'take' saath nahin aate. Fact ke liye sirf verb chahiye: 'takes'.",
+    "B": "'take' I, you, we, they ya kai cheezon ke liye hai. Rice it hai, isliye '-s' lagao."
+   }
+  },
+  "19": {
+   "why": "Dadi ek insaan (she) hain, aur yeh unke baare mein hamesha sach hai, isliye verb par '-s' lagta hai: 'makes'.",
+   "wrong": {
+    "A": "'Dadi' theek hai: kaam karne wali wahi hain. Verb ko dekho.",
+    "C": "'best' theek hai: matlab unka achaar baaki sab se achha hai. 'make' ko check karo.",
+    "D": "'pickle' theek hai: yahi woh banati hain. 'Dadi' ke baad wala verb dekho."
+   }
+  },
+  "20": {
+   "why": "Your father ek insaan (he) hai, aur 'cook' par '-s' nahin hai, isliye sawaal 'Does' se shuru hota hai.",
+   "wrong": {
+    "B": "'Do' I, you, we, they ke liye hai. Your father he hai, isliye 'Does' lagao.",
+    "C": "'Is' ke saath '-ing' wala word aata hai (Is he cooking?). 'Cook' ke saath 'Does' se poochho."
+   }
+  },
+  "21": {
+   "why": "The restaurant ek jagah (it) hai, isliye 'not' ke liye 'doesn't', phir simple form: 'doesn't open'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they ke liye hai. The restaurant it hai, isliye 'doesn't' bolo.",
+    "B": "'doesn't opens' mein '-s' do baar aa gaya. 'doesn't' ke baad simple form: 'open'.",
+    "C": "Verb se pehle akela 'not' nahin chalta. 'doesn't' lagao, phir 'open'."
+   }
+  },
+  "22": {
+   "why": "'When it rains' batata hai ki yeh baar-baar hota hai, isliye present simple: 'fries'.",
+   "wrong": {
+    "A": "'is frying' ka matlab hai woh abhi kar rahi hai, baar-baar nahin.",
+    "B": "'fried' aur 'yesterday' beete samay ki ek baar ki baat hai, aadat nahin."
+   }
+  },
+  "23": {
+   "why": "My uncle ek insaan (he) hai, isliye 'have' ban jaata hai 'has'. Kisi cheez ka maalik hone par '-ing' form nahin lagate.",
+   "wrong": {
+    "A": "'have' I, you, we, they ke liye hai. My uncle he hai, isliye 'have' ban jaata hai 'has'.",
+    "B": "Kisi cheez ka maalik hone ke liye 'is having' nahin bolte. Jo uska hai, uske liye 'has' bolo."
+   }
+  },
+  "24": {
+   "why": "This app ek cheez (it) hai, aur yeh hamesha yahi karta hai, isliye verb par '-s' lagta hai: 'translates'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'translate' I, you, we, they ke liye hai. This app it hai.",
+    "C": "'translating' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "25": {
+   "why": "'For every small payment' aadat batata hai, aur my friends ek se zyada (they) hain, isliye '-s' nahin: use.",
+   "wrong": {
+    "B": "'-s' sirf ek insaan ya cheez ke liye hai. My friends ek se zyada hain.",
+    "C": "'using' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "26": {
+   "why": "Meera ek insaan hai, aur 'every morning' aadat hai, isliye 'check' par '-s' lagta hai: 'checks'.",
+   "wrong": {
+    "A": "'Meera' theek hai: kaam karne wali wahi hai. Verb ko dekho.",
+    "C": "'messages' theek hai: yahi woh check karti hai. 'Meera' ke baad wala word dekho.",
+    "D": "'morning' theek hai: 'every morning' aadat batata hai. Verb check karo."
+   }
+  },
+  "27": {
+   "why": "My laptop ek cheez (it) hai, isliye 'not' ke liye simple form se pehle 'doesn't': 'doesn't start'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they ke liye hai. My laptop it hai, isliye 'doesn't' bolo.",
+    "B": "'isn't' 'start' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "28": {
+   "why": "This robot ek cheez (it) hai, aur 'understand' par '-s' nahin hai, isliye 'Does' se poochhte hain.",
+   "wrong": {
+    "A": "'Is' 'understand' jaise simple verb ke saath nahin aata. 'Does' se poochho.",
+    "B": "'Do' I, you, we, they ke liye hai. This robot it hai, isliye 'Does' lagao."
+   }
+  },
+  "29": {
+   "why": "Tenzin ek insaan hai, aur yeh uski regular job hai, isliye verb par '-s' lagta hai: 'writes'.",
+   "wrong": {
+    "A": "'write' par '-s' nahin hai, par Tenzin he hai. Ek insaan ke liye '-s' lagao.",
+    "B": "'is' aur 'write' saath nahin aate. Regular job ke liye sirf 'writes' bolo.",
+    "C": "'writing' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "30": {
+   "why": "Sawaal 'Does' se shuru hota hai, jismein pehle se '-s' hai, isliye verb simple rehta hai: 'know'.",
+   "wrong": {
+    "A": "'Does' your sister (ek insaan) ke liye sahi hai. Agle verb par lage '-s' ko dekho.",
+    "B": "'sister' theek hai: isi ke baare mein poochh rahe hain. 'knows' ko check karo.",
+    "D": "'use' theek hai: 'how to' ke baad simple form hi aata hai. 'knows' ko dekho."
+   }
+  },
+  "31": {
+   "why": "'Know' dimaag ki ek haalat (state) hai, chalta hua kaam nahin, isliye '-ing' nahin. I ke saath: 'know'.",
+   "wrong": {
+    "A": "'know' ek state hai, abhi chal raha kaam nahin, isliye 'am knowing' nahin bolte.",
+    "B": "'-s' he, she, it ke liye hai. I ke saath verb par '-s' nahin.",
+    "C": "Akela 'knowing' verb ka kaam nahin kar sakta. I ke saath sirf 'know' bolo."
+   }
+  },
+  "32": {
+   "why": "Yeh tumhari aaj ki zindagi ka fact hai. I ke saath verb par '-s' nahin: 'live'.",
+   "wrong": {
+    "B": "'-s' sirf he, she, it ya kisi aur ek insaan ke liye hai. I ke saath '-s' nahin.",
+    "C": "'living' se pehle 'am' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "33": {
+   "why": "'Usually' batata hai ki aam taur par kya hota hai, aur the HR round it hai, isliye 'takes'.",
+   "wrong": {
+    "A": "'take' I, you, we, they ke liye hai. The HR round it hai, isliye '-s' lagao.",
+    "B": "'taking' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "34": {
+   "why": "Fatima ek insaan hai, aur yeh uske baare mein hamesha sach hai, isliye verb par '-s' lagta hai: 'speaks'.",
+   "wrong": {
+    "B": "'speak' I, you, we, they ke liye hai. Fatima she hai, isliye '-s' lagao.",
+    "C": "'speaking' se pehle 'is' chahiye, aur iska matlab hai abhi. Yeh hamesha sach hai."
+   }
+  },
+  "35": {
+   "why": "I ke saath 'not' wala word don't hai. Doesn't sirf he, she, it ya Riya jaise naam ke liye hai.",
+   "wrong": {
+    "A": "'I' theek hai: yeh bolne wala insaan hai. Iske baad wale 'not' word ko dekho.",
+    "C": "'have' 'not' word ke baad sahi hai, bina '-s'. Isse pehle wala word check karo.",
+    "D": "'learn' theek hai: I ke saath '-s' nahin chahiye. 'not' wale word ko dekho."
+   }
+  },
+  "36": {
+   "why": "The company ek organisation (it) hai, aur 'give' par '-s' nahin hai, isliye sawaal 'Does' se shuru hota hai.",
+   "wrong": {
+    "B": "'Is' 'give' jaise simple verb ke saath nahin aata. 'Does' se poochho.",
+    "C": "'Do' I, you, we, they ke liye hai. The company it hai, isliye 'Does' lagao."
+   }
+  },
+  "37": {
+   "why": "My father ek insaan (he) hain, aur yeh unki abhi ki job hai, isliye verb par '-s' lagta hai: 'works'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'work' I, you, we, they ke liye hai. My father he hain.",
+    "B": "'is' aur 'work' saath nahin aate. Regular job ke liye 'works' bolo.",
+    "D": "'working' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "38": {
+   "why": "English ke sawaal mein you se pehle 'do' aata hai, aur verb simple rehta hai: 'do you see'.",
+   "wrong": {
+    "A": "Hindi ke sawaal mein words ka order wahi rehta hai, par English mein you se pehle 'do' chahiye.",
+    "B": "'are' 'see' jaise simple verb ke saath nahin aata. 'do' lagao.",
+    "C": "'does' he, she, it ke liye hai. You ke saath 'do' lagao."
+   }
+  },
+  "39": {
+   "why": "A good candidate ek insaan hai, isliye 'reply' par '-s' chahiye. Reply mein y ko i karke '-es': 'replies'.",
+   "wrong": {
+    "A": "'good' theek hai: yeh candidate ke baare mein batata hai. Verb ko dekho.",
+    "B": "'always' theek hai aur sahi jagah par hai, verb se pehle. 'reply' ko check karo.",
+    "D": "'within' theek hai: yeh time limit batata hai. always ke baad wala verb dekho."
+   }
+  },
+  "40": {
+   "why": "Yeh hamesha sach rehne wali baat hai, aur the Earth ek cheez (it) hai, isliye 'moves'.",
+   "wrong": {
+    "B": "'move' I, you, we, they ya kai cheezon ke liye hai. The Earth it hai.",
+    "C": "'moving' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "41": {
+   "why": "Plants ek se zyada (they) hain, aur yeh hamesha sach hai, isliye verb par '-s' nahin: 'need'.",
+   "wrong": {
+    "B": "'-s' sirf ek insaan ya cheez ke liye hai. Plants bahut saare hain, isliye '-s' nahin.",
+    "C": "Akela 'needing' verb ka kaam nahin kar sakta. Fact ke liye 'need' bolo."
+   }
+  },
+  "42": {
+   "why": "The Moon ek cheez (it) hai, aur yeh fact hai, isliye 'go' par '-es' lagta hai: 'goes'.",
+   "wrong": {
+    "A": "'Moon' theek hai: kaam karne wali cheez yahi hai. Verb ko dekho.",
+    "C": "'around' theek hai: yeh raasta batata hai. 'Moon' ke baad wala verb check karo.",
+    "D": "'days' theek hai: 27 ek se zyada din hain. Verb ko dekho."
+   }
+  },
+  "43": {
+   "why": "Snakes ek se zyada (they) hain, isliye 'not' ke liye 'don't', phir simple form: 'don't have'.",
+   "wrong": {
+    "B": "'doesn't' he, she, it ya ek cheez ke liye hai. Snakes bahut saare hain.",
+    "C": "'aren't' 'have' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "44": {
+   "why": "ISRO ek organisation (it) hai, aur 'launch' par '-s' nahin hai, isliye sawaal 'Does' se shuru hota hai.",
+   "wrong": {
+    "B": "'Do' I, you, we, they ke liye hai. ISRO it hai, isliye 'Does' lagao.",
+    "C": "'Is' ke saath '-ing' wala word aata hai (Is ISRO launching?). 'Launch' ke saath 'Does' se poochho."
+   }
+  },
+  "45": {
+   "why": "Yeh fact hai, aur ice ek cheez (it) hai, isliye 'melt' par '-s' lagta hai. 'Gets' par bhi isi wajah se '-s' hai.",
+   "wrong": {
+    "A": "Bina '-s' wala 'melt' kai cheezon ke liye hai. Ice it hai, isliye '-s' lagao.",
+    "B": "'is' aur 'melt' saath nahin aate. Fact ke liye sirf 'melts' chahiye.",
+    "C": "'melting' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "46": {
+   "why": "Yeh science ka fact hai, aur light ek cheez (it) hai, isliye 'travel' par '-s' lagta hai: 'travels'.",
+   "wrong": {
+    "A": "'Light' theek hai: kaam karne wali cheez yahi hai. Verb ko dekho.",
+    "C": "'faster' theek hai: yeh light ko sound se compare karta hai. 'travel' ko check karo.",
+    "D": "'see' theek hai: we ke saath '-s' nahin chahiye. 'Light' ke baad wala verb dekho."
+   }
+  },
+  "47": {
+   "why": "An adult human body ek cheez (it) hai, isliye sawaal mein 'does' aata hai, aur have simple rehta hai.",
+   "wrong": {
+    "B": "'do' I, you, we, they ya kai cheezon ke liye hai. Ek adult body it hai.",
+    "C": "'is' 'have' jaise simple verb ke saath nahin aata. 'does' se poochho."
+   }
+  },
+  "48": {
+   "why": "'Every morning' aadat batata hai, aur Kabir ek insaan hai, isliye verb par '-s' lagta hai: 'practises'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'practise' I, you, we, they ke liye hai. Kabir he hai.",
+    "C": "'practising' se pehle 'is' chahiye, aur iska matlab hai abhi, aadat nahin."
+   }
+  },
+  "49": {
+   "why": "'The players' matlab ek se zyada log (they), isliye verb par '-s' nahin: 'wear'.",
+   "wrong": {
+    "B": "'-s' ek insaan ya cheez ke liye hai. 'The players' bahut saare hain.",
+    "C": "'are' aur 'wear' saath nahin aate. Jo woh hamesha karte hain, uske liye sirf 'wear' bolo."
+   }
+  },
+  "50": {
+   "why": "'Always' aadat batata hai, aur our captain ek insaan (he) hai, isliye 'choose' par '-s' lagta hai: 'chooses'.",
+   "wrong": {
+    "B": "'choose' I, you, we, they ke liye hai. Our captain he hai, isliye '-s' lagao.",
+    "C": "'choosing' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "51": {
+   "why": "My brother he hai, aur he ke saath 'not' wala word doesn't hai: 'doesn't watch'.",
+   "wrong": {
+    "A": "'brother' theek hai, yeh batata hai kaun. Ab 'not' word dekho: he ke saath 'doesn't' aata hai.",
+    "C": "'watch' 'doesn't' ke baad sahi hai, kyunki '-s' does par lagta hai. Problem don't mein hai.",
+    "D": "'phone' theek hai. 'watch' se pehle wala 'not' word dekho."
+   }
+  },
+  "52": {
+   "why": "The match ek cheez (it) hai, aur fixed timetable present simple leta hai, isliye 'Does' se poochhte hain.",
+   "wrong": {
+    "B": "'Do' I, you, we, they ke liye hai. The match it hai, isliye 'Does' lagao.",
+    "C": "'Is' ke saath '-ing' wala word aata hai (Is the match starting?). 'Start' ke saath 'Does' se poochho."
+   }
+  },
+  "53": {
+   "why": "'Always' aadat batata hai, aur Sameer ek insaan hai, isliye 'opens'. 'Always' verb se pehle aata hai.",
+   "wrong": {
+    "A": "'open' par '-s' nahin hai, par Sameer he hai. 'opens' bolo.",
+    "B": "Yahan 'is' aur 'open' saath nahin aate. 'is' hatao aur '-s' lagao: 'opens'.",
+    "C": "'opening' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "54": {
+   "why": "Train karne wale players hain, ek se zyada (they), isliye 'do' se poochhte hain. Harpreet's sirf batata hai kiske.",
+   "wrong": {
+    "B": "'does' ek insaan ke liye hai, par yahan subject the players hain, Harpreet nahin. 'do' lagao.",
+    "C": "'is' 'train' jaise simple verb ke saath nahin aata. 'do' se poochho."
+   }
+  },
+  "55": {
+   "why": "'Each team' matlab har ek team, ek-ek karke, isliye yeh it ki tarah chalta hai: 'plays'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'play' kai cheezon ke liye hai. Each team ek-ek karke hai, it ki tarah.",
+    "B": "'are' aur 'play' saath nahin aate. Each team it ki tarah chalta hai: 'plays'."
+   }
+  },
+  "56": {
+   "why": "Our first class ek cheez (it) hai, aur yeh fixed timetable hai, isliye verb par '-s' lagta hai: 'starts'.",
+   "wrong": {
+    "B": "'start' I, you, we, they ya kai cheezon ke liye hai. The class it hai.",
+    "C": "'starting' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "57": {
+   "why": "'Most hostel students' matlab bahut saare log (they), isliye verb par '-s' nahin: 'eat'.",
+   "wrong": {
+    "B": "'-s' ek insaan ya cheez ke liye hai. Students bahut saare hain, isliye '-s' nahin.",
+    "C": "'eating' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "58": {
+   "why": "Joseph ek insaan hai, aur yeh uska routine hai, isliye 'go' par '-es' lagta hai: 'goes'.",
+   "wrong": {
+    "A": "'Joseph' theek hai: kaam karne wala wahi hai. Verb ko dekho.",
+    "C": "'library' theek hai: yeh batata hai woh kahan jaata hai. Verb check karo.",
+    "D": "'class' theek hai: yeh batata hai kab. 'Joseph' ke baad wala verb dekho."
+   }
+  },
+  "59": {
+   "why": "My roommate ek insaan (she) hai, isliye 'not' ke liye simple form se pehle 'doesn't': 'doesn't like'.",
+   "wrong": {
+    "B": "'don't' I, you, we, they ke liye hai. My roommate she hai, isliye 'doesn't' bolo.",
+    "C": "'isn't' like jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "60": {
+   "why": "'You and your friends' matlab ek se zyada log, isliye sawaal 'Do' se shuru hota hai.",
+   "wrong": {
+    "B": "'Does' he, she, it ya ek insaan ke liye hai. You and your friends bahut saare hain.",
+    "C": "'Are' ke saath '-ing' wala word aata hai (Are you studying?). 'Study' ke saath 'Do' se poochho."
+   }
+  },
+  "61": {
+   "why": "'Every year' batata hai ki yeh baar-baar hota hai, aur the fest ek cheez (it) hai, isliye 'happens'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'happen' kai cheezon ke liye hai. The fest it hai.",
+    "B": "'is' aur 'happen' saath nahin aate. Sirf 'happens' bolo.",
+    "D": "'happening' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "62": {
+   "why": "Lakshmi's brother ek insaan (he) hai, isliye 'teach' par '-es' lagta hai: 'teaches'. Baad wala doesn't theek hai.",
+   "wrong": {
+    "A": "'brother' theek hai: kaam karne wala wahi hai. Verb ko dekho.",
+    "C": "'Physics' theek hai: yahi woh padhata hai. 'teach' ko check karo.",
+    "D": "'doesn't' he ke liye sahi hai. Pehla verb dekho, 'brother' ke baad wala."
+   }
+  },
+  "63": {
+   "why": "The library ek jagah (it) hai, isliye 'What time' ke baad 'does' se poochhte hain, aur close simple rehta hai.",
+   "wrong": {
+    "A": "'is' 'close' jaise simple verb ke saath nahin aata. 'does' se poochho.",
+    "B": "'do' I, you, we, they ke liye hai. The library it hai, isliye 'does' lagao."
+   }
+  },
+  "64": {
+   "why": "Our manager ek insaan hai, aur 'every Monday' aadat batata hai, isliye 'have' ban jaata hai 'has'.",
+   "wrong": {
+    "B": "'have' I, you, we, they ke liye hai. Our manager ek insaan hai, isliye 'has' bolo.",
+    "C": "'having' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "65": {
+   "why": "'Every month' batata hai ki yeh baar-baar hota hai, aur we ke saath verb par '-s' nahin: 'get'.",
+   "wrong": {
+    "B": "'-s' sirf he, she, it ya ek insaan ke liye hai. We ke saath '-s' nahin.",
+    "C": "'getting' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "66": {
+   "why": "'Every day' aadat batata hai, aur Rahul ek insaan hai, isliye 'reach' par '-es' lagta hai: 'reaches'.",
+   "wrong": {
+    "A": "'Rahul' theek hai: kaam karne wala wahi hai. Verb ko dekho.",
+    "C": "'office' theek hai: yeh jagah batata hai. 'Rahul' ke baad wala verb check karo.",
+    "D": "'day' theek hai: 'every day' aadat batata hai. Verb ko dekho."
+   }
+  },
+  "67": {
+   "why": "The canteen ek jagah (it) hai, isliye 'not' ke liye simple form se pehle 'doesn't': 'doesn't serve'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they ke liye hai. The canteen it hai, isliye 'doesn't' bolo.",
+    "C": "'isn't' 'serve' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "68": {
+   "why": "'How often' aadat ke baare mein poochhta hai. You ke saath 'do' se poochhte hain, aur check simple rehta hai.",
+   "wrong": {
+    "B": "'does' he, she, it ya ek insaan ke liye hai. You ke saath 'do' lagao.",
+    "C": "'are' ke saath '-ing' wala word aata hai, check ke saath nahin. Aadat ke liye 'do' lagao."
+   }
+  },
+  "69": {
+   "why": "Mr. Iyer ek insaan hain, isliye verb par '-s' lagta hai. -sh par khatam hone wale words mein '-es' lagta hai: 'finishes'.",
+   "wrong": {
+    "A": "'finishs' mein sirf '-s' laga hai, par -sh, -ch, '-s' ya -x wale words mein '-es' lagta hai.",
+    "B": "Bina '-s' wala 'finish' I, you, we, they ke liye hai. Mr. Iyer he hain.",
+    "D": "'is' aur 'finish' saath nahin aate. Unke routine ke liye 'finishes' bolo."
+   }
+  },
+  "70": {
+   "why": "Doesn't mein pehle se '-s' hai, isliye uske baad verb simple rehta hai: 'doesn't allow'.",
+   "wrong": {
+    "A": "'team' theek hai: yeh batata hai kiska leader. 'doesn't' ke baad wala verb dekho.",
+    "B": "'doesn't' ek leader (he ya she) ke liye sahi hai. Problem iske baad wale word mein hai.",
+    "D": "'meetings' theek hai: yeh jagah batata hai. 'doesn't' ke baad wala verb check karo."
+   }
+  },
+  "71": {
+   "why": "'Every Friday' batata hai ki yeh baar-baar hota hai, isliye yeh routine hai: 'sends'.",
+   "wrong": {
+    "A": "'is writing' ka matlab hai woh abhi kar raha hai, har hafte nahin.",
+    "B": "'wrote' aur 'yesterday' beete samay ki ek baar ki baat hai."
+   }
+  },
+  "72": {
+   "why": "'Every evening' aadat batata hai, aur my sister ek insaan (she) hai, isliye '-s' lagta hai: 'listens'.",
+   "wrong": {
+    "A": "'listen' I, you, we, they ke liye hai. My sister she hai, isliye '-s' lagao.",
+    "C": "'listening' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "73": {
+   "why": "'Many people' matlab ek se zyada (they), isliye verb par '-s' nahin: 'watch'.",
+   "wrong": {
+    "B": "'-s' ek insaan ya cheez ke liye hai. Many people ek se zyada hain.",
+    "C": "'watching' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "74": {
+   "why": "The evening show ek cheez (it) hai, aur yeh fixed timetable hai, isliye 'start' par '-s' lagta hai: 'starts'.",
+   "wrong": {
+    "A": "'starting' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta.",
+    "B": "'start' I, you, we, they ya kai shows ke liye hai. The show it hai."
+   }
+  },
+  "75": {
+   "why": "This singer ek insaan (he ya she) hai, isliye 'sing' par '-s' lagta hai: 'sings'.",
+   "wrong": {
+    "A": "'This' theek hai: yeh ek singer ki taraf ishara karta hai. Verb ko dekho.",
+    "B": "'singer' theek hai: kaam karne wala wahi hai. Iske baad wala word check karo.",
+    "D": "'Tamil' theek hai: yeh ek language hai. Verb ko dekho."
+   }
+  },
+  "76": {
+   "why": "My parents do log (they) hain, isliye 'not' ke liye simple form se pehle 'don't': 'don't watch'.",
+   "wrong": {
+    "A": "'doesn't' he, she, it ya ek insaan ke liye hai. My parents do hain.",
+    "C": "'aren't' 'watch' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "77": {
+   "why": "Imran ek insaan hai, isliye 'Does' se poochhte hain, aur uske baad verb par '-s' nahin: 'sing'.",
+   "wrong": {
+    "B": "'Does ... sings' mein '-s' do baar aa gaya. 'Does' ke baad simple form: 'sing'.",
+    "C": "'Do' I, you, we, they ke liye hai. Imran he hai, isliye 'Does' lagao.",
+    "D": "'Is' 'sing' jaise simple verb ke saath nahin aata. 'Does' se poochho."
+   }
+  },
+  "78": {
+   "why": "'Everybody' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai, aur 'love' par '-s' lagta hai: 'loves'.",
+   "wrong": {
+    "A": "'Everybody' subject ke roop mein theek hai. Par yeh he ki tarah chalta hai, isliye verb ko dekho.",
+    "B": "'hostel' theek hai: yeh jagah batata hai. Iske baad wala verb check karo.",
+    "D": "'songs' theek hai: film mein kai gaane hain. Verb ko dekho."
+   }
+  },
+  "79": {
+   "why": "Yahan think ka matlab hai raay rakhna, ek state, abhi chal raha kaam nahin, isliye 'thinks' bolte hain.",
+   "wrong": {
+    "A": "'is thinking' tab bolte hain jab dimaag mein abhi koi baat chal rahi ho. Raay ke liye thinks.",
+    "B": "Bina '-s' wala 'think' I, you, we, they ke liye hai. My cousin ek insaan hai.",
+    "C": "Akela 'thinking' verb ka kaam nahin kar sakta. Raay ke liye 'thinks' bolo."
+   }
+  },
+  "80": {
+   "why": "This bus ek cheez (it) hai, aur yeh har trip par aisa karti hai, isliye 'stop' par '-s' lagta hai: 'stops'.",
+   "wrong": {
+    "A": "'stop' I, you, we, they ya kai buses ke liye hai. This bus it hai.",
+    "C": "'stopping' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "81": {
+   "why": "'Every winter' aadat batata hai, aur my grandparents do log (they) hain, isliye '-es' nahin: 'go'.",
+   "wrong": {
+    "B": "'-es' ek insaan ya cheez ke liye hai. My grandparents do log hain.",
+    "C": "'going' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "82": {
+   "why": "'Always' aadat batata hai, aur Tenzin ek insaan hai, isliye 'carry' mein y ko i karke '-es': 'carries'.",
+   "wrong": {
+    "A": "'always' theek hai aur sahi jagah par hai, verb se pehle. 'carry' ko check karo.",
+    "C": "'map' theek hai: yahi woh saath rakhta hai. always ke baad wala verb dekho.",
+    "D": "'trekking' theek hai: 'goes trekking' aam phrase hai. 'carry' ko dekho."
+   }
+  },
+  "83": {
+   "why": "The hotel ek jagah (it) hai, isliye 'not' ke liye simple form se pehle 'doesn't': 'doesn't give'.",
+   "wrong": {
+    "A": "'isn't' 'give' jaise simple verb se pehle nahin aata. 'doesn't' lagao.",
+    "B": "'don't' I, you, we, they ke liye hai. The hotel it hai, isliye 'doesn't' bolo."
+   }
+  },
+  "84": {
+   "why": "This train ek cheez (it) hai, aur 'stop' par '-s' nahin hai, isliye sawaal 'Does' se shuru hota hai.",
+   "wrong": {
+    "A": "'Is' 'stop' jaise simple verb ke saath nahin aata. 'Does' se poochho.",
+    "B": "'Do' I, you, we, they ya kai trains ke liye hai. This train it hai."
+   }
+  },
+  "85": {
+   "why": "'Usually' aadat batata hai, aur we ke saath verb par '-s' nahin: 'travel'.",
+   "wrong": {
+    "A": "'-s' sirf he, she, it ya ek insaan ke liye hai. We ke saath '-s' nahin.",
+    "C": "'are' aur 'travel' saath nahin aate. Aadat ke liye sirf 'travel' bolo."
+   }
+  },
+  "86": {
+   "why": "Sawaal mein pehle se does hai, jismein '-s' hai, isliye verb simple rehta hai: 'cost'.",
+   "wrong": {
+    "A": "'much' theek hai: 'How much' paise ke baare mein poochhta hai. Aakhri verb dekho.",
+    "B": "'does' ek ticket ke liye sahi hai. Problem iske baad wale '-s' mein hai.",
+    "C": "'ticket' theek hai: isi ke baare mein poochh rahe hain. 'costs' ko check karo."
+   }
+  },
+  "87": {
+   "why": "'Is packing' aur 'right now' batate hain ki kaam abhi chal raha hai. Present simple aadat batata hai.",
+   "wrong": {
+    "A": "'packs ... before every trip' aadat hai, jo woh baar-baar karti hai.",
+    "B": "'packed' aur 'last night' beete samay ki khatam ho chuki baat hai."
+   }
+  },
+  "88": {
+   "why": "'Every month' aadat batata hai, aur Ananya ek insaan (she) hai, isliye 'save' par '-s' lagta hai: 'saves'.",
+   "wrong": {
+    "A": "'save' I, you, we, they ke liye hai. Ananya she hai, isliye '-s' lagao.",
+    "C": "'saving' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "89": {
+   "why": "The vegetable sellers ek se zyada (they) hain, isliye verb par '-s' nahin: 'accept'.",
+   "wrong": {
+    "A": "'-s' ek insaan ya cheez ke liye hai. Sellers bahut saare hain, isliye '-s' nahin.",
+    "C": "'accepting' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "90": {
+   "why": "This shop ek cheez (it) hai, isliye 'sell' par '-s' lagta hai: 'sells'.",
+   "wrong": {
+    "A": "'This' theek hai: yeh ek shop ki taraf ishara karta hai. Verb ko dekho.",
+    "B": "'shop' theek hai: kaam karne wali cheez yahi hai. Iske baad wala word check karo.",
+    "D": "'prices' theek hai: daam kai hain. Verb ko dekho."
+   }
+  },
+  "91": {
+   "why": "My father ek insaan (he) hain, isliye 'not' ke liye simple form se pehle 'doesn't': 'doesn't like'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they ke liye hai. My father he hain, isliye 'doesn't' bolo.",
+    "C": "'isn't' like jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "92": {
+   "why": "A kilo ek maatra (it) hai, isliye 'How much' ke baad 'does' se poochhte hain, aur cost simple rehta hai.",
+   "wrong": {
+    "A": "'do' I, you, we, they ke liye hai. Yahan subject a kilo hai, jo it hai.",
+    "C": "'is' 'cost' jaise simple verb ke saath nahin aata. 'does' se poochho."
+   }
+  },
+  "93": {
+   "why": "Your parents do log (they) hain, isliye 'Do' se poochhte hain, aur 'give' par '-s' nahin.",
+   "wrong": {
+    "A": "'Do' ke baad verb par '-s' nahin lagta: 'give', 'gives' nahin.",
+    "B": "'Does' ek insaan ke liye hai. Your parents do hain, isliye 'Do' lagao."
+   }
+  },
+  "94": {
+   "why": "'Never' aadat batata hai, aur Harpreet ek insaan hai, isliye 'spend' par '-s': 'spends'. Never se '-s' nahin hatta.",
+   "wrong": {
+    "A": "'never' theek hai aur sahi jagah par hai. Par isse '-s' nahin hatta; spend ko check karo.",
+    "C": "'things' theek hai: yeh batata hai woh kya khareedti hai. never ke baad wala verb dekho.",
+    "D": "'need' 'doesn't' ke baad sahi hai, bina '-s'. never ke baad wala verb dekho."
+   }
+  },
+  "95": {
+   "why": "Subject the price hai, ek cheez (it), onions nahin, isliye 'go' par '-es' lagta hai: 'goes up'.",
+   "wrong": {
+    "A": "'go up' onions ke saath theek hota, par subject the price hai, jo it hai.",
+    "B": "'going up' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "96": {
+   "why": "'Every morning' aadat batata hai, aur my grandfather ek insaan (he) hain, isliye 'do' ban jaata hai 'does'.",
+   "wrong": {
+    "A": "'do' I, you, we, they ke liye hai. My grandfather he hain, isliye 'does' lagao.",
+    "C": "'doing' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "97": {
+   "why": "Doctors ek se zyada (they) hain, isliye verb par '-s' nahin: say.",
+   "wrong": {
+    "A": "'-s' ek insaan ya cheez ke liye hai. Doctors bahut saare hain, isliye '-s' nahin.",
+    "C": "'saying' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "98": {
+   "why": "'Every Sunday' aadat batata hai, aur Priya ek insaan (she) hai, isliye 'run' par '-s' lagta hai: 'runs'.",
+   "wrong": {
+    "A": "'Priya' theek hai: kaam karne wali wahi hai. Verb ko dekho.",
+    "C": "'kilometres' theek hai: paanch ek se zyada hai. Verb check karo.",
+    "D": "'morning' theek hai: yeh batata hai kab. 'Priya' ke baad wala verb dekho."
+   }
+  },
+  "99": {
+   "why": "I ke saath 'not' wali aadat ke liye simple form se pehle 'don't': 'don't eat'.",
+   "wrong": {
+    "A": "'doesn't' he, she, it ke liye hai. I ke saath 'don't' lagao.",
+    "C": "'am not' 'eat' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "100": {
+   "why": "Your trainer ek insaan hai, aur 'give' par '-s' nahin hai, isliye sawaal 'Does' se shuru hota hai.",
+   "wrong": {
+    "A": "'Do' I, you, we, they ke liye hai. Your trainer ek insaan hai, isliye 'Does' lagao.",
+    "C": "'Is' 'give' jaise simple verb ke saath nahin aata. 'Does' se poochho."
+   }
+  },
+  "101": {
+   "why": "Yeh fact hai, aur a good night's sleep ek cheez (it) hai, isliye 'help' par '-s' lagta hai: 'helps'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'help' kai cheezon ke liye hai. Sleep it hai, isliye '-s' lagao.",
+    "C": "'is' aur 'help' saath nahin aate. Fact ke liye sirf 'helps' chahiye.",
+    "D": "'helping' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "102": {
+   "why": "Fatima's doctor ek insaan hai, isliye 'say' par '-s' lagta hai: 'says'. 'Needs' pehle se sahi hai.",
+   "wrong": {
+    "A": "'doctor' theek hai: kaam karne wala wahi hai. Iske baad wala word dekho.",
+    "C": "'needs' theek hai: she ek insaan hai, isliye '-s' hai. 'doctor' ke baad wala word dekho.",
+    "D": "'less' theek hai: yeh screen time ke saath jaata hai. 'doctor' ke baad wala verb check karo."
+   }
+  },
+  "103": {
+   "why": "English ke sawaal mein you se pehle 'do' aata hai, aur sleep simple rehta hai: 'do you sleep'.",
+   "wrong": {
+    "A": "Hindi ke sawaal mein words ka order wahi rehta hai, par English mein you se pehle 'do' chahiye.",
+    "B": "'does' he, she, it ke liye hai. You ke saath 'do' lagao.",
+    "C": "'are' 'sleep' jaise simple verb ke saath nahin aata. 'do' lagao."
+   }
+  },
+  "104": {
+   "why": "My uncle ek insaan (he) hai, aur woh har saal yahi karte hain, isliye 'grow' par '-s' lagta hai: 'grows'.",
+   "wrong": {
+    "A": "'grow' I, you, we, they ke liye hai. My uncle he hain, isliye '-s' lagao.",
+    "C": "'growing' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "105": {
+   "why": "'Every afternoon' aadat batata hai, aur the cows ek se zyada (they) hain, isliye '-s' nahin: 'eat'.",
+   "wrong": {
+    "A": "'-s' ek insaan ya cheez ke liye hai. Cows bahut saari hain, isliye '-s' nahin.",
+    "C": "'eating' se pehle 'are' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "106": {
+   "why": "'Usually' batata hai ki aam taur par kya hota hai, aur the monsoon it hai, isliye 'arrive' par '-s': 'arrives'.",
+   "wrong": {
+    "A": "'monsoon' theek hai: kaam karne wali cheez yahi hai. Verb ko dekho.",
+    "B": "'usually' theek hai aur sahi jagah par hai, verb se pehle. 'arrive' ko check karo.",
+    "D": "'June' theek hai: yeh batata hai kab. usually ke baad wala verb dekho."
+   }
+  },
+  "107": {
+   "why": "Our village ek jagah (it) hai, isliye 'not' ke liye simple form se pehle 'doesn't': 'doesn't have'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they ke liye hai. Our village it hai, isliye 'doesn't' bolo.",
+    "C": "'isn't' 'have' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "108": {
+   "why": "Farmers ek se zyada (they) hain, isliye 'When' ke baad 'do' se poochhte hain, aur sow simple rehta hai.",
+   "wrong": {
+    "A": "'does' he, she, it ya ek insaan ke liye hai. Farmers bahut saare hain.",
+    "C": "'are' 'sow' jaise simple verb ke saath nahin aata. 'do' se poochho."
+   }
+  },
+  "109": {
+   "why": "Yeh Lakshmi ka roz ka routine hai, aur woh ek insaan hai, isliye 'feed' par '-s' lagta hai: 'feeds'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'feed' I, you, we, they ke liye hai. Lakshmi she hai.",
+    "B": "'is' aur 'feed' saath nahin aate. Routine ke liye sirf 'feeds' bolo.",
+    "C": "'feeding' se pehle 'is' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "110": {
+   "why": "Sawaal 'Does' se shuru hota hai, jismein pehle se '-s' hai, isliye verb simple rehta hai: 'open'.",
+   "wrong": {
+    "A": "'Does' the mandi (ek jagah) ke liye sahi hai. Iske baad wala verb dekho.",
+    "B": "'mandi' theek hai: isi jagah ke baare mein poochh rahe hain. 'opens' ko check karo.",
+    "D": "'market' theek hai: 'market days' batata hai kaun se din. 'opens' ko dekho."
+   }
+  },
+  "111": {
+   "why": "'Know' ek state hai, abhi chal raha kaam nahin, isliye '-ing' nahin. Grandmother she hai, isliye knows.",
+   "wrong": {
+    "A": "'is knowing' 'jaanti hai' jaisa lagta hai, par know ek state hai, isliye English mein 'is knowing' nahin bolte.",
+    "B": "Bina '-s' wala 'know' I, you, we, they ke liye hai. My grandmother she hain."
+   }
+  }
+ }
+}

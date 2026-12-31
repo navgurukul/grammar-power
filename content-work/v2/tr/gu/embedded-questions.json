@@ -1,0 +1,712 @@
+{
+ "title": "વાક્યની અંદર પ્રશ્ન (polite questions)",
+ "lesson": {
+  "1": "Polite લાગવા માટે આપણે ઘણી વાર પ્રશ્નને એક લાંબા sentence ની અંદર મૂકીએ છીએ: 'Can you tell me...?' 'Do you know...?' 'I don't know...' 'I wonder...' અંદરનો પ્રશ્ન normal order માં ચાલે છે: પહેલાં વ્યક્તિ કે વસ્તુ, પછી verb. Where is the bank? નું થાય Can you tell me where the bank is?",
+  "2": "Can you tell me, Do you know કે I don't know, પછી where, what, when, પછી the bank is, his name is, she lives જેવો normal order: Do you know where Meera lives?",
+  "3": "જો પ્રશ્નમાં 'do', 'does' કે 'did' હોય, તો લાંબા sentence ની અંદર એને કાઢી નાખો. પછી verb જાતે જ સમય બતાવે છે: What time does the show start? નું થાય Do you know what time the show starts? When did the train leave? નું થાય Could you tell me when the train left?",
+  "4": "Yes/no question (જેમાં કોઈ question word ન હોય) ને 'if' કે 'whether' થી જોડો: Is she coming? નું થાય I wonder if she is coming. જ્યારે બે વિકલ્પ હોય, ત્યારે 'whether' સૌથી સારું: I don't know whether the class is online or offline.",
+  "5": "I wonder, I'm not sure કે Can you ask him, પછી if કે whether, પછી she is coming, the shop is open, he will call જેવો normal order: I wonder if the shop is open today.",
+  "6": "આ જ order 'know', 'remember', 'understand', 'explain', 'ask' અને 'wonder' પછી પણ આવે છે: I don't understand why the bus is late. Question mark ત્યારે જ મૂકો જ્યારે આખું sentence પ્રશ્ન હોય: Do you know where he is? પણ I don't know where he is.",
+  "7": "સૌથી નજીકનું ATM ક્યાં છે એ તમે કહી શકશો?",
+  "8": "Movie કેટલા વાગે શરૂ થાય છે એ તને ખબર છે?",
+  "9": "છેલ્લી train ક્યારે ગઈ એ તમે કહી શકશો?",
+  "10": "Priya ને job મળી કે નહીં, એ હું વિચારું છું.",
+  "11": "Bus કેમ મોડી છે એ મને સમજાતું નથી.",
+  "12": "આપણે 'Where is the bank?' ગોખી લઈએ છીએ, એટલે એ જ order રાખવો સહેલો લાગે છે. લાંબા sentence માં 'Can you tell me where the bank is?' બોલો, 'where is the bank' નહીં. 'I don't know what his name is' બોલો, 'what is his name' નહીં.",
+  "13": "અંદર 'do', 'does' કે 'did' ન રાખો, અને question word પહેલાં 'that' ન મૂકો. 'Tell me what you ate' બોલો, 'Tell me what did you eat' નહીં. 'I asked him where he lives' બોલો, 'I asked him that where he lives' નહીં."
+ },
+ "questions": {
+  "1": {
+   "why": "'do you know' ની અંદર પ્રશ્નનો ભાગ normal order માં હોય છે: પહેલાં વસ્તુ, પછી 'is': 'where the sugar is'.",
+   "wrong": {
+    "B": "'where is the sugar' સીધા પ્રશ્નનો order છે. 'do you know' પછી the sugar ને 'is' ની પહેલાં મૂકો.",
+    "C": "'does' ની અહીં જગ્યા નથી, અને એના પછી કોઈ verb પણ નથી. 'where the sugar is' બોલો."
+   }
+  },
+  "2": {
+   "why": "'Is the dal cooked?' yes/no question છે, એટલે 'I wonder' ની અંદર એને 'if' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'I wonder that' થી પ્રશ્ન નથી પૂછાતો. Yes/no question માટે 'if' કે 'whether' વાપરો.",
+    "C": "'what' કોઈ વસ્તુ વિશે પૂછે છે, પણ 'Is the dal cooked?' નો જવાબ હા કે ના છે. 'if' વાપરો."
+   }
+  },
+  "3": {
+   "why": "Polite request ની અંદર પ્રશ્નનો ભાગ normal order માં હોય છે, 'do' વગર: 'how you make this chutney'.",
+   "wrong": {
+    "B": "'do you make' સીધા પ્રશ્નનો order છે. 'Can you tell me' ની અંદર 'do' કાઢી નાખો.",
+    "C": "'how' જેવા question word પહેલાં 'that' નથી આવતું. સીધું 'how' થી શરૂ કરો."
+   }
+  },
+  "4": {
+   "why": "'Could you tell me' ની અંદર 'does' કાઢી નાખો. Restaurant એક વસ્તુ છે, એટલે verb ને -s લાગે છે: the restaurant opens.",
+   "wrong": {
+    "A": "'does the restaurant open' સીધા પ્રશ્નનો order છે. Request ની અંદર 'does' કાઢી નાખો.",
+    "C": "'does' વગર -s verb જાતે લે છે, કારણ કે restaurant એક વસ્તુ છે: opens."
+   }
+  },
+  "5": {
+   "why": "Sentence માં 'does' નથી, એટલે એક વસ્તુ માટે verb -s લે છે: this dal takes.",
+   "wrong": {
+    "A": "'know' બરાબર છે: Do you know polite શરૂઆત છે. 'this dal' પછીનું verb જુઓ.",
+    "B": "'long' બરાબર છે: how long સમય વિશે પૂછે છે. 'this dal' પછીનું verb જુઓ.",
+    "D": "'cook' to પછી બરાબર છે. 'this dal' ની તરત પછીનું verb જુઓ."
+   }
+  },
+  "6": {
+   "why": "'Do you know' પછી પ્રશ્નનો ભાગ normal order માં હોય છે: 'where the garam masala is'.",
+   "wrong": {
+    "B": "'where is the garam masala' માં સીધા પ્રશ્નનો order રહી ગયો. the garam masala ને 'is' ની પહેલાં મૂકો.",
+    "C": "'where' જેવા question word પહેલાં 'that' નથી આવતું. 'where' થી શરૂ કરો."
+   }
+  },
+  "7": {
+   "why": "'I can't remember' ની અંદર 'did' કાઢી નાખો. 'Last time' ભૂતકાળ છે, એટલે verb જાતે past બતાવે છે: 'where we bought'.",
+   "wrong": {
+    "A": "'did we buy' સીધા પ્રશ્નનો order છે. Sentence ની અંદર 'did' કાઢો અને past form વાપરો: bought.",
+    "B": "'we buy' ટેવ કે હમણાં માટે છે. 'Last time' ભૂતકાળ છે, એટલે we bought બોલો."
+   }
+  },
+  "8": {
+   "why": "અહીં 'who' જ કામ કરનાર છે, એટલે order પ્રશ્ન જેવો જ રહે છે: 'who made this halwa'.",
+   "wrong": {
+    "B": "'did make' ની જરૂર નથી. 'who' કામ કરનાર હોય ત્યારે ફક્ત past form વાપરો: 'who made'.",
+    "C": "'this halwa made' માં order આડોઅવળો થઈ ગયો. 'who' કામ કરનાર છે, એટલે verb 'who' ની તરત પછી આવે."
+   }
+  },
+  "9": {
+   "why": "'Can you tell me' ની અંદર ફક્ત question word વાપરો, પછી normal order: 'how this app works'.",
+   "wrong": {
+    "B": "'how does' સીધા પ્રશ્ન માટે છે ('How does it work?'). Request ની અંદર 'does' કાઢી નાખો.",
+    "C": "Question word પહેલાં 'that' નથી આવતું. સીધું 'how' થી શરૂ કરો."
+   }
+  },
+  "10": {
+   "why": "આપણને password જ જોઈએ છે, એટલે કે એક માહિતી, એટલે 'what' વપરાય છે: 'what the Wi-Fi password is'.",
+   "wrong": {
+    "A": "'if' yes/no questions માટે છે. Password એક માહિતી છે, એટલે 'what' થી પૂછો.",
+    "B": "'that' કંઈ પૂછતું નથી. Password જાણવા 'what' વાપરો."
+   }
+  },
+  "11": {
+   "why": "'Do you know' ની અંદર વ્યક્તિ 'can' ની પહેલાં આવે છે: 'where I can charge my phone'.",
+   "wrong": {
+    "B": "'can I charge' સીધા પ્રશ્નનો order છે. Sentence ની અંદર I ને 'can' ની પહેલાં મૂકો.",
+    "C": "'can' પછી verb to વગર આવે છે: can charge."
+   }
+  },
+  "12": {
+   "why": "'Does this phone support 5G?' yes/no question છે, એટલે ask પછી એને 'if' થી જોડીએ: 'if this phone supports 5G'.",
+   "wrong": {
+    "A": "'that' સાદી વાતને જોડે છે, પ્રશ્નને નહીં. ask પછી yes/no question માટે if કે 'whether' જોઈએ.",
+    "C": "'does' સીધા પ્રશ્નમાં આવે છે. ask પછી 'if' વાપરો અને supports એમ જ રાખો."
+   }
+  },
+  "13": {
+   "why": "'Will it fix the bug?' yes/no question છે, એટલે I wonder પછી 'if' કે 'whether' આવે, 'that' નહીં.",
+   "wrong": {
+    "A": "'wonder' બરાબર છે: એનો અર્થ છે તમે જાણવા માંગો છો. એના પછીનો જોડનાર word જુઓ.",
+    "C": "'update' બરાબર છે: એના વિશે જ પૂછીએ છીએ. wonder પછીનો word જુઓ.",
+    "D": "'fix' 'will' પછી બરાબર છે. wonder પછીનો જોડનાર word જુઓ."
+   }
+  },
+  "14": {
+   "why": "'Do you know whether' ની અંદર વ્યક્તિ 'has' ની પહેલાં આવે છે: 'whether Ravi has pushed the code yet'.",
+   "wrong": {
+    "B": "'has Ravi pushed' સીધા પ્રશ્નનો order છે. 'whether' પછી Ravi ને 'has' ની પહેલાં મૂકો.",
+    "C": "'did' સીધા પ્રશ્નમાં આવે છે. 'whether' પછી normal order વાપરો, અને yet, has pushed સાથે જાય છે."
+   }
+  },
+  "15": {
+   "why": "'I don't know...' સાદી વાત છે, એટલે છેલ્લે full stop આવે, ભલે અંદર પ્રશ્ન હોય.",
+   "wrong": {
+    "A": "'Do you know' થી આખું sentence પ્રશ્ન બની જાય છે, એટલે question mark જોઈએ.",
+    "B": "'Can you tell me' પ્રશ્નના રૂપમાં request છે, એટલે છેલ્લે question mark આવે."
+   }
+  },
+  "16": {
+   "why": "અહીં 'what' જ કામ કરનાર વસ્તુ છે, એટલે order એ જ રહે અને past form આવે: 'what happened'.",
+   "wrong": {
+    "B": "'did happen' ની જરૂર નથી. 'what' કામ કરનાર હોય ત્યારે ફક્ત past form વાપરો: happened.",
+    "C": "'happen' ભૂતકાળ નથી બતાવતું. Files સાથે કંઈક થઈ ગયું છે, એટલે happened બોલો."
+   }
+  },
+  "17": {
+   "why": "'Can you tell me' ની અંદર question word વાપરો, પછી normal order: 'why you want to join'.",
+   "wrong": {
+    "A": "'why do' થી સીધો પ્રશ્ન શરૂ થાય છે. 'Can you tell me' ની અંદર 'do' કાઢી નાખો.",
+    "B": "'why' પહેલાં 'that' નથી આવતું. સીધું 'why' થી શરૂ કરો."
+   }
+  },
+  "18": {
+   "why": "'I don't know what' પછી પહેલાં નામ, પછી 'is': 'what the interviewer's name is'.",
+   "wrong": {
+    "B": "'is the interviewer's name' સીધા પ્રશ્નનો order છે. પહેલાં નામ મૂકો, પછી 'is'.",
+    "C": "આ ભાગના છેલ્લે એક verb જોઈએ: 'what the interviewer's name is'."
+   }
+  },
+  "19": {
+   "why": "'Could you tell me' ની અંદર પહેલાં વસ્તુ આવે, પછી 'is': 'when the HR round is'.",
+   "wrong": {
+    "A": "'when is the HR round' સીધા પ્રશ્નનો order છે. the HR round ને 'is' ની પહેલાં મૂકો.",
+    "B": "આ ભાગમાં કોઈ verb નથી. છેલ્લે 'is' મૂકો: 'when the HR round is'."
+   }
+  },
+  "20": {
+   "why": "'Your last job' ભૂતકાળ છે. Sentence માં 'did' નથી, એટલે verb જાતે past બતાવે છે: 'what you did'.",
+   "wrong": {
+    "A": "'tell' બરાબર છે: Please tell us polite request છે. 'you' પછીનું verb જુઓ.",
+    "B": "'what' બરાબર છે: એ તમારા કામ વિશે પૂછે છે. 'you' પછીનું verb જુઓ.",
+    "D": "'last' બરાબર છે: એ ભૂતકાળ બતાવે છે. એટલે 'you' પછીનું verb પણ એ બતાવે."
+   }
+  },
+  "21": {
+   "why": "'where' જેવા question word પહેલાં 'that' નથી મૂકતા: They will ask you where you see yourself.",
+   "wrong": {
+    "A": "'ask' 'will' પછી બરાબર છે. 'where' ની બરાબર પહેલાંનો word જુઓ.",
+    "C": "'see' બરાબર છે: એ હમણાંની અને આગળની વાત છે. 'where' પહેલાંનો word જુઓ.",
+    "D": "'years' બરાબર છે: five years એટલે એકથી વધારે. 'where' પહેલાંનો word જુઓ."
+   }
+  },
+  "22": {
+   "why": "'May I ask' પછી પ્રશ્નનો ભાગ normal order માં હોય છે: 'what the salary range is'.",
+   "wrong": {
+    "B": "'what is the salary range' સીધા પ્રશ્નનો order છે. the salary range ને 'is' ની પહેલાં મૂકો.",
+    "C": "'what' પહેલાં 'that' નથી આવતું. સીધું 'what' થી શરૂ કરો."
+   }
+  },
+  "23": {
+   "why": "'I'd like to know when' પછી વ્યક્તિ 'will' ની પહેલાં આવે છે: 'when I will hear about the results'.",
+   "wrong": {
+    "A": "'will I hear' સીધા પ્રશ્નનો order છે. Sentence ની અંદર I ને 'will' ની પહેલાં મૂકો.",
+    "B": "'do' સીધા પ્રશ્નમાં આવે છે, અને સાંભળવાનું આગળ થશે: I will hear."
+   }
+  },
+  "24": {
+   "why": "'Could you explain' ની અંદર 'did' કાઢો અને verb થી past બતાવો: 'why you left your previous job'.",
+   "wrong": {
+    "B": "'did you leave' સીધા પ્રશ્નનો order છે. Sentence ની અંદર 'did' કાઢી નાખો: you left.",
+    "C": "'leave' ભૂતકાળ નથી બતાવતું. જૂની job છોડવાનું થઈ ગયું છે, એટલે left બોલો."
+   }
+  },
+  "25": {
+   "why": "'Do you know why' ની અંદર વસ્તુ 'is' ની પહેલાં આવે છે: 'why the sky is blue'.",
+   "wrong": {
+    "A": "'is the sky blue' સીધા પ્રશ્નનો order છે. પહેલાં the sky, પછી 'is'.",
+    "C": "આ ભાગમાં verb જોઈએ: 'why the sky is blue'."
+   }
+  },
+  "26": {
+   "why": "explained પછી question word વાપરો, પછી normal order: 'how plants make their food'.",
+   "wrong": {
+    "A": "'do' સીધા પ્રશ્નમાં આવે છે ('How do plants make food?'). explained પછી એને કાઢી નાખો.",
+    "B": "'how' પહેલાં 'that' નથી આવતું. સીધું 'how' થી શરૂ કરો."
+   }
+  },
+  "27": {
+   "why": "'Do you know' ની અંદર order there are હોય છે, are there નહીં: 'how many planets there are'.",
+   "wrong": {
+    "B": "'are there' સીધા પ્રશ્નનો order છે. Sentence ની અંદર there are બોલો.",
+    "C": "'there is' એક વસ્તુ માટે છે. Planets એકથી વધારે છે: there are."
+   }
+  },
+  "28": {
+   "why": "'Is there water?' yes/no question છે, એટલે sentence ની અંદર 'whether' કે 'if' આવે, what નહીં.",
+   "wrong": {
+    "A": "'knows' બરાબર છે: nobody એક વ્યક્તિની જેમ -s લે છે. એના પછીનો જોડનાર word જુઓ.",
+    "C": "'water' બરાબર છે: એના વિશે જ પૂછીએ છીએ. knows પછીનો word જુઓ.",
+    "D": "'planet' બરાબર છે: એ ક્યાં એ બતાવે છે. knows પછીનો જોડનાર word જુઓ."
+   }
+  },
+  "29": {
+   "why": "'Did it work?' yes/no question છે, એટલે 'whether' વાપરીએ અને 'did' કાઢી નાખીએ: 'whether the experiment worked'.",
+   "wrong": {
+    "B": "'did' સીધા પ્રશ્નમાં આવે છે. Sentence ની અંદર 'whether' વાપરો, અને worked પહેલેથી past બતાવે છે.",
+    "C": "'what' કોઈ વસ્તુ વિશે પૂછે છે. 'Did it work?' નો જવાબ હા કે ના છે, એટલે 'whether' વાપરો."
+   }
+  },
+  "30": {
+   "why": "'Do you know...?' સામેવાળાને કંઈક પૂછે છે. અંદરનો પ્રશ્ન normal order માં રહે છે: 'when the rocket launches'.",
+   "wrong": {
+    "A": "Do વગર 'You know...' સાદી વાત છે: એ કહે છે કે સામેવાળાને ખબર છે.",
+    "C": "'I know...' બીજાને કહે છે કે તમને શું ખબર છે. એ કંઈ પૂછતું નથી."
+   }
+  },
+  "31": {
+   "why": "અહીં 'who' જ કામ કરનાર છે, એટલે past form સીધું એના પછી આવે છે: 'who invented'.",
+   "wrong": {
+    "A": "'who' કામ કરનાર હોય ત્યારે 'did' ની જરૂર નથી. ફક્ત past form વાપરો: 'who invented'.",
+    "B": "'invent' ભૂતકાળ નથી બતાવતું. Telephone ઘણા સમય પહેલાં આવ્યો, એટલે 'who invented' બોલો."
+   }
+  },
+  "32": {
+   "why": "'Can you explain why' પછી normal order વાપરો, 'does' વગર. Ice એક વસ્તુ છે, એટલે floats.",
+   "wrong": {
+    "A": "'does ice float' સીધા પ્રશ્નનો order છે. Sentence ની અંદર 'does' કાઢી નાખો.",
+    "B": "'does' વગર -s પાછો verb પર આવે છે: ice floats.",
+    "C": "'why' પહેલાં 'that' નથી આવતું. સીધું 'why' થી શરૂ કરો."
+   }
+  },
+  "33": {
+   "why": "'Do you know what' ની અંદર the score ને 'is' ની પહેલાં મૂકો: 'what the score is'.",
+   "wrong": {
+    "A": "'is the score' સીધા પ્રશ્નનો order છે. પહેલાં the score, પછી 'is'.",
+    "C": "આ ભાગમાં કોઈ verb નથી. છેલ્લે 'is' મૂકો: 'what the score is'."
+   }
+  },
+  "34": {
+   "why": "'Will the match start on time?' yes/no question છે, એટલે wondering પછી એને 'whether' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'wondering that' થી પ્રશ્ન નથી પૂછાતો. Yes/no question માટે 'whether' કે 'if' વાપરો.",
+    "C": "'what' કોઈ વસ્તુ વિશે પૂછે છે. 'Will it start on time?' નો જવાબ હા કે ના છે."
+   }
+  },
+  "35": {
+   "why": "'Do you know where' ની અંદર nets ને verb ની પહેલાં મૂકો. Nets એકથી વધારે છે, એટલે 'are'.",
+   "wrong": {
+    "A": "'where are the practice nets' સીધા પ્રશ્નનો order છે. the practice nets ને 'are' ની પહેલાં મૂકો.",
+    "B": "'is' એક વસ્તુ માટે છે. Practice nets એકથી વધારે છે, એટલે 'are' વાપરો."
+   }
+  },
+  "36": {
+   "why": "'Yesterday' ભૂતકાળ છે. Sentence માં 'did' નથી, એટલે verb જાતે past બતાવે છે: 'how many runs Arjun scored'.",
+   "wrong": {
+    "A": "'tell' Can you પછી બરાબર છે. Arjun પછીનું verb જુઓ.",
+    "B": "'many' બરાબર છે: runs ગણી શકાય છે. Arjun પછીનું verb જુઓ.",
+    "D": "'yesterday' બરાબર છે: એ ભૂતકાળ બતાવે છે. એટલે Arjun પછીનું verb પણ એ બતાવે."
+   }
+  },
+  "37": {
+   "why": "Sentence માં 'does' નથી, એટલે એક વ્યક્તિ માટે verb -s લે છે: 'when the new captain arrives'.",
+   "wrong": {
+    "A": "'knows' બરાબર છે: nobody એક વ્યક્તિની જેમ -s લે છે. captain પછીનું verb જુઓ.",
+    "B": "'when' બરાબર છે: એ સમય વિશે પૂછે છે. captain પછીનું verb જુઓ.",
+    "D": "'series' બરાબર છે: એક હોય કે વધારે, word એ જ રહે છે. captain પછીનું verb જુઓ."
+   }
+  },
+  "38": {
+   "why": "'Do you know' ની અંદર 'did' કાઢો અને verb થી past બતાવો: 'why the umpire stopped play'.",
+   "wrong": {
+    "B": "'did the umpire stop' સીધા પ્રશ્નનો order છે. 'did' કાઢો અને stopped બોલો.",
+    "C": "'stop' ભૂતકાળ નથી બતાવતું. 'did' વગર verb stopped બને છે."
+   }
+  },
+  "39": {
+   "why": "અહીં 'Which team' કામ કરનાર છે, એટલે verb સીધું એના પછી past માં આવે છે: 'which team won'.",
+   "wrong": {
+    "A": "'which team' કામ કરનાર હોય ત્યારે 'did' ની જરૂર નથી. ફક્ત past form વાપરો: 'won'.",
+    "C": "'win' ભૂતકાળ નથી બતાવતું. Toss થઈ ગયો છે, એટલે won બોલો."
+   }
+  },
+  "40": {
+   "why": "'I don't understand why' પછી the match ને 'was' ની પહેલાં મૂકો: 'why the match was called off'.",
+   "wrong": {
+    "A": "'was the match' સીધા પ્રશ્નનો order છે. the match ને 'was' ની પહેલાં મૂકો.",
+    "B": "'did' અંદર નથી આવતું, અને match એ કંઈ call off નથી કર્યું: match રદ થઈ, એટલે was called off.",
+    "C": "'why' પહેલાં 'that' નથી આવતું. સીધું 'why' થી શરૂ કરો."
+   }
+  },
+  "41": {
+   "why": "'Do you know when' ની અંદર વસ્તુ 'will' ની પહેલાં આવે છે: 'when the exam results will come out'.",
+   "wrong": {
+    "B": "'will the exam results come' સીધા પ્રશ્નનો order છે. Results ને 'will' ની પહેલાં મૂકો.",
+    "C": "'do' સીધા પ્રશ્નમાં આવે છે. Sentence ની અંદર the results will come બોલો."
+   }
+  },
+  "42": {
+   "why": "આપણને ઘણા rooms માંથી એક room જોઈએ છે, એટલે 'which' વાપરીએ, પછી normal order: 'which room the class is in'.",
+   "wrong": {
+    "A": "'that' કંઈ પૂછતું નથી. ઘણા rooms માંથી એક પસંદ કરવા 'which' વાપરો.",
+    "C": "'if' yes/no questions માટે છે. અહીં આપણને એક room જોઈએ છે, એટલે 'which' વાપરો."
+   }
+  },
+  "43": {
+   "why": "'Do you know what' ની અંદર પહેલાં topic આવે અને is છેલ્લે: 'what our project topic is'.",
+   "wrong": {
+    "B": "'what is our project topic' સીધા પ્રશ્નનો order છે. our project topic ને 'is' ની પહેલાં મૂકો.",
+    "C": "'what' પહેલાં 'that' નથી આવતું. સીધું 'what' થી શરૂ કરો."
+   }
+  },
+  "44": {
+   "why": "'Is it due on Friday?' yes/no question છે, એટલે ask પછી 'if' કે 'whether' આવે, 'that' નહીં.",
+   "wrong": {
+    "A": "'ask' બરાબર છે: આપણને Ma'am પાસેથી જવાબ જોઈએ છે. Ma'am પછીનો જોડનાર word જુઓ.",
+    "C": "'assignment' બરાબર છે: એના વિશે જ પૂછીએ છીએ. Ma'am પછીનો word જુઓ.",
+    "D": "'due' બરાબર છે: એટલે ત્યાં સુધીમાં આપવાનું છે. Ma'am પછીનો word જુઓ."
+   }
+  },
+  "45": {
+   "why": "'Could you tell me how' ની અંદર વ્યક્તિ 'can' ની પહેલાં આવે છે: 'how I can apply'.",
+   "wrong": {
+    "A": "'can I apply' સીધા પ્રશ્નનો order છે. Sentence ની અંદર I ને 'can' ની પહેલાં મૂકો.",
+    "B": "'can' પછી verb નું simple form વાપરો: apply, applying નહીં."
+   }
+  },
+  "46": {
+   "why": "'Could you tell me' થી વાત polite બને છે, અને એની અંદર normal order હોય છે, 'does' વગર: 'when the fest starts'.",
+   "wrong": {
+    "A": "'does the college fest start' સીધા પ્રશ્નનો order છે. Request ની અંદર 'does' કાઢી નાખો: the fest starts.",
+    "C": "સીધા પ્રશ્નમાં 'does' જોઈએ ('When does the fest start?'). એનાથી પણ સારું, polite શરૂઆત ઉમેરો."
+   }
+  },
+  "47": {
+   "why": "'Did she get in or not?' yes/no question છે, એટલે 'whether' વાપરીએ અને 'did' કાઢી નાખીએ: 'whether Kavya got in'.",
+   "wrong": {
+    "B": "'I wonder that' થી પ્રશ્ન નથી પૂછાતો. 'Or not' બતાવે છે કે આ yes/no question છે, એટલે 'whether' વાપરો.",
+    "C": "'did' સીધા પ્રશ્નમાં આવે છે. અહીં 'whether' વાપરો, અને got પહેલેથી past બતાવે છે."
+   }
+  },
+  "48": {
+   "why": "'I'd like to know how much' પછી પહેલાં hostel fee, પછી 'is': 'how much the hostel fee is'.",
+   "wrong": {
+    "A": "'how much is the hostel fee' સીધા પ્રશ્નનો order છે. the hostel fee ને 'is' ની પહેલાં મૂકો.",
+    "C": "'does' સીધા પ્રશ્નમાં આવે છે, અને આ ભાગમાં is જોઈએ: the hostel fee is."
+   }
+  },
+  "49": {
+   "why": "'Do you know' ની અંદર question words વાપરો, પછી normal order: 'what time the meeting starts'.",
+   "wrong": {
+    "A": "'does' સીધા પ્રશ્નમાં આવે છે. Sentence ની અંદર એને કાઢી નાખો: the meeting starts.",
+    "B": "Question word પહેલાં 'that' નથી આવતું. સીધું 'what' time થી શરૂ કરો."
+   }
+  },
+  "50": {
+   "why": "'Can she join the call?' yes/no question છે, એટલે ask પછી એને 'if' થી જોડીએ: 'if she can join'.",
+   "wrong": {
+    "A": "'that' સાદી વાતને જોડે છે. ask પછી yes/no question માટે if કે 'whether' જોઈએ.",
+    "C": "'what' કોઈ વસ્તુ વિશે પૂછે છે. 'Can she join?' નો જવાબ હા કે ના છે, એટલે 'if' વાપરો."
+   }
+  },
+  "51": {
+   "why": "'let me know when' પછી વ્યક્તિ 'are' ની પહેલાં આવે છે: 'when you are free'.",
+   "wrong": {
+    "B": "'are you free' સીધા પ્રશ્નનો order છે. you ને 'are' ની પહેલાં મૂકો.",
+    "C": "'when' પહેલાં 'that' નથી આવતું. સીધું 'when' થી શરૂ કરો."
+   }
+  },
+  "52": {
+   "why": "'Could you explain why' ની અંદર the report ને 'was' ની પહેલાં મૂકો: 'why the report was late'.",
+   "wrong": {
+    "A": "'was the report' સીધા પ્રશ્નનો order છે. પહેલાં the report, પછી 'was'.",
+    "C": "'did' late ની પહેલાં ન આવી શકે. 'was' વાપરો: 'why the report was late'."
+   }
+  },
+  "53": {
+   "why": "Sentence માં 'did' નથી, એટલે verb જાતે past બતાવે છે. 'Yesterday' ભૂતકાળ છે, એટલે the call ended.",
+   "wrong": {
+    "A": "'remember' Do you પછી બરાબર છે. 'the call' પછીનું verb જુઓ.",
+    "B": "'time' બરાબર છે: what time કલાક વિશે પૂછે છે. 'the call' પછીનું verb જુઓ.",
+    "D": "'yesterday' બરાબર છે: એ ભૂતકાળ બતાવે છે. એટલે 'the call' પછીનું verb પણ એ બતાવે."
+   }
+  },
+  "54": {
+   "why": "આ yes/no question છે, એટલે એને 'if' થી જોડીએ, પછી normal order: my salary has been credited.",
+   "wrong": {
+    "A": "'has my salary' સીધા પ્રશ્નનો order છે. 'if' પછી પહેલાં my salary મૂકો.",
+    "C": "આમાં અંદર સીધો પ્રશ્ન જ રહી ગયો. 'if' ઉમેરો અને my salary ને 'has' ની પહેલાં મૂકો."
+   }
+  },
+  "55": {
+   "why": "'Could you tell me' ની અંદર 'do' કાઢો અને normal order વાપરો, પહેલાં વ્યક્તિ: 'how much budget we have'.",
+   "wrong": {
+    "A": "'do we have' સીધા પ્રશ્નનો order છે. Request ની અંદર 'do' કાઢી નાખો: we have.",
+    "B": "'have we' માં હજી verb વ્યક્તિની પહેલાં છે. we have બોલો."
+   }
+  },
+  "56": {
+   "why": "'Do you know why' ની અંદર પહેલાં the printer, પછી isn't: 'why the printer isn't working'.",
+   "wrong": {
+    "B": "'isn't the printer' સીધા પ્રશ્નનો order છે. the printer ને isn't ની પહેલાં મૂકો.",
+    "C": "આ ભાગમાં is જોઈએ: the printer isn't working."
+   }
+  },
+  "57": {
+   "why": "'Do you know' ની અંદર 'when' વાપરો, પછી normal order: 'when the new film releases'.",
+   "wrong": {
+    "A": "'when does' થી સીધો પ્રશ્ન શરૂ થાય છે. Sentence ની અંદર 'does' કાઢી નાખો: the film releases.",
+    "B": "'that' કંઈ પૂછતું નથી. સમય પૂછવા 'when' વાપરો."
+   }
+  },
+  "58": {
+   "why": "'Is it worth watching?' yes/no question છે, એટલે ask પછી એને 'if' થી જોડીએ: 'if the movie is worth watching'.",
+   "wrong": {
+    "B": "'that' સાદી વાતને જોડે છે. ask પછી yes/no question માટે if કે 'whether' જોઈએ.",
+    "C": "'is' બે વાર આવી જાય. 'if' વાપરો, અને 'the movie is' normal order માં રાખો."
+   }
+  },
+  "59": {
+   "why": "'Do you know what' ની અંદર this song ને 'is' ની પહેલાં મૂકો: 'what this song is called'.",
+   "wrong": {
+    "A": "'is this song called' સીધા પ્રશ્નનો order છે. this song ને 'is' ની પહેલાં મૂકો.",
+    "C": "આ ભાગમાં is જોઈએ: 'what this song is called'."
+   }
+  },
+  "60": {
+   "why": "Sentence માં 'does' નથી, એટલે એક વસ્તુ માટે verb -s લે છે: 'what the ending means'.",
+   "wrong": {
+    "A": "'knows' બરાબર છે: nobody એક વ્યક્તિની જેમ -s લે છે. છેલ્લું verb જુઓ.",
+    "B": "'what' બરાબર છે: એ અર્થ વિશે પૂછે છે. છેલ્લું verb જુઓ.",
+    "C": "'ending' બરાબર છે: એના વિશે જ પૂછીએ છીએ. છેલ્લું verb જુઓ."
+   }
+  },
+  "61": {
+   "why": "'Can you explain how' ની અંદર 'did' કાઢો અને verb થી past બતાવો: 'how the hero escaped'.",
+   "wrong": {
+    "A": "'did the hero escape' સીધા પ્રશ્નનો order છે. 'did' કાઢો અને escaped બોલો.",
+    "B": "'escape' ભૂતકાળ નથી બતાવતું. 'did' વગર verb escaped બને છે."
+   }
+  },
+  "62": {
+   "why": "'I wonder...' તમે શું જાણવા માંગો છો એની સાદી વાત છે, એટલે છેલ્લે full stop આવે.",
+   "wrong": {
+    "B": "'Do you know' થી આખું sentence પ્રશ્ન બની જાય છે.",
+    "C": "'Can you tell me' આખા sentence ને પ્રશ્ન બનાવી દે છે."
+   }
+  },
+  "63": {
+   "why": "અહીં 'who' કામ કરનાર છે, એટલે past form સીધું એના પછી આવે છે: 'who played the doctor'.",
+   "wrong": {
+    "A": "'who' કામ કરનાર હોય ત્યારે 'did play' ની જરૂર નથી. ફક્ત 'who played' બોલો.",
+    "C": "'was play' બે forms ભેગાં કરે છે. પૂરા થયેલા કામ માટે 'who played' બોલો."
+   }
+  },
+  "64": {
+   "why": "Sentence ની અંદર yes/no question માટે 'whether' વાપરો, પછી normal order: the film will be released.",
+   "wrong": {
+    "A": "'will the film' સીધા પ્રશ્નનો order છે. 'whether' પછી પહેલાં the film મૂકો.",
+    "B": "આમાં અંદર સીધો પ્રશ્ન જ રહી ગયો. 'whether' ઉમેરો અને the film ને 'will' ની પહેલાં મૂકો.",
+    "C": "'whether' પહેલાં 'that' નથી આવતું. સીધું 'whether' થી શરૂ કરો."
+   }
+  },
+  "65": {
+   "why": "'Could you tell me where' ની અંદર platform 4 ને 'is' ની પહેલાં મૂકો: 'where platform 4 is'.",
+   "wrong": {
+    "A": "'is platform 4' સીધા પ્રશ્નનો order છે. પહેલાં platform 4, પછી 'is'.",
+    "B": "આ ભાગના છેલ્લે verb જોઈએ: 'where platform 4 is'."
+   }
+  },
+  "66": {
+   "why": "'Does this bus go to Shimla?' yes/no question છે, એટલે ask પછી 'if' આવે, અને goes નો -s રહે છે.",
+   "wrong": {
+    "B": "'that' સાદી વાતને જોડે છે. ask પછી yes/no question માટે if કે 'whether' જોઈએ.",
+    "C": "'does' સીધા પ્રશ્નમાં આવે છે. ask પછી 'if' વાપરો: 'if this bus goes'."
+   }
+  },
+  "67": {
+   "why": "'Could you tell me' ની અંદર 'does' કાઢી નાખો. Ticket એક વસ્તુ છે, એટલે એના પછી costs આવે.",
+   "wrong": {
+    "A": "'does a sleeper ticket cost' સીધા પ્રશ્નનો order છે. Request ની અંદર 'does' કાઢો: a ticket costs.",
+    "B": "'costs a sleeper ticket' માં verb ticket ની પહેલાં આવી ગયું. a ticket costs બોલો."
+   }
+  },
+  "68": {
+   "why": "'where' જેવા question word પહેલાં 'that' નથી મૂકતા: I asked the guard where the waiting room was.",
+   "wrong": {
+    "A": "'asked' બરાબર છે: એ બતાવે છે કે તમે જાણવા માંગતા હતા. 'where' પહેલાંનો word જુઓ.",
+    "C": "'waiting' બરાબર છે: waiting room માં આપણે રાહ જોઈએ છીએ. 'where' પહેલાંનો word જુઓ.",
+    "D": "'was' બરાબર છે: એ the waiting room પછી normal order માં છે. 'where' પહેલાંનો word જુઓ."
+   }
+  },
+  "69": {
+   "why": "આપણે બે વસ્તુમાંથી પસંદ કરીએ છીએ, train કે flight, એટલે 'whether' વપરાય છે.",
+   "wrong": {
+    "B": "'that' સાદી વાતને જોડે છે. બે વસ્તુમાંથી પસંદ કરવા 'whether' વાપરો.",
+    "C": "'what' કોઈ વસ્તુ વિશે પૂછે છે (what to pack). or થી જોડાયેલા બે વિકલ્પ માટે 'whether' વાપરો."
+   }
+  },
+  "70": {
+   "why": "Sentence ની અંદર yes/no question if લે છે, પછી normal order: 'if the hotel is near the beach'.",
+   "wrong": {
+    "A": "'is the hotel' સીધા પ્રશ્નનો order છે. 'if' પછી પહેલાં the hotel મૂકો.",
+    "C": "આમાં અંદર સીધો પ્રશ્ન જ રહી ગયો. 'if' ઉમેરો અને the hotel ને 'is' ની પહેલાં મૂકો."
+   }
+  },
+  "71": {
+   "why": "'Do you know which platform' ની અંદર 'does' કાઢી નાખો. Train એક વસ્તુ છે: the Duronto leaves from.",
+   "wrong": {
+    "A": "'does the Duronto leave' સીધા પ્રશ્નનો order છે. 'does' કાઢો: the Duronto leaves.",
+    "B": "'leaves the Duronto' માં verb train ની પહેલાં આવી ગયું. the Duronto leaves બોલો."
+   }
+  },
+  "72": {
+   "why": "'Could you tell me' ની અંદર 'does' કાઢો અને normal order રાખો. it સાથે -s: 'how long it takes'.",
+   "wrong": {
+    "A": "'does it take' સીધા પ્રશ્નનો order છે. 'does' કાઢો: it takes.",
+    "B": "'does' વગર it માટે verb ને -s જોઈએ: it takes.",
+    "C": "'will it take' સીધા પ્રશ્નનો order છે. 'how long it will take' બોલો."
+   }
+  },
+  "73": {
+   "why": "'Can you tell me how much' ની અંદર mangoes ને 'are' ની પહેલાં મૂકો: 'how much these mangoes are'.",
+   "wrong": {
+    "B": "'are these mangoes' સીધા પ્રશ્નનો order છે. પહેલાં these mangoes, પછી 'are'.",
+    "C": "આ ભાગના છેલ્લે verb જોઈએ: 'how much these mangoes are'."
+   }
+  },
+  "74": {
+   "why": "'Does it accept UPI?' yes/no question છે, એટલે I wonder પછી 'if' આવે, અને accepts નો -s રહે છે.",
+   "wrong": {
+    "A": "'I wonder that' થી પ્રશ્ન નથી પૂછાતો. Yes/no question માટે 'if' કે 'whether' વાપરો.",
+    "C": "'does' સીધા પ્રશ્નમાં આવે છે. I wonder પછી 'if' વાપરો: 'if this shop accepts'."
+   }
+  },
+  "75": {
+   "why": "'Do you know where' ની અંદર the nearest ATM ને 'is' ની પહેલાં મૂકો: 'where the nearest ATM is'.",
+   "wrong": {
+    "A": "'is the nearest ATM' સીધા પ્રશ્નનો order છે. પહેલાં ATM, પછી 'is'.",
+    "B": "આ ભાગના છેલ્લે verb જોઈએ: 'where the nearest ATM is'."
+   }
+  },
+  "76": {
+   "why": "'Could you tell me' ની અંદર 'did' કાઢી નાખો. 'Last month' ભૂતકાળ છે, એટલે we spent બોલો.",
+   "wrong": {
+    "A": "'did we spend' સીધા પ્રશ્નનો order છે. Request ની અંદર 'did' કાઢો: we spent.",
+    "C": "'we spend' ટેવ કે હમણાં માટે છે. 'Last month' માટે past જોઈએ: we spent."
+   }
+  },
+  "77": {
+   "why": "Sentence માં 'did' નથી, એટલે verb જાતે past બતાવે છે. 'Last year' ભૂતકાળ છે, એટલે you paid.",
+   "wrong": {
+    "A": "'remember' Do you પછી બરાબર છે. 'you' પછીનું verb જુઓ.",
+    "B": "'much' બરાબર છે: how much પૈસા વિશે પૂછે છે. 'you' પછીનું verb જુઓ.",
+    "D": "'year' બરાબર છે: last year ભૂતકાળ બતાવે છે. એટલે verb પણ એ બતાવે."
+   }
+  },
+  "78": {
+   "why": "Sentence ની અંદર yes/no question if લે છે, પછી normal order: 'if there is a discount'.",
+   "wrong": {
+    "B": "'is there' સીધા પ્રશ્નનો order છે. 'if' પછી there is બોલો.",
+    "C": "આમાં અંદર સીધો પ્રશ્ન જ રહી ગયો. 'if' ઉમેરો અને there is બોલો."
+   }
+  },
+  "79": {
+   "why": "અહીં 'How many people' કામ કરનાર છે, એટલે past form સીધું એના પછી આવે છે: 'how many people came'.",
+   "wrong": {
+    "A": "'how' many people કામ કરનાર હોય ત્યારે 'did' ની જરૂર નથી. ફક્ત came બોલો.",
+    "C": "'come' ભૂતકાળ નથી બતાવતું. 'Yesterday' માટે past form જોઈએ: came."
+   }
+  },
+  "80": {
+   "why": "'whether' પછી વ્યક્તિ should ની પહેલાં આવે છે: whether I should buy a phone or save the money.",
+   "wrong": {
+    "A": "'should I buy' સીધા પ્રશ્નનો order છે. 'whether' પછી પહેલાં I મૂકો.",
+    "B": "'that' સાદી વાતને જોડે છે. બે વસ્તુમાંથી પસંદ કરવા 'whether' વાપરો."
+   }
+  },
+  "81": {
+   "why": "'Do you know' ની અંદર 'when' વાપરો, પછી normal order: 'when the gym opens on Sundays'.",
+   "wrong": {
+    "B": "'when does' થી સીધો પ્રશ્ન શરૂ થાય છે. Sentence ની અંદર 'does' કાઢો: the gym opens.",
+    "C": "'that' કંઈ પૂછતું નથી. સમય પૂછવા 'when' વાપરો."
+   }
+  },
+  "82": {
+   "why": "બે વિકલ્પ છે, જમ્યા પહેલાં કે પછી, એટલે 'whether' વપરાય છે: 'whether I should take it'.",
+   "wrong": {
+    "A": "'what' કોઈ વસ્તુ વિશે પૂછે છે. અહીં બે સમયમાંથી પસંદ કરવાનું છે, એટલે 'whether' વાપરો.",
+    "C": "'that' સાદી વાતને જોડે છે. બે વસ્તુમાંથી પસંદ કરવા 'whether' વાપરો."
+   }
+  },
+  "83": {
+   "why": "'Can you tell me what' ની અંદર પહેલાં my blood pressure મૂકો અને 'is' છેલ્લે.",
+   "wrong": {
+    "A": "'what is my blood pressure' સીધા પ્રશ્નનો order છે. પહેલાં my blood pressure મૂકો.",
+    "B": "આ ભાગના છેલ્લે verb જોઈએ: 'what my blood pressure is'."
+   }
+  },
+  "84": {
+   "why": "'how' જેવા question word પહેલાં 'that' નથી મૂકતા: The doctor wants to know how often I exercise.",
+   "wrong": {
+    "A": "'wants' બરાબર છે: doctor એક વ્યક્તિ છે. 'how' પહેલાંનો word જુઓ.",
+    "C": "'often' બરાબર છે: 'how' often એટલે કેટલી વાર. how પહેલાંનો word જુઓ.",
+    "D": "'exercise' I પછી બરાબર છે. 'how' પહેલાંનો word જુઓ."
+   }
+  },
+  "85": {
+   "why": "'Do you know' ની અંદર વ્યક્તિ should ની પહેલાં આવે છે: 'how many hours a teenager should sleep'.",
+   "wrong": {
+    "A": "'should a teenager sleep' સીધા પ્રશ્નનો order છે. a teenager ને should ની પહેલાં મૂકો.",
+    "B": "should પછી verb ને -s નથી લાગતો: should sleep."
+   }
+  },
+  "86": {
+   "why": "Sentence ની અંદર 'does' કાઢી નાખો. My knee એક વસ્તુ છે, એટલે verb -s લે છે: 'why my knee hurts'.",
+   "wrong": {
+    "B": "'does my knee hurt' સીધા પ્રશ્નનો order છે. 'does' કાઢો: my knee hurts.",
+    "C": "'hurts my knee' માં verb knee ની પહેલાં આવી ગયું. my knee hurts બોલો."
+   }
+  },
+  "87": {
+   "why": "અહીં 'Which' કામ કરનાર છે, એટલે verb સીધું એના પછી -s સાથે આવે છે: 'which helps more'.",
+   "wrong": {
+    "A": "'which' કામ કરનાર હોય ત્યારે 'does help' ની જરૂર નથી. ફક્ત 'which helps' બોલો.",
+    "B": "'does' વગર એક વસ્તુ માટે verb ને -s જોઈએ: 'which helps'."
+   }
+  },
+  "88": {
+   "why": "'whether' પછી normal order વાપરો, 'does' વગર. Juice એક વસ્તુ છે, એટલે verb has છે.",
+   "wrong": {
+    "A": "'does this juice have' સીધા પ્રશ્નનો order છે. 'does' કાઢો: this juice has.",
+    "B": "'does' વગર એક વસ્તુ માટે has વાપરો: this juice has.",
+    "C": "'whether' પહેલાં 'that' નથી આવતું. સીધું 'whether' થી શરૂ કરો."
+   }
+  },
+  "89": {
+   "why": "'Is the mandi open?' yes/no question છે, એટલે I wonder પછી એને 'if' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'I wonder that' થી પ્રશ્ન નથી પૂછાતો. Yes/no question માટે 'if' કે 'whether' વાપરો.",
+    "C": "'is' બે વાર આવી જાય. 'if' વાપરો, પછી 'the mandi is' normal order માં."
+   }
+  },
+  "90": {
+   "why": "'Can you tell me where' ની અંદર the panchayat office ને 'is' ની પહેલાં મૂકો.",
+   "wrong": {
+    "A": "'is the panchayat office' સીધા પ્રશ્નનો order છે. પહેલાં office, પછી 'is'.",
+    "B": "આ ભાગના છેલ્લે verb જોઈએ: 'where the panchayat office is'."
+   }
+  },
+  "91": {
+   "why": "'Do you know when' ની અંદર the monsoon ને 'will' ની પહેલાં મૂકો: 'when the monsoon will arrive'.",
+   "wrong": {
+    "B": "'will the monsoon arrive' સીધા પ્રશ્નનો order છે. the monsoon ને 'will' ની પહેલાં મૂકો.",
+    "C": "'when' પહેલાં 'that' નથી આવતું. સીધું 'when' થી શરૂ કરો."
+   }
+  },
+  "92": {
+   "why": "'Could you explain why' પછી this new seed ને 'is' ની પહેલાં મૂકો: 'why this new seed is better'.",
+   "wrong": {
+    "A": "'is this new seed' સીધા પ્રશ્નનો order છે. પહેલાં seed, પછી 'is'.",
+    "C": "'does' better ની પહેલાં ન આવી શકે. 'is' વાપરો: this new seed is better."
+   }
+  },
+  "93": {
+   "why": "'when' જેવા question word પહેલાં 'that' નથી મૂકતા: Ask the farmer when he plants the wheat.",
+   "wrong": {
+    "A": "'Ask' બરાબર છે: એનાથી request શરૂ થાય છે. 'when' પહેલાંનો word જુઓ.",
+    "C": "'plants' બરાબર છે: he એક વ્યક્તિ છે, એટલે -s લાગે છે. 'when' પહેલાંનો word જુઓ.",
+    "D": "'wheat' બરાબર છે: એ પાક છે. 'when' પહેલાંનો word જુઓ."
+   }
+  },
+  "94": {
+   "why": "Sentence ની અંદર 'does' કાઢો. Lakshmi એક વ્યક્તિ છે, એટલે have નું has થાય: 'how many cows Lakshmi has'.",
+   "wrong": {
+    "A": "'does Lakshmi have' સીધા પ્રશ્નનો order છે. 'does' કાઢો: Lakshmi has.",
+    "B": "'does' વગર એક વ્યક્તિ માટે has વાપરો: Lakshmi has."
+   }
+  },
+  "95": {
+   "why": "અહીં 'who' કામ કરનાર છે, એટલે past form તરત એના પછી આવે છે: 'who left the gate open'.",
+   "wrong": {
+    "B": "'who' કામ કરનાર હોય ત્યારે 'did' ની જરૂર નથી. ફક્ત past form વાપરો: 'who left'.",
+    "C": "'leave' ભૂતકાળ નથી બતાવતું. 'Last night' માટે past form જોઈએ: left."
+   }
+  },
+  "96": {
+   "why": "'Can you tell me' ની અંદર 'did' કાઢી નાખો. 'Last week' ભૂતકાળ છે, એટલે the village got બોલો.",
+   "wrong": {
+    "A": "'did the village get' સીધા પ્રશ્નનો order છે. 'did' કાઢો: the village got.",
+    "B": "'gets' ટેવ કે હમણાં માટે છે. 'Last week' માટે past જોઈએ: got.",
+    "C": "'got the village' માં verb village ની પહેલાં આવી ગયું. the village got બોલો."
+   }
+  }
+ }
+}

@@ -1,0 +1,2054 @@
+{
+ "id": "question-tags",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "A question tag is a short question at the end of a sentence, like 'na?' or 'hai na?' in Hindi. We use it to check something we think is true, or to ask the other person to agree: It's hot today, isn't it?"
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "A positive sentence takes a 'not' tag, and a 'not' sentence takes a positive tag: You are coming, aren't you? You aren't coming, are you? Words like 'never', 'nobody', 'nothing' and 'hardly' make a sentence 'not'."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "The tag copies the helping verb of the sentence ('is', 'are', 'was', 'can', 'will', 'has', 'had'), then uses 'he', 'she', 'it', 'we', 'you' or 'they' for the person. If there is no helping verb, use 'do', 'does' or 'did', as in a question: She likes tea, doesn't she?"
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "is ... isn't she? / can ... can't they? / has ... hasn't he? → Priya can drive, can't she?"
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "likes, works ... doesn't she? / went, played ... didn't he? → Arjun played well, didn't he?"
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "isn't, can't, never ... is it? / can they? / does he? → They can't swim, can they?"
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "Some tags are fixed. 'I am' takes 'aren't I'. 'Let's' takes 'shall we'. A request like 'Pass the salt' takes 'will you'. 'There is' takes 'isn't there'. 'Everyone', 'nobody' and 'somebody' take 'they'."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Riya is a doctor, isn't she?"
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "You don't like coffee, do you?"
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Arjun played well, didn't he?"
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I am late, aren't I?"
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Let's start the meeting, shall we?"
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't put 'isn't it?' after every sentence, the way we use 'na?'. Say 'You are coming, aren't you?', not 'You are coming, isn't it?'"
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "The tag never repeats the name or the thing. Say 'Riya is ready, isn't she?', not 'Riya is ready, isn't Riya?'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya is your sister, ___?",
+   "options": [
+    "is she",
+    "isn't she",
+    "doesn't she",
+    "isn't it"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'is', and Riya is 'she', so the tag is 'isn't she'.",
+   "wrong": {
+    "A": "'is she' keeps the tag positive. A positive sentence takes a 'not' tag: 'isn't'.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'is'.",
+    "D": "'isn't it' is for things. Riya is a person, so the tag uses 'she'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "You like chai, ___?",
+   "options": [
+    "don't you",
+    "do you",
+    "aren't you",
+    "isn't it"
+   ],
+   "answer": "A",
+   "why": "'Like' has no helping verb, so the tag uses 'do'. The sentence is positive, so: 'don't you'.",
+   "wrong": {
+    "B": "'do you' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'aren't' copies 'are', but the sentence has no 'are'. 'Like' takes 'do'.",
+    "D": "'isn't it' is for 'it is'. With 'you like', the tag uses 'do' and 'you'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "They can't swim, ___?",
+   "options": [
+    "can't they",
+    "do they",
+    "can they",
+    "can't them"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'can't' ('not'), so the tag is positive and repeats 'can': 'can they'.",
+   "wrong": {
+    "A": "'can't they' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "B": "'do' is for a sentence with no helping verb. This one has 'can'.",
+    "D": "'them' is not used in a tag. Use 'they', and the tag must be positive."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun went to Pune, ___?",
+   "options": [
+    "wasn't he",
+    "didn't he",
+    "doesn't he",
+    "did he"
+   ],
+   "answer": "B",
+   "why": "'Went' is past with no helping verb, so the tag uses 'did', and the sentence is positive: 'didn't he'.",
+   "wrong": {
+    "A": "'wasn't' copies 'was', but the sentence has no 'was'. 'Went' takes 'did'.",
+    "C": "'doesn't' is for now. 'Went' shows the past, so use 'did'.",
+    "D": "'did he' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "She has finished her work, ___?",
+   "options": [
+    "didn't she",
+    "doesn't she",
+    "isn't she",
+    "hasn't she"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'has' ('has finished'), so the tag repeats 'has' with 'not': 'hasn't she'.",
+   "wrong": {
+    "A": "'didn't' is for a sentence with no helping verb. This one has 'has'.",
+    "B": "'doesn't' is for a sentence with no helping verb. Here 'has' is already there.",
+    "C": "'isn't' copies 'is', but the sentence has 'has', not 'is'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You are coming to the wedding, isn't it?",
+    "You are coming to the wedding, don't you?",
+    "You are coming to the wedding, aren't you?",
+    "You are coming to the wedding, aren't they?"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'are' and the person is 'you', so the tag is 'aren't you'.",
+   "wrong": {
+    "A": "'isn't it' is for 'it is'. With 'you are', the tag uses 'are' and 'you'.",
+    "B": "'don't' is for a sentence with no helping verb. This one has 'are'.",
+    "D": "'they' doesn't match 'you'. The tag uses the same person: 'you'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Arjun will come tomorrow, won't she?",
+   "options": [
+    "will",
+    "come",
+    "tomorrow",
+    "she"
+   ],
+   "answer": "D",
+   "why": "The tag uses a word for the same person. Arjun is a boy, so the tag is 'won't he'.",
+   "wrong": {
+    "A": "'will' is fine: the tag repeats it as 'won't'. Look at the last word.",
+    "B": "'come' is right after 'will'. Check the person in the tag.",
+    "C": "'tomorrow' is fine: it goes with will. Look at the tag."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'आज बहुत गर्मी है, है ना?'",
+   "options": [
+    "It is very hot today, is it?",
+    "It is very hot today, isn't it?",
+    "It is very hot today, doesn't it?",
+    "It is very hot today, isn't today?"
+   ],
+   "answer": "B",
+   "why": "'Garmi hai' is 'it is', and the sentence is positive, so the tag is 'isn't it'.",
+   "wrong": {
+    "A": "'is it' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'is'.",
+    "D": "A tag never uses a word like 'today'. It uses 'it', 'he', 'she' or 'they'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "I am late, ___?",
+   "options": [
+    "am not I",
+    "isn't I",
+    "aren't I",
+    "don't I"
+   ],
+   "answer": "C",
+   "why": "With 'I am', the 'not' tag is 'aren't I'. English doesn't say 'amn't I'.",
+   "wrong": {
+    "A": "'am not I' is not used. In a tag, say 'aren't I'.",
+    "B": "'isn't' goes with 'he', 'she', 'it', never with 'I'.",
+    "D": "'don't' is for a sentence with no helping verb. This one has 'am'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "There is a metro station near your house, ___?",
+   "options": [
+    "isn't it",
+    "isn't there",
+    "is there",
+    "aren't there"
+   ],
+   "answer": "B",
+   "why": "The sentence starts with 'there is', so the tag keeps 'there': 'isn't there'.",
+   "wrong": {
+    "A": "With 'there is', the tag keeps 'there', not 'it'.",
+    "C": "'is there' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "D": "'aren't' is for more than one. The sentence has 'is', so use 'isn't'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "He never comes on time, ___?",
+   "options": [
+    "doesn't he",
+    "isn't he",
+    "is he",
+    "does he"
+   ],
+   "answer": "D",
+   "why": "'Never' makes the sentence 'not', so the tag is positive, and 'comes' needs 'does': 'does he'.",
+   "wrong": {
+    "A": "'Never' already makes the sentence 'not', so the tag must be positive.",
+    "B": "'isn't' copies 'is', but the sentence has no 'is', and the tag must be positive.",
+    "C": "'is' copies 'is', but 'comes' has no helping verb. Use 'does'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Let's go for a walk, ___?",
+   "options": [
+    "will we",
+    "don't we",
+    "shall we",
+    "do we"
+   ],
+   "answer": "C",
+   "why": "A sentence that starts with 'Let's' always takes the tag 'shall we'.",
+   "wrong": {
+    "A": "'will we' is not used after 'Let's'. The fixed tag is 'shall we'.",
+    "B": "'don't we' copies 'do', but 'Let's' is a suggestion. Its tag is 'shall we'.",
+    "D": "'do we' is not used after 'Let's'. The fixed tag is 'shall we'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Nobody called me, ___?",
+   "options": [
+    "didn't they",
+    "did they",
+    "didn't he",
+    "hasn't they"
+   ],
+   "answer": "B",
+   "why": "'Nobody' makes the sentence 'not', so the tag is positive. 'Called' needs 'did', and 'nobody' takes 'they'.",
+   "wrong": {
+    "A": "'Nobody' already means 'not anyone', so the tag must be positive.",
+    "C": "'Nobody' takes 'they' in a tag, and the tag must be positive.",
+    "D": "'hasn't' copies 'has', but 'called' has no helping verb. Use 'did'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Everyone enjoyed the party, ___?",
+   "options": [
+    "didn't they",
+    "wasn't it",
+    "weren't they",
+    "hadn't they"
+   ],
+   "answer": "A",
+   "why": "'Enjoyed' is past with no helping verb, so the tag uses 'did'. 'Everyone' takes 'they': 'didn't they'.",
+   "wrong": {
+    "B": "'wasn't it' copies 'was', but there is no 'was'. And 'everyone' takes 'they'.",
+    "C": "'weren't' copies 'were', but 'enjoyed' has no helping verb. Use 'did'.",
+    "D": "'hadn't' copies 'had', but the sentence has no 'had'. 'Enjoyed' takes 'did'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Your parents had already left, ___?",
+   "options": [
+    "didn't they",
+    "haven't they",
+    "hadn't they",
+    "weren't they"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'had' ('had left'), so the tag repeats 'had' with 'not': 'hadn't they'.",
+   "wrong": {
+    "A": "'didn't' is for a sentence with no helping verb. This one has 'had'.",
+    "B": "'haven't' is for now. The sentence has 'had', so the tag uses 'had'.",
+    "D": "'weren't' copies 'were', but the sentence has 'had'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The dal is ready, ___?",
+   "options": [
+    "isn't it",
+    "is it",
+    "doesn't it"
+   ],
+   "answer": "A",
+   "why": "The sentence is positive and has 'is', and the dal is 'it', so the tag is 'isn't it'.",
+   "wrong": {
+    "B": "'is it' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'is'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Your mother makes great parathas, ___?",
+   "options": [
+    "doesn't she",
+    "isn't she",
+    "don't she"
+   ],
+   "answer": "A",
+   "why": "'Makes' has no helping verb, so the tag uses 'does'. The sentence is positive, so: 'doesn't she'.",
+   "wrong": {
+    "B": "'isn't' copies 'is', but the sentence has no 'is'. 'Makes' takes 'does'.",
+    "C": "'don't' is for 'I', 'you', 'we', 'they'. Your mother is 'she', so use 'doesn't'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "These mangoes aren't ripe, ___?",
+   "options": [
+    "are they",
+    "aren't they",
+    "are it"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'aren't' ('not'), so the tag is positive, and these mangoes are 'they': 'are they'.",
+   "wrong": {
+    "B": "'aren't they' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'it' is for one thing. These mangoes are more than one: 'they'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "We should add more salt, ___?",
+   "options": [
+    "shouldn't we",
+    "should we",
+    "don't we"
+   ],
+   "answer": "A",
+   "why": "The sentence is positive and has 'should', so the tag repeats it with 'not': 'shouldn't we'.",
+   "wrong": {
+    "B": "'should we' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'don't' is for a sentence with no helping verb. This one has 'should'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The pressure cooker whistled three times, wasn't it?",
+    "The pressure cooker whistled three times, didn't they?",
+    "The pressure cooker whistled three times, did it?",
+    "The pressure cooker whistled three times, didn't it?"
+   ],
+   "answer": "D",
+   "why": "'Whistled' is past with no helping verb, so the tag uses 'did', and the cooker is 'it': 'didn't it'.",
+   "wrong": {
+    "A": "'wasn't' copies 'was', but the sentence has no 'was'. 'Whistled' takes 'did'.",
+    "B": "'they' is for more than one. The pressure cooker is one thing: 'it'.",
+    "C": "'did it' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meera has bought the vegetables, isn't she?",
+   "options": [
+    "has",
+    "bought",
+    "isn't",
+    "she"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'has' ('has bought'), so the tag repeats 'has' with 'not': 'hasn't she'.",
+   "wrong": {
+    "A": "'has' is fine: 'has bought'. The tag must copy it. Look at the tag.",
+    "B": "'bought' is right after has. Check the helping verb in the tag.",
+    "D": "'she' is right for Meera. Look at the word before she."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Nobody likes burnt toast, ___?",
+   "options": [
+    "don't they",
+    "do they",
+    "does they"
+   ],
+   "answer": "B",
+   "why": "'Nobody' makes the sentence 'not', so the tag is positive, and 'nobody' takes 'they': 'do they'.",
+   "wrong": {
+    "A": "'Nobody' already means 'not anyone', so the tag must be positive.",
+    "C": "With 'they', 'does' becomes 'do', so the tag is 'do they'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Pass me the salt, will you?",
+    "Pass me the salt, do you?",
+    "Pass me the salt, are you?"
+   ],
+   "answer": "A",
+   "why": "'Pass me the salt' is a request, and a request takes the tag 'will you'.",
+   "wrong": {
+    "B": "'do you' fits a sentence about a habit. For a request like 'Pass me', use 'will you'.",
+    "C": "'are you' needs 'are' in the sentence. A request takes 'will you'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Your phone doesn't support 5G, ___?",
+   "options": [
+    "doesn't it",
+    "does it",
+    "is it"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'doesn't' ('not'), so the tag is positive with 'does': 'does it'.",
+   "wrong": {
+    "A": "'doesn't it' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'is' copies 'is', but the sentence uses 'does'. Copy 'does'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Priya didn't charge her laptop, ___?",
+   "options": [
+    "didn't she",
+    "does she",
+    "did she"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'didn't' ('not'), so the tag is positive with 'did': 'did she'.",
+   "wrong": {
+    "A": "'didn't she' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "B": "'does' is for now. 'Didn't' shows the past, so the tag uses 'did'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? The Wi-Fi was slow yesterday, didn't it?",
+   "options": [
+    "Wi-Fi",
+    "slow",
+    "yesterday",
+    "didn't"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'was', so the tag copies 'was' with 'not': 'wasn't it'.",
+   "wrong": {
+    "A": "'Wi-Fi' is fine: it is the thing we talk about. Look at the tag.",
+    "B": "'slow' is fine: it says how the Wi-Fi was. Check the tag.",
+    "C": "'yesterday' is fine: it goes with 'was'. Look at the tag."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "This robot can speak Hindi, ___?",
+   "options": [
+    "can't it",
+    "can it",
+    "doesn't it"
+   ],
+   "answer": "A",
+   "why": "The sentence is positive and has 'can', so the tag repeats 'can' with 'not': 'can't it'.",
+   "wrong": {
+    "B": "'can it' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'can'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Your brother works at an AI company, isn't he?",
+   "options": [
+    "works",
+    "company",
+    "isn't",
+    "he"
+   ],
+   "answer": "C",
+   "why": "'Works' has no helping verb, so the tag uses 'does' with 'not': 'doesn't he'.",
+   "wrong": {
+    "A": "'works' is right for your brother. Look at the tag, which must match it.",
+    "B": "'company' is fine: it says where he works. Check the tag.",
+    "D": "'he' is right for your brother. Check the word before 'he'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You will send me the link, willn't you?",
+    "You will send me the link, don't you?",
+    "You will send me the link, isn't it?",
+    "You will send me the link, won't you?"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'will', so the tag repeats it with 'not'. 'Will not' becomes 'won't': 'won't you'.",
+   "wrong": {
+    "A": "'willn't' is not a word. 'Will not' is shortened to 'won't'.",
+    "B": "'don't' is for a sentence with no helping verb. This one has 'will'.",
+    "C": "'isn't it' is for 'it is'. Here the sentence has 'you will'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Nothing is safe online without a strong password, ___?",
+   "options": [
+    "isn't it",
+    "is it",
+    "are they"
+   ],
+   "answer": "B",
+   "why": "'Nothing' makes the sentence 'not', so the tag is positive, and 'nothing' takes 'it': 'is it'.",
+   "wrong": {
+    "A": "'Nothing' already means 'not anything', so the tag must be positive.",
+    "C": "'Nothing' takes 'it' in a tag, like 'something' and 'everything'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "People used to send letters before email, didn't they?",
+    "People used to send letters before email, don't they?",
+    "People used to send letters before email, weren't they?"
+   ],
+   "answer": "A",
+   "why": "'Used to' has no helping verb and talks about the past, so the tag uses 'did': 'didn't they'.",
+   "wrong": {
+    "B": "'don't' is for now. 'Used to' talks about the past, so the tag uses 'did'.",
+    "C": "'weren't' copies 'were', but the sentence has no 'were'. 'Used to' takes 'did'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "You are ready for the HR round, ___?",
+   "options": [
+    "isn't it",
+    "aren't you",
+    "are you"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'are', and the person is 'you', so the tag is 'aren't you'.",
+   "wrong": {
+    "A": "'isn't it' is for 'it is'. With 'you are', the tag uses 'are' and 'you'.",
+    "C": "'are you' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Kavya sent her résumé yesterday, ___?",
+   "options": [
+    "wasn't she",
+    "doesn't she",
+    "didn't she"
+   ],
+   "answer": "C",
+   "why": "'Sent' is past with no helping verb, so the tag uses 'did' with 'not': 'didn't she'.",
+   "wrong": {
+    "A": "'wasn't' copies 'was', but the sentence has no 'was'. 'Sent' takes 'did'.",
+    "B": "'doesn't' is for now. 'Sent' and 'yesterday' show the past, so use 'did'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The interview isn't online, ___?",
+   "options": [
+    "is it",
+    "isn't it",
+    "does it"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'isn't' ('not'), so the tag is positive and copies 'is': 'is it'.",
+   "wrong": {
+    "B": "'isn't it' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'does' is for a sentence with no helping verb. This one has 'isn't'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "They will tell us the result by Friday, ___?",
+   "options": [
+    "will they",
+    "won't they",
+    "don't they"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'will' and is positive, so the tag is 'will not', shortened to 'won't': 'won't they'.",
+   "wrong": {
+    "A": "'will they' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'don't' is for a sentence with no helping verb. This one has 'will'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? You have worked in sales before, don't you?",
+   "options": [
+    "have",
+    "worked",
+    "don't",
+    "you"
+   ],
+   "answer": "C",
+   "why": "'Have' is the helping verb in 'have worked', so the tag repeats it with 'not': 'haven't you'.",
+   "wrong": {
+    "A": "'have' is right: 'have worked'. The tag must copy it. Look at the tag.",
+    "B": "'worked' is right after 'have'. Check the helping verb in the tag.",
+    "D": "'you' is right: the sentence is about you. Look at the word before 'you'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Mr Rao seems kind, isn't he?",
+    "Mr Rao seems kind, doesn't it?",
+    "Mr Rao seems kind, does he?",
+    "Mr Rao seems kind, doesn't he?"
+   ],
+   "answer": "D",
+   "why": "'Seems' has no helping verb, so the tag uses 'does', and Mr Rao is 'he': 'doesn't he'.",
+   "wrong": {
+    "A": "'isn't' copies 'is', but 'seems' has no 'is'. 'Seems' takes 'does'.",
+    "B": "'it' is for a thing. Mr Rao is a man: 'he'.",
+    "C": "'does he' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "There are three rounds in this interview, ___?",
+   "options": [
+    "aren't there",
+    "aren't they",
+    "isn't it"
+   ],
+   "answer": "A",
+   "why": "The sentence starts with 'there are', so the tag keeps 'there': 'aren't there'.",
+   "wrong": {
+    "B": "With 'there is' or 'there are', the tag keeps 'there', not 'they'.",
+    "C": "'isn't it' is for 'it is'. Here the sentence has 'there are'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I am the next candidate, am not I?",
+    "I am the next candidate, isn't I?",
+    "I am the next candidate, isn't it?",
+    "I am the next candidate, aren't I?"
+   ],
+   "answer": "D",
+   "why": "With 'I am', the 'not' tag is 'aren't I'. English doesn't say 'amn't I'.",
+   "wrong": {
+    "A": "'am not I' is not used. In a tag, say 'aren't I'.",
+    "B": "'isn't' goes with 'he', 'she', 'it', never with 'I'.",
+    "C": "'isn't it' is for 'it is'. This sentence has 'I am'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Water boils at 100 degrees, ___?",
+   "options": [
+    "isn't it",
+    "don't it",
+    "doesn't it"
+   ],
+   "answer": "C",
+   "why": "'Boils' has no helping verb, so the tag uses 'does', and water is 'it': 'doesn't it'.",
+   "wrong": {
+    "A": "'isn't' copies 'is', but the sentence has no 'is'. 'Boils' takes 'does'.",
+    "B": "'don't' is for 'I', 'you', 'we', 'they'. Water is 'it', so use 'doesn't'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Earth isn't flat, ___?",
+   "options": [
+    "isn't it",
+    "is it",
+    "does it"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'isn't' ('not'), so the tag is positive and copies 'is': 'is it'.",
+   "wrong": {
+    "A": "'isn't it' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'does' is for a sentence with no helping verb. This one has 'isn't'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Plants need sunlight, ___?",
+   "options": [
+    "doesn't it",
+    "don't they",
+    "aren't they"
+   ],
+   "answer": "B",
+   "why": "'Need' has no helping verb, plants are 'they', and the sentence is positive: 'don't they'.",
+   "wrong": {
+    "A": "'it' is for one thing. Plants are more than one: 'they', with 'don't'.",
+    "C": "'aren't' copies 'are', but the sentence has no 'are'. 'Need' takes 'do'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Chandrayaan-3 landed on the Moon in 2023, ___?",
+   "options": [
+    "wasn't it",
+    "doesn't it",
+    "didn't it"
+   ],
+   "answer": "C",
+   "why": "'Landed' is past with no helping verb, so the tag uses 'did', and Chandrayaan-3 is 'it': 'didn't it'.",
+   "wrong": {
+    "A": "'wasn't' copies 'was', but the sentence has no 'was'. 'Landed' takes 'did'.",
+    "B": "'doesn't' is for now. 'Landed' and '2023' show the past, so use 'did'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The scientists were testing a new vaccine, wasn't they?",
+   "options": [
+    "were",
+    "testing",
+    "wasn't",
+    "they"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'were', and the scientists are 'they', so the tag is 'weren't they'.",
+   "wrong": {
+    "A": "'were' is right for the scientists. The tag must copy it. Look at the tag.",
+    "B": "'testing' is right after 'were'. Check the helping verb in the tag.",
+    "D": "'they' is right for the scientists. Look at the word before 'they'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You can see Saturn's rings with a telescope, can you?",
+    "You can see Saturn's rings with a telescope, don't you?",
+    "You can see Saturn's rings with a telescope, isn't it?",
+    "You can see Saturn's rings with a telescope, can't you?"
+   ],
+   "answer": "D",
+   "why": "The sentence is positive and has 'can', so the tag repeats 'can' with 'not': 'can't you'.",
+   "wrong": {
+    "A": "'can you' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'don't' is for a sentence with no helping verb. This one has 'can'.",
+    "C": "'isn't it' is for 'it is'. Here the sentence has 'you can'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Hardly anyone saw the comet last night, ___?",
+   "options": [
+    "did they",
+    "didn't they",
+    "did it"
+   ],
+   "answer": "A",
+   "why": "'Hardly' means 'almost not', so the sentence counts as 'not' and the tag is positive: 'did they'.",
+   "wrong": {
+    "B": "'Hardly' already makes the sentence 'not', so the tag must be positive.",
+    "C": "'it' is for a thing. 'Anyone' means people, so the tag uses 'they'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "That was an interesting experiment, wasn't it?",
+    "That was an interesting experiment, wasn't that?",
+    "That was an interesting experiment, didn't it?"
+   ],
+   "answer": "A",
+   "why": "In a tag, 'this' and 'that' become 'it'. The sentence has 'was', so the tag is 'wasn't it'.",
+   "wrong": {
+    "B": "In a tag we don't repeat 'that'. 'This' and 'that' become 'it'.",
+    "C": "'didn't' is for a sentence with no helping verb. This one has 'was'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The match was exciting, ___?",
+   "options": [
+    "didn't it",
+    "wasn't it",
+    "was it"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'was', and the match is 'it', so the tag is 'wasn't it'.",
+   "wrong": {
+    "A": "'didn't' is for a sentence with no helping verb. This one has 'was'.",
+    "C": "'was it' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? You play gully cricket every Sunday, aren't you?",
+   "options": [
+    "play",
+    "cricket",
+    "Sunday",
+    "aren't"
+   ],
+   "answer": "D",
+   "why": "'Play' has no helping verb, so the tag uses 'do' with 'not': 'don't you'.",
+   "wrong": {
+    "A": "'play' is right for 'you'. Look at the tag, which must match it.",
+    "B": "'cricket' is fine: it is what you play. Check the tag.",
+    "C": "'Sunday' is fine: 'every Sunday' shows the habit. Look at the tag."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Arjun isn't injured, ___?",
+   "options": [
+    "isn't he",
+    "is he",
+    "does he"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'isn't' ('not'), so the tag is positive and copies 'is': 'is he'.",
+   "wrong": {
+    "A": "'isn't he' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'does' is for a sentence with no helping verb. This one has 'isn't'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The bowlers practised in the nets, didn't he?",
+   "options": [
+    "bowlers",
+    "practised",
+    "didn't",
+    "he"
+   ],
+   "answer": "D",
+   "why": "The bowlers are more than one, so the tag uses 'they': 'didn't they'.",
+   "wrong": {
+    "A": "'bowlers' is fine: they are the people we talk about. Look at the last word.",
+    "B": "'practised' is right for the past. Check the person in the tag.",
+    "C": "'didn't' is right: 'practised' has no helping verb, so 'did'. Look at the last word."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Imran should bowl the last over, ___?",
+   "options": [
+    "should he",
+    "doesn't he",
+    "shouldn't he"
+   ],
+   "answer": "C",
+   "why": "The sentence is positive and has 'should', so the tag repeats it with 'not': 'shouldn't he'.",
+   "wrong": {
+    "A": "'should he' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'doesn't' is for a sentence with no helping verb. This one has 'should'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There won't be a match tomorrow, will there?",
+    "There won't be a match tomorrow, won't there?",
+    "There won't be a match tomorrow, will it?"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'won't' ('not') and starts with 'there', so the tag is positive and keeps 'there': 'will there'.",
+   "wrong": {
+    "B": "'won't there' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "With 'there is' or 'there will be', the tag keeps 'there', not 'it'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Let's practise our fielding after lunch, ___?",
+   "options": [
+    "will we",
+    "shall we",
+    "don't we"
+   ],
+   "answer": "B",
+   "why": "A sentence that starts with 'Let's' always takes the tag 'shall we'.",
+   "wrong": {
+    "A": "'will we' is not used after 'Let's'. The fixed tag is 'shall we'.",
+    "C": "'don't we' copies 'do', but 'Let's' is a suggestion. Its tag is 'shall we'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Everyone was cheering for the new batter, ___?",
+   "options": [
+    "wasn't they",
+    "wasn't it",
+    "weren't they"
+   ],
+   "answer": "C",
+   "why": "'Everyone' takes 'they' in a tag, and with 'they' we say 'were': 'weren't they'.",
+   "wrong": {
+    "A": "With 'they', 'was' becomes 'were', so the tag is 'weren't they'.",
+    "B": "'it' is for a thing. 'Everyone' means people: 'they'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Aman and Ritu are in the same hostel, ___?",
+   "options": [
+    "aren't they",
+    "isn't it",
+    "are they"
+   ],
+   "answer": "A",
+   "why": "The sentence is positive and has 'are', and Aman and Ritu are 'they', so the tag is 'aren't they'.",
+   "wrong": {
+    "B": "'isn't it' is for 'it is'. Aman and Ritu are two people: 'they'.",
+    "C": "'are they' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "You didn't finish the assignment, ___?",
+   "options": [
+    "didn't you",
+    "did you",
+    "do you"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'didn't' ('not'), so the tag is positive with 'did': 'did you'.",
+   "wrong": {
+    "A": "'didn't you' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'do' is for now. 'Didn't' shows the past, so the tag uses 'did'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Sana can solve this maths problem, can she?",
+    "Sana can solve this maths problem, doesn't she?",
+    "Sana can solve this maths problem, can't he?",
+    "Sana can solve this maths problem, can't she?"
+   ],
+   "answer": "D",
+   "why": "The sentence is positive and has 'can', and Sana is 'she', so the tag is 'can't she'.",
+   "wrong": {
+    "A": "'can she' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'doesn't' is for a sentence with no helping verb. This one has 'can'.",
+    "C": "'he' is for a boy or man. Sana is 'she'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "You have submitted your project, ___?",
+   "options": [
+    "haven't you",
+    "didn't you",
+    "don't you"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'have' ('have submitted'), so the tag repeats it with 'not': 'haven't you'.",
+   "wrong": {
+    "B": "'didn't' is for a sentence with no helping verb. This one has 'have'.",
+    "C": "'don't' is for a sentence with no helping verb, like 'you submit'. Here we have 'have'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our principal never misses the annual fest, doesn't she?",
+   "options": [
+    "never",
+    "misses",
+    "doesn't",
+    "she"
+   ],
+   "answer": "C",
+   "why": "'Never' makes the sentence 'not', so the tag is positive: 'does she'.",
+   "wrong": {
+    "A": "'never' is fine: it makes the sentence 'not'. So check the tag.",
+    "B": "'misses' is right for our principal. Look at the tag.",
+    "D": "'she' is right for our principal here. Look at the word before 'she'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Your roommates were at the canteen, wasn't they?",
+    "Your roommates were at the canteen, weren't it?",
+    "Your roommates were at the canteen, didn't they?",
+    "Your roommates were at the canteen, weren't they?"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'were', and your roommates are 'they', so the tag is 'weren't they'.",
+   "wrong": {
+    "A": "'wasn't' is for one person or thing. With 'they', use 'weren't'.",
+    "B": "'it' is for a thing. Your roommates are people: 'they'.",
+    "C": "'didn't' is for a sentence with no helping verb. This one has 'were'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Somebody left a bag in the classroom, ___?",
+   "options": [
+    "did they",
+    "wasn't it",
+    "didn't they"
+   ],
+   "answer": "C",
+   "why": "'Left' is past with no helping verb, so the tag uses 'did'. 'Somebody' takes 'they': 'didn't they'.",
+   "wrong": {
+    "A": "'did they' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'wasn't' copies 'was', but the sentence has no 'was'. 'Left' takes 'did'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Don't be late for the lab, ___?",
+   "options": [
+    "will you",
+    "won't you",
+    "do you"
+   ],
+   "answer": "A",
+   "why": "'Don't be late' is an order, and after an order the tag is 'will you'.",
+   "wrong": {
+    "B": "After a 'don't' order, the tag stays positive: 'will you'.",
+    "C": "'do you' fits a sentence about a habit. An order or request takes 'will you'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Mr Iyer is in the office today, ___?",
+   "options": [
+    "is he",
+    "isn't he",
+    "isn't it"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'is', and Mr Iyer is 'he', so the tag is 'isn't he'.",
+   "wrong": {
+    "A": "'is he' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'it' is for a thing. Mr Iyer is a man: 'he'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "We don't have a meeting today, ___?",
+   "options": [
+    "don't we",
+    "have we",
+    "do we"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'don't' ('not'), so the tag is positive with 'do': 'do we'.",
+   "wrong": {
+    "A": "'don't we' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "B": "Here 'have' is the action word, and the 'not' comes from 'don't'. So the tag uses 'do'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? The printer stopped working again, wasn't it?",
+   "options": [
+    "printer",
+    "stopped",
+    "again",
+    "wasn't"
+   ],
+   "answer": "D",
+   "why": "'Stopped' is past with no helping verb, so the tag uses 'did' with 'not': 'didn't it'.",
+   "wrong": {
+    "A": "'printer' is fine: it is the thing we talk about. Look at the tag.",
+    "B": "'stopped' is right for the past. Check the tag.",
+    "C": "'again' is fine: it says it happened before too. Look at the tag."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Joseph will finish the report by Friday, ___?",
+   "options": [
+    "won't he",
+    "will he",
+    "doesn't he"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'will' and is positive, so the tag is 'will not', shortened to 'won't': 'won't he'.",
+   "wrong": {
+    "B": "'will he' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'will'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The clients haven't replied to our email, didn't they?",
+   "options": [
+    "clients",
+    "replied",
+    "email",
+    "didn't"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'haven't' ('not'), so the tag copies 'have' and is positive: 'have they'.",
+   "wrong": {
+    "A": "'clients' is fine: they are the people we talk about. Look at the tag.",
+    "B": "'replied' is right after 'haven't'. Check the tag.",
+    "C": "'email' is fine: it says what they didn't reply to. Look at the tag."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Fatima could approve your leave, could she?",
+    "Fatima could approve your leave, can't she?",
+    "Fatima could approve your leave, didn't she?",
+    "Fatima could approve your leave, couldn't she?"
+   ],
+   "answer": "D",
+   "why": "The sentence is positive and has 'could', so the tag repeats it with 'not': 'couldn't she'.",
+   "wrong": {
+    "A": "'could she' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'can't' changes the helping verb. The tag copies 'could' exactly.",
+    "C": "'didn't' is for a sentence with no helping verb. This one has 'could'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "There were no emails from HR this morning, ___?",
+   "options": [
+    "weren't there",
+    "were there",
+    "were they"
+   ],
+   "answer": "B",
+   "why": "The word 'no' makes the sentence 'not', and it starts with 'there', so the tag is positive with 'there': 'were there'.",
+   "wrong": {
+    "A": "The word 'no' already makes the sentence 'not', so the tag must be positive.",
+    "C": "With 'there is' or 'there are', the tag keeps 'there', not 'they'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Nobody has told the new trainee about the shift, ___?",
+   "options": [
+    "have they",
+    "haven't they",
+    "has they"
+   ],
+   "answer": "A",
+   "why": "'Nobody' makes the sentence 'not', so the tag is positive. 'Nobody' takes 'they', and with 'they' we say 'have'.",
+   "wrong": {
+    "B": "'Nobody' already means 'not anyone', so the tag must be positive.",
+    "C": "With 'they', 'has' becomes 'have', so the tag is 'have they'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "This song is from a Tamil film, ___?",
+   "options": [
+    "is it",
+    "isn't it",
+    "doesn't it"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'is', and this song is 'it', so the tag is 'isn't it'.",
+   "wrong": {
+    "A": "'is it' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'is'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You watched the film on OTT, weren't you?",
+    "You watched the film on OTT, don't you?",
+    "You watched the film on OTT, isn't it?",
+    "You watched the film on OTT, didn't you?"
+   ],
+   "answer": "D",
+   "why": "'Watched' is past with no helping verb, so the tag uses 'did' with 'not': 'didn't you'.",
+   "wrong": {
+    "A": "'weren't' copies 'were', but the sentence has no 'were'. 'Watched' takes 'did'.",
+    "B": "'don't' is for now. 'Watched' shows the past, so use 'did'.",
+    "C": "'isn't it' is for 'it is'. Here we need a tag for 'you watched'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Your cousins don't like horror movies, ___?",
+   "options": [
+    "don't they",
+    "does he",
+    "do they"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'don't' ('not'), so the tag is positive, and your cousins are 'they': 'do they'.",
+   "wrong": {
+    "A": "'don't they' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "B": "Your cousins are more than one: 'they'. With 'they', use 'do'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The actors were great in that scene, ___?",
+   "options": [
+    "wasn't it",
+    "weren't they",
+    "didn't they"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'were', and the actors are 'they', so the tag is 'weren't they'.",
+   "wrong": {
+    "A": "'it' is for a thing. The actors are people, more than one: 'they'.",
+    "C": "'didn't' is for a sentence with no helping verb. This one has 'were'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ananya sings classical songs beautifully, does she?",
+   "options": [
+    "sings",
+    "songs",
+    "beautifully",
+    "does"
+   ],
+   "answer": "D",
+   "why": "The sentence is positive with no helping verb, so the tag uses 'does' with 'not': 'doesn't she'.",
+   "wrong": {
+    "A": "'sings' is right for Ananya. Look at the tag, which must match it.",
+    "B": "'songs' is fine: it is what she sings. Check the tag.",
+    "C": "'beautifully' is fine: it says how she sings. Look at the tag."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The concert has started, isn't it?",
+    "The concert has started, hasn't she?",
+    "The concert has started, didn't it?",
+    "The concert has started, hasn't it?"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'has' ('has started'), so the tag repeats 'has' with 'not', and the concert is 'it'.",
+   "wrong": {
+    "A": "'isn't' copies 'is', but the sentence has 'has' ('has started').",
+    "B": "'she' is for a woman or girl. The concert is a thing: 'it'.",
+    "C": "'didn't' is for a sentence with no helping verb. This one has 'has'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Those were the best songs of the year, ___?",
+   "options": [
+    "weren't they",
+    "weren't those",
+    "wasn't it"
+   ],
+   "answer": "A",
+   "why": "In a tag, 'these' and 'those' become 'they'. The sentence has 'were', so the tag is 'weren't they'.",
+   "wrong": {
+    "B": "In a tag we don't repeat 'those'. 'These' and 'those' become 'they'.",
+    "C": "'it' is for one thing. Those songs are more than one: 'they'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "I'm not late for the movie, ___?",
+   "options": [
+    "aren't I",
+    "isn't I",
+    "am I"
+   ],
+   "answer": "C",
+   "why": "The sentence has 'I'm not', so the tag is positive and copies 'am': 'am I'.",
+   "wrong": {
+    "A": "'aren't I' is the 'not' tag for 'I am'. This sentence already has 'not'.",
+    "B": "'isn't' goes with 'he', 'she', 'it', never with 'I'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The train to Pune is on time, ___?",
+   "options": [
+    "is it",
+    "doesn't it",
+    "isn't it"
+   ],
+   "answer": "C",
+   "why": "The sentence is positive and has 'is', and the train is 'it', so the tag is 'isn't it'.",
+   "wrong": {
+    "A": "'is it' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'doesn't' is for a sentence with no helping verb. This one has 'is'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "You packed the tickets, ___?",
+   "options": [
+    "didn't you",
+    "haven't you",
+    "don't you"
+   ],
+   "answer": "A",
+   "why": "'Packed' is past with no helping verb, so the tag uses 'did' with 'not': 'didn't you'.",
+   "wrong": {
+    "B": "'haven't' copies 'have', but the sentence has no 'have'. 'Packed' takes 'did'.",
+    "C": "'don't' is for now. 'Packed' shows the past, so use 'did'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The hotel doesn't have Wi-Fi, ___?",
+   "options": [
+    "doesn't it",
+    "does it",
+    "has it"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'doesn't' ('not'), so the tag is positive with 'does': 'does it'.",
+   "wrong": {
+    "A": "'doesn't it' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "Here 'have' is the action word, and the 'not' comes from 'doesn't'. So the tag uses 'does'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? We can take an auto from the station, don't we?",
+   "options": [
+    "take",
+    "auto",
+    "station",
+    "don't"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'can', so the tag repeats 'can' with 'not': 'can't we'.",
+   "wrong": {
+    "A": "'take' is right after 'can'. Look at the tag, which must copy 'can'.",
+    "B": "'auto' is fine: it is how we travel. Check the tag.",
+    "C": "'station' is fine: it says where from. Look at the tag."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Your parents went to Varanasi last year, didn't she?",
+   "options": [
+    "parents",
+    "went",
+    "didn't",
+    "she"
+   ],
+   "answer": "D",
+   "why": "Your parents are more than one, so the tag uses 'they': 'didn't they'.",
+   "wrong": {
+    "A": "'parents' is fine: they are the people we talk about. Look at the last word.",
+    "B": "'went' is right for the past. Check the person in the tag.",
+    "C": "'didn't' is right: 'went' has no helping verb, so 'did'. Look at the last word."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The buses weren't crowded, were they?",
+    "The buses weren't crowded, weren't they?",
+    "The buses weren't crowded, was it?",
+    "The buses weren't crowded, did they?"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'weren't' ('not'), so the tag is positive, copies 'were', and uses 'they': 'were they'.",
+   "wrong": {
+    "B": "'weren't they' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'it' is for one thing. The buses are more than one: 'they', with 'were'.",
+    "D": "'did' is for a sentence with no helping verb. This one has 'weren't'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "There's no direct bus to the hill station, ___?",
+   "options": [
+    "isn't there",
+    "is there",
+    "is it"
+   ],
+   "answer": "B",
+   "why": "The word 'no' makes the sentence 'not', and it starts with 'there is', so the tag is 'is there'.",
+   "wrong": {
+    "A": "The word 'no' already makes the sentence 'not', so the tag must be positive.",
+    "C": "With 'there is', the tag keeps 'there', not 'it'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Somebody has taken my seat, ___?",
+   "options": [
+    "hasn't they",
+    "hasn't it",
+    "haven't they"
+   ],
+   "answer": "C",
+   "why": "'Somebody' takes 'they' in a tag, and with 'they', 'has' becomes 'have': 'haven't they'.",
+   "wrong": {
+    "A": "With 'they', 'has' becomes 'have', so the tag is 'haven't they'.",
+    "B": "'it' is for a thing. 'Somebody' is a person: 'they'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "You pay with UPI, ___?",
+   "options": [
+    "aren't you",
+    "isn't it",
+    "don't you"
+   ],
+   "answer": "C",
+   "why": "'Pay' has no helping verb, so the tag uses 'do'. The sentence is positive, so: 'don't you'.",
+   "wrong": {
+    "A": "'aren't' copies 'are', but the sentence has no 'are'. 'Pay' takes 'do'.",
+    "B": "'isn't it' is for 'it is'. With 'you pay', the tag uses 'do' and 'you'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Rohan didn't pay the bill, ___?",
+   "options": [
+    "did he",
+    "didn't he",
+    "does he"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'didn't' ('not'), so the tag is positive with 'did': 'did he'.",
+   "wrong": {
+    "B": "'didn't he' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'does' is for now. 'Didn't' shows the past, so the tag uses 'did'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "These shoes are on sale, isn't it?",
+    "These shoes are on sale, aren't they?",
+    "These shoes are on sale, are they?"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'are', and these shoes are 'they', so the tag is 'aren't they'.",
+   "wrong": {
+    "A": "'isn't it' is for one thing with 'is'. These shoes are more than one: 'they'.",
+    "C": "'are they' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meena saves some money every month, don't she?",
+   "options": [
+    "saves",
+    "money",
+    "don't",
+    "she"
+   ],
+   "answer": "C",
+   "why": "Meena is 'she', and 'saves' has no helping verb, so the tag is 'doesn't she'.",
+   "wrong": {
+    "A": "'saves' is right for Meena. Look at the tag, which must match her.",
+    "B": "'money' is fine: it is what she saves. Check the tag.",
+    "D": "'she' is right for Meena. Look at the word before 'she'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "This card will work in the market, ___?",
+   "options": [
+    "won't it",
+    "will it",
+    "doesn't it"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'will' and is positive, so the tag is 'will not', shortened to 'won't': 'won't it'.",
+   "wrong": {
+    "B": "'will it' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "C": "'doesn't' is for a sentence with no helping verb. This one has 'will'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You have paid the rent, didn't you?",
+    "You have paid the rent, don't you?",
+    "You have paid the rent, isn't it?",
+    "You have paid the rent, haven't you?"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'have' ('have paid'), so the tag repeats 'have' with 'not': 'haven't you'.",
+   "wrong": {
+    "A": "'didn't' is for a sentence with no helping verb. This one has 'have'.",
+    "B": "'don't' is for a sentence with no helping verb. Here 'have' is the helping verb.",
+    "C": "'isn't it' is for 'it is'. Here the sentence has 'you have'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Everybody loves a good bargain, ___?",
+   "options": [
+    "doesn't they",
+    "don't they",
+    "isn't it"
+   ],
+   "answer": "B",
+   "why": "'Everybody' takes 'they' in a tag, and 'loves' has no helping verb, so the tag is 'don't they'.",
+   "wrong": {
+    "A": "With 'they', 'does' becomes 'do', so the tag is 'don't they'.",
+    "C": "'isn't it' is for 'it is'. Here we need a tag for 'everybody'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Let's split the bill, ___?",
+   "options": [
+    "will we",
+    "don't we",
+    "shall we"
+   ],
+   "answer": "C",
+   "why": "A sentence that starts with 'Let's' always takes the tag 'shall we'.",
+   "wrong": {
+    "A": "'will we' is not used after 'Let's'. The fixed tag is 'shall we'.",
+    "B": "'don't we' copies 'do', but 'Let's' is a suggestion. Its tag is 'shall we'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "You go for a walk every morning, ___?",
+   "options": [
+    "don't you",
+    "aren't you",
+    "do you"
+   ],
+   "answer": "A",
+   "why": "'Go' has no helping verb, so the tag uses 'do'. The sentence is positive, so: 'don't you'.",
+   "wrong": {
+    "B": "'aren't' copies 'are', but the sentence has no 'are'. 'Go' takes 'do'.",
+    "C": "'do you' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Your sister isn't feeling well, ___?",
+   "options": [
+    "isn't she",
+    "is she",
+    "does she"
+   ],
+   "answer": "B",
+   "why": "The sentence has 'isn't' ('not'), so the tag is positive and copies 'is': 'is she'.",
+   "wrong": {
+    "A": "'isn't she' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'does' is for a sentence with no helping verb. This one has 'isn't'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? Yoga is good for the body, doesn't it?",
+   "options": [
+    "Yoga",
+    "good",
+    "body",
+    "doesn't"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'is', so the tag copies 'is' with 'not': 'isn't it'.",
+   "wrong": {
+    "A": "'Yoga' is fine: it is the thing we talk about. Look at the tag.",
+    "B": "'good' is fine: it says what yoga is like. Check the tag.",
+    "C": "'body' is fine: it says what yoga helps. Look at the tag."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "You slept well last night, ___?",
+   "options": [
+    "weren't you",
+    "don't you",
+    "didn't you"
+   ],
+   "answer": "C",
+   "why": "'Slept' is past with no helping verb, so the tag uses 'did' with 'not': 'didn't you'.",
+   "wrong": {
+    "A": "'weren't' copies 'were', but the sentence has no 'were'. 'Slept' takes 'did'.",
+    "B": "'don't' is for now. 'Slept' shows the past, so use 'did'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? You won't skip the gym today, do you?",
+   "options": [
+    "skip",
+    "gym",
+    "today",
+    "do"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'won't' ('will not'), so the tag copies 'will' and is positive: 'will you'.",
+   "wrong": {
+    "A": "'skip' is right after 'won't'. Look at the tag, which must copy 'will'.",
+    "B": "'gym' is fine: it is what you won't skip. Check the tag.",
+    "C": "'today' is fine: it says when. Look at the tag."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Your grandparents walk every evening, don't they?",
+    "Your grandparents walk every evening, doesn't they?",
+    "Your grandparents walk every evening, aren't they?"
+   ],
+   "answer": "A",
+   "why": "'Walk' has no helping verb, so the tag uses 'do', and your grandparents are 'they': 'don't they'.",
+   "wrong": {
+    "B": "'doesn't' is for 'he', 'she', 'it'. With 'they', use 'don't'.",
+    "C": "'aren't' copies 'are', but the sentence has no 'are'. 'Walk' takes 'do'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "You used to play football at school, ___?",
+   "options": [
+    "don't you",
+    "didn't you",
+    "weren't you"
+   ],
+   "answer": "B",
+   "why": "'Used to' has no helping verb and talks about the past, so the tag uses 'did': 'didn't you'.",
+   "wrong": {
+    "A": "'don't' is for now. 'Used to' talks about the past, so the tag uses 'did'.",
+    "C": "'weren't' copies 'were', but the sentence has no 'were'. 'Used to' takes 'did'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Few people sleep eight hours every night, ___?",
+   "options": [
+    "don't they",
+    "does it",
+    "do they"
+   ],
+   "answer": "C",
+   "why": "'Few' means 'almost no one', so the sentence counts as 'not' and the tag is positive: 'do they'.",
+   "wrong": {
+    "A": "'Few' already makes the sentence 'not', so the tag must be positive.",
+    "B": "'it' is for one thing. People are more than one: 'they', with 'do'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "It rained a lot last night, didn't it?",
+    "It rained a lot last night, wasn't it?",
+    "It rained a lot last night, doesn't it?"
+   ],
+   "answer": "A",
+   "why": "'Rained' is past with no helping verb, so the tag uses 'did' with 'not': 'didn't it'.",
+   "wrong": {
+    "B": "'wasn't' copies 'was', but the sentence has no 'was'. 'Rained' takes 'did'.",
+    "C": "'doesn't' is for now. 'Rained' shows the past, so use 'did'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The cows are in the shed, ___?",
+   "options": [
+    "isn't it",
+    "aren't they",
+    "are they"
+   ],
+   "answer": "B",
+   "why": "The sentence is positive and has 'are', and the cows are 'they', so the tag is 'aren't they'.",
+   "wrong": {
+    "A": "'it' is for one thing. The cows are more than one: 'they'.",
+    "C": "'are they' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Your grandfather can drive a tractor, ___?",
+   "options": [
+    "can he",
+    "doesn't he",
+    "can't he"
+   ],
+   "answer": "C",
+   "why": "The sentence is positive and has 'can', so the tag repeats 'can' with 'not': 'can't he'.",
+   "wrong": {
+    "A": "'can he' keeps the tag positive. A positive sentence takes a 'not' tag.",
+    "B": "'doesn't' is for a sentence with no helping verb. This one has 'can'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The farmers weren't happy with the price at the mandi, ___?",
+   "options": [
+    "were they",
+    "weren't they",
+    "was it"
+   ],
+   "answer": "A",
+   "why": "The sentence has 'weren't' ('not'), so the tag is positive, copies 'were', and uses 'they': 'were they'.",
+   "wrong": {
+    "B": "'weren't they' keeps the 'not'. A 'not' sentence takes a positive tag.",
+    "C": "'it' is for one thing. The farmers are more than one: 'they', with 'were'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The panchayat meeting will start at ten, isn't it?",
+   "options": [
+    "meeting",
+    "will",
+    "ten",
+    "isn't"
+   ],
+   "answer": "D",
+   "why": "The sentence has 'will', so the tag repeats 'will' with 'not': 'won't it'.",
+   "wrong": {
+    "A": "'meeting' is fine: it is the thing we talk about. Look at the tag.",
+    "B": "'will' is right: it shows the future. The tag must copy it.",
+    "C": "'ten' is fine: it gives the time. Check the tag."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Lakshmi grows tomatoes and onions, isn't she?",
+    "Lakshmi grows tomatoes and onions, don't she?",
+    "Lakshmi grows tomatoes and onions, does she?",
+    "Lakshmi grows tomatoes and onions, doesn't she?"
+   ],
+   "answer": "D",
+   "why": "'Grows' has no helping verb, so the tag uses 'does', and the sentence is positive: 'doesn't she'.",
+   "wrong": {
+    "A": "'isn't' copies 'is', but the sentence has no 'is'. 'Grows' takes 'does'.",
+    "B": "'don't' is for 'I', 'you', 'we', 'they'. Lakshmi is 'she': 'doesn't'.",
+    "C": "'does she' keeps the tag positive. A positive sentence takes a 'not' tag."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "There were many stalls at the village fair, ___?",
+   "options": [
+    "weren't they",
+    "weren't there",
+    "wasn't it"
+   ],
+   "answer": "B",
+   "why": "The sentence starts with 'there were' and is positive, so the tag keeps 'there': 'weren't there'.",
+   "wrong": {
+    "A": "With 'there is' or 'there are', the tag keeps 'there', not 'they'.",
+    "C": "'wasn't it' is for 'it was'. Here the sentence starts with 'there were'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Nothing grew in this field last year, ___?",
+   "options": [
+    "did it",
+    "didn't it",
+    "did they"
+   ],
+   "answer": "A",
+   "why": "'Nothing' makes the sentence 'not', so the tag is positive. 'Nothing' takes 'it', and 'grew' needs 'did': 'did it'.",
+   "wrong": {
+    "B": "'Nothing' already means 'not anything', so the tag must be positive.",
+    "C": "'Nothing' takes 'it' in a tag, like 'something' and 'everything'."
+   }
+  }
+ ]
+}

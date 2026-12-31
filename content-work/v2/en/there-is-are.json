@@ -1,0 +1,1751 @@
+{
+ "id": "there-is-are",
+ "topic": {
+  "title": "There Is, There Are",
+  "summary": "Saying that something is there: there is a bus, there are two buses"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'there is' or 'there are' to say that something is in a place, or that it exists. There is a bus stop near my house. There are two parks in our colony."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'there is' for one thing, and for things we don't count, like water, milk, rice, money or traffic. Use 'there are' for more than one thing. There is a lot of traffic. There are many cars."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "There is / There's + a bus, an ATM, some milk → There is an ATM near the station."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "There are + two buses, many people, some chairs → There are thirty students in my class."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To say 'not', use 'there isn't' or 'there aren't', often with 'any': There isn't any milk. There aren't any seats. To ask, swap the two words: 'Is there' ...? 'Are there' ...? 'How many ... are there'? Short answers: Yes, there is. No, there aren't."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "Is there / Are there + a chemist, any seats ...? → Are there any seats on the 9 o'clock bus?"
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "For the past, use 'there was' for one thing (or something we don't count) and 'there were' for more than one: There was a fair in our village last week. There were many stalls."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "There is a big banyan tree in the middle of our village."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "There are 40 students in my class."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "There isn't any sugar in the jar."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Are there any trains to Shimla this evening?"
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "There was a power cut last night."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Hindi just says 'hai', so it's easy to say 'Is a park near my house' or 'In my village have a school'. In English, start with 'there': 'There is a park near my house.' 'There is a school in my village.'"
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Look at the word after 'there is' or 'there are', and count it. Say 'There are many people', not 'There is many people'. But money, water and traffic take 'is': 'There is a lot of traffic.'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "There ___ a pressure cooker on the stove.",
+   "options": [
+    "is",
+    "are",
+    "have"
+   ],
+   "answer": "A",
+   "why": "'A pressure cooker' is one thing, so we say 'there is' to show it is on the stove.",
+   "wrong": {
+    "B": "'are' is for more than one thing. A pressure cooker is one.",
+    "C": "'have' doesn't go with 'there'. To say something is in a place, use 'there is'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "There ___ five tomatoes in the basket.",
+   "options": [
+    "is",
+    "has",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Five tomatoes' means more than one thing, so we use 'there are', not 'there is'.",
+   "wrong": {
+    "A": "'is' is for one thing. Five tomatoes are more than one, so use 'are'.",
+    "B": "'has' doesn't go with 'there'. For many things in a place, use 'there are'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "There ___ some milk in the fridge.",
+   "options": [
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": "C",
+   "why": "Milk is something we don't count, so it takes 'there is', even with 'some'.",
+   "wrong": {
+    "A": "'are' is for things we count, like two eggs. Milk is not counted, so use 'is'.",
+    "B": "'have' doesn't go with 'there'. Say 'there is' for milk in the fridge."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ any sugar in this jar?",
+   "options": [
+    "Is there",
+    "Are there",
+    "There is"
+   ],
+   "answer": "A",
+   "why": "This is a question, so 'is' comes before 'there', and sugar is not counted: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' is for things we count, like eggs. Sugar takes 'Is there'.",
+    "C": "'There is' is the order for a statement. For a question, swap them: 'Is there'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? There is three types of dal in the kitchen.",
+   "options": [
+    "There",
+    "three",
+    "dal",
+    "is"
+   ],
+   "answer": "D",
+   "why": "'Three types' means more than one, so 'is' must become 'are': 'there are three types'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "B": "'three' is fine: it tells how many. Because 'three' is more than one, check 'is'.",
+    "C": "'dal' is fine: it says which types. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "There ___ any eggs left, so we can't make an omelette.",
+   "options": [
+    "isn't",
+    "aren't",
+    "don't"
+   ],
+   "answer": "B",
+   "why": "Eggs are things we count, and here there are none, so 'not' needs 'there aren't'.",
+   "wrong": {
+    "A": "'isn't' is for one thing or things we don't count. Eggs are counted, so use 'aren't'.",
+    "C": "'don't' doesn't go with 'there'. Use 'isn't' or 'aren't'; eggs need 'aren't'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In our kitchen have a big steel almirah.",
+    "There has a big steel almirah in our kitchen.",
+    "There is a big steel almirah in our kitchen.",
+    "There are a big steel almirah in our kitchen."
+   ],
+   "answer": "C",
+   "why": "To say something is in a place, start with 'there'. One almirah takes 'is': 'there is'.",
+   "wrong": {
+    "A": "In Hindi 'hai' does the job, but English needs 'there is' here, not 'have'.",
+    "B": "'has' doesn't go with 'there'. Use 'there is' for one thing in a place.",
+    "D": "'are' is for more than one. 'A big steel almirah' is one thing."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "There ___ a lot of people at the restaurant, so we waited outside.",
+   "options": [
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "C",
+   "why": "'Waited' shows the past, and 'a lot of people' is more than one person, so we use 'there were'.",
+   "wrong": {
+    "A": "'are' is for now. 'Waited' shows this happened in the past.",
+    "B": "'was' is past, but for one thing. People are many, so use 'were'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "There ___ a new update for this app.",
+   "options": [
+    "is",
+    "are",
+    "have"
+   ],
+   "answer": "A",
+   "why": "'A new update' is one thing, so we say 'there is' to show that it exists now.",
+   "wrong": {
+    "B": "'are' is for more than one thing. 'A new update' is one.",
+    "C": "'have' doesn't go with 'there'. To say something exists, use 'there is'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "There ___ more than fifty apps on my phone.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'More than fifty apps' means many things, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Fifty apps are many, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. Say 'there are', or 'My phone has fifty apps'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? There are a charger on the desk.",
+   "options": [
+    "There",
+    "are",
+    "charger",
+    "desk"
+   ],
+   "answer": "B",
+   "why": "'A charger' is one thing, so 'are' must become 'is': 'there is a charger'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "C": "'charger' is fine, and 'a charger' is one thing. So check the word after 'There'.",
+    "D": "'desk' is fine: it says where. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is there Wi-Fi in the college library?",
+    "Are there Wi-Fi in the college library?",
+    "Has there Wi-Fi in the college library?"
+   ],
+   "answer": "A",
+   "why": "Wi-Fi is not something we count, and this is a question, so we ask: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' is for things we count, like computers. Wi-Fi takes 'Is there'.",
+    "C": "'Has there' doesn't work for asking if something is in a place. Ask 'Is there'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "There ___ any storage left on my phone, so I can't install the app.",
+   "options": [
+    "aren't",
+    "hasn't",
+    "isn't"
+   ],
+   "answer": "C",
+   "why": "Storage space is something we don't count, so 'not' needs 'there isn't'.",
+   "wrong": {
+    "A": "'aren't' is for things we count, like apps. Storage takes 'isn't'.",
+    "B": "'hasn't' can't stand after 'there' like this. For 'not', use 'isn't' or 'aren't'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "How many photos ___ in this folder?",
+   "options": [
+    "there are",
+    "are there",
+    "is there"
+   ],
+   "answer": "B",
+   "why": "In a question after 'How many', put 'are' before 'there': 'are there'. Photos are more than one.",
+   "wrong": {
+    "A": "'there are' keeps the order of a statement. In a question, swap them: 'are there'.",
+    "C": "'is there' is for one thing. 'How many photos' asks about more than one."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There is many fake messages on WhatsApp.",
+    "There have many fake messages on WhatsApp.",
+    "There are many fake messages on WhatsApp."
+   ],
+   "answer": "C",
+   "why": "'Many fake messages' means more than one, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. 'Many messages' are more than one, so use 'are'.",
+    "B": "'have' doesn't go with 'there'. To say things exist, use 'there are'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "There ___ no internet in our village two years ago, but now there is.",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": "A",
+   "why": "'Two years ago' shows the past, and internet is not counted, so we use 'there was'.",
+   "wrong": {
+    "B": "'is' is for now. 'Two years ago' shows the past.",
+    "C": "'were' is past, but for more than one thing. Internet is not counted, so use 'was'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "There ___ three people on the interview panel.",
+   "options": [
+    "is",
+    "are",
+    "have"
+   ],
+   "answer": "B",
+   "why": "'Three people' means more than one, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing or person. Three people are more than one.",
+    "C": "'have' doesn't go with 'there'. For people in a place, use 'there are'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "There ___ a short written test before the HR round.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "A",
+   "why": "'A short written test' is one thing, so we use 'there is'.",
+   "wrong": {
+    "B": "'are' is for more than one thing. 'A test' is one.",
+    "C": "'has' doesn't go with 'there'. To say something exists, use 'there is'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word is wrong? There is two rounds in this interview.",
+   "options": [
+    "There",
+    "two",
+    "rounds",
+    "is"
+   ],
+   "answer": "D",
+   "why": "'Two rounds' means more than one, so 'is' must become 'are': 'there are two rounds'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "B": "'two' is fine: it tells how many. Because 'two' is more than one, check 'is'.",
+    "C": "'rounds' is fine, with '-s' for more than one. Check the word after 'There'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "There ___ many questions about my projects in yesterday's interview.",
+   "options": [
+    "was",
+    "are",
+    "were"
+   ],
+   "answer": "C",
+   "why": "'Yesterday's interview' shows the past, and many questions are more than one, so we use 'there were'.",
+   "wrong": {
+    "A": "'was' is past, but for one thing. Many questions need 'were'.",
+    "B": "'are' is for now. 'Yesterday's interview' shows the past."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is there any vacancies for freshers in your company?",
+    "Are there any vacancies for freshers in your company?",
+    "Have any vacancies for freshers in your company?"
+   ],
+   "answer": "B",
+   "why": "Vacancies are more than one, and this is a question, so we ask: 'Are there'.",
+   "wrong": {
+    "A": "'Is there' is for one thing. Vacancies are more than one, so use 'Are there'.",
+    "C": "'Have' can't ask if something exists. Start the question with 'Are there'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There are a lot of competition for this job.",
+    "There is a lot of competition for this job.",
+    "There have a lot of competition for this job."
+   ],
+   "answer": "B",
+   "why": "Competition is not counted, so 'a lot of competition' still takes 'there is'.",
+   "wrong": {
+    "A": "'are' is for things we count. Competition is not counted, so use 'is'.",
+    "C": "'have' doesn't go with 'there'. To say something exists, use 'there is'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Interviewer: Is there a gap in your studies? Ananya: No, ___.",
+   "options": [
+    "it isn't",
+    "there aren't",
+    "there isn't"
+   ],
+   "answer": "C",
+   "why": "A short answer repeats the words of the question: 'Is there' ...? No, 'there isn't'.",
+   "wrong": {
+    "A": "'it isn't' talks about a thing we already know. The question asked 'Is there', so answer with 'there'.",
+    "B": "'there aren't' is for more than one. The question asked about one gap."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? In my last company there was many chances to learn new skills.",
+   "options": [
+    "company",
+    "there",
+    "was",
+    "chances"
+   ],
+   "answer": "C",
+   "why": "'Many chances' are more than one, so for the past 'was' must become 'were': 'there were'.",
+   "wrong": {
+    "A": "'company' is fine: it says where. Look at the word after 'there'.",
+    "B": "'there' is fine: it is needed to say something existed. Check the word after it.",
+    "D": "'chances' is fine, with '-s' for more than one. So check the word before 'many'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "There ___ eight planets in our solar system.",
+   "options": [
+    "are",
+    "is",
+    "has"
+   ],
+   "answer": "A",
+   "why": "'Eight planets' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "B": "'is' is for one thing. Eight planets are more than one, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. For many things that exist, use 'there are'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "There ___ a lot of water vapour in the air today.",
+   "options": [
+    "is",
+    "are",
+    "have"
+   ],
+   "answer": "A",
+   "why": "Water vapour is not counted, so 'a lot of water vapour' takes 'there is'.",
+   "wrong": {
+    "B": "'are' is for things we count. Water vapour is not counted, so use 'is'.",
+    "C": "'have' doesn't go with 'there'. To say something is in the air, use 'there is'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? There is 206 bones in an adult human body.",
+   "options": [
+    "There",
+    "is",
+    "bones",
+    "body"
+   ],
+   "answer": "B",
+   "why": "'206 bones' means more than one, so 'is' must become 'are': 'there are 206 bones'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "C": "'bones' is fine, with '-s' for more than one. So check the word before '206'.",
+    "D": "'body' is fine: it says where the bones are. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "There ___ no air to breathe on the Moon.",
+   "options": [
+    "isn't",
+    "are",
+    "is"
+   ],
+   "answer": "C",
+   "why": "Air is not counted, so we use 'there is'. 'No' already gives the 'not' meaning: 'there is no air'.",
+   "wrong": {
+    "A": "'isn't' plus 'no' makes two 'nots'. Say 'there is no air' or 'there isn't any air'.",
+    "B": "'are' is for things we count. Air is not counted, so use 'is'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ life on other planets? Scientists are still looking.",
+   "options": [
+    "Are there",
+    "Is there",
+    "There is"
+   ],
+   "answer": "B",
+   "why": "Life is not counted, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "A": "'Are there' is for things we count, like planets. Life takes 'Is there'.",
+    "C": "'There is' is the order for a statement. For a question, swap them: 'Is there'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Millions of years ago, there ___ dinosaurs on Earth.",
+   "options": [
+    "are",
+    "were",
+    "was"
+   ],
+   "answer": "B",
+   "why": "'Millions of years ago' shows the past, and dinosaurs are many, so we use 'there were'.",
+   "wrong": {
+    "A": "'are' is for now. 'Millions of years ago' shows the past.",
+    "C": "'was' is past, but for one thing. Dinosaurs are many, so use 'were'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How many moons are there around Mars?",
+    "How many moons there are around Mars?",
+    "How many moons is there around Mars?",
+    "How many moons have there around Mars?"
+   ],
+   "answer": "A",
+   "why": "In a question after 'How many', 'are' comes before 'there', and moons are more than one: 'are there'.",
+   "wrong": {
+    "B": "'there are' keeps the order of a statement. In a question, swap them: 'are there'.",
+    "C": "'is' is for one thing. 'How many moons' asks about more than one.",
+    "D": "'have' doesn't go with 'there' here. Ask with 'are there'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? There are a lot of salt in sea water, so we can't drink it.",
+   "options": [
+    "are",
+    "lot",
+    "salt",
+    "drink"
+   ],
+   "answer": "A",
+   "why": "Salt is not counted, so 'a lot of salt' takes 'is': 'there is a lot of salt'.",
+   "wrong": {
+    "B": "'lot' is fine: 'a lot of' shows a big amount. Check the word after 'There'.",
+    "C": "'salt' is fine, but salt is not counted. So check the word after 'There'.",
+    "D": "'drink' is fine: after 'can't', the simple form is right. Look at 'are'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "There ___ eleven players in a cricket team.",
+   "options": [
+    "is",
+    "has",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Eleven players' means more than one person, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing or person. Eleven players are more than one.",
+    "B": "'has' doesn't go with 'there'. Say 'there are', or 'A team has eleven players'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "There ___ six balls in an over.",
+   "options": [
+    "are",
+    "is",
+    "have"
+   ],
+   "answer": "A",
+   "why": "'Six balls' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "B": "'is' is for one thing. Six balls are more than one, so use 'are'.",
+    "C": "'have' doesn't go with 'there'. For many things, use 'there are'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "There ___ a practice match at the nets this evening.",
+   "options": [
+    "are",
+    "is",
+    "have"
+   ],
+   "answer": "B",
+   "why": "'A practice match' is one thing, so we use 'there is'.",
+   "wrong": {
+    "A": "'are' is for more than one thing. 'A practice match' is one.",
+    "C": "'have' doesn't go with 'there'. To say something will be there, use 'there is'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ any tickets left for Sunday's IPL match?",
+   "options": [
+    "Is there",
+    "There are",
+    "Are there"
+   ],
+   "answer": "C",
+   "why": "Tickets are more than one, and this is a question, so 'are' comes before 'there': 'Are there'.",
+   "wrong": {
+    "A": "'Is there' is for one thing. Tickets are more than one, so use 'Are there'.",
+    "B": "'There are' is the order for a statement. For a question, swap them: 'Are there'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? There was four sixes in the last over yesterday.",
+   "options": [
+    "There",
+    "sixes",
+    "over",
+    "was"
+   ],
+   "answer": "D",
+   "why": "'Four sixes' are more than one, and yesterday is the past, so 'was' must become 'were'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "B": "'sixes' is fine, with '-es' for more than one. So check the word before 'four'.",
+    "C": "'over' is fine: it says when. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "There ___ any rain during the match, so the full match was played.",
+   "options": [
+    "wasn't",
+    "weren't",
+    "isn't"
+   ],
+   "answer": "A",
+   "why": "'Was played' shows the past, and rain is not counted, so 'not' needs 'there wasn't'.",
+   "wrong": {
+    "B": "'weren't' is for more than one thing. Rain is not counted, so use 'wasn't'.",
+    "C": "'isn't' is for now. 'Was played' shows this happened in the past."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Is there a gully cricket match in your street today? Yes, ___.",
+   "options": [
+    "there's",
+    "there is",
+    "it is"
+   ],
+   "answer": "B",
+   "why": "A short yes answer repeats the question words: 'Is there' ...? Yes, 'there is'. Don't shorten it at the end.",
+   "wrong": {
+    "A": "'there's' is the short form, but a short answer can't end with it. Say 'there is' in full.",
+    "C": "'it is' talks about a thing we already know. The question asked 'Is there', so answer with 'there'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "There ___ a lot of noise in the stadium when the last ball was bowled.",
+   "options": [
+    "were",
+    "are",
+    "was"
+   ],
+   "answer": "C",
+   "why": "'Was bowled' shows the past, and noise is not counted, so we use 'there was'.",
+   "wrong": {
+    "A": "'were' is for more than one thing. Noise is not counted, so use 'was'.",
+    "B": "'are' is for now. 'Was bowled' shows this happened in the past."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "There ___ a canteen near the main gate.",
+   "options": [
+    "is",
+    "are",
+    "have"
+   ],
+   "answer": "A",
+   "why": "'A canteen' is one place, so we use 'there is' to say where it is.",
+   "wrong": {
+    "B": "'are' is for more than one thing. 'A canteen' is one.",
+    "C": "'have' doesn't go with 'there'. To say something is in a place, use 'there is'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "There ___ forty students in our English class.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Forty students' means more than one person, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing or person. Forty students are many, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. Say 'there are', or 'Our class has forty students'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? There are a big library on the first floor.",
+   "options": [
+    "There",
+    "are",
+    "big",
+    "floor"
+   ],
+   "answer": "B",
+   "why": "'A big library' is one thing, so 'are' must become 'is': 'there is a big library'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "C": "'big' is fine: it describes the library. Check the word after 'There'.",
+    "D": "'floor' is fine: it says where. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "There ___ any fans in our hostel room, so it gets very hot.",
+   "options": [
+    "isn't",
+    "don't",
+    "aren't"
+   ],
+   "answer": "C",
+   "why": "Fans are things we count, and here there are none, so 'not' needs 'there aren't'.",
+   "wrong": {
+    "A": "'isn't' is for one thing or things we don't count. Fans are counted, so use 'aren't'.",
+    "B": "'don't' doesn't go with 'there'. Use 'isn't' or 'aren't'; fans need 'aren't'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is there a fest in your college every year?",
+    "Are there a fest in your college every year?",
+    "Does there a fest in your college every year?"
+   ],
+   "answer": "A",
+   "why": "'A fest' is one thing, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "B": "'Are there' is for more than one thing. 'A fest' is one.",
+    "C": "'Does' doesn't go with 'there'. To ask if something exists, use 'Is there'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Last week there ___ a quiz in the auditorium.",
+   "options": [
+    "is",
+    "was",
+    "were"
+   ],
+   "answer": "B",
+   "why": "'Last week' shows the past, and 'a quiz' is one thing, so we use 'there was'.",
+   "wrong": {
+    "A": "'is' is for now. 'Last week' shows the past.",
+    "C": "'were' is past, but for more than one thing. 'A quiz' is one."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There are a lot of homework this week.",
+    "There are a lot of homeworks this week.",
+    "There is a lot of homework this week."
+   ],
+   "answer": "C",
+   "why": "Homework is not counted in English, so it has no '-s' and takes 'there is'.",
+   "wrong": {
+    "A": "'are' is for things we count. Homework is not counted, so use 'is'.",
+    "B": "'homeworks' doesn't exist: homework has no plural. Use 'is' with homework."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "How much time ___ before the exam starts?",
+   "options": [
+    "is there",
+    "are there",
+    "there is"
+   ],
+   "answer": "A",
+   "why": "Time here is not counted, and this is a question after 'How much', so 'is' comes before 'there'.",
+   "wrong": {
+    "B": "'are there' is for things we count. Time is not counted here, so use 'is'.",
+    "C": "'there is' keeps the order of a statement. In a question, swap them: 'is there'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which sentence talks about the past?",
+   "options": [
+    "There is a meeting today.",
+    "There was a meeting yesterday.",
+    "There are two meetings today."
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is a past time, and 'there was' is the past of 'there is'.",
+   "wrong": {
+    "A": "'There is' and 'today' talk about now, not the past.",
+    "C": "'There are' and 'today' talk about now, not the past."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "There ___ two printers on our floor.",
+   "options": [
+    "is",
+    "has",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Two printers' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Two printers are more than one, so use 'are'.",
+    "B": "'has' doesn't go with 'there'. For many things in a place, use 'there are'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? There is five new people in our team.",
+   "options": [
+    "There",
+    "five",
+    "team",
+    "is"
+   ],
+   "answer": "D",
+   "why": "'Five new people' means more than one, so 'is' must become 'are': 'there are five'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "B": "'five' is fine: it tells how many. Because 'five' is more than one, check 'is'.",
+    "C": "'team' is fine: it says where. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "___ any parking near your office?",
+   "options": [
+    "Is there",
+    "Are there",
+    "There is"
+   ],
+   "answer": "A",
+   "why": "Parking is not counted, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "B": "'Are there' is for things we count, like cars. Parking takes 'Is there'.",
+    "C": "'There is' is the order for a statement. For a question, swap them: 'Is there'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "There ___ any emails from the client yet.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "answer": "B",
+   "why": "Emails are things we count, and here there are none, so 'not' needs 'there aren't'.",
+   "wrong": {
+    "A": "'isn't' is for one thing or things we don't count. Emails are counted, so use 'aren't'.",
+    "C": "'doesn't' doesn't go with 'there'. Use 'isn't' or 'aren't'; emails need 'aren't'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Yesterday there ___ a lot of work, so I stayed late.",
+   "options": [
+    "is",
+    "were",
+    "was"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' shows the past, and work is not counted, so we use 'there was'.",
+   "wrong": {
+    "A": "'is' is for now. 'Yesterday' and 'stayed' show the past.",
+    "B": "'were' is for more than one thing. Work is not counted, so use 'was'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There is some useful information in this email.",
+    "There are some useful informations in this email.",
+    "There are some useful information in this email."
+   ],
+   "answer": "A",
+   "why": "Information is not counted in English, so it has no '-s' and takes 'there is'.",
+   "wrong": {
+    "B": "'informations' doesn't exist: information has no plural. Use 'is' with information.",
+    "C": "'are' is for things we count. Information is not counted, so use 'is'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Are there any meeting rooms free now? No, ___.",
+   "options": [
+    "there aren't",
+    "there isn't",
+    "aren't there"
+   ],
+   "answer": "A",
+   "why": "A short answer repeats the question words: 'Are there' ...? No, 'there aren't'.",
+   "wrong": {
+    "B": "'there isn't' is for one thing. The question asked about rooms, more than one.",
+    "C": "'aren't there' is the order for a question. In an answer, 'there' comes first."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "There ___ a new Marathi film at the theatre this week.",
+   "options": [
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": "C",
+   "why": "'A new Marathi film' is one thing, so we use 'there is'.",
+   "wrong": {
+    "A": "'are' is for more than one thing. 'A new film' is one.",
+    "B": "'have' doesn't go with 'there'. To say something is showing, use 'there is'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "There ___ six songs in this film.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Six songs' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Six songs are more than one, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. Say 'there are', or 'This film has six songs'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? There are a long queue outside the cinema.",
+   "options": [
+    "There",
+    "are",
+    "long",
+    "cinema"
+   ],
+   "answer": "B",
+   "why": "'A long queue' is one thing, so 'are' must become 'is': 'there is a long queue'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "C": "'long' is fine: it describes the queue. Check the word after 'There'.",
+    "D": "'cinema' is fine: it says where. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Are there any good comedy shows on OTT these days?",
+    "Is there any good comedy shows on OTT these days?",
+    "There are any good comedy shows on OTT these days?"
+   ],
+   "answer": "A",
+   "why": "Shows are more than one, and this is a question, so 'are' comes before 'there': 'Are there'.",
+   "wrong": {
+    "B": "'Is there' is for one thing. Comedy shows are more than one.",
+    "C": "'There are' is the order for a statement. For a question, swap them: 'Are there'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "There ___ any subtitles, so I couldn't understand the Malayalam film.",
+   "options": [
+    "wasn't",
+    "aren't",
+    "weren't"
+   ],
+   "answer": "C",
+   "why": "'Couldn't' shows the past, and subtitles are more than one, so 'not' needs 'there weren't'.",
+   "wrong": {
+    "A": "'wasn't' is for one thing. Subtitles are more than one, so use 'weren't'.",
+    "B": "'aren't' is for now. 'Couldn't' shows this happened in the past."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which sentence means the same as 'Our town has no cinema'?",
+   "options": [
+    "There aren't a cinema in our town.",
+    "There isn't a cinema in our town.",
+    "It isn't a cinema in our town."
+   ],
+   "answer": "B",
+   "why": "'A cinema' is one thing, so 'not' needs 'there isn't'. It says the town has no cinema.",
+   "wrong": {
+    "A": "'aren't' is for more than one thing. 'A cinema' is one, so use 'isn't'.",
+    "C": "'It isn't a cinema' talks about some known building, saying what it is not."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There is a lot of songs in this album.",
+    "There are a lot of songs in this album.",
+    "There have a lot of songs in this album."
+   ],
+   "answer": "B",
+   "why": "Songs are things we count, and there are many, so 'a lot of songs' takes 'there are'.",
+   "wrong": {
+    "A": "With 'a lot of', look at the next word. Songs are many, so use 'are'.",
+    "C": "'have' doesn't go with 'there'. For many things, use 'there are'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? Was there many people at the concert last night?",
+   "options": [
+    "Was",
+    "many",
+    "people",
+    "night"
+   ],
+   "answer": "A",
+   "why": "'Many people' are more than one, so the past question needs 'Were there', not 'Was there'.",
+   "wrong": {
+    "B": "'many' is fine: it goes with people. Because people are many, check the first word.",
+    "C": "'people' is fine, and it means more than one. Look at the first word.",
+    "D": "'night' is fine: 'last night' shows the past. Look at the first word."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "There ___ a big map on the wall at the bus stand.",
+   "options": [
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": "C",
+   "why": "'A big map' is one thing, so we use 'there is' to say where it is.",
+   "wrong": {
+    "A": "'are' is for more than one thing. 'A big map' is one.",
+    "B": "'have' doesn't go with 'there'. To say something is in a place, use 'there is'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "There ___ many hotels near the lake.",
+   "options": [
+    "are",
+    "is",
+    "has"
+   ],
+   "answer": "A",
+   "why": "'Many hotels' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "B": "'is' is for one thing. Many hotels are more than one, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. For many things in a place, use 'there are'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? There is two buses to Ooty every morning.",
+   "options": [
+    "There",
+    "buses",
+    "morning",
+    "is"
+   ],
+   "answer": "D",
+   "why": "'Two buses' means more than one, so 'is' must become 'are': 'there are two buses'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "B": "'buses' is fine, with '-es' for more than one. So check the word before 'two'.",
+    "C": "'morning' is fine: it tells us when. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "___ a toilet on this bus?",
+   "options": [
+    "Is there",
+    "Are there",
+    "Has there"
+   ],
+   "answer": "A",
+   "why": "'A toilet' is one thing, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "B": "'Are there' is for more than one thing. 'A toilet' is one.",
+    "C": "'Has there' doesn't work for asking if something is in a place. Ask 'Is there'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "There ___ any seats in the sleeper coach, so we took the AC coach.",
+   "options": [
+    "wasn't",
+    "aren't",
+    "weren't"
+   ],
+   "answer": "C",
+   "why": "'Took' shows the past, and seats are more than one, so 'not' needs 'there weren't'.",
+   "wrong": {
+    "A": "'wasn't' is for one thing. Seats are more than one, so use 'weren't'.",
+    "B": "'aren't' is for now. 'Took' shows this happened in the past."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "There ___ a lot of snow in Manali last December.",
+   "options": [
+    "were",
+    "was",
+    "is"
+   ],
+   "answer": "B",
+   "why": "'Last December' shows the past, and snow is not counted, so we use 'there was'.",
+   "wrong": {
+    "A": "'were' is for more than one thing. Snow is not counted, so use 'was'.",
+    "C": "'is' is for now. 'Last December' shows the past."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In Rishikesh have many ashrams.",
+    "There have many ashrams in Rishikesh.",
+    "There are many ashrams in Rishikesh.",
+    "There is many ashrams in Rishikesh."
+   ],
+   "answer": "C",
+   "why": "To say things exist in a place, start with 'there', and many ashrams take 'are': 'there are'.",
+   "wrong": {
+    "A": "In Hindi 'hain' does the job, but English needs 'there are' here, not 'have'.",
+    "B": "'have' doesn't go with 'there'. For many things in a place, use 'there are'.",
+    "D": "'is' is for one thing. 'Many ashrams' are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "How many stops ___ between Mumbai and Goa on this route?",
+   "options": [
+    "are there",
+    "is there",
+    "there are"
+   ],
+   "answer": "A",
+   "why": "In a question after 'How many', 'are' comes before 'there', and stops are more than one: 'are there'.",
+   "wrong": {
+    "B": "'is there' is for one thing. 'How many stops' asks about more than one.",
+    "C": "'there are' keeps the order of a statement. In a question, swap them: 'are there'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "There ___ an ATM outside the station.",
+   "options": [
+    "are",
+    "has",
+    "is"
+   ],
+   "answer": "C",
+   "why": "'An ATM' is one thing, so we use 'there is' to say where it is.",
+   "wrong": {
+    "A": "'are' is for more than one thing. 'An ATM' is one.",
+    "B": "'has' doesn't go with 'there'. To say something is in a place, use 'there is'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "There ___ ten shops in this small market.",
+   "options": [
+    "is",
+    "are",
+    "have"
+   ],
+   "answer": "B",
+   "why": "'Ten shops' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Ten shops are more than one, so use 'are'.",
+    "C": "'have' doesn't go with 'there'. Say 'there are', or 'This market has ten shops'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? There are a big sale at the mall this weekend.",
+   "options": [
+    "There",
+    "are",
+    "sale",
+    "weekend"
+   ],
+   "answer": "B",
+   "why": "'A big sale' is one thing, so 'are' must become 'is': 'there is a big sale'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "C": "'sale' is fine, and 'a big sale' is one thing. So check the word after 'There'.",
+    "D": "'weekend' is fine: it tells us when. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "There ___ much money in my wallet, only fifty rupees.",
+   "options": [
+    "isn't",
+    "aren't",
+    "don't"
+   ],
+   "answer": "A",
+   "why": "Money is not counted, so 'not' needs 'there isn't', even when we talk about rupees.",
+   "wrong": {
+    "B": "'aren't' is for things we count. Money is not counted, so use 'isn't'.",
+    "C": "'don't' doesn't go with 'there'. Use 'isn't' or 'aren't'; money needs 'isn't'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "___ any discount on this phone?",
+   "options": [
+    "Are there",
+    "There is",
+    "Is there"
+   ],
+   "answer": "C",
+   "why": "'Discount' here is not counted, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "A": "'Are there' is for more than one thing, like discounts. 'Any discount' takes 'Is there'.",
+    "B": "'There is' is the order for a statement. For a question, swap them: 'Is there'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Last Diwali there ___ big offers on every shopping app.",
+   "options": [
+    "was",
+    "were",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Last Diwali' shows the past, and offers are more than one, so we use 'there were'.",
+   "wrong": {
+    "A": "'was' is past, but for one thing. Offers are more than one, so use 'were'.",
+    "C": "'are' is for now. 'Last Diwali' shows the past."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There is only a little money left this month.",
+    "There are only a little money left this month.",
+    "There have only a little money left this month."
+   ],
+   "answer": "A",
+   "why": "Money is not counted, so 'a little money' takes 'there is'.",
+   "wrong": {
+    "B": "'are' is for things we count. Money is not counted, so use 'is'.",
+    "C": "'have' doesn't go with 'there'. To say something is left, use 'there is'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? There isn't any good shops near our new flat.",
+   "options": [
+    "isn't",
+    "any",
+    "good",
+    "shops"
+   ],
+   "answer": "A",
+   "why": "Shops are more than one, so 'not' needs 'aren't': 'there aren't any good shops'.",
+   "wrong": {
+    "B": "'any' is fine: it goes with 'not'. Check the word after 'There'.",
+    "C": "'good' is fine: it describes the shops. Look at the 'not' word.",
+    "D": "'shops' is fine, with '-s' for more than one. So check the 'not' word."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "There ___ a yoga class in the park every morning.",
+   "options": [
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": "C",
+   "why": "'A yoga class' is one thing, so we use 'there is'.",
+   "wrong": {
+    "A": "'are' is for more than one thing. 'A yoga class' is one.",
+    "B": "'have' doesn't go with 'there'. To say something happens in a place, use 'there is'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "There ___ many vitamins in fresh fruit.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Many vitamins' means more than one thing, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Many vitamins are more than one, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. For many things, use 'there are'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? There is three doctors in the town clinic.",
+   "options": [
+    "There",
+    "doctors",
+    "clinic",
+    "is"
+   ],
+   "answer": "D",
+   "why": "'Three doctors' means more than one person, so 'is' must become 'are': 'there are three doctors'.",
+   "wrong": {
+    "A": "'There' is fine: it starts the sentence. Look at the word after it.",
+    "B": "'doctors' is fine, with '-s' for more than one. So check the word before 'three'.",
+    "C": "'clinic' is fine: it says where. Look at the word after 'There'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is there a gym near your house?",
+    "Are there a gym near your house?",
+    "Have there a gym near your house?"
+   ],
+   "answer": "A",
+   "why": "'A gym' is one thing, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "B": "'Are there' is for more than one thing. 'A gym' is one.",
+    "C": "'Have' doesn't go with 'there'. To ask if something is in a place, use 'Is there'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "There ___ any sugar in my tea; I stopped taking it.",
+   "options": [
+    "aren't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "C",
+   "why": "Sugar is something we don't count, so 'not' needs 'there isn't': 'there isn't any sugar'.",
+   "wrong": {
+    "A": "'aren't' is for things we count. Sugar is not counted, so use 'isn't'.",
+    "B": "'don't' doesn't go with 'there'. Use 'isn't' or 'aren't'; sugar needs 'isn't'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "There ___ a lot of people at the marathon last Sunday.",
+   "options": [
+    "was",
+    "were",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Last Sunday' shows the past, and 'a lot of people' is more than one, so we use 'there were'.",
+   "wrong": {
+    "A": "'was' is past, but for one thing. People are many, so use 'were'.",
+    "C": "'are' is for now. 'Last Sunday' shows the past."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There is too much salt in chips and namkeen.",
+    "There are too much salt in chips and namkeen.",
+    "There are too many salt in chips and namkeen."
+   ],
+   "answer": "A",
+   "why": "Salt is not counted, so it takes 'there is', and 'much', not 'many'.",
+   "wrong": {
+    "B": "'are' is for things we count. Salt is not counted, so use 'is'.",
+    "C": "'many' and 'are' are for things we count. Salt takes 'is' and 'much'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Doctor: Is there any pain in your knee? Patient: Yes, ___.",
+   "options": [
+    "there are",
+    "it has",
+    "there is"
+   ],
+   "answer": "C",
+   "why": "A short yes answer repeats the question words: 'Is there' ...? Yes, 'there is'.",
+   "wrong": {
+    "A": "'there are' is for more than one thing. The question asked 'Is there' about pain.",
+    "B": "'it has' doesn't answer 'Is there'. Repeat the question words: 'there is'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There ___ a big banyan tree near the panchayat office.",
+   "options": [
+    "are",
+    "is",
+    "have"
+   ],
+   "answer": "B",
+   "why": "'A big banyan tree' is one thing, so we use 'there is' to say where it is.",
+   "wrong": {
+    "A": "'are' is for more than one thing. 'A big banyan tree' is one.",
+    "C": "'have' doesn't go with 'there'. To say something is in a place, use 'there is'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There ___ many buffaloes in my uncle's shed.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Many buffaloes' means more than one animal, so we use 'there are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Many buffaloes are more than one, so use 'are'.",
+    "C": "'has' doesn't go with 'there'. Say 'there are', or 'My uncle's shed has many buffaloes'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? In my village have a government school.",
+   "options": [
+    "In",
+    "village",
+    "have",
+    "school"
+   ],
+   "answer": "C",
+   "why": "Hindi says 'hai', but English uses 'there is', not 'have', to say something is in a place.",
+   "wrong": {
+    "A": "'In' is fine: 'In my village' says where. Look at the action word.",
+    "B": "'village' is fine: it is the place. Check 'have'.",
+    "D": "'school' is fine: it is what is in the village. Look at 'have'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Are there enough water in the well this summer?",
+    "There have enough water in the well this summer?",
+    "Is there enough water in the well this summer?"
+   ],
+   "answer": "C",
+   "why": "Water is not counted, and this is a question, so 'is' comes before 'there': 'Is there'.",
+   "wrong": {
+    "A": "'Are there' is for things we count. Water is not counted, so use 'Is there'.",
+    "B": "'have' doesn't go with 'there'. To ask if something is there, use 'Is there'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "There ___ any tractors in our village twenty years ago.",
+   "options": [
+    "weren't",
+    "wasn't",
+    "aren't"
+   ],
+   "answer": "A",
+   "why": "'Twenty years ago' shows the past, and tractors are more than one, so 'not' needs 'there weren't'.",
+   "wrong": {
+    "B": "'wasn't' is for one thing. Tractors are more than one, so use 'weren't'.",
+    "C": "'aren't' is for now. 'Twenty years ago' shows the past."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Last year there ___ very little rain, so the crops were poor.",
+   "options": [
+    "was",
+    "were",
+    "is"
+   ],
+   "answer": "A",
+   "why": "'Last year' shows the past, and rain is not counted, so we use 'there was'.",
+   "wrong": {
+    "B": "'were' is for more than one thing. Rain is not counted, so use 'was'.",
+    "C": "'is' is for now. 'Last year' shows the past."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is a fair in our village every year after Holi.",
+    "There are a fair in our village every year after Holi.",
+    "There is a fair in our village every year after Holi."
+   ],
+   "answer": "C",
+   "why": "To say something happens or exists, start with 'there', and 'a fair' is one thing: 'there is'.",
+   "wrong": {
+    "A": "Hindi can start with 'mela hai', but English needs 'there' before 'is'.",
+    "B": "'are' is for more than one thing. 'A fair' is one, so use 'is'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "How many cows ___ on your farm now?",
+   "options": [
+    "there are",
+    "are there",
+    "were there"
+   ],
+   "answer": "B",
+   "why": "'Now' shows the present, and in a question after 'How many', 'are' comes before 'there': 'are there'.",
+   "wrong": {
+    "A": "'there are' keeps the order of a statement. In a question, swap them: 'are there'.",
+    "C": "'were there' is the past. 'Now' asks about the present."
+   }
+  }
+ ]
+}

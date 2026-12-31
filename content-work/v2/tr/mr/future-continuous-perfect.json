@@ -1,0 +1,840 @@
+{
+ "title": "चालू आणि पूर्ण भविष्यकाळ",
+ "lesson": {
+  "1": "भविष्यात एखाद्या वेळी जे काम चालू असेल, त्यासाठी 'will be' आणि '-ing' form ('cooking', 'sleeping') वापरतात. 'At 8 tonight, I will be cooking' म्हणजे: रात्री 8 वाजता मी स्वयंपाक करत असेन.",
+  "2": "I, you, she, they बरोबर will be, मग cooking, waiting, travelling सारखं -ing वालं verb: At 8 tomorrow, I will be travelling.",
+  "3": "भविष्यातल्या एखाद्या वेळेआधी जे काम झालेलं असेल, त्यासाठी 'will have' आणि third form ('finished', 'eaten', 'gone') वापरतात, म्हणजे तोच form जो 'have' नंतर येतो. 'By 2030, she will have become a doctor' म्हणजे: 2030 येण्याआधीच हे झालेलं असेल.",
+  "4": "I, he, we, they बरोबर will have, मग finished, reached, saved सारखा third form (हवं तर by Friday सारखी वेळही): By 2030, she will have become a doctor.",
+  "5": "'Will' कधीच बदलत नाही, म्हणून त्याच्यानंतर 'be' आणि 'have' म्हणा, 'is', 'are' किंवा 'has' कधीच नाही. Not साठी 'won't' वापरा: I won't be working on Sunday. I won't have finished by then. प्रश्न विचारायला 'will' आधी ठेवा: Will you be using the laptop tonight?",
+  "6": "पुढच्या आठवड्यात याच वेळी आम्ही गोव्याच्या बीचवर मजा करत असू.",
+  "7": "रात्री 11 वाजता फोन करू नकोस. अर्जुन झोपलेला असेल.",
+  "8": "तू पोहोचेपर्यंत रियाने चहा करून ठेवलेला असेल.",
+  "9": "पुढच्या मार्चपर्यंत माझ्या बाबांना या बँकेत काम करून 25 वर्षं झालेली असतील.",
+  "10": "Clue words बघा. 'At this time tomorrow' किंवा 'at 8 p.m. tomorrow' म्हणजे बहुतेक वेळा 'will be' आणि '-ing' वालं verb. 'By tomorrow' किंवा 'by the time' म्हणजे बहुतेक वेळा 'will have' आणि third form.",
+  "11": "'She will have left' म्हणा, 'She will has left' नाही. 'They will be waiting' म्हणा, 'They will being waiting' किंवा 'They will be wait' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "उद्या 10 a.m. ला तू exam च्या मध्ये असशील, म्हणून 'will be' आणि '-ing' form वापरा: 'will be writing'.",
+   "wrong": {
+    "B": "'will writing' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form.",
+    "C": "'will be write' मध्ये 'be' नंतर '-ing' form हवा: 'will be writing'.",
+    "D": "'am write' एकत्र येत नाहीत, आणि हे उद्याबद्दल सांगत नाही."
+   }
+  },
+  "2": {
+   "why": "'By next June' म्हणजे degree June च्या आधी पूर्ण झालेली असेल, म्हणून 'will have' आणि third form: 'will have completed'.",
+   "wrong": {
+    "A": "'will completed' मध्ये 'have' राहिलाय. भविष्यातल्या वेळेआधी पूर्ण झालेलं काम: 'will have completed'.",
+    "B": "'Will have' नंतर third form वापरा: 'completed', 'complete' नाही.",
+    "D": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, Riya बरोबरसुद्धा."
+   }
+  },
+  "3": {
+   "why": "'This time next week' त्या वेळेबद्दल आहे जेव्हा relaxing चालू असेल: 'will be relaxing'.",
+   "wrong": {
+    "A": "'will relaxing' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form.",
+    "C": "'will have' नंतर third form येतो, आणि इथे काम चालू आहे, संपलेलं नाही.",
+    "D": "'are relax' एकत्र येत नाहीत, आणि हे next week बद्दल सांगत नाही."
+   }
+  },
+  "4": {
+   "why": "'By the time you arrive' म्हणजे तू येण्याआधी film सुरू झालेली असेल, म्हणून 'will have started'.",
+   "wrong": {
+    "B": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, film बरोबरसुद्धा.",
+    "C": "'Will have' नंतर third form वापरा: 'started', 'start' नाही.",
+    "D": "'will be' नंतर '-ing' form येतो, आणि इथे film तू येण्याआधी सुरू होते."
+   }
+  },
+  "5": {
+   "why": "9 p.m. ला तू dinner च्या मध्ये असशील, म्हणून 'will be' आणि '-ing' form: 'will be having'.",
+   "wrong": {
+    "A": "'will having' मध्ये 'be' राहिलाय. 'Will be having' म्हणा.",
+    "B": "'will have' नंतर third form येतो, '-ing' नाही. चालू कामासाठी 'will be having' म्हणा.",
+    "C": "'Will be' नंतर '-ing' form वापरा: 'having', 'have' नाही."
+   }
+  },
+  "6": {
+   "why": "'By Monday' म्हणजे त्याआधी काम झालेलं असेल, आणि 'will have' नंतर third form येतो: 'finished'.",
+   "wrong": {
+    "A": "'Will have' नंतर verb चा third form हवा: 'finished', 'finish' नाही.",
+    "C": "'finishing' 'will be' नंतर येतो, चालू कामासाठी. 'Will have' नंतर 'finished'.",
+    "D": "'finishes' ला '-s' आहे, पण 'will have' नंतर verb third form मध्ये असतो: 'finished'."
+   }
+  },
+  "7": {
+   "why": "'At this time tomorrow' सांगतो की flight चालू असेल, आणि 'will be' नंतर '-ing' form येतो: 'flying'.",
+   "wrong": {
+    "A": "'Will be' नंतर verb ला '-ing' हवं: 'flying', 'fly' नाही.",
+    "B": "'flies' ला '-s' आहे, पण 'will be' नंतर '-ing' form हवा: 'flying'.",
+    "D": "'flew' हा past form आहे. 'Will be' नंतर 'flying' वापरा."
+   }
+  },
+  "8": {
+   "why": "'By 2030' म्हणजे saving त्याआधी झालेलं असेल: 'will have' आणि third form, 'saved'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'saved', 'save' नाही.",
+    "C": "'will saving' मध्ये एक शब्द राहिलाय, आणि इथे 2030 आधी पूर्ण झालेलं काम आहे. 'Will have saved' म्हणा.",
+    "D": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "9": {
+   "why": "'At 6 p.m. tomorrow' त्या वेळी चालू असलेला game दाखवतो: 'will be' आणि '-ing' form, 'playing'.",
+   "wrong": {
+    "A": "'Will be' नंतर '-ing' form वापरा: 'playing', 'play' नाही.",
+    "B": "'will playing' मध्ये 'be' राहिलाय. 'Will be playing' म्हणा.",
+    "D": "'will have' नंतर third form येतो, आणि इथे 6 वाजता game चालू आहे, संपलेला नाही."
+   }
+  },
+  "10": {
+   "why": "'By tomorrow evening' म्हणजे त्याआधी झालेलं असेल, आणि 'will have' नंतर third form येतो: 'will have finished'.",
+   "wrong": {
+    "A": "'By' बरोबर आहे: 'by tomorrow evening' म्हणजे त्या वेळेआधी. शेवटचं verb बघा.",
+    "B": "'will' भविष्यासाठी बरोबर आहे. 'Will have' नंतरचं verb तपासा.",
+    "C": "'have' 'will' नंतर बरोबर आहे. गडबड त्याच्या नंतरच्या verb मध्ये आहे."
+   }
+  },
+  "11": {
+   "why": "भविष्यात एखाद्या वेळी चालू असलेल्या कामासाठी 'will be' आणि '-ing' form म्हणा: 'will be working', 'will being' नाही.",
+   "wrong": {
+    "A": "'This' बरोबर आहे: 'this time next month' भविष्यातली एक वेळ सांगतो. 'Will' नंतर बघा.",
+    "B": "'will' भविष्यासाठी बरोबर आहे. त्याच्या लगेच नंतरचा शब्द तपासा.",
+    "D": "'working' बरोबर आहे: '-ing' form काम चालू असल्याचं दाखवतो. त्याच्या आधीचा शब्द बघा."
+   }
+  },
+  "12": {
+   "why": "Will नंतर नेहमी 'have' येतो, 'has' कधीच नाही: We 'will' have reached Delhi by 8 p.m.",
+   "wrong": {
+    "A": "'will' भविष्यासाठी बरोबर आहे. त्याच्या लगेच नंतरचा शब्द बघा.",
+    "C": "'reached' हा 'have' नंतरचा बरोबर third form आहे. त्याच्या आधीचा शब्द तपासा.",
+    "D": "'by' बरोबर आहे: 'by 8 p.m.' म्हणजे 8 p.m. च्या आधी. 'Will' नंतरचा शब्द बघा."
+   }
+  },
+  "13": {
+   "why": "'कर रहा होऊँगा' (Kar raha hounga) म्हणजे भविष्यात एखाद्या वेळी चालू असलेलं काम, म्हणून 'will be' आणि '-ing' form म्हणा: 'will be travelling'.",
+   "wrong": {
+    "A": "'am travel' एकत्र येत नाहीत, आणि हे उद्याबद्दल बोलत नाही.",
+    "C": "'will have travelled' म्हणजे प्रवास संपलेला असेल. 'कर रहा' म्हणजे अजून चालू आहे.",
+    "D": "'travelled' हा past आहे, पण इथे 'कल इस समय' म्हणजे उद्या याच वेळी."
+   }
+  },
+  "14": {
+   "why": "'बना चुकी होऊँगी' (Bana chuki houngi) म्हणजे भविष्यातल्या एखाद्या वेळेआधी पूर्ण झालेलं, म्हणून 'will have' आणि third form म्हणा: 'will have cooked'.",
+   "wrong": {
+    "B": "'will be cooking' म्हणजे तेव्हाही स्वयंपाक करण्याच्या मध्ये. 'चुकी' म्हणजे आधीच झालेलं.",
+    "C": "'cooked' हा past आहे, पण तू अजून आलेला नाहीस. 'Will have cooked' म्हणा.",
+    "D": "'by the time' नंतर 'come' म्हणा, 'will come' नाही. आणि 'have cooked' च्या आधी 'will' हवा."
+   }
+  },
+  "15": {
+   "why": "'Will have studied ... by 8 p.m.' दाखवतो की दोन chapters 8 p.m. च्या आधी संपलेले असतील.",
+   "wrong": {
+    "A": "'will be studying at 8 p.m.' म्हणजे तेव्हा तू अभ्यासाच्या मध्ये असशील, संपलेला नाही.",
+    "C": "'am studying ... now' आत्ताबद्दल आहे, भविष्यातल्या वेळेबद्दल नाही."
+   }
+  },
+  "16": {
+   "why": "'At 7 p.m. tomorrow' त्या वेळेबद्दल आहे जेव्हा cooking चालू असेल: 'will be cooking'.",
+   "wrong": {
+    "B": "'will cooking' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form.",
+    "C": "'will be cook' मध्ये 'be' नंतर '-ing' form हवा: 'will be cooking'."
+   }
+  },
+  "17": {
+   "why": "'By the time the guests arrive' म्हणजे पाहुणे येण्याआधी झालेलं असेल: 'will have' आणि third form, 'fried'.",
+   "wrong": {
+    "C": "'Will have' नंतर third form वापरा: 'fried', 'fry' नाही.",
+    "B": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "18": {
+   "why": "Noon ला Ravi cooking च्या मध्ये असेल, म्हणून 'will be' आणि '-ing' form: 'will be cooking'.",
+   "wrong": {
+    "A": "'will be cook' मध्ये 'be' नंतर '-ing' form हवा: 'will be cooking'.",
+    "B": "'will cooking' मध्ये 'be' राहिलाय. 'Will be cooking' म्हणा."
+   }
+  },
+  "19": {
+   "why": "'By 9 a.m.' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have sold'.",
+   "wrong": {
+    "A": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, bakery बरोबरसुद्धा.",
+    "B": "'Will have' नंतर third form वापरा: 'sold', 'sell' नाही.",
+    "C": "'will sold' मध्ये 'have' राहिलाय. भविष्यातल्या वेळेआधी पूर्ण झालेलं काम: 'will have sold'."
+   }
+  },
+  "20": {
+   "why": "'This time next Sunday' त्या वेळेबद्दल आहे जेव्हा serving चालू असेल: 'will be serving'.",
+   "wrong": {
+    "B": "'will have serve' मध्ये third form हवा, आणि इथे serving अजून चालू आहे.",
+    "C": "'will being' म्हणत नाहीत. 'Will be' म्हणा, मग '-ing' form: 'will be serving'."
+   }
+  },
+  "21": {
+   "why": "'By 7 p.m.' बरोबर not म्हणजे त्याआधी काम झालेलं नसेल: 'won't have' आणि third form, 'finished'.",
+   "wrong": {
+    "A": "'won't finishing' मध्ये एक शब्द राहिलाय. 'Won't have finished' म्हणा.",
+    "C": "'Won't have' नंतर third form वापरा: 'finished', 'finish' नाही."
+   }
+  },
+  "22": {
+   "why": "'Will have' नंतर third form वापरा. 'Write' चा third form 'written' आहे: 'will have written'.",
+   "wrong": {
+    "A": "'By' बरोबर आहे: 'by the end of this month' time limit सांगतो. 'Have' नंतरचं verb बघा.",
+    "B": "'will' भविष्यासाठी बरोबर आहे. 'Will have' नंतरचं verb तपासा.",
+    "D": "'recipes' बरोबर आहे: fifty म्हणजे एकापेक्षा जास्त. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "23": {
+   "why": "'By 8 p.m.' बरोबर 'will have made' म्हणजे rotis 8 p.m. येण्याआधी तयार झालेल्या असतील.",
+   "wrong": {
+    "A": "'will be making' म्हणजे 8 p.m. ला बाबा अजूनही rotis करण्याच्या मध्ये असतील.",
+    "C": "'made ... at 8 p.m.' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "24": {
+   "why": "'At 10 p.m. tonight' त्या वेळेबद्दल आहे जेव्हा update चालू असेल: 'will be downloading'.",
+   "wrong": {
+    "C": "'will be download' मध्ये 'be' नंतर '-ing' form हवा: 'will be downloading'.",
+    "B": "'will downloading' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "25": {
+   "why": "'By next year' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have built'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा. 'Build' चा third form 'built' आहे.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "26": {
+   "why": "भविष्यात एखाद्या वेळी चालू असलेल्या कामासाठी 'will be' आणि '-ing' form म्हणा: 'will be coding', 'will being' नाही.",
+   "wrong": {
+    "A": "'Tomorrow' बरोबर आहे: तो कधी ते सांगतो. 'Will' च्या लगेच नंतरचा शब्द बघा.",
+    "B": "'noon' बरोबर आहे: 'at noon' वेळ सांगतो. 'Will' नंतरचा शब्द तपासा.",
+    "D": "'coding' बरोबर आहे: '-ing' form काम चालू असल्याचं दाखवतो. त्याच्या आधीचा शब्द बघा."
+   }
+  },
+  "27": {
+   "why": "'By Friday' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have fixed'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'fixed', 'fix' नाही.",
+    "B": "'will fixed' मध्ये 'have' राहिलाय. भविष्यातल्या वेळेआधी पूर्ण झालेलं काम: 'will have fixed'.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, our team बरोबरसुद्धा."
+   }
+  },
+  "28": {
+   "why": "नंतर कोण काय करत असेल हे विचारायला 'Will' ने सुरुवात करा, मग you, मग 'be' आणि '-ing' form: Will you be using?",
+   "wrong": {
+    "A": "'Are' आणि 'be' एकत्र येत नाहीत. प्रश्नाची सुरुवात 'Will' ने करा.",
+    "B": "'Do' 'be using' बरोबर येत नाही. प्रश्नाची सुरुवात 'Will' ने करा."
+   }
+  },
+  "29": {
+   "why": "'By the time you wake up' म्हणजे तू उठण्याआधी झालेलं असेल: 'will have' आणि third form, 'installed'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'installed', 'install' नाही.",
+    "C": "'will be install' मध्ये '-ing' form हवा, आणि इथे काम तू उठण्याआधी झालेलं असेल."
+   }
+  },
+  "30": {
+   "why": "'Will have' नंतर third form वापरा. 'Take' चा third form 'taken' आहे: 'will have taken'.",
+   "wrong": {
+    "A": "'By' बरोबर आहे: 'by March' म्हणजे March च्या आधी. 'Have' नंतरचं verb बघा.",
+    "B": "'will' भविष्यासाठी बरोबर आहे. 'Will have' नंतरचं verb तपासा.",
+    "D": "'coding' बरोबर आहे: courses कशाबद्दल आहेत ते सांगतो. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "31": {
+   "why": "'At 6 p.m.' बरोबर 'will be uploading' म्हणजे 6 वाजता Imran uploading च्या मध्ये असेल.",
+   "wrong": {
+    "A": "'will have uploaded' म्हणजे upload 6 p.m. च्या आधी पूर्ण झालेलं असेल.",
+    "C": "'uploaded ... at 6 p.m.' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "32": {
+   "why": "'This time tomorrow' त्या वेळेबद्दल आहे जेव्हा तू interview च्या मध्ये असशील: 'will be sitting'.",
+   "wrong": {
+    "B": "'will be sit' मध्ये 'be' नंतर '-ing' form हवा: 'will be sitting'.",
+    "C": "'will sitting' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "33": {
+   "why": "'By the end of this week' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'applied'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा: 'applied', 'apply' नाही.",
+    "C": "'will applied' मध्ये 'have' राहिलाय. भविष्यातल्या वेळेआधी पूर्ण झालेलं काम: 'will have applied'."
+   }
+  },
+  "34": {
+   "why": "11 a.m. ला interview चालू असेल, म्हणून 'will be' नंतर '-ing' form वापरा: 'will be giving'.",
+   "wrong": {
+    "A": "'call' बरोबर आहे: Don't नंतर simple verb येतं. 'Will be' नंतरचं verb बघा.",
+    "B": "'will' उद्यासाठी बरोबर आहे. 'Will be' नंतरचं verb तपासा.",
+    "D": "'then' बरोबर आहे: त्याचा अर्थ 11 a.m. ला. 'Will be' नंतरचं verb बघा."
+   }
+  },
+  "35": {
+   "why": "'By next June' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have finished'.",
+   "wrong": {
+    "A": "'finishing' 'will be' नंतर येतो. 'Will have' नंतर third form वापरा: 'finished'.",
+    "C": "'will finished' मध्ये 'have' राहिलाय. 'Will have finished' म्हणा.",
+    "D": "'will be finish' मध्ये 'be' नंतर '-ing' हवं, आणि इथे MBA June च्या आधी पूर्ण झालेलं असेल."
+   }
+  },
+  "36": {
+   "why": "'By next April ... for five years' भविष्यातल्या एका point पर्यंतचा वेळ मोजतो: 'will have worked'.",
+   "wrong": {
+    "B": "'will be work' मध्ये 'be' नंतर '-ing' form हवा. इथे 'will have worked' वापरा.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, Joseph बरोबरसुद्धा."
+   }
+  },
+  "37": {
+   "why": "हे सांगतं की 10 a.m. च्या आधी काय चालू नसेल, म्हणून 'won't be' आणि '-ing' form: 'won't be interviewing'.",
+   "wrong": {
+    "A": "'won't interviewing' मध्ये 'be' राहिलाय. 'Won't be interviewing' म्हणा.",
+    "C": "'isn't be' एकत्र येत नाहीत. भविष्यातल्या वेळेसाठी 'won't be' वापरा."
+   }
+  },
+  "38": {
+   "why": "'Will have' नंतर third form वापरा. 'Speak' चा third form 'spoken' आहे: 'will have spoken'.",
+   "wrong": {
+    "A": "'time' बरोबर आहे: 'by the time' म्हणजे त्या क्षणाच्या आधी. 'Have' नंतरचं verb बघा.",
+    "B": "'get' बरोबर आहे: 'by the time you' नंतर simple verb बरोबर आहे. 'Have' नंतरचं verb तपासा.",
+    "D": "'manager' बरोबर आहे: तू कोणाशी बोलणार ते सांगतो. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "39": {
+   "why": "'Will you have prepared ... by Monday?' विचारतो की काम Monday येण्याआधी संपलेलं असेल का.",
+   "wrong": {
+    "A": "'Will you be wearing' विचारतो की interview च्या वेळी काय चालू असेल, काय संपलं ते नाही.",
+    "B": "'Are you preparing ... now?' आत्ताबद्दल विचारतो, भविष्यातल्या वेळेबद्दल नाही."
+   }
+  },
+  "40": {
+   "why": "'At 6 a.m. tomorrow' त्या वेळेबद्दल आहे जेव्हा checking चालू असेल: 'will be checking'.",
+   "wrong": {
+    "B": "'will checking' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form.",
+    "C": "'will be check' मध्ये 'be' नंतर '-ing' form हवा: 'will be checking'."
+   }
+  },
+  "41": {
+   "why": "'By 2035' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have built'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा. 'Build' चा third form 'built' आहे.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, it बरोबरसुद्धा."
+   }
+  },
+  "42": {
+   "why": "'By evening' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have dried'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा: 'dried', 'dry' नाही.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, water बरोबरसुद्धा."
+   }
+  },
+  "43": {
+   "why": "'This time next week' त्या वेळेबद्दल आहे जेव्हा visit चालू असेल: 'will be visiting'.",
+   "wrong": {
+    "A": "'will visiting' मध्ये 'be' राहिलाय. 'Will be visiting' म्हणा.",
+    "B": "'will be visit' मध्ये 'be' नंतर '-ing' form हवा: 'will be visiting'.",
+    "C": "'will have visit' मध्ये third form हवा, आणि इथे visit चालू आहे, संपलेली नाही."
+   }
+  },
+  "44": {
+   "why": "'By next Monday' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have sprouted'.",
+   "wrong": {
+    "A": "'will be sprout' मध्ये 'be' नंतर '-ing' form हवा, आणि इथे हे Monday च्या आधी होतं.",
+    "C": "'Will have' नंतर third form वापरा: 'sprouted', 'sprout' नाही."
+   }
+  },
+  "45": {
+   "why": "'Don't disturb ... at 3 p.m.' म्हणजे 3 वाजता त्या experiment च्या मध्ये असतील: 'will be doing'.",
+   "wrong": {
+    "A": "'will have done' म्हणजे 3 p.m. च्या आधी संपलेलं. मग त्या 3 वाजता busy नसतील.",
+    "B": "'will doing' मध्ये 'be' राहिलाय. 'Will be doing' म्हणा."
+   }
+  },
+  "46": {
+   "why": "'Will have' नंतर third form वापरा. 'Go' चा third form 'gone' आहे: 'will have gone'.",
+   "wrong": {
+    "A": "'time' बरोबर आहे: 'by the time' म्हणजे त्या क्षणाच्या आधी. 'Have' नंतरचं verb बघा.",
+    "B": "'sets' बरोबर आहे: 'by the time the sun' नंतर 'sets' येतो. 'Have' नंतरचं verb तपासा.",
+    "D": "'clouds' बरोबर आहे: comet कुठे जातो ते सांगतो. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "47": {
+   "why": "'By 7 p.m.' बरोबर 'will have ended' म्हणजे eclipse 7 p.m. येण्याआधी संपलेलं असेल.",
+   "wrong": {
+    "A": "'will be watching' म्हणजे 7 p.m. ला eclipse अजून चालू असेल.",
+    "C": "'ended ... yesterday' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "48": {
+   "why": "'At 3 p.m. tomorrow' त्या वेळेबद्दल आहे जेव्हा practice चालू असेल: 'will be practising'.",
+   "wrong": {
+    "B": "'will practising' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form.",
+    "C": "'will be practise' मध्ये 'be' नंतर '-ing' form हवा: 'will be practising'."
+   }
+  },
+  "49": {
+   "why": "'By the end of this over' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'scored'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा: 'scored', 'score' नाही.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, Kabir बरोबरसुद्धा."
+   }
+  },
+  "50": {
+   "why": "'This time next week' सांगतो की flight चालू असेल, म्हणून 'will be' नंतर '-ing' form वापरा: 'flying'.",
+   "wrong": {
+    "A": "'time' बरोबर आहे: 'this time next week' भविष्यातली एक वेळ सांगतो. Verb बघा.",
+    "B": "'players' बरोबर आहे: तेच fly करत आहेत. 'Will be' नंतरचं verb तपासा.",
+    "D": "'Chennai' बरोबर आहे: कुठे ते सांगतो. 'Will be' नंतरचं verb बघा."
+   }
+  },
+  "51": {
+   "why": "'By lunch' म्हणजे त्याआधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have bowled'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'bowled', 'bowl' नाही.",
+    "C": "'will bowled' मध्ये 'have' राहिलाय. 'Will have bowled' म्हणा.",
+    "D": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "52": {
+   "why": "'Don't call ... at 8' म्हणजे 8 वाजता तो match च्या मध्ये असेल: 'will be watching'.",
+   "wrong": {
+    "A": "'will have watched' म्हणजे 8 च्या आधी संपलेलं. मग तो बोलायला free असेल.",
+    "B": "'will watching' मध्ये 'be' राहिलाय. 'Will be watching' म्हणा."
+   }
+  },
+  "53": {
+   "why": "'By tea time' बरोबर not म्हणजे त्याआधी काहीच झालेलं नसेल: 'won't have played'.",
+   "wrong": {
+    "B": "'Won't have' नंतर third form वापरा: 'played', 'play' नाही.",
+    "C": "'willn't' हा English शब्द नाही. Will not चा short form won't आहे."
+   }
+  },
+  "54": {
+   "why": "'Will have' नंतर third form वापरा. 'Take' चा third form 'taken' आहे: 'will have taken'.",
+   "wrong": {
+    "A": "'end' बरोबर आहे: 'by the end of the season' ही time limit आहे. 'Have' नंतरचं verb बघा.",
+    "B": "'season' बरोबर आहे: हा cricket season आहे. 'Have' नंतरचं verb तपासा.",
+    "D": "'wickets' बरोबर आहे: 25 म्हणजे एकापेक्षा जास्त. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "55": {
+   "why": "'At 4 p.m.' बरोबर 'will be batting' म्हणजे 4 वाजता Ishaan त्याच्या innings च्या मध्ये असेल.",
+   "wrong": {
+    "A": "'will have finished his innings' म्हणजे त्याची batting 4 p.m. च्या आधी संपलेली असेल.",
+    "B": "'batted ... at 4 p.m.' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "56": {
+   "why": "'At 9 a.m. on Monday' त्या वेळेबद्दल आहे जेव्हा exam चालू असेल: 'will be writing'.",
+   "wrong": {
+    "B": "'will be write' मध्ये 'be' नंतर '-ing' form हवा: 'will be writing'.",
+    "C": "'will writing' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "57": {
+   "why": "'By May' म्हणजे May च्या आधी झालेलं असेल, म्हणून 'will have' आणि third form: 'will have finished'.",
+   "wrong": {
+    "C": "'will finished' मध्ये 'have' राहिलाय. 'Will have finished' म्हणा.",
+    "B": "'Will have' नंतर third form वापरा: 'finished', 'finish' नाही."
+   }
+  },
+  "58": {
+   "why": "'This time next week' त्या वेळेबद्दल आहे जेव्हा party चालू असेल: 'will be celebrating'.",
+   "wrong": {
+    "B": "'will be celebrate' मध्ये 'be' नंतर '-ing' form हवा: 'will be celebrating'.",
+    "C": "'will celebrating' मध्ये 'be' राहिलाय. 'Will be celebrating' म्हणा."
+   }
+  },
+  "59": {
+   "why": "'By the time the fest begins' म्हणजे fest सुरू होण्याआधी झालेलं असेल: 'will have decorated'. आणि 'by the time' नंतर 'begins' म्हणा.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'decorated', 'decorate' नाही.",
+    "B": "'by the time' नंतर 'will' वापरत नाहीत. 'by the time the fest begins' म्हणा.",
+    "C": "'will decorated' मध्ये 'have' राहिलाय. 'Will have decorated' म्हणा."
+   }
+  },
+  "60": {
+   "why": "'By tonight' विचारतो की काम त्याआधी झालेलं असेल का, म्हणून 'Will' ने सुरुवात करा: Will Priya have submitted?",
+   "wrong": {
+    "A": "'Does' भविष्यासाठी 'have submitted' बरोबर येत नाही. 'Will' ने सुरुवात करा.",
+    "C": "'Is' 'have submitted' बरोबर बसत नाही. भविष्यातल्या वेळेबद्दल विचारायला 'Will' ने सुरुवात करा."
+   }
+  },
+  "61": {
+   "why": "'Don't knock ... at midnight' म्हणजे मध्यरात्री तो अभ्यासाच्या मध्ये असेल: 'will be studying'.",
+   "wrong": {
+    "B": "'will have studied' म्हणजे midnight च्या आधी संपलेलं. मग knock केल्याने त्याला त्रास होणार नाही.",
+    "C": "'will studying' मध्ये 'be' राहिलाय. 'Will be studying' म्हणा."
+   }
+  },
+  "62": {
+   "why": "'Will have' नंतर third form वापरा. 'Spend' चा third form 'spent' आहे: 'will have spent'.",
+   "wrong": {
+    "A": "'end' बरोबर आहे: 'by the end of this year' ही time limit आहे. 'Have' नंतरचं verb बघा.",
+    "B": "'year' बरोबर आहे: तो वेळ सांगतो. 'Have' नंतरचं verb तपासा.",
+    "D": "'books' बरोबर आहे: तो पैसे कशावर खर्च करतो ते सांगतो. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "63": {
+   "why": "'By December' बरोबर 'will have attended' म्हणजे सगळे classes December च्या आधी संपलेले असतील.",
+   "wrong": {
+    "A": "'will be attending' म्हणजे December मध्ये classes अजून चालू असतील.",
+    "C": "'attended ... last December' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "64": {
+   "why": "'At 11 a.m. tomorrow' त्या वेळेबद्दल आहे जेव्हा meeting चालू असेल: 'will be attending'.",
+   "wrong": {
+    "C": "'will be attend' मध्ये 'be' नंतर '-ing' form हवा: 'will be attending'.",
+    "B": "'will attending' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "65": {
+   "why": "'By Friday evening' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'sent'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा. 'Send' चा third form 'sent' आहे.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "66": {
+   "why": "6 p.m. नंतर drive चालू असेल, म्हणून 'will be' नंतर '-ing' form वापरा: 'will be driving'.",
+   "wrong": {
+    "A": "'call' बरोबर आहे: don't नंतर simple verb येतं. 'Will be' नंतरचं verb बघा.",
+    "B": "'after' बरोबर आहे: 'after 6 p.m.' वेळ सांगतो. 'Will be' नंतरचं verb तपासा.",
+    "D": "'home' बरोबर आहे: कुठे ते सांगतो. 'Will be' नंतरचं verb बघा."
+   }
+  },
+  "67": {
+   "why": "'By next March ... for ten years' भविष्यातल्या एका point पर्यंतचा वेळ मोजतो: 'will have worked'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'worked', 'work' नाही.",
+    "B": "'will worked' मध्ये 'have' राहिलाय. 'Will have worked' म्हणा.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, Sunita बरोबरसुद्धा."
+   }
+  },
+  "68": {
+   "why": "हे सांगतं की Saturday ला काय चालू नसेल, म्हणून 'won't be' आणि '-ing' form: 'won't be working'.",
+   "wrong": {
+    "A": "'won't working' मध्ये 'be' राहिलाय. 'Won't be working' म्हणा.",
+    "C": "'willn't' हा English शब्द नाही. Will not चा short form won't आहे."
+   }
+  },
+  "69": {
+   "why": "'By the time the boss arrives' म्हणजे boss येण्याआधी झालेलं असेल: 'will have' आणि third form, 'cleaned'.",
+   "wrong": {
+    "B": "'will cleaned' मध्ये 'have' राहिलाय. 'Will have cleaned' म्हणा.",
+    "C": "'Will have' नंतर third form वापरा: 'cleaned', 'clean' नाही."
+   }
+  },
+  "70": {
+   "why": "'By next week' म्हणजे त्याआधी झालेलं असेल, आणि 'will have' नंतर third form येतो: 'will have hired'.",
+   "wrong": {
+    "A": "'next' बरोबर आहे: 'by next week' ही time limit आहे. 'Have' नंतरचं verb बघा.",
+    "B": "'company' बरोबर आहे: तीच hiring करत आहे. 'Have' नंतरचं verb तपासा.",
+    "D": "'engineers' बरोबर आहे: twenty म्हणजे एकापेक्षा जास्त. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "71": {
+   "why": "'What will you be doing at 3 p.m. tomorrow?' विचारतो की भविष्यातल्या त्या क्षणी काय चालू असेल.",
+   "wrong": {
+    "A": "'Will you have finished ... by noon?' विचारतो की काम noon च्या आधी झालेलं असेल का.",
+    "C": "'What did you do ... yesterday?' past मधल्या एका संपलेल्या वेळेबद्दल विचारतो."
+   }
+  },
+  "72": {
+   "why": "'This time tomorrow' त्या वेळेबद्दल आहे जेव्हा film चालू असेल: 'will be watching'.",
+   "wrong": {
+    "B": "'will watching' मध्ये 'be' राहिलाय. 'Will be watching' म्हणा.",
+    "C": "'will be watch' मध्ये 'be' नंतर '-ing' form हवा: 'will be watching'."
+   }
+  },
+  "73": {
+   "why": "'By Sunday' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'earned'.",
+   "wrong": {
+    "A": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, film बरोबरसुद्धा.",
+    "C": "'Will have' नंतर third form वापरा: 'earned', 'earn' नाही."
+   }
+  },
+  "74": {
+   "why": "भविष्यात एखाद्या वेळी चालू असलेल्या कामासाठी 'will be' आणि '-ing' form म्हणा: 'will be playing', 'will being' नाही.",
+   "wrong": {
+    "A": "'band' बरोबर आहे: हाच group वाजवत आहे. 'Will' च्या लगेच नंतरचा शब्द बघा.",
+    "C": "'playing' बरोबर आहे: '-ing' form काम चालू असल्याचं दाखवतो. त्याच्या आधीचा शब्द तपासा.",
+    "D": "'stage' बरोबर आहे: कुठे ते सांगतो. 'Will' च्या लगेच नंतरचा शब्द बघा."
+   }
+  },
+  "75": {
+   "why": "'By the time we reach' म्हणजे आपण पोहोचण्याआधी show सुरू झालेला असेल: 'will have started'. आणि 'by the time' नंतर 'reach' म्हणा.",
+   "wrong": {
+    "A": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, show बरोबरसुद्धा.",
+    "B": "'Will have' नंतर third form वापरा: 'started', 'start' नाही.",
+    "C": "'by the time' नंतर 'will' वापरत नाहीत. 'by the time we reach' म्हणा."
+   }
+  },
+  "76": {
+   "why": "'All next week' दाखवतो की recording पूर्ण आठवडा चालू राहील: 'will be recording'.",
+   "wrong": {
+    "A": "'will have recorded' म्हणजे एखाद्या वेळेआधी संपलेलं. 'All next week' काम चालू असल्याचं दाखवतो.",
+    "C": "'will recording' मध्ये 'be' राहिलाय. 'Will be recording' म्हणा."
+   }
+  },
+  "77": {
+   "why": "'By next year' त्याआधी झालेल्या films मोजतो: 'will have' आणि third form, 'acted'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा: 'acted', 'act' नाही.",
+    "B": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, this actor बरोबरसुद्धा."
+   }
+  },
+  "78": {
+   "why": "'Will have' नंतर third form वापरा. 'Eat' चा third form 'eaten' आहे: 'will have eaten'.",
+   "wrong": {
+    "A": "'end' बरोबर आहे: 'by the end of the shoot' ही time limit आहे. 'Have' नंतरचं verb बघा.",
+    "B": "'shoot' बरोबर आहे: त्याचा अर्थ filming. 'Have' नंतरचं verb तपासा.",
+    "D": "'plates' बरोबर आहे: two hundred म्हणजे एकापेक्षा जास्त. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "79": {
+   "why": "'At 8 p.m.' बरोबर 'will be singing' म्हणजे 8 वाजता Pooja गाण्याच्या मध्ये असेल.",
+   "wrong": {
+    "A": "'will have sung all her songs' म्हणजे singing 8 p.m. च्या आधी संपलेलं असेल.",
+    "C": "'sang ... last night' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "80": {
+   "why": "'This time next week' त्या वेळेबद्दल आहे जेव्हा walk चालू असेल: 'will be walking'.",
+   "wrong": {
+    "C": "'will be walk' मध्ये 'be' नंतर '-ing' form हवा: 'will be walking'.",
+    "B": "'will walking' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "81": {
+   "why": "'By 8 p.m.' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'reached'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा: 'reached', 'reach' नाही.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, train बरोबरसुद्धा."
+   }
+  },
+  "82": {
+   "why": "6 वाजता climb अजून चालू असेल, म्हणून 'will be' नंतर '-ing' form वापरा: 'will still be climbing'.",
+   "wrong": {
+    "A": "'wait' बरोबर आहे: Don't नंतर simple verb येतं. 'Be' नंतरचं verb बघा.",
+    "B": "'still' बरोबर आहे: climb संपलेला नसेल हे दाखवतो. 'Be' नंतरचं verb तपासा.",
+    "D": "'hill' बरोबर आहे: काय चढतो ते सांगतो. 'Be' नंतरचं verb बघा."
+   }
+  },
+  "83": {
+   "why": "'By the time you wake up' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'left'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा. 'Leave' चा third form 'left' आहे.",
+    "B": "'will left' मध्ये 'have' राहिलाय. 'Will have left' म्हणा.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "84": {
+   "why": "नंतर कोण काय करत असेल हे विचारायला 'Will' ने सुरुवात करा, मग you, मग 'be' आणि '-ing' form: Will you be staying?",
+   "wrong": {
+    "A": "'Do' 'be staying' बरोबर येत नाही. प्रश्नाची सुरुवात 'Will' ने करा.",
+    "B": "'Are' आणि 'be' एकत्र येत नाहीत. प्रश्नाची सुरुवात 'Will' ने करा."
+   }
+  },
+  "85": {
+   "why": "'By the time we reach' म्हणजे आपण पोहोचण्याआधी bus गेलेली असेल: 'will have left'.",
+   "wrong": {
+    "B": "'will be leave' मध्ये 'be' नंतर '-ing' form हवा, आणि इथे bus आपण पोहोचण्याआधी जाते.",
+    "C": "'Will have' नंतर third form वापरा. 'Leave' चा third form 'left' आहे."
+   }
+  },
+  "86": {
+   "why": "'Will have' नंतर third form वापरा. 'Drive' चा third form 'driven' आहे: 'will have driven'.",
+   "wrong": {
+    "A": "'end' बरोबर आहे: 'by the end of this trip' ही time limit आहे. 'Have' नंतरचं verb बघा.",
+    "B": "'trip' बरोबर आहे: हा प्रवास आहे. 'Have' नंतरचं verb तपासा.",
+    "D": "'kilometres' बरोबर आहे: two thousand म्हणजे एकापेक्षा जास्त. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "87": {
+   "why": "'By noon' बरोबर 'will have reached' म्हणजे Harpreet noon च्या आधीच Amritsar ला पोहोचलेला असेल.",
+   "wrong": {
+    "A": "'will be travelling' म्हणजे noon ला Harpreet अजून रस्त्यात असेल.",
+    "C": "'travelled ... last week' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "88": {
+   "why": "'By December' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'saved'.",
+   "wrong": {
+    "B": "'will saved' मध्ये 'have' राहिलाय. 'Will have saved' म्हणा.",
+    "C": "'Will have' नंतर third form वापरा: 'saved', 'save' नाही."
+   }
+  },
+  "89": {
+   "why": "'At 10 a.m. tomorrow' त्या वेळेबद्दल आहे जेव्हा coins देण्याचं काम चालू असेल: 'will be giving'.",
+   "wrong": {
+    "B": "'will giving' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form.",
+    "C": "'will be give' मध्ये 'be' नंतर '-ing' form हवा: 'will be giving'."
+   }
+  },
+  "90": {
+   "why": "'By the end of the sale' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'bought'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा. 'Buy' चा third form 'bought' आहे.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, Meera बरोबरसुद्धा."
+   }
+  },
+  "91": {
+   "why": "'This time next month' त्या वेळेबद्दल आहे जेव्हा तो paying च्या मध्ये असेल: 'will be paying'.",
+   "wrong": {
+    "A": "'will paying' मध्ये 'be' राहिलाय. 'Will be paying' म्हणा.",
+    "C": "'will be pay' मध्ये 'be' नंतर '-ing' form हवा: 'will be paying'.",
+    "D": "'will being' म्हणत नाहीत. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "92": {
+   "why": "'By 2030' म्हणजे loan त्याआधी फिटलेलं असेल: 'will have repaid'.",
+   "wrong": {
+    "A": "'will be repay' मध्ये 'be' नंतर '-ing' form हवा, आणि इथे काम 2030 च्या आधी झालेलं असेल.",
+    "B": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "93": {
+   "why": "'By Friday' बरोबर not म्हणजे Friday च्या आधी हे झालेलं नसेल: 'won't have paid'.",
+   "wrong": {
+    "A": "'won't paying' मध्ये एक शब्द राहिलाय. 'Won't have paid' म्हणा.",
+    "C": "'Won't have' नंतर third form वापरा. 'Pay' चा third form 'paid' आहे."
+   }
+  },
+  "94": {
+   "why": "'Will have' नंतर third form वापरा. 'Sell' चा third form 'sold' आहे: 'will have sold'.",
+   "wrong": {
+    "A": "'March' बरोबर आहे: 'by next March' ही time limit आहे. 'Have' नंतरचं verb बघा.",
+    "B": "'shop' बरोबर आहे: तेच विकत आहे. 'Have' नंतरचं verb तपासा.",
+    "D": "'sarees' बरोबर आहे: 500 म्हणजे एकापेक्षा जास्त. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "95": {
+   "why": "'At 5 p.m.' बरोबर 'will be paying' म्हणजे 5 वाजता तू paying च्या मध्ये असशील.",
+   "wrong": {
+    "A": "'will have paid' म्हणजे payment 5 p.m. च्या आधी झालेलं असेल.",
+    "B": "'paid ... yesterday' past मधल्या एका संपलेल्या वेळेबद्दल आहे."
+   }
+  },
+  "96": {
+   "why": "'At 6 a.m. tomorrow' त्या वेळेबद्दल आहे जेव्हा yoga चालू असेल: 'will be doing'.",
+   "wrong": {
+    "B": "'will be do' मध्ये 'be' नंतर '-ing' form हवा: 'will be doing'.",
+    "C": "'will doing' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "97": {
+   "why": "'By the end of this month' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'lost'.",
+   "wrong": {
+    "C": "'Will have' नंतर third form वापरा. 'Lose' चा third form 'lost' आहे.",
+    "B": "'will lost' मध्ये 'have' राहिलाय. 'Will have lost' म्हणा."
+   }
+  },
+  "98": {
+   "why": "2 p.m. ला operation चालू असेल, म्हणून 'will be' नंतर '-ing' form वापरा: 'will be operating'.",
+   "wrong": {
+    "A": "'visit' बरोबर आहे: Don't नंतर simple verb येतं. 'Will be' नंतरचं verb बघा.",
+    "B": "'doctor' बरोबर आहे: हेच busy असतील. 'Will be' नंतरचं verb तपासा.",
+    "D": "'patient' बरोबर आहे: operation कोणाचं ते सांगतो. 'Will be' नंतरचं verb बघा."
+   }
+  },
+  "99": {
+   "why": "'By race day' त्या दिवसाआधी झालेलं काम मोजतो: 'will have run'. Run चा third form 'run' च आहे.",
+   "wrong": {
+    "A": "'ran' हा past form आहे. 'Will have' नंतर third form वापरा: 'run'.",
+    "B": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, Priya बरोबरसुद्धा.",
+    "C": "'will be run' मध्ये 'be' नंतर '-ing' form हवा, आणि इथे race day आधी झालेलं काम मोजतो."
+   }
+  },
+  "100": {
+   "why": "'Don't call ... at 7 a.m.' म्हणजे 7 वाजता ती workout च्या मध्ये असेल: 'will be exercising'.",
+   "wrong": {
+    "A": "'will have exercised' म्हणजे 7 च्या आधी संपलेलं. मग ती बोलायला free असेल.",
+    "C": "'will exercising' मध्ये 'be' राहिलाय. 'Will be exercising' म्हणा."
+   }
+  },
+  "101": {
+   "why": "'By the end of the month' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'healed'.",
+   "wrong": {
+    "B": "'will be heal' मध्ये 'be' नंतर '-ing' form हवा, आणि इथे पाय त्याआधी बरा झालेला असेल.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, my leg बरोबरसुद्धा."
+   }
+  },
+  "102": {
+   "why": "'Will have' नंतर third form वापरा. 'Drink' चा third form 'drunk' आहे: 'will have drunk'.",
+   "wrong": {
+    "A": "'time' बरोबर आहे: 'by the time' म्हणजे त्या क्षणाच्या आधी. 'Have' नंतरचं verb बघा.",
+    "B": "'walk' बरोबर आहे: तिथूनच तू परत येतोस. 'Have' नंतरचं verb तपासा.",
+    "D": "'tea' बरोबर आहे: तेच तू पितोस. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "103": {
+   "why": "'By June ... for a year' June पर्यंतचा वेळ मोजतो: June येईपर्यंत एक वर्षाचं काम झालेलं असेल.",
+   "wrong": {
+    "A": "'will start' म्हणजे काम June मध्ये सुरू होईल. 'Will have worked for a year' म्हणजे ते एक वर्ष आधी सुरू झालं.",
+    "C": "'worked ... then left' past बद्दल आहे. Sentence भविष्यातल्या June बद्दल आहे."
+   }
+  },
+  "104": {
+   "why": "'This time tomorrow' त्या वेळेबद्दल आहे जेव्हा planting चालू असेल: 'will be planting'.",
+   "wrong": {
+    "C": "'will be plant' मध्ये 'be' नंतर '-ing' form हवा: 'will be planting'.",
+    "B": "'will planting' मध्ये 'be' राहिलाय. 'Will be' म्हणा, मग '-ing' form."
+   }
+  },
+  "105": {
+   "why": "'By October' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'picked'.",
+   "wrong": {
+    "B": "'Will have' नंतर third form वापरा: 'picked', 'pick' नाही.",
+    "C": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही."
+   }
+  },
+  "106": {
+   "why": "'At noon tomorrow' त्या वेळेबद्दल आहे जेव्हा meeting चालू असेल: 'will be meeting'.",
+   "wrong": {
+    "B": "'will meeting' मध्ये 'be' राहिलाय. 'Will be meeting' म्हणा.",
+    "C": "'will be meet' मध्ये 'be' नंतर '-ing' form हवा: 'will be meeting'."
+   }
+  },
+  "107": {
+   "why": "'By next summer' म्हणजे त्याआधी झालेलं असेल: 'will have' आणि third form, 'built'.",
+   "wrong": {
+    "A": "'Will have' नंतर third form वापरा. 'Build' चा third form 'built' आहे.",
+    "B": "'Will' नंतर नेहमी 'have' येतो, 'has' कधीच नाही, panchayat बरोबरसुद्धा.",
+    "C": "'will built' मध्ये 'have' राहिलाय. 'Will have built' म्हणा."
+   }
+  },
+  "108": {
+   "why": "'At 7 a.m.' त्या वेळेबद्दल आहे जेव्हा मंडीत selling चालू असेल: 'will be selling'.",
+   "wrong": {
+    "B": "'will selling' मध्ये 'be' राहिलाय. 'Will be selling' म्हणा.",
+    "C": "'will be sell' मध्ये 'be' नंतर '-ing' form हवा: 'will be selling'."
+   }
+  },
+  "109": {
+   "why": "'By the time the monsoon comes' म्हणजे पावसाआधी झालेलं असेल: 'will have' आणि third form, 'cleaned'.",
+   "wrong": {
+    "A": "'will cleaned' मध्ये 'have' राहिलाय. 'Will have cleaned' म्हणा.",
+    "C": "'Will have' नंतर third form वापरा: 'cleaned', 'clean' नाही."
+   }
+  },
+  "110": {
+   "why": "'Will have' नंतर third form वापरा. 'Rise' चा third form 'risen' आहे: 'will have risen'.",
+   "wrong": {
+    "A": "'time' बरोबर आहे: 'by the time' म्हणजे त्या क्षणाच्या आधी. 'Have' नंतरचं verb बघा.",
+    "B": "'stops' बरोबर आहे: 'by the time the rain' नंतर 'stops' येतो. 'Have' नंतरचं verb तपासा.",
+    "D": "'bridge' बरोबर आहे: पाणी कुठपर्यंत पोहोचतं ते सांगतो. 'Have' नंतरचं verb बघा."
+   }
+  },
+  "111": {
+   "why": "'By harvest time ... for six months' harvest पर्यंतचा वेळ मोजतो: तो येईल तेव्हा सहा महिन्यांचं काम झालेलं असेल.",
+   "wrong": {
+    "A": "'will start' म्हणजे काम harvest ला सुरू होईल. 'Will have worked' म्हणजे ते सहा महिने आधी सुरू झालं.",
+    "B": "'worked ... last year' past बद्दल आहे. Sentence भविष्यातल्या harvest time बद्दल आहे."
+   }
+  }
+ }
+}

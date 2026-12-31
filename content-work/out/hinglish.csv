@@ -1,0 +1,701 @@
+tab,topic,n,text
+topics,nouns-pronouns,0,Nouns aur Pronouns: naam wale shabd
+topics,articles,0,"Articles: a, an, the kab lagayein"
+topics,be-verbs,0,"Is, Am, Are, Was, Were: hai aur tha"
+topics,has-have,0,"Has, Have, Had: kisi ke paas hona"
+topics,this-that,0,"This, That, These, Those: yeh aur woh"
+topics,singular-plural,0,Singular aur Plural: ek aur anek
+topics,prepositions-place,0,Prepositions of Place: kahan hai?
+topics,prepositions-time,0,Prepositions of Time: kab?
+topics,present-simple,0,Present Simple: roz ki baatein
+topics,present-continuous,0,Present Continuous: abhi ho raha hai
+topics,present-perfect,0,Present Perfect: abhi-abhi hua hai
+topics,present-perfect-continuous,0,Present Perfect Continuous: kab se
+topics,past-simple,0,Past Simple: beeti hui baatein
+topics,past-continuous,0,Past Continuous: tab ho raha tha
+topics,past-perfect,0,Past Perfect: pehle ho chuka tha
+topics,future-simple,0,Future: will aur going to
+topics,future-continuous-perfect,0,Future Continuous aur Future Perfect
+topics,questions,0,Sawaal banana (Questions)
+topics,negatives,0,Negative Sentences: na aur nahin
+topics,modals,0,"Modals: can, should, must"
+topics,subject-verb-agreement,0,Subject-Verb Agreement: sahi mel
+topics,active-passive,0,Active aur Passive Voice
+topics,direct-indirect,0,Direct aur Indirect Speech
+topics,conditionals,0,If wale sentences (Conditionals)
+topics,comparatives,0,Comparatives aur Superlatives
+topics,adverbs,0,Adjectives vs Adverbs
+topics,conjunctions,0,Conjunctions: jodne wale shabd
+topics,gerunds-infinitives,0,Gerunds aur Infinitives
+topics,question-tags,0,Question Tags: hai na?
+topics,common-mistakes,0,Aam galtiyan (Common Mistakes)
+lessons,nouns-pronouns,1,"Kisi insaan, jagah, cheez ya bhaav ke naam ko noun kehte hain: Riya, Delhi, book, happiness. Kisi khaas insaan ya jagah ka naam hamesha capital letter se shuru hota hai."
+lessons,nouns-pronouns,2,"Noun ki jagah jo shabd aata hai, use pronoun kehte hain. Subject ke liye I, he, she, we, they aur object ke liye me, him, her, us, them lagate hain."
+lessons,nouns-pronouns,3,"my, your, his, her, its, our, their ke baad noun aata hai. mine, yours, his, hers, ours, theirs akele aate hain, inke baad noun nahin aata."
+lessons,nouns-pronouns,5,Arjun mera bhai hai. Woh mere saath cricket khelta hai.
+lessons,nouns-pronouns,6,Yeh pen tumhara nahin hai. Yeh uska (us ladki ka) hai.
+lessons,nouns-pronouns,7,"Riya ne humein phone kiya, aur hum usse metro station par mile."
+lessons,nouns-pronouns,8,"Subject ki jagah 'me' mat lagao. 'Riya and I went to the market' bolo, 'Me and Riya went to the market' nahin."
+lessons,nouns-pronouns,9,its (bina apostrophe) ka matlab hai 'uska' (kisi cheez ya jaanwar ka). it's ka matlab hai 'it is'.
+questions,nouns-pronouns,1,"Logon aur jagahon ke naam capital letter se shuru hote hain: Riya, Delhi."
+questions,nouns-pronouns,2,"Khaali jagah par sentence ka subject aayega, isliye subject pronoun He lagega."
+questions,nouns-pronouns,3,"Verb 'give' ke baad object pronoun chahiye, isliye me aayega."
+questions,nouns-pronouns,4,Noun (phone) se pehle possessive 'her' lagta hai.
+questions,nouns-pronouns,5,"Khaali jagah ke baad koi noun nahin hai, isliye your nahin, yours aayega."
+questions,nouns-pronouns,6,'with' jaise preposition ke baad object pronoun us aata hai.
+questions,nouns-pronouns,7,its ka matlab hai 'uska' aur iske baad noun aata hai. it's ka matlab hai 'it is'.
+questions,nouns-pronouns,8,"Subject ke liye I chahiye, me nahin. Tameez se doosre ka naam pehle aata hai: Arjun and I."
+questions,nouns-pronouns,9,"'hamari' ke baad koi noun nahin hai, isliye ours lagega."
+questions,nouns-pronouns,10,Their ke baad noun (house) aata hai. ours akela aata hai aur iska matlab hai 'hamara ghar'.
+questions,nouns-pronouns,11,"Iske baad koi noun nahin hai, isliye hers chahiye: 'Those sweets are hers.'"
+questions,nouns-pronouns,12,'to' ke baad object pronoun me aata hai: 'to Riya and me'.
+questions,nouns-pronouns,13,"He subject hai, me object hai, aur noun bicycle se pehle his aata hai."
+questions,nouns-pronouns,14,Yahan yours jaisa akela aane wala possessive chahiye. he ke liye yeh shabd his hai.
+questions,nouns-pronouns,15,"Yeh subject ka hissa hai, isliye he chahiye: 'Arjun's sister and he are coming.'"
+lessons,articles,1,"Jab kisi ek ginne wali cheez ki pehli baar baat karein, ya woh koi khaas cheez na ho, tab a ya an lagate hain."
+lessons,articles,2,"Consonant ki awaaz se pehle a aur vowel ki awaaz se pehle an lagta hai. Letter nahin, awaaz dekho: an hour, a university."
+lessons,articles,3,"Kisi khaas cheez, pehle batayi gayi cheez, ya jo ek hi ho (the sun, the Ganga), uske liye the lagate hain. best, longest jaise shabdon se pehle bhi the lagta hai."
+lessons,articles,4,"Logon aur shehron ke naam se pehle koi article nahin lagta: Riya, Mumbai."
+lessons,articles,6,Riya ne ek pen aur ek rubber khareeda. Pen neela hai.
+lessons,articles,7,Arjun ke papa engineer hain.
+lessons,articles,8,Taj Mahal Agra mein hai.
+lessons,articles,9,"Hindi mein a/an jaisa koi shabd nahin hota, isliye hum ise aksar bhool jaate hain. 'She is a doctor' bolo, 'She is doctor' nahin."
+questions,articles,1,"Apple vowel ki awaaz se shuru hota hai, isliye an lagega."
+questions,articles,2,"Chaand ek hi hai, isliye the lagega."
+questions,articles,3,"hour mein h silent hai, isliye yeh vowel ki awaaz se shuru hota hai: an hour."
+questions,articles,4,"ATM ko 'ay-tee-em' bolte hain, jo vowel ki awaaz se shuru hota hai, isliye an lagega."
+questions,articles,5,"honest mein h silent hai, isliye yeh vowel ki awaaz se shuru hota hai: an honest girl."
+questions,articles,6,"Kisi kaam ya job se pehle a ya an chahiye. Doctor consonant ki awaaz se shuru hota hai, isliye a lagega."
+questions,articles,7,"Engineer vowel ki awaaz se shuru hota hai, isliye an engineer hona chahiye."
+questions,articles,8,"Book ki baat pehle ho chuki hai, isliye ab the lagega."
+questions,articles,9,"University 'yu' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye a lagega."
+questions,articles,10,longest aur best jaise shabdon se pehle the lagta hai.
+questions,articles,11,Kisi insaan ke naam se pehle article nahin lagta.
+questions,articles,12,"'ek chhata' matlab one umbrella. Umbrella vowel ki awaaz se shuru hota hai, isliye an lagega."
+questions,articles,13,"European 'yu' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye a lagega."
+questions,articles,14,Shehar ke naam se pehle the nahin lagta: to Mumbai.
+questions,articles,15,"One 'w' ki awaaz se shuru hota hai, jo consonant ki awaaz hai, isliye a lagega."
+lessons,be-verbs,1,"Present mein I ke saath am, he, she, it ya kisi ek insaan ya cheez ke saath is, aur you, we, they ya ek se zyada ke saath are lagta hai."
+lessons,be-verbs,2,"Past mein I, he, she, it aur kisi ek ke saath was lagta hai. you, we, they aur ek se zyada ke saath were lagta hai."
+lessons,be-verbs,3,Negative banane ke liye verb ke baad not lagao. Question banane ke liye verb ko subject se pehle rakho.
+lessons,be-verbs,6,Main student hoon. Meri behen nurse hai.
+lessons,be-verbs,7,Arjun aur Riya ek hi class mein hain.
+lessons,be-verbs,8,Hum kal Diwali mele mein the. Bahut maza aaya.
+lessons,be-verbs,9,"Verb ko chhodo mat: 'She is tired' bolo, 'She tired' nahin. you ke saath hamesha are ya were lagta hai, chahe ek hi insaan ho. 'one of ...' ke saath is lagta hai: 'One of my friends is from Kerala.'"
+questions,be-verbs,1,Present mein I ke saath am lagta hai.
+questions,be-verbs,2,"Riya ek insaan hai (she), isliye is lagega."
+questions,be-verbs,3,"Subject ek se zyada log hain aur time abhi ka hai, isliye are lagega."
+questions,be-verbs,4,"Yesterday beeta hua time hai, aur I ke saath was lagta hai."
+questions,be-verbs,5,"Last night past hai, aur children plural hai, isliye were lagega."
+questions,be-verbs,6,"Past mein you ke saath hamesha were lagta hai, chahe ek hi insaan ho."
+questions,be-verbs,7,"My father ek insaan hain, isliye is hona chahiye."
+questions,be-verbs,8,"Last Sunday past hai, aur you ke saath were lagta hai. Question mein were pehle aata hai."
+questions,be-verbs,9,"'the' past hai, aur they ke saath were lagta hai. Not were ke baad aata hai."
+questions,be-verbs,10,"Riya ek insaan hai, isliye past form was hoga."
+questions,be-verbs,11,"Parents plural hai, isliye are lagega, aur question mein are subject se pehle aata hai."
+questions,be-verbs,12,"Subject 'one' hai, isliye is lagega."
+questions,be-verbs,13,"People plural hai aur time past ka hai, isliye were lagega."
+questions,be-verbs,14,"Arjun aur Riya do log hain, isliye were hona chahiye."
+questions,be-verbs,15,"'ho' present hai, aur you ke saath are lagta hai. Question mein are pehle aata hai."
+lessons,has-have,1,"I, you, we, they aur plural nouns ke saath have lagta hai. he, she, it aur kisi ek insaan ya cheez ke saath has lagta hai."
+lessons,has-have,2,"Past mein har subject ke saath had lagta hai: I had, she had, they had."
+lessons,has-have,3,"Negative aur question mein do, does ya did + have lagate hain. does, doesn't, did aur didn't ke baad hamesha have aata hai, has ya had nahin."
+lessons,has-have,6,Mere do bhai hain. Riya ke paas naya phone hai.
+lessons,has-have,7,Lucknow mein hamara ek bada ghar tha.
+lessons,has-have,8,"Kya Arjun ke paas cricket kit hai? Nahin, uske paas nahin hai."
+lessons,has-have,9,"Kisi cheez ka maalik hone ke liye -ing form mat lagao. 'I have a car' bolo, 'I am having a car' nahin. everyone aur everybody ke saath has lagta hai."
+questions,has-have,1,I ke saath have lagta hai.
+questions,has-have,2,"Riya ek insaan hai (she), isliye has lagega."
+questions,has-have,3,"Grandparents plural hai (they), isliye have lagega."
+questions,has-have,4,"Last year beeta hua time hai, isliye had lagega."
+questions,has-have,5,have wale question mein do lagta hai. you ke saath Do aayega.
+questions,has-have,6,"she ke saath doesn't lagta hai, aur doesn't ke baad hamesha have aata hai."
+questions,has-have,7,"My brother ek insaan hai, isliye has hona chahiye."
+questions,has-have,8,Family aur apni cheezon ke liye English mein 'I have' bolte hain. I ke saath have lagta hai.
+questions,has-have,9,"Arjun ek insaan hai (he), isliye question Does se shuru hoga aur uske baad have aayega."
+questions,has-have,10,"did ke baad hamesha have aata hai, had nahin."
+questions,has-have,11,"Kisi cheez ka maalik hone ke liye have lagta hai, -ing form nahin."
+questions,has-have,12,"'When I was a child' beeta hua time hai, isliye had lagega."
+questions,has-have,13,"Everyone singular hota hai, isliye has lagega."
+questions,has-have,14,"'tha' past hai, isliye Did lagega, aur did ke baad have aata hai."
+questions,has-have,15,"Parents plural hai, isliye don't hona chahiye."
+lessons,this-that,1,Paas ki ek cheez ke liye this aur paas ki kai cheezon ke liye these lagate hain.
+lessons,this-that,2,Door ki ek cheez ke liye that aur door ki kai cheezon ke liye those lagate hain.
+lessons,this-that,5,Yeh mera school bag hai.
+lessons,this-that,6,Yeh aam bahut meethe hain.
+lessons,this-that,7,Wahan khade woh ladke Class 9 ke hain.
+lessons,this-that,8,"Noun aur verb ka mel rakho: this/that ke saath ek cheez aur is, these/those ke saath kai cheezein aur are. 'these shoes' bolo, 'this shoes' nahin."
+lessons,this-that,9,"Beete hue time ke liye that lagate hain: that day, that year. Abhi ke time ke liye this lagate hain: this week, this morning."
+questions,this-that,1,"Pen ek hai aur paas hai (mere haath mein), isliye this lagega."
+questions,this-that,2,"Taare kai hain aur door hain, isliye those lagega."
+questions,this-that,3,"Shoes plural hai aur paas hain (maine pehne hain), isliye these lagega."
+questions,this-that,4,"Aeroplane ek hai aur door hai, isliye that lagega."
+questions,this-that,5,these ke saath plural noun (books) aur verb are aata hai.
+questions,this-that,6,"'yeh' (kai cheezein) ka matlab hai paas ki kai cheezein, isliye these aur plural mangoes lagega."
+questions,this-that,7,"house aur is singular hain, isliye that chahiye: 'That house on the hill is very old.'"
+questions,this-that,8,"Do log hain aur mere paas baithe hain, isliye these lagega."
+questions,this-that,9,"Bag ek cheez hai, isliye this aur is lagega."
+questions,this-that,10,"Ek ladki hai aur door khadi hai, isliye that aur singular girl lagega."
+questions,this-that,11,"Children plural hai, isliye this nahin, these ya those chahiye."
+questions,this-that,12,"Beete hue ek din ki baat hai, isliye that lagega."
+questions,this-that,13,"People plural hai aur woh humse door hain (gate ke bahar), isliye those lagega."
+questions,this-that,14,"Samosas plural hai aur baat beete time ki hai, isliye those lagega."
+questions,this-that,15,"is aur cup singular hain, isliye this chahiye: 'This is my favourite cup.'"
+lessons,singular-plural,1,"Zyadatar nouns ka plural banane ke liye -s lagate hain: book -> books. s, sh, ch, x aur o par khatam hone wale kuch shabdon mein -es lagta hai: bus -> buses, box -> boxes, tomato -> tomatoes. Consonant + y ho to y hata kar -ies lagta hai: city -> cities, lekin boy -> boys."
+lessons,singular-plural,2,"Kuch plurals alag tarah se bante hain: man -> men, woman -> women, child -> children, foot -> feet, tooth -> teeth, mouse -> mice. Kuch shabd badalte hi nahin: one sheep, two sheep."
+lessons,singular-plural,3,"Countable nouns gine ja sakte hain: one apple, two apples. Uncountable nouns gine nahin ja sakte: water, milk, sugar, rice, advice, information, furniture, luggage. Inka plural nahin hota aur inke saath singular verb lagta hai."
+lessons,singular-plural,6,Riya ke do bhai aur teen behenein hain.
+lessons,singular-plural,7,Bachche pillon ke saath khel rahe hain.
+lessons,singular-plural,8,Fridge mein thoda doodh hai.
+lessons,singular-plural,9,"Uncountable nouns mein -s mat lagao: information, luggage, furniture, advice. Ek ke liye 'a piece of advice' bolo. Countable nouns ke saath many aur uncountable nouns ke saath much lagta hai."
+questions,singular-plural,1,"two yaani ek se zyada, aur book mein -s lagta hai: books."
+questions,singular-plural,2,child ka plural alag hai: children. Ismein kabhi -s nahin lagta.
+questions,singular-plural,3,Tomato o par khatam hota hai aur ismein -es lagta hai: tomatoes.
+questions,singular-plural,4,"City ke aakhir mein consonant + y hai, isliye y hata kar -ies lagta hai: cities."
+questions,singular-plural,5,tooth ka plural teeth hota hai.
+questions,singular-plural,6,"Information uncountable hai: ismein na -s lagta hai, na a/an."
+questions,singular-plural,7,woman ka plural women hota hai.
+questions,singular-plural,8,"Yahan sugar uncountable hai (much ke saath), isliye -s nahin lagega."
+questions,singular-plural,9,"Luggage uncountable hai, isliye much lagega aur -s nahin lagega."
+questions,singular-plural,10,"Furniture uncountable hai, isliye singular verb lagega: was."
+questions,singular-plural,11,mouse (chooha) ka plural mice hota hai.
+questions,singular-plural,12,"Advice uncountable noun hai, isliye -s nahin lagega. advise (s wala) verb hai."
+questions,singular-plural,13,"sheep ka plural bhi sheep hi rehta hai. Yeh countable hai, isliye are aur many lagega."
+questions,singular-plural,14,"Water uncountable hai, isliye 'How much' poochte hain."
+questions,singular-plural,15,foot ka plural feet hota hai. feet mein kabhi -s nahin lagta.
+lessons,prepositions-place,1,"Kisi cheez ya jagah ke andar ke liye in: in the box, in the classroom, in Delhi. Kisi surface ke upar ke liye on: on the table, on the wall, on the second floor. Kisi khaas point ya jagah ke liye at: at the bus stop, at the door, at school."
+lessons,prepositions-place,2,under = neeche; above = upar (bina chhue); between = do cheezon ke beech mein (teen ya zyada ke liye among); next to = bagal mein; in front of = saamne; behind = peeche.
+lessons,prepositions-place,4,Meri kitaabein mere bag mein hain.
+lessons,prepositions-place,5,Deewar par ek calendar hai.
+lessons,prepositions-place,6,Arjun bus stop par intezaar kar raha hai.
+lessons,prepositions-place,7,Bank post office aur school ke beech mein hai.
+lessons,prepositions-place,8,"Shehar aur desh ke saath in lagta hai: 'in Mumbai', 'in India', 'at Mumbai' nahin. Sirf 'next' nahin, 'next to' bolo; aur 'above of the table' nahin, 'above the table' bolo."
+lessons,prepositions-place,9,"'at home', 'at school', 'at work' mein the nahin lagta. Bus aur train ke liye 'on the bus', 'on the train' bolte hain."
+questions,prepositions-place,1,"Chaabiyan table ki surface par rakhi hain, isliye on lagega."
+questions,prepositions-place,2,"Students kamre ke andar hain, isliye in lagega."
+questions,prepositions-place,3,Shehar ke saath in lagta hai: in Kolkata.
+questions,prepositions-place,4,"Bus stop ek khaas point ya jagah hai, isliye at lagega."
+questions,prepositions-place,5,"Tasveer deewar ki surface par hai, isliye on lagega."
+questions,prepositions-place,6,"B do letters ke beech mein hai, isliye between lagega."
+questions,prepositions-place,7,Sahi phrase 'next to' hai.
+questions,prepositions-place,8,Shehar ke saath in lagta hai: lives in Mumbai.
+questions,prepositions-place,9,'ke neeche' ka matlab under hai.
+questions,prepositions-place,10,"Riya do logon ke beech mein hai, isliye between lagega. among teen ya zyada ke liye hota hai."
+questions,prepositions-place,11,Building ke floor ke saath on lagta hai: on the second floor.
+questions,prepositions-place,12,'ke saamne' yaani in front of. behind ka matlab 'ke peeche' hai.
+questions,prepositions-place,13,above ke baad of nahin lagta: 'The fan is above the table.'
+questions,prepositions-place,14,Bus aur train ke liye on lagta hai: on the bus.
+questions,prepositions-place,15,"'at home' bolte hain, ismein the nahin lagta."
+lessons,prepositions-time,1,"Ghadi ke time ke liye at: at 7 o'clock, at noon, at night. Din aur date ke liye on: on Monday, on 15 August, on my birthday. Mahine, saal, mausam aur din ke hisson ke liye in: in May, in 2024, in winter, in the morning."
+lessons,prepositions-time,2,"Shuruaat ke time ke saath since (since 2020, since Monday) aur kitne time tak, uske saath for (for two hours, for three years) lagta hai. Hindi mein dono ke liye 'se' bolte hain, par English mein nahin: 'for three years' bolo, 'since three years' nahin."
+lessons,prepositions-time,3,"Kisi event ya time ke dauraan ke liye during: during the exam, during the holidays. 'Is time tak, isse der nahin' ke liye by: finish it by Friday."
+lessons,prepositions-time,6,Exam Monday ko 9 baje shuru hota hai.
+lessons,prepositions-time,7,Hum 2018 se Pune mein reh rahe hain.
+lessons,prepositions-time,8,Please apna homework raat 8 baje tak poora kar lo.
+lessons,prepositions-time,9,"today, tomorrow, yesterday, next week, last year se pehle in, on ya at nahin lagta. 'See you next Monday' bolo, 'See you on next Monday' nahin."
+questions,prepositions-time,1,Ghadi ke time ke saath at lagta hai.
+questions,prepositions-time,2,Mahinon ke saath in lagta hai.
+questions,prepositions-time,3,Hafte ke dinon ke saath on lagta hai.
+questions,prepositions-time,4,Saal ke saath in lagta hai.
+questions,prepositions-time,5,"Din ke hisson ke saath in lagta hai: in the morning, in the afternoon."
+questions,prepositions-time,6,"2019 shuruaat ka time hai, isliye since lagega."
+questions,prepositions-time,7,"Two hours kitna time laga, woh batata hai, isliye for lagega."
+questions,prepositions-time,8,"by ka matlab hai 'is time tak, isse der nahin', jo deadline ke liye sahi hai."
+questions,prepositions-time,9,"Phone exam ke dauraan baja, isliye during lagega."
+questions,prepositions-time,10,"next Monday, next week ya last year se pehle koi preposition nahin lagta."
+questions,prepositions-time,11,"Five years kitna time hai, woh batata hai, isliye for five years hona chahiye."
+questions,prepositions-time,12,'raat ko' ke liye fixed phrase 'at night' hai.
+questions,prepositions-time,13,Date ke saath on lagta hai: on 15 August.
+questions,prepositions-time,14,Din ke hisson ke saath in lagta hai: in the evening.
+questions,prepositions-time,15,"Three years kitna time hai, woh batata hai, isliye for lagega. Kaam pehle shuru hua aur abhi bhi chal raha hai, isliye have been learning lagega."
+lessons,present-simple,1,"Aadaton, roz ke kaamon aur facts ke liye present simple lagate hain."
+lessons,present-simple,2,"he, she, it ya kisi ek insaan ke saath verb mein -s ya -es lagta hai: work -> works, watch -> watches, go -> goes, study -> studies."
+lessons,present-simple,3,Negative aur question mein do ya does ke saath verb ki pehli form (V1) lagti hai: She doesn't like tea. Do you play cricket?
+lessons,present-simple,6,Woh har Sunday cricket khelti hai.
+lessons,present-simple,7,Suraj poorab mein ugta hai.
+lessons,present-simple,8,Mere papa coffee nahin peete.
+lessons,present-simple,9,"Hum aksar -s lagana bhool jaate hain: 'He works' bolo, 'He work' nahin. Lekin does ya doesn't ke baad -s nahin lagta: 'Does he work?'"
+questions,present-simple,1,she/he/it ke saath verb mein -s/-es lagta hai: goes.
+questions,present-simple,2,I ke saath verb mein -s nahin lagta: drink.
+questions,present-simple,3,"Arjun ek insaan hai (he), isliye do ki jagah does lagega."
+questions,present-simple,4,"Yeh ek fact hai aur water singular (it) hai, isliye boils lagega."
+questions,present-simple,5,"Parents plural hai (they), isliye verb mein -s nahin lagega: work."
+questions,present-simple,6,"Study ke aakhir mein consonant + y hai, isliye she ke saath studies banta hai."
+questions,present-simple,7,"he ke saath doesn't lagta hai, aur doesn't ke baad verb mein -s nahin lagta."
+questions,present-simple,8,"Your brother ek insaan hai (he), isliye question Does se shuru hoga."
+questions,present-simple,9,"My sister yaani she, isliye watch ki jagah watches hoga."
+questions,present-simple,10,does ke baad verb mein -s nahin lagta: 'Does Arjun live ...?'
+questions,present-simple,11,"'roz jaata hai' roz ki aadat hai, isliye present simple lagega: he goes."
+questions,present-simple,12,"Yeh roz ka fixed timetable hai, aur train yaani it, isliye leaves lagega."
+questions,present-simple,13,"Riya aur Meena do log hain (they), isliye Do lagega aur verb mein -s nahin lagega."
+questions,present-simple,14,we ke saath negative mein don't + V1 lagta hai: don't go.
+questions,present-simple,15,"Everyone singular hota hai, isliye verb mein -s lagega: gets up."
+lessons,present-continuous,1,"Jo kaam abhi, bolte waqt ho raha hai, uske liye present continuous lagate hain."
+lessons,present-continuous,2,Kuch time ke liye chal rahe kaamon ke liye bhi ise lagate hain: I am staying with my aunt this week.
+lessons,present-continuous,3,"Ise am/is/are + verb-ing se banate hain. Spelling dhyaan se likho: make -> making, sit -> sitting, swim -> swimming, lie -> lying."
+lessons,present-continuous,6,Dekho! Riya naach rahi hai.
+lessons,present-continuous,7,Hum abhi cricket match dekh rahe hain.
+lessons,present-continuous,8,Arjun padh nahin raha hai. Woh apne phone par game khel raha hai.
+lessons,present-continuous,9,"Kuch verbs aam taur par -ing form mein nahin aate: know, like, want, need, understand. 'I know him' bolo, 'I am knowing him' nahin."
+questions,present-continuous,1,"'Look!' se pata chalta hai ki kaam abhi ho raha hai, isliye is + -ing lagega."
+questions,present-continuous,2,'Right now' yaani isi waqt. I ke saath am + -ing lagta hai.
+questions,present-continuous,3,"Do log hain (they) aur kaam abhi ho raha hai, isliye are + -ing lagega."
+questions,present-continuous,4,"Swim ke aakhir mein vowel + consonant hai, isliye m do baar likhte hain: swimming."
+questions,present-continuous,5,"Dadi isi waqt sun rahi hain, isliye is + -ing lagega."
+questions,present-continuous,6,is + verb-ing chahiye. write ka e hata kar writing banta hai.
+questions,present-continuous,7,they ke saath are lagta hai: 'They are waiting.'
+questions,present-continuous,8,"you ke saath are lagta hai, aur question mein are subject se pehle aata hai."
+questions,present-continuous,9,"'kha raha hoon' abhi ho raha hai, isliye am + eating lagega."
+questions,present-continuous,10,is not ke baad -ing form chahiye: watching.
+questions,present-continuous,11,"Understand aam taur par -ing form mein nahin aata, isliye present simple lagega: don't understand."
+questions,present-continuous,12,Question mein are subject se pehle aata hai: Why are you laughing?
+questions,present-continuous,13,"'Listen!' se pata chalta hai ki yeh abhi ho raha hai, isliye is + -ing lagega."
+questions,present-continuous,14,"Usually aadat hai (present simple), lekin aaj kuch alag hai aur thode time ke liye hai, isliye is taking lagega."
+questions,present-continuous,15,"'nahin khel rahe hain' abhi ki baat hai, isliye are not + playing lagega. 'They do not play' ka matlab hai 'woh cricket nahin khelte'."
+lessons,present-perfect,1,"Jo kaam past mein hua par uska asar abhi bhi hai, ya zindagi ke experience batane ke liye present perfect lagate hain."
+lessons,present-perfect,3,"Kitna time, uske saath 'for' (for two years) aur shuru hone ke time ke saath 'since' (since 2018) lagate hain."
+lessons,present-perfect,4,'Just' ka matlab hai abhi-abhi. 'Already' ka matlab hai pehle hi (soch se jaldi). 'Yet' questions aur negative sentences ke aakhir mein aata hai.
+lessons,present-perfect,5,Riya ne apna homework poora kar liya hai.
+lessons,present-perfect,6,Hum 2015 se Pune mein reh rahe hain.
+lessons,present-perfect,7,Arjun ne abhi tak mujhe phone nahin kiya hai.
+lessons,present-perfect,8,Maine abhi-abhi chai banayi hai.
+lessons,present-perfect,9,"'yesterday' ya 'last year' jaise khatam ho chuke time ke saath present perfect nahin lagate. 'I saw him yesterday' bolo, 'I have seen him yesterday' nahin."
+questions,present-perfect,1,"Riya ek insaan (she) hai, isliye has + V3 lagega: has finished."
+questions,present-perfect,2,"2018 shuru hone ka time hai, isliye 'since' lagega."
+questions,present-perfect,3,"'Three years' kitna time hai, woh batata hai, isliye 'for' lagega."
+questions,present-perfect,4,Negative sentence ke aakhir mein 'yet' aata hai.
+questions,present-perfect,5,'Just' ka matlab abhi-abhi hai aur yeh has aur V3 ke beech mein aata hai.
+questions,present-perfect,6,she ke saath present perfect mein has lagta hai: she has never been.
+questions,present-perfect,7,have ke baad V3 aata hai. buy ka V3 bought hai.
+questions,present-perfect,8,"'Yesterday' khatam ho chuka time hai, isliye past simple lagega: I saw him yesterday."
+questions,present-perfect,9,"'Five years' kitna time hai, woh batata hai, isliye present perfect ke saath 'for' lagega."
+questions,present-perfect,10,"Priya ek insaan hai, isliye 'has already eaten' hona chahiye."
+questions,present-perfect,11,"have ke baad V3 chahiye: known, knew nahin."
+questions,present-perfect,12,"'Ten years' kitna time hai, woh batata hai, isliye 'since' ki jagah 'for' lagega."
+questions,present-perfect,13,"'abhi-abhi' ke liye 'just' aata hai, aur present perfect hai have + just + V3."
+questions,present-perfect,14,Zindagi ke experience ke liye Have you ever + V3 lagta hai: Have you ever been to Shimla?
+questions,present-perfect,15,Question ka form hai Has + subject + V3 + yet: Has the exam started yet?
+lessons,present-perfect-continuous,1,"Jo kaam past mein shuru hua aur abhi bhi chal raha hai, uske liye present perfect continuous lagate hain."
+lessons,present-perfect-continuous,3,"Yeh aksar batata hai ki kaam kitni der se chal raha hai: kitne time ke saath 'for', shuru hone ke time ke saath 'since'."
+lessons,present-perfect-continuous,4,"Yeh abhi dikh rahi cheez ki wajah bhi batata hai: 'Her eyes are red. She has been crying.' (Uski aankhein laal hain, woh ro rahi thi.)"
+lessons,present-perfect-continuous,5,Riya subah 6 baje se padh rahi hai.
+lessons,present-perfect-continuous,6,Woh do ghante se cricket khel rahe hain.
+lessons,present-perfect-continuous,7,Tum kitne time se English seekh rahe ho?
+lessons,present-perfect-continuous,8,"know, like, want, believe jaise verbs ka -ing form nahin lagate. 'I have known him for years' bolo, 'I have been knowing him for years' nahin."
+questions,present-perfect-continuous,1,"Riya ek insaan hai, isliye has been + V1-ing lagega: has been studying."
+questions,present-perfect-continuous,2,"'20 minutes' kitna time hai, woh batata hai, isliye 'for' lagega."
+questions,present-perfect-continuous,3,"Monday shuru hone ka time hai, isliye 'since' lagega."
+questions,present-perfect-continuous,4,I ke saath have lagta hai: I have been working.
+questions,present-perfect-continuous,5,'has been' ke baad V1-ing aata hai: learning.
+questions,present-perfect-continuous,6,Question ka form hai How long + have + you + been + V1-ing.
+questions,present-perfect-continuous,7,"'know' ka -ing form nahin lagta, isliye present perfect lagega: have known."
+questions,present-perfect-continuous,8,Laal aankhein ab tak chal rahe kaam ka result hain: she has been crying.
+questions,present-perfect-continuous,9,"He + has been + V1-ing, aur 'two hours' ke saath 'for' lagega."
+questions,present-perfect-continuous,10,'has been' ke baad -ing form chahiye: working.
+questions,present-perfect-continuous,11,"'Forty minutes' kitna time hai, woh batata hai, isliye 'since' ki jagah 'for' lagega."
+questions,present-perfect-continuous,12,"'My parents' plural hai, isliye 'have been travelling' hona chahiye."
+questions,present-perfect-continuous,13,Kisi time se ab tak chal rahe kaam ke liye have been + V1-ing + since lagta hai.
+questions,present-perfect-continuous,14,'do ghante se' (abhi bhi chal raha hai) ke liye have been + V1-ing + for two hours lagega.
+questions,present-perfect-continuous,15,"'Have been painting' adhoora, chal raha kaam dikhata hai. 'Have painted' ka matlab hai kaam poora ho gaya."
+lessons,past-simple,1,"Jo kaam past mein kisi pata time par poora ho gaya, uske liye past simple lagate hain."
+lessons,past-simple,2,"Regular verbs mein -ed lagta hai (play -> played). Irregular verbs ka apna alag V2 form hota hai (go -> went, eat -> ate)."
+lessons,past-simple,5,Arjun ne kal cricket khela.
+lessons,past-simple,6,Hum pichhli Diwali par Jaipur gaye.
+lessons,past-simple,7,"Kya tumne naashta kiya? Nahin, maine naashta nahin kiya."
+lessons,past-simple,8,"'did' ya 'didn't' ke baad V1 lagate hain, V2 nahin. 'Did she go?' bolo, 'Did she went?' nahin."
+questions,past-simple,1,"'Yesterday' past dikhata hai, isliye V2 lagega: played."
+questions,past-simple,2,Go irregular verb hai. Iska past simple form went hai.
+questions,past-simple,3,'Last week' ke saath past simple lagega. write ka V2 wrote hai.
+questions,past-simple,4,"Lose irregular verb hai. Iska V2 lost hai, losed nahin."
+questions,past-simple,5,'did' ke baad V1 aata hai: watch.
+questions,past-simple,6,'didn't' ke baad V1 aata hai: come.
+questions,past-simple,7,"'Yesterday' past dikhata hai, isliye question mein did + V1 lagega."
+questions,past-simple,8,Buy irregular verb hai. Iska V2 bought hai.
+questions,past-simple,9,Question mein Did + subject + V1 aata hai: Did he go to school?
+questions,past-simple,10,"'Yesterday' ke saath past form chahiye: met, meet nahin."
+questions,past-simple,11,"'didn't' ke baad V1 aata hai: see, saw nahin."
+questions,past-simple,12,"Teach irregular verb hai. Iska V2 taught hai, teached nahin."
+questions,past-simple,13,Past ka negative form hai didn't + V1: I didn't drink tea yesterday.
+questions,past-simple,14,sing -> sang -> sung. Past simple mein V2 lagta hai: sang.
+questions,past-simple,15,"'Last night' khatam ho chuka time hai, isliye past simple lagega: finished."
+lessons,past-continuous,1,"Past mein kisi time par jo kaam chal raha tha, uske liye past continuous lagate hain."
+lessons,past-continuous,3,Lambe chal rahe kaam ke beech mein achaanak hue chhote kaam ke liye 'when' + past simple lagate hain: 'I was cooking when the phone rang.'
+lessons,past-continuous,4,"Lambe kaam ke saath, ya ek saath chal rahe do kaamon ke liye 'while' lagate hain: 'While Riya was reading, Arjun was singing.'"
+lessons,past-continuous,5,Kal raat 8 baje hum match dekh rahe the.
+lessons,past-continuous,6,"Jab Arjun ki mummy ne phone kiya, tab woh so raha tha."
+lessons,past-continuous,7,"Jab Riya chai bana rahi thi, tab uska bhai kamra saaf kar raha tha."
+lessons,past-continuous,8,"you ke saath hamesha 'were' lagta hai, chahe ek hi insaan ho. 'You were sleeping' bolo, 'You was sleeping' nahin."
+questions,past-continuous,1,Past continuous mein I ke saath was + V1-ing lagta hai.
+questions,past-continuous,2,they ke saath were lagta hai: they were playing.
+questions,past-continuous,3,was ke baad -ing form chahiye: writing.
+questions,past-continuous,4,"Phone bajna chhota, achaanak hua kaam hai, isliye 'when' + past simple lagega."
+questions,past-continuous,5,"Ek saath chal rahe do kaamon ko 'while' jodta hai. 'During' ke baad noun aata hai, jaise 'during the class'."
+questions,past-continuous,6,Past continuous mein you ke saath hamesha were lagta hai.
+questions,past-continuous,7,Question ka form hai What + were + you + V1-ing.
+questions,past-continuous,8,We ke saath were + V1-ing lagta hai: We were going.
+questions,past-continuous,9,"'The students' plural hai, isliye were + writing lagega."
+questions,past-continuous,10,"Arjun ek insaan (he) hai, isliye 'was sleeping' hona chahiye."
+questions,past-continuous,11,was ke baad -ing form chahiye: walking.
+questions,past-continuous,12,were ke baad -ing form chahiye: studying.
+questions,past-continuous,13,Lamba kaam (ja raha tha) past continuous mein hai; chhota kaam (baarish shuru hui) past simple mein hai.
+questions,past-continuous,14,'padh rahe the' past mein chal raha kaam hai: were studying.
+questions,past-continuous,15,Lamba kaam: was having (past continuous). Chhota kaam: rang (past simple).
+lessons,past-perfect,1,"Past ke do kaamon mein jo kaam pehle hua, uske liye past perfect (had + V3) lagate hain."
+lessons,past-perfect,3,"Jo kaam past ke kisi time se pehle kuch der tak chalta raha, uske liye past perfect continuous (had been + V1-ing) lagate hain."
+lessons,past-perfect,5,"Jab hum station pahunche, tab tak train ja chuki thi."
+lessons,past-perfect,6,Riya ne khaane se pehle apna homework poora kar liya tha.
+lessons,past-perfect,7,Arjun thaka hua tha kyunki woh ek ghante se daud raha tha.
+lessons,past-perfect,8,"Har subject ke saath 'had' lagta hai: I had, she had, they had. Past perfect mein 'has' kabhi nahin lagta."
+questions,past-perfect,1,"Train hamare pahunchne se pehle ja chuki thi (dono past mein), isliye had + V3 lagega."
+questions,past-perfect,2,had ke baad V3 aata hai. eat ka V3 eaten hai.
+questions,past-perfect,3,"Intezaar past ke ek time se pehle do ghante tak chala, isliye had been + V1-ing lagega."
+questions,past-perfect,4,had ke baad V3 aata hai. see ka V3 seen hai.
+questions,past-perfect,5,"Mehmaanon ke aane se pehle khaana ban chuka tha, isliye had + V3 lagega."
+questions,past-perfect,6,"Past ke ek time (thaka hua tha) se pehle woh der tak khelta raha, isliye had been + V1-ing lagega."
+questions,past-perfect,7,"Baarish past ke ek time se pehle poori raat hoti rahi, isliye had been raining lagega."
+questions,past-perfect,8,Pehle wale kaam mein had + V3 (had finished) aur baad wale mein V2 (went) lagta hai.
+questions,past-perfect,9,"'know' ka -ing form nahin lagta, aur had ke baad V3 aata hai: had known."
+questions,past-perfect,10,"Baat past ki hai, isliye 'had already rung' hona chahiye."
+questions,past-perfect,11,"had ke baad V3 chahiye: gone, went nahin."
+questions,past-perfect,12,'had been' ke baad -ing form chahiye: waiting.
+questions,past-perfect,13,"'so chuke the' 'pahuncha' se pehle hua, isliye had + V3 lagega: had gone to sleep."
+questions,past-perfect,14,Past ke kisi time se pehle kuch der tak chale kaam ke liye had been + V1-ing + for lagta hai.
+questions,past-perfect,15,Past perfect (had started) pehle hue kaam ko dikhata hai.
+lessons,future-simple,1,"Bolte waqt turant liye gaye faisle, waade aur madad ki offer ke liye 'will' lagate hain."
+lessons,future-simple,2,"Pehle se bane plan ke liye, aur abhi dikh rahe sanket ke basis par andaaza lagane ke liye 'going to' lagate hain."
+lessons,future-simple,4,Phone baj raha hai. Main uthata hoon.
+lessons,future-simple,5,Hum December mein Goa jaane wale hain. Humne tickets book kar liye hain.
+lessons,future-simple,6,Un kaale baadalon ko dekho! Baarish hone wali hai.
+lessons,future-simple,7,Main waada karta hoon ki main exam ki taiyaari mein tumhari madad karunga.
+lessons,future-simple,8,"'will' ke baad hamesha V1 aata hai, bina 'to' ya -s ke. 'She will come' bolo, 'She will comes' ya 'She will to come' nahin."
+questions,future-simple,1,will ke baad hamesha V1 aata hai: come.
+questions,future-simple,2,Pattern hai going to + V1: going to buy.
+questions,future-simple,3,"Riya ek insaan (she) hai, isliye is going to lagega."
+questions,future-simple,4,"Baadal abhi dikh rahe hain, isliye andaaze ke liye is going to + V1 lagega."
+questions,future-simple,5,"Yeh abhi turant liya gaya faisla hai, isliye will + V1 lagega."
+questions,future-simple,6,Waade ke liye will lagta hai. will not ka chhota form won't hai.
+questions,future-simple,7,Madad maangne ke liye Will + you + V1 lagate hain.
+questions,future-simple,8,"Will + V1, bina -s aur bina 'to' ke: will go."
+questions,future-simple,9,They ke saath are + going to + V1 lagta hai.
+questions,future-simple,10,"will ke baad V1 aata hai: call, calling nahin."
+questions,future-simple,11,"'My parents' plural hai, isliye 'are going to' hona chahiye."
+questions,future-simple,12,will ke baad 'to' nahin lagta: She will not come.
+questions,future-simple,13,"'karunga' future hai, isliye will + V1 lagega: I will call you tomorrow."
+questions,future-simple,14,Pehle se bane plan ke liye 'going to' lagta hai. Baaki dono mein ek andaaza hai aur ek turant ki offer.
+questions,future-simple,15,Question ka form hai Will + subject + V1: Will you come?
+lessons,future-continuous-perfect,1,"Future mein kisi time par jo kaam chal raha hoga, uske liye future continuous (will be + V1-ing) lagate hain."
+lessons,future-continuous-perfect,3,"Future ke kisi time se pehle jo kaam poora ho chuka hoga, uske liye future perfect (will have + V3) lagate hain."
+lessons,future-continuous-perfect,5,Agle hafte isi time hum Goa ke beach par maze kar rahe honge.
+lessons,future-continuous-perfect,6,Raat 11 baje phone mat karna. Arjun so raha hoga.
+lessons,future-continuous-perfect,7,"Jab tak tum pahunchoge, Riya chai bana chuki hogi."
+lessons,future-continuous-perfect,8,Clue words dekho: 'at this time tomorrow' ya 'at 8 p.m. tomorrow' ke saath aksar will be + V1-ing; 'by tomorrow' ya 'by the time' ke saath aksar will have + V3 lagta hai.
+questions,future-continuous-perfect,1,"Kal 10 baje exam chal raha hoga, isliye will be + V1-ing lagega."
+questions,future-continuous-perfect,2,"Degree June se pehle poori ho chuki hogi, isliye will have + V3 lagega: will have completed."
+questions,future-continuous-perfect,3,Us time kaam chal raha hoga: will be relaxing.
+questions,future-continuous-perfect,4,"Film tumhare aane se pehle shuru ho chuki hogi, isliye will have + V3 lagega."
+questions,future-continuous-perfect,5,"9 baje khaana chal raha hoga, isliye will be + V1-ing lagega."
+questions,future-continuous-perfect,6,'will have' ke baad V3 aata hai: finished.
+questions,future-continuous-perfect,7,'will be' ke baad V1-ing aata hai: flying.
+questions,future-continuous-perfect,8,will have ke baad V3 aata hai: will have saved.
+questions,future-continuous-perfect,9,will be ke baad V1-ing aata hai: will be playing.
+questions,future-continuous-perfect,10,'will have' ke baad V3 chahiye: finished.
+questions,future-continuous-perfect,11,"Form hai will be + V1-ing, isliye 'being' ki jagah 'be' hoga."
+questions,future-continuous-perfect,12,"will ke baad hamesha 'have' aata hai, 'has' kabhi nahin: will have reached."
+questions,future-continuous-perfect,13,'kar raha hounga' future mein chal raha kaam hai: will be travelling.
+questions,future-continuous-perfect,14,'bana chuki houngi' ka matlab hai future ke time se pehle poora: will have cooked.
+questions,future-continuous-perfect,15,'Will have studied ... by 8 p.m.' dikhata hai ki kaam 8 baje se pehle poora ho chuka hoga.
+lessons,questions,1,"Haan/na wale question mein helping verb (am/is/are, was/were, have/has, will, can) ko subject se pehle rakhte hain."
+lessons,questions,2,"Agar sentence mein helping verb nahin hai, to do/does/did lagate hain. do/does/did ke baad main verb V1 mein aata hai."
+lessons,questions,5,Kya tum exam ke liye taiyaar ho?
+lessons,questions,6,Kya Arjun cricket khelta hai?
+lessons,questions,7,Tumhari metro kyun chhoot gayi?
+lessons,questions,8,Hindi mein hum bas 'kya' jod dete hain aur order wahi rehta hai. English mein order badalta hai: 'You are coming?' ki jagah 'Are you coming?' bolte hain.
+questions,questions,1,you aur main verb 'like' ke saath Do lagta hai.
+questions,questions,2,Present simple mein he/she/it ke saath Does + V1 lagta hai.
+questions,questions,3,"Yahan koi main verb nahin hai aur 'yesterday' past hai, isliye they ke saath Were lagega."
+questions,questions,4,"'Last Sunday' past hai, isliye did + V1 lagega: Where did you go?"
+questions,questions,5,does ke baad bina -s wala V1 aata hai: speak.
+questions,questions,6,Kisi insaan ke baare mein poochhne ke liye Who lagta hai.
+questions,questions,7,"Jawaab ek time hai, isliye When se poochhenge."
+questions,questions,8,Daam poochhne ke liye How much lagta hai.
+questions,questions,9,Order hai Wh- word + helping verb + subject + verb-ing: Where are you going?
+questions,questions,10,Order hai What + did + subject + V1: What did Riya buy?
+questions,questions,11,does ke baad bina -s wala V1 aata hai: work.
+questions,questions,12,"did ke baad V1 aata hai: see, saw nahin."
+questions,questions,13,do ke baad bina -s wala V1 aata hai: live.
+questions,questions,14,Present simple mein you ke saath: Where + do + you + V1?
+questions,questions,15,"'khaaya' past hai, isliye What + did + you + V1 lagega."
+lessons,negatives,1,"Sentence ko negative banane ke liye helping verb ke baad 'not' lagate hain: is not, was not, have not, will not, cannot."
+lessons,negatives,2,"Agar helping verb nahin hai, to do not (don't), does not (doesn't) ya did not (didn't) + V1 lagate hain."
+lessons,negatives,5,Main meat nahin khaata.
+lessons,negatives,6,Riya kal school nahin aayi.
+lessons,negatives,7,Humne kabhi barf nahin dekhi.
+lessons,negatives,8,"Ek sentence mein ek hi negative shabd lagao. 'Never' mein pehle se 'not' ka matlab hai, isliye 'I never eat chips' bolo, 'I don't never eat chips' nahin."
+questions,negatives,1,Present simple mein I ke saath don't + V1 lagta hai.
+questions,negatives,2,"'My sister' yaani she, isliye doesn't + V1 lagega."
+questions,negatives,3,"'Yesterday' past hai, isliye didn't + V1 lagega."
+questions,negatives,4,"Yahan koi main verb nahin hai, isliye is + not lagega: isn't."
+questions,negatives,5,doesn't ke baad bina -s wala V1 aata hai: live.
+questions,negatives,6,'Finished ... yet' present perfect hai. they ke saath haven't + V3 lagega.
+questions,negatives,7,"'Never' ka matlab hai 'kabhi nahin', aur yeh has aur V3 ke beech mein aata hai."
+questions,negatives,8,"'Tomorrow' future hai, isliye won't (will not) + V1 lagega."
+questions,negatives,9,She ke saath doesn't + V1 lagta hai: She doesn't know.
+questions,negatives,10,Ek hi negative shabd lagao. 'Never' kaafi hai.
+questions,negatives,11,"didn't ke baad V1 aata hai: go, went nahin."
+questions,negatives,12,"'The students' plural hai, isliye don't hona chahiye."
+questions,negatives,13,"can't ke baad V1 aata hai: play, plays nahin."
+questions,negatives,14,Past ka negative form: didn't + V1. went badal kar didn't go ho jaata hai.
+questions,negatives,15,"'Never' akela hi sentence ko negative bana deta hai, aur she ke saath verb mein -s lagta hai: never comes."
+lessons,modals,1,"Modals main verb mein matlab jodte hain: kar paana (can, could), permission (can, may), salah (should), niyam aur zaroorat (must, have to), ho sakta hai (may, might)."
+lessons,modals,2,Modal ke baad hamesha V1 aata hai. Modal mein kabhi -s nahin lagta aur inke baad 'to' nahin lagta. 'Have to' alag hai: yeh has to / had to mein badalta hai.
+lessons,modals,4,Riya teen bhashayein bol sakti hai.
+lessons,modals,5,Tumhein zyada paani peena chahiye.
+lessons,modals,6,Students ko school uniform pehenna zaroori hai.
+lessons,modals,7,Aaj shaam baarish ho sakti hai.
+lessons,modals,8,Mujhe 7 baje ki metro pakadni hai.
+lessons,modals,9,'Mustn't' ka matlab hai mana hai. 'Don't have to' ka matlab hai zaroori nahin hai. 'You mustn't run here' aur 'You don't have to run' ka matlab alag hai.
+questions,modals,1,Modal mein kabhi -s ya 'to' nahin lagta: Riya can swim.
+questions,modals,2,"Salah ke liye should + V1 lagta hai, bina 'to' aur bina -s ke."
+questions,modals,3,Modal ke baad V1 aata hai: play.
+questions,modals,4,Past mein kuch kar paane ki baat ke liye could lagta hai.
+questions,modals,5,"Kanoon aisa niyam hai jo maanna hi padta hai, isliye must lagega."
+questions,modals,6,I ke saath have to + V1 lagta hai.
+questions,modals,7,"Kuch ho sakta hai, yeh batane ke liye might + V1 lagta hai."
+questions,modals,8,Tameez se permission maangne ke liye May I ...? lagate hain.
+questions,modals,9,"Must + V1, bina 'to' aur bina -s ke."
+questions,modals,10,he ke saath has to + V1 lagta hai: has to wake.
+questions,modals,11,should ke baad 'to' nahin lagta: You should see a doctor.
+questions,modals,12,Modal mein kabhi -s nahin lagta: Arjun can speak.
+questions,modals,13,didn't ke baad V1 aata hai: didn't have to.
+questions,modals,14,"'nahin ... chahiye' salah hai, isliye shouldn't lagega."
+questions,modals,15,"Ticket khareedna zaroori nahin hai, isliye don't have to lagega."
+lessons,subject-verb-agreement,1,Singular subject ke saath singular verb aata hai aur plural subject ke saath plural verb aata hai.
+lessons,subject-verb-agreement,3,'and' se jude do subjects ke saath plural verb lagta hai. 'either...or' aur 'neither...nor' mein verb paas wale subject ke hisaab se badalta hai.
+lessons,subject-verb-agreement,4,"each, every, everyone, nobody aur 'one of + plural noun' ke saath hamesha singular verb aata hai."
+lessons,subject-verb-agreement,5,Riya aur Arjun achhe dost hain.
+lessons,subject-verb-agreement,6,Har student ke paas library card hai.
+lessons,subject-verb-agreement,7,"Na teacher late hue, na students."
+lessons,subject-verb-agreement,8,Mera ek dost Pune mein rehta hai.
+lessons,subject-verb-agreement,9,"Asli subject pehchano. 'The box of sweets is on the table' mein subject 'box' hai, 'sweets' nahin, isliye 'is' lagega."
+questions,subject-verb-agreement,1,"Riya singular hai (she), isliye verb mein -s lagega: drinks."
+questions,subject-verb-agreement,2,"'Children' plural hai, isliye 'are' lagega."
+questions,subject-verb-agreement,3,"'and' se jude do subjects plural bante hain, isliye 'are'."
+questions,subject-verb-agreement,4,"'Everyone' singular hai, isliye verb 'loves' hoga."
+questions,subject-verb-agreement,5,'One of' ke baad plural noun (friends) aur singular verb (lives) aata hai.
+questions,subject-verb-agreement,6,"Subject 'box' hai jo singular hai, 'sweets' nahin."
+questions,subject-verb-agreement,7,"Subject 'price' singular hai, isliye 'are' ki jagah 'is' hoga."
+questions,subject-verb-agreement,8,"'neither...nor' mein verb paas wale subject 'brothers' se mel khaata hai, jo plural hai."
+questions,subject-verb-agreement,9,"Paas wala subject 'my uncle' singular hai, isliye 'is'."
+questions,subject-verb-agreement,10,'Each of' ke baad plural noun aur singular verb (has) aata hai.
+questions,subject-verb-agreement,11,"'Mathematics' dikhne mein plural hai par singular maana jaata hai, isliye 'is' hoga."
+questions,subject-verb-agreement,12,"'News' hamesha singular hota hai, isliye 'was'."
+questions,subject-verb-agreement,13,'Every' ke saath singular noun aur singular verb aata hai: Every boy has.
+questions,subject-verb-agreement,14,"Doori ki maatra ko ek hi cheez maana jaata hai, isliye 'is'."
+questions,subject-verb-agreement,15,"'along with' se subject nahin badalta. 'The teacher' singular hai, isliye 'is' hoga."
+lessons,active-passive,1,"Active voice mein subject kaam karta hai. Passive voice mein object, subject ban jaata hai aur zor kaam par hota hai."
+lessons,active-passive,3,"Tense wahi rehta hai. Sirf 'be' ka form badalta hai: is/are, was/were, is being, has been, will be, can be."
+lessons,active-passive,4,"Kaam karne wale ko 'by' se dikhate hain. Agar karne wala pata na ho ya zaroori na ho, to 'by' wala hissa chhod dete hain."
+lessons,active-passive,5,Riya ek letter likhti hai. -> Riya dwara ek letter likha jaata hai.
+lessons,active-passive,6,Police ne chor ko pakda. -> Chor police dwara pakda gaya.
+lessons,active-passive,7,Woh nayi metro line bana rahe hain. -> Nayi metro line banayi ja rahi hai.
+lessons,active-passive,8,Arjun ne kaam poora kar liya hai. -> Arjun dwara kaam poora kar liya gaya hai.
+lessons,active-passive,9,"Passive mein hamesha V3 lagao: 'was written', 'was wrote' nahin. Jab karne wala zaroori na ho to 'by someone' ya 'by them' mat jodo."
+questions,active-passive,1,"Mandir ne kuch nahin banaya, use banaya gaya. 1850 past hai, isliye 'was built'."
+questions,active-passive,2,"Bhasha logon dwara boli jaati hai, isliye present simple passive: is spoken."
+questions,active-passive,3,Present simple active ka passive is/are + V3 se banta hai: is cooked.
+questions,active-passive,4,"'Letters' plural hai aur yeh roz ka kaam hai, isliye 'are delivered'."
+questions,active-passive,5,Past simple active ka passive was/were + V3 se banta hai: was caught.
+questions,active-passive,6,"Kaam abhi chal raha hai, isliye present continuous passive: is being built."
+questions,active-passive,7,"'Windows' plural hai, isliye 'were cleaned' hoga."
+questions,active-passive,8,Present perfect active ka passive has/have been + V3 se banta hai.
+questions,active-passive,9,Future passive = will be + V3: will be announced.
+questions,active-passive,10,Present continuous active ka passive is/are being + V3 se banta hai. 'by them' chhod diya jaata hai.
+questions,active-passive,11,Passive mein V3 lagta hai: was watched.
+questions,active-passive,12,Modal ka passive = modal + be + V3: must be filled.
+questions,active-passive,13,"'was cut' past simple hai, isliye active bhi past simple hoga: Meera cut the cake."
+questions,active-passive,14,"Past passive = was + V3 (stolen). Chor ka pata nahin, isliye 'by' nahin lagaya."
+questions,active-passive,15,'Who' ka 'by whom' banta hai aur question ka order bana rehta hai: By whom was this poem written?
+lessons,direct-indirect,1,"Indirect speech mein hum kisi ki baat quotation marks ke bina batate hain. Agar reporting verb past mein ho (said, told, asked), to tense aam taur par ek step peeche chala jaata hai."
+lessons,direct-indirect,3,"Pronouns aur time wale shabd bhi badalte hain: I -> he/she, my -> his/her, today -> that day, tomorrow -> the next day, now -> then."
+lessons,direct-indirect,4,Question ke liye 'asked' + if/whether ya wh-word lagate hain aur sentence normal order mein rehta hai. Order (hukum) ke liye 'told/asked + person + to + V1' lagate hain.
+lessons,direct-indirect,5,"Riya ne kaha, 'Main thaki hoon.' -> Riya ne kaha ki woh thaki hui hai."
+lessons,direct-indirect,6,"Arjun ne kaha, 'Main kal aaunga.' -> Arjun ne kaha ki woh agle din aayega."
+lessons,direct-indirect,7,"Mummy ne poochha, 'Kya tumne khaana kha liya?' -> Mummy ne poochha ki maine khaana khaaya ya nahin."
+lessons,direct-indirect,8,"Teacher ne kaha, 'Apni kitaabein kholo.' -> Teacher ne humein apni kitaabein kholne ko kaha."
+lessons,direct-indirect,9,"'told' ke baad person aata hai aur 'said' ke baad nahin: 'She told me...', 'She said that...'. 'She said me' kabhi mat bolo."
+questions,direct-indirect,1,"Indirect speech mein 'am' badal kar 'was' ho jaata hai, aur 'he' ke saath 'was' lagta hai."
+questions,direct-indirect,2,Person (me) ke saath 'told' lagta hai. 'said' ke baad 'me' nahin aata.
+questions,direct-indirect,3,'I' badal kar 'she' aur 'like' badal kar 'liked' ho jaata hai. 'told' ke baad person chahiye.
+questions,direct-indirect,4,Order ko 'told + person + to + V1' se batate hain.
+questions,direct-indirect,5,"'will' badal kar 'would' (+ V1), 'I' badal kar 'he' aur 'tomorrow' badal kar 'the next day' ho jaata hai."
+questions,direct-indirect,6,'told' ke baad person chahiye. Person na ho to 'said' lagao: Rahul said that...
+questions,direct-indirect,7,"Haan/na wale question mein 'if' lagta hai, sentence normal order mein rehta hai aur 'have eaten' badal kar 'had eaten' ho jaata hai."
+questions,direct-indirect,8,Reported question mein do/does/did nahin lagta aur order normal rehta hai: where he lived.
+questions,direct-indirect,9,Indirect speech mein 'can' badal kar 'could' ho jaata hai.
+questions,direct-indirect,10,Mana karne wale order ko 'told + person + not to + V1' se batate hain.
+questions,direct-indirect,11,"'said to' badal kar 'asked' hota hai, haan/na wale question mein 'if' lagta hai aur order normal rehta hai."
+questions,direct-indirect,12,"'had finished' asal mein 'have finished' se bana hai, aur Meera ke apne shabdon mein 'she/her' ki jagah 'I/my' tha."
+questions,direct-indirect,13,"'asked' + wh-word lagao, order normal rakho aur 'that' mat lagao: where I was going."
+questions,direct-indirect,14,"Reported haan/na question mein 'that' nahin, 'if' ya 'whether' lagta hai."
+questions,direct-indirect,15,Past simple (bought) badal kar past perfect (had bought) ho jaata hai aur 'last month' badal kar 'the previous month'.
+lessons,conditionals,1,"Zero conditional hamesha sach rehne wali baaton ke liye hai: If + present simple, present simple."
+lessons,conditionals,2,"First conditional future ki ho sakne wali baat ke liye hai: If + present simple, will + V1. 'if' ke baad 'will' mat lagao."
+lessons,conditionals,3,"Second conditional abhi ki kalpana wali baat ke liye hai: If + past simple, would + V1. Third conditional past ki us baat ke liye hai jo hui hi nahin: If + had + V3, would have + V3."
+lessons,conditionals,5,"Agar barf ko garam karo, to woh pighal jaati hai."
+lessons,conditionals,6,"Agar kal baarish hui, to hum ghar par rahenge."
+lessons,conditionals,7,"Agar mere paas car hoti, to main car chala kar Goa jaata."
+lessons,conditionals,8,"Agar Arjun ne padhai ki hoti, to woh exam mein pass ho jaata."
+lessons,conditionals,9,"Hindi mein 'agar main jaaunga' bolte hain, par English mein 'if' ke baad 'will' nahin lagta. 'If I go' bolo, 'If I will go' nahin. Salah dene ke liye 'If I were you...' bolo."
+questions,conditionals,1,"Yeh science ka fact hai, isliye zero conditional: dono hisson mein present simple."
+questions,conditionals,2,"Future ki ho sakne wali baat: If + present simple, will + V1."
+questions,conditionals,3,"First conditional mein if wale hisse mein present simple lagta hai. Riya singular hai, isliye 'studies'."
+questions,conditionals,4,"First conditional: If + present simple, will + V1. 'if' ke baad 'will' nahin lagta."
+questions,conditionals,5,"Second conditional (kalpana wali baat): If + past simple, would + V1."
+questions,conditionals,6,"'If I were you' second conditional wali salah hai, isliye 'would + V1'."
+questions,conditionals,7,'if' ke baad 'will' nahin lagta. 'If you come early' bolo.
+questions,conditionals,8,"Third conditional (jo past mein nahin hua): If + had + V3, would have + V3."
+questions,conditionals,9,"Yeh kalpana wali baat hai, isliye second conditional: If + past simple, would + V1."
+questions,conditionals,10,"Yeh hamesha sach hai, isliye present simple (zero conditional) lagega."
+questions,conditionals,11,"Third conditional: If + had + V3, would have + V3. if wale hisse mein 'would' nahin lagta."
+questions,conditionals,12,'would have' ke baad V3 lagta hai: would have reached.
+questions,conditionals,13,"First conditional mein if wale hisse mein present simple lagta hai, 'will' nahin."
+questions,conditionals,14,"Baat past ki hai, isliye third conditional: If + had + V3, would have + V3."
+questions,conditionals,15,"Yeh abhi ki kalpana wali situation hai, isliye second conditional: If + past simple, would + V1."
+lessons,comparatives,1,"Do logon ya cheezon ki tulna ke liye comparative lagate hain, aksar 'than' ke saath. Teen ya usse zyada mein se sabse upar wale ke liye 'the' ke saath superlative lagate hain."
+lessons,comparatives,3,"Spelling: big -> bigger (aakhri letter double), happy -> happier (y ki jagah i). Kuch shabd alag tarah se badalte hain: good -> better -> best, bad -> worse -> worst, far -> farther -> farthest."
+lessons,comparatives,4,'more' aur '-er' ko kabhi saath mein mat lagao. Barabari dikhane ke liye 'as + adjective + as' lagate hain.
+lessons,comparatives,5,Arjun Rohan se lamba hai.
+lessons,comparatives,6,Mumbai Maharashtra ka sabse bada shehar hai.
+lessons,comparatives,7,Yeh exam pichhle wale se zyada mushkil tha.
+lessons,comparatives,8,Riya apne bhai jitni hi hoshiyaar hai.
+lessons,comparatives,9,"'Sabse achha' ke liye 'the best' bolo, 'the most best' nahin. 'Zyada achha' ke liye 'better' bolo, 'more better' nahin."
+questions,comparatives,1,'than' ke saath do logon ki tulna mein chhote adjective mein -er lagta hai: taller.
+questions,comparatives,2,"Saare pahaadon mein se ek ki baat hai, isliye 'the' ke saath superlative: the highest."
+questions,comparatives,3,Lambe adjective ke comparative mein 'more' lagta hai: more difficult.
+questions,comparatives,4,'Good' alag tarah se badalta hai: good -> better -> best. 'more better' kabhi mat bolo.
+questions,comparatives,5,'Hot' mein 't' double hota hai: hotter. '-er' ke saath 'more' nahin lagta.
+questions,comparatives,6,"'kindest' pehle se superlative hai, isliye 'most' faltu hai."
+questions,comparatives,7,"'Far' alag tarah se badalta hai: far -> farther -> farthest. Do jagahon ki tulna hai, isliye 'farther'."
+questions,comparatives,8,Barabari ke liye 'as + adjective + as' lagta hai: as heavy as.
+questions,comparatives,9,'Bad' alag tarah se badalta hai: bad -> worse -> worst. 'the' aur 'ever' ke saath superlative: worst.
+questions,comparatives,10,"'smarter' ka matlab hi 'zyada smart' hai, isliye 'more' faltu hai."
+questions,comparatives,11,'sabse hoshiyaar' superlative hai: the cleverest.
+questions,comparatives,12,"'the + comparative..., the + comparative...' wale pattern mein 'more' lagta hai."
+questions,comparatives,13,"'better player' se pehle 'a' lagta hai, aur 'than' ke saath 'better' aata hai, 'more good' nahin."
+questions,comparatives,14,"Shehar ke saare mandiron mein se ek ki baat hai, isliye superlative chahiye: the most beautiful."
+questions,comparatives,15,"Agar Rohan Arjun jitna lamba nahin hai, to Arjun Rohan se lamba hai."
+lessons,adverbs,1,Adjective kisi noun ke baare mein batata hai: a careful driver. Adverb batata hai ki kaam kaise hua: He drives carefully. Bahut se adverbs ke aakhir mein -ly hota hai.
+lessons,adverbs,2,"Kuch adverbs alag hote hain: good -> well, fast -> fast, hard -> hard, late -> late. 'Hardly' ka matlab hai 'lagbhag nahin'."
+lessons,adverbs,3,"Frequency wale adverbs (always, usually, often, sometimes, rarely, never) batate hain ki kaam kitni baar hota hai. Yeh main verb se pehle aate hain, par am/is/are/was/were aur helping verb ke baad."
+lessons,adverbs,5,Riya jaldi seekhne wali hai. Woh jaldi seekhti hai.
+lessons,adverbs,6,Arjun achha cricket khelta hai.
+lessons,adverbs,7,Main aam taur par subah chai peeta hoon.
+lessons,adverbs,8,Metro kabhi late nahin aati.
+lessons,adverbs,9,'He speaks English very good' mat bolo. Sahi hai: 'He speaks English very well'. Verb ke saath 'well' lagta hai.
+questions,adverbs,1,"'sings' verb hai, isliye adverb chahiye: beautifully."
+questions,adverbs,2,"'driver' noun hai, isliye adjective chahiye: careful."
+questions,adverbs,3,'good' ka adverb 'well' hai. Yeh batata hai ki woh kaise bolte hain.
+questions,adverbs,4,"Saal mein ek baar bahut kam hai, isliye 'rarely' sahi hai."
+questions,adverbs,5,"'played' verb hai, isliye adverb lagega: quietly."
+questions,adverbs,6,'hard' adjective aur adverb dono hai. 'hardly' ka matlab 'lagbhag nahin' hota hai.
+questions,adverbs,7,'hardly' ka matlab 'lagbhag nahin' hai: mujhe lagbhag sunai nahin de raha.
+questions,adverbs,8,Frequency wala adverb main verb se pehle aata hai: never eats.
+questions,adverbs,9,"Yeh shabd bolne ka tareeka bata raha hai, isliye adverb lagega: fluently."
+questions,adverbs,10,'late' ka adverb bhi 'late' hi hai. 'lately' ka matlab 'haal hi mein' hota hai.
+questions,adverbs,11,"'taste', 'look', 'feel', 'smell' ke baad adjective lagta hai: tastes good."
+questions,adverbs,12,'always' main verb se pehle aata hai aur 'he' ke saath 'comes' lagta hai.
+questions,adverbs,13,'fast' adjective aur adverb dono hai. 'fastly' koi shabd nahin hai.
+questions,adverbs,14,"'played' verb hai, isliye adverb lagega: badly."
+questions,adverbs,15,Helping verb ho to frequency wala adverb uske baad aur main verb se pehle aata hai: should always wear.
+lessons,conjunctions,1,"Conjunctions shabdon ya sentences ko jodte hain. 'and' jodta hai, 'but' ulti baat batata hai, 'or' option deta hai, 'so' result batata hai aur 'because' wajah batata hai."
+lessons,conjunctions,2,'Although' (halaanki) aisi ulti baat batata hai jo hairaan kare. 'although' wale sentence mein 'but' nahin lagate.
+lessons,conjunctions,3,"'Unless' ka matlab hai 'agar nahin'. 'unless' ke baad phir se 'not' mat lagao. 'because of' ke baad noun aata hai, poora sentence nahin."
+lessons,conjunctions,5,"Main thaka hua tha, lekin maine apna homework poora kiya."
+lessons,conjunctions,6,Arjun ghar par raha kyunki woh beemar tha.
+lessons,conjunctions,7,"Halaanki baarish ho rahi thi, phir bhi humne cricket khela."
+lessons,conjunctions,8,"Agar tum jaldi nahin karoge, to tumhari train chhoot jaayegi."
+lessons,conjunctions,9,"Hindi mein 'halaanki... lekin' dono lagte hain, par English mein sirf ek lagta hai: 'Although it was late, we went out.' 'Although..., but...' galat hai."
+questions,conjunctions,1,"Dono baatein ek doosre se ulti hain, isliye 'but'."
+questions,conjunctions,2,"Samose khaana bhookh ka result hai, isliye 'so'."
+questions,conjunctions,3,"Baarish wajah hai, isliye 'because'."
+questions,conjunctions,4,Yahan 'or' ka matlab 'warna' hai.
+questions,conjunctions,5,'although' ke saath 'but' ya 'so' nahin lagta.
+questions,conjunctions,6,"Ameer aadmi ka chhote ghar mein rehna hairaani ki baat hai, isliye 'although'."
+questions,conjunctions,7,'unless' ka matlab 'agar nahin' hai: agar mehnat nahin karoge to pass nahin hoge.
+questions,conjunctions,8,"'unless' mein pehle se 'nahin' ka matlab hai, isliye 'don't' mat lagao. 'unless' ke baad 'will' bhi nahin lagta."
+questions,conjunctions,9,'because of' ke baad noun aata hai. Poore sentence se pehle sirf 'because' lagta hai.
+questions,conjunctions,10,"Ghar jaana result hai, isliye 'so'."
+questions,conjunctions,11,"'phir bhi' ulti baat dikhata hai, isliye 'although'."
+questions,conjunctions,12,"'her illness' noun hai, isliye 'because of' lagega."
+questions,conjunctions,13,'both' ke saath 'and' lagta hai aur do logon ke liye plural verb: like.
+questions,conjunctions,14,'either' ke saath 'or' lagta hai.
+questions,conjunctions,15,'despite' ke baad poora sentence nahin aata. 'Although he was tired' ya 'Despite being tired' bolo.
+lessons,gerunds-infinitives,1,"Gerund yaani verb + ing, jo noun ki tarah kaam karta hai. enjoy, finish, avoid, mind, practise, keep aur suggest ke baad gerund lagta hai."
+lessons,gerunds-infinitives,2,"Infinitive yaani to + V1. want, decide, hope, plan, promise, agree, refuse aur need ke baad infinitive lagta hai."
+lessons,gerunds-infinitives,3,"Preposition (in, at, of, about, for, without, before, after) ke baad hamesha gerund lagta hai."
+lessons,gerunds-infinitives,5,Riya ko Diwali parties mein naachna achha lagta hai.
+lessons,gerunds-infinitives,6,Arjun doctor banna chahta hai.
+lessons,gerunds-infinitives,7,Woh puzzles suljhane mein achhi hai.
+lessons,gerunds-infinitives,8,Humne metro se jaane ka faisla kiya.
+lessons,gerunds-infinitives,9,"'look forward to' mein 'to' ek preposition hai, isliye -ing lagega: 'I look forward to meeting you', 'to meet you' nahin."
+questions,gerunds-infinitives,1,'enjoy' ke baad gerund (-ing) lagta hai: enjoys singing.
+questions,gerunds-infinitives,2,'want' ke baad infinitive (to + V1) lagta hai: wants to become.
+questions,gerunds-infinitives,3,'finish' ke baad gerund lagta hai: finished doing.
+questions,gerunds-infinitives,4,'decide' ke baad infinitive lagta hai: decided to go.
+questions,gerunds-infinitives,5,Preposition (at) ke baad gerund lagta hai: good at solving.
+questions,gerunds-infinitives,6,"'look forward to' mein 'to' preposition hai, isliye -ing lagta hai."
+questions,gerunds-infinitives,7,'refuse' ke baad infinitive lagta hai: refused to help.
+questions,gerunds-infinitives,8,'mind' ke baad gerund lagta hai: mind opening.
+questions,gerunds-infinitives,9,'promise' ke baad infinitive aata hai. Negative form hai 'not to + V1'.
+questions,gerunds-infinitives,10,'stop + -ing' ka matlab hai koi kaam chhod dena. 'stop to drink' ka matlab hai peene ke liye rukna.
+questions,gerunds-infinitives,11,Gerund sentence ka subject ban sakta hai: Walking is good for health.
+questions,gerunds-infinitives,12,'suggest' ke baad gerund lagta hai: suggested going.
+questions,gerunds-infinitives,13,"Jab kisi insaan ko kuch karna ho, to 'need + to + V1' lagta hai."
+questions,gerunds-infinitives,14,Preposition 'for' ke baad gerund lagta hai: for helping.
+questions,gerunds-infinitives,15,Preposition 'about' ke baad gerund lagta hai: about buying.
+lessons,question-tags,1,"Question tag sentence ke aakhir mein laga chhota sa question hai. Ise kisi baat ko confirm karne ya haami lene ke liye lagate hain, jaise Hindi mein 'hai na?'."
+lessons,question-tags,2,Positive sentence ke saath negative tag aur negative sentence ke saath positive tag lagta hai.
+lessons,question-tags,3,"Sentence ka helping verb (is, are, can, will, has...) dohrao aur pronoun lagao. Helping verb na ho to do, does ya did lagao."
+lessons,question-tags,5,"Riya doctor hai, hai na?"
+lessons,question-tags,6,"Tumhein coffee pasand nahin hai, hai na?"
+lessons,question-tags,7,"Arjun ne achha khela, hai na?"
+lessons,question-tags,8,"Mujhe der ho gayi hai, hai na?"
+lessons,question-tags,9,"Har sentence ke saath 'isn't it?' mat lagao. 'You are coming, aren't you?' bolo, 'You are coming, isn't it?' nahin."
+questions,question-tags,1,"Sentence positive hai aur usmein 'is' hai, isliye tag hoga 'isn't she'."
+questions,question-tags,2,"Present simple mein helping verb nahin hai, isliye 'do' lagega. Positive sentence -> 'don't you'."
+questions,question-tags,3,"Sentence negative hai aur usmein 'can' hai, isliye tag positive hoga: can they."
+questions,question-tags,4,"'went' past simple hai aur helping verb nahin hai, isliye 'did' lagega. Positive sentence -> 'didn't he'."
+questions,question-tags,5,"Helping verb 'has' hai, isliye tag hoga 'hasn't she'."
+questions,question-tags,6,"Verb 'are' hai aur subject 'you' hai, isliye tag hoga 'aren't you'."
+questions,question-tags,7,"Tag ka pronoun subject se mel khaana chahiye. Arjun ladka hai, isliye 'won't he?' hoga."
+questions,question-tags,8,"Sentence mein 'it is' hai aur woh positive hai, isliye tag hoga 'isn't it'."
+questions,question-tags,9,'I am' wale sentence ka negative tag 'aren't I' hota hai.
+questions,question-tags,10,'there is' wale sentence ke tag mein bhi 'there' aata hai: isn't there.
+questions,question-tags,11,"'never' se sentence negative ban jaata hai, isliye tag positive hoga: does he."
+questions,question-tags,12,'Let's' wale sentence ke saath tag 'shall we' lagta hai.
+questions,question-tags,13,"'Nobody' negative hai, isliye tag positive hoga, aur nobody/everyone ke liye 'they' lagta hai."
+questions,question-tags,14,"'enjoyed' past simple hai, isliye 'did' lagega. Tag mein 'everyone' ke liye 'they' aata hai."
+questions,question-tags,15,"Helping verb 'had' hai, isliye tag hoga 'hadn't they'."
+lessons,common-mistakes,1,"Jo shabd verb ke matlab mein pehle se shaamil hai, use dobara mat jodo. 'discuss the plan' bolo, 'discuss about the plan' nahin. 'return' bolo, 'return back' nahin."
+lessons,common-mistakes,2,"Kitna time, uske liye 'for' aur shuruaat ke time ke liye 'since' lagate hain: for two years, since 2020."
+lessons,common-mistakes,3,"know, own aur have (maalik hone ke matlab mein) jaise verbs -ing form mein nahin aate. 'I have a car' aur 'He knows the answer' bolo."
+lessons,common-mistakes,5,Humne exam ke timetable par baat ki. ('discussed about' nahin)
+lessons,common-mistakes,6,Riya teen saal se Delhi mein reh rahi hai. ('since three years' nahin)
+lessons,common-mistakes,7,Yeh mera cousin (chachera bhai) Ankit hai. ('cousin brother' nahin)
+lessons,common-mistakes,8,Please Monday tak jawaab dein. ('revert back' nahin)
+lessons,common-mistakes,9,'Prepone' sirf India mein use hota hai. Formal English mein 'bring forward' bolo: The meeting has been brought forward to 2 p.m.
+questions,common-mistakes,1,'discuss' ke baad seedha object aata hai. 'about' ya 'on' mat lagao.
+questions,common-mistakes,2,"'two years' kitna time hai, woh batata hai, isliye 'for' lagega."
+questions,common-mistakes,3,'know' -ing form mein nahin aata. Present simple lagao: knows.
+questions,common-mistakes,4,"'have' ka matlab jab 'maalik hona' ho, to uska -ing form nahin aata: I have a car."
+questions,common-mistakes,5,'One of' ke baad plural noun aata hai: one of my friends.
+questions,common-mistakes,6,"English mein ladka ho ya ladki, dono ke liye sirf 'cousin' bolte hain. 'cousin sister' standard English nahin hai."
+questions,common-mistakes,7,"'return' ka matlab hi 'wapas aana' hai, isliye 'back' ki zaroorat nahin."
+questions,common-mistakes,8,"'five years' kitna time hai, woh batata hai, isliye 'since' ki jagah 'for' lagega."
+questions,common-mistakes,9,'own' -ing form mein nahin aata: owns.
+questions,common-mistakes,10,'bring forward' ka matlab hai pehle ke time par karna. 'postpone' aur 'push back' ka matlab baad mein karna hai.
+questions,common-mistakes,11,Past se ab tak chal rahi situation ke liye present perfect lagta hai: have known. 'know' ka -ing form nahin hota.
+questions,common-mistakes,12,'One of' + plural noun (friends) + singular verb (is).
+questions,common-mistakes,13,'discuss' ke baad 'about' ya 'on' nahin lagta.
+questions,common-mistakes,14,"'since' ke saath present perfect (continuous) lagta hai, 'is living' ya 'lives' nahin."
+questions,common-mistakes,15,'get back to you' ka matlab hai baad mein jawaab dena. 'revert back' aur 'return back' mein 'back' ka matlab dohraaya gaya hai.

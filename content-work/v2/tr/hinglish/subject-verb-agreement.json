@@ -1,0 +1,833 @@
+{
+ "title": "Subject-Verb Agreement: sahi mel",
+ "lesson": {
+  "1": "Verb ko us person ya cheez se match karna hota hai jiske baare mein sentence hai (yaani subject). Ek person ya cheez ke saath 'is', 'was', 'has', ya '-s' wala verb lagta hai: Riya plays. Ek se zyada ke saath 'are', 'were', 'have', aur bina '-s' ka verb: the boys play.",
+  "2": "he, she, it, Riya, my phone jaise ek person ya cheez ke saath is, was, has, plays: My phone is new.",
+  "3": "we, you, they, the boys, Riya and Arjun ke saath are, were, have, play: Riya and Arjun are good friends.",
+  "4": "Pehle asli subject dhoondo. 'The box of sweets is on the table' mein subject 'box' hai, 'sweets' nahi. 'of the ...', 'in the ...', 'along with' aur 'as well as' jaise extra words beech mein aa jaate hain, par subject nahi badalte.",
+  "5": "'and' se jude do subjects ek se zyada bante hain: Riya and Arjun are. 'either ... or' aur 'neither ... nor' mein verb ke paas wala subject dekho: Neither Riya nor her brothers are ready.",
+  "6": "Kuch subjects ke saath hamesha 'is', 'has' ya '-s' wala verb lagta hai: 'each', 'every', 'everyone', 'everybody', 'nobody' aur 'one of my friends'. 'news', 'Mathematics' aur 'Physics' jaise subjects, aur paise, time ya doori ki ek amount ke saath bhi: Ten kilometres is a long walk.",
+  "7": "each student, everyone, one of my friends ke saath ek wala verb, jaise is, has, lives: Everyone in my class has a phone.",
+  "8": "Riya aur Arjun achhe dost hain.",
+  "9": "Har student ke paas library card hai.",
+  "10": "Na teacher late aaye, na hi students.",
+  "11": "Mera ek dost Pune mein rehta hai.",
+  "12": "Results ke baare mein khabar achhi hai.",
+  "13": "Sabse paas wale word se dhokha mat khao. 'The price of onions is high' bolo, 'The price of onions are high' nahi. Price ek cheez hai.",
+  "14": "'People' aur 'children' ka matlab pehle se hi ek se zyada hai, '-s' ke bina bhi. 'People are waiting' bolo, 'People is waiting' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "Riya ek person hai ('she'), aur 'every morning' roz ki aadat hai, isliye verb mein '-s' lagta hai: 'drinks'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'drink' 'I', 'you', 'we', 'they' ke liye hai. Riya ek person hai.",
+    "C": "'drinking' se pehle 'is' chahiye, aur iska matlab hai abhi. 'Every morning' aadat hai."
+   }
+  },
+  "2": {
+   "why": "'Children' ka matlab pehle se hi ek se zyada bachche hai, isliye verb 'are' hai: the children are playing.",
+   "wrong": {
+    "B": "'is' ek person ya cheez ke liye hai. 'Children' matlab bahut saare, '-s' ke bina bhi.",
+    "C": "'was' ek person ya cheez ke liye hai. 'Children' bahut saare hain, to past mein 'were' hota.",
+    "D": "'has' ek person ke liye hai, aur yahan 'playing' se pehle nahi aa sakta. 'are' lagao."
+   }
+  },
+  "3": {
+   "why": "Arjun and his sister do log hain jo and se jude hain, isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek person ke liye hai. Arjun and his sister do log hain.",
+    "B": "'was' ek person ke liye hai, aur past ki baat karta hai. Do logon ke liye 'are' chahiye.",
+    "D": "'has' ka matlab kuch hona (owning) hai, aur yeh ek person ke liye hai. Yahan 'are' chahiye."
+   }
+  },
+  "4": {
+   "why": "'Everyone' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai: everyone loves.",
+   "wrong": {
+    "A": "Bina '-s' wala 'love' 'they' ke liye hai. 'Everyone' he ya she ki tarah chalta hai, isliye '-s' lagao.",
+    "C": "'are' ek se zyada ke liye hai, aur 'love' ek feeling hai, isliye yahan '-ing' nahi lagate.",
+    "D": "'have' ek se zyada ke liye hai. 'Everyone' he ya she ki tarah chalta hai, to 'has' hota."
+   }
+  },
+  "5": {
+   "why": "'One of' group mein se ek ko chunta hai. Group mein '-s' hai ('friends'), par verb ek ke liye hai: 'lives'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'live' bahut saaron ke saath jaata hai. Subject ek friend hai, isliye 'lives' bolo.",
+    "B": "'one of' ke baad group mein '-s' chahiye: 'one of my friends'.",
+    "D": "Yahan do cheezein theek karni hain: 'one of my friends' bolo, aur ek ke liye verb 'lives' hai."
+   }
+  },
+  "6": {
+   "why": "Asli subject 'box' hai, jo ek cheez hai. 'Of sweets' bas batata hai andar kya hai, isliye: 'is'.",
+   "wrong": {
+    "A": "'are' 'sweets' se match karta hai, par 'sweets' subject nahi hai. Box ek cheez hai.",
+    "B": "'were' ek se zyada ke liye hai, aur past ki baat karta hai. Box ek cheez hai.",
+    "C": "'have' ek se zyada ke liye hai aur owning ka matlab deta hai. Box kahan hai, yeh batane ke liye 'is' lagao."
+   }
+  },
+  "7": {
+   "why": "Asli subject 'price' hai, ek cheez. 'Of these mangoes' isse nahi badalta, isliye 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'these' theek hai: 'mangoes' ek se zyada hain. mangoes ke baad wala verb dekho.",
+    "B": "'mangoes' theek hai, par yeh subject nahi hai. 'price' ka verb dekho.",
+    "D": "'high' theek hai: yeh price ke baare mein batata hai. 'very' se pehle wala verb check karo."
+   }
+  },
+  "8": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. Her brothers ek se zyada hain, isliye: 'are'.",
+   "wrong": {
+    "A": "'is' 'Riya' se match karta hai, par verb paas wale subject, 'her brothers', ke hisaab se chalta hai.",
+    "B": "'was' ek ke liye hai aur 'Riya' se match karta hai. Paas wale subject, 'her brothers', ko 'are' chahiye.",
+    "D": "'has' 'ready' se pehle nahi aa sakta, aur yeh ek ke liye hai. Her brothers ko 'are' chahiye."
+   }
+  },
+  "9": {
+   "why": "'either ... or' mein verb paas wale subject se match karta hai. My uncle ek person hai, isliye: 'is coming'.",
+   "wrong": {
+    "B": "'are' 'my parents' se match karta hai, par verb paas wale subject, 'my uncle', ke hisaab se chalta hai.",
+    "C": "'were' ek se zyada ke liye hai, past mein. Paas wala subject, 'my uncle', ek hai.",
+    "D": "'have' yahan 'coming' se pehle nahi aa sakta, aur yeh ek se zyada ke liye hai. 'is' lagao."
+   }
+  },
+  "10": {
+   "why": "'Each' matlab har ek, alag alag, isliye verb ek ke liye hai: 'has'. 'of the' ke baad group mein '-s' rehta hai: 'players'.",
+   "wrong": {
+    "B": "'have' bahut saaron ke saath jaata hai, par 'each' matlab ek-ek karke. 'has' bolo.",
+    "C": "'each of the' ke baad group mein '-s' chahiye: 'the players'.",
+    "D": "Yahan do cheezein theek karni hain: group mein '-s' chahiye ('players'), aur 'each' ke saath 'has' lagta hai."
+   }
+  },
+  "11": {
+   "why": "'Mathematics' ke end mein '-s' hai, par yeh ek subject hai, isliye 'is' lagta hai, 'Physics' aur 'Economics' ki tarah.",
+   "wrong": {
+    "A": "'Mathematics' theek hai. Iske end mein '-s' hai, par yeh ek subject hai. Verb check karo.",
+    "C": "'my' theek hai: yeh batata hai kiska subject. 'Mathematics' ke baad wala verb dekho.",
+    "D": "'favourite' theek hai: yeh subject ke baare mein batata hai. Verb dekho."
+   }
+  },
+  "12": {
+   "why": "'News' ke end mein '-s' hai, par yeh ek cheez hai jiska plural nahi hota, isliye 'was' lagta hai. 'Results' subject nahi hai.",
+   "wrong": {
+    "A": "'were' 'results' se match karta hai, par subject 'news' hai, jiske saath hamesha 'is' ya 'was' lagta hai.",
+    "B": "'are' 'results' se match karta hai, par subject 'news' hai, aur uske saath 'is' ya 'was' lagta hai.",
+    "D": "'have been' ek se zyada ke liye hai. 'News' ek cheez hai, to 'has been' hota."
+   }
+  },
+  "13": {
+   "why": "'Every' har ek ladke ko alag dekhta hai, isliye noun mein '-s' nahi aur verb ek ke liye hai: every boy has.",
+   "wrong": {
+    "A": "'have' ek se zyada ke liye hai. Every boy matlab har ek, isliye 'has' bolo.",
+    "B": "'every' ke baad noun single rehta hai: 'every boy', 'every boys' nahi.",
+    "C": "'are' bahut saaron ke liye hai, aur kisi cheez ka hona abhi chal raha kaam nahi hai. 'has' bolo."
+   }
+  },
+  "14": {
+   "why": "Ten kilometres doori ki ek amount hai, isliye ise ek cheez maan kar 'is' lagate hain.",
+   "wrong": {
+    "A": "'kilometres' ki wajah se 'are' theek lagta hai, par doori ki ek amount ke saath 'is' lagta hai.",
+    "C": "'were' ek se zyada ke liye hai, aur past ki baat karta hai. Ek doori, abhi ki baat: 'is'.",
+    "D": "'have' yahan fit nahi hota: hum bata rahe hain ki doori kya hai. 'is' lagao."
+   }
+  },
+  "15": {
+   "why": "'Along with her students' extra hai. Asli subject 'the teacher' hai, ek person, isliye 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'teacher' theek hai: wahi asli subject hai. Uske saath wala verb dekho.",
+    "B": "'students' theek hai, par yeh commas ke beech wale extra part mein hai. Verb check karo.",
+    "D": "'going' 'is' ya 'are' ke baad theek hai. Iske theek pehle wala word dekho."
+   }
+  },
+  "16": {
+   "why": "Asli subject 'the spices' hai, ek se zyada cheezein, isliye verb 'are' hai.",
+   "wrong": {
+    "B": "'is' 'biryani' se match karta hai, par subject spices hai, aur woh bahut saare hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Spices ek se zyada hain, isliye 'are' lagao."
+   }
+  },
+  "17": {
+   "why": "Riya and her brother do log hain jo and se jude hain, isliye verb mein '-s' nahi: 'make'.",
+   "wrong": {
+    "B": "'-s' ek person ke liye hai. Riya and her brother do log hain.",
+    "C": "'is' ek person ke liye hai, aur 'every Sunday' aadat hai, abhi ki baat nahi."
+   }
+  },
+  "18": {
+   "why": "This pressure cooker ek cheez hai ('it'), isliye 'have' nahi, 'has' bolte hain.",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' ya bahut saari cheezon ke liye hai. Cooker ek cheez hai.",
+    "C": "'are' ek se zyada ke liye hai, aur iska matlab owning nahi hota. 'has' lagao."
+   }
+  },
+  "19": {
+   "why": "Asli subject 'taste' hai, ek cheez. 'Of these pickles' extra hai, isliye 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'taste' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "B": "'these' theek hai: 'pickles' ek se zyada hain. pickles ke baad wala verb dekho.",
+    "C": "'pickles' theek hai, par yeh subject nahi hai. 'taste' ka verb dekho."
+   }
+  },
+  "20": {
+   "why": "'Everyone' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai: everyone has to bring.",
+   "wrong": {
+    "B": "'have' 'they' ke saath jaata hai. 'Everyone' he ya she ki tarah chalta hai, isliye 'has' bolo.",
+    "C": "'are' ek se zyada ke liye hai. 'Everyone' ke saath 'is' ya 'has' lagta hai."
+   }
+  },
+  "21": {
+   "why": "'fills' ka match the smell se hai, jo ek cheez hai, isliye '-s' laga hai. 'Of fresh rotis' bas batata hai kaisi smell.",
+   "wrong": {
+    "A": "'rotis' verb ke theek pehle hai, par yeh bas batata hai kiski smell hai.",
+    "C": "'kitchen' woh jagah hai jo bhar rahi hai, bharne wali cheez nahi."
+   }
+  },
+  "22": {
+   "why": "'Along with my aunts' extra hai. Asli subject 'Dadi' hai, ek person, isliye verb mein '-s' lagta hai: 'cooks'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'cook' 'my aunts' se match karta hai, par asli subject 'Dadi' hai, ek person.",
+    "B": "'are' 'my aunts' se match karta hai, par asli subject 'Dadi' hai, aur woh ek person hain.",
+    "C": "'have' 'my aunts' se match karta hai, par Dadi ek person hain, to 'has' cooked hota."
+   }
+  },
+  "23": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. His helpers ek se zyada hain, isliye: 'speak'.",
+   "wrong": {
+    "B": "'speaks' 'the chef' se match karta hai, par verb paas wale subject, 'his helpers', ke hisaab se chalta hai.",
+    "C": "'is' ek person ke liye hai. Paas wala subject, 'his helpers', ek se zyada hai."
+   }
+  },
+  "24": {
+   "why": "These earphones ek se zyada cheezein hain, isliye 'cost' mein '-s' nahi: 'they cost'.",
+   "wrong": {
+    "A": "'-s' ek cheez ke liye hai. 'Earphones' mein '-s' hai aur matlab ek se zyada.",
+    "C": "'is' ek cheez ke liye hai, aur price abhi chal raha koi kaam nahi hai."
+   }
+  },
+  "25": {
+   "why": "Ananya ek person hai ('she'), aur channel uska hai, isliye 'have' ki jagah 'has'.",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' ke liye hai. Ananya ek person hai, isliye 'has' lagao.",
+    "B": "'having' yahan akela verb nahi ban sakta. Kisi cheez ke hone ke liye 'has' lagao."
+   }
+  },
+  "26": {
+   "why": "and se jude laptop aur phone do cheezein hain, isliye verb 'are' hai.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. Laptop aur phone do cheezein hain.",
+    "C": "'was' past mein ek cheez ke liye hai. 'Right now' aur do cheezon ke liye 'are' chahiye."
+   }
+  },
+  "27": {
+   "why": "Asli subject 'the apps' hai, ek se zyada, isliye verb 'are' hai. 'On my phone' bas batata hai kahan.",
+   "wrong": {
+    "A": "'is' 'phone' se match karta hai, par subject apps hai, aur woh bahut saare hain.",
+    "C": "'was' past mein ek cheez ke liye hai. Apps bahut saare hain, aur yeh har hafte hota hai."
+   }
+  },
+  "28": {
+   "why": "'One of my friends' matlab ek person, isliye verb mein '-s' lagta hai: 'writes'.",
+   "wrong": {
+    "A": "'One' theek hai: yeh dikhata hai ki baat ek friend ki hai. Verb dekho.",
+    "B": "'friends' theek hai: 'one of my' ke baad group mein '-s' hota hai. Verb check karo.",
+    "D": "'startup' theek hai: yeh batata hai friend kahan kaam karta hai. Verb check karo."
+   }
+  },
+  "29": {
+   "why": "'Every' har ek student ko alag dekhta hai, isliye noun mein '-s' nahi aur verb ek ke liye hai: 'has'.",
+   "wrong": {
+    "A": "'every' ke baad noun single rehta hai: 'every student', 'every students' nahi.",
+    "B": "'have' ek se zyada ke liye hai. Every student matlab har ek, isliye 'has' bolo.",
+    "C": "'are' bahut saaron ke liye hai, aur kisi cheez ka hona abhi chal raha kaam nahi hai. 'has' bolo."
+   }
+  },
+  "30": {
+   "why": "'either ... or' mein verb paas wale subject se match karta hai. The cables ek se zyada hain, isliye: 'are causing'.",
+   "wrong": {
+    "B": "'is' 'the router' se match karta hai, par verb paas wale subject, 'the cables', ke hisaab se chalta hai.",
+    "C": "'has' 'causing' se pehle nahi aa sakta. Paas wale subject, 'the cables', ko 'are' chahiye."
+   }
+  },
+  "31": {
+   "why": "Asli subject 'list' hai, ek cheez. 'Of passwords on your laptop' extra hai, isliye 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'list' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "B": "'passwords' theek hai, par yeh subject nahi hai. 'list' ka verb dekho.",
+    "C": "'laptop' theek hai: yeh batata hai passwords kahan hain. Verb check karo."
+   }
+  },
+  "32": {
+   "why": "'My strengths' mein '-s' hai aur matlab ek se zyada, isliye verb 'are' hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Strengths matlab ek se zyada.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Strengths ek se zyada hain, isliye 'are' lagao."
+   }
+  },
+  "33": {
+   "why": "The HR manager ek person hai, aur yeh har Monday hota hai, isliye verb mein '-s' lagta hai: 'takes'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'take' 'I', 'you', 'we', 'they' ke liye hai. HR manager ek person hai.",
+    "B": "'taking' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "34": {
+   "why": "Imran and Priya do log hain jo and se jude hain, isliye 'has' nahi, 'have' bolte hain.",
+   "wrong": {
+    "B": "'has' ek person ke liye hai. Imran and Priya do log hain.",
+    "C": "'having' se pehle 'are' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "35": {
+   "why": "'Each' matlab ek-ek karke, isliye noun mein '-s' nahi aur verb ek ke liye hai: 'gets'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'get' bahut saaron ke saath jaata hai. Each candidate ek person hai, isliye 'gets' bolo.",
+    "C": "'each' ke baad noun single rehta hai: 'each candidate', 'each candidates' nahi."
+   }
+  },
+  "36": {
+   "why": "Asli subject 'the questions' hai, ek se zyada. 'In the HR round' extra hai, isliye 'was' ki jagah 'were' aayega.",
+   "wrong": {
+    "A": "'questions' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "B": "'HR' theek hai: yeh batata hai kaunsa round. 'questions' ka verb dekho.",
+    "C": "'round' theek hai, par yeh subject nahi hai. 'questions' ka verb dekho."
+   }
+  },
+  "37": {
+   "why": "'Nobody' matlab ek bhi insaan nahi, isliye yeh he ya she ki tarah chalta hai: nobody has.",
+   "wrong": {
+    "A": "'have' 'they' ke liye hai. 'Nobody' he ya she ki tarah chalta hai, isliye 'has' lagao.",
+    "B": "'are' ek se zyada ke liye hai, aur iska matlab owning nahi hota. 'has' lagao."
+   }
+  },
+  "38": {
+   "why": "'As well as my marks' extra hai. Asli subject 'my experience' hai, ek cheez, isliye: 'makes'.",
+   "wrong": {
+    "B": "'make' 'marks' se match karta hai, par asli subject 'my experience' hai, ek cheez.",
+    "C": "'are' 'marks' se match karta hai, par subject 'my experience' hai, aur woh ek cheez hai."
+   }
+  },
+  "39": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. My brothers ek se zyada hain, isliye: 'work'.",
+   "wrong": {
+    "A": "'works' 'my father' se match karta hai, par verb paas wale subject, 'my brothers', ke hisaab se chalta hai.",
+    "C": "'is' ek person ke liye hai, par paas wala subject, 'my brothers', ek se zyada hai."
+   }
+  },
+  "40": {
+   "why": "Plants ek se zyada hain, aur yeh ek fact hai, isliye 'need' mein '-s' nahi.",
+   "wrong": {
+    "A": "'-s' ek cheez ke liye hai. Plants bahut saare hain, isliye '-s' nahi.",
+    "B": "'needing' akela verb nahi ban sakta. Fact ke liye simple verb chahiye: 'need'."
+   }
+  },
+  "41": {
+   "why": "The human heart ek cheez hai ('it'), isliye 'have' ki jagah 'has'.",
+   "wrong": {
+    "B": "'have' 'I', 'you', 'we', 'they' ya bahut saari cheezon ke liye hai. Heart ek hai.",
+    "C": "'are' ek se zyada ke liye hai, aur iska matlab parts hona nahi hota. 'has' lagao."
+   }
+  },
+  "42": {
+   "why": "'Physics' ke end mein '-s' hai, par yeh ek subject hai, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'-s' ki wajah se 'are' theek lagta hai, par 'Physics' ek subject hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. 'Physics' ek subject hai, isliye 'is' lagao."
+   }
+  },
+  "43": {
+   "why": "Asli subject 'the planets' hai, ek se zyada, isliye 'move' mein '-s' nahi. 'In our solar system' extra hai.",
+   "wrong": {
+    "A": "'moves' 'solar system' se match karta hai, par subject planets hai, aur woh bahut saare hain.",
+    "B": "'is' ek cheez ke liye hai. Planets bahut saare hain, aur yeh ek fact hai."
+   }
+  },
+  "44": {
+   "why": "'Each' matlab ek-ek student, isliye verb ek ke liye hai: 'has'.",
+   "wrong": {
+    "A": "'Each' theek hai: iska matlab har ek student. Verb dekho.",
+    "B": "'students' theek hai: 'each of the' ke baad group mein '-s' hota hai. Verb check karo.",
+    "D": "'microscope' theek hai: yeh woh cheez hai jo har ek ke paas hai. Verb check karo."
+   }
+  },
+  "45": {
+   "why": "The scientists ek se zyada hain, isliye verb 'are' hai: 'are testing'. 'At ISRO' bas batata hai kahan.",
+   "wrong": {
+    "B": "'is' 'ISRO' se match karta hai, par asli subject 'the scientists' hai, ek se zyada.",
+    "C": "'testing' se pehle 'are' chahiye. Uske bina sentence mein poora verb nahi hai."
+   }
+  },
+  "46": {
+   "why": "'Like other mammals' extra hai. Asli subject 'a bat' hai, ek jaanwar, isliye verb mein '-s' lagta hai: 'gives'.",
+   "wrong": {
+    "A": "'give' 'mammals' se match karta hai, par asli subject 'a bat' hai, ek jaanwar.",
+    "C": "'are' 'mammals' se match karta hai, par bat ek jaanwar hai, aur yeh ek fact hai."
+   }
+  },
+  "47": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. The planets ek se zyada hain, isliye: 'make'.",
+   "wrong": {
+    "A": "'Moon' subject ke roop mein theek hai. Par verb paas wale subject, 'planets', ke hisaab se chalta hai.",
+    "B": "'planets' theek hai: yahi paas wala subject hai. Iske baad wala verb check karo.",
+    "D": "'light' theek hai: yeh woh cheez hai jo woh nahi banate. Verb dekho."
+   }
+  },
+  "48": {
+   "why": "The players ek se zyada hain, aur yesterday past hai, isliye verb 'were' hai.",
+   "wrong": {
+    "B": "'was' ek person ke liye hai. Players bahut saare hain, isliye 'were' lagao.",
+    "C": "'has' yahan 'tired' se pehle nahi aa sakta. Past mein bahut saare players ke liye 'were' bolo."
+   }
+  },
+  "49": {
+   "why": "Our captain ek person hai, aur 'always' aadat dikhata hai, isliye verb mein '-s' lagta hai: 'bats'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'bat' 'I', 'you', 'we', 'they' ke liye hai. Captain ek person hai.",
+    "C": "'batting' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "50": {
+   "why": "Rahul and Imran do log hain jo and se jude hain, isliye verb 'are' hai.",
+   "wrong": {
+    "B": "'is' ek person ke liye hai. Rahul and Imran do log hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Do logon ke liye 'are' chahiye."
+   }
+  },
+  "51": {
+   "why": "'Every player' matlab har ek player, isliye verb ek ke liye hai: 'has'.",
+   "wrong": {
+    "A": "'Every' theek hai: iska matlab har ek player. Verb dekho.",
+    "B": "'player' theek hai: every ke baad noun single rehta hai. Verb check karo.",
+    "C": "'team' theek hai: yeh batata hai kaunse players. Iske baad wala verb dekho."
+   }
+  },
+  "52": {
+   "why": "Asli subject 'the fans' hai, ek se zyada, isliye 'are' shouting bolte hain. 'In the stadium' bas batata hai kahan.",
+   "wrong": {
+    "A": "'is' 'stadium' se match karta hai, par subject fans hai, aur woh bahut saare hain.",
+    "C": "'was' ek person ya cheez ke liye hai. Fans bahut saare hain."
+   }
+  },
+  "53": {
+   "why": "'One of the umpires' matlab ek person, isliye verb 'is' hai. 'of the' ke baad group mein '-s' rehta hai.",
+   "wrong": {
+    "A": "'are' 'umpires' se match karta hai, par subject unmein se ek hai, isliye 'is' lagao.",
+    "B": "'one of the' ke baad group mein '-s' chahiye: 'one of the umpires'."
+   }
+  },
+  "54": {
+   "why": "Three hours yahan time ki ek amount hai, isliye ise ek cheez maan kar 'is' lagate hain.",
+   "wrong": {
+    "B": "'hours' ki wajah se 'are' theek lagta hai, par time ki ek amount ke saath 'is' lagta hai.",
+    "C": "'were' ek se zyada ke liye hai, aur past ki baat karta hai. Time ki ek amount ke saath 'is'."
+   }
+  },
+  "55": {
+   "why": "'As well as the bowlers' extra hai. Asli subject 'the captain' hai, ek person, isliye 'were' ki jagah 'was' aayega.",
+   "wrong": {
+    "A": "'captain' theek hai: wahi asli subject hai. Uska verb dekho.",
+    "B": "'bowlers' theek hai, par yeh commas ke beech wale extra part mein hai. Verb check karo.",
+    "D": "'pitch' theek hai: yeh woh cheez hai jo unhe pasand aayi. Verb dekho."
+   }
+  },
+  "56": {
+   "why": "My hostel room ek cheez hai ('it'), isliye 'have' ki jagah 'has'.",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' ya bahut saari cheezon ke liye hai. Room ek hai.",
+    "C": "'are' ek se zyada ke liye hai, aur iska matlab kuch hona nahi hota. 'has' lagao."
+   }
+  },
+  "57": {
+   "why": "Asli subject 'the samosas' hai, ek se zyada, isliye 'cost' mein '-s' nahi.",
+   "wrong": {
+    "B": "'costs' 'canteen' se match karta hai, par subject samosas hai, aur woh bahut saare hain.",
+    "C": "'is' aur 'cost' saath nahi aa sakte. Samosas ke liye bas cost chahiye."
+   }
+  },
+  "58": {
+   "why": "Meera and Fatima do log hain jo and se jude hain, isliye verb 'are' hai.",
+   "wrong": {
+    "A": "'is' ek person ke liye hai. Meera and Fatima do log hain.",
+    "C": "'was' ek person ke liye hai. and se jude do logon ke liye 'are' chahiye."
+   }
+  },
+  "59": {
+   "why": "'Everybody' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai: 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'Everybody' subject ke roop mein theek hai. Par yeh 'he' ki tarah chalta hai, isliye verb check karo.",
+    "B": "'my' theek hai: yeh batata hai kiski 'class'. class ke baad wala verb dekho.",
+    "C": "'class' theek hai: yeh batata hai kaun log. Iske baad wala verb dekho."
+   }
+  },
+  "60": {
+   "why": "'Economics' ke end mein '-s' hai, par yeh ek subject hai, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'-s' ki wajah se 'are' theek lagta hai, par 'Economics' ek subject hai.",
+    "B": "'have' ek se zyada ke liye hai aur owning ka matlab deta hai. 'Economics' ek subject hai: 'is'."
+   }
+  },
+  "61": {
+   "why": "Asli subject 'the students' hai, ek se zyada, isliye verb 'are' hai. 'In the last row' bas batata hai kahan.",
+   "wrong": {
+    "B": "'is' 'row' se match karta hai, par subject students hai, aur woh bahut saare hain.",
+    "C": "'talks' mein ek ke liye '-s' hai, par students bahut saare hain, to 'talk' hota."
+   }
+  },
+  "62": {
+   "why": "'either ... or' mein verb paas wale subject se match karta hai. The teachers ek se zyada hain, isliye: 'are going'.",
+   "wrong": {
+    "A": "'is' 'the principal' se match karta hai, par verb paas wale subject, 'the teachers', ke hisaab se chalta hai.",
+    "C": "'has' yahan 'going' se pehle nahi aa sakta. Teachers ke liye 'are' chahiye."
+   }
+  },
+  "63": {
+   "why": "Asli subject 'the marks' hai, ek se zyada. 'Of every student in our class' extra hai, isliye 'is' ki jagah 'are' aayega.",
+   "wrong": {
+    "A": "'marks' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "B": "'student' theek hai: every ke baad noun single rehta hai. Verb dekho.",
+    "D": "'board' theek hai: yeh batata hai kahan. 'on' se pehle wala verb dekho."
+   }
+  },
+  "64": {
+   "why": "Our manager ek person hai, aur yeh roz ki aadat hai, isliye verb mein '-s' lagta hai: 'reads'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'read' 'I', 'you', 'we', 'they' ke liye hai. Manager ek person hai.",
+    "C": "'reading' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "65": {
+   "why": "Lakshmi and Joseph do log hain jo and se jude hain, isliye verb 'are' hai.",
+   "wrong": {
+    "A": "'is' ek person ke liye hai. Lakshmi and Joseph do log hain.",
+    "C": "'was' ek person ke liye hai. and se jude do logon ke liye 'are' chahiye."
+   }
+  },
+  "66": {
+   "why": "My salary ek cheez hai ('it'), aur yeh har mahine hota hai, isliye 'come' mein '-s' lagta hai: 'comes'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'come' 'I', 'you', 'we', 'they' ke liye hai. My salary ek cheez hai.",
+    "B": "'coming' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "67": {
+   "why": "Asli subject 'the reports' hai, ek se zyada, isliye verb 'are' hai. 'On Joseph's desk' bas batata hai kahan.",
+   "wrong": {
+    "B": "'is' 'desk' se match karta hai, par subject reports hai, aur woh bahut saari hain.",
+    "C": "'has' 'ready' se pehle nahi aa sakta. Bahut saari reports ke liye 'are' lagao."
+   }
+  },
+  "68": {
+   "why": "'Everyone' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai: everyone has.",
+   "wrong": {
+    "A": "'have' 'they' ke saath jaata hai. 'Everyone' he ya she ki tarah chalta hai, isliye 'has' bolo.",
+    "C": "'are' ek se zyada ke liye hai. 'Everyone' ke saath 'is' ya 'has' lagta hai."
+   }
+  },
+  "69": {
+   "why": "Asli subject 'the rules' hai, ek se zyada. 'For new staff' extra hai, isliye 'is' ki jagah 'are' aayega.",
+   "wrong": {
+    "A": "'leave' theek hai: yeh batata hai kaunse 'rules'. rules ka verb check karo.",
+    "B": "'rules' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "C": "'staff' theek hai, par yeh subject nahi hai. 'rules' ka verb dekho."
+   }
+  },
+  "70": {
+   "why": "Five hundred rupees paison ki ek amount hai, isliye ise ek cheez maan kar 'is' lagate hain.",
+   "wrong": {
+    "A": "'rupees' ki wajah se 'are' theek lagta hai, par paison ki ek amount ke saath 'is' lagta hai.",
+    "B": "'were' ek se zyada ke liye hai, aur past ki baat karta hai. Ek amount ke saath 'is' lagta hai."
+   }
+  },
+  "71": {
+   "why": "'either ... or' mein verb paas wale subject se match karta hai. His colleagues ek se zyada hain, isliye: 'have'.",
+   "wrong": {
+    "B": "'has' 'Ravi' se match karta hai, par verb paas wale subject, 'his colleagues', ke hisaab se chalta hai.",
+    "C": "'is' ek person ke liye hai, aur kisi cheez ka hona abhi chal raha kaam nahi hai. 'have' lagao."
+   }
+  },
+  "72": {
+   "why": "Asli subject 'the songs' hai, ek se zyada, isliye verb 'are' hai. 'In this film' bas batata hai kahan.",
+   "wrong": {
+    "A": "'is' 'film' se match karta hai, par subject songs hai, aur woh bahut saare hain.",
+    "C": "'was' ek cheez ke liye hai. Songs bahut saare hain."
+   }
+  },
+  "73": {
+   "why": "My cousin ek person hai, isliye 'watch' mein '-es' lagta hai: 'watches'.",
+   "wrong": {
+    "A": "Bina '-es' wala 'watch' 'I', 'you', 'we', 'they' ke liye hai. My cousin ek person hai.",
+    "B": "'watching' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "74": {
+   "why": "Shreya and her friends ek se zyada log hain, and se jude, isliye 'have' bolte hain.",
+   "wrong": {
+    "B": "'has' ek person ke liye hai. Shreya and her friends bahut saare hain.",
+    "C": "'having' akela verb nahi ban sakta. Tickets hone ke liye 'have' lagao."
+   }
+  },
+  "75": {
+   "why": "Asli subject 'story' hai, ek cheez. 'Of these two brothers' extra hai, isliye 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'story' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "B": "'two' theek hai: 'brothers' do hain. brothers ke baad wala verb dekho.",
+    "C": "'brothers' theek hai, par yeh subject nahi hai. 'story' ka verb dekho."
+   }
+  },
+  "76": {
+   "why": "'Each' matlab ek-ek actor, isliye verb ek ke liye hai: 'has'.",
+   "wrong": {
+    "A": "'have' bahut saaron ke saath jaata hai, par 'each' matlab ek-ek karke. 'has' bolo.",
+    "C": "'are' bahut saaron ke liye hai, aur fans hona abhi chal raha kaam nahi hai. 'has' lagao."
+   }
+  },
+  "77": {
+   "why": "'Nobody' matlab ek bhi insaan nahi, isliye yeh he ya she ki tarah chalta hai: nobody likes.",
+   "wrong": {
+    "A": "Bina '-s' wala 'like' 'they' ke saath jaata hai. 'Nobody' he ya she ki tarah chalta hai, isliye '-s' lagao.",
+    "B": "'are' ek se zyada ke liye hai, aur 'like' ek feeling hai, isliye yahan '-ing' nahi."
+   }
+  },
+  "78": {
+   "why": "'neither ... nor' mein verb paas wale subject, 'the actors', se match karta hai. Ek se zyada, aur past mein: 'were'.",
+   "wrong": {
+    "B": "'was' 'the director' se match karta hai, par verb paas wale subject, 'the actors', ke hisaab se chalta hai.",
+    "C": "'is' ek ke liye aur abhi ke liye hai. Yesterday aur the actors ke liye 'were' chahiye."
+   }
+  },
+  "79": {
+   "why": "'Together with his three friends' extra hai. Asli subject 'the hero' hai, ek person, isliye 'go' ki jagah 'goes' aayega.",
+   "wrong": {
+    "A": "'hero' theek hai: wahi asli subject hai. Uska verb dekho.",
+    "B": "'friends' theek hai, par yeh commas ke beech wale extra part mein hai. Verb check karo.",
+    "D": "'trip' theek hai: yeh batata hai woh kahan jaate hain. Verb dekho."
+   }
+  },
+  "80": {
+   "why": "The Shatabdi ek train hai ('it'), aur yeh uska timetable hai, isliye 'stop' mein '-s' lagta hai: 'stops'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'stop' bahut saari trains ke liye hai. Shatabdi ek train hai.",
+    "C": "'stopping' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "81": {
+   "why": "My bags ek se zyada cheezein hain, isliye verb 'are' hai.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. 'Bags' mein '-s' hai aur matlab ek se zyada.",
+    "C": "'has' 'too heavy' se pehle nahi aa sakta. Bahut saare bags ke liye 'are' lagao."
+   }
+  },
+  "82": {
+   "why": "Tenzin and his sister do log hain jo and se jude hain, isliye verb 'are' hai.",
+   "wrong": {
+    "A": "'is' ek person ke liye hai. Tenzin and his sister do log hain.",
+    "C": "'was' ek person ke liye hai. and se jude do logon ke liye 'are' chahiye."
+   }
+  },
+  "83": {
+   "why": "Asli subject 'the view' hai, ek cheez. 'From the hotel rooms' bas batata hai kahan se, isliye: 'is'.",
+   "wrong": {
+    "A": "'are' 'rooms' se match karta hai, par subject view hai, aur woh ek cheez hai.",
+    "B": "'have' 'amazing' se pehle nahi aa sakta, aur yeh ek se zyada ke liye hai. 'is' lagao."
+   }
+  },
+  "84": {
+   "why": "'Every bus' matlab har ek bus, isliye verb ek ke liye hai: 'leaves'.",
+   "wrong": {
+    "A": "'Every' theek hai: iska matlab har ek bus. Verb dekho.",
+    "B": "'bus' theek hai: every ke baad noun single rehta hai. Verb check karo.",
+    "D": "'ISBT' theek hai: yeh batata hai buses kahan se chalti hain. Verb dekho."
+   }
+  },
+  "85": {
+   "why": "Asli subject 'the tickets' hai, ek se zyada, isliye verb 'are' hai: 'are booked'.",
+   "wrong": {
+    "B": "'is' 'trip' se match karta hai, par subject tickets hai, aur woh bahut saare hain.",
+    "C": "'has booked' ka matlab hota ki tickets ne booking ki, aur 'has' ek ke liye hai."
+   }
+  },
+  "86": {
+   "why": "'As well as my uncle' extra hai. Asli subject 'my parents' hai, ek se zyada, isliye: 'are coming'.",
+   "wrong": {
+    "A": "'is' 'my uncle' se match karta hai, par woh extra part mein hain. Subject my parents hai.",
+    "C": "'has' yahan 'coming' se pehle nahi aa sakta. My parents ke liye 'are' chahiye."
+   }
+  },
+  "87": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. My cousins ek se zyada hain, isliye 'has' ki jagah 'have' aayega.",
+   "wrong": {
+    "A": "'brother' subject ke roop mein theek hai. Par verb paas wale subject, 'cousins', ke hisaab se chalta hai.",
+    "B": "'cousins' theek hai: yahi paas wala subject hai. Iske baad wala verb check karo.",
+    "D": "'passport' theek hai: yeh woh cheez hai jo unke paas nahi hai. Verb dekho."
+   }
+  },
+  "88": {
+   "why": "This shirt ek cheez hai ('it'), isliye 'cost' mein '-s' lagta hai: 'costs'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'cost' bahut saari cheezon ke liye hai. Yeh shirt ek cheez hai.",
+    "C": "'costing' akela verb nahi ban sakta. Price ke liye costs chahiye."
+   }
+  },
+  "89": {
+   "why": "My parents do log hain ('they'), isliye 'use' mein '-s' nahi.",
+   "wrong": {
+    "A": "'-s' ek person ke liye hai. My parents do log hain.",
+    "C": "'using' se pehle 'are' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "90": {
+   "why": "Priya ek person hai ('she'), aur account uska hai, isliye 'have' ki jagah 'has'.",
+   "wrong": {
+    "B": "'have' 'I', 'you', 'we', 'they' ke liye hai. Priya ek person hai, isliye 'has' lagao.",
+    "C": "'are' ek se zyada ke liye hai, aur iska matlab owning nahi hota. 'has' lagao."
+   }
+  },
+  "91": {
+   "why": "Asli subject 'the price' hai, ek cheez. 'Of onions' extra hai, isliye: 'has gone up'.",
+   "wrong": {
+    "A": "'have' 'onions' se match karta hai, par subject price hai, aur woh ek cheez hai.",
+    "C": "'are' 'onions' se match karta hai, aur yahan 'gone' se pehle 'has' ya 'have' chahiye."
+   }
+  },
+  "92": {
+   "why": "'Everyone' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai: 'are' ki jagah 'is' aayega.",
+   "wrong": {
+    "A": "'Everyone' subject ke roop mein theek hai. Par yeh 'he' ki tarah chalta hai, isliye verb check karo.",
+    "B": "'queue' theek hai: yeh batata hai kaun log. Iske baad wala verb dekho.",
+    "D": "'ATM' theek hai: log iska intezaar kar rahe hain. Verb check karo."
+   }
+  },
+  "93": {
+   "why": "A thousand rupees paison ki ek amount hai, isliye ise ek cheez maan kar 'is' lagate hain.",
+   "wrong": {
+    "B": "'rupees' ki wajah se 'are' theek lagta hai, par paison ki ek amount ke saath 'is' lagta hai.",
+    "C": "a thousand ke baad paise wale word mein '-s' chahiye: 'a thousand rupees'."
+   }
+  },
+  "94": {
+   "why": "'One of the shopkeepers' matlab ek person, isliye verb mein '-s' lagta hai: 'takes'.",
+   "wrong": {
+    "A": "Bina '-s' wala 'take' 'shopkeepers' se match karta hai, par subject unmein se ek hai.",
+    "C": "'are' 'shopkeepers' se match karta hai, par subject ek person hai, to 'is' hota."
+   }
+  },
+  "95": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. The shops ek se zyada hain, isliye: 'are'.",
+   "wrong": {
+    "A": "'is' 'the bank' se match karta hai, par verb paas wale subject, 'the shops', ke hisaab se chalta hai.",
+    "B": "'opens' mein ek ke liye '-s' hai, par paas wala subject, 'the shops', ek se zyada hai."
+   }
+  },
+  "96": {
+   "why": "Yoga ek cheez hai ('it'), isliye 'help' mein '-s' lagta hai: 'helps'.",
+   "wrong": {
+    "B": "Bina '-s' wala 'help' 'I', 'you', 'we', 'they' ke liye hai. Yoga ek cheez hai.",
+    "C": "'helping' se pehle 'is' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "97": {
+   "why": "Green vegetables ek se zyada cheezein hain, isliye verb 'are' hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. 'Vegetables' mein '-s' hai aur matlab ek se zyada.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Vegetables ke liye 'are' chahiye."
+   }
+  },
+  "98": {
+   "why": "Harpreet and her brother do log hain jo and se jude hain, isliye 'run' mein '-s' nahi.",
+   "wrong": {
+    "A": "'-s' ek person ke liye hai. Harpreet and her brother do log hain.",
+    "B": "'running' se pehle 'are' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "99": {
+   "why": "Asli subject 'the muscles' hai, ek se zyada, isliye 'get' mein '-s' nahi. 'In your legs' bas batata hai kahan.",
+   "wrong": {
+    "B": "'gets' mein ek cheez ke liye '-s' hai, par muscles bahut saare hain.",
+    "C": "'is' ek cheez ke liye hai. Muscles bahut saare hain."
+   }
+  },
+  "100": {
+   "why": "'Each of my friends' matlab ek-ek friend, isliye 'go' mein '-es' lagta hai: 'goes'.",
+   "wrong": {
+    "A": "'Each' theek hai: iska matlab har ek friend. Verb dekho.",
+    "B": "'my' theek hai: yeh batata hai kiske 'friends'. friends ke baad wala verb check karo.",
+    "C": "'friends' theek hai: 'each of my' ke baad group mein '-s' hota hai. Verb check karo."
+   }
+  },
+  "101": {
+   "why": "'Every runner' matlab har ek runner, isliye yeh he ya she ki tarah chalta hai aur 'has' leta hai.",
+   "wrong": {
+    "A": "'My brothers' ek se zyada log hain, isliye unke saath 'have' lagta hai.",
+    "C": "'Priya and Imran' do log hain jo and se jude hain, isliye unke saath 'have' lagta hai."
+   }
+  },
+  "102": {
+   "why": "'Along with two nurses' extra hai. Asli subject 'the doctor' hai, ek person, isliye 'check' mein '-s' lagta hai.",
+   "wrong": {
+    "A": "Bina '-s' wala 'check' 'nurses' se match karta hai, par asli subject 'the doctor' hai.",
+    "B": "'are' 'nurses' se match karta hai, par doctor ek person hai, aur yeh roz ki aadat hai."
+   }
+  },
+  "103": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. Oily snacks ek se zyada hain, isliye 'is' ki jagah 'are' aayega.",
+   "wrong": {
+    "A": "'sugar' subject ke roop mein theek hai. Par verb paas wale subject, 'snacks', ke hisaab se chalta hai.",
+    "B": "'snacks' theek hai: yahi paas wala subject hai. Iske baad wala verb check karo.",
+    "D": "'good' theek hai: yeh unke baare mein batata hai. 'good' se pehle wala verb dekho."
+   }
+  },
+  "104": {
+   "why": "My grandfather ek person hai ('he'), isliye 'have' ki jagah 'has'.",
+   "wrong": {
+    "B": "'have' 'I', 'you', 'we', 'they' ke liye hai. My grandfather ek person hain.",
+    "C": "'are' ek se zyada ke liye hai, aur iska matlab owning nahi hota. 'has' lagao."
+   }
+  },
+  "105": {
+   "why": "Asli subject 'the farmers' hai, ek se zyada, isliye 'grow' mein '-s' nahi.",
+   "wrong": {
+    "A": "'grows' 'village' se match karta hai, par subject farmers hai, aur woh bahut saare hain.",
+    "C": "'growing' se pehle 'are' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "106": {
+   "why": "Lakshmi and her mother do log hain jo and se jude hain, isliye 'go' mein '-es' nahi.",
+   "wrong": {
+    "B": "'-es' ek person ke liye hai. Lakshmi and her mother do log hain.",
+    "C": "'going' se pehle 'are' chahiye. Akela yeh verb nahi ban sakta."
+   }
+  },
+  "107": {
+   "why": "Asli subject 'the mangoes' hai, ek se zyada. 'From our orchard' extra hai, isliye 'is' ki jagah 'are' aayega.",
+   "wrong": {
+    "A": "'mangoes' theek hai: wahi asli subject hai. Uske saath wala verb check karo.",
+    "B": "'our' theek hai: yeh batata hai kiska 'orchard'. orchard ke baad wala verb dekho.",
+    "C": "'orchard' theek hai, par yeh subject nahi hai. 'mangoes' ka verb dekho."
+   }
+  },
+  "108": {
+   "why": "'Everybody' matlab har ek insaan, isliye yeh he ya she ki tarah chalta hai: everybody comes.",
+   "wrong": {
+    "A": "Bina '-s' wala 'come' 'they' ke saath jaata hai. 'Everybody' he ya she ki tarah chalta hai.",
+    "C": "'are' ek se zyada ke liye hai. 'Everybody' ke saath 'is', 'has' ya '-s' wala verb lagta hai."
+   }
+  },
+  "109": {
+   "why": "'Each' matlab ek-ek family, isliye noun mein '-s' nahi aur verb ek ke liye hai: 'has'.",
+   "wrong": {
+    "A": "'have' bahut saaron ke saath jaata hai, par 'each' matlab ek-ek karke. 'has' bolo.",
+    "B": "'each' ke baad noun single rehta hai: 'each family', 'each families' nahi."
+   }
+  },
+  "110": {
+   "why": "'neither ... nor' mein verb paas wale subject se match karta hai. The water pumps ek se zyada hain, isliye: 'are'.",
+   "wrong": {
+    "B": "'is' 'the tractor' se match karta hai, par verb paas wale subject, 'the pumps', ke hisaab se chalta hai.",
+    "C": "'was' past mein ek cheez ke liye hai. Today aur the pumps ke liye 'are' chahiye."
+   }
+  },
+  "111": {
+   "why": "'Along with two members' extra hai. Asli subject 'the sarpanch' hai, ek person, isliye 'visit' mein '-s' lagta hai.",
+   "wrong": {
+    "A": "Bina '-s' wala 'visit' 'members' se match karta hai, par asli subject 'the sarpanch' hai.",
+    "C": "'are' 'members' se match karta hai, par sarpanch ek person hain, to 'is' hota."
+   }
+  }
+ }
+}

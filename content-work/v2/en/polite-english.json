@@ -1,0 +1,1782 @@
+{
+ "id": "polite-english",
+ "topic": {
+  "title": "Polite Requests and Offers",
+  "summary": "Could you, would you mind, may I, would you like"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "To ask someone to do something politely, start with 'Could you' or 'Would you', then the simple form of the verb: Could you send me the notes? These sound softer than 'Can you'. Words like 'please', 'just', 'a bit' and 'possibly' make it softer still: Could you just wait a bit?"
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "'Would you mind' is very polite. It means 'Is it a problem for you?', so the verb after it takes '-ing': Would you mind waiting? To say yes, reply 'Not at all' or 'Sure'. To say no to any request kindly, say 'I'm afraid I can't'."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "To ask if you may do something yourself, say 'Can I' (friendly), 'Could I' (more polite) or 'May I' (formal), then the simple form of the verb: May I come in? Could I borrow your pen?"
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "To offer something, say 'Would you like' + a thing (Would you like some chai?) or + 'to' + the verb (Would you like to sit?). To ask for something, 'I'd like' ('I would like') sounds kinder than 'I want': I'd like a masala dosa, please."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "Could you / Would you + (please) + send, check, help → Could you please check my form?"
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "Would you mind + waiting, closing, helping → Would you mind closing the door?"
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "Would you like / I'd like + some chai / to + sit, join → Would you like to join us for lunch?"
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "May I use your charger for a few minutes?"
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Would you mind sending me the notes tonight?"
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "I'd like two plates of idli, please."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I'm afraid I can't come on Sunday, but thank you for asking."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't say 'Would you mind to help me?'. Say 'Would you mind helping me?'. After 'mind', always use the '-ing' form."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Kindly do the needful' and 'Please revert' are unclear to many English speakers. Say exactly what you need: 'Could you please send the form by Friday?'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Could you ___ me the salt, please?",
+   "options": [
+    "passing",
+    "pass",
+    "to pass"
+   ],
+   "answer": "B",
+   "why": "After 'Could you', use the simple form of the verb: Could you pass the salt?",
+   "wrong": {
+    "A": "'passing' is the '-ing' form. After 'Could you', use the simple form: 'pass'.",
+    "C": "After 'Could you', we don't add 'to'. Just say 'pass'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ you like some more dal?",
+   "options": [
+    "Do",
+    "Are",
+    "Would"
+   ],
+   "answer": "C",
+   "why": "To offer food politely, we say 'Would you like': Would you like some more dal?",
+   "wrong": {
+    "A": "'Do you like' asks if you enjoy something in general. It doesn't offer anything.",
+    "B": "'Are' can't go with 'like' here. To offer, say 'Would you like'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Would you mind ___ the gas off for a minute?",
+   "options": [
+    "turning",
+    "turn",
+    "to turn"
+   ],
+   "answer": "A",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind turning?",
+   "wrong": {
+    "B": "'turn' is the simple form. 'Would you mind' needs the '-ing' form: 'turning'.",
+    "C": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'turning'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "At a restaurant, which is the most polite way to order?",
+   "options": [
+    "I want one masala dosa.",
+    "I'd like a masala dosa, please.",
+    "Give me one masala dosa."
+   ],
+   "answer": "B",
+   "why": "'I'd like' with please sounds polite and friendly. 'I want' and 'Give me' sound too direct to a waiter.",
+   "wrong": {
+    "A": "'I want' sounds blunt when you order. 'I'd like' is softer.",
+    "C": "'Give me' is an order, so it sounds rude to a waiter."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Could you please to add less chilli to my curry?",
+   "options": [
+    "Could",
+    "please",
+    "to",
+    "add"
+   ],
+   "answer": "C",
+   "why": "After 'Could you please', use the simple form with no 'to': Could you please add?",
+   "wrong": {
+    "A": "'Could' is fine: it starts a polite request. Look at the word before 'add'.",
+    "B": "'please' is fine after 'Could you'. Check the word just before 'add'.",
+    "D": "'add' is the right simple form. The extra word comes before it."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ I taste the chutney before you serve it?",
+   "options": [
+    "May",
+    "Would",
+    "Am"
+   ],
+   "answer": "A",
+   "why": "To ask for permission to do something yourself, say 'May I' + the simple form: May I taste?",
+   "wrong": {
+    "B": "'Would I' isn't used to ask permission. Say 'May I', 'Can I' or 'Could I'.",
+    "C": "'Am' can't go with 'taste'. To ask permission, say 'May I taste'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Would you like ___ the cooking class with us on Sunday?",
+   "options": [
+    "joining",
+    "to join",
+    "join"
+   ],
+   "answer": "B",
+   "why": "After 'Would you like', an action needs 'to' + the simple form: Would you like to join?",
+   "wrong": {
+    "A": "'joining' goes after 'Would you mind', not after 'Would you like'.",
+    "C": "After 'would like', add 'to' before the action: 'to join'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Would you mind to wash the vegetables?",
+    "Would you mind wash the vegetables?",
+    "Would you mind washed the vegetables?",
+    "Would you mind washing the vegetables?"
+   ],
+   "answer": "D",
+   "why": "'Would you mind' is always followed by the '-ing' form: 'washing'.",
+   "wrong": {
+    "A": "'mind to wash' is a common habit, but English says 'mind' + '-ing': 'washing'.",
+    "B": "'wash' is the simple form. After 'mind', use 'washing'.",
+    "C": "'washed' is the past form. After 'mind', use 'washing'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Could you ___ my phone for me? The battery is dead.",
+   "options": [
+    "charge",
+    "charging",
+    "charges"
+   ],
+   "answer": "A",
+   "why": "After 'Could you', the verb stays simple, with no '-s' or '-ing': 'charge'.",
+   "wrong": {
+    "B": "'charging' is the '-ing' form. After 'Could you', use 'charge'.",
+    "C": "After 'Could you', the verb never takes '-s': 'charge'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ I use your laptop for ten minutes?",
+   "options": [
+    "Am",
+    "Does",
+    "Can"
+   ],
+   "answer": "C",
+   "why": "To ask permission to do something yourself, start with 'Can I', then the simple form: Can I use?",
+   "wrong": {
+    "A": "'Am I' can't go with 'use'. To ask permission, say 'Can I use'.",
+    "B": "'Does' goes with 'he', 'she', 'it', not 'I'. For permission, say 'Can I'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Your friend asks, 'Could you share the Wi-Fi password?' You agree. What do you say?",
+   "options": [
+    "I'm afraid not.",
+    "No, thank you.",
+    "Sure, here it is."
+   ],
+   "answer": "C",
+   "why": "Sure is a friendly way to say yes to a request, and 'here it is' gives the password.",
+   "wrong": {
+    "A": "'I'm afraid not' is a polite way to say no, not yes.",
+    "B": "'No, thank you' refuses an offer. Here your friend asked you for something."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Would you mind check my code before the deadline?",
+   "options": [
+    "Would",
+    "mind",
+    "check",
+    "deadline"
+   ],
+   "answer": "C",
+   "why": "After 'Would you mind', the verb takes '-ing': Would you mind checking my code?",
+   "wrong": {
+    "A": "'Would' is fine: it starts a polite request. Look at the word after 'mind'.",
+    "B": "'mind' is fine: 'Would you mind' is a polite set phrase. Check the next word.",
+    "D": "'deadline' is fine: it says by when. Look at the verb after 'mind'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Would you like me ___ the app for you?",
+   "options": [
+    "installing",
+    "to install",
+    "install"
+   ],
+   "answer": "B",
+   "why": "To offer help, say 'Would you like me' + 'to' + the simple form: 'to install'.",
+   "wrong": {
+    "A": "After 'would like me', use 'to' + the simple form, not '-ing'.",
+    "C": "After 'would like me', add 'to' before the action: 'to install'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? I'm afraid I can't fixing your phone today.",
+   "options": [
+    "afraid",
+    "can't",
+    "fixing",
+    "today"
+   ],
+   "answer": "C",
+   "why": "After 'can't', use the simple form of the verb: I'm afraid I can't fix your phone.",
+   "wrong": {
+    "A": "'afraid' is fine: 'I'm afraid' makes a no sound polite. Look at the verb after 'can't'.",
+    "B": "'can't' is fine for a polite no. Check the word after it.",
+    "D": "'today' is fine: it says when. Look at the verb after 'can't'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Your neighbour is good with computers. Which request is the most polite?",
+   "options": [
+    "Could you possibly have a look at my laptop?",
+    "Fix my laptop.",
+    "You fix my laptop today."
+   ],
+   "answer": "A",
+   "why": "'Could you' plus 'possibly' softens the request, so it sounds kind, not like an order.",
+   "wrong": {
+    "B": "'Fix my laptop' is an order. It sounds rude to a neighbour.",
+    "C": "'You fix ... today' sounds like a command, with no question or please."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "May I to borrow your charger?",
+    "May I borrowing your charger?",
+    "May I borrows your charger?",
+    "May I borrow your charger?"
+   ],
+   "answer": "D",
+   "why": "After 'May I', use the simple form of the verb: May I borrow?",
+   "wrong": {
+    "A": "After 'May I', we don't add 'to'. Just say 'borrow'.",
+    "B": "'borrowing' is the '-ing' form. After 'May I', use 'borrow'.",
+    "C": "After 'May I', the verb has no '-s': 'borrow'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ I come in, sir?",
+   "options": [
+    "May",
+    "Am",
+    "Does"
+   ],
+   "answer": "A",
+   "why": "To ask permission politely, say 'May I' + the simple form: May I come in?",
+   "wrong": {
+    "B": "'Am I' can't go with 'come' here. To ask permission, say 'May I come in'.",
+    "C": "'Does' goes with 'he', 'she', 'it', not 'I'. For permission, say 'May I'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Could you ___ your question, please? I didn't hear it.",
+   "options": [
+    "repeating",
+    "repeat",
+    "to repeat"
+   ],
+   "answer": "B",
+   "why": "After 'Could you', use the simple form of the verb: Could you repeat?",
+   "wrong": {
+    "A": "'repeating' is the '-ing' form. After 'Could you', use 'repeat'.",
+    "C": "After 'Could you', we don't add 'to'. Just say 'repeat'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word is wrong? I will like to tell you about my last project.",
+   "options": [
+    "will",
+    "like",
+    "tell",
+    "project"
+   ],
+   "answer": "A",
+   "why": "For a polite wish, say 'I would like' ('I'd like'), not 'I will like': I would like to tell you.",
+   "wrong": {
+    "B": "'like' is fine: 'would like' is the polite phrase. Look at the word before it.",
+    "C": "'tell' is right after 'to'. Check the word before 'like'.",
+    "D": "'project' is fine: it is what you will talk about. Look at the word before 'like'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "The interviewer says, 'Would you mind waiting for ten minutes?' You are happy to wait. What do you say?",
+   "options": [
+    "Yes, I mind.",
+    "Not at all.",
+    "Yes, I would."
+   ],
+   "answer": "B",
+   "why": "'Would you mind' means 'Is it a problem?', so 'Not at all' means you are happy to wait.",
+   "wrong": {
+    "A": "'Yes, I mind' means waiting is a problem for you.",
+    "C": "'Yes, I would' means you would mind, so it sounds like you refuse."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Could you speak a ___ slower, please? I'm still learning.",
+   "options": [
+    "bit",
+    "few",
+    "much"
+   ],
+   "answer": "A",
+   "why": "'A bit' before 'slower' makes the request softer and is the natural phrase: 'a bit slower'.",
+   "wrong": {
+    "B": "'a few' goes with things you can count, like a 'few' questions, not with 'slower'.",
+    "C": "We don't say 'a much slower'. Use 'a bit slower'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which line asks HR for a reply in clear, polite English?",
+   "options": [
+    "Please revert back.",
+    "Could you please reply by Friday?",
+    "Do the needful."
+   ],
+   "answer": "B",
+   "why": "'Could you please' reply says exactly what you need, politely, and everyone understands it.",
+   "wrong": {
+    "A": "'revert back' is Indian office English. Most people say 'reply'; 'revert' means go back.",
+    "C": "'Do the needful' sounds old and vague. Say exactly what you need."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Would you like ___ some water before we start?",
+   "options": [
+    "having",
+    "have",
+    "to have"
+   ],
+   "answer": "C",
+   "why": "After 'Would you like', an action needs 'to' + the simple form: Would you like to have?",
+   "wrong": {
+    "A": "'having' goes after 'Would you mind', not after 'Would you like'.",
+    "B": "After 'would like', add 'to' before the action: 'to have'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I would like apply for the trainee post.",
+    "I would like applying for the trainee post.",
+    "I would likes to apply for the trainee post.",
+    "I would like to apply for the trainee post."
+   ],
+   "answer": "D",
+   "why": "After 'would like', an action needs 'to' + the simple form: 'would like to apply'.",
+   "wrong": {
+    "A": "After 'would like', add 'to' before the action: 'to apply'.",
+    "B": "'applying' is the '-ing' form. After 'would like', use 'to apply'.",
+    "C": "After 'would', the verb has no '-s': 'would like'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Could you ___ me the test tube, please?",
+   "options": [
+    "giving",
+    "give",
+    "gives"
+   ],
+   "answer": "B",
+   "why": "After 'Could you', the verb stays simple, with no '-s' or '-ing': Could you give?",
+   "wrong": {
+    "A": "'giving' is the '-ing' form. After 'Could you', use 'give'.",
+    "C": "After 'Could you', the verb never takes '-s': 'give'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? May I using the telescope next?",
+   "options": [
+    "May",
+    "using",
+    "telescope",
+    "next"
+   ],
+   "answer": "B",
+   "why": "After 'May I', use the simple form of the verb: May I use the telescope?",
+   "wrong": {
+    "A": "'May' is fine: it asks for permission. Look at the verb after 'I'.",
+    "C": "'telescope' is fine: it is what you want to use. Check the verb.",
+    "D": "'next' is fine: it says when. Look at the verb after 'May I'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Would you like ___ the science museum with us?",
+   "options": [
+    "to visit",
+    "visiting",
+    "visit"
+   ],
+   "answer": "A",
+   "why": "After 'Would you like', an action needs 'to' + the simple form: Would you like to visit?",
+   "wrong": {
+    "B": "'visiting' goes after 'Would you mind', not after 'Would you like'.",
+    "C": "After 'would like', add 'to' before the action: 'to visit'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ma'am, may I asks a question about black holes?",
+   "options": [
+    "may",
+    "asks",
+    "question",
+    "holes"
+   ],
+   "answer": "B",
+   "why": "After 'may I', use the simple form with no '-s': May I ask a question?",
+   "wrong": {
+    "A": "'may' is fine: it asks for permission politely. Look at the verb after 'I'.",
+    "C": "'question' is fine: it is what you want to ask. Check the verb.",
+    "D": "'holes' is fine: black holes is the topic. Look at the verb after 'may I'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Would you mind ___ the window? The chemicals smell strong.",
+   "options": [
+    "open",
+    "to open",
+    "opening"
+   ],
+   "answer": "C",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind opening?",
+   "wrong": {
+    "A": "'open' is the simple form. 'Would you mind' needs the '-ing' form: 'opening'.",
+    "B": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'opening'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Your teacher asks, 'Would you like to look through the microscope?' You want to. What do you say?",
+   "options": [
+    "Yes, I'd love to.",
+    "Yes, I would like.",
+    "Yes, I like."
+   ],
+   "answer": "A",
+   "why": "To accept an offer to do something, say 'Yes, I'd love to' or 'Yes, please'.",
+   "wrong": {
+    "B": "'would like' needs something after it: I would like to. Alone it sounds unfinished.",
+    "C": "'Yes, I like' answers 'Do you like ...?', not an offer."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "You are a guide at a science museum. Which is the most polite offer?",
+   "options": [
+    "You want I show you the space hall?",
+    "Do you want that I show you the space hall?",
+    "Would you like me to show you the space hall?"
+   ],
+   "answer": "C",
+   "why": "'Would you like me to' + the simple form is the polite way to offer help: me to show.",
+   "wrong": {
+    "A": "'You want I show' isn't English word order. Say 'Would you like me to show'.",
+    "B": "'want that I show' isn't English. Say 'Would you like me to show'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you please checking my answer?",
+    "Could you please to check my answer?",
+    "Could you please checked my answer?",
+    "Could you please check my answer?"
+   ],
+   "answer": "D",
+   "why": "After 'Could you please', the verb stays in its simple form: 'check'.",
+   "wrong": {
+    "A": "'checking' is the '-ing' form. After 'Could you please', use 'check'.",
+    "B": "After 'please', don't add 'to'. Just say 'check'.",
+    "C": "'checked' is the past form. After 'Could you please', use 'check'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Could you ___ me the bat? I'm the next batter.",
+   "options": [
+    "pass",
+    "passing",
+    "passed"
+   ],
+   "answer": "A",
+   "why": "After 'Could you', use the simple form of the verb: Could you pass me the bat?",
+   "wrong": {
+    "B": "'passing' is the '-ing' form. After 'Could you', use 'pass'.",
+    "C": "'passed' is the past form. After 'Could you', use 'pass'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Can I ___ with you in the nets today?",
+   "options": [
+    "practising",
+    "practises",
+    "practise"
+   ],
+   "answer": "C",
+   "why": "After 'Can I', the verb stays simple, with no '-s' or '-ing': Can I practise?",
+   "wrong": {
+    "A": "'practising' is the '-ing' form. After 'Can I', use 'practise'.",
+    "B": "After 'Can I', the verb never takes '-s': 'practise'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ you like to watch the IPL final at our house?",
+   "options": [
+    "Are",
+    "Will",
+    "Would"
+   ],
+   "answer": "C",
+   "why": "To invite someone, we say 'Would you like to' + the simple form: Would you like to watch?",
+   "wrong": {
+    "A": "'Are' can't go with 'like'. To invite, say 'Would you like'.",
+    "B": "'Will you like' isn't used for invitations. Say 'Would you like'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Could you bowling a few slow overs to me?",
+   "options": [
+    "Could",
+    "bowling",
+    "slow",
+    "overs"
+   ],
+   "answer": "B",
+   "why": "After 'Could you', use the simple form of the verb: Could you bowl a few overs?",
+   "wrong": {
+    "A": "'Could' is fine: it starts a polite request. Look at the verb after 'you'.",
+    "C": "'slow' is fine: it says what kind of overs. Check the verb.",
+    "D": "'overs' is fine: it is what you want bowled. Look at the verb after 'you'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you watching my kit bag while I bat?",
+    "Could you to watch my kit bag while I bat?",
+    "Could you watches my kit bag while I bat?",
+    "Could you watch my kit bag while I bat?"
+   ],
+   "answer": "D",
+   "why": "After 'Could you', use the simple form of the verb: Could you watch?",
+   "wrong": {
+    "A": "'watching' is the '-ing' form. After 'Could you', use 'watch'.",
+    "B": "After 'Could you', we don't add 'to'. Just say 'watch'.",
+    "C": "After 'Could you', the verb never takes '-s': 'watch'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Your coach asks, 'Could you stay back for extra practice?' You can't. What is a polite reply?",
+   "options": [
+    "I'm afraid I can't today, sir.",
+    "No. I don't want.",
+    "Not possible."
+   ],
+   "answer": "A",
+   "why": "'I'm afraid I can't' is the polite way to say no to a request; it sounds sorry, not rude.",
+   "wrong": {
+    "B": "'No. I don't want' sounds rude and unfinished. Say 'I'm afraid I can't'.",
+    "C": "'Not possible' is very short and sounds cold. Add 'I'm afraid I can't'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Would you mind ___ so loudly? I can't hear the commentary.",
+   "options": [
+    "not shouting",
+    "don't shout",
+    "not to shout"
+   ],
+   "answer": "A",
+   "why": "To ask someone to stop, put 'not' before the '-ing' form: Would you mind not shouting?",
+   "wrong": {
+    "B": "'don't shout' is an order, and after 'mind' we need the '-ing' form: 'not shouting'.",
+    "C": "After 'mind', use the '-ing' form, so it's 'not shouting', not 'not to shout'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Would you like me bowl first?",
+    "Would you like that I bowl first?",
+    "Would you like me bowling first?",
+    "Would you like me to bowl first?"
+   ],
+   "answer": "D",
+   "why": "To offer to do something, say 'Would you like me to' + the simple form: 'me to bowl'.",
+   "wrong": {
+    "A": "After 'would like me', add 'to' before the action: 'to bowl'.",
+    "B": "'like that I bowl' isn't English. Say 'Would you like me to bowl'.",
+    "C": "'bowling' is the '-ing' form. After 'would like me', use 'to bowl'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Could you ___ me your notes from yesterday's class?",
+   "options": [
+    "lending",
+    "lends",
+    "lend"
+   ],
+   "answer": "C",
+   "why": "After 'Could you', the verb stays simple, with no '-s' or '-ing': Could you lend?",
+   "wrong": {
+    "A": "'lending' is the '-ing' form. After 'Could you', use 'lend'.",
+    "B": "After 'Could you', the verb never takes '-s': 'lend'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Excuse me, ___ I sit here?",
+   "options": [
+    "am",
+    "can",
+    "does"
+   ],
+   "answer": "B",
+   "why": "To ask permission to do something yourself, say 'can I' + the simple form: 'can I' sit?",
+   "wrong": {
+    "A": "'am I' can't go with 'sit'. To ask permission, say 'can I sit'.",
+    "C": "'does' goes with 'he', 'she', 'it', not 'I'. For permission, say 'can I'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which is the most polite way to ask a classmate for a pen?",
+   "options": [
+    "Give me your pen.",
+    "Could I borrow your pen, please?",
+    "I want your pen."
+   ],
+   "answer": "B",
+   "why": "'Could I' with please asks for permission kindly, so it is the most polite.",
+   "wrong": {
+    "A": "'Give me' is an order, so it sounds rude even to a friend.",
+    "C": "'I want' sounds like a demand. 'Could I' is softer."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Would you like to coming to our college fest on Friday?",
+   "options": [
+    "Would",
+    "like",
+    "coming",
+    "fest"
+   ],
+   "answer": "C",
+   "why": "After 'would like to', use the simple form of the verb: Would you like to come?",
+   "wrong": {
+    "A": "'Would' is fine: it starts a polite invitation. Look at the verb after 'to'.",
+    "B": "'like' is fine: 'Would you like' invites someone. Check the word after 'to'.",
+    "D": "'fest' is fine: it is the event. Look at the verb after 'to'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Sir, could I submitting my project a day late?",
+   "options": [
+    "could",
+    "submitting",
+    "project",
+    "late"
+   ],
+   "answer": "B",
+   "why": "After 'could I', use the simple form of the verb: could I submit my project?",
+   "wrong": {
+    "A": "'could' is fine: 'Could I' asks for permission politely. Look at the verb after 'I'.",
+    "C": "'project' is fine: it is what you want to submit. Check the verb.",
+    "D": "'late' is fine: 'a day late' says when. Look at the verb after 'I'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Could you ___ to my message when you're free?",
+   "options": [
+    "reply",
+    "revert",
+    "replying"
+   ],
+   "answer": "A",
+   "why": "To ask for an answer, say 'reply', and after 'Could you' the verb stays simple: 'reply'.",
+   "wrong": {
+    "B": "In Indian offices 'revert' means 'reply', but most English speakers use it for 'go back'.",
+    "C": "'replying' is the '-ing' form. After 'Could you', use 'reply'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Would you mind lend me your calculator for the exam?",
+    "Would you mind to lend me your calculator for the exam?",
+    "Would you mind lending me your calculator for the exam?"
+   ],
+   "answer": "C",
+   "why": "'Would you mind' is always followed by the '-ing' form: 'lending'.",
+   "wrong": {
+    "A": "'lend' is the simple form. After 'mind', use 'lending'.",
+    "B": "'mind to lend' is a common habit, but English says 'mind' + '-ing': 'lending'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Your roommate is playing loud music. Which request is the softest?",
+   "options": [
+    "Would you mind turning the music down a bit?",
+    "Turn the music down.",
+    "Can you turn the music down?"
+   ],
+   "answer": "A",
+   "why": "'Would you mind' + '-ing', plus 'a bit', is the softest way to ask; it gives the person room to say no.",
+   "wrong": {
+    "B": "'Turn the music down' is an order, with no question at all.",
+    "C": "'Can you' is fine with friends, but it is more direct than 'Would you mind'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Could you ___ me the file by 5 p.m.?",
+   "options": [
+    "sending",
+    "send",
+    "sent"
+   ],
+   "answer": "B",
+   "why": "After 'Could you', use the simple form of the verb: Could you send me the file?",
+   "wrong": {
+    "A": "'sending' is the '-ing' form. After 'Could you', use 'send'.",
+    "C": "'sent' is the past form. After 'Could you', use 'send'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "May I to take a day's leave on Friday?",
+    "May I taking a day's leave on Friday?",
+    "May I took a day's leave on Friday?",
+    "May I take a day's leave on Friday?"
+   ],
+   "answer": "D",
+   "why": "After 'May I', use the simple form of the verb: May I take?",
+   "wrong": {
+    "A": "After 'May I', we don't add 'to'. Just say 'take'.",
+    "B": "'taking' is the '-ing' form. After 'May I', use 'take'.",
+    "C": "'took' is the past form. After 'May I', use 'take'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Could I ___ to Mr Desai, please?",
+   "options": [
+    "speak",
+    "speaking",
+    "spoke"
+   ],
+   "answer": "A",
+   "why": "After 'Could I', the verb stays in its simple form: Could I speak?",
+   "wrong": {
+    "B": "'speaking' is the '-ing' form. After 'Could I', use 'speak'.",
+    "C": "'spoke' is the past form. After 'Could I', use 'speak'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Before you leave, could you please switching off the lights?",
+   "options": [
+    "leave",
+    "could",
+    "please",
+    "switching"
+   ],
+   "answer": "D",
+   "why": "After 'could you please', use the simple form of the verb: could you please switch off?",
+   "wrong": {
+    "A": "'leave' is fine: 'before you leave' says when. Look at the verb after 'please'.",
+    "B": "'could' is fine: it starts a polite request. Check the verb after 'please'.",
+    "C": "'please' is fine after 'could you'. Look at the verb after it."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Would you mind ___ the meeting earlier, to 3 o'clock?",
+   "options": [
+    "move",
+    "to move",
+    "preponing",
+    "moving"
+   ],
+   "answer": "D",
+   "why": "After 'Would you mind', use the '-ing' form, and say 'move' earlier: Would you mind moving the meeting?",
+   "wrong": {
+    "A": "'move' is the simple form. 'Would you mind' needs the '-ing' form: 'moving'.",
+    "B": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'moving'.",
+    "C": "'Prepone' is Indian office English that many people outside India don't know. Say 'moving' ... earlier."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Your manager writes, 'Kindly do the needful.' Which line says the same thing clearly and politely?",
+   "options": [
+    "Do the needful fast.",
+    "Kindly do needful.",
+    "Could you please send me the signed form today?"
+   ],
+   "answer": "C",
+   "why": "Saying exactly what you need, with 'Could you please', is clear and polite. 'Do the needful' doesn't say what.",
+   "wrong": {
+    "A": "'Do the needful' still doesn't say what to do, and 'fast' sounds like an order.",
+    "B": "'Kindly do needful' is still vague; it never says what is needed."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "I'm afraid I ___ join the call at 4; I'm with a client.",
+   "options": [
+    "am not able",
+    "won't be able to",
+    "can't able to"
+   ],
+   "answer": "B",
+   "why": "To say no politely about a later time, use 'won't be able to' + the simple form: won't be able to join.",
+   "wrong": {
+    "A": "'not able' needs 'to' after it: not able to join.",
+    "C": "'Can't' and 'able' mean the same thing, so use one: can't join or won't be able to join."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you just checking these numbers before I send the report?",
+    "Could you just to check these numbers before I send the report?",
+    "Could you just checked these numbers before I send the report?",
+    "Could you just check these numbers before I send the report?"
+   ],
+   "answer": "D",
+   "why": "'Just' softens the request, and after 'Could you just' the verb stays simple: 'check'.",
+   "wrong": {
+    "A": "'checking' is the '-ing' form. After 'Could you just', use 'check'.",
+    "B": "After 'just', don't add 'to'. Just say 'check'.",
+    "C": "'checked' is the past form. After 'Could you just', use 'check'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Could you ___ the volume a little? The baby is sleeping.",
+   "options": [
+    "lower",
+    "lowering",
+    "lowers"
+   ],
+   "answer": "A",
+   "why": "After 'Could you', the verb stays simple, with no '-s' or '-ing': Could you lower?",
+   "wrong": {
+    "B": "'lowering' is the '-ing' form. After 'Could you', use 'lower'.",
+    "C": "After 'Could you', the verb never takes '-s': 'lower'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "At the ticket counter: '___ two tickets for the 7 o'clock show, please.'",
+   "options": [
+    "I like",
+    "I liking",
+    "I'd like"
+   ],
+   "answer": "C",
+   "why": "To ask for something politely, say 'I'd like' (I would like): I'd like two tickets.",
+   "wrong": {
+    "A": "'I like' means you enjoy something in general. To ask for tickets, say 'I'd like'.",
+    "B": "'I liking' has no proper verb. Say 'I'd like'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Can I ___ your earphones for this song?",
+   "options": [
+    "borrowing",
+    "borrowed",
+    "borrow"
+   ],
+   "answer": "C",
+   "why": "After 'Can I', use the simple form of the verb: Can I borrow?",
+   "wrong": {
+    "A": "'borrowing' is the '-ing' form. After 'Can I', use 'borrow'.",
+    "B": "'borrowed' is the past form. After 'Can I', use 'borrow'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Would you mind not talk during the film?",
+   "options": [
+    "Would",
+    "mind",
+    "not",
+    "talk"
+   ],
+   "answer": "D",
+   "why": "After 'Would you mind not', use the '-ing' form: Would you mind not talking?",
+   "wrong": {
+    "A": "'Would' is fine: it starts a polite request. Look at the last verb.",
+    "B": "'mind' is fine: 'Would you mind' is a polite set phrase. Check the verb after 'not'.",
+    "C": "'not' is fine: it asks the person to stop. Look at the verb after it."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Would you like me to booking the tickets online?",
+   "options": [
+    "like",
+    "me",
+    "booking",
+    "online"
+   ],
+   "answer": "C",
+   "why": "After 'would like me to', use the simple form of the verb: Would you like me to book?",
+   "wrong": {
+    "A": "'like' is fine: 'Would you like' offers help. Look at the verb after 'to'.",
+    "B": "'me' is fine: you offer to do it yourself. Check the verb after 'to'.",
+    "D": "'online' is fine: it says how. Look at the verb after 'to'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Your friend asks, 'Would you like some popcorn?' You don't want any. What is the polite reply?",
+   "options": [
+    "No, thank you.",
+    "No, I don't like.",
+    "I don't want it."
+   ],
+   "answer": "A",
+   "why": "To say no to an offer politely, say 'No, thank you'. It is short and kind.",
+   "wrong": {
+    "B": "'I don't like' needs a word after it (I don't like it), and it sounds rude here.",
+    "C": "'I don't want it' sounds blunt. 'No, thank you' is softer."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you possibly moving your bag so I can sit?",
+    "Could you possibly to move your bag so I can sit?",
+    "Could you possibly moved your bag so I can sit?",
+    "Could you possibly move your bag so I can sit?"
+   ],
+   "answer": "D",
+   "why": "'Possibly' makes the request softer, and after 'Could you possibly' the verb stays simple: 'move'.",
+   "wrong": {
+    "A": "'moving' is the '-ing' form. After 'Could you possibly', use 'move'.",
+    "B": "After 'possibly', don't add 'to'. Just say 'move'.",
+    "C": "'moved' is the past form. After 'Could you possibly', use 'move'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "What does 'Would you mind waiting a bit?' mean?",
+   "options": [
+    "Do you enjoy waiting?",
+    "Please wait a little; is that OK?",
+    "You must wait a long time."
+   ],
+   "answer": "B",
+   "why": "'Would you mind' asks politely if something is a problem, and 'a bit' means a short time.",
+   "wrong": {
+    "A": "'Do you enjoy waiting?' asks about liking it, not a polite request.",
+    "C": "'Must' gives an order, and 'a bit' means a short time, not long."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Could you ___ me where platform 4 is?",
+   "options": [
+    "telling",
+    "tells",
+    "to tell",
+    "tell"
+   ],
+   "answer": "D",
+   "why": "After 'Could you', the verb stays simple, with no '-s', '-ing' or to: Could you tell me?",
+   "wrong": {
+    "A": "'telling' is the '-ing' form. After 'Could you', use 'tell'.",
+    "B": "After 'Could you', the verb never takes '-s': 'tell'.",
+    "C": "After 'Could you', we don't add 'to'. Just say 'tell'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "May I ___ your ticket, please?",
+   "options": [
+    "seeing",
+    "saw",
+    "to see",
+    "see"
+   ],
+   "answer": "D",
+   "why": "After 'May I', use the simple form of the verb: May I see your ticket?",
+   "wrong": {
+    "A": "'seeing' is the '-ing' form. After 'May I', use 'see'.",
+    "B": "'saw' is the past form. After 'May I', use 'see'.",
+    "C": "After 'May I', we don't add 'to'. Just say 'see'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "I'd like ___ a window seat, please.",
+   "options": [
+    "booking",
+    "to book",
+    "book"
+   ],
+   "answer": "B",
+   "why": "After 'I'd like', an action needs 'to' + the simple form: I'd like to book.",
+   "wrong": {
+    "A": "'booking' is the '-ing' form. After 'I'd like', use 'to book'.",
+    "C": "After 'I'd like', add 'to' before the action: 'to book'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Excuse me, would you mind help me with my heavy bag?",
+   "options": [
+    "Excuse",
+    "would",
+    "mind",
+    "help"
+   ],
+   "answer": "D",
+   "why": "After 'would you mind', use the '-ing' form of the verb: would you mind helping me?",
+   "wrong": {
+    "A": "'Excuse' is fine: Excuse me is a polite way to start. Look at the verb after 'mind'.",
+    "B": "'would' is fine: it starts a polite request. Check the verb after 'mind'.",
+    "C": "'mind' is fine: 'would you mind' is a polite set phrase. Look at the verb after it."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Would you mind ___ a photo of us near the lake?",
+   "options": [
+    "taking",
+    "take",
+    "to take"
+   ],
+   "answer": "A",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind taking?",
+   "wrong": {
+    "B": "'take' is the simple form. 'Would you mind' needs the '-ing' form: 'taking'.",
+    "C": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'taking'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The receptionist asks, 'Would you like a room with a view?' You want one. What do you say?",
+   "options": [
+    "Yes, I would like.",
+    "Yes, please. That would be lovely.",
+    "Yes, give."
+   ],
+   "answer": "B",
+   "why": "To accept an offer politely, say Yes, please, and thank the person or say it sounds nice.",
+   "wrong": {
+    "A": "'would like' needs something after it: I would like one. Alone it sounds unfinished.",
+    "C": "'Yes, give' is an order and sounds rude. Say Yes, please."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Could you ___ slow down a bit? The road is very bumpy.",
+   "options": [
+    "please to",
+    "to please",
+    "please"
+   ],
+   "answer": "C",
+   "why": "'Please' can go right after 'Could you', and the verb stays simple: Could you please slow down?",
+   "wrong": {
+    "A": "After 'Could you please', don't add 'to': 'please slow down'.",
+    "B": "Don't put 'to' after 'Could you'. Say 'Could you please slow down'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I'm afraid we are not having any rooms left tonight.",
+    "I'm afraid we no have any rooms left tonight.",
+    "I'm afraid we doesn't have any rooms left tonight.",
+    "I'm afraid we don't have any rooms left tonight."
+   ],
+   "answer": "D",
+   "why": "'I'm afraid' softens bad news. Then use the normal 'not' form for 'we': 'we don't have'.",
+   "wrong": {
+    "A": "'have' here means own, so it takes no '-ing'. Say 'we don't have'.",
+    "B": "'no' can't make 'have' negative. Say 'we don't have'.",
+    "C": "'doesn't' is for 'he', 'she', 'it'. With 'we', say 'don't have'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Could you ___ me the bill, please?",
+   "options": [
+    "bringing",
+    "brought",
+    "brings",
+    "bring"
+   ],
+   "answer": "D",
+   "why": "After 'Could you', use the simple form of the verb: Could you bring me the bill?",
+   "wrong": {
+    "A": "'bringing' is the '-ing' form. After 'Could you', use 'bring'.",
+    "B": "'brought' is the past form. After 'Could you', use 'bring'.",
+    "C": "After 'Could you', the verb never takes '-s': 'bring'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Can I ___ by UPI here?",
+   "options": [
+    "paying",
+    "paid",
+    "to pay",
+    "pay"
+   ],
+   "answer": "D",
+   "why": "After 'Can I', use the simple form of the verb: Can I pay?",
+   "wrong": {
+    "A": "'paying' is the '-ing' form. After 'Can I', use 'pay'.",
+    "B": "'paid' is the past form. After 'Can I', use 'pay'.",
+    "C": "After 'Can I', we don't add 'to'. Just say 'pay'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "At a shop, which is the most polite way to ask?",
+   "options": [
+    "Could you show me that bag, please?",
+    "Show me that bag.",
+    "I want see that bag."
+   ],
+   "answer": "A",
+   "why": "'Could you' with please turns the request into a kind question, so it is the most polite.",
+   "wrong": {
+    "B": "'Show me' is an order, so it sounds rude to a shopkeeper.",
+    "C": "'I want see' sounds blunt and misses 'to': I want to see. 'Could you' is better."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Could you please gave me a small discount?",
+   "options": [
+    "Could",
+    "please",
+    "gave",
+    "discount"
+   ],
+   "answer": "C",
+   "why": "After 'Could you please', use the simple form of the verb: Could you please give me a discount?",
+   "wrong": {
+    "A": "'Could' is fine: it starts a polite request. Look at the verb after 'please'.",
+    "B": "'please' is fine after 'Could you'. Check the verb after it.",
+    "D": "'discount' is fine: it is what you ask for. Look at the verb after 'please'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Would you mind ___ the delivery to Saturday?",
+   "options": [
+    "changing",
+    "change",
+    "to change"
+   ],
+   "answer": "A",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind changing?",
+   "wrong": {
+    "B": "'change' is the simple form. 'Would you mind' needs the '-ing' form: 'changing'.",
+    "C": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'changing'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "I'd like ___ this shirt for a bigger size, please.",
+   "options": [
+    "exchanging",
+    "to exchange",
+    "exchange"
+   ],
+   "answer": "B",
+   "why": "After 'I'd like', an action needs 'to' + the simple form: I'd like to exchange.",
+   "wrong": {
+    "A": "'exchanging' is the '-ing' form. After 'I'd like', use 'to exchange'.",
+    "C": "After 'I'd like', add 'to' before the action: 'to exchange'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "The shopkeeper asks, 'Would you mind paying in cash?' You have no cash. What is the best reply?",
+   "options": [
+    "Yes, I mind.",
+    "I'm afraid I don't have any cash. Can I pay by UPI?",
+    "Not at all, I have no cash."
+   ],
+   "answer": "B",
+   "why": "'I'm afraid' gently says no, and offering another way to pay keeps it friendly.",
+   "wrong": {
+    "A": "'Yes, I mind' is grammatical but sounds rude. 'I'm afraid' is softer.",
+    "C": "'Not at all' means you are happy to pay in cash, which isn't true here."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could I having the bill, please?",
+    "Could I to have the bill, please?",
+    "Could I has the bill, please?",
+    "Could I have the bill, please?"
+   ],
+   "answer": "D",
+   "why": "After 'Could I', use the simple form of the verb: Could I have the bill?",
+   "wrong": {
+    "A": "'having' is the '-ing' form. After 'Could I', use 'have'.",
+    "B": "After 'Could I', we don't add 'to'. Just say 'have'.",
+    "C": "'has' is for 'he', 'she', 'it'. After 'Could I', use 'have'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Could you ___ my blood pressure, doctor?",
+   "options": [
+    "checking",
+    "checks",
+    "to check",
+    "check"
+   ],
+   "answer": "D",
+   "why": "After 'Could you', the verb stays simple, with no '-s', '-ing' or to: Could you check?",
+   "wrong": {
+    "A": "'checking' is the '-ing' form. After 'Could you', use 'check'.",
+    "B": "After 'Could you', the verb never takes '-s': 'check'.",
+    "C": "After 'Could you', we don't add 'to'. Just say 'check'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Would you like ___ yoga with us tomorrow morning?",
+   "options": [
+    "doing",
+    "do",
+    "to do"
+   ],
+   "answer": "C",
+   "why": "After 'Would you like', an action needs 'to' + the simple form: Would you like to do?",
+   "wrong": {
+    "A": "'doing' goes after 'Would you mind', not after 'Would you like'.",
+    "B": "After 'would like', add 'to' before the action: 'to do'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "May I ___ some water? I'm very thirsty after the run.",
+   "options": [
+    "having",
+    "has",
+    "had",
+    "have"
+   ],
+   "answer": "D",
+   "why": "After 'May I', use the simple form of the verb: May I have some water?",
+   "wrong": {
+    "A": "'having' is the '-ing' form. After 'May I', use 'have'.",
+    "B": "'has' is for 'he', 'she', 'it'. After 'May I', use 'have'.",
+    "C": "'had' is the past form. After 'May I', use 'have'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? It's very hot in the gym. Would you mind open the window?",
+   "options": [
+    "hot",
+    "gym",
+    "mind",
+    "open"
+   ],
+   "answer": "D",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind opening the window?",
+   "wrong": {
+    "A": "'hot' is fine: it gives the reason for asking. Look at the verb after 'mind'.",
+    "B": "'gym' is fine: it says where. Check the verb after 'mind'.",
+    "C": "'mind' is fine: 'Would you mind' is a polite set phrase. Look at the verb after it."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Would you mind ___ a little slower? I can't keep up.",
+   "options": [
+    "running",
+    "run",
+    "to run"
+   ],
+   "answer": "A",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind running?",
+   "wrong": {
+    "B": "'run' is the simple form. 'Would you mind' needs the '-ing' form: 'running'.",
+    "C": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'running'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which sentence offers help to someone?",
+   "options": [
+    "Could you hold my water bottle?",
+    "Can I have your water bottle?",
+    "Would you like me to hold your water bottle?"
+   ],
+   "answer": "C",
+   "why": "'Would you like me to' + the simple form offers to do something for the other person.",
+   "wrong": {
+    "A": "'Could you hold my bottle' asks the other person to help you.",
+    "B": "'Can I have your bottle' asks to get something for yourself."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which is the most polite way to ask a busy doctor for another appointment?",
+   "options": [
+    "Could I possibly get another appointment this week?",
+    "I want another appointment this week.",
+    "Give me another appointment this week."
+   ],
+   "answer": "A",
+   "why": "'Could I' plus 'possibly' makes the request soft and polite, good for asking a busy doctor.",
+   "wrong": {
+    "B": "'I want' sounds like a demand. 'Could I' is softer.",
+    "C": "'Give me' is an order, with no question or please."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Would you mind to show me the stretch again?",
+    "Would you mind showing me the stretch again?",
+    "Would you mind show me the stretch again?",
+    "Would you mind showed me the stretch again?"
+   ],
+   "answer": "B",
+   "why": "'Would you mind' is always followed by the '-ing' form: 'showing'.",
+   "wrong": {
+    "A": "'mind to show' is a common habit, but English says 'mind' + '-ing': 'showing'.",
+    "C": "'show' is the simple form. After 'mind', use 'showing'.",
+    "D": "'showed' is the past form. After 'mind', use 'showing'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Could you ___ the cows to the field today?",
+   "options": [
+    "taking",
+    "take",
+    "takes",
+    "to take"
+   ],
+   "answer": "B",
+   "why": "After 'Could you', the verb stays simple, with no '-s', '-ing' or to: Could you take?",
+   "wrong": {
+    "A": "'taking' is the '-ing' form. After 'Could you', use 'take'.",
+    "C": "After 'Could you', the verb never 'takes' '-s': 'take'.",
+    "D": "After 'Could you', we don't add 'to'. Just say 'take'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "May I ___ your tractor for one day?",
+   "options": [
+    "use",
+    "using",
+    "used"
+   ],
+   "answer": "A",
+   "why": "After 'May I', 'use' the simple form of the verb: May I use your tractor?",
+   "wrong": {
+    "B": "'using' is the '-ing' form. After 'May I', 'use' the simple form: 'use'.",
+    "C": "'used' is the past form. After 'May I', 'use' the simple form: 'use'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Would you like ___ to the village fair with us on Sunday?",
+   "options": [
+    "coming",
+    "come",
+    "to come"
+   ],
+   "answer": "C",
+   "why": "After 'Would you like', an action needs 'to' + the simple form: Would you like to come?",
+   "wrong": {
+    "A": "'coming' goes after 'Would you mind', not after 'Would you like'.",
+    "B": "After 'would like', add 'to' before the action: 'to come'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Could you please told the sarpanch about the broken handpump?",
+   "options": [
+    "Could",
+    "please",
+    "told",
+    "handpump"
+   ],
+   "answer": "C",
+   "why": "After 'Could you please', use the simple form of the verb: Could you please tell the sarpanch?",
+   "wrong": {
+    "A": "'Could' is fine: it starts a polite request. Look at the verb after 'please'.",
+    "B": "'please' is fine after 'Could you'. Check the verb after it.",
+    "D": "'handpump' is fine: it is what is broken. Look at the verb after 'please'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Would you mind ___ after my goats while I go to the mandi?",
+   "options": [
+    "looking",
+    "look",
+    "to look"
+   ],
+   "answer": "A",
+   "why": "After 'Would you mind', use the '-ing' form of the verb: Would you mind looking after?",
+   "wrong": {
+    "B": "'look' is the simple form. 'Would you mind' needs the '-ing' form: 'looking'.",
+    "C": "It is easy to say 'mind to', but English says 'mind' + '-ing': 'looking'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Your uncle asks, 'Could you drive the tractor for me tomorrow?' You can. What do you say?",
+   "options": [
+    "I'm afraid not.",
+    "Of course. What time?",
+    "No, thanks."
+   ],
+   "answer": "B",
+   "why": "'Of course' is a warm way to say yes to a request, and asking the time shows you will help.",
+   "wrong": {
+    "A": "'I'm afraid not' is a polite way to say no, not yes.",
+    "C": "'No, thanks' refuses an offer. Here your uncle asked you for help."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which message to the panchayat office is the clearest and most polite?",
+   "options": [
+    "Please revert back about the water pump.",
+    "Revert fast about pump.",
+    "Could you please let us know when the pump will be fixed?"
+   ],
+   "answer": "C",
+   "why": "'Could you please let us know' is polite and says exactly what you want to hear.",
+   "wrong": {
+    "A": "'Revert back' is Indian office English, and 'revert' already means 'go back'. Say 'let us know'.",
+    "B": "'Revert fast' sounds like an order, and many English speakers won't understand 'revert'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Would you mind don't let the cattle into our field?",
+    "Would you mind not to let the cattle into our field?",
+    "Would you mind no letting the cattle into our field?",
+    "Would you mind not letting the cattle into our field?"
+   ],
+   "answer": "D",
+   "why": "To ask someone to stop doing something, say 'Would you mind not' + the '-ing' form: not 'letting'.",
+   "wrong": {
+    "A": "'don't let' is an order, and after 'mind' we need the '-ing' form: 'not letting'.",
+    "B": "After 'mind', use the '-ing' form, so it's 'not letting', not 'not to let'.",
+    "C": "'no' can't make a verb negative. Use 'not': 'not letting'."
+   }
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+build/
+.gradle/
+app/build/
+local.properties
+keystore/
+keystore.properties
+*.jks
+.kotlin/
+*.apk
+
+# Firebase service account keys: never commit (the push sender reads one from a GitHub secret).
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Scratch files from content writing; the sources in content-work/v2 are kept.
+content-work/v2/tmp/
+__pycache__/
+# Generated inputs handed to the themed-content writers (large; the outputs in content-work/v3/out are kept).
+content-work/v3/in/
+app/libs/
+
+# Synonym may not be passed on: tools/get_fonts.sh gets it, the build copies it
+fonts/brand/
+synonym_*.otf
+app/google-services.json
+prompts-for-learning.md

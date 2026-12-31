@@ -1,0 +1,2055 @@
+{
+ "id": "this-that",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'this' to point at one person or thing near you, and 'these' for more than one near you. This bag is mine. These books are new."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'that' for one person or thing far from you, and 'those' for more than one far away. That bus goes to Agra. Those trees are very old."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "'This' and 'that' go with one thing and 'is' or 'was': 'this book is'. 'These' and 'those' go with more than one and 'are' or 'were': 'these books are'. Words we don't count one by one, like water, rice, money and news, work like one thing: 'this rice is'."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "They can also stand alone: This is my brother. Those are my shoes. For time, 'this' means now ('this week', 'these days') and 'that' means a past time ('that day', 'in those days'). On the phone, say who you are with 'this': Hello, this is Priya."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "this / that + book, phone, girl (one) + is → This phone is new."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "these / those + books, phones, girls (more than one) + are → Those girls are my cousins."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "This is my school bag."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "These mangoes are very sweet."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Those boys over there are from Class 9."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Is that your scooter outside the gate?"
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I have three exams this week."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "In Hindi, 'yeh' and 'woh' often work for one and for many, so first ask: one or more than one? Say 'these shoes', not 'this shoes', and 'This is my cup', not 'These is my cup'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "For a time that is over, use 'that' or 'those': 'that day', 'in those days'. For the time we are in now, use 'this' or 'these': 'this year', 'these days'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ pen in my hand is blue.",
+   "options": [
+    "This",
+    "These",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "'In my hand' means near, and 'pen' is one thing, so we use 'this'.",
+   "wrong": {
+    "B": "'These' is for more than one thing near you. The pen is one, and the verb is 'is'.",
+    "C": "'Those' is for more than one thing far away. The pen is one, and it's in my hand."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Look at ___ stars in the sky!",
+   "options": [
+    "this",
+    "that",
+    "those"
+   ],
+   "answer": "C",
+   "why": "'Stars' are more than one, and the sky is far away, so we use 'those'.",
+   "wrong": {
+    "A": "'this' is for one thing near you. The stars are many, and far away.",
+    "B": "'that' is for one thing far away. 'Stars' means more than one, so use 'those'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ shoes I am wearing are new.",
+   "options": [
+    "This",
+    "That",
+    "These",
+    "Those"
+   ],
+   "answer": "C",
+   "why": "I am wearing the shoes, so they are near me, and 'shoes' are more than one: 'these'.",
+   "wrong": {
+    "A": "'This' is for one thing. 'Shoes' are more than one, and the verb is 'are'.",
+    "B": "'That' is for one thing far away. The shoes are two, and they're on my feet.",
+    "D": "'Those' is for things far away. The shoes are on my feet, so they're near."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Can you see ___ aeroplane up there in the sky?",
+   "options": [
+    "this",
+    "that",
+    "these",
+    "those"
+   ],
+   "answer": "B",
+   "why": "'Up there in the sky' means far away, and 'aeroplane' is one thing, so we use 'that'.",
+   "wrong": {
+    "A": "'this' is for one thing near you. The aeroplane is up in the sky, far away.",
+    "C": "'these' is for more than one thing near you. There is one aeroplane, far away.",
+    "D": "'those' is for more than one thing. 'aeroplane' has no '-s', so it's just one."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "These book is mine.",
+    "This books are mine.",
+    "This book are mine.",
+    "These books are mine."
+   ],
+   "answer": "D",
+   "why": "'Books' is more than one, so we use 'these', and more than one takes 'are': 'these books are'.",
+   "wrong": {
+    "A": "'These' needs more than one: 'books'. And more than one takes 'are', not 'is'.",
+    "B": "'This' is for one thing, but 'books' is more than one. Say 'these books'.",
+    "C": "'This book' is one thing, so the verb is 'is', not 'are'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'ये आम मीठे हैं'?",
+   "options": [
+    "This mango is sweet.",
+    "These mangoes are sweet.",
+    "Those mangoes are sweet.",
+    "These mango are sweet."
+   ],
+   "answer": "B",
+   "why": "'Ye aam meethe hain' is about more than one mango near us, so we say 'these mangoes are'.",
+   "wrong": {
+    "A": "'This mango is' talks about one mango. 'Meethe hain' shows more than one.",
+    "C": "'Those' is for things far away. 'Ye' points to things near us.",
+    "D": "'These' needs more than one, so the word needs '-es': 'mangoes'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Those house on the hill is very old.",
+   "options": [
+    "Those",
+    "house",
+    "hill",
+    "old"
+   ],
+   "answer": "A",
+   "why": "'House' and 'is' show one thing, and the hill is far away, so we need 'that': 'That house'.",
+   "wrong": {
+    "B": "'house' is fine: 'is' shows there is one house. Look at the pointing word before it.",
+    "C": "'hill' is fine: it tells us where the house is. Check the first word.",
+    "D": "'old' is fine: it describes the house. Look at the first word."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ are my friends, Riya and Meena. They are sitting next to me.",
+   "options": [
+    "This",
+    "That",
+    "These",
+    "Those"
+   ],
+   "answer": "C",
+   "why": "Riya and Meena are two people sitting next to me, so they are near: 'these are'.",
+   "wrong": {
+    "A": "'This' is for one person, and it goes with 'is'. Here there are two friends.",
+    "B": "'That' is for one person far away. Riya and Meena are two, and close.",
+    "D": "'Those' is for people far away. 'Sitting next to me' means near."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is these your bag?",
+    "Is this your bag?",
+    "Are this your bags?",
+    "Is those your bag?"
+   ],
+   "answer": "B",
+   "why": "'Bag' is one thing, so we use 'this', and ask with 'is': Is this your bag?",
+   "wrong": {
+    "A": "'these' is for more than one, but 'bag' is one thing. Use 'this'.",
+    "C": "'this' is for one thing, but 'bags' is more than one. 'Bags' needs 'these'.",
+    "D": "'those' is for more than one, but 'bag' is one thing. Use 'this' with 'is'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'वह लड़की मेरी बहन है' (लड़की दूर खड़ी है)?",
+   "options": [
+    "That girl is my sister.",
+    "This girl is my sister.",
+    "Those girl is my sister.",
+    "That girls is my sister."
+   ],
+   "answer": "A",
+   "why": "One girl standing far away, so we use 'that', with 'girl' and 'is': 'That girl is'.",
+   "wrong": {
+    "B": "'This' is for someone near you. The girl is standing far away.",
+    "C": "'Those' is for more than one person. Girl is one, so use 'that'.",
+    "D": "'That' is for one person, so 'girl' has no '-s': 'that girl'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? This children are playing in the park.",
+   "options": [
+    "This",
+    "children",
+    "playing",
+    "park"
+   ],
+   "answer": "A",
+   "why": "'Children' means more than one child, and the verb is 'are', so we need 'these' or 'those', not 'this'.",
+   "wrong": {
+    "B": "'children' is fine: it means more than one child, and it matches are. Look at the first word.",
+    "C": "'playing' is fine: 'are playing' shows they're doing it now. Check the first word.",
+    "D": "'park' is fine: it says where. Look at the word before 'children'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "I remember my first day at school. ___ day I cried a lot.",
+   "options": [
+    "This",
+    "That",
+    "These",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "My first day at school was long ago, a day in the past, so we say 'that day'.",
+   "wrong": {
+    "A": "'This day' points to today, the time we are in. Your first school day was long ago.",
+    "C": "'These' is for more than one, but 'day' is one. For a past day, use 'that'.",
+    "D": "'Those' is for more than one: 'those days'. Here it's one day: 'that day'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Who are ___ people outside the gate?",
+   "options": [
+    "this",
+    "that",
+    "those"
+   ],
+   "answer": "C",
+   "why": "'People' means more than one person, and they're outside the gate, away from us, so: 'those people'.",
+   "wrong": {
+    "A": "'this' is for one thing near you. 'People' are more than one, and away from us.",
+    "B": "'that' is for one. 'People' means more than one person, so use 'those'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "___ samosas we ate yesterday were very spicy.",
+   "options": [
+    "That",
+    "This",
+    "Those"
+   ],
+   "answer": "C",
+   "why": "'Samosas' is more than one, and 'yesterday' is a past time, so we use 'those'.",
+   "wrong": {
+    "A": "'That' is for one thing. 'Samosas' has '-s', so it's more than one.",
+    "B": "'This' is for one thing near you. 'Samosas' is more than one, eaten yesterday."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? These is my favourite cup.",
+   "options": [
+    "These",
+    "my",
+    "favourite",
+    "cup"
+   ],
+   "answer": "A",
+   "why": "'Is' and 'cup' show one thing, so we need 'this': This is my favourite cup.",
+   "wrong": {
+    "B": "'my' is fine: it says whose cup. Look at the first word.",
+    "C": "'favourite' is fine: it says you like 'this cup' most. Check the first word.",
+    "D": "'cup' is fine, and it is one thing. So the first word must be for one too."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ roti on my plate is still hot.",
+   "options": [
+    "These",
+    "This",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "'On my plate' means near me, and 'roti' is one thing, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one thing. Here there is one roti, and the verb is 'is'.",
+    "C": "'Those' is for more than one thing far away. The roti is one, on my plate."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Can you pass me ___ spoons over there, near the sink?",
+   "options": [
+    "those",
+    "this",
+    "that"
+   ],
+   "answer": "A",
+   "why": "'Over there' means far from me, and 'spoons' are more than one, so we use 'those'.",
+   "wrong": {
+    "B": "'this' is for one thing near you. The spoons are many, and over there.",
+    "C": "'that' is for one thing far away. 'Spoons' has '-s', so it's more than one."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Which word is wrong? This onions make my eyes water.",
+   "options": [
+    "This",
+    "onions",
+    "make",
+    "eyes"
+   ],
+   "answer": "A",
+   "why": "'Onions' is more than one, and 'make' has no '-s', so we need 'these': 'These onions'.",
+   "wrong": {
+    "B": "'onions' is fine: make with no '-s' matches more than one. Look at the first word.",
+    "C": "'make' is fine for more than one onion. Check the word before 'onions'.",
+    "D": "'eyes' is fine: we have two eyes. Look at the first word."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "These rice is from Punjab.",
+    "This rices are from Punjab.",
+    "This rice is from Punjab.",
+    "These rices are from Punjab."
+   ],
+   "answer": "C",
+   "why": "Rice is something we don't count grain by grain, so it works like one thing: 'this rice is'.",
+   "wrong": {
+    "A": "'These' is for things we count one by one. 'Rice' works like one thing: 'this rice'.",
+    "B": "'Rice' has no '-s', and it takes 'is'. Say 'this rice is'.",
+    "D": "'Rice' is never counted with '-s'. It works like one thing: 'this rice is'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Amma, ___ dal you made at Diwali last year was perfect!",
+   "options": [
+    "this",
+    "that",
+    "those"
+   ],
+   "answer": "B",
+   "why": "'Last year' is a finished time in the past, and 'dal' works like one thing, so we say 'that dal'.",
+   "wrong": {
+    "A": "'this' points to something near or now. The dal was made last year, so use 'that'.",
+    "C": "'those' is for more than one thing. 'Dal' works like one thing, so use 'that'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Look, ___ are the spices for the biryani, here on the counter.",
+   "options": [
+    "These",
+    "This",
+    "That"
+   ],
+   "answer": "A",
+   "why": "'Here on the counter' means near, and 'spices' are more than one, so we say 'these are'.",
+   "wrong": {
+    "B": "'This' is for one thing and goes with 'is'. 'Spices' are more than one.",
+    "C": "'That' is for one thing far away. The spices are many, and right here."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "A pressure cooker is far away, on the top shelf. Which sentence fits?",
+   "options": [
+    "This pressure cooker is very old.",
+    "That pressure cooker is very old.",
+    "Those pressure cooker is very old."
+   ],
+   "answer": "B",
+   "why": "The cooker is one thing and far away on the top shelf, so we use 'that' with 'is'.",
+   "wrong": {
+    "A": "'This' is for a thing near you. The cooker is far away, up on the shelf.",
+    "C": "'Those' is for more than one thing. There is one cooker, so use 'that'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those tomato in the basket over there are very red.",
+   "options": [
+    "Those",
+    "tomato",
+    "basket",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Those' and 'are' show more than one, so the word needs '-es': 'those tomatoes are'.",
+   "wrong": {
+    "A": "'Those' is fine: the basket is over there, and 'are' shows more than one. Look at the next word.",
+    "C": "'basket' is fine: it is one basket. Check the word after 'Those'.",
+    "D": "'are' is fine: it matches 'Those', more than one. Look at the word after 'Those'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ phone in my pocket is brand new.",
+   "options": [
+    "These",
+    "This",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "'In my pocket' means near me, and 'phone' is one thing, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one thing. There is one phone, and the verb is 'is'.",
+    "C": "'Those' is for more than one thing far away. The phone is one, in my pocket."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Are ___ your earphones, here next to my laptop?",
+   "options": [
+    "these",
+    "this",
+    "that"
+   ],
+   "answer": "A",
+   "why": "'Here next to my laptop' means near, and 'earphones' are more than one, so: 'Are these'.",
+   "wrong": {
+    "B": "'this' is for one thing and goes with 'is'. 'Earphones' are more than one.",
+    "C": "'that' is for one thing far away. The earphones are a pair, right here."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ robots at the far end of the hall can talk.",
+   "options": [
+    "That",
+    "These",
+    "Those"
+   ],
+   "answer": "C",
+   "why": "'At the far end' means far away, and 'robots' are more than one, so we use 'those'.",
+   "wrong": {
+    "A": "'That' is for one thing. 'Robots' has '-s', so it's more than one.",
+    "B": "'These' is for things near you. The robots are at the far end of the hall."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Is these your new laptop?",
+   "options": [
+    "Is",
+    "these",
+    "your",
+    "laptop"
+   ],
+   "answer": "B",
+   "why": "'Laptop' is one thing and the question uses 'is', so we need 'this': Is this your new laptop?",
+   "wrong": {
+    "A": "'Is' is fine: it goes with one laptop. Look at the pointing word after it.",
+    "C": "'your' is fine: it asks whose laptop. Check the word before it.",
+    "D": "'laptop' is fine: one laptop, with 'is'. Look at the word after 'Is'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "That apps are free.",
+    "Those app is free.",
+    "Those apps is free.",
+    "That app is free."
+   ],
+   "answer": "D",
+   "why": "'That' is for one thing, so it goes with 'app' (no '-s') and 'is': That app is free.",
+   "wrong": {
+    "A": "'That' is for one thing, but 'apps' is more than one. Say 'that app'.",
+    "B": "'Those' is for more than one, but 'app' has no '-s' and 'is' shows one.",
+    "C": "'Those apps' is more than one, so the verb must be 'are', not 'is'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "On a phone call: 'Hello, ___ is Priya from the bank's help desk.'",
+   "options": [
+    "this",
+    "that",
+    "these"
+   ],
+   "answer": "A",
+   "why": "On the phone, we say 'this is' to tell who we are: This is Priya.",
+   "wrong": {
+    "B": "On the phone, 'that' points to the other person (Is that Ravi?). To say who you are, use 'this'.",
+    "C": "'these' is for more than one. 'Priya' is one person, so 'this is'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "___ days, almost everyone in my town pays with UPI.",
+   "options": [
+    "Those",
+    "These",
+    "This"
+   ],
+   "answer": "B",
+   "why": "'These days' means nowadays, the time we live in now, and pays shows it is true now.",
+   "wrong": {
+    "A": "'Those days' means a time in the past. 'Pays' shows this is true now.",
+    "C": "'This' is for one thing, but 'days' is more than one. Say 'these days'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "In 2005, few people had smartphones. In ___ days, we used basic phones.",
+   "options": [
+    "these",
+    "that",
+    "those"
+   ],
+   "answer": "C",
+   "why": "2005 is a time long ago, and 'days' is more than one, so we say in 'those days'.",
+   "wrong": {
+    "A": "'these days' means nowadays. 2005 is in the past, so say 'those days'.",
+    "B": "'that' is for one thing. 'Days' is more than one, so use 'those'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Here you are, sir. ___ is my résumé.",
+   "options": [
+    "These",
+    "Those",
+    "This"
+   ],
+   "answer": "C",
+   "why": "I am handing over one résumé, so it is near me: 'this is'.",
+   "wrong": {
+    "A": "'These' is for more than one thing and goes with 'are'. There is one résumé.",
+    "B": "'Those' is for more than one thing far away. The résumé is in my hand."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ certificates in my file are from my college.",
+   "options": [
+    "This",
+    "These",
+    "That"
+   ],
+   "answer": "B",
+   "why": "'In my file' means near me, and 'certificates' are more than one, so we use 'these'.",
+   "wrong": {
+    "A": "'This' is for one thing. 'Certificates' has '-s', so it's more than one.",
+    "C": "'That' is for one thing far away. The certificates are many, in my file."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word is wrong? Those candidate over there is from Lucknow.",
+   "options": [
+    "Those",
+    "candidate",
+    "over",
+    "Lucknow"
+   ],
+   "answer": "A",
+   "why": "'Candidate' and 'is' show one person, far away, so we need 'that': 'That candidate'.",
+   "wrong": {
+    "B": "'candidate' is fine: 'is' shows there is one person. Look at the first word.",
+    "C": "'over' is fine: 'over there' shows the person is far away. Check the first word.",
+    "D": "'Lucknow' is fine: it says where the person is from. Look at the first word."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Please wait in ___ room at the end of the corridor.",
+   "options": [
+    "that",
+    "this",
+    "those"
+   ],
+   "answer": "A",
+   "why": "'At the end of the corridor' means far away, and 'room' is one place, so we use 'that'.",
+   "wrong": {
+    "B": "'this' is for a place near you. The room is at the end of the corridor.",
+    "C": "'those' is for more than one. Room is one, so use 'that'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This questions are easy.",
+    "These questions is easy.",
+    "These questions are easy.",
+    "This question are easy."
+   ],
+   "answer": "C",
+   "why": "'Questions' is more than one, so we use 'these', and more than one takes 'are'.",
+   "wrong": {
+    "A": "'This' is for one thing, but 'questions' is more than one. Say 'these'.",
+    "B": "'These questions' is more than one, so use 'are', not 'is'.",
+    "D": "'This question' is one thing, so it takes 'is', not 'are'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I worked at a call centre in 2022. I learned a lot in ___ job.",
+   "options": [
+    "this",
+    "that",
+    "these"
+   ],
+   "answer": "B",
+   "why": "The call centre job was in 2022, a finished past time, so we say 'that job'.",
+   "wrong": {
+    "A": "'this job' sounds like the job you have now. The call centre was in 2022.",
+    "C": "'these' is for more than one. Job is one, so use 'that'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? This information about the company are useful for the HR round.",
+   "options": [
+    "This",
+    "information",
+    "are",
+    "useful"
+   ],
+   "answer": "C",
+   "why": "'Information' is not counted one by one, so it works like one thing: 'this information is'.",
+   "wrong": {
+    "A": "'This' is fine: 'information' works like one thing. Look at the verb.",
+    "B": "'information' is fine without '-s'. Check the verb 'that' comes after it.",
+    "D": "'useful' is fine: it describes the information. Look at the verb before it."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "These advice from my teacher helped me a lot.",
+    "This advices from my teacher helped me a lot.",
+    "These advices from my teacher helped me a lot.",
+    "This advice from my teacher helped me a lot."
+   ],
+   "answer": "D",
+   "why": "'Advice' is not counted one by one, so it has no '-s' and works like one thing: 'this advice'.",
+   "wrong": {
+    "A": "'These' is for things we count. 'Advice' works like one thing: 'this advice'.",
+    "B": "'Advice' never takes '-s'. Say 'this advice'.",
+    "C": "'Advice' has no '-s' and works like one thing, so: 'this advice'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ leaf in my hand is from a neem tree.",
+   "options": [
+    "This",
+    "These",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "'In my hand' means near me, and 'leaf' is one thing, so we use 'this'.",
+   "wrong": {
+    "B": "'These' is for more than one thing. There is one leaf, and the verb is 'is'.",
+    "C": "'Those' is for more than one thing far away. The leaf is in my hand."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Can you see ___ stars up there? They make the shape of a hunter.",
+   "options": [
+    "that",
+    "this",
+    "those"
+   ],
+   "answer": "C",
+   "why": "Stars are far away in the sky, and they are more than one, so we use 'those'.",
+   "wrong": {
+    "A": "'that' is for one thing. 'Stars' has '-s', so it's more than one.",
+    "B": "'this' is for one thing near you. The stars are many, and far up in the sky."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ test tubes here on my table are clean.",
+   "options": [
+    "This",
+    "These",
+    "That"
+   ],
+   "answer": "B",
+   "why": "'Here on my table' means near, and 'test tubes' are more than one, so we use 'these'.",
+   "wrong": {
+    "A": "'This' is for one thing. 'Test tubes' has '-s', and the verb is 'are'.",
+    "C": "'That' is for one thing far away. The test tubes are many, and right here."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? That planets are very far from the Sun.",
+   "options": [
+    "That",
+    "planets",
+    "far",
+    "Sun"
+   ],
+   "answer": "A",
+   "why": "'Planets' is more than one, and the verb is 'are', so we need 'those': 'Those planets'.",
+   "wrong": {
+    "B": "'planets' is fine: are shows more than one. Look at the first word.",
+    "C": "'far' is fine: it tells us where the planets are. Check the first word.",
+    "D": "'Sun' is fine: there is only one Sun. Look at the word before 'planets'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ water in my glass is from the river. Let's test it.",
+   "options": [
+    "This",
+    "These",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "'In my glass' means near me, and 'water' works like one thing, so we say 'this water'.",
+   "wrong": {
+    "B": "'These' is for things we count one by one. 'Water' works like one thing: 'this'.",
+    "C": "'Those' is for more than one thing far away. The water is in my glass."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This seeds grow into tall plants.",
+    "These seed grows into tall plants.",
+    "That seeds grow into tall plants.",
+    "These seeds grow into tall plants."
+   ],
+   "answer": "D",
+   "why": "'Seeds' is more than one, so we use 'these', and the action word 'grow' has no '-s'.",
+   "wrong": {
+    "A": "'This' is for one thing, but 'seeds' is more than one. Say 'these seeds'.",
+    "B": "'These' needs more than one, so the word needs '-s': 'these seeds' grow.",
+    "C": "'That' is for one thing. 'Seeds' is more than one, so use 'these' or 'those'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "In 1969, people walked on the Moon for the first time. ___ year changed science.",
+   "options": [
+    "This",
+    "These",
+    "That"
+   ],
+   "answer": "C",
+   "why": "1969 is a year long ago, in the past, so we say 'that year'.",
+   "wrong": {
+    "A": "'This year' means the year we are in now. 1969 was long ago.",
+    "B": "'These' is for more than one. Year is one, so use 'that'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those information from ISRO's website is very useful.",
+   "options": [
+    "Those",
+    "information",
+    "website",
+    "useful"
+   ],
+   "answer": "A",
+   "why": "'Information' is not counted one by one and takes 'is', so it works like one thing: 'That information'.",
+   "wrong": {
+    "B": "'information' is fine with no '-s'. Look at the pointing word before it.",
+    "C": "'website' is fine: it says where the information is. Check the first word.",
+    "D": "'useful' is fine: it describes the information. Look at the first word."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ bat in my hand belongs to my brother.",
+   "options": [
+    "These",
+    "That",
+    "This"
+   ],
+   "answer": "C",
+   "why": "'In my hand' means near me, and 'bat' is one thing, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one thing. There is one bat in my hand.",
+    "B": "'That' is for one thing far away. The bat is right here in my hand."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Who are ___ players over there in the nets?",
+   "options": [
+    "those",
+    "that",
+    "these"
+   ],
+   "answer": "A",
+   "why": "'Over there' means far away, and 'players' are more than one, so: 'those players'.",
+   "wrong": {
+    "B": "'that' is for one person. 'Players' has '-s', so it's more than one.",
+    "C": "'these' is for people near you. The players are over there in the nets."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ gloves here are too big for me.",
+   "options": [
+    "This",
+    "These",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "'Here' means near, and 'gloves' are more than one, so we say 'these gloves are'.",
+   "wrong": {
+    "A": "'This' is for one thing and goes with 'is'. Gloves are a pair, more than one.",
+    "C": "'Those' is for things far away. 'Here' means the gloves are near."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? This pads are too tight for my legs.",
+   "options": [
+    "This",
+    "pads",
+    "tight",
+    "legs"
+   ],
+   "answer": "A",
+   "why": "'Pads' is more than one, and the verb is 'are', so we need 'these': 'These pads'.",
+   "wrong": {
+    "B": "'pads' is fine: are shows more than one. Look at the first word.",
+    "C": "'tight' is fine: it says how the pads feel. Check the first word.",
+    "D": "'legs' is fine: we have two legs. Look at the word before 'pads'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This umpire at the far end is very strict.",
+    "Those umpire at the far end is very strict.",
+    "That umpire at the far end is very strict.",
+    "That umpire at the far end are very strict."
+   ],
+   "answer": "C",
+   "why": "One umpire, at the far end of the ground, so we use 'that' with 'is'.",
+   "wrong": {
+    "A": "'This' is for someone near you. The umpire is at the far end.",
+    "B": "'Those' is for more than one person. There is one umpire.",
+    "D": "'That umpire' is one person, so the verb is 'is', not 'are'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Do you remember the 2011 World Cup final? ___ night, our whole street was celebrating.",
+   "options": [
+    "That",
+    "This",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "The 2011 final was long ago, one night in the past, so we say 'that night'.",
+   "wrong": {
+    "B": "'This night' points to now. The final was in 2011, so use 'that'.",
+    "C": "'Those' is for more than one. Night is one, so use 'that'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which sentence is about the time we live in now?",
+   "options": [
+    "In those days, young players learned from radio commentary.",
+    "These days, young players learn a lot from videos.",
+    "That year, young players practised on dusty grounds."
+   ],
+   "answer": "B",
+   "why": "'These days' means nowadays, and learn shows it is true now.",
+   "wrong": {
+    "A": "'In those days' means a time in the past, and learned is past too.",
+    "C": "'That year' points to one year in the past, not now."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those ball that I am holding is the new one.",
+   "options": [
+    "Those",
+    "ball",
+    "holding",
+    "new"
+   ],
+   "answer": "A",
+   "why": "I am holding the ball, so it is near me, and it is one ball: 'This ball'.",
+   "wrong": {
+    "B": "'ball' is fine: is shows one ball. Look at the first word.",
+    "C": "'holding' is fine: 'I am holding' means right now. Check the first word.",
+    "D": "'new' is fine: it describes the ball. Look at the first word."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ notes in my bag are for the Physics exam.",
+   "options": [
+    "This",
+    "That",
+    "These"
+   ],
+   "answer": "C",
+   "why": "'In my bag' means near me, and 'notes' are more than one, so we use 'these'.",
+   "wrong": {
+    "A": "'This' is for one thing and goes with 'is'. 'Notes' is more than one.",
+    "B": "'That' is for one thing far away. The notes are many, in my bag."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ building over there is the girls' hostel.",
+   "options": [
+    "That",
+    "Those",
+    "This"
+   ],
+   "answer": "A",
+   "why": "'Over there' means far away, and 'building' is one thing, so we use 'that'.",
+   "wrong": {
+    "B": "'Those' is for more than one thing. 'Building' has no '-s', so it's one.",
+    "C": "'This' is for a thing near you. The building is over there, far away."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? These is my roll number.",
+   "options": [
+    "These",
+    "my",
+    "roll",
+    "number"
+   ],
+   "answer": "A",
+   "why": "'Is' and 'number' show one thing, so we need 'this': This is my roll number.",
+   "wrong": {
+    "B": "'my' is fine: it says whose roll number. Look at the first word.",
+    "C": "'roll' is fine: roll 'number' is one thing. Check the first word.",
+    "D": "'number' is fine, and it is one thing. So the first word must be for one."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Are ___ your books on the canteen table over there?",
+   "options": [
+    "that",
+    "those",
+    "this"
+   ],
+   "answer": "B",
+   "why": "'Over there' means far away, and 'books' are more than one, so we ask: 'Are those'.",
+   "wrong": {
+    "A": "'that' is for one thing. 'Books' is more than one, and the question uses 'are'.",
+    "C": "'this' is for one thing near you. The books are many, and over there."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This semester are very busy.",
+    "This semester is very busy.",
+    "These semester is very busy.",
+    "These semesters is very busy."
+   ],
+   "answer": "B",
+   "why": "'Semester' is one, and it's the one we are in now, so we say 'this semester is'.",
+   "wrong": {
+    "A": "'This semester' is one thing, so the verb is 'is', not 'are'.",
+    "C": "'These' is for more than one, but 'semester' has no '-s'.",
+    "D": "'These semesters' is more than one, so it would need are."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "I failed my first Maths test in Class 8. After ___ day, I studied harder.",
+   "options": [
+    "this",
+    "these",
+    "that"
+   ],
+   "answer": "C",
+   "why": "The test was in Class 8, one day in the past, so we say 'that day'.",
+   "wrong": {
+    "A": "'this day' points to today, the time we are in. Class 8 was in the past.",
+    "B": "'these' is for more than one. Day is one, so use 'that'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? This homework for the History class are very long.",
+   "options": [
+    "This",
+    "homework",
+    "class",
+    "are"
+   ],
+   "answer": "D",
+   "why": "'Homework' is not counted one by one, so it works like one thing: 'this homework is'.",
+   "wrong": {
+    "A": "'This' is fine: 'homework' works like one thing. Look at the verb.",
+    "B": "'homework' is fine with no '-s'. Check the verb that goes with it.",
+    "C": "'class' is fine: one History class. Look at the verb after it."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In these days, my father studied under a street lamp.",
+    "In that days, my father studied under a street lamp.",
+    "In those days, my father studied under a street lamp.",
+    "In this days, my father studied under a street lamp."
+   ],
+   "answer": "C",
+   "why": "My father's student days are in the past, and 'days' is more than one, so: in 'those days'.",
+   "wrong": {
+    "A": "'These days' means nowadays. His student days were in the past.",
+    "B": "'that' is for one. 'Days' is more than one, so say 'those days'.",
+    "D": "'this' is for one, and it points to now. Say in 'those days'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ file on my desk is for today's meeting.",
+   "options": [
+    "These",
+    "Those",
+    "This"
+   ],
+   "answer": "C",
+   "why": "The file is on my desk, near me, and it is one thing, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one thing. There is one file, and the verb is 'is'.",
+    "B": "'Those' is for more than one thing far away. The file is one, on my desk."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ chairs near the far window are broken.",
+   "options": [
+    "Those",
+    "That",
+    "These"
+   ],
+   "answer": "A",
+   "why": "'Near the far window' means far from us, and 'chairs' are more than one, so: 'those'.",
+   "wrong": {
+    "B": "'That' is for one thing. 'Chairs' has '-s', and the verb is 'are'.",
+    "C": "'These' is for things near you. The chairs are by the far window."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Good morning, everyone. ___ is Harpreet, our new team member.",
+   "options": [
+    "These",
+    "This",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "We introduce one person standing with us by saying 'this is': This is Harpreet.",
+   "wrong": {
+    "A": "'These' is for more than one person. Harpreet is one, so 'this is'.",
+    "C": "'Those' is for more than one person far away. Harpreet is one, right here."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? These emails in my inbox is from the client.",
+   "options": [
+    "These",
+    "emails",
+    "inbox",
+    "is"
+   ],
+   "answer": "D",
+   "why": "'These emails' means more than one, so the verb must be 'are': 'These emails are'.",
+   "wrong": {
+    "A": "'These' is fine: the emails are many, and in my inbox. Look at the verb.",
+    "B": "'emails' is fine: it matches 'These'. Check the verb later in the sentence.",
+    "C": "'inbox' is fine: it says where the emails are. Look at the verb."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "That are my colleagues, Fatima and Joseph.",
+    "Those is my colleagues, Fatima and Joseph.",
+    "This are my colleagues, Fatima and Joseph.",
+    "Those are my colleagues, Fatima and Joseph."
+   ],
+   "answer": "D",
+   "why": "Fatima and Joseph are two people, so we use 'those' with 'are'.",
+   "wrong": {
+    "A": "'That' is for one person. Fatima and Joseph are two.",
+    "B": "'Those' is for more than one, so it takes 'are', not 'is'.",
+    "C": "'This' is for one person and goes with 'is'. Here there are two."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Our office moved last year. ___ old building had no lift.",
+   "options": [
+    "That",
+    "This",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "We left the old building last year, so it is in the past: 'that old building'.",
+   "wrong": {
+    "B": "'This' points to the place we are in now. We moved out of the old building.",
+    "C": "'Those' is for more than one. Building is one, so use 'that'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "We have three deadlines ___ week, so no leave until Friday.",
+   "options": [
+    "that",
+    "this",
+    "these"
+   ],
+   "answer": "B",
+   "why": "'Until Friday' shows we are talking about the week we are in now: 'this week'.",
+   "wrong": {
+    "A": "'that week' points to a week in the past or far off. We mean the week we're in now.",
+    "C": "'these' is for more than one. Week is one, so 'this week'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those furniture in the new office looks very modern.",
+   "options": [
+    "Those",
+    "furniture",
+    "office",
+    "looks"
+   ],
+   "answer": "A",
+   "why": "'Furniture' is not counted one by one and takes 'looks', so it works like one thing: 'That furniture'.",
+   "wrong": {
+    "B": "'furniture' is fine with no '-s'. Look at the pointing word before it.",
+    "C": "'office' is fine: it says where the furniture is. Check the first word.",
+    "D": "'looks' is fine: 'furniture' works like one thing. Look at the first word."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ song on my phone is from a new Tamil film.",
+   "options": [
+    "These",
+    "Those",
+    "This"
+   ],
+   "answer": "C",
+   "why": "The song is on my phone, here with me, and it is one song, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one thing. There is one song, and the verb is 'is'.",
+    "B": "'Those' is for more than one thing far away. The song is one, on my phone."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Look at ___ posters on the cinema wall across the road!",
+   "options": [
+    "that",
+    "those",
+    "this"
+   ],
+   "answer": "B",
+   "why": "'Across the road' means far away, and 'posters' are more than one, so: 'those posters'.",
+   "wrong": {
+    "A": "'that' is for one thing. 'Posters' has '-s', so it's more than one.",
+    "C": "'this' is for one thing near you. The posters are many, across the road."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? These song is my favourite.",
+   "options": [
+    "These",
+    "song",
+    "my",
+    "favourite"
+   ],
+   "answer": "A",
+   "why": "'Song' and 'is' show one thing, so we need 'this': This song is my favourite.",
+   "wrong": {
+    "B": "'song' is fine: is shows there is one song. Look at the first word.",
+    "C": "'my' is fine: it says whose favourite. Check the first word.",
+    "D": "'favourite' is fine: it means the one you like most. Look at the first word."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My grandmother loves old films. In ___ days, most films were in black and white.",
+   "options": [
+    "those",
+    "these",
+    "that"
+   ],
+   "answer": "A",
+   "why": "Grandmother's young days are in the past, and 'days' is more than one, so: in 'those days'.",
+   "wrong": {
+    "B": "'these days' means nowadays. Black-and-white films belong to the past.",
+    "C": "'that' is for one. 'Days' is more than one, so say 'those days'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This actors are from Kerala.",
+    "These actor are from Kerala.",
+    "These actors is from Kerala.",
+    "These actors are from Kerala."
+   ],
+   "answer": "D",
+   "why": "'Actors' is more than one, so we use 'these', and more than one takes 'are'.",
+   "wrong": {
+    "A": "'This' is for one person, but 'actors' is more than one. Say 'these'.",
+    "B": "'These' needs more than one, so the word needs '-s': actors.",
+    "C": "'These actors' is more than one, so the verb is 'are', not 'is'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Do you see ___ man at the back of the hall? He is the director.",
+   "options": [
+    "those",
+    "this",
+    "that"
+   ],
+   "answer": "C",
+   "why": "'At the back of the hall' means far away, and the man is one person, so: 'that man'.",
+   "wrong": {
+    "A": "'those' is for more than one person. Man is one, so use 'that'.",
+    "B": "'this' is for someone near you. The man is at the back of the hall."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence talks about now, not the past?",
+   "options": [
+    "In those days, people watched films on video tapes.",
+    "These days, people watch most films on OTT apps.",
+    "That year, people watched films only in cinema halls."
+   ],
+   "answer": "B",
+   "why": "'These days' means nowadays, and watch shows it is true now.",
+   "wrong": {
+    "A": "'In those days' means a time in the past, and watched is past too.",
+    "C": "'That year' points to one year in the past, not now."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? That film we saw last week were very long.",
+   "options": [
+    "That",
+    "film",
+    "saw",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'That film' is one film, so the verb must be for one: That film was very long.",
+   "wrong": {
+    "A": "'That' is fine: one film, seen last week, in the past. Look at the verb.",
+    "B": "'film' is fine: it matches 'That', one film. Check the verb at the end.",
+    "C": "'saw' is fine: it is the past of see. Look at the other verb."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ ticket in my hand is for the Rajdhani Express.",
+   "options": [
+    "This",
+    "These",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "'In my hand' means near me, and 'ticket' is one thing, so we use 'this'.",
+   "wrong": {
+    "B": "'These' is for more than one thing. There is one ticket, and the verb is 'is'.",
+    "C": "'Those' is for more than one thing far away. The ticket is in my hand."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ mountains far away are covered in snow.",
+   "options": [
+    "That",
+    "These",
+    "Those"
+   ],
+   "answer": "C",
+   "why": "'Far away' and 'mountains' (more than one) tell us to use 'those'.",
+   "wrong": {
+    "A": "'That' is for one thing. 'Mountains' has '-s', and the verb is 'are'.",
+    "B": "'These' is for things near you. The mountains are far away."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Excuse me, is ___ seat next to you free?",
+   "options": [
+    "this",
+    "these",
+    "those"
+   ],
+   "answer": "A",
+   "why": "'Seat' is one thing, close to us both, so we ask with 'this' and 'is'.",
+   "wrong": {
+    "B": "'these' is for more than one thing. There is one seat, and the verb is 'is'.",
+    "C": "'those' is for more than one thing far away. There is one seat, right here."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Are this bags yours, madam?",
+   "options": [
+    "Are",
+    "this",
+    "bags",
+    "yours"
+   ],
+   "answer": "B",
+   "why": "'Bags' is more than one, and the question uses 'are', so we need 'these': Are these bags yours?",
+   "wrong": {
+    "A": "'Are' is fine: it goes with bags, more than one. Look at the word after it.",
+    "C": "'bags' is fine: it matches Are. Check the word before it.",
+    "D": "'yours' is fine: it asks whose bags. Look at the word after 'Are'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Those hotel on the hill is very old.",
+    "That hotel on the hill are very old.",
+    "That hotel on the hill is very old.",
+    "That hotels on the hill is very old."
+   ],
+   "answer": "C",
+   "why": "One hotel, far away on the hill, so we use 'that', hotel and 'is'.",
+   "wrong": {
+    "A": "'Those' is for more than one. 'Hotel' has no '-s', so it's one.",
+    "B": "'That hotel' is one thing, so the verb is 'is', not 'are'.",
+    "D": "'That' is for one, so 'hotel' has no '-s': 'that hotel'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "We went to Manali in 2019. ___ trip was my first time in the snow.",
+   "options": [
+    "This",
+    "That",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "The trip was in 2019, a finished time in the past, so we say 'that trip'.",
+   "wrong": {
+    "A": "'This trip' sounds like a trip happening now. Manali was in 2019.",
+    "C": "'Those' is for more than one. Trip is one, so use 'that'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Sir, is all ___ luggage here yours?",
+   "options": [
+    "these",
+    "those",
+    "this"
+   ],
+   "answer": "C",
+   "why": "'Luggage' is not counted one by one, so it works like one thing, and 'here' means near: 'this luggage'.",
+   "wrong": {
+    "A": "'these' is for things we count one by one. 'Luggage' works like one thing: 'this'.",
+    "B": "'those' is for more than one thing far away. 'Luggage' works like one thing, and it's here."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? This trains to Goa leave from platform 4.",
+   "options": [
+    "This",
+    "trains",
+    "leave",
+    "platform"
+   ],
+   "answer": "A",
+   "why": "'Trains' is more than one, and 'leave' has no '-s', so we need 'these': 'These trains'.",
+   "wrong": {
+    "B": "'trains' is fine: leave with no '-s' matches more than one. Look at the first word.",
+    "C": "'leave' is fine for more than one train. Check the first word.",
+    "D": "'platform' is fine: one platform, number 4. Look at the first word."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "___ coins in my purse are all ten-rupee coins.",
+   "options": [
+    "This",
+    "These",
+    "That"
+   ],
+   "answer": "B",
+   "why": "'In my purse' means near me, and 'coins' are more than one, so we use 'these'.",
+   "wrong": {
+    "A": "'This' is for one thing and goes with 'is'. 'Coins' is more than one.",
+    "C": "'That' is for one thing far away. The coins are many, in my purse."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "How much is ___ shirt in the shop window over there?",
+   "options": [
+    "those",
+    "this",
+    "that"
+   ],
+   "answer": "C",
+   "why": "'Over there' means far away, and 'shirt' is one thing, so we ask about 'that shirt'.",
+   "wrong": {
+    "A": "'those' is for more than one thing. 'Shirt' has no '-s', so it's one.",
+    "B": "'this' is for a thing near you. The shirt is in the window over there."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? Those shoes is too costly for me.",
+   "options": [
+    "Those",
+    "shoes",
+    "is",
+    "costly"
+   ],
+   "answer": "C",
+   "why": "'Those shoes' means more than one, so the verb must be 'are': 'Those shoes are'.",
+   "wrong": {
+    "A": "'Those' is fine: shoes are a pair, more than one. Look at the verb.",
+    "B": "'shoes' is fine: it matches 'Those'. Check the verb after it.",
+    "D": "'costly' is fine: it means the shoes cost a lot. Look at the verb before it."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "___ money in my wallet is for the electricity bill.",
+   "options": [
+    "This",
+    "These",
+    "Those"
+   ],
+   "answer": "A",
+   "why": "'In my wallet' means near me, and 'money' works like one thing, so: 'this money is'.",
+   "wrong": {
+    "B": "'These' is for things we count one by one. 'Money' works like one thing: 'this money'.",
+    "C": "'Those' is for more than one thing far away. 'Money' works like one thing, in my wallet."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This bananas are forty rupees a dozen.",
+    "These bananas are forty rupees a dozen.",
+    "These banana are forty rupees a dozen.",
+    "These bananas is forty rupees a dozen."
+   ],
+   "answer": "B",
+   "why": "'Bananas' is more than one, so we use 'these', and more than one takes 'are'.",
+   "wrong": {
+    "A": "'This' is for one thing, but 'bananas' is more than one. Say 'these'.",
+    "C": "'These' needs more than one, so the word needs '-s': bananas.",
+    "D": "'These bananas' is more than one, so the verb is 'are', not 'is'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Last month I spent too much on clothes. ___ month I am saving more.",
+   "options": [
+    "That",
+    "These",
+    "This"
+   ],
+   "answer": "C",
+   "why": "'Last month' is finished, and 'I am saving' is about now, so we mean the month we're in: 'this month'.",
+   "wrong": {
+    "A": "'That month' points to a past or far-off month. I am saving now, so 'this month'.",
+    "B": "'These' is for more than one. Month is one, so 'this month'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Lakshmi points at a bag on the top shelf, far from her: 'I want ___ one, please.'",
+   "options": [
+    "that",
+    "this",
+    "those"
+   ],
+   "answer": "A",
+   "why": "The bag is one thing and far from Lakshmi, on the top shelf, so she says 'that one'.",
+   "wrong": {
+    "B": "'this one' is for a thing near you. The bag is far away, on the top shelf.",
+    "C": "'those' is for more than one thing. 'One' shows she wants just one bag."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I bought this jeans online, and it fits perfectly.",
+    "I bought these jeans online, and they fit perfectly.",
+    "I bought these jean online, and they fit perfectly.",
+    "I bought this jeans online, and they fit perfectly."
+   ],
+   "answer": "B",
+   "why": "Jeans are always more than one in English, so we say 'these jeans' and they fit.",
+   "wrong": {
+    "A": "'Jeans' is always more than one, so it needs 'these' and they, not 'this' and it.",
+    "C": "'jean' without '-s' isn't used for the clothes. Say 'these jeans'.",
+    "D": "'this' is for one thing, but jeans are always more than one. Say 'these jeans'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ medicine in my hand is for my cough.",
+   "options": [
+    "These",
+    "This",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "'In my hand' means near me, and the medicine works like one thing, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one thing, and goes with 'are'. Here the verb is 'is'.",
+    "C": "'Those' is for more than one thing far away. The medicine is in my hand."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ people over there in the park are my yoga group.",
+   "options": [
+    "That",
+    "Those",
+    "This"
+   ],
+   "answer": "B",
+   "why": "'Over there' means far away, and 'people' means more than one person, so: 'those people'.",
+   "wrong": {
+    "A": "'That' is for one. 'People' means more than one person, so use 'those'.",
+    "C": "'This' is for one thing near you. The people are many, over there."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? This exercises are good for your back.",
+   "options": [
+    "This",
+    "exercises",
+    "good",
+    "back"
+   ],
+   "answer": "A",
+   "why": "'Exercises' is more than one, and the verb is 'are', so we need 'these': 'These exercises'.",
+   "wrong": {
+    "B": "'exercises' is fine: are shows more than one. Look at the first word.",
+    "C": "'good' is fine: it says what the exercises do. Check the first word.",
+    "D": "'back' is fine: you have one back. Look at the word before 'exercises'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Doctor, are ___ tablets in my hand safe for my son?",
+   "options": [
+    "this",
+    "that",
+    "these"
+   ],
+   "answer": "C",
+   "why": "'In my hand' means near, and 'tablets' are more than one, so we ask: 'are these tablets'.",
+   "wrong": {
+    "A": "'this' is for one thing. 'Tablets' has '-s', and the question uses 'are'.",
+    "B": "'that' is for one thing far away. The tablets are many, in my hand."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Those gym across the road is new.",
+    "That gyms across the road are new.",
+    "That gym across the road is new.",
+    "This gym across the road is new."
+   ],
+   "answer": "C",
+   "why": "One gym, far away across the road, so we use 'that' with gym and 'is'.",
+   "wrong": {
+    "A": "'Those' is for more than one. 'Gym' has no '-s', so it's one.",
+    "B": "'That' is for one, so 'gym' has no '-s': 'that gym'.",
+    "D": "'This' is for a place near you. The gym is across the road."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I had a high fever last Monday. ___ day I couldn't get out of bed.",
+   "options": [
+    "That",
+    "This",
+    "These"
+   ],
+   "answer": "A",
+   "why": "'Last Monday' is one day in the past, so we say 'that day'.",
+   "wrong": {
+    "B": "'This day' points to today, the time we are in. Last Monday is past.",
+    "C": "'These' is for more than one. Day is one, so use 'that'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those apples in my hands are fresh and full of fibre.",
+   "options": [
+    "Those",
+    "apples",
+    "hands",
+    "fibre"
+   ],
+   "answer": "A",
+   "why": "'In my hands' means near me, and 'apples' are more than one, so we need 'these': 'These apples'.",
+   "wrong": {
+    "B": "'apples' is fine: are shows more than one. Look at the first word.",
+    "C": "'hands' is fine: two hands. They show the apples are near. Check the first word.",
+    "D": "'fibre' is fine: it says what is in the apples. Look at the first word."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "This news about the new yoga centre ___ great!",
+   "options": [
+    "is",
+    "are",
+    "were"
+   ],
+   "answer": "A",
+   "why": "'News' ends in 's' but is not more than one: it works like one thing, so: 'this news is'.",
+   "wrong": {
+    "B": "'are' is for more than one. 'News' ends in 's', but it works like one thing.",
+    "C": "'were' is for more than one, and it's past. 'News' works like one thing: 'is'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ calf next to me was born last week.",
+   "options": [
+    "These",
+    "This",
+    "Those"
+   ],
+   "answer": "B",
+   "why": "'Next to me' means near, and 'calf' is one animal, so we use 'this'.",
+   "wrong": {
+    "A": "'These' is for more than one. There is one calf, and the verb is 'was'.",
+    "C": "'Those' is for more than one thing far away. The calf is one, next to me."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ fields far away belong to my uncle.",
+   "options": [
+    "That",
+    "This",
+    "Those"
+   ],
+   "answer": "C",
+   "why": "'Far away' and 'fields' (more than one) tell us to use 'those'.",
+   "wrong": {
+    "A": "'That' is for one thing. 'Fields' has '-s', so it's more than one.",
+    "B": "'This' is for one thing near you. The fields are many, and far away."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ are my goats, here in the shed with me.",
+   "options": [
+    "This",
+    "These",
+    "That"
+   ],
+   "answer": "B",
+   "why": "'Here with me' means near, and 'goats' are more than one, so we say 'these are'.",
+   "wrong": {
+    "A": "'This' is for one and goes with 'is'. 'Goats' are more than one.",
+    "C": "'That' is for one thing far away. The goats are many, right here."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? That buffaloes near the pond are ours.",
+   "options": [
+    "That",
+    "buffaloes",
+    "pond",
+    "ours"
+   ],
+   "answer": "A",
+   "why": "'Buffaloes' is more than one, and the verb is 'are', so we need 'those': 'Those buffaloes'.",
+   "wrong": {
+    "B": "'buffaloes' is fine: are shows more than one. Look at the first word.",
+    "C": "'pond' is fine: it says where the buffaloes are. Check the first word.",
+    "D": "'ours' is fine: it says whose buffaloes. Look at the first word."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This crops need a lot of water.",
+    "These crop need a lot of water.",
+    "These crops needs a lot of water.",
+    "These crops need a lot of water."
+   ],
+   "answer": "D",
+   "why": "'Crops' is more than one, so we use 'these', and the action word 'need' has no '-s'.",
+   "wrong": {
+    "A": "'This' is for one thing, but 'crops' is more than one. Say 'these'.",
+    "B": "'These' needs more than one, so the word needs '-s': crops.",
+    "C": "'These crops' is more than one, so need takes no '-s'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The monsoon came very late in 2023. ___ year, many wells in our village were dry.",
+   "options": [
+    "This",
+    "Those",
+    "That"
+   ],
+   "answer": "C",
+   "why": "2023 is a year in the past, so we say 'that year'.",
+   "wrong": {
+    "A": "'This year' means the year we are in now. 2023 is past.",
+    "B": "'Those' is for more than one. Year is one, so use 'that'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those milk from our cows is sold at the dairy.",
+   "options": [
+    "Those",
+    "milk",
+    "cows",
+    "dairy"
+   ],
+   "answer": "A",
+   "why": "'Milk' is not counted one by one and takes 'is', so it works like one thing: 'That milk'.",
+   "wrong": {
+    "B": "'milk' is fine with no '-s'. Look at the pointing word before it.",
+    "C": "'cows' is fine: we have more than one cow. Check the first word.",
+    "D": "'dairy' is fine: it says where the milk goes. Look at the first word."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "In ___ days, before tractors, farmers ploughed their fields with bullocks.",
+   "options": [
+    "those",
+    "these",
+    "this"
+   ],
+   "answer": "A",
+   "why": "'Before tractors' and ploughed show a time long ago, and 'days' is more than one: 'those days'.",
+   "wrong": {
+    "B": "'these days' means nowadays. Farmers ploughed with bullocks in the past.",
+    "C": "'this' is for one, and it points to now. Say in 'those days'."
+   }
+  }
+ ]
+}

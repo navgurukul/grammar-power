@@ -1,0 +1,712 @@
+{
+ "title": "Sentence ke andar sawaal (polite questions)",
+ "lesson": {
+  "1": "Polite lagne ke liye hum aksar sawaal ko ek lambe sentence ke andar rakhte hain: 'Can you tell me...?' 'Do you know...?' 'I don't know...' 'I wonder...' Andar wala sawaal normal order mein chalta hai: pehle person ya cheez, phir verb. Where is the bank? ban jaata hai Can you tell me where the bank is?",
+  "2": "Can you tell me, Do you know ya I don't know, phir where, what, when, phir the bank is, his name is, she lives jaisa normal order: Do you know where Meera lives?",
+  "3": "Agar sawaal mein 'do', 'does' ya 'did' hai, to lambe sentence ke andar use hata do. Tab verb khud time dikhata hai: What time does the show start? ban jaata hai Do you know what time the show starts? When did the train leave? ban jaata hai Could you tell me when the train left?",
+  "4": "Yes/no question (jismein koi question word nahi hota) ko 'if' ya 'whether' se jodo: Is she coming? ban jaata hai I wonder if she is coming. Jab do choices hon, tab 'whether' sabse achha hai: I don't know whether the class is online or offline.",
+  "5": "I wonder, I'm not sure ya Can you ask him, phir if ya whether, phir she is coming, the shop is open, he will call jaisa normal order: I wonder if the shop is open today.",
+  "6": "Yahi order 'know', 'remember', 'understand', 'explain', 'ask' aur 'wonder' ke baad bhi aata hai: I don't understand why the bus is late. Question mark tabhi lagao jab poora sentence sawaal ho: Do you know where he is? lekin I don't know where he is.",
+  "7": "Kya aap bata sakte ho ki sabse paas wala ATM kahan hai?",
+  "8": "Kya tumhe pata hai movie kitne baje shuru hoti hai?",
+  "9": "Kya aap bata sakte ho ki aakhri train kab gayi?",
+  "10": "Main soch raha hoon ki Priya ko job mili ya nahi.",
+  "11": "Mujhe samajh nahi aa raha ki bus late kyun hai.",
+  "12": "Hum 'Where is the bank?' ratt lete hain, isliye wahi order rakhna aasaan lagta hai. Lambe sentence ke andar bolo 'Can you tell me where the bank is?', 'where is the bank' nahi. Bolo 'I don't know what his name is', 'what is his name' nahi.",
+  "13": "Andar 'do', 'does' ya 'did' mat rakho, aur question word se pehle 'that' mat lagao. Bolo 'Tell me what you ate', 'Tell me what did you eat' nahi. Bolo 'I asked him where he lives', 'I asked him that where he lives' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "'do you know' ke andar sawaal wala hissa normal order mein hota hai: pehle cheez, phir 'is': 'where the sugar is'.",
+   "wrong": {
+    "B": "'where is the sugar' seedhe sawaal ka order hai. 'do you know' ke baad the sugar ko 'is' se pehle rakho.",
+    "C": "'does' ki yahan jagah nahi, aur uske baad koi verb bhi nahi. Bolo 'where the sugar is'."
+   }
+  },
+  "2": {
+   "why": "'Is the dal cooked?' yes/no question hai, isliye 'I wonder' ke andar use 'if' se jodte hain.",
+   "wrong": {
+    "A": "'I wonder that' se sawaal nahi poochte. Yes/no question ke liye 'if' ya 'whether' lagao.",
+    "C": "'what' kisi cheez ke baare mein poochta hai, par 'Is the dal cooked?' ka jawab haan ya na hai. 'if' lagao."
+   }
+  },
+  "3": {
+   "why": "Polite request ke andar sawaal wala hissa normal order mein hota hai, bina 'do' ke: 'how you make this chutney'.",
+   "wrong": {
+    "B": "'do you make' seedhe sawaal ka order hai. 'Can you tell me' ke andar 'do' hata do.",
+    "C": "'how' jaise question word se pehle 'that' nahi lagta. Seedha 'how' se shuru karo."
+   }
+  },
+  "4": {
+   "why": "'Could you tell me' ke andar 'does' hata do. Restaurant ek cheez hai, isliye verb mein -s lagta hai: the restaurant opens.",
+   "wrong": {
+    "A": "'does the restaurant open' seedhe sawaal ka order hai. Request ke andar 'does' hata do.",
+    "C": "'does' ke bina -s verb khud leta hai, kyunki restaurant ek cheez hai: opens."
+   }
+  },
+  "5": {
+   "why": "Sentence ke andar 'does' nahi hai, isliye ek cheez ke liye verb -s leta hai: this dal takes.",
+   "wrong": {
+    "A": "'know' theek hai: Do you know polite shuruaat hai. 'this dal' ke baad wala verb dekho.",
+    "B": "'long' theek hai: how long time ke baare mein poochta hai. 'this dal' ke baad wala verb dekho.",
+    "D": "'cook' to ke baad theek hai. 'this dal' ke turant baad wala verb dekho."
+   }
+  },
+  "6": {
+   "why": "'Do you know' ke baad sawaal wala hissa normal order mein hota hai: 'where the garam masala is'.",
+   "wrong": {
+    "B": "'where is the garam masala' mein seedhe sawaal ka order reh gaya. the garam masala ko 'is' se pehle rakho.",
+    "C": "'where' jaise question word se pehle 'that' nahi lagta. 'where' se shuru karo."
+   }
+  },
+  "7": {
+   "why": "'I can't remember' ke andar 'did' hata do. 'Last time' past hai, isliye verb khud past dikhata hai: 'where we bought'.",
+   "wrong": {
+    "A": "'did we buy' seedhe sawaal ka order hai. Sentence ke andar 'did' hatao aur past form lagao: bought.",
+    "B": "'we buy' aadat ya abhi ke liye hai. 'Last time' past hai, isliye bolo we bought."
+   }
+  },
+  "8": {
+   "why": "Yahan 'who' hi kaam karne wala hai, isliye order sawaal jaisa hi rehta hai: 'who made this halwa'.",
+   "wrong": {
+    "B": "'did make' ki zaroorat nahi. Jab 'who' kaam karne wala ho, bas past form lagao: 'who made'.",
+    "C": "'this halwa made' mein order ulta-pulta ho gaya. 'who' kaam karne wala hai, isliye verb 'who' ke turant baad aata hai."
+   }
+  },
+  "9": {
+   "why": "'Can you tell me' ke andar sirf question word lagao, phir normal order: 'how this app works'.",
+   "wrong": {
+    "B": "'how does' seedhe sawaal ke liye hai ('How does it work?'). Request ke andar 'does' hata do.",
+    "C": "Question word se pehle 'that' nahi lagta. Seedha 'how' se shuru karo."
+   }
+  },
+  "10": {
+   "why": "Humein password hi chahiye, yaani ek jaankari, isliye 'what' lagate hain: 'what the Wi-Fi password is'.",
+   "wrong": {
+    "A": "'if' yes/no questions ke liye hai. Password ek jaankari hai, isliye 'what' se poochho.",
+    "B": "'that' kuch nahi poochta. Password jaanne ke liye 'what' lagao."
+   }
+  },
+  "11": {
+   "why": "'Do you know' ke andar person 'can' se pehle aata hai: 'where I can charge my phone'.",
+   "wrong": {
+    "B": "'can I charge' seedhe sawaal ka order hai. Sentence ke andar I ko 'can' se pehle rakho.",
+    "C": "'can' ke baad verb bina to ke aata hai: can charge."
+   }
+  },
+  "12": {
+   "why": "'Does this phone support 5G?' yes/no question hai, isliye ask ke baad use 'if' se jodte hain: 'if this phone supports 5G'.",
+   "wrong": {
+    "A": "'that' ek seedhi baat ko jodta hai, sawaal ko nahi. ask ke baad yes/no question ke liye if ya 'whether' chahiye.",
+    "C": "'does' seedhe sawaal mein aata hai. ask ke baad 'if' lagao aur supports rehne do."
+   }
+  },
+  "13": {
+   "why": "'Will it fix the bug?' yes/no question hai, isliye I wonder ke baad 'if' ya 'whether' lagta hai, 'that' nahi.",
+   "wrong": {
+    "A": "'wonder' theek hai: iska matlab hai aap jaanna chahte ho. Iske baad wala jodne wala word dekho.",
+    "C": "'update' theek hai: isi ke baare mein poochh rahe hain. wonder ke baad wala word dekho.",
+    "D": "'fix' 'will' ke baad theek hai. wonder ke baad wala jodne wala word dekho."
+   }
+  },
+  "14": {
+   "why": "'Do you know whether' ke andar person 'has' se pehle aata hai: 'whether Ravi has pushed the code yet'.",
+   "wrong": {
+    "B": "'has Ravi pushed' seedhe sawaal ka order hai. 'whether' ke baad Ravi ko 'has' se pehle rakho.",
+    "C": "'did' seedhe sawaal mein aata hai. 'whether' ke baad normal order lagao, aur yet has pushed ke saath jaata hai."
+   }
+  },
+  "15": {
+   "why": "'I don't know...' ek seedhi baat hai, isliye end mein full stop lagta hai, chahe andar sawaal ho.",
+   "wrong": {
+    "A": "'Do you know' se poora sentence sawaal ban jaata hai, isliye question mark chahiye.",
+    "B": "'Can you tell me' sawaal ki shakal mein request hai, isliye end mein question mark lagta hai."
+   }
+  },
+  "16": {
+   "why": "Yahan 'what' hi kaam karne wali cheez hai, isliye order wahi rehta hai aur past form lagta hai: 'what happened'.",
+   "wrong": {
+    "B": "'did happen' ki zaroorat nahi. Jab 'what' kaam karne wala ho, bas past form lagao: happened.",
+    "C": "'happen' past nahi dikhata. Files ke saath kuch ho chuka hai, isliye bolo happened."
+   }
+  },
+  "17": {
+   "why": "'Can you tell me' ke andar question word lagao, phir normal order: 'why you want to join'.",
+   "wrong": {
+    "A": "'why do' se seedha sawaal shuru hota hai. 'Can you tell me' ke andar 'do' hata do.",
+    "B": "'why' se pehle 'that' nahi lagta. Seedha 'why' se shuru karo."
+   }
+  },
+  "18": {
+   "why": "'I don't know what' ke baad pehle naam, phir 'is': 'what the interviewer's name is'.",
+   "wrong": {
+    "B": "'is the interviewer's name' seedhe sawaal ka order hai. Pehle naam rakho, phir 'is'.",
+    "C": "Is hisse ke end mein ek verb chahiye: 'what the interviewer's name is'."
+   }
+  },
+  "19": {
+   "why": "'Could you tell me' ke andar pehle cheez aati hai, phir 'is': 'when the HR round is'.",
+   "wrong": {
+    "A": "'when is the HR round' seedhe sawaal ka order hai. the HR round ko 'is' se pehle rakho.",
+    "B": "Is hisse mein koi verb nahi hai. End mein 'is' lagao: 'when the HR round is'."
+   }
+  },
+  "20": {
+   "why": "'Your last job' past hai. Sentence ke andar 'did' nahi hai, isliye verb khud past dikhata hai: 'what you did'.",
+   "wrong": {
+    "A": "'tell' theek hai: Please tell us ek polite request hai. 'you' ke baad wala verb dekho.",
+    "B": "'what' theek hai: yeh aapke kaam ke baare mein poochta hai. 'you' ke baad wala verb dekho.",
+    "D": "'last' theek hai: yeh past dikhata hai. Isliye 'you' ke baad wala verb bhi past dikhaye."
+   }
+  },
+  "21": {
+   "why": "'where' jaise question word se pehle 'that' nahi lagate: They will ask you where you see yourself.",
+   "wrong": {
+    "A": "'ask' 'will' ke baad theek hai. 'where' se theek pehle wala word dekho.",
+    "C": "'see' theek hai: yeh abhi aur aage ki baat hai. 'where' se pehle wala word dekho.",
+    "D": "'years' theek hai: five years ek se zyada hain. 'where' se pehle wala word dekho."
+   }
+  },
+  "22": {
+   "why": "'May I ask' ke baad sawaal wala hissa normal order mein hota hai: 'what the salary range is'.",
+   "wrong": {
+    "B": "'what is the salary range' seedhe sawaal ka order hai. the salary range ko 'is' se pehle rakho.",
+    "C": "'what' se pehle 'that' nahi lagta. Seedha 'what' se shuru karo."
+   }
+  },
+  "23": {
+   "why": "'I'd like to know when' ke baad person 'will' se pehle aata hai: 'when I will hear about the results'.",
+   "wrong": {
+    "A": "'will I hear' seedhe sawaal ka order hai. Sentence ke andar I ko 'will' se pehle rakho.",
+    "B": "'do' seedhe sawaal mein aata hai, aur sunna aage hoga: I will hear."
+   }
+  },
+  "24": {
+   "why": "'Could you explain' ke andar 'did' hata do aur verb se past dikhao: 'why you left your previous job'.",
+   "wrong": {
+    "B": "'did you leave' seedhe sawaal ka order hai. Sentence ke andar 'did' hata do: you left.",
+    "C": "'leave' past nahi dikhata. Pichhli job chhodna ho chuka hai, isliye bolo left."
+   }
+  },
+  "25": {
+   "why": "'Do you know why' ke andar cheez 'is' se pehle aati hai: 'why the sky is blue'.",
+   "wrong": {
+    "A": "'is the sky blue' seedhe sawaal ka order hai. Pehle the sky, phir 'is'.",
+    "C": "Is hisse mein verb chahiye: 'why the sky is blue'."
+   }
+  },
+  "26": {
+   "why": "explained ke baad question word lagao, phir normal order: 'how plants make their food'.",
+   "wrong": {
+    "A": "'do' seedhe sawaal mein aata hai ('How do plants make food?'). explained ke baad use hata do.",
+    "B": "'how' se pehle 'that' nahi lagta. Seedha 'how' se shuru karo."
+   }
+  },
+  "27": {
+   "why": "'Do you know' ke andar order there are hota hai, are there nahi: 'how many planets there are'.",
+   "wrong": {
+    "B": "'are there' seedhe sawaal ka order hai. Sentence ke andar bolo there are.",
+    "C": "'there is' ek cheez ke liye hai. Planets ek se zyada hain: there are."
+   }
+  },
+  "28": {
+   "why": "'Is there water?' yes/no question hai, isliye sentence ke andar 'whether' ya 'if' lagta hai, what nahi.",
+   "wrong": {
+    "A": "'knows' theek hai: nobody ek person ki tarah -s leta hai. Iske baad wala jodne wala word dekho.",
+    "C": "'water' theek hai: isi ke baare mein poochh rahe hain. knows ke baad wala word dekho.",
+    "D": "'planet' theek hai: yeh batata hai kahan. knows ke baad wala jodne wala word dekho."
+   }
+  },
+  "29": {
+   "why": "'Did it work?' yes/no question hai, isliye 'whether' lagate hain aur 'did' hata dete hain: 'whether the experiment worked'.",
+   "wrong": {
+    "B": "'did' seedhe sawaal mein aata hai. Sentence ke andar 'whether' lagao, aur worked pehle se past dikhata hai.",
+    "C": "'what' kisi cheez ke baare mein poochta hai. 'Did it work?' ka jawab haan ya na hai, isliye 'whether' lagao."
+   }
+  },
+  "30": {
+   "why": "'Do you know...?' saamne wale se kuch poochta hai. Andar ka sawaal normal order mein rehta hai: 'when the rocket launches'.",
+   "wrong": {
+    "A": "Do ke bina 'You know...' ek seedhi baat hai: yeh kehta hai ki saamne wala jaanta hai.",
+    "C": "'I know...' doosron ko batata hai ki aap kya jaante ho. Yeh kuch nahi poochta."
+   }
+  },
+  "31": {
+   "why": "Yahan 'who' hi kaam karne wala hai, isliye past form seedha uske baad aata hai: 'who invented'.",
+   "wrong": {
+    "A": "Jab 'who' kaam karne wala ho, to 'did' ki zaroorat nahi. Bas past form lagao: 'who invented'.",
+    "B": "'invent' past nahi dikhata. Telephone bahut pehle aaya, isliye bolo 'who invented'."
+   }
+  },
+  "32": {
+   "why": "'Can you explain why' ke baad normal order lagao, bina 'does' ke. Ice ek cheez hai, isliye floats.",
+   "wrong": {
+    "A": "'does ice float' seedhe sawaal ka order hai. Sentence ke andar 'does' hata do.",
+    "B": "'does' ke bina -s wapas verb par aa jaata hai: ice floats.",
+    "C": "'why' se pehle 'that' nahi lagta. Seedha 'why' se shuru karo."
+   }
+  },
+  "33": {
+   "why": "'Do you know what' ke andar the score ko 'is' se pehle rakho: 'what the score is'.",
+   "wrong": {
+    "A": "'is the score' seedhe sawaal ka order hai. Pehle the score, phir 'is'.",
+    "C": "Is hisse mein koi verb nahi hai. End mein 'is' lagao: 'what the score is'."
+   }
+  },
+  "34": {
+   "why": "'Will the match start on time?' yes/no question hai, isliye wondering ke baad use 'whether' se jodte hain.",
+   "wrong": {
+    "B": "'wondering that' se sawaal nahi poochte. Yes/no question ke liye 'whether' ya 'if' lagao.",
+    "C": "'what' kisi cheez ke baare mein poochta hai. 'Will it start on time?' ka jawab haan ya na hai."
+   }
+  },
+  "35": {
+   "why": "'Do you know where' ke andar nets ko verb se pehle rakho. Nets ek se zyada hain, isliye 'are'.",
+   "wrong": {
+    "A": "'where are the practice nets' seedhe sawaal ka order hai. the practice nets ko 'are' se pehle rakho.",
+    "B": "'is' ek cheez ke liye hai. Practice nets ek se zyada hain, isliye 'are' lagao."
+   }
+  },
+  "36": {
+   "why": "'Yesterday' past hai. Sentence ke andar 'did' nahi hai, isliye verb khud past dikhata hai: 'how many runs Arjun scored'.",
+   "wrong": {
+    "A": "'tell' Can you ke baad theek hai. Arjun ke baad wala verb dekho.",
+    "B": "'many' theek hai: runs gine ja sakte hain. Arjun ke baad wala verb dekho.",
+    "D": "'yesterday' theek hai: yeh past dikhata hai. Isliye Arjun ke baad wala verb bhi past dikhaye."
+   }
+  },
+  "37": {
+   "why": "Sentence ke andar 'does' nahi hai, isliye ek person ke liye verb -s leta hai: 'when the new captain arrives'.",
+   "wrong": {
+    "A": "'knows' theek hai: nobody ek person ki tarah -s leta hai. captain ke baad wala verb dekho.",
+    "B": "'when' theek hai: yeh time ke baare mein poochta hai. captain ke baad wala verb dekho.",
+    "D": "'series' theek hai: ek ho ya zyada, word wahi rehta hai. captain ke baad wala verb dekho."
+   }
+  },
+  "38": {
+   "why": "'Do you know' ke andar 'did' hata do aur verb se past dikhao: 'why the umpire stopped play'.",
+   "wrong": {
+    "B": "'did the umpire stop' seedhe sawaal ka order hai. 'did' hatao aur bolo stopped.",
+    "C": "'stop' past nahi dikhata. 'did' ke bina verb stopped ban jaata hai."
+   }
+  },
+  "39": {
+   "why": "Yahan 'Which team' kaam karne wala hai, isliye verb seedha uske baad past mein aata hai: 'which team won'.",
+   "wrong": {
+    "A": "Jab 'which team' kaam karne wala ho, to 'did' ki zaroorat nahi. Bas past form lagao: 'won'.",
+    "C": "'win' past nahi dikhata. Toss ho chuka hai, isliye bolo won."
+   }
+  },
+  "40": {
+   "why": "'I don't understand why' ke baad the match ko 'was' se pehle rakho: 'why the match was called off'.",
+   "wrong": {
+    "A": "'was the match' seedhe sawaal ka order hai. the match ko 'was' se pehle rakho.",
+    "B": "'did' andar nahi aata, aur match ne kuch call off nahi kiya: match called off hua, yaani was called off.",
+    "C": "'why' se pehle 'that' nahi lagta. Seedha 'why' se shuru karo."
+   }
+  },
+  "41": {
+   "why": "'Do you know when' ke andar cheez 'will' se pehle aati hai: 'when the exam results will come out'.",
+   "wrong": {
+    "B": "'will the exam results come' seedhe sawaal ka order hai. Results ko 'will' se pehle rakho.",
+    "C": "'do' seedhe sawaal mein aata hai. Sentence ke andar bolo the results will come."
+   }
+  },
+  "42": {
+   "why": "Humein bahut saare rooms mein se ek room chahiye, isliye 'which' lagate hain, phir normal order: 'which room the class is in'.",
+   "wrong": {
+    "A": "'that' kuch nahi poochta. Bahut saare rooms mein se ek chunne ke liye 'which' lagao.",
+    "C": "'if' yes/no questions ke liye hai. Yahan humein ek room chahiye, isliye 'which' lagao."
+   }
+  },
+  "43": {
+   "why": "'Do you know what' ke andar pehle topic aata hai aur is end mein: 'what our project topic is'.",
+   "wrong": {
+    "B": "'what is our project topic' seedhe sawaal ka order hai. our project topic ko 'is' se pehle rakho.",
+    "C": "'what' se pehle 'that' nahi lagta. Seedha 'what' se shuru karo."
+   }
+  },
+  "44": {
+   "why": "'Is it due on Friday?' yes/no question hai, isliye ask ke baad 'if' ya 'whether' lagta hai, 'that' nahi.",
+   "wrong": {
+    "A": "'ask' theek hai: humein Ma'am se jawab chahiye. Ma'am ke baad wala jodne wala word dekho.",
+    "C": "'assignment' theek hai: isi ke baare mein poochh rahe hain. Ma'am ke baad wala word dekho.",
+    "D": "'due' theek hai: matlab tab tak dena hai. Ma'am ke baad wala word dekho."
+   }
+  },
+  "45": {
+   "why": "'Could you tell me how' ke andar person 'can' se pehle aata hai: 'how I can apply'.",
+   "wrong": {
+    "A": "'can I apply' seedhe sawaal ka order hai. Sentence ke andar I ko 'can' se pehle rakho.",
+    "B": "'can' ke baad verb ka simple form lagao: apply, applying nahi."
+   }
+  },
+  "46": {
+   "why": "'Could you tell me' se baat polite banti hai, aur iske andar normal order hota hai, bina 'does' ke: 'when the fest starts'.",
+   "wrong": {
+    "A": "'does the college fest start' seedhe sawaal ka order hai. Request ke andar 'does' hata do: the fest starts.",
+    "C": "Seedhe sawaal mein 'does' chahiye ('When does the fest start?'). Usse bhi achha, polite shuruaat jodo."
+   }
+  },
+  "47": {
+   "why": "'Did she get in or not?' yes/no question hai, isliye 'whether' lagate hain aur 'did' hata dete hain: 'whether Kavya got in'.",
+   "wrong": {
+    "B": "'I wonder that' se sawaal nahi poochte. 'Or not' batata hai ki yeh yes/no question hai, isliye 'whether' lagao.",
+    "C": "'did' seedhe sawaal mein aata hai. Yahan 'whether' lagao, aur got pehle se past dikhata hai."
+   }
+  },
+  "48": {
+   "why": "'I'd like to know how much' ke baad pehle hostel fee, phir 'is': 'how much the hostel fee is'.",
+   "wrong": {
+    "A": "'how much is the hostel fee' seedhe sawaal ka order hai. the hostel fee ko 'is' se pehle rakho.",
+    "C": "'does' seedhe sawaal mein aata hai, aur is hisse mein is chahiye: the hostel fee is."
+   }
+  },
+  "49": {
+   "why": "'Do you know' ke andar question words lagao, phir normal order: 'what time the meeting starts'.",
+   "wrong": {
+    "A": "'does' seedhe sawaal mein aata hai. Sentence ke andar use hata do: the meeting starts.",
+    "B": "Question word se pehle 'that' nahi lagta. Seedha 'what' time se shuru karo."
+   }
+  },
+  "50": {
+   "why": "'Can she join the call?' yes/no question hai, isliye ask ke baad use 'if' se jodte hain: 'if she can join'.",
+   "wrong": {
+    "A": "'that' ek seedhi baat ko jodta hai. ask ke baad yes/no question ke liye if ya 'whether' chahiye.",
+    "C": "'what' kisi cheez ke baare mein poochta hai. 'Can she join?' ka jawab haan ya na hai, isliye 'if' lagao."
+   }
+  },
+  "51": {
+   "why": "'let me know when' ke baad person 'are' se pehle aata hai: 'when you are free'.",
+   "wrong": {
+    "B": "'are you free' seedhe sawaal ka order hai. you ko 'are' se pehle rakho.",
+    "C": "'when' se pehle 'that' nahi lagta. Seedha 'when' se shuru karo."
+   }
+  },
+  "52": {
+   "why": "'Could you explain why' ke andar the report ko 'was' se pehle rakho: 'why the report was late'.",
+   "wrong": {
+    "A": "'was the report' seedhe sawaal ka order hai. Pehle the report, phir 'was'.",
+    "C": "'did' late se pehle nahi aa sakta. 'was' lagao: 'why the report was late'."
+   }
+  },
+  "53": {
+   "why": "Sentence ke andar 'did' nahi hai, isliye verb khud past dikhata hai. 'Yesterday' past hai, isliye the call ended.",
+   "wrong": {
+    "A": "'remember' Do you ke baad theek hai. 'the call' ke baad wala verb dekho.",
+    "B": "'time' theek hai: what time ghante ke baare mein poochta hai. 'the call' ke baad wala verb dekho.",
+    "D": "'yesterday' theek hai: yeh past dikhata hai. Isliye 'the call' ke baad wala verb bhi past dikhaye."
+   }
+  },
+  "54": {
+   "why": "Yeh yes/no question hai, isliye use 'if' se jodte hain, phir normal order: my salary has been credited.",
+   "wrong": {
+    "A": "'has my salary' seedhe sawaal ka order hai. 'if' ke baad pehle my salary rakho.",
+    "C": "Isme andar seedha sawaal hi reh gaya. 'if' jodo aur my salary ko 'has' se pehle rakho."
+   }
+  },
+  "55": {
+   "why": "'Could you tell me' ke andar 'do' hata do aur normal order lagao, pehle person: 'how much budget we have'.",
+   "wrong": {
+    "A": "'do we have' seedhe sawaal ka order hai. Request ke andar 'do' hata do: we have.",
+    "B": "'have we' mein ab bhi verb person se pehle hai. Bolo we have."
+   }
+  },
+  "56": {
+   "why": "'Do you know why' ke andar pehle the printer, phir isn't: 'why the printer isn't working'.",
+   "wrong": {
+    "B": "'isn't the printer' seedhe sawaal ka order hai. the printer ko isn't se pehle rakho.",
+    "C": "Is hisse mein is chahiye: the printer isn't working."
+   }
+  },
+  "57": {
+   "why": "'Do you know' ke andar 'when' lagao, phir normal order: 'when the new film releases'.",
+   "wrong": {
+    "A": "'when does' se seedha sawaal shuru hota hai. Sentence ke andar 'does' hata do: the film releases.",
+    "B": "'that' kuch nahi poochta. Time poochhne ke liye 'when' lagao."
+   }
+  },
+  "58": {
+   "why": "'Is it worth watching?' yes/no question hai, isliye ask ke baad use 'if' se jodte hain: 'if the movie is worth watching'.",
+   "wrong": {
+    "B": "'that' ek seedhi baat ko jodta hai. ask ke baad yes/no question ke liye if ya 'whether' chahiye.",
+    "C": "'is' do baar aa jaata. 'if' lagao, aur 'the movie is' normal order mein rakho."
+   }
+  },
+  "59": {
+   "why": "'Do you know what' ke andar this song ko 'is' se pehle rakho: 'what this song is called'.",
+   "wrong": {
+    "A": "'is this song called' seedhe sawaal ka order hai. this song ko 'is' se pehle rakho.",
+    "C": "Is hisse mein is chahiye: 'what this song is called'."
+   }
+  },
+  "60": {
+   "why": "Sentence ke andar 'does' nahi hai, isliye ek cheez ke liye verb -s leta hai: 'what the ending means'.",
+   "wrong": {
+    "A": "'knows' theek hai: nobody ek person ki tarah -s leta hai. End wala verb dekho.",
+    "B": "'what' theek hai: yeh matlab ke baare mein poochta hai. Aakhri verb dekho.",
+    "C": "'ending' theek hai: isi ke baare mein poochh rahe hain. End wala verb dekho."
+   }
+  },
+  "61": {
+   "why": "'Can you explain how' ke andar 'did' hata do aur verb se past dikhao: 'how the hero escaped'.",
+   "wrong": {
+    "A": "'did the hero escape' seedhe sawaal ka order hai. 'did' hatao aur bolo escaped.",
+    "B": "'escape' past nahi dikhata. 'did' ke bina verb escaped ban jaata hai."
+   }
+  },
+  "62": {
+   "why": "'I wonder...' ek seedhi baat hai ki aap kya jaanna chahte ho, isliye end mein full stop lagta hai.",
+   "wrong": {
+    "B": "'Do you know' se poora sentence sawaal ban jaata hai.",
+    "C": "'Can you tell me' poore sentence ko sawaal bana deta hai."
+   }
+  },
+  "63": {
+   "why": "Yahan 'who' kaam karne wala hai, isliye past form seedha uske baad aata hai: 'who played the doctor'.",
+   "wrong": {
+    "A": "Jab 'who' kaam karne wala ho, to 'did play' ki zaroorat nahi. Bas bolo 'who played'.",
+    "C": "'was play' do forms ko mila deta hai. Poore ho chuke kaam ke liye bolo 'who played'."
+   }
+  },
+  "64": {
+   "why": "Sentence ke andar yes/no question ke liye 'whether' lagao, phir normal order: the film will be released.",
+   "wrong": {
+    "A": "'will the film' seedhe sawaal ka order hai. 'whether' ke baad pehle the film rakho.",
+    "B": "Isme andar seedha sawaal hi reh gaya. 'whether' jodo aur the film ko 'will' se pehle rakho.",
+    "C": "'whether' se pehle 'that' nahi lagta. Seedha 'whether' se shuru karo."
+   }
+  },
+  "65": {
+   "why": "'Could you tell me where' ke andar platform 4 ko 'is' se pehle rakho: 'where platform 4 is'.",
+   "wrong": {
+    "A": "'is platform 4' seedhe sawaal ka order hai. Pehle platform 4, phir 'is'.",
+    "B": "Is hisse ke end mein verb chahiye: 'where platform 4 is'."
+   }
+  },
+  "66": {
+   "why": "'Does this bus go to Shimla?' yes/no question hai, isliye ask ke baad 'if' lagta hai, aur goes ka -s rehta hai.",
+   "wrong": {
+    "B": "'that' ek seedhi baat ko jodta hai. ask ke baad yes/no question ke liye if ya 'whether' chahiye.",
+    "C": "'does' seedhe sawaal mein aata hai. ask ke baad 'if' lagao: 'if this bus goes'."
+   }
+  },
+  "67": {
+   "why": "'Could you tell me' ke andar 'does' hata do. Ticket ek cheez hai, isliye uske baad costs aata hai.",
+   "wrong": {
+    "A": "'does a sleeper ticket cost' seedhe sawaal ka order hai. Request ke andar 'does' hata do: a ticket costs.",
+    "B": "'costs a sleeper ticket' mein verb ticket se pehle aa gaya. Bolo a ticket costs."
+   }
+  },
+  "68": {
+   "why": "'where' jaise question word se pehle 'that' nahi lagate: I asked the guard where the waiting room was.",
+   "wrong": {
+    "A": "'asked' theek hai: yeh dikhata hai ki aap jaanna chahte the. 'where' se pehle wala word dekho.",
+    "C": "'waiting' theek hai: waiting room mein intezaar karte hain. 'where' se pehle wala word dekho.",
+    "D": "'was' theek hai: yeh the waiting room ke baad normal order mein hai. 'where' se pehle wala word dekho."
+   }
+  },
+  "69": {
+   "why": "Hum do cheezon mein se chun rahe hain, train ya flight, isliye 'whether' lagate hain.",
+   "wrong": {
+    "B": "'that' ek seedhi baat ko jodta hai. Do cheezon mein se chunne ke liye 'whether' lagao.",
+    "C": "'what' kisi cheez ke baare mein poochta hai (what to pack). or se judi do choices ke liye 'whether' lagao."
+   }
+  },
+  "70": {
+   "why": "Sentence ke andar yes/no question if leta hai, phir normal order: 'if the hotel is near the beach'.",
+   "wrong": {
+    "A": "'is the hotel' seedhe sawaal ka order hai. 'if' ke baad pehle the hotel rakho.",
+    "C": "Isme andar seedha sawaal hi reh gaya. 'if' jodo aur the hotel ko 'is' se pehle rakho."
+   }
+  },
+  "71": {
+   "why": "'Do you know which platform' ke andar 'does' hata do. Train ek cheez hai: the Duronto leaves from.",
+   "wrong": {
+    "A": "'does the Duronto leave' seedhe sawaal ka order hai. 'does' hatao: the Duronto leaves.",
+    "B": "'leaves the Duronto' mein verb train se pehle aa gaya. Bolo the Duronto leaves."
+   }
+  },
+  "72": {
+   "why": "'Could you tell me' ke andar 'does' hata do aur normal order rakho. it ke saath -s: 'how long it takes'.",
+   "wrong": {
+    "A": "'does it take' seedhe sawaal ka order hai. 'does' hatao: it takes.",
+    "B": "'does' ke bina it ke liye verb ko -s chahiye: it takes.",
+    "C": "'will it take' seedhe sawaal ka order hai. Bolo 'how long it will take'."
+   }
+  },
+  "73": {
+   "why": "'Can you tell me how much' ke andar mangoes ko 'are' se pehle rakho: 'how much these mangoes are'.",
+   "wrong": {
+    "B": "'are these mangoes' seedhe sawaal ka order hai. Pehle these mangoes, phir 'are'.",
+    "C": "Is hisse ke end mein verb chahiye: 'how much these mangoes are'."
+   }
+  },
+  "74": {
+   "why": "'Does it accept UPI?' yes/no question hai, isliye I wonder ke baad 'if' lagta hai, aur accepts ka -s rehta hai.",
+   "wrong": {
+    "A": "'I wonder that' se sawaal nahi poochte. Yes/no question ke liye 'if' ya 'whether' lagao.",
+    "C": "'does' seedhe sawaal mein aata hai. I wonder ke baad 'if' lagao: 'if this shop accepts'."
+   }
+  },
+  "75": {
+   "why": "'Do you know where' ke andar the nearest ATM ko 'is' se pehle rakho: 'where the nearest ATM is'.",
+   "wrong": {
+    "A": "'is the nearest ATM' seedhe sawaal ka order hai. Pehle ATM, phir 'is'.",
+    "B": "Is hisse ke end mein verb chahiye: 'where the nearest ATM is'."
+   }
+  },
+  "76": {
+   "why": "'Could you tell me' ke andar 'did' hata do. 'Last month' past hai, isliye bolo we spent.",
+   "wrong": {
+    "A": "'did we spend' seedhe sawaal ka order hai. Request ke andar 'did' hata do: we spent.",
+    "C": "'we spend' aadat ya abhi ke liye hai. 'Last month' ke liye past chahiye: we spent."
+   }
+  },
+  "77": {
+   "why": "Sentence ke andar 'did' nahi hai, isliye verb khud past dikhata hai. 'Last year' past hai, isliye you paid.",
+   "wrong": {
+    "A": "'remember' Do you ke baad theek hai. 'you' ke baad wala verb dekho.",
+    "B": "'much' theek hai: how much paison ke baare mein poochta hai. 'you' ke baad wala verb dekho.",
+    "D": "'year' theek hai: last year past dikhata hai. Isliye verb bhi past dikhaye."
+   }
+  },
+  "78": {
+   "why": "Sentence ke andar yes/no question if leta hai, phir normal order: 'if there is a discount'.",
+   "wrong": {
+    "B": "'is there' seedhe sawaal ka order hai. 'if' ke baad bolo there is.",
+    "C": "Isme andar seedha sawaal hi reh gaya. 'if' jodo aur bolo there is."
+   }
+  },
+  "79": {
+   "why": "Yahan 'How many people' kaam karne wale hain, isliye past form seedha uske baad aata hai: 'how many people came'.",
+   "wrong": {
+    "A": "Jab 'how' many people kaam karne wale hon, to 'did' ki zaroorat nahi. Bas bolo came.",
+    "C": "'come' past nahi dikhata. 'Yesterday' ke liye past form chahiye: came."
+   }
+  },
+  "80": {
+   "why": "'whether' ke baad person should se pehle aata hai: whether I should buy a phone or save the money.",
+   "wrong": {
+    "A": "'should I buy' seedhe sawaal ka order hai. 'whether' ke baad pehle I rakho.",
+    "B": "'that' ek seedhi baat ko jodta hai. Do cheezon mein se chunne ke liye 'whether' lagao."
+   }
+  },
+  "81": {
+   "why": "'Do you know' ke andar 'when' lagao, phir normal order: 'when the gym opens on Sundays'.",
+   "wrong": {
+    "B": "'when does' se seedha sawaal shuru hota hai. Sentence ke andar 'does' hata do: the gym opens.",
+    "C": "'that' kuch nahi poochta. Time poochhne ke liye 'when' lagao."
+   }
+  },
+  "82": {
+   "why": "Do choices hain, khane se pehle ya baad, isliye 'whether' lagate hain: 'whether I should take it'.",
+   "wrong": {
+    "A": "'what' kisi cheez ke baare mein poochta hai. Yahan do times mein se chunna hai, isliye 'whether' lagao.",
+    "C": "'that' ek seedhi baat ko jodta hai. Do cheezon mein se chunne ke liye 'whether' lagao."
+   }
+  },
+  "83": {
+   "why": "'Can you tell me what' ke andar pehle my blood pressure rakho aur 'is' end mein.",
+   "wrong": {
+    "A": "'what is my blood pressure' seedhe sawaal ka order hai. Pehle my blood pressure rakho.",
+    "B": "Is hisse ke end mein verb chahiye: 'what my blood pressure is'."
+   }
+  },
+  "84": {
+   "why": "'how' jaise question word se pehle 'that' nahi lagate: The doctor wants to know how often I exercise.",
+   "wrong": {
+    "A": "'wants' theek hai: doctor ek person hai. 'how' se pehle wala word dekho.",
+    "C": "'often' theek hai: 'how' often poochta hai kitni baar. how se pehle wala word dekho.",
+    "D": "'exercise' I ke baad theek hai. 'how' se pehle wala word dekho."
+   }
+  },
+  "85": {
+   "why": "'Do you know' ke andar person should se pehle aata hai: 'how many hours a teenager should sleep'.",
+   "wrong": {
+    "A": "'should a teenager sleep' seedhe sawaal ka order hai. a teenager ko should se pehle rakho.",
+    "B": "should ke baad verb par -s nahi lagta: should sleep."
+   }
+  },
+  "86": {
+   "why": "Sentence ke andar 'does' hata do. My knee ek cheez hai, isliye verb -s leta hai: 'why my knee hurts'.",
+   "wrong": {
+    "B": "'does my knee hurt' seedhe sawaal ka order hai. 'does' hatao: my knee hurts.",
+    "C": "'hurts my knee' mein verb knee se pehle aa gaya. Bolo my knee hurts."
+   }
+  },
+  "87": {
+   "why": "Yahan 'Which' kaam karne wala hai, isliye verb seedha uske baad -s ke saath aata hai: 'which helps more'.",
+   "wrong": {
+    "A": "Jab 'which' kaam karne wala ho, to 'does help' ki zaroorat nahi. Bas bolo 'which helps'.",
+    "B": "'does' ke bina ek cheez ke liye verb ko -s chahiye: 'which helps'."
+   }
+  },
+  "88": {
+   "why": "'whether' ke baad normal order lagao, bina 'does' ke. Juice ek cheez hai, isliye verb has hai.",
+   "wrong": {
+    "A": "'does this juice have' seedhe sawaal ka order hai. 'does' hatao: this juice has.",
+    "B": "'does' ke bina ek cheez ke liye has lagao: this juice has.",
+    "C": "'whether' se pehle 'that' nahi lagta. Seedha 'whether' se shuru karo."
+   }
+  },
+  "89": {
+   "why": "'Is the mandi open?' yes/no question hai, isliye I wonder ke baad use 'if' se jodte hain.",
+   "wrong": {
+    "A": "'I wonder that' se sawaal nahi poochte. Yes/no question ke liye 'if' ya 'whether' lagao.",
+    "C": "'is' do baar aa jaata. 'if' lagao, phir 'the mandi is' normal order mein."
+   }
+  },
+  "90": {
+   "why": "'Can you tell me where' ke andar the panchayat office ko 'is' se pehle rakho.",
+   "wrong": {
+    "A": "'is the panchayat office' seedhe sawaal ka order hai. Pehle office, phir 'is'.",
+    "B": "Is hisse ke end mein verb chahiye: 'where the panchayat office is'."
+   }
+  },
+  "91": {
+   "why": "'Do you know when' ke andar the monsoon ko 'will' se pehle rakho: 'when the monsoon will arrive'.",
+   "wrong": {
+    "B": "'will the monsoon arrive' seedhe sawaal ka order hai. the monsoon ko 'will' se pehle rakho.",
+    "C": "'when' se pehle 'that' nahi lagta. Seedha 'when' se shuru karo."
+   }
+  },
+  "92": {
+   "why": "'Could you explain why' ke baad this new seed ko 'is' se pehle rakho: 'why this new seed is better'.",
+   "wrong": {
+    "A": "'is this new seed' seedhe sawaal ka order hai. Pehle seed, phir 'is'.",
+    "C": "'does' better se pehle nahi aa sakta. 'is' lagao: this new seed is better."
+   }
+  },
+  "93": {
+   "why": "'when' jaise question word se pehle 'that' nahi lagate: Ask the farmer when he plants the wheat.",
+   "wrong": {
+    "A": "'Ask' theek hai: isse request shuru hoti hai. 'when' se pehle wala word dekho.",
+    "C": "'plants' theek hai: he ek person hai, isliye -s lagta hai. 'when' se pehle wala word dekho.",
+    "D": "'wheat' theek hai: yeh fasal hai. 'when' se pehle wala word dekho."
+   }
+  },
+  "94": {
+   "why": "Sentence ke andar 'does' hata do. Lakshmi ek person hai, isliye have ban jaata hai has: 'how many cows Lakshmi has'.",
+   "wrong": {
+    "A": "'does Lakshmi have' seedhe sawaal ka order hai. 'does' hatao: Lakshmi has.",
+    "B": "'does' ke bina ek person ke liye has lagao: Lakshmi has."
+   }
+  },
+  "95": {
+   "why": "Yahan 'who' kaam karne wala hai, isliye past form turant uske baad aata hai: 'who left the gate open'.",
+   "wrong": {
+    "B": "Jab 'who' kaam karne wala ho, to 'did' ki zaroorat nahi. Bas past form lagao: 'who left'.",
+    "C": "'leave' past nahi dikhata. 'Last night' ke liye past form chahiye: left."
+   }
+  },
+  "96": {
+   "why": "'Can you tell me' ke andar 'did' hata do. 'Last week' past hai, isliye bolo the village got.",
+   "wrong": {
+    "A": "'did the village get' seedhe sawaal ka order hai. 'did' hatao: the village got.",
+    "B": "'gets' aadat ya abhi ke liye hai. 'Last week' ke liye past chahiye: got.",
+    "C": "'got the village' mein verb village se pehle aa gaya. Bolo the village got."
+   }
+  }
+ }
+}

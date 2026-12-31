@@ -1,0 +1,2070 @@
+{
+ "id": "conditionals",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'if' to say that one thing depends on another. For things that are always true (facts, science, rules), use the present in both parts: If you heat ice, it melts. The 'if' part can also come second: Ice melts if you heat it."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "For something that can really happen in the future, use the present after 'if', and 'will' in the other part: If it rains tomorrow, we will stay at home. Don't put 'will' after 'if', even when you mean the future."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "If it rains / If you study / If she calls + we will stay / you will pass / I will answer → If you study every day, you will pass."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "For something imagined or unlikely now, use the past form after 'if' ('had', 'knew', 'lived'), and 'would' in the other part: If I had a car, I would drive to Goa (but I don't have one). Use 'were' for everyone: If I were you, I would rest."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "If I had / If I knew / If I were + I would buy / I would tell / I would go → If I knew her number, I would call her."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "For a past that didn't happen, use 'had' and the third form ('studied', 'left', 'gone') after 'if', and 'would have' and the third form in the other part: If Arjun had studied, he would have passed (he didn't study, and he failed)."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "If I had studied / If we had left + I would have passed / we would have caught → If we had left earlier, we would have caught the train."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "If you heat ice, it melts."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "If it rains tomorrow, we will stay at home."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "If I had a car, I would drive to Goa."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "If Arjun had studied, he would have passed the exam."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "I will call you if the train is late."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "In Hindi we say 'agar main jaunga', so it's easy to say 'If I will go'. English doesn't use 'will' after 'if': say 'If I go, I will tell you', not 'If I will go'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Never put 'would' in the 'if' part. Say 'If I had known, I would have come', not 'If I would have known'. For advice, say 'If I were you, I would...'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "If you heat water to 100°C, it ___.",
+   "options": [
+    "boiled",
+    "boils",
+    "would boil",
+    "will boiled"
+   ],
+   "answer": "B",
+   "why": "This is a science fact that is always true, so both parts use the present: you heat, it boils.",
+   "wrong": {
+    "A": "'boiled' is the past form. A fact that is always true stays in the present: 'boils'.",
+    "C": "'would boil' is for imagined things. Water really 'boils' at 100°C every time.",
+    "D": "'will boiled' can't work: after 'will' comes the simple form. For a fact, just say 'boils'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "If it rains tomorrow, we ___ at home.",
+   "options": [
+    "staying",
+    "stayed",
+    "will stay",
+    "would have stayed"
+   ],
+   "answer": "C",
+   "why": "'Tomorrow' shows a real chance in the future, so after 'if it rains', the other part takes 'will': we will stay.",
+   "wrong": {
+    "A": "'staying' needs 'are' or 'will be' before it. Alone it can't be the action word.",
+    "B": "'stayed' is the past form, but 'tomorrow' is in the future. Say 'will stay'.",
+    "D": "'would have stayed' is about a past that didn't happen. Rain tomorrow is still a real chance."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "If Riya ___ hard, she will pass.",
+   "options": [
+    "study",
+    "studies",
+    "will study",
+    "studied"
+   ],
+   "answer": "B",
+   "why": "The other part has 'will pass', so this is a real future chance. After 'if', use the present, and Riya is 'she': 'studies'.",
+   "wrong": {
+    "A": "'study' has no '-s', but Riya is one person ('she'). After 'if', say 'studies'.",
+    "C": "We don't put 'will' after 'if', even for the future. Say 'If Riya studies'.",
+    "D": "'studied' goes with 'would' (If she studied, she would pass). Here the other part has 'will'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If I see Arjun, I will tell him.",
+    "If I will see Arjun, I will tell him.",
+    "If I saw Arjun, I will tell him.",
+    "If I see Arjun, I would told him."
+   ],
+   "answer": "A",
+   "why": "This is a real future chance: the present after 'if' ('I see'), and 'will' in the other part ('I will tell').",
+   "wrong": {
+    "B": "'If I will see' puts 'will' after 'if'. Hindi says 'agar dekhunga', but English says 'If I see'.",
+    "C": "'saw' goes with 'would', not 'will'. For a real chance, say 'If I see ... I will tell'.",
+    "D": "After 'would', the action word stays simple ('tell'), not 'told'. And 'If I see' goes with 'will'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "If I ___ a lot of money, I would buy a big house.",
+   "options": [
+    "have",
+    "had",
+    "will have",
+    "would have"
+   ],
+   "answer": "B",
+   "why": "'I would buy' shows an imagined situation, so the 'if' part takes the past form: 'If I had'.",
+   "wrong": {
+    "A": "'have' goes with 'will' (If I have money, I will buy). With 'would', use 'had'.",
+    "C": "We don't put 'will' after 'if'. With 'would' in the other part, say 'had'.",
+    "D": "'would' never goes in the 'if' part. Keep 'would' for the other part: I would buy."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "If I were you, I ___ to the doctor.",
+   "options": [
+    "will go",
+    "went",
+    "go",
+    "would go"
+   ],
+   "answer": "D",
+   "why": "'If I were you' imagines being someone else to give advice, so the other part uses 'would': I would go.",
+   "wrong": {
+    "A": "'will go' is for real plans. 'If I were you' is imagined, so use 'would'.",
+    "B": "'went' is the past form. After 'If I were you', the advice part needs 'would go'.",
+    "C": "'go' alone doesn't give advice here. After 'If I were you', say I would go."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? If you will come early, we can leave at six.",
+   "options": [
+    "will",
+    "come",
+    "can",
+    "leave"
+   ],
+   "answer": "A",
+   "why": "English doesn't use 'will' after 'if', even for the future. Say 'If you come early'.",
+   "wrong": {
+    "B": "'come' is fine: after 'if', use the present. The extra word before it is the problem.",
+    "C": "'can' is fine in the other part: we can leave. Look at the word after 'you'.",
+    "D": "'leave' is fine after 'can'. Look at the 'if' part: what comes after 'you'?"
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "If Arjun had left on time, he ___ the train.",
+   "options": [
+    "would catch",
+    "would have caught",
+    "will catch",
+    "had caught"
+   ],
+   "answer": "B",
+   "why": "'Had left' is about a past that didn't happen, so the other part uses 'would have' and the third form: 'would have caught'.",
+   "wrong": {
+    "A": "'would catch' is for imagined things now. Leaving late was in the past, so say 'would have caught'.",
+    "C": "'will catch' is for a real future chance. This is about a train already missed.",
+    "D": "'had caught' belongs in the 'if' part. The other part needs 'would have caught'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'Agar mere paas pankh hote, to main ud jaata'?",
+   "options": [
+    "If I have wings, I will fly.",
+    "If I had wings, I will fly.",
+    "If I had wings, I would fly.",
+    "If I would have wings, I would fly."
+   ],
+   "answer": "C",
+   "why": "'Pankh hote' is imagined: I have no wings now. So use the past form after 'if' ('had'), and 'would': 'would fly'.",
+   "wrong": {
+    "A": "'If I have wings, I will fly' sounds like a real chance. People have no wings, so it's imagined.",
+    "B": "'had' and 'will' don't go together. With 'had' in the 'if' part, use 'would' in the other part.",
+    "D": "'would' never goes in the 'if' part. Say 'If I had wings'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "If you mix red and white, you ___ pink.",
+   "options": [
+    "get",
+    "got",
+    "would get",
+    "had got"
+   ],
+   "answer": "A",
+   "why": "Mixing red and white always gives pink, a fact, so both parts use the present: you mix, you get.",
+   "wrong": {
+    "B": "'got' is the past form. This is always true, so stay in the present: 'get'.",
+    "C": "'would get' is for imagined things. Mixing these colours really gives pink every time.",
+    "D": "'had got' talks about an earlier past. A fact that is always true uses 'get'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If she had asked me, I will help her.",
+    "If she had asked me, I would have helped her.",
+    "If she has asked me, I would have helped her.",
+    "If she would have asked me, I would have helped her."
+   ],
+   "answer": "B",
+   "why": "She didn't ask, and that was in the past, so use 'had asked' after 'if' and 'would have helped' in the other part.",
+   "wrong": {
+    "A": "'had asked' is about the past, but 'will help' is about the future. Use 'would have helped'.",
+    "C": "'has asked' doesn't fit a past that didn't happen. Use 'had asked'.",
+    "D": "'would' never goes in the 'if' part. Say 'If she had asked me'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? If we had taken a taxi, we would have reach the station on time.",
+   "options": [
+    "had",
+    "taken",
+    "would",
+    "reach"
+   ],
+   "answer": "D",
+   "why": "'Would have' talks about a past that didn't happen, and after it comes the third form: 'would have reached'.",
+   "wrong": {
+    "A": "'had' is fine: 'had taken' is right for the past. Look at the word after 'would have'.",
+    "B": "'taken' is the right third form after 'had'. Check the word after 'would have'.",
+    "C": "'would' is fine in the other part. Look at the action word after 'would have'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "If the metro ___ late again, I will complain.",
+   "options": [
+    "is",
+    "was",
+    "will be",
+    "would be"
+   ],
+   "answer": "A",
+   "why": "'I will complain' shows a real future chance. After 'if', use the present even for the future: If the metro is late.",
+   "wrong": {
+    "B": "'was' goes with 'would' (If it was late, I would...). Here the other part has 'will'.",
+    "C": "We don't put 'will' after 'if'. Hindi says 'agar late hogi', but English says 'is'.",
+    "D": "'would' doesn't go in the 'if' part. With 'will complain', use the present: 'is'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the sentence with the same meaning: Riya didn't know the answer, so she didn't raise her hand.",
+   "options": [
+    "If Riya knows the answer, she would raise her hand.",
+    "If Riya had known the answer, she would have raised her hand.",
+    "If Riya knows the answer, she will raise her hand.",
+    "If Riya had known the answer, she will raise her hand."
+   ],
+   "answer": "B",
+   "why": "Both facts are in the past (didn't know, didn't raise), so use 'had known' after 'if' and 'would have raised'.",
+   "wrong": {
+    "A": "'knows' with 'would mixes' a real chance with an imagined one. And this happened in the past.",
+    "C": "'If Riya knows ... she will raise' is about a real future chance. This story is in the past.",
+    "D": "'had known' is right, but 'will raise' is about the future. Use 'would have raised'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the sentence with the same meaning: I don't have a bike, so I walk to college.",
+   "options": [
+    "If I have a bike, I won't walk to college.",
+    "If I would have a bike, I wouldn't walk to college.",
+    "If I had a bike, I won't walk to college.",
+    "If I had a bike, I wouldn't walk to college."
+   ],
+   "answer": "D",
+   "why": "'I don't have a bike' is true now, so imagine the opposite: the past form after 'if' ('had'), and 'would': 'wouldn't walk'.",
+   "wrong": {
+    "A": "'If I have a bike, I won't walk' sounds like a real chance. You don't have one, so it's imagined.",
+    "B": "'would' never goes in the 'if' part. Say 'If I had a bike'.",
+    "C": "'had' needs 'would' in the other part, not 'won't'. Say I 'wouldn't walk'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "If you put ice in hot chai, it ___ quickly.",
+   "options": [
+    "melted",
+    "would melt",
+    "melts",
+    "melting"
+   ],
+   "answer": "C",
+   "why": "Ice always 'melts' in hot chai, a fact, so both parts use the present: you put, it melts.",
+   "wrong": {
+    "A": "'melted' is the past form. This happens every time, so stay in the present: 'melts'.",
+    "B": "'would melt' is for imagined things. Ice really 'melts' in hot chai every time.",
+    "D": "'melting' needs is before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "If you add more chilli, the dal ___ too spicy for Dadi.",
+   "options": [
+    "was",
+    "being",
+    "will be"
+   ],
+   "answer": "C",
+   "why": "'If you add' is a real chance that may happen soon, so the other part takes 'will': the dal 'will be' too spicy.",
+   "wrong": {
+    "A": "'was' is the past form. You haven't added the chilli yet, so say 'will be'.",
+    "B": "'being' alone can't be the action word here. For what will happen, say 'will be'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "If the milk ___ sour, I will make paneer with it.",
+   "options": [
+    "will go",
+    "went",
+    "goes"
+   ],
+   "answer": "C",
+   "why": "'I will make' shows a real future chance. After 'if', use the present, and milk is 'it': 'goes'.",
+   "wrong": {
+    "A": "We don't put 'will' after 'if', even for the future. Say 'If the milk goes sour'.",
+    "B": "'went' goes with 'would' (If it went sour, I would...). Here the other part has 'will'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "If I ___ a bigger kitchen, I would start a tiffin service.",
+   "options": [
+    "have",
+    "will have",
+    "had"
+   ],
+   "answer": "C",
+   "why": "'I would start' shows this is imagined: I don't have a bigger kitchen. So the 'if' part uses the past form: 'had'.",
+   "wrong": {
+    "A": "'have' goes with 'will' (If I have..., I will start). With 'would', use 'had'.",
+    "B": "We don't put 'will' after 'if'. With 'would' in the other part, say 'had'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? If you will soak the rajma tonight, you can cook it quickly tomorrow.",
+   "options": [
+    "will",
+    "soak",
+    "can",
+    "cook"
+   ],
+   "answer": "A",
+   "why": "English doesn't use 'will' after 'if', even for tonight or tomorrow. Say 'If you soak the rajma tonight'.",
+   "wrong": {
+    "B": "'soak' is fine: after 'if', use the present. Look at the word just before it.",
+    "C": "'can' is fine in the other part: you can cook. Look at the 'if' part.",
+    "D": "'cook' is fine after 'can'. Check the word right after 'you'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If I added salt to the dough, the rotis would have tasted better.",
+    "If I had added salt to the dough, the rotis will taste better.",
+    "If I would have added salt to the dough, the rotis would have tasted better.",
+    "If I had added salt to the dough, the rotis would have tasted better."
+   ],
+   "answer": "D",
+   "why": "The rotis are already made, so this is a past that didn't happen: 'had added', then 'would have tasted'.",
+   "wrong": {
+    "A": "'added' alone is for imagined things now. For a meal already made, say 'had added'.",
+    "B": "'will taste' is about the future, but the rotis are already made. Use 'would have tasted'.",
+    "C": "'would' never goes in the 'if' part. Say 'If I had added'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "We ___ the pressure cooker whistle if we hadn't been on the terrace.",
+   "options": [
+    "would hear",
+    "will hear",
+    "would have heard",
+    "had heard"
+   ],
+   "answer": "C",
+   "why": "'If we hadn't been' talks about a past that didn't happen, so the other part takes 'would have heard'.",
+   "wrong": {
+    "A": "'would hear' is for imagined things now. Being on the terrace was in the past, so say 'would have heard'.",
+    "B": "'will hear' is about a real chance in the future. This already happened.",
+    "D": "'had heard' belongs in the 'if' part. The other part needs 'would have heard'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence shows that Meena doesn't expect to win the cooking contest?",
+   "options": [
+    "If I win the cooking contest, I will open a café.",
+    "When I win the cooking contest, I will open a café.",
+    "If I won the cooking contest, I would open a café."
+   ],
+   "answer": "C",
+   "why": "The past form won with 'would' shows an imagined or unlikely future: Meena doesn't really expect to win.",
+   "wrong": {
+    "A": "'If I win ... I will open' shows a real chance. Meena thinks she may win.",
+    "B": "'When I win' shows Meena is sure she will win, not that she doubts it."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "If you press this button, the phone ___ off.",
+   "options": [
+    "turned",
+    "would turn",
+    "turns"
+   ],
+   "answer": "C",
+   "why": "This is how the phone always works, a fact, so both parts use the present: you press, it turns off.",
+   "wrong": {
+    "A": "'turned' is the past form. This happens every time, so stay in the present: 'turns'.",
+    "B": "'would turn' is for imagined things. Pressing the button really 'turns' it off."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? If your apps will crash again, restart the phone.",
+   "options": [
+    "will",
+    "crash",
+    "again",
+    "restart"
+   ],
+   "answer": "A",
+   "why": "English doesn't use 'will' after 'if', even for the future. Say 'If your apps crash again'.",
+   "wrong": {
+    "B": "'crash' is fine: apps are more than one, so no '-s'. Look at the word before it.",
+    "C": "'again' is fine: it says this happened before. Look at the 'if' part.",
+    "D": "'restart' is fine: it tells someone what to do. Check the word after 'apps'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "If you share your OTP with a stranger, you ___ your money.",
+   "options": [
+    "lost",
+    "will lose",
+    "would have lost"
+   ],
+   "answer": "B",
+   "why": "'If you share' is a real danger in the future, so the other part takes 'will': you will lose your money.",
+   "wrong": {
+    "A": "'lost' is the past form. This is a warning about the future, so say 'will lose'.",
+    "C": "'would have lost' is about a past that didn't happen. This is a warning for the future."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "If I ___ how to code, I would build my own app.",
+   "options": [
+    "know",
+    "will know",
+    "knew"
+   ],
+   "answer": "C",
+   "why": "'I would build' shows this is imagined: I can't code now. So the 'if' part uses the past form: 'knew'.",
+   "wrong": {
+    "A": "'know' goes with 'will'. With 'would' in the other part, use the past form: 'knew'.",
+    "B": "We don't put 'will' after 'if'. With 'would' in the other part, say 'knew'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "If this robot ___ feelings, would it get angry with us?",
+   "options": [
+    "had",
+    "has",
+    "will have"
+   ],
+   "answer": "A",
+   "why": "'Would it get angry' imagines something unreal: robots have no feelings. So the 'if' part uses 'had'.",
+   "wrong": {
+    "B": "'has' is for a real chance, with 'will'. Robots don't have feelings, so imagine with 'had'.",
+    "C": "We don't put 'will' after 'if'. To imagine something unreal, say 'had'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If you won't update the app, it won't work properly.",
+    "If you didn't update the app, it won't work properly.",
+    "If you don't update the app, it didn't work properly.",
+    "If you don't update the app, it won't work properly."
+   ],
+   "answer": "D",
+   "why": "This is a real chance about the future: the present after 'if' ('don't update'), and 'won't' in the other part.",
+   "wrong": {
+    "A": "'won't' is 'will' not, and 'will' doesn't go after 'if'. Say 'If you don't update'.",
+    "B": "'didn't update' goes with 'would', not 'won't'. For a real chance, say 'don't update'.",
+    "C": "'didn't work' is the past, but this is about what will happen. Say 'won't work'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "If Priya had saved her file, she ___ her whole project yesterday.",
+   "options": [
+    "wouldn't lose",
+    "won't lose",
+    "hadn't lost",
+    "wouldn't have lost"
+   ],
+   "answer": "D",
+   "why": "'Had saved' and 'yesterday' show a past that didn't happen, so the other part takes 'wouldn't have lost'.",
+   "wrong": {
+    "A": "'wouldn't lose' is for imagined things now. She lost it yesterday, so say 'wouldn't have lost'.",
+    "B": "'won't lose' is about the future. The project was lost yesterday.",
+    "C": "'hadn't lost' belongs in the 'if' part. The other part needs 'would have': 'wouldn't have lost'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? If Arjun had check the sender, he wouldn't have lost his money.",
+   "options": [
+    "had",
+    "check",
+    "wouldn't",
+    "lost"
+   ],
+   "answer": "B",
+   "why": "After 'had', use the third form of the verb: 'had checked'. He didn't check, and he lost money.",
+   "wrong": {
+    "A": "'had' is right for a past that didn't happen. Look at the action word after it.",
+    "C": "'wouldn't' is fine in the other part: 'wouldn't have lost'. Look at the 'if' part.",
+    "D": "'lost' is the right third form after 'have'. Check the action word after 'had'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "If they offer me the job, I ___ it happily.",
+   "options": [
+    "accepted",
+    "will accept",
+    "accepting"
+   ],
+   "answer": "B",
+   "why": "'If they offer' is a real chance in the future, so the other part takes 'will': I will accept.",
+   "wrong": {
+    "A": "'accepted' is the past form. The offer hasn't come yet, so say 'will accept'.",
+    "C": "'accepting' needs 'am' or 'will be' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "If the interviewer ___ about my weakness, I will answer honestly.",
+   "options": [
+    "will ask",
+    "asked",
+    "asks"
+   ],
+   "answer": "C",
+   "why": "'I will answer' shows a real future chance. After 'if', use the present, and the interviewer is one person: 'asks'.",
+   "wrong": {
+    "A": "We don't put 'will' after 'if', even for the future. Say 'If the interviewer asks'.",
+    "B": "'asked' goes with 'would'. Here the other part has 'will', so say 'asks'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "If I were you, I ___ my résumé to one page.",
+   "options": [
+    "would shorten",
+    "will shorten",
+    "shortened"
+   ],
+   "answer": "A",
+   "why": "'If I were you' gives advice by imagining you are someone else, so the other part takes 'would': I would shorten.",
+   "wrong": {
+    "B": "'will shorten' is for real plans. 'If I were you' is imagined, so use 'would'.",
+    "C": "'shortened' is the past form. After 'If I were you', the advice part needs 'would shorten'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? If Kavya prepares well, she will passes the HR round.",
+   "options": [
+    "prepares",
+    "will",
+    "passes",
+    "round"
+   ],
+   "answer": "C",
+   "why": "After 'will', the action word stays simple, with no '-s', even for she: 'will pass'.",
+   "wrong": {
+    "A": "'prepares' is right: after 'if', use the present, and Kavya is 'she'. Look at the end.",
+    "B": "'will' is right in the other part. Look at the action word just after it.",
+    "D": "'round' is fine: it names the HR round. Check the word after 'will'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "If I had left home earlier, I ___ the interview.",
+   "options": [
+    "wouldn't miss",
+    "won't miss",
+    "wouldn't have missed"
+   ],
+   "answer": "C",
+   "why": "'Had left' is about a past that didn't happen, so the other part takes 'would have': 'wouldn't have missed'.",
+   "wrong": {
+    "A": "'wouldn't miss' is for imagined things now. Leaving late is in the past, so say 'wouldn't have missed'.",
+    "B": "'won't miss' is about the future. The interview is already over."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which sentence shows Rohan thinks the job offer is likely?",
+   "options": [
+    "If they offer me six lakh, I will join.",
+    "If they offered me six lakh, I would join.",
+    "If they had offered me six lakh, I would have joined."
+   ],
+   "answer": "A",
+   "why": "The present after 'if' ('offer') with 'will' ('will join') shows a real, likely chance in the future.",
+   "wrong": {
+    "B": "'offered ... would join' imagines something Rohan thinks is unlikely.",
+    "C": "'had offered ... would have joined' is about a past offer that never came."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If I am the manager, I would hire more freshers.",
+    "If I would be the manager, I would hire more freshers.",
+    "If I were the manager, I will hire more freshers.",
+    "If I were the manager, I would hire more freshers."
+   ],
+   "answer": "D",
+   "why": "You imagine a job you don't have: 'were' after 'if' (for every person), and 'would' in the other part.",
+   "wrong": {
+    "A": "'am' talks about what is real. With 'would', imagine with 'were'.",
+    "B": "'would' never goes in the 'if' part. Say 'If I were the manager'.",
+    "C": "'were' imagines, but 'will hire' is a real plan. Use 'would hire'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "If Fatima hadn't practised group discussions, she ___ so confident yesterday.",
+   "options": [
+    "wouldn't feel",
+    "won't feel",
+    "didn't feel",
+    "wouldn't have felt"
+   ],
+   "answer": "D",
+   "why": "'Hadn't practised' and 'yesterday' show a past that didn't happen, so use 'wouldn't have' and the third form: 'felt'.",
+   "wrong": {
+    "A": "'wouldn't feel' is for imagined things now. 'Yesterday' is past, so say 'wouldn't have felt'.",
+    "B": "'won't feel' is about the future, but 'yesterday' is in the past.",
+    "C": "'didn't feel' states a real past fact. After 'If ... hadn't', use 'wouldn't have felt'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "If plants don't get sunlight, they ___ yellow.",
+   "options": [
+    "turned",
+    "turn",
+    "would turn"
+   ],
+   "answer": "B",
+   "why": "This is a science fact, so both parts use the present: they don't get, they turn.",
+   "wrong": {
+    "A": "'turned' is the past form. This is a fact that is always true, so say 'turn'.",
+    "C": "'would turn' is for imagined things. Plants really 'turn' yellow without sunlight."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "If you ___ water to zero degrees, it freezes.",
+   "options": [
+    "cooled",
+    "cool",
+    "will cool"
+   ],
+   "answer": "B",
+   "why": "'It freezes' is a fact, so the 'if' part also uses the present: If you cool water.",
+   "wrong": {
+    "A": "'cooled' is the past form. A fact that is always true stays in the present: 'cool'.",
+    "C": "We don't put 'will' after 'if', and a fact uses the present: 'cool'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "If the sky stays clear tonight, we ___ Jupiter through the telescope.",
+   "options": [
+    "saw",
+    "would have seen",
+    "will see"
+   ],
+   "answer": "C",
+   "why": "'Tonight' and 'if the sky stays clear' show a real future chance, so the other part takes 'will': 'will see'.",
+   "wrong": {
+    "A": "'saw' is the past form. 'Tonight' is in the future, so say 'will see'.",
+    "B": "'would have seen' is about a past that didn't happen. Tonight is still to come."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "If the Earth ___ no Moon, nights would be much darker.",
+   "options": [
+    "had",
+    "has",
+    "will have"
+   ],
+   "answer": "A",
+   "why": "'Would be' shows an imagined world, because the Earth does have a Moon. So the 'if' part uses the past form: 'had'.",
+   "wrong": {
+    "B": "'has' is for a real chance. The Earth does have a Moon, so imagine with 'had'.",
+    "C": "We don't put 'will' after 'if'. With 'would' in the other part, say 'had'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? If you will mix vinegar and baking soda, it makes bubbles.",
+   "options": [
+    "will",
+    "mix",
+    "makes",
+    "bubbles"
+   ],
+   "answer": "A",
+   "why": "Mixing them always makes bubbles, a fact. After 'if', never use 'will': 'If you mix'.",
+   "wrong": {
+    "B": "'mix' is fine after 'you'. Look at the word just before it.",
+    "C": "'makes' is fine: the mix is 'it', and this is a fact. Look at the 'if' part.",
+    "D": "'bubbles' is fine: it is what the mix makes. Look at the word after 'you'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If people have gills, they would breathe underwater.",
+    "If people had gills, they will breathe underwater.",
+    "If people would have gills, they would breathe underwater.",
+    "If people had gills, they would breathe underwater."
+   ],
+   "answer": "D",
+   "why": "People don't have gills, so this is imagined: the past form 'had' after 'if', and 'would' in the other part.",
+   "wrong": {
+    "A": "'have' is for what is real, with 'will'. People have no gills, so imagine with 'had'.",
+    "B": "'had' imagines, so 'will breathe' doesn't match. Use 'would breathe'.",
+    "C": "'would' never goes in the 'if' part. Say 'If people had gills'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "If the scientists ___ the engine more carefully, the test launch would not have failed.",
+   "options": [
+    "tested",
+    "would test",
+    "have tested",
+    "had tested"
+   ],
+   "answer": "D",
+   "why": "'Would not have failed' is about a past that didn't happen, so the 'if' part needs 'had' and the third form: 'had tested'.",
+   "wrong": {
+    "A": "'tested' alone is for imagined things now. The launch was in the past, so say 'had tested'.",
+    "B": "'would' never goes in the 'if' part. Say 'had tested'.",
+    "C": "'have tested' is about now. For a past that didn't happen, use 'had tested'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence is a fact that is always true?",
+   "options": [
+    "If you heated iron, it would expand.",
+    "If you heat iron, it expands.",
+    "If you had heated iron, it would have expanded."
+   ],
+   "answer": "B",
+   "why": "The present in both parts ('heat, expands') shows a fact: it happens every single time.",
+   "wrong": {
+    "A": "'heated ... would expand' imagines a situation. It doesn't state a fact about every time.",
+    "C": "'had heated ... would have expanded' talks about one past moment that didn't happen."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "If it rains in Mumbai tonight, the IPL match ___ late.",
+   "options": [
+    "started",
+    "starting",
+    "will start"
+   ],
+   "answer": "C",
+   "why": "'Tonight' shows a real future chance, so after 'if it rains', the other part takes 'will': 'will start'.",
+   "wrong": {
+    "A": "'started' is the past form. 'Tonight' is in the future, so say 'will start'.",
+    "B": "'starting' needs 'is' or 'will be' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? If it rain tomorrow, the match will be cancelled.",
+   "options": [
+    "rain",
+    "tomorrow",
+    "match",
+    "cancelled"
+   ],
+   "answer": "A",
+   "why": "After 'if', use the present for the future, and it needs '-s': If it rains tomorrow.",
+   "wrong": {
+    "B": "'tomorrow' is fine: it shows the future. Look at the action word just before it.",
+    "C": "'match' is fine. Look at the action word in the 'if' part.",
+    "D": "'cancelled' is fine: 'will be' cancelled is what will happen. Look at the 'if' part."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "If the ball crosses the boundary without bouncing, the team ___ six runs.",
+   "options": [
+    "gets",
+    "got",
+    "would get"
+   ],
+   "answer": "A",
+   "why": "This is a rule of cricket that is always true, so both parts use the present: crosses, 'gets'.",
+   "wrong": {
+    "B": "'got' is the past form. This rule of cricket is always true, so say 'gets'.",
+    "C": "'would get' is for imagined things. A six is a real rule of the game."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? If the umpire had seen the no-ball, he would have give a free hit.",
+   "options": [
+    "umpire",
+    "seen",
+    "would",
+    "give"
+   ],
+   "answer": "D",
+   "why": "After 'would have', use the third form of the verb: 'would have given'.",
+   "wrong": {
+    "A": "'umpire' is fine: he is the person in the sentence. Look at the last action word.",
+    "B": "'seen' is the right third form after 'had'. Look at the other part.",
+    "C": "'would' is right in the other part: 'would have'. Check the word after 'have'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "If I ___ as tall as Lakshmi, I would bowl much faster.",
+   "options": [
+    "were",
+    "am",
+    "will be"
+   ],
+   "answer": "A",
+   "why": "'I would bowl' shows an imagined change: I am not that tall. After if, use were for every person.",
+   "wrong": {
+    "B": "'am' is for what is real. With 'would', imagine with 'were'.",
+    "C": "We don't put 'will' after 'if'. With 'would' in the other part, say 'were'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If we will lose this match, we will be out of the tournament.",
+    "If we lose this match, we will be out of the tournament.",
+    "If we lost this match, we will be out of the tournament."
+   ],
+   "answer": "B",
+   "why": "This is a real chance in the future: the present after 'if' ('we lose'), and 'will' in the other part.",
+   "wrong": {
+    "A": "'If we will lose' puts 'will' after 'if'. English says 'If we lose'.",
+    "C": "'lost' goes with 'would', not 'will'. For a real chance, say 'If we lose'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "If the fielder had held that easy catch, we ___ the final last Sunday.",
+   "options": [
+    "would win",
+    "will win",
+    "had won",
+    "would have won"
+   ],
+   "answer": "D",
+   "why": "'Had held' and 'last Sunday' show a past that didn't happen, so the other part takes 'would have won'.",
+   "wrong": {
+    "A": "'would win' is for imagined things now. 'Last Sunday' is past, so say 'would have won'.",
+    "B": "'will win' is about the future. The final was last Sunday.",
+    "C": "'had won' belongs in the 'if' part. The other part needs 'would have won'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the sentence with the same meaning: Our captain didn't review the decision, so we lost the match.",
+   "options": [
+    "If our captain reviewed the decision, we wouldn't lose the match.",
+    "If our captain reviews the decision, we won't lose the match.",
+    "If our captain had reviewed the decision, we wouldn't have lost the match."
+   ],
+   "answer": "C",
+   "why": "Both facts are in the past, so use 'had reviewed' after 'if' and 'wouldn't have lost' in the other part.",
+   "wrong": {
+    "A": "'reviewed ... wouldn't lose' imagines something now. The match is already over.",
+    "B": "'reviews ... won't lose' is about a future match. This one is already lost."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "If you miss the bus, you ___ late for the first lecture.",
+   "options": [
+    "were",
+    "will be",
+    "would have been"
+   ],
+   "answer": "B",
+   "why": "'If you miss the bus' is a real chance, so the other part takes 'will': you will be late.",
+   "wrong": {
+    "A": "'were' goes with imagined things (If I were you). Missing the bus is a real chance, so say 'will be'.",
+    "C": "'would have been' is about a past that didn't happen. This is about what may happen."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "If Ananya ___ the hostel warden, she will get permission.",
+   "options": [
+    "will ask",
+    "asked",
+    "asks"
+   ],
+   "answer": "C",
+   "why": "'She will get' shows a real future chance. After 'if', use the present, and Ananya is 'she': 'asks'.",
+   "wrong": {
+    "A": "We don't put 'will' after 'if', even for the future. Say 'If Ananya asks'.",
+    "B": "'asked' goes with 'would'. Here the other part has 'will', so say 'asks'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "If students miss too many classes, the college ___ their parents.",
+   "options": [
+    "informs",
+    "informed",
+    "would inform"
+   ],
+   "answer": "A",
+   "why": "This is the college's usual rule, true every time, so both parts use the present: miss, 'informs'.",
+   "wrong": {
+    "B": "'informed' is the past form. This is the college's usual rule, so stay in the present.",
+    "C": "'would inform' is for imagined things. This rule really happens every time."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "If I ___ in the hostel, I wouldn't travel two hours every day.",
+   "options": [
+    "live",
+    "lived",
+    "will live"
+   ],
+   "answer": "B",
+   "why": "'I wouldn't travel' shows this is imagined: I don't live in the hostel. So the 'if' part uses the past form: 'lived'.",
+   "wrong": {
+    "A": "'live' goes with 'will'. With 'wouldn't' in the other part, use the past form: 'lived'.",
+    "C": "We don't put 'will' after 'if'. With 'wouldn't', say 'lived'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? If you will finish your project tonight, you can go to the fest tomorrow.",
+   "options": [
+    "will",
+    "finish",
+    "can",
+    "fest"
+   ],
+   "answer": "A",
+   "why": "English doesn't use 'will' after 'if', even for tonight. Say 'If you finish your project tonight'.",
+   "wrong": {
+    "B": "'finish' is fine after 'you'. Look at the word just before it.",
+    "C": "'can' is fine in the other part: you can go. Look at the 'if' part.",
+    "D": "'fest' is fine: it says where you can go. Look at the word after 'you'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which sentence is about a real plan for this weekend?",
+   "options": [
+    "If I finish my assignment, I will go home this weekend.",
+    "If I finished my assignment, I would go home this weekend.",
+    "If I had finished my assignment, I would have gone home last weekend."
+   ],
+   "answer": "A",
+   "why": "The present after 'if' ('finish') and 'will' in the other part ('will go') show a real, likely plan.",
+   "wrong": {
+    "B": "'finished ... would go' imagines something unlikely. The speaker doesn't expect to finish.",
+    "C": "'had finished ... would have gone' talks about last weekend, a past that didn't happen."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If Meera didn't help me, I would have failed the exam.",
+    "If Meera hadn't helped me, I will fail the exam.",
+    "If Meera wouldn't have helped me, I would have failed the exam.",
+    "If Meera hadn't helped me, I would have failed the exam."
+   ],
+   "answer": "D",
+   "why": "Meera did help in the past, so imagine the opposite: 'hadn't helped' after 'if', 'would have failed' in the other part.",
+   "wrong": {
+    "A": "'didn't help' is for imagined things now. For a past that didn't happen, say 'hadn't helped'.",
+    "B": "'will fail' is about the future. The exam is already over, so say 'would have failed'.",
+    "C": "'would' never goes in the 'if' part. Say 'If Meera hadn't helped me'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "What ___ you do if the college cancelled all exams this year?",
+   "options": [
+    "will",
+    "did",
+    "would"
+   ],
+   "answer": "C",
+   "why": "'If the college cancelled' uses the past form for an imagined situation, so the question asks with 'would'.",
+   "wrong": {
+    "A": "'will' goes with a real chance ('if' it cancels). 'Cancelled' here is imagined, so use 'would'.",
+    "B": "'did' asks about the past. This imagined question needs 'would': What would you do?"
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "If the client calls, I ___ you at once.",
+   "options": [
+    "will tell",
+    "told",
+    "telling"
+   ],
+   "answer": "A",
+   "why": "'If the client calls' is a real chance, so the other part takes 'will': I will tell you.",
+   "wrong": {
+    "B": "'told' is the past form. The call hasn't come yet, so say 'will tell'.",
+    "C": "'telling' needs 'am' or 'will be' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "If you ___ the report by Friday, the manager will be happy.",
+   "options": [
+    "will send",
+    "send",
+    "sent"
+   ],
+   "answer": "B",
+   "why": "'Will be happy' shows a real chance in the future. After 'if', use the present: 'If you send'.",
+   "wrong": {
+    "A": "We don't put 'will' after 'if', even for the future. Say 'If you send'.",
+    "C": "'sent' goes with 'would'. Here the other part has 'will', so say 'send'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "If an employee works on a holiday, the company ___ an extra day off.",
+   "options": [
+    "gave",
+    "would give",
+    "gives"
+   ],
+   "answer": "C",
+   "why": "This is the company's fixed rule, true every time, so both parts use the present: works, 'gives'.",
+   "wrong": {
+    "A": "'gave' is the past form. This rule is true every time, so stay in the present.",
+    "B": "'would give' is for imagined things. This is the company's real, fixed rule."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "If I ___ the boss, I would let everyone work from home on Fridays.",
+   "options": [
+    "were",
+    "am",
+    "will be"
+   ],
+   "answer": "A",
+   "why": "'I would let' shows an imagined situation: I am not the boss. After if, use were for every person.",
+   "wrong": {
+    "B": "'am' is for what is real. With 'would', imagine with 'were'.",
+    "C": "We don't put 'will' after 'if'. With 'would' in the other part, say 'were'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? If Priya had knew about the meeting, she would have come early.",
+   "options": [
+    "had",
+    "knew",
+    "would",
+    "come"
+   ],
+   "answer": "B",
+   "why": "After 'had', use the third form of the verb. For know, that is known: 'had known'.",
+   "wrong": {
+    "A": "'had' is right for a past that didn't happen. Look at the action word after it.",
+    "C": "'would' is fine in the other part: 'would have come'. Look at the 'if' part.",
+    "D": "'come' is fine: it is also the third form of come. Look at the 'if' part."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We will finish on time if everyone will help.",
+    "We would finish on time if everyone helps.",
+    "We will finish on time if everyone helped.",
+    "We will finish on time if everyone helps."
+   ],
+   "answer": "D",
+   "why": "The 'if' part can come second. It still uses the present ('everyone helps'), and the other part uses 'will'.",
+   "wrong": {
+    "A": "'Will' doesn't go after 'if', even when the 'if' part comes second. Say 'if everyone helps'.",
+    "B": "'would finish' doesn't match 'helps'. For a real chance, say 'will finish'.",
+    "C": "'helped' goes with 'would'. With 'will finish', say 'helps'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "If Sanjay had checked the numbers, we ___ the wrong bill to the client last week.",
+   "options": [
+    "wouldn't send",
+    "won't send",
+    "hadn't sent",
+    "wouldn't have sent"
+   ],
+   "answer": "D",
+   "why": "'Had checked' and 'last week' show a past that didn't happen, so the other part takes 'wouldn't have sent'.",
+   "wrong": {
+    "A": "'wouldn't send' is for imagined things now. 'Last week' is past, so say 'wouldn't have sent'.",
+    "B": "'won't send' is about the future. The bill went out last week.",
+    "C": "'hadn't sent' belongs in the 'if' part. The other part needs 'wouldn't have sent'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the sentence with the same meaning: I'm not the team leader, so I can't change the shift timings.",
+   "options": [
+    "If I am the team leader, I will change the shift timings.",
+    "If I were the team leader, I would change the shift timings.",
+    "If I had been the team leader, I would have changed the shift timings."
+   ],
+   "answer": "B",
+   "why": "'I'm not the team leader' is true now, so imagine the opposite: 'were' after 'if', 'would' in the other part.",
+   "wrong": {
+    "A": "'If I am ... I will' sounds like you may become leader soon. Here it's only imagined.",
+    "C": "'had been ... would have changed' is about the past. The sentence is about now."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "If the tickets are cheap, we ___ the new Telugu film on Saturday.",
+   "options": [
+    "watched",
+    "would have watched",
+    "will watch"
+   ],
+   "answer": "C",
+   "why": "'If the tickets are cheap' is a real chance for Saturday, so the other part takes 'will': 'will watch'.",
+   "wrong": {
+    "A": "'watched' is the past form. Saturday is still to come, so say 'will watch'.",
+    "B": "'would have watched' is about a past that didn't happen. This is a plan for Saturday."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "If the song ___ popular, the singer will get more shows.",
+   "options": [
+    "becomes",
+    "will become",
+    "became"
+   ],
+   "answer": "A",
+   "why": "'Will get' shows a real future chance. After 'if', use the present, and the song is 'it': 'becomes'.",
+   "wrong": {
+    "B": "We don't put 'will' after 'if', even for the future. Say 'If the song becomes'.",
+    "C": "'became' goes with 'would'. Here the other part has 'will', so say 'becomes'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "If I ___ a good camera, I would make short films.",
+   "options": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "answer": "B",
+   "why": "'I would make' shows this is imagined: I don't have a good camera. So the if part uses had.",
+   "wrong": {
+    "A": "'have' goes with 'will'. With 'would' in the other part, use the past form: 'had'.",
+    "C": "We don't put 'will' after 'if'. With 'would', say 'had'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? If I were you, I will watch this film in the cinema.",
+   "options": [
+    "were",
+    "will",
+    "watch",
+    "cinema"
+   ],
+   "answer": "B",
+   "why": "'If I were you' is imagined advice, so the other part needs 'would', not 'will': I would watch.",
+   "wrong": {
+    "A": "'were' is right in 'If I were you'. Look at the other part of the sentence.",
+    "C": "'watch' is fine in its simple form. Check the word just before it.",
+    "D": "'cinema' is fine: it says where. Look at the word after 'I were you, I'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "If the director had chosen a better story, the film ___ a hit last year.",
+   "options": [
+    "would be",
+    "will be",
+    "would have been"
+   ],
+   "answer": "C",
+   "why": "'Had chosen' and 'last year' show a past that didn't happen, so the other part takes 'would have been'.",
+   "wrong": {
+    "A": "'would be' is for imagined things now. 'Last year' is past, so say 'would have been'.",
+    "B": "'will be' is about the future, but the film came out last year."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If the film is shorter, more people would watch it.",
+    "If the film were shorter, more people will watch it.",
+    "If the film would be shorter, more people would watch it.",
+    "If the film were shorter, more people would watch it."
+   ],
+   "answer": "D",
+   "why": "The film is long now, so we imagine it different: 'were' after 'if', and 'would' in the other part.",
+   "wrong": {
+    "A": "'is' talks about what is real. With 'would', imagine with 'were'.",
+    "B": "'were' imagines, so 'will watch' doesn't match. Use 'would watch'.",
+    "C": "'would' never goes in the 'if' part. Say 'If the film were shorter'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence means the speaker did NOT go to the concert?",
+   "options": [
+    "If I get a ticket, I will go to the concert.",
+    "If I got a ticket, I would go to the concert.",
+    "If I had got a ticket, I would have gone to the concert."
+   ],
+   "answer": "C",
+   "why": "'Had got ... would have gone' talks about a past that didn't happen: no ticket, so no concert.",
+   "wrong": {
+    "A": "'get ... will go' is about a real chance in the future. The concert hasn't happened yet.",
+    "B": "'got ... would go' imagines a chance now or later. It doesn't say the concert is over."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "If we hadn't left during the interval, we ___ the twist at the end.",
+   "options": [
+    "would see",
+    "will see",
+    "had seen",
+    "would have seen"
+   ],
+   "answer": "D",
+   "why": "'If we hadn't left' talks about a past that didn't happen, so the other part takes 'would have seen'.",
+   "wrong": {
+    "A": "'would see' is for imagined things now. Leaving was in the past, so say 'would have seen'.",
+    "B": "'will see' is about the future. The film is already over.",
+    "C": "'had seen' belongs in the 'if' part. The other part needs 'would have seen'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "If we book the tickets today, we ___ a lower price.",
+   "options": [
+    "got",
+    "will get",
+    "getting"
+   ],
+   "answer": "B",
+   "why": "'If we book today' is a real chance, so the other part takes 'will': we will get a lower price.",
+   "wrong": {
+    "A": "'got' is the past form. Booking today is still a plan, so say 'will get'.",
+    "C": "'getting' needs 'are' or 'will be' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "If the train ___ late, we will miss the bus to Manali.",
+   "options": [
+    "runs",
+    "will run",
+    "ran"
+   ],
+   "answer": "A",
+   "why": "'We will miss' shows a real future chance. After 'if', use the present, and the train is 'it': 'runs'.",
+   "wrong": {
+    "B": "We don't put 'will' after 'if', even for the future. Say 'If the train runs late'.",
+    "C": "'ran' goes with 'would'. Here the other part has 'will', so say 'runs'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "If you go high up a mountain, the air ___ thinner.",
+   "options": [
+    "gets",
+    "got",
+    "would get"
+   ],
+   "answer": "A",
+   "why": "This is a fact about nature, true every time, so both parts use the present: you go, the air gets.",
+   "wrong": {
+    "B": "'got' is the past form. This is always true, so stay in the present: 'gets'.",
+    "C": "'would get' is for imagined things. The air really 'gets' thinner up a mountain."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? If we had took the early bus, we would have reached Ooty by noon.",
+   "options": [
+    "had",
+    "took",
+    "would",
+    "reached"
+   ],
+   "answer": "B",
+   "why": "After 'had', use the third form of the verb. For take, that is taken: 'had taken'.",
+   "wrong": {
+    "A": "'had' is right for a past that didn't happen. Look at the action word after it.",
+    "C": "'would' is fine in the other part: 'would have reached'. Look at the 'if' part.",
+    "D": "'reached' is the right third form after 'have'. Check the action word after 'had'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "If we ___ more holidays, we would visit Hampi.",
+   "options": [
+    "have",
+    "will have",
+    "had"
+   ],
+   "answer": "C",
+   "why": "'We would visit' shows this is imagined: we don't have enough holidays. So the 'if' part uses 'had'.",
+   "wrong": {
+    "A": "'have' goes with 'will'. With 'would' in the other part, use the past form: 'had'.",
+    "B": "We don't put 'will' after 'if'. With 'would', say 'had'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If we checked the map, we wouldn't have got lost.",
+    "If we had checked the map, we won't get lost.",
+    "If we would have checked the map, we wouldn't have got lost.",
+    "If we had checked the map, we wouldn't have got lost."
+   ],
+   "answer": "D",
+   "why": "We already got lost, so this is a past that didn't happen: 'had checked', then 'wouldn't have got lost'.",
+   "wrong": {
+    "A": "'checked' alone is for imagined things now. Getting lost is past, so say 'had checked'.",
+    "B": "'won't get' is about the future, but we already got lost. Say 'wouldn't have got lost'.",
+    "C": "'would' never goes in the 'if' part. Say 'If we had checked'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "We ___ the sunrise at Tiger Hill if we had woken up at four.",
+   "options": [
+    "would see",
+    "will see",
+    "saw",
+    "would have seen"
+   ],
+   "answer": "D",
+   "why": "'If we had woken up' is a past that didn't happen, so the other part takes 'would have seen'.",
+   "wrong": {
+    "A": "'would see' is for imagined things now. Waking up late was in the past, so say 'would have seen'.",
+    "B": "'will see' is about the future. This morning is already over.",
+    "C": "'saw' states what really happened. With 'if we had woken up', use 'would have seen'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct way to give advice to a friend going to Shimla.",
+   "options": [
+    "If I am you, I will carry a warm jacket.",
+    "If I were you, I will carry a warm jacket.",
+    "If I would be you, I would carry a warm jacket.",
+    "If I were you, I would carry a warm jacket."
+   ],
+   "answer": "D",
+   "why": "For advice, imagine being your friend: 'If I were you', then 'would' in the other part: I would carry.",
+   "wrong": {
+    "A": "'If I am you' can't be real. For advice, imagine: If I were you, I would.",
+    "B": "'If I were you' is imagined, so the advice part needs 'would', not 'will'.",
+    "C": "'would' never goes in the 'if' part. Say 'If I were you'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "If you save ₹100 every day, you ___ ₹36,500 in a year.",
+   "options": [
+    "had",
+    "will have",
+    "would have had"
+   ],
+   "answer": "B",
+   "why": "'If you save' is a real plan for the future, so the other part takes 'will': you will have.",
+   "wrong": {
+    "A": "'had' is the past form. Saving every day is a future plan, so say 'will have'.",
+    "C": "'would have had' is about a past that didn't happen. This is about the year ahead."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "If the shopkeeper ___ the price, I will buy two kurtas.",
+   "options": [
+    "will lower",
+    "lowers",
+    "lowered"
+   ],
+   "answer": "B",
+   "why": "'I will buy' shows a real chance. After 'if', use the present, and the shopkeeper is one person: 'lowers'.",
+   "wrong": {
+    "A": "We don't put 'will' after 'if', even for the future. Say 'If the shopkeeper lowers'.",
+    "C": "'lowered' goes with 'would'. Here the other part has 'will', so say 'lowers'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "If I ___ the lottery, I would buy my parents a new house.",
+   "options": [
+    "win",
+    "will win",
+    "won"
+   ],
+   "answer": "C",
+   "why": "'I would buy' shows an imagined, unlikely situation, so the 'if' part uses the past form: 'won'.",
+   "wrong": {
+    "A": "'win' goes with 'will'. With 'would' in the other part, use the past form: 'won'.",
+    "B": "We don't put 'will' after 'if'. With 'would', say 'won'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? If we has booked early, we would have paid less.",
+   "options": [
+    "has",
+    "booked",
+    "would",
+    "paid"
+   ],
+   "answer": "A",
+   "why": "For a past that didn't happen, the 'if' part needs 'had', for every person: If we had booked.",
+   "wrong": {
+    "B": "'booked' is the right third form. Look at the word just before it.",
+    "C": "'would' is fine in the other part: 'would have paid'. Look at the 'if' part.",
+    "D": "'paid' is the right third form after 'have'. Look at the 'if' part."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "If online shopping ___ so easy, I wouldn't spend so much.",
+   "options": [
+    "weren't",
+    "isn't",
+    "won't be"
+   ],
+   "answer": "A",
+   "why": "'I wouldn't spend' imagines things different now, because shopping is easy. So use 'weren't' after 'if'.",
+   "wrong": {
+    "B": "'isn't' talks about what is real. With 'wouldn't', imagine with 'weren't'.",
+    "C": "We don't put 'will' after 'if'. With 'wouldn't' in the other part, say 'weren't'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If you will pay now, you will get a 10% discount.",
+    "If you paid now, you will get a 10% discount.",
+    "If you pay now, you got a 10% discount.",
+    "If you pay now, you will get a 10% discount."
+   ],
+   "answer": "D",
+   "why": "This is a real offer: the present after 'if' ('you pay'), and 'will' in the other part ('you will get').",
+   "wrong": {
+    "A": "'If you will pay' puts 'will' after 'if'. English says 'If you pay now'.",
+    "B": "'paid' goes with 'would', not 'will'. For a real offer, say 'If you pay'.",
+    "C": "'got' is the past, but the discount comes after 'you' pay. Say 'will get'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "If I hadn't bargained at the market, I ___ double the price.",
+   "options": [
+    "would pay",
+    "will pay",
+    "had paid",
+    "would have paid"
+   ],
+   "answer": "D",
+   "why": "'If I hadn't bargained' talks about a past that didn't happen, so the other part takes 'would have paid'.",
+   "wrong": {
+    "A": "'would pay' is for imagined things now. The bargaining is over, so say 'would have paid'.",
+    "B": "'will pay' is about the future. The shopping already happened.",
+    "C": "'had paid' belongs in the 'if' part. The other part needs 'would have paid'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the sentence with the same meaning: I didn't check my bank balance, so my UPI payment failed.",
+   "options": [
+    "If I checked my bank balance, my UPI payment wouldn't fail.",
+    "If I had checked my bank balance, my UPI payment wouldn't have failed.",
+    "If I check my bank balance, my UPI payment won't fail."
+   ],
+   "answer": "B",
+   "why": "Both facts are in the past, so use 'had checked' after 'if' and 'wouldn't have failed' in the other part.",
+   "wrong": {
+    "A": "'checked ... wouldn't fail' imagines something now. The payment already failed.",
+    "C": "'check ... won't fail' is about a future payment. This one already failed."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "If you don't drink enough water, you ___ tired.",
+   "options": [
+    "felt",
+    "would feel",
+    "feel"
+   ],
+   "answer": "C",
+   "why": "This is a general health fact, so both parts use the present: you don't drink, you feel.",
+   "wrong": {
+    "A": "'felt' is the past form. This is a health fact, true every time, so say 'feel'.",
+    "B": "'would feel' is for imagined things. Not drinking water really makes people tired."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "If you walk every evening, you ___ fitter in a month.",
+   "options": [
+    "will become",
+    "became",
+    "becoming"
+   ],
+   "answer": "A",
+   "why": "'In a month' shows a real result in the future, so the other part takes 'will': you will become fitter.",
+   "wrong": {
+    "B": "'became' is the past form. 'In a month' is in the future, so say 'will become'.",
+    "C": "'becoming' needs 'will be' or are before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "If the doctor ___ rest, I will take a week off.",
+   "options": [
+    "will advise",
+    "advises",
+    "advised"
+   ],
+   "answer": "B",
+   "why": "'I will take' shows a real future chance. After 'if', use the present, and the doctor is one person: 'advises'.",
+   "wrong": {
+    "A": "We don't put 'will' after 'if', even for the future. Say 'If the doctor advises'.",
+    "C": "'advised' goes with 'would'. Here the other part has 'will', so say 'advises'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "If I ___ less sugar, I would sleep better.",
+   "options": [
+    "eat",
+    "will eat",
+    "ate"
+   ],
+   "answer": "C",
+   "why": "'I would sleep better' imagines a change: I eat a lot of sugar now. So the 'if' part uses the past form: 'ate'.",
+   "wrong": {
+    "A": "'eat' goes with 'will'. With 'would' in the other part, use the past form: 'ate'.",
+    "B": "We don't put 'will' after 'if'. With 'would', say 'ate'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? If I had more energy, I would joined the gym tomorrow.",
+   "options": [
+    "had",
+    "energy",
+    "would",
+    "joined"
+   ],
+   "answer": "D",
+   "why": "After 'would', the action word stays in its simple form: 'would join'.",
+   "wrong": {
+    "A": "'had' is right: it imagines a different now. Look at the other part.",
+    "B": "'energy' is fine: it says what I want more of. Check the action word after 'would'.",
+    "C": "'would' is right with 'If I had'. Look at the action word just after it."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If Ravi slept well, he wouldn't have felt dizzy at the gym.",
+    "If Ravi had slept well, he won't feel dizzy at the gym.",
+    "If Ravi would have slept well, he wouldn't have felt dizzy at the gym.",
+    "If Ravi had slept well, he wouldn't have felt dizzy at the gym."
+   ],
+   "answer": "D",
+   "why": "Ravi already felt dizzy, so this is a past that didn't happen: 'had slept', then 'wouldn't have felt'.",
+   "wrong": {
+    "A": "'slept' alone is for imagined things now. Feeling dizzy is past, so say 'had slept'.",
+    "B": "'won't feel' is about the future, but the dizziness already happened.",
+    "C": "'would' never goes in the 'if' part. Say 'If Ravi had slept well'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the sentence with the same meaning: I don't exercise, so I get tired quickly.",
+   "options": [
+    "If I exercised, I wouldn't get tired so quickly.",
+    "If I had exercised, I wouldn't have got tired so quickly.",
+    "If I exercise, I won't get tired so quickly."
+   ],
+   "answer": "A",
+   "why": "Both facts are true now, so imagine the opposite: the past form exercised after 'if', and 'wouldn't' in the other part.",
+   "wrong": {
+    "B": "'had exercised ... would have got' talks about one past time. The sentence is about your life now.",
+    "C": "'If I exercise ... I won't' is a plan for the future, not a picture of how things are now."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "If Harpreet ___ her knee before the race, she would have run faster.",
+   "options": [
+    "didn't hurt",
+    "wouldn't hurt",
+    "hasn't hurt",
+    "hadn't hurt"
+   ],
+   "answer": "D",
+   "why": "'Would have run' is about a past that didn't happen, so the 'if' part needs 'had': 'hadn't hurt'.",
+   "wrong": {
+    "A": "'didn't hurt' is for imagined things now. The race is over, so say 'hadn't hurt'.",
+    "B": "'would' never goes in the 'if' part. Say 'If Harpreet hadn't hurt'.",
+    "C": "'hasn't hurt' is about now. For a past that didn't happen, use 'hadn't hurt'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "If the monsoon comes on time, the farmers ___ rice in June.",
+   "options": [
+    "planted",
+    "will plant",
+    "planting"
+   ],
+   "answer": "B",
+   "why": "'If the monsoon comes on time' is a real chance, so the other part takes 'will': 'will plant'.",
+   "wrong": {
+    "A": "'planted' is the past form. June is still to come, so say 'will plant'.",
+    "C": "'planting' needs 'will be' or are before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "If cows eat good fodder, they ___ more milk.",
+   "options": [
+    "gave",
+    "would give",
+    "give"
+   ],
+   "answer": "C",
+   "why": "This is a fact that every farmer knows, so both parts use the present: cows eat, they give.",
+   "wrong": {
+    "A": "'gave' is the past form. This is always true, so stay in the present: 'give'.",
+    "B": "'would give' is for imagined things. Good fodder really gives more milk."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "If it ___ this week, the wheat will dry out.",
+   "options": [
+    "doesn't rain",
+    "won't rain",
+    "didn't rain"
+   ],
+   "answer": "A",
+   "why": "'The wheat will dry out' shows a real future chance. After 'if', use the present: If it doesn't rain.",
+   "wrong": {
+    "B": "'won't' is 'will' not, and 'will' doesn't go after 'if'. Say 'If it doesn't rain'.",
+    "C": "'didn't rain' goes with 'would'. Here the other part has 'will', so say 'doesn't rain'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "If we ___ a tractor, we would finish the ploughing in two days.",
+   "options": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "answer": "B",
+   "why": "'We would finish' shows this is imagined: we don't have a tractor. So the 'if' part uses 'had'.",
+   "wrong": {
+    "A": "'have' goes with 'will'. With 'would' in the other part, use the past form: 'had'.",
+    "C": "We don't put 'will' after 'if'. With 'would', say 'had'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? If the panchayat builds a new well, the women won't has to walk far.",
+   "options": [
+    "builds",
+    "well",
+    "won't",
+    "has"
+   ],
+   "answer": "D",
+   "why": "After 'won't', the action word stays simple: 'won't have' to walk.",
+   "wrong": {
+    "A": "'builds' is right: after 'if', use the present, and the panchayat is 'it'. Look at the other part.",
+    "B": "'well' is fine: it is what the panchayat builds. Look at the other part.",
+    "C": "'won't' is fine in the other part. Check the action word right after it."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "If the mandi is closer, Ramesh would sell his vegetables there.",
+    "If the mandi were closer, Ramesh will sell his vegetables there.",
+    "If the mandi would be closer, Ramesh would sell his vegetables there.",
+    "If the mandi were closer, Ramesh would sell his vegetables there."
+   ],
+   "answer": "D",
+   "why": "The mandi is far now, so we imagine it different: 'were' after 'if', and 'would' in the other part.",
+   "wrong": {
+    "A": "'is' talks about what is real. With 'would', imagine with 'were'.",
+    "B": "'were' imagines, so 'will sell' doesn't match. Use 'would sell'.",
+    "C": "'would' never goes in the 'if' part. Say 'If the mandi were closer'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "If the farmers had used drip irrigation, they ___ so much water last summer.",
+   "options": [
+    "wouldn't waste",
+    "won't waste",
+    "wouldn't have wasted",
+    "hadn't wasted"
+   ],
+   "answer": "C",
+   "why": "'Had used' and 'last summer' show a past that didn't happen, so the other part takes 'wouldn't have wasted'.",
+   "wrong": {
+    "A": "'wouldn't waste' is for imagined things now. 'Last summer' is past, so say 'wouldn't have wasted'.",
+    "B": "'won't waste' is about the future, but 'last summer' is over.",
+    "D": "'hadn't wasted' belongs in the 'if' part. The other part needs 'wouldn't have wasted'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence means the rain did NOT come?",
+   "options": [
+    "If it had rained, the crops would have grown.",
+    "If it rains, the crops will grow.",
+    "If it rained, the crops would grow."
+   ],
+   "answer": "A",
+   "why": "'Had rained ... would have grown' talks about a past that didn't happen: there was no rain.",
+   "wrong": {
+    "B": "'rains ... will grow' is about a real chance in the future, not the past.",
+    "C": "'rained ... would grow' imagines a chance now or later. It doesn't tell us what happened."
+   }
+  }
+ ]
+}

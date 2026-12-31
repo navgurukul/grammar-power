@@ -1,0 +1,2052 @@
+{
+ "id": "be-verbs",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'am', 'is' and 'are' to say who or what someone is, how they feel, or where they are: I am a student. Riya is tired. The keys are on the table. English needs this word in every such sentence."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'am' with 'I'. Use 'is' with 'he', 'she', 'it' or one person or thing (Riya, my father, the bus). Use 'are' with 'you', 'we', 'they' or more than one. 'You' always takes 'are', even for one person."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "I + am; he / she / it / Riya + is; you / we / they + are → My parents are at home."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "For the past, use 'was' with 'I', 'he', 'she', 'it' or one person or thing, and 'were' with 'you', 'we', 'they' or more than one: Yesterday I was busy. The roads were wet."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "I / he / she / it + was; you / we / they + were → We were at the mela yesterday."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "To say 'not', put 'not' right after 'am', 'is', 'are', 'was' or 'were': She is not at home. The short forms are 'isn't', 'aren't', 'wasn't', 'weren't' and 'I'm not'. To ask, put 'am', 'is', 'are', 'was' or 'were' first: Is she at home? Were you late?"
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "Is / Are / Was / Were + she, you, your parents + the rest → Are your parents at home?"
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "I am a student. My sister is a nurse."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Arjun and Riya are in the same class."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "We were at the Diwali mela yesterday. It was fun."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "The shop isn't open on Sundays."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Where were you last night?"
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't drop 'am', 'is' or 'are': say 'She is tired', not 'She tired'. But don't add them before an action word either: say 'I agree', not 'I am agree'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "'One of ...', 'everyone' and 'each' take 'is' or 'was': 'One of my friends is from Kerala.' 'Everyone is ready.' And 'you' always takes 'are' or 'were': 'You were right.'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I ___ hungry. Can we eat now?",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "B",
+   "why": "The person is 'I', and with 'I' we always use 'am': I am hungry.",
+   "wrong": {
+    "A": "'is' is for 'he', 'she', 'it' or one person. With 'I', use 'am'.",
+    "C": "'are' is for 'you', 'we', 'they' or more than one. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya ___ my cousin.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "C",
+   "why": "Riya is one person ('she'), so we use 'is' to say who she is.",
+   "wrong": {
+    "A": "'are' is for 'you', 'we', 'they' or more than one. Riya is one person.",
+    "B": "'am' goes only with 'I'. Riya is 'she', so use 'is'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun and his friends ___ in the playground now.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "was"
+   ],
+   "answer": "A",
+   "why": "'Now' shows the present, and Arjun and his friends are more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "B": "'is' is for one person or thing. Arjun and his friends are many people.",
+    "C": "'am' goes only with 'I'. Arjun and his friends are 'they'.",
+    "D": "'was' is for the past and for one person. Here it is now, and they are many."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Yesterday I ___ at home all day.",
+   "options": [
+    "were",
+    "was",
+    "am",
+    "is"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' shows the past, and with 'I' the past form is 'was'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they' in the past. With 'I', use 'was'.",
+    "C": "'am' is for now. 'Yesterday' is the past, so use 'was'.",
+    "D": "'is' is for 'he', 'she', 'it', and for now. With 'I' in the past, use 'was'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The children ___ very happy at the party last night.",
+   "options": [
+    "was",
+    "are",
+    "were",
+    "is"
+   ],
+   "answer": "C",
+   "why": "'Last night' shows the past, and the children are more than one, so we use 'were'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. The children are more than one.",
+    "B": "'are' is for now. 'Last night' is the past, so use 'were'.",
+    "D": "'is' is for one person and for now. Here it is many children, in the past."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You was late today.",
+    "You is late today.",
+    "You am late today.",
+    "You were late today."
+   ],
+   "answer": "D",
+   "why": "'You' always takes 'are' or 'were', even when it means one person. In the past: 'you were'.",
+   "wrong": {
+    "A": "'You was' is easy to say by mistake, but 'you' always takes 'were' in the past.",
+    "B": "'is' is for 'he', 'she', 'it'. 'You' always takes 'are' or 'were'.",
+    "C": "'am' goes only with 'I'. With 'you', use 'are' or 'were'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? My father are a bank manager.",
+   "options": [
+    "My",
+    "father",
+    "are",
+    "manager"
+   ],
+   "answer": "C",
+   "why": "My father is one person ('he'), so we use 'is' to say what his job is.",
+   "wrong": {
+    "A": "'My' is fine: it says whose father. Look at the word after 'father'.",
+    "B": "'father' is fine: he is the person we talk about. Check the next word.",
+    "D": "'manager' is fine: it says his job. Look at the word after 'father'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ you at the cricket match last Sunday?",
+   "options": [
+    "Were",
+    "Was",
+    "Are",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "'Last Sunday' shows the past, and 'you' takes 'were'. In a question, 'were' comes first.",
+   "wrong": {
+    "B": "'Was' is for 'I', 'he', 'she', 'it'. 'You' always takes 'were' in the past.",
+    "C": "'Are' is for now. 'Last Sunday' is the past, so use 'Were'.",
+    "D": "'Is' is for 'he', 'she', 'it', and for now. With 'you' in the past, use 'Were'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'वे कल स्कूल में नहीं थे'?",
+   "options": [
+    "They was not at school yesterday.",
+    "They are not at school yesterday.",
+    "They were not at school yesterday.",
+    "They not were at school yesterday."
+   ],
+   "answer": "C",
+   "why": "The Hindi sentence is about yesterday, the past. 'They' takes 'were', and 'not' comes right after 'were'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. With 'they', use 'were'.",
+    "B": "'are' is for now, but the sentence says yesterday. Use 'were'.",
+    "D": "'not' goes after 'were', not in front of it: 'were not'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Riya were absent from school on Monday.",
+   "options": [
+    "Riya",
+    "were",
+    "absent",
+    "Monday"
+   ],
+   "answer": "B",
+   "why": "Riya is one person ('she'), so in the past we use 'was': Riya was absent.",
+   "wrong": {
+    "A": "'Riya' is fine: she is the person we talk about. Look at the next word.",
+    "C": "'absent' is fine: it says how she was. Check the word before it.",
+    "D": "'Monday' is fine: it shows the time is past. Look at the word after 'Riya'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Is your parents at home?",
+    "Your parents is at home?",
+    "Are your parents at home?"
+   ],
+   "answer": "C",
+   "why": "Your parents are two people ('they'), so we use 'are', and in a question 'are' comes first.",
+   "wrong": {
+    "A": "'Is' is in the right place, but your parents are more than one. Use 'Are'.",
+    "B": "Two slips: 'parents' needs 'are', and in a question 'are' comes before 'your parents'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "One of my friends ___ from Kerala.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "B",
+   "why": "The subject is 'one' of my friends, just one person, so we use 'is'.",
+   "wrong": {
+    "A": "'are' fits 'my friends', but the subject is one of them, just one person.",
+    "C": "'am' goes only with 'I'. Here the subject is one friend."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "There ___ a lot of people at the metro station this morning.",
+   "options": [
+    "were",
+    "was",
+    "is"
+   ],
+   "answer": "A",
+   "why": "'A lot of people' means many, and 'this morning' here is a time already over, so we use 'were'.",
+   "wrong": {
+    "B": "'was' is for one thing. People are many, so use 'were'.",
+    "C": "'is' is for one thing, and for now. People are many, and the morning is over."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Last year Arjun and Riya was in Class 8.",
+   "options": [
+    "Last",
+    "Arjun",
+    "was",
+    "Class"
+   ],
+   "answer": "C",
+   "why": "Arjun and Riya are two people ('they'), so in the past we use 'were'.",
+   "wrong": {
+    "A": "'Last' is fine: 'last year' shows the past. Check the word after 'Riya'.",
+    "B": "'Arjun' is fine: he is one of the two people. Look at the word after 'Riya'.",
+    "D": "'Class' is fine: it says which class. Look at the word after 'Riya'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'क्या तुम थके हुए हो?'",
+   "options": [
+    "Is you tired?",
+    "Were you tired?",
+    "Am you tired?",
+    "Are you tired?"
+   ],
+   "answer": "D",
+   "why": "The Hindi sentence asks about now, and 'you' always takes 'are'. In a question, 'are' comes first.",
+   "wrong": {
+    "A": "'Is' is for 'he', 'she', 'it'. 'You' always takes 'are'.",
+    "B": "'Were' is for the past. The Hindi asks about now, so use 'Are'.",
+    "C": "'Am' goes only with 'I'. With 'you', use 'Are'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The dal ___ too salty today. Please add some water.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The dal is one thing ('it'), and we talk about it now, so we use 'is'.",
+   "wrong": {
+    "B": "'are' is for more than one thing. The dal is one thing.",
+    "C": "'am' goes only with 'I'. The dal is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "These mangoes ___ very sweet.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "A",
+   "why": "'These mangoes' means more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "B": "'is' is for one thing. These mangoes are many.",
+    "C": "'am' goes only with 'I'. Mangoes are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Which word is wrong? The rotis is still hot.",
+   "options": [
+    "rotis",
+    "is",
+    "still",
+    "hot"
+   ],
+   "answer": "B",
+   "why": "'The rotis' means more than one roti ('they'), so we use 'are': 'the rotis are'.",
+   "wrong": {
+    "A": "'rotis' is fine: there are many rotis. So check the word after it.",
+    "C": "'still' is fine: it means they haven't cooled yet. Look at the word before it.",
+    "D": "'hot' is fine: it says how they are. Look at the word after 'rotis'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Yesterday the samosas ___ cold, so we heated them again.",
+   "options": [
+    "was",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'Yesterday' shows the past, and the samosas are more than one, so we use 'were'.",
+   "wrong": {
+    "A": "'was' is for one thing. The samosas are many, so use 'were'.",
+    "B": "'are' is for now. 'Yesterday' is the past, so use 'were'.",
+    "C": "'is' is for one thing, and for now. Here it is many samosas, yesterday."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where is the pressure cooker?",
+    "Where the pressure cooker is?",
+    "Where are the pressure cooker?"
+   ],
+   "answer": "A",
+   "why": "In a question, 'is' comes before the thing we ask about, and the cooker is one thing: Where is...?",
+   "wrong": {
+    "B": "'the pressure cooker is' keeps the order of a normal sentence. In a question, 'is' comes first.",
+    "C": "'are' is for more than one thing. There is one pressure cooker."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The milk ___ in the fridge. I checked just now.",
+   "options": [
+    "isn't",
+    "aren't",
+    "not"
+   ],
+   "answer": "A",
+   "why": "Milk is one thing ('it'), so 'not' with 'is' becomes 'isn't': the milk isn't there.",
+   "wrong": {
+    "B": "'aren't' is for more than one thing. Milk is 'it', so use 'isn't'.",
+    "C": "'not' can't stand alone after milk. It needs 'is' before it: 'is not', or 'isn't'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Lakshmi asks, 'Is the chai ready?' Which short answer is correct?",
+   "options": [
+    "Yes, it is.",
+    "Yes, it's.",
+    "Yes, it ready."
+   ],
+   "answer": "A",
+   "why": "A short answer repeats 'is' from the question: Yes, it is. At the end of a sentence, we don't shorten it.",
+   "wrong": {
+    "B": "'it's' can't end a sentence. The short form needs a word after it, so say 'it is'.",
+    "C": "'it ready' drops 'is'. English needs 'is' here: 'it is'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? Everyone in my family are fond of Dadi's kheer.",
+   "options": [
+    "Everyone",
+    "family",
+    "are",
+    "fond"
+   ],
+   "answer": "C",
+   "why": "'Everyone' means each single person, so it works like 'he' or 'she' and takes 'is'.",
+   "wrong": {
+    "A": "'Everyone' is fine as the subject. But it works like 'he' or 'she', so check 'are'.",
+    "B": "'family' is fine: it says whose family. Look at the word after it.",
+    "D": "'fond' is fine: 'fond of' means liking it. Look at the word before it."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My new phone ___ very fast.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "My new phone is one thing ('it'), so we use 'is'.",
+   "wrong": {
+    "B": "'are' is for more than one thing. My phone is one thing.",
+    "C": "'am' goes only with 'I'. The phone is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "These earphones ___ not expensive.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "A",
+   "why": "'These earphones' means more than one ('they'), so we use 'are', then 'not'.",
+   "wrong": {
+    "B": "'is' is for one thing. 'These earphones' are more than one.",
+    "C": "'am' goes only with 'I'. Earphones are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I ___ online right now. Call me on WhatsApp.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "am"
+   ],
+   "answer": "D",
+   "why": "'Right now' shows the present, and with 'I' we always use 'am'.",
+   "wrong": {
+    "A": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "B": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'.",
+    "C": "'was' is the past. 'Right now' is the present, so use 'am'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? The Wi-Fi were very slow last night.",
+   "options": [
+    "Wi-Fi",
+    "were",
+    "slow",
+    "night"
+   ],
+   "answer": "B",
+   "why": "'Last night' is the past, and the Wi-Fi is one thing ('it'), so we use 'was'.",
+   "wrong": {
+    "A": "'Wi-Fi' is fine: it is the thing we talk about. Check the word after it.",
+    "C": "'slow' is fine: it says how the Wi-Fi was. Look at the word before 'very'.",
+    "D": "'night' is fine: 'last night' shows the past. Look at the word after Wi-Fi."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ your laptop charged? We need it for the presentation.",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "answer": "A",
+   "why": "The laptop is one thing ('it'), and 'charged' tells how it is, so the question starts with 'Is'.",
+   "wrong": {
+    "B": "'Are' is for 'you', 'we', 'they' or more than one. The laptop is 'it'.",
+    "C": "'Does' goes with an action word (Does it work?). For how it is now, use 'Is'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Your password isn't strong enough.",
+    "Your password not strong enough.",
+    "Your password aren't strong enough."
+   ],
+   "answer": "A",
+   "why": "Your password is one thing ('it'), so 'not' needs 'is' before it: isn't.",
+   "wrong": {
+    "B": "'not' can't stand alone after password. English needs 'is': isn't.",
+    "C": "'aren't' is for more than one thing. Your password is 'it'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "One of the cables ___ broken, so the charger doesn't work.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The subject is 'one' of the cables, just one thing, so we use 'is'.",
+   "wrong": {
+    "B": "'are' fits 'the cables', but the subject is one of them, just one thing.",
+    "C": "'am' goes only with 'I'. Here the subject is one cable."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Is your parents on WhatsApp now?",
+   "options": [
+    "Is",
+    "parents",
+    "on",
+    "now"
+   ],
+   "answer": "A",
+   "why": "Your parents are two people ('they'), so the question starts with 'Are': Are your parents...?",
+   "wrong": {
+    "B": "'parents' is fine: they are the people we ask about. Check the first word.",
+    "C": "'on' is fine: we say on WhatsApp. Look at the first word.",
+    "D": "'now' is fine: it shows the present. Look at the word before 'your'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "My name ___ Fatima, and I am from Hyderabad.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "B",
+   "why": "My name is one thing ('it'), not the person, so we use 'is'.",
+   "wrong": {
+    "A": "'am' goes only with 'I'. The subject here is my name, which is 'it'.",
+    "C": "'are' is for more than one. My name is one thing."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ good at Excel and data entry.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The person is I, and with 'I' we always use 'am'.",
+   "wrong": {
+    "B": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "C": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR round ___ at 11 o'clock tomorrow.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The HR round is one thing ('it'), so we use 'is'.",
+   "wrong": {
+    "B": "'are' is for more than one thing. There is one HR round.",
+    "C": "'am' goes only with 'I'. The round is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I a quick learner.",
+    "I is a quick learner.",
+    "I am a quick learner."
+   ],
+   "answer": "C",
+   "why": "To say what you are, English needs 'am' after 'I': I am a quick learner.",
+   "wrong": {
+    "A": "'I a quick learner' drops 'am'. English can't leave it out.",
+    "B": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "My strengths ___ teamwork and patience.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'My strengths' means more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. 'Strengths' are more than one.",
+    "C": "'am' goes only with 'I'. The subject is my strengths, so use 'are'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Last year I were a team leader at a call centre.",
+   "options": [
+    "Last",
+    "I",
+    "were",
+    "leader"
+   ],
+   "answer": "C",
+   "why": "'Last year' shows the past, and with 'I' the past form is 'was'.",
+   "wrong": {
+    "A": "'Last' is fine: 'last year' shows the past. Check the word after 'I'.",
+    "B": "'I' is fine: it is the person speaking. Look at the word after it.",
+    "D": "'leader' is fine: it says your job. Look at the word after 'I'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "The interviewer asks, 'Are you comfortable with night shifts?' Which reply is correct?",
+   "options": [
+    "Yes, I do.",
+    "Yes, I'm.",
+    "Yes, I am."
+   ],
+   "answer": "C",
+   "why": "The question uses 'Are', so the short answer uses 'am' with 'I': Yes, I am.",
+   "wrong": {
+    "A": "'do' answers a 'Do' question (Do you like...?). This question starts with 'Are'.",
+    "B": "'I'm' can't end a sentence. At the end, say the full form: I am."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Why were you late for the interview?",
+    "Why you were late for the interview?",
+    "Why was you late for the interview?"
+   ],
+   "answer": "A",
+   "why": "In a question, 'were' comes before the person, and you always takes 'were' in the past.",
+   "wrong": {
+    "B": "'you were' keeps the order of a normal sentence. In a question, put 'were' before 'you'.",
+    "C": "'was' is for 'I', 'he', 'she', 'it'. You always takes 'were'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Sun ___ a star.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "B",
+   "why": "The Sun is one thing ('it'), and this is always true, so we use 'is'.",
+   "wrong": {
+    "A": "'are' is for more than one thing. The Sun is one thing.",
+    "C": "'am' goes only with 'I'. The Sun is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Most leaves ___ green because of chlorophyll.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Most leaves' means many leaves ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. 'Most leaves' are many.",
+    "B": "'am' goes only with 'I'. Leaves are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? Mars are smaller than the Earth.",
+   "options": [
+    "Mars",
+    "are",
+    "smaller",
+    "Earth"
+   ],
+   "answer": "B",
+   "why": "Mars is one planet ('it'), even though its name ends in 's', so we use 'is'.",
+   "wrong": {
+    "A": "'Mars' is fine: it is the planet we talk about. Its 's' doesn't make it many.",
+    "C": "'smaller' is fine: it compares Mars with the Earth. Look at the word before it.",
+    "D": "'Earth' is fine: it is what we compare with. Look at the word after 'Mars'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Dinosaurs ___ alive millions of years ago.",
+   "options": [
+    "was",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'Millions of years ago' is the past, and dinosaurs are more than one, so we use 'were'.",
+   "wrong": {
+    "A": "'was' is for one thing. Dinosaurs are many, so use 'were'.",
+    "B": "'are' is for now. Dinosaurs lived long ago, so use 'were'.",
+    "C": "'is' is for one thing, and for now. Dinosaurs are many, and long gone."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Pluto ___ a planet any more. Scientists call it a dwarf planet.",
+   "options": [
+    "isn't",
+    "aren't",
+    "not"
+   ],
+   "answer": "A",
+   "why": "Pluto is one thing ('it'), so 'not' with is becomes 'isn't'.",
+   "wrong": {
+    "B": "'aren't' is for more than one thing. Pluto is 'it', so use 'isn't'.",
+    "C": "'not' can't stand alone after Pluto. It needs 'is' before it: isn't."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Was the students at the ISRO museum last week?",
+    "Were the students at the ISRO museum last week?",
+    "Are the students at the ISRO museum last week?"
+   ],
+   "answer": "B",
+   "why": "'Last week' is the past, and the students are many, so the question starts with 'Were'.",
+   "wrong": {
+    "A": "'Was' is for one person. The students are many, so use 'Were'.",
+    "C": "'Are' is for now. 'Last week' is the past, so use 'Were'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Physics ___ my favourite subject.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "C",
+   "why": "Physics is one subject ('it'), even though it ends in 's', so we use 'is'.",
+   "wrong": {
+    "A": "'are' fits words for many things, but physics is one subject.",
+    "B": "'am' goes only with 'I'. Physics is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence talks about the past?",
+   "options": [
+    "The weather is very hot in May.",
+    "The weather is very hot today.",
+    "The weather will be very hot in May.",
+    "The weather was very hot in May."
+   ],
+   "answer": "D",
+   "why": "'was' is the past form of 'is', so this sentence tells us about a time that is over.",
+   "wrong": {
+    "A": "'is' with 'in May' talks about every May, a general fact, not one past time.",
+    "B": "'is' with 'today' talks about now, not the past.",
+    "C": "'will be' talks about the future, a May that hasn't come yet."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain ___ a left-handed batsman.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "B",
+   "why": "Our captain is one person ('he'), so we use 'is' to say what he is.",
+   "wrong": {
+    "A": "'are' is for 'you', 'we', 'they' or more than one. Our captain is one person.",
+    "C": "'am' goes only with 'I'. Our captain is 'he', so use 'is'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The players ___ in the nets right now.",
+   "options": [
+    "are",
+    "is",
+    "was"
+   ],
+   "answer": "A",
+   "why": "'Right now' shows the present, and the players are more than one, so we use 'are'.",
+   "wrong": {
+    "B": "'is' is for one person. The players are many.",
+    "C": "'was' is for the past and for one person. 'Right now' is the present."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "I ___ a big fan of Test cricket.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The person is I, and with 'I' we always use 'am'.",
+   "wrong": {
+    "B": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "C": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The fans was very happy after the last over.",
+   "options": [
+    "fans",
+    "was",
+    "happy",
+    "over"
+   ],
+   "answer": "B",
+   "why": "The fans are many people ('they'), so in the past we use 'were'.",
+   "wrong": {
+    "A": "'fans' is fine: there are many of them. So check the word after it.",
+    "C": "'happy' is fine: it says how they felt. Look at the word after 'fans'.",
+    "D": "'over' is fine: the last over is part of the match. Look at the word after 'fans'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Harpreet ___ out for zero in yesterday's match.",
+   "options": [
+    "were",
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "D",
+   "why": "'Yesterday's match' is in the past, and Harpreet is one person, so we use 'was'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. Harpreet is one person, so use 'was'.",
+    "B": "'is' is for now. The match was yesterday, so use 'was'.",
+    "C": "'are' is for more than one, and for now. Harpreet is one person, yesterday."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The umpires wasn't happy with the pitch.",
+    "The umpires weren't happy with the pitch.",
+    "The umpires not were happy with the pitch."
+   ],
+   "answer": "B",
+   "why": "The umpires are more than one, so the past is 'were', and with 'not' it becomes 'weren't'.",
+   "wrong": {
+    "A": "'wasn't' is for one person. The umpires are more than one.",
+    "C": "'not' goes after 'were', not in front of it: 'were not', or 'weren't'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Each of the bowlers are ready for the final over.",
+   "options": [
+    "Each",
+    "bowlers",
+    "are",
+    "final"
+   ],
+   "answer": "C",
+   "why": "'Each' means every single one, so it works like 'he' and takes 'is'.",
+   "wrong": {
+    "A": "'Each' is fine as the subject. But it means one at a time, so check 'are'.",
+    "B": "'bowlers' is fine after 'each of the'. The subject is each, so check the next word.",
+    "D": "'final' is fine: it says which over. Look at the word after 'bowlers'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "'Is Joseph the new wicketkeeper?' Which short answer is correct?",
+   "options": [
+    "No, he not.",
+    "No, he doesn't.",
+    "No, he isn't."
+   ],
+   "answer": "C",
+   "why": "The question uses 'Is', so the short answer uses 'is' too, with not: No, he isn't.",
+   "wrong": {
+    "A": "'he not' drops 'is'. A short answer needs it: he isn't.",
+    "B": "'doesn't' answers a 'Does' question. This question starts with 'Is'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "My hostel room ___ on the second floor.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "C",
+   "why": "My hostel room is one thing ('it'), so we use 'is' to say where it is.",
+   "wrong": {
+    "A": "'are' is for more than one thing. My room is one thing.",
+    "B": "'am' goes only with 'I'. The room is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We ___ in the same class this year.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "A",
+   "why": "With 'we', the present form is always 'are': we are in the same class.",
+   "wrong": {
+    "B": "'is' is for 'he', 'she', 'it'. With 'we', use 'are'.",
+    "C": "'am' goes only with 'I'. With 'we', use 'are'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? The canteen samosas is cheap and tasty.",
+   "options": [
+    "canteen",
+    "samosas",
+    "is",
+    "tasty"
+   ],
+   "answer": "C",
+   "why": "'The samosas' are more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'canteen' is fine: it says which samosas. Look at the word after 'samosas'.",
+    "B": "'samosas' is fine: there are many of them. So check the next word.",
+    "D": "'tasty' is fine: it says how they are. Look at the word after 'samosas'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "The exams ___ very difficult last semester.",
+   "options": [
+    "was",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'Last semester' is the past, and the exams are more than one, so we use 'were'.",
+   "wrong": {
+    "A": "'was' is for one thing. The exams are more than one.",
+    "B": "'are' is for now. 'Last semester' is the past, so use 'were'.",
+    "C": "'is' is for one thing, and for now. The exams are many, last semester."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Are the library open on Sundays?",
+    "Is the library open on Sundays?",
+    "Is open the library on Sundays?"
+   ],
+   "answer": "B",
+   "why": "The library is one place ('it'), so the question starts with 'Is', then 'the library', then 'open'.",
+   "wrong": {
+    "A": "'Are' is for more than one thing. The library is 'it'.",
+    "C": "'open' goes after the library, not before it: Is the library open?"
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Lakshmi ___ in class yesterday because she was ill.",
+   "options": [
+    "weren't",
+    "isn't",
+    "aren't",
+    "wasn't"
+   ],
+   "answer": "D",
+   "why": "'Yesterday' is the past, and Lakshmi is one person, so 'was' with 'not' becomes 'wasn't'.",
+   "wrong": {
+    "A": "'weren't' is for 'you', 'we', 'they'. Lakshmi is one person.",
+    "B": "'isn't' is for now. 'Yesterday' is the past, so use 'wasn't'.",
+    "C": "'aren't' is for 'you', 'we', 'they', and for now. Lakshmi is one person, yesterday."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "I ___ ready for the viva yet. I need one more day.",
+   "options": [
+    "not",
+    "is not",
+    "are not",
+    "am not"
+   ],
+   "answer": "D",
+   "why": "With 'I', 'not' needs 'am' before it: I am not, or I'm not.",
+   "wrong": {
+    "A": "'not' can't stand alone after 'I'. Put 'am' before it: 'am not'.",
+    "B": "'is not' is for 'he', 'she', 'it'. With 'I', use 'am not'.",
+    "C": "'are not' is for 'you', 'we', 'they'. With 'I', use 'am not'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? My roommate and I was at the college fest till midnight.",
+   "options": [
+    "roommate",
+    "I",
+    "was",
+    "fest"
+   ],
+   "answer": "C",
+   "why": "'My roommate and I' are two people ('we'), so in the past we use 'were'.",
+   "wrong": {
+    "A": "'roommate' is fine, but 'my roommate and I' are two people. Check the word after 'I'.",
+    "B": "'I' is fine here, but it is part of two people. Look at the word after it.",
+    "D": "'fest' is fine: it says where they were. Look at the word after 'I'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our manager ___ very kind to new staff.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "Our manager is one person ('he' or 'she'), so we use 'is'.",
+   "wrong": {
+    "B": "'are' is for 'you', 'we', 'they' or more than one. The manager is one person.",
+    "C": "'am' goes only with 'I'. The manager is 'he' or 'she', so use 'is'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The meeting ___ in Room 4 this afternoon.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "C",
+   "why": "The meeting is one thing ('it'), so we use 'is' to say where it is.",
+   "wrong": {
+    "A": "'are' is for more than one thing. There is one meeting.",
+    "B": "'am' goes only with 'I'. The meeting is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "You ___ late for the meeting yesterday.",
+   "options": [
+    "was",
+    "were",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is the past, and you always takes 'were', even for one person.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. You always takes 'were'.",
+    "C": "'are' is for now. 'Yesterday' is the past, so use 'were'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The reports is ready for the client.",
+   "options": [
+    "reports",
+    "is",
+    "ready",
+    "client"
+   ],
+   "answer": "B",
+   "why": "'The reports' means more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'reports' is fine: there are many reports. So check the word after it.",
+    "C": "'ready' is fine: it says how the reports are. Look at the word before it.",
+    "D": "'client' is fine: it says who gets them. Look at the word after 'reports'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Joseph not in the office today.",
+    "Joseph aren't in the office today.",
+    "Joseph isn't in the office today."
+   ],
+   "answer": "C",
+   "why": "Joseph is one person ('he'), so 'not' needs 'is' before it: isn't.",
+   "wrong": {
+    "A": "'not' can't stand alone after 'Joseph'. English needs 'is': isn't.",
+    "B": "'aren't' is for 'you', 'we', 'they'. Joseph is one person."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "___ the new interns from Pune?",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "answer": "A",
+   "why": "'The new interns' are more than one ('they'), so the question starts with 'Are'.",
+   "wrong": {
+    "B": "'Is' is for one person. The interns are more than one.",
+    "C": "'Do' goes with an action word (Do they live in Pune?). For where they are from, use 'Are'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "What is the short form of 'we were not'?",
+   "options": [
+    "we wasn't",
+    "we aren't",
+    "we're not",
+    "we weren't"
+   ],
+   "answer": "D",
+   "why": "Join 'were' and 'not': 'weren't'. It stays in the past, and 'we' takes 'were'.",
+   "wrong": {
+    "A": "'wasn't' is for 'I', 'he', 'she', 'it'. With 'we', use 'weren't'.",
+    "B": "'aren't' is the present (are not). 'We were not' is the past.",
+    "C": "'we're not' means we are not, the present. 'We were not' is the past."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? I am agree with your plan for the client meeting.",
+   "options": [
+    "I",
+    "am",
+    "agree",
+    "plan"
+   ],
+   "answer": "B",
+   "why": "'Agree' is an action word, so it doesn't need 'am' in front of it: I agree.",
+   "wrong": {
+    "A": "'I' is fine: it is the person speaking. Look at the word after it.",
+    "C": "'agree' is fine: it is the action. The extra word is just before it.",
+    "D": "'plan' is fine: it is what you agree with. Look at the word after 'I'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "This song ___ very popular on Instagram.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "B",
+   "why": "This song is one thing ('it'), so we use 'is'.",
+   "wrong": {
+    "A": "'are' is for more than one thing. This song is one thing.",
+    "C": "'am' goes only with 'I'. The song is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The actors in this film ___ all new.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'The actors' means more than one person ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' fits 'this film', but the subject is the actors, who are many.",
+    "C": "'am' goes only with 'I'. The actors are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "I ___ excited about the new Marathi film.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "C",
+   "why": "The person is I, and with 'I' we always use 'am'.",
+   "wrong": {
+    "A": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "B": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The film were boring, so we left early.",
+   "options": [
+    "film",
+    "were",
+    "boring",
+    "early"
+   ],
+   "answer": "B",
+   "why": "The film is one thing ('it'), and we left in the past, so we use 'was'.",
+   "wrong": {
+    "A": "'film' is fine: it is the thing we talk about. Check the word after it.",
+    "C": "'boring' is fine: the film made us feel bored. Look at the word before it.",
+    "D": "'early' is fine: it says when we left. Look at the word after 'film'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The tickets for last night's show ___ very expensive.",
+   "options": [
+    "was",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'Last night's show' is in the past, and the tickets are more than one, so we use 'were'.",
+   "wrong": {
+    "A": "'was' fits the show, but the subject is the tickets, which are many.",
+    "B": "'are' is for now. The show was last night, so use 'were'.",
+    "C": "'is' is for one thing, and for now. The tickets are many, last night."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Who is your favourite singer?",
+    "Who your favourite singer is?",
+    "Who are your favourite singer?"
+   ],
+   "answer": "A",
+   "why": "In a question, 'is' comes before the person we ask about, and one singer takes 'is'.",
+   "wrong": {
+    "B": "'your favourite singer is' keeps normal sentence order. In a question, 'is' comes first.",
+    "C": "'are' is for more than one. Your favourite singer is one person."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "The music of these films ___ amazing.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The subject is the music, one thing ('it'), not the films, so we use 'is'.",
+   "wrong": {
+    "B": "'are' fits 'these films', but the subject is the music, which is 'it'.",
+    "C": "'am' goes only with 'I'. The music is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "'Were you at the concert last night?' Which short answer is correct?",
+   "options": [
+    "Yes, I were.",
+    "Yes, I did.",
+    "Yes, I was."
+   ],
+   "answer": "C",
+   "why": "The question asks about the past with Were, and with 'I' the past form is 'was'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. With 'I', the past form is 'was'.",
+    "B": "'did' answers a 'Did' question. This question starts with 'Were'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The train to Chennai ___ late again today.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "B",
+   "why": "The train is one thing ('it'), so we use 'is'.",
+   "wrong": {
+    "A": "'are' is for more than one thing. There is one train.",
+    "C": "'am' goes only with 'I'. The train is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our bags ___ too heavy for the bus.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Our bags' means more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Our bags are more than one.",
+    "B": "'am' goes only with 'I'. Bags are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? The hotel rooms is clean and big.",
+   "options": [
+    "hotel",
+    "rooms",
+    "is",
+    "clean"
+   ],
+   "answer": "C",
+   "why": "'The rooms' means more than one room ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'hotel' is fine: it says which rooms. Look at the word after 'rooms'.",
+    "B": "'rooms' is fine: there are many rooms. So check the next word.",
+    "D": "'clean' is fine: it says how the rooms are. Look at the word before it."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "We ___ in Manali last December.",
+   "options": [
+    "was",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'Last December' is the past, and with 'we' the past form is 'were'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'.",
+    "B": "'are' is for now. 'Last December' is the past, so use 'were'.",
+    "C": "'is' is for 'he', 'she', 'it', and for now. With 'we' in the past, use 'were'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "___ the bus to Shimla full yesterday?",
+   "options": [
+    "Was",
+    "Were",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is the past, and the bus is one thing, so the question starts with 'Was'.",
+   "wrong": {
+    "B": "'Were' is for 'you', 'we', 'they' or more than one. There is one bus.",
+    "C": "'Is' is for now. 'Yesterday' is the past, so use 'Was'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "My parents ___ on the train to Varanasi right now.",
+   "options": [
+    "is",
+    "are",
+    "were"
+   ],
+   "answer": "B",
+   "why": "'Right now' shows the present, and my parents are two people ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' is for one person. My parents are two people.",
+    "C": "'were' is the past. 'Right now' is the present, so use 'are'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How far the railway station is from here?",
+    "How far are the railway station from here?",
+    "How far is the railway station from here?"
+   ],
+   "answer": "C",
+   "why": "In a question, 'is' comes before the place we ask about, and the station is one place.",
+   "wrong": {
+    "A": "'the railway station is' keeps normal sentence order. In a question, 'is' comes first.",
+    "B": "'are' is for more than one thing. There is one railway station."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? My jeans is still wet, so I can't pack them.",
+   "options": [
+    "jeans",
+    "is",
+    "still",
+    "them"
+   ],
+   "answer": "B",
+   "why": "'Jeans' is a 'pair' word like 'scissors', so it always takes 'are'. See 'them' later in the sentence.",
+   "wrong": {
+    "A": "'jeans' is fine: it always ends in 's'. Check the word after it.",
+    "C": "'still' is fine: they haven't dried yet. Look at the word before it.",
+    "D": "'them' is fine: jeans works like 'they'. So check the word after 'jeans'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This shirt ___ only 300 rupees.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "This shirt is one thing ('it'), so we use 'is' to give its price.",
+   "wrong": {
+    "B": "'are' is for more than one thing. This shirt is one thing.",
+    "C": "'am' goes only with 'I'. The shirt is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Vegetables ___ cheap in the evening market.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "B",
+   "why": "Vegetables are more than one thing ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Vegetables are many.",
+    "C": "'am' goes only with 'I'. Vegetables are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I ___ careful with my pocket money.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The person is I, and with 'I' we always use 'am'.",
+   "wrong": {
+    "B": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "C": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The onions was very costly last month.",
+   "options": [
+    "onions",
+    "was",
+    "costly",
+    "month"
+   ],
+   "answer": "B",
+   "why": "'Last month' is the past, and the onions are more than one, so we use 'were'.",
+   "wrong": {
+    "A": "'onions' is fine: there are many of them. So check the word after it.",
+    "C": "'costly' is fine: it says how the onions were. Look at the word before 'very'.",
+    "D": "'month' is fine: 'last month' shows the past. Look at the word after 'onions'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "How much ___ these earrings?",
+   "options": [
+    "is",
+    "are",
+    "does"
+   ],
+   "answer": "B",
+   "why": "'These earrings' means more than one ('they'), so we ask How much are...?",
+   "wrong": {
+    "A": "'is' is for one thing. 'These earrings' are more than one.",
+    "C": "'does' needs an action word after the earrings (does it cost). Here, use 'are'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The shop weren't open on Sunday.",
+    "The shop not was open on Sunday.",
+    "The shop wasn't open on Sunday."
+   ],
+   "answer": "C",
+   "why": "The shop is one place ('it'), so the past is 'was', and with not it becomes 'wasn't'.",
+   "wrong": {
+    "A": "'weren't' is for 'you', 'we', 'they' or more than one. The shop is 'it'.",
+    "B": "'not' goes after 'was', not in front of it: 'was not', or 'wasn't'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? The prices at this mall is higher than at the local market.",
+   "options": [
+    "prices",
+    "mall",
+    "is",
+    "market"
+   ],
+   "answer": "C",
+   "why": "The subject is the prices, more than one ('they'), not the mall, so we use 'are'.",
+   "wrong": {
+    "A": "'prices' is fine: there are many prices. They are the subject, so check 'is'.",
+    "B": "'mall' is fine, but the subject is the prices. Look at the word after 'mall'.",
+    "D": "'market' is fine: it is what we compare with. Look at the word after 'mall'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "The price of the new phones ___ too high for me.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "C",
+   "why": "The subject is the price, one thing ('it'), not the phones, so we use 'is'.",
+   "wrong": {
+    "A": "'are' fits 'the new phones', but the subject is the price, which is 'it'.",
+    "B": "'am' goes only with 'I'. The price is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I ___ tired after my morning run.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The person is I, and with 'I' we always use 'am' to say how we feel.",
+   "wrong": {
+    "B": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "C": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Fruits and vegetables ___ good for your body.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'Fruits and vegetables' are more than one thing ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Fruits and vegetables are many.",
+    "C": "'am' goes only with 'I'. Fruits and vegetables are 'they'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? My grandfather are fit at the age of 75.",
+   "options": [
+    "grandfather",
+    "are",
+    "fit",
+    "age"
+   ],
+   "answer": "B",
+   "why": "My grandfather is one person ('he'), so we use 'is'.",
+   "wrong": {
+    "A": "'grandfather' is fine: he is the person we talk about. Check the next word.",
+    "C": "'fit' is fine: it says how he is. Look at the word before it.",
+    "D": "'age' is fine: 'at the age of' gives his age. Look at the word after 'grandfather'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Harpreet ___ ill last week, so she missed yoga.",
+   "options": [
+    "were",
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "D",
+   "why": "'Last week' is the past, and Harpreet is one person, so we use 'was'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. Harpreet is one person.",
+    "B": "'is' is for now. 'Last week' is the past, so use 'was'.",
+    "C": "'are' is for more than one, and for now. Harpreet is one person, last week."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Meera's knee better now.",
+    "Meera's knee are better now.",
+    "Meera's knee is better now."
+   ],
+   "answer": "C",
+   "why": "Meera's knee is one thing ('it'), and English needs 'is' to say how it is.",
+   "wrong": {
+    "A": "'knee better' drops is. English can't leave it out: 'is better'.",
+    "B": "'are' is for more than one thing. 'Meera's knee' is one knee, so use 'is'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "___ you okay? You look pale.",
+   "options": [
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "answer": "B",
+   "why": "'Okay' says how you are, and you always takes 'are', so the question starts with 'Are'.",
+   "wrong": {
+    "A": "'Is' is for 'he', 'she', 'it'. You always takes 'are'.",
+    "C": "'Do' goes with an action word (Do you feel sick?). With okay, use 'Are'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Everyone at the gym ___ friendly to new members.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "A",
+   "why": "Everyone means each single person, so it works like 'he' or 'she' and takes 'is'.",
+   "wrong": {
+    "B": "'are' sounds right for many people, but 'everyone' works like 'he' or 'she': 'is'.",
+    "C": "'am' goes only with 'I'. 'Everyone' works like 'he' or 'she'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? The doctor and the nurse is very kind to my grandmother.",
+   "options": [
+    "doctor",
+    "nurse",
+    "is",
+    "kind"
+   ],
+   "answer": "C",
+   "why": "'The doctor and the nurse' are two people ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'doctor' is fine, but the doctor and the nurse are two people. Check the word after 'nurse'.",
+    "B": "'nurse' is fine: she is the second person. Look at the word after it.",
+    "D": "'kind' is fine: it says how they are. Look at the word after 'nurse'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The fields ___ green after the rain.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "A",
+   "why": "'The fields' means more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "B": "'is' is for one thing. The fields are many.",
+    "C": "'am' goes only with 'I'. Fields are 'they', so use 'are'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Our cow ___ in the shed.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "C",
+   "why": "Our cow is one animal ('it'), so we use 'is' to say where it is.",
+   "wrong": {
+    "A": "'are' is for more than one. We have one cow here.",
+    "B": "'am' goes only with 'I'. The cow is 'it', so use 'is'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "I ___ a farmer's daughter.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "B",
+   "why": "The person is I, and with 'I' we always use 'am'.",
+   "wrong": {
+    "A": "'is' is for 'he', 'she', 'it'. With 'I', use 'am'.",
+    "C": "'are' is for 'you', 'we', 'they'. With 'I', use 'am'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The wells in our village is full after the monsoon.",
+   "options": [
+    "wells",
+    "village",
+    "is",
+    "full"
+   ],
+   "answer": "C",
+   "why": "The subject is the wells, more than one ('they'), so we use 'are'.",
+   "wrong": {
+    "A": "'wells' is fine: there are many wells. So check the word after 'village'.",
+    "B": "'village' is fine, but the subject is the wells. Look at the word after it.",
+    "D": "'full' is fine: it says how the wells are. Look at the word before it."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Last year, the monsoon ___ very weak.",
+   "options": [
+    "were",
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "D",
+   "why": "'Last year' is the past, and the monsoon is one thing ('it'), so we use 'was'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they' or more than one. The monsoon is 'it'.",
+    "B": "'is' is for now. 'Last year' is the past, so use 'was'.",
+    "C": "'are' is for more than one, and for now. The monsoon is 'it', last year."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Were the buffaloes at the village fair?",
+    "Was the buffaloes at the village fair?",
+    "The buffaloes was at the village fair?"
+   ],
+   "answer": "A",
+   "why": "The buffaloes are more than one, so the past is 'were', and in a question 'were' comes first.",
+   "wrong": {
+    "B": "'Was' is for one animal. The buffaloes are more than one.",
+    "C": "Two slips: 'buffaloes' need 'were', and in a question 'were' comes before them."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "The panchayat office ___ open yesterday, so we came back home.",
+   "options": [
+    "weren't",
+    "isn't",
+    "aren't",
+    "wasn't"
+   ],
+   "answer": "D",
+   "why": "'Yesterday' is the past, and the office is one place ('it'), so was with not becomes 'wasn't'.",
+   "wrong": {
+    "A": "'weren't' is for 'you', 'we', 'they' or more than one. The office is 'it'.",
+    "B": "'isn't' is for now. 'Yesterday' is the past, so use 'wasn't'.",
+    "C": "'aren't' is for more than one, and for now. The office is one place, yesterday."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "'Are the crops ready?' Which short answer is correct?",
+   "options": [
+    "No, they don't.",
+    "No, they aren't.",
+    "No, they isn't."
+   ],
+   "answer": "B",
+   "why": "The question uses 'Are', so the short answer uses 'are' with not: No, they aren't.",
+   "wrong": {
+    "A": "'don't' answers a Do question. This question starts with 'Are'.",
+    "C": "'isn't' is for one thing. The crops are 'they', so use 'aren't'."
+   }
+  }
+ ]
+}

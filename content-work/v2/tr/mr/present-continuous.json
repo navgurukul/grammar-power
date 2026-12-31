@@ -1,0 +1,842 @@
+{
+ "title": "चालू वर्तमानकाळ",
+ "lesson": {
+  "1": "जे काम आत्ता, बोलताना चालू आहे, त्यासाठी present continuous वापरतात. Clue words: 'now', 'right now', 'at the moment', 'Look!', 'Listen!' Look! Riya is dancing.",
+  "2": "आत्ताच्या आसपास थोड्या काळासाठी चालू असलेल्या कामासाठीही हे वापरतात, अगदी या क्षणी ते घडत नसलं तरी: I am staying with my aunt this week. Imran is learning to drive these days.",
+  "3": "हे दोन भागांनी बनतं: आधी 'am', 'is' किंवा 'are', मग action word ला '-ing'. I बरोबर 'am', he, she, it किंवा एका व्यक्तीबरोबर 'is', आणि you, we, they बरोबर 'are'. दोन्ही भाग लागतात: 'She is reading', 'She reading' किंवा 'She is read' नाही.",
+  "4": "I बरोबर am, he, she, Riya बरोबर is, you, we, they बरोबर are, मग cooking, reading, waiting सारखा -ing word: They are waiting for the metro.",
+  "5": "Spelling लक्षात ठेवा. शेवटचा उच्चार न होणारा 'e' काढून टाका: 'make' चं 'making', 'write' चं 'writing'. एक vowel आणि एक consonant ने संपणाऱ्या छोट्या words चं शेवटचं letter दोनदा येतं: 'sit' चं 'sitting', 'swim' चं 'swimming'. 'ie' चा 'y' होतो: 'lie' चं 'lying'.",
+  "6": "Not साठी isn't / aren't, प्रश्नासाठी Is / Are / Am आधी; playing, eating, going मधलं -ing तसंच राहतं: Why are you laughing?",
+  "7": "बघ! रिया नाचतेय.",
+  "8": "आम्ही आत्ता क्रिकेटची मॅच बघतोय.",
+  "9": "अर्जुन अभ्यास करत नाहीये. तो त्याच्या फोनवर गेम खेळतोय.",
+  "10": "माझी बहीण या महिन्यात हॉस्टेलमध्ये राहतेय.",
+  "11": "मन, भावना आणि एखादी गोष्ट आपली असणं सांगणारे words action नसतात, म्हणून त्यांना शक्यतो '-ing' लागत नाही: 'know', 'understand', 'believe', 'like', 'hate', 'want', 'need', 'own', 'belong', 'cost', आणि 'have' जेव्हा त्याचा अर्थ 'जवळ असणं' असतो. 'I know him' म्हणा, 'I am knowing him' नाही.",
+  "12": "'-ing' आत्तासाठी किंवा सध्याच्या दिवसांसाठी असतं, सवयींसाठी नाही. 'I am going to the gym now', पण 'I go to the gym every day'. आणि 'am', 'is' किंवा 'are' विसरू नका: 'I am eating' म्हणा, 'I eating' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि baby एक बाळ आहे, म्हणून 'is sleeping'.",
+   "wrong": {
+    "A": "'sleeps' सवयीसाठी किंवा नेहमी खऱ्या गोष्टीसाठी असतो. 'Look!' म्हणजे आत्ता.",
+    "C": "'sleep' मध्ये 'is' पण नाही आणि '-ing' पण नाही. आत्तासाठी 'is sleeping' म्हणा."
+   }
+  },
+  "2": {
+   "why": "'Right now' म्हणजे याच क्षणी, आणि I बरोबर 'am' आणि '-ing' form वापरतो: 'am doing'.",
+   "wrong": {
+    "B": "'do' सवयीसाठी असतो (I do it every day). 'Right now' साठी 'am doing'.",
+    "C": "'does' he, she, it साठी असतो आणि सवय दाखवतो. I बरोबर, आत्ता: 'am doing'.",
+    "D": "'is' he, she, it साठी असतो. I बरोबर 'am' वापरा: 'am doing'."
+   }
+  },
+  "3": {
+   "why": "'At the moment' म्हणजे आत्ता, आणि Riya आणि Meena दोघी (they) आहेत, म्हणून 'are playing'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. Riya आणि Meena दोघी आहेत, म्हणून 'are'.",
+    "B": "'play' सवयीसाठी असतो. 'At the moment' म्हणजे आत्ता: 'are playing'.",
+    "D": "'playing' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "4": {
+   "why": "'is' नंतर '-ing' form हवा. 'Swim' एक vowel आणि एक consonant ('i', 'm') ने संपतो, म्हणून 'm' दोनदा येतो.",
+   "wrong": {
+    "A": "'swims' मध्ये सवयीचा '-s' आहे. 'is' नंतर '-ing' form हवा.",
+    "B": "'swiming' मध्ये एकच 'm' आहे. 'swim' सारख्या छोट्या words चं शेवटचं letter दोनदा येतं: 'swimming'."
+   }
+  },
+  "5": {
+   "why": "'Please be quiet' वरून कळतं की आजी याच क्षणी ऐकतेय. Dadi म्हणजे she, म्हणून 'is listening'.",
+   "wrong": {
+    "A": "'listens' सवयीसाठी असतो. शांत राहायला सांगितलं कारण ती आत्ता ऐकतेय.",
+    "C": "'listen' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Dadi एक व्यक्ती आहे: 'is listening'."
+   }
+  },
+  "6": {
+   "why": "दोन्ही भाग हवेत: 'is', मग '-ing' form. 'Write' चा शेवटचा 'e' '-ing' आधी निघून जातो: 'writing'.",
+   "wrong": {
+    "A": "'is write' मध्ये '-ing' नाही. 'is' नंतर '-ing' form वापरा: 'writing'.",
+    "B": "'She writing' मध्ये 'is' नाही. English मध्ये '-ing' word आधी 'is' लागतो.",
+    "D": "'writeing' मध्ये 'e' राहिलाय. उच्चार न होणारा 'e' असलेल्या words मधून '-ing' आधी e काढतात."
+   }
+  },
+  "7": {
+   "why": "They म्हणजे एकापेक्षा जास्त लोक, आणि they बरोबर 'are' वापरतो: They are waiting.",
+   "wrong": {
+    "B": "'waiting' ठीक आहे: इथे '-ing' form बरोबर आहे. त्याच्या आधीचा word बघा.",
+    "C": "'for' ठीक आहे: wait बरोबर for येतो. 'They' नंतरचा word बघा.",
+    "D": "'metro' ठीक आहे: ते याचीच वाट बघतायत. 'They' नंतरचा word बघा."
+   }
+  },
+  "8": {
+   "why": "'Coming' हा '-ing' word आहे आणि person you आहे, म्हणून प्रश्न 'Are' ने सुरू होतो: Are you coming?",
+   "wrong": {
+    "B": "'Is' he, she, it साठी असतो. you बरोबर 'Are' वापरा.",
+    "C": "'Do' 'coming' सारख्या '-ing' word बरोबर येत नाही. 'Are' वापरा.",
+    "D": "'Am' फक्त I साठी असतो. you बरोबर 'Are' वापरा."
+   }
+  },
+  "9": {
+   "why": "'Kha raha hoon' (खा रहा हूँ) आत्ता चालू आहे, म्हणून 'am' आणि '-ing' form हवा: I am eating.",
+   "wrong": {
+    "A": "'I eat' सवयीसाठी असतो (मी खातो). हे आत्ता चालू आहे.",
+    "B": "'I eating' मध्ये 'am' नाही. शेवटचा 'हूँ' म्हणजे English मधला 'am'.",
+    "C": "'am eat' मध्ये '-ing' नाही. 'am' नंतर '-ing' form वापरा: 'eating'."
+   }
+  },
+  "10": {
+   "why": "'At the moment' म्हणजे आत्ता, आणि 'is not' नंतर '-ing' form हवा: 'is not watching'.",
+   "wrong": {
+    "A": "'Riya' ठीक आहे: काम करणारी तीच आहे. 'not' नंतरचा action word बघा.",
+    "B": "'is' Riya साठी ठीक आहे, ती एक व्यक्ती आहे. 'not' नंतरचा word बघा.",
+    "D": "'moment' ठीक आहे: 'at the moment' म्हणजे आत्ता. action word तपासा."
+   }
+  },
+  "11": {
+   "why": "'Understand' ही मनातली गोष्ट आहे, action नाही, म्हणून '-ing' लागत नाही. I आणि 'not' बरोबर: 'don't understand'.",
+   "wrong": {
+    "A": "'understand' ही मनातली गोष्ट आहे, चालू असलेली action नाही, म्हणून '-ing' वापरत नाहीत.",
+    "C": "'not' एकटा action word च्या आधी चालत नाही. 'understand' च्या आधी 'don't' वापरा."
+   }
+  },
+  "12": {
+   "why": "प्रश्नात 'are' हा you च्या आधी येतो, आणि action word ला '-ing' लागतं: Why are you laughing?",
+   "wrong": {
+    "A": "हिंदीत प्रश्नातही क्रम तसाच राहतो, पण English मध्ये 'are' हा you च्या आधी येतो.",
+    "C": "'are you laugh' मध्ये '-ing' नाही. 'are' you नंतर 'laughing' म्हणा.",
+    "D": "'do' '-ing' word बरोबर येत नाही. 'are' वापरा: 'are you laughing'."
+   }
+  },
+  "13": {
+   "why": "'Listen!' वरून कळतं की हे आत्ता घडतंय. Somebody एक व्यक्ती आहे, म्हणून 'is knocking'.",
+   "wrong": {
+    "B": "'knocks' सवयीसाठी असतो. 'Listen!' म्हणजे हे याच वेळी घडतंय.",
+    "C": "'knock' मध्ये 'is' पण नाही आणि '-ing' पण नाही. आत्तासाठी 'is knocking' म्हणा."
+   }
+  },
+  "14": {
+   "why": "'Usually' म्हणजे तिची सवय, पण 'today' वेगळं आहे, फक्त आत्तापुरतं, म्हणून 'is taking'.",
+   "wrong": {
+    "A": "'takes' सवयीसाठी असतो. 'Today' दाखवतो की आज रोजच्यापेक्षा वेगळं आहे.",
+    "C": "'take' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Riya म्हणजे she: 'is taking'."
+   }
+  },
+  "15": {
+   "why": "'Nahin khel rahe hain' (नहीं खेल रहे हैं) आत्ताचं आहे, म्हणून 'are not' आणि '-ing' form: 'are not playing'.",
+   "wrong": {
+    "A": "'do not play' सवयीबद्दल आहे (ते खेळत नाहीत). हे आत्ताचं आहे.",
+    "B": "'They not playing' मध्ये 'are' नाही. शेवटचा 'हैं' इथे 'are' आहे.",
+    "D": "'are not play' मध्ये '-ing' नाही. 'are not' नंतर 'playing' म्हणा."
+   }
+  },
+  "16": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि milk एक गोष्ट (it) आहे, म्हणून 'is boiling'.",
+   "wrong": {
+    "B": "'boils' पुन्हा पुन्हा होणाऱ्या गोष्टीसाठी असतो. 'Look!' म्हणजे आत्ता.",
+    "C": "'boil' मध्ये 'is' पण नाही आणि '-ing' पण नाही. The milk म्हणजे it: 'is boiling'."
+   }
+  },
+  "17": {
+   "why": "'Right now' म्हणजे याच क्षणी, आणि Meera आणि तिची बहीण दोघी आहेत, म्हणून 'are making'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. Meera आणि तिची बहीण दोघी आहेत, म्हणून 'are'.",
+    "B": "'making' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "18": {
+   "why": "'Cut' हा छोटा word एक vowel आणि एक consonant ('u', 't') ने संपतो, म्हणून 't' दोनदा येतो: 'cutting'.",
+   "wrong": {
+    "A": "'am' I बरोबर ठीक आहे. '-ing' word चं spelling बघा.",
+    "C": "'onions' ठीक आहे: मी हेच कापतोय. '-ing' word चं spelling तपासा.",
+    "D": "'biryani' ठीक आहे: मी हीच बनवतोय. '-ing' word बघा."
+   }
+  },
+  "19": {
+   "why": "प्रश्नात 'adding' हा '-ing' word आहे, आणि Ammi एक व्यक्ती आहे, म्हणून 'Is' ने सुरुवात करतो.",
+   "wrong": {
+    "A": "'Are' you, we, they साठी असतो. Ammi म्हणजे she, म्हणून 'Is' वापरा.",
+    "B": "'Does' साध्या action word बरोबर येतो (Does she add?). 'adding' बरोबर 'Is' वापरा."
+   }
+  },
+  "20": {
+   "why": "Cooker एक गोष्ट (it) आहे, आणि 'now' साठी 'is' आणि '-ing' form हवा: 'is whistling'.",
+   "wrong": {
+    "A": "'whistling' च्या आधी 'is' हवा. एकटा तो action word होऊ शकत नाही.",
+    "B": "'is whistle' मध्ये '-ing' नाही. 'is' नंतर 'whistling' वापरा.",
+    "C": "'are' एकापेक्षा जास्तसाठी असतो. Cooker एक गोष्ट आहे, म्हणून 'is'."
+   }
+  },
+  "21": {
+   "why": "'Now' हा क्षण दाखवतो, म्हणून 'not' 'is' बरोबर येतो, मग '-ing' form: Priya isn't cutting.",
+   "wrong": {
+    "A": "'doesn't cut' म्हणजे ती सवयीने कधीच कापत नाही. इथे आत्ताची गोष्ट आहे.",
+    "B": "'not cutting' मध्ये 'is' नाही. 'isn't cutting' म्हणा."
+   }
+  },
+  "22": {
+   "why": "'This week because his mother is away' थोड्या काळाची गोष्ट दाखवतो, नेहमीची नाही, म्हणून 'is cooking'.",
+   "wrong": {
+    "A": "'cooks every night' ही सवय आहे, तो नेहमी करतो ती गोष्ट.",
+    "C": "'cooked last night' भूतकाळातली एक संपलेली गोष्ट आहे."
+   }
+  },
+  "23": {
+   "why": "'Like' ही भावना आहे, चालू असलेली action नाही, म्हणून '-ing' वापरत नाही. Imran म्हणजे he: 'likes'.",
+   "wrong": {
+    "A": "'is liking' भावनेला '-ing' लावतो. 'like' शक्यतो साधाच राहतो: 'likes'.",
+    "B": "'liking' एकटा action word होऊ शकत नाही, आणि इथे 'like' ला '-ing' लागत नाही."
+   }
+  },
+  "24": {
+   "why": "'Right now' वरून कळतं की हे याच क्षणी घडतंय, आणि my phone म्हणजे it, म्हणून 'is downloading'.",
+   "wrong": {
+    "B": "'downloads' पुन्हा पुन्हा होणाऱ्या कामासाठी असतो. 'Right now' साठी 'is downloading'.",
+    "C": "'download' मध्ये 'is' पण नाही आणि '-ing' पण नाही. My phone म्हणजे it: 'is downloading'."
+   }
+  },
+  "25": {
+   "why": "'At the moment' म्हणजे आत्ता, आणि I बरोबर 'am' आणि '-ing' form वापरतो: 'am typing'.",
+   "wrong": {
+    "B": "'is' he, she, it साठी असतो. I बरोबर 'am' वापरा.",
+    "C": "'typing' च्या आधी 'am' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "26": {
+   "why": "Robot एक गोष्ट (it) आहे, म्हणून 'is' वापरतो: the robot is moving.",
+   "wrong": {
+    "A": "'robot' ठीक आहे: काम तोच करतोय. त्याच्या नंतरचा word बघा.",
+    "C": "'moving' ठीक आहे: 'move' चा 'e' '-ing' आधी जातो. त्याच्या आधीचा word बघा.",
+    "D": "'boxes' ठीक आहे: 'robot' हेच हलवतोय. robot नंतरचा word तपासा."
+   }
+  },
+  "27": {
+   "why": "'These days' दाखवतो की आत्ताच्या आसपास काही काळ काहीतरी चालू आहे, म्हणून 'is learning'.",
+   "wrong": {
+    "A": "'learns' नेहमीच्या सवयीसाठी किंवा fact साठी असतो. 'These days' आत्ता चालू असलेलं दाखवतो.",
+    "B": "'learn' मध्ये 'is' पण नाही आणि '-ing' पण नाही. My brother म्हणजे he: 'is learning'."
+   }
+  },
+  "28": {
+   "why": "The students एकापेक्षा जास्त आहेत, आणि 'using' हा '-ing' word आहे, म्हणून प्रश्न 'Are' ने सुरू होतो.",
+   "wrong": {
+    "B": "'Is' एका व्यक्तीसाठी किंवा गोष्टीसाठी असतो. Students अनेक आहेत, म्हणून 'Are' वापरा.",
+    "C": "'Do' साध्या action word बरोबर येतो (Do they use?). 'using' बरोबर 'Are' ने विचारा."
+   }
+  },
+  "29": {
+   "why": "आत्ताच्या गोष्टीत 'not' असेल तर not हा 'is' नंतर ठेवा, मग '-ing' form: Aarav is not charging.",
+   "wrong": {
+    "A": "'not charging' मध्ये 'is' नाही. Aarav म्हणजे he: 'is not charging'.",
+    "B": "'is not charge' मध्ये '-ing' नाही. 'is not' नंतर 'charging' वापरा.",
+    "C": "'does not' '-ing' word बरोबर येत नाही. 'is not' वापरा."
+   }
+  },
+  "30": {
+   "why": "'Need' म्हणजे एखाद्या गोष्टीची गरज, चालू असलेली action नाही, म्हणून '-ing' नाही: Sana needs a new charger.",
+   "wrong": {
+    "B": "'charger' ठीक आहे: तिला हाच हवाय. 'Sana' नंतरचा action word बघा.",
+    "C": "'old' ठीक आहे: हा तिच्या charger बद्दल सांगतो. 'Sana' नंतरचा action word बघा.",
+    "D": "'working' ठीक आहे: मशीन आत्ता चालत नाहीये, म्हणून '-ing'. 'needing' बघा."
+   }
+  },
+  "31": {
+   "why": "'is paying' मध्ये 'is' आणि '-ing' form आहे, म्हणून हे आत्ता, बोलताना घडणारं काम दाखवतं.",
+   "wrong": {
+    "A": "'uses' आणि 'every bill' सवय दाखवतात, हा क्षण नाही.",
+    "B": "'paid' आणि 'yesterday' भूतकाळातली एक संपलेली गोष्ट आहे."
+   }
+  },
+  "32": {
+   "why": "'Right now' वरून कळतं की हे याच क्षणी घडतंय, आणि manager एक व्यक्ती आहे: 'is interviewing'.",
+   "wrong": {
+    "A": "'interviews' सवयीसाठी किंवा एखाद्याच्या कामासाठी असतो. 'Right now' साठी 'is interviewing'.",
+    "B": "'interview' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Manager एक व्यक्ती आहे: 'is interviewing'."
+   }
+  },
+  "33": {
+   "why": "'Now' हा क्षण दाखवतो, आणि we म्हणजे एकापेक्षा जास्त लोक, म्हणून 'are waiting'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. we बरोबर 'are' वापरा.",
+    "C": "'am' फक्त I साठी असतो. we बरोबर 'are' वापरा."
+   }
+  },
+  "34": {
+   "why": "'am' नंतर '-ing' form हवा, आणि 'this week' आत्ता चालू असलेलं दाखवतो: I am preparing.",
+   "wrong": {
+    "A": "'am' I बरोबर ठीक आहे. त्याच्या नंतरचा action word बघा.",
+    "C": "'HR' ठीक आहे: कोणता round ते सांगतो. 'am' नंतरचा action word बघा.",
+    "D": "'week' ठीक आहे: 'this week' आत्ता चालू असलेलं दाखवतो. action word तपासा."
+   }
+  },
+  "35": {
+   "why": "'These days' दाखवतो की आत्ताच्या आसपास थोड्या काळापासून काहीतरी चालू आहे, म्हणून I बरोबर 'am doing'.",
+   "wrong": {
+    "B": "'do' नेहमीच्या सवयींसाठी असतो. जो course आत्ता मधेच चालू आहे, त्यासाठी 'am doing'.",
+    "C": "'does' he, she, it साठी असतो. I बरोबर 'am doing' म्हणा."
+   }
+  },
+  "36": {
+   "why": "'Leaving' हा '-ing' word आहे आणि person you आहे, म्हणून प्रश्नात 'are' येतो: Why are you leaving?",
+   "wrong": {
+    "A": "'do' साध्या action word बरोबर येतो (Why do you leave?). 'leaving' बरोबर 'are' वापरा.",
+    "B": "'is' he, she, it साठी असतो. you बरोबर 'are' वापरा."
+   }
+  },
+  "37": {
+   "why": "Joseph एक व्यक्ती आहे, म्हणून 'is' वापरतो, मग '-ing' form: 'is answering'.",
+   "wrong": {
+    "A": "'answering' च्या आधी 'is' हवा. एकटा तो action word होऊ शकत नाही.",
+    "B": "'is answer' मध्ये '-ing' नाही. 'is' नंतर 'answering' वापरा.",
+    "D": "'are' you, we, they साठी असतो. Joseph म्हणजे he, म्हणून 'is' वापरा."
+   }
+  },
+  "38": {
+   "why": "'Believe' म्हणजे तुम्ही काय विचार करता, चालू असलेली action नाही, म्हणून '-ing' नाही. I बरोबर: 'believe'.",
+   "wrong": {
+    "A": "'am believing' विचाराला '-ing' लावतो. 'believe' शक्यतो साधाच राहतो.",
+    "B": "'believing' एकटा action word होऊ शकत नाही. I बरोबर फक्त 'believe' म्हणा."
+   }
+  },
+  "39": {
+   "why": "'Sit' हा छोटा word एक vowel आणि एक consonant ('i', 't') ने संपतो, म्हणून 't' दोनदा येतो: 'sitting'.",
+   "wrong": {
+    "A": "'is' Ananya साठी ठीक आहे, ती एक व्यक्ती आहे. पुढच्या word चं spelling तपासा.",
+    "C": "'waiting' ठीक आहे: 'wait' मध्ये दोन vowels ('ai') आहेत, म्हणून 't' दोनदा येत नाही. 'siting' बघा.",
+    "D": "'reading' ठीक आहे: 'read' मध्ये दोन vowels ('ea') आहेत, म्हणून काहीच दोनदा येत नाही. 'siting' बघा."
+   }
+  },
+  "40": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि ice एक गोष्ट (it) आहे, म्हणून 'is melting'.",
+   "wrong": {
+    "B": "'melts' fact साठी असतो (बर्फ उष्णतेत वितळतो). 'Look!' म्हणजे आत्ता.",
+    "C": "'melt' मध्ये 'is' पण नाही आणि '-ing' पण नाही. The ice म्हणजे it: 'is melting'."
+   }
+  },
+  "41": {
+   "why": "The students एकापेक्षा जास्त आहेत, आणि 'right now' म्हणजे याच क्षणी, म्हणून 'are watering'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. Students अनेक आहेत, म्हणून 'are' वापरा.",
+    "B": "'watering' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "42": {
+   "why": "Rocket एक गोष्ट (it) आहे, म्हणून 'is' वापरतो: the rocket is standing.",
+   "wrong": {
+    "A": "'rocket' ठीक आहे: आपण त्याच्याबद्दलच बोलतोय. त्याच्या नंतरचा word बघा.",
+    "C": "'standing' ठीक आहे: आत्तासाठी '-ing' form बरोबर आहे. त्याच्या आधीचा word बघा.",
+    "D": "'pad' ठीक आहे: launch pad वरच 'rocket' उभे राहतात. rocket नंतरचा word तपासा."
+   }
+  },
+  "43": {
+   "why": "'Raining' हा '-ing' word आहे आणि it एक गोष्ट आहे, म्हणून 'Is' ने विचारतो: Is it raining?",
+   "wrong": {
+    "A": "'Does' साध्या action word बरोबर येतो (Does it rain?). 'raining' बरोबर 'Is' वापरा.",
+    "B": "'Are' you, we, they साठी असतो. it बरोबर 'Is' वापरा."
+   }
+  },
+  "44": {
+   "why": "'This week' आत्ता थोड्या काळासाठी चालू असलेलं दाखवतो, आणि our class म्हणजे it: 'is learning'.",
+   "wrong": {
+    "A": "'learns' सवयीसाठी किंवा fact साठी असतो. 'This week' आत्ताचा थोडा काळ दाखवतो.",
+    "C": "'learning' च्या आधी 'is' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "45": {
+   "why": "The scientists एकापेक्षा जास्त आहेत, म्हणून 'not' 'are' बरोबर येतो, मग '-ing' form: 'aren't using'.",
+   "wrong": {
+    "B": "'isn't' एका व्यक्तीसाठी किंवा गोष्टीसाठी असतो. Scientists अनेक आहेत: 'aren't'.",
+    "C": "'don't' '-ing' word बरोबर येत नाही. 'aren't' वापरा.",
+    "D": "'not using' मध्ये 'are' नाही. 'aren't using' म्हणा."
+   }
+  },
+  "46": {
+   "why": "'boils' ला '-ing' नाही, म्हणून ते नेहमी खरं असणारं fact सांगतं. बाकीची दोन वाक्यं या क्षणाबद्दल आहेत.",
+   "wrong": {
+    "A": "'is boiling' आत्ता या भांड्यातलं पाणी दाखवतो, कायमचं fact नाही.",
+    "C": "'is getting hot now' या क्षणाबद्दल आहे, नेहमी खरं असणारं नाही."
+   }
+  },
+  "47": {
+   "why": "'Know' ही मनातली गोष्ट आहे, एक state, action नाही, म्हणून '-ing' नाही: Riya knows.",
+   "wrong": {
+    "B": "'names' ठीक आहे: तिला हेच माहीत आहेत. 'Riya' नंतरचा action word बघा.",
+    "C": "'eight' ठीक आहे: planets आठच आहेत. action word बघा.",
+    "D": "'planets' ठीक आहे. 'Riya' नंतरचा action word तपासा."
+   }
+  },
+  "48": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय. Kabir एक व्यक्ती आहे, म्हणून 'is batting'.",
+   "wrong": {
+    "A": "'bats' सवयीसाठी असतो. 'Look!' म्हणजे आत्ता.",
+    "B": "'bat' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Kabir म्हणजे he: 'is batting'."
+   }
+  },
+  "49": {
+   "why": "Fans खूप लोक आहेत, आणि 'right now' म्हणजे याच क्षणी, म्हणून 'are cheering'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. Fans खूप लोक आहेत, म्हणून 'are' वापरा.",
+    "B": "'cheering' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "50": {
+   "why": "'Run' हा छोटा word एक vowel आणि एक consonant ('u', 'n') ने संपतो, म्हणून 'n' दोनदा येतो: 'running'.",
+   "wrong": {
+    "A": "'bowler' ठीक आहे: काम तोच करतोय. '-ing' word चं spelling तपासा.",
+    "C": "'bowl' ठीक आहे: 'to' नंतर साधा form बरोबर आहे. 'runing' बघा.",
+    "D": "'over' ठीक आहे: एका over मध्ये सहा balls असतात. '-ing' word बघा."
+   }
+  },
+  "51": {
+   "why": "'Watching' हा '-ing' word आहे आणि person you आहे, म्हणून प्रश्न 'Are' ने सुरू होतो.",
+   "wrong": {
+    "B": "'Do' साध्या action word बरोबर येतो (Do you watch?). 'watching' बरोबर 'Are' वापरा.",
+    "C": "'Is' he, she, it साठी असतो. you बरोबर 'Are' वापरा."
+   }
+  },
+  "52": {
+   "why": "'Now' हा क्षण दाखवतो, आणि captain एक व्यक्ती आहे, म्हणून 'is changing'.",
+   "wrong": {
+    "A": "'changes' सवयीसाठी असतो. 'Now' साठी 'is changing'.",
+    "C": "'change' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Captain एक व्यक्ती आहे: 'is changing'."
+   }
+  },
+  "53": {
+   "why": "Players एकापेक्षा जास्त आहेत, म्हणून 'not' 'are' बरोबर येतो, मग '-ing' form: 'aren't playing'.",
+   "wrong": {
+    "A": "'isn't' एका व्यक्तीसाठी असतो. Players अनेक आहेत: 'aren't'.",
+    "B": "'don't' '-ing' word बरोबर येत नाही. 'aren't' वापरा.",
+    "D": "'not playing' मध्ये 'are' नाही. 'aren't playing' म्हणा."
+   }
+  },
+  "54": {
+   "why": "'Usually' म्हणजे तिची सवय, पण 'today' वेगळं आणि फक्त आत्तापुरतं आहे, म्हणून 'is opening'.",
+   "wrong": {
+    "B": "'opens' सवयीसाठी असतो. 'Today' दाखवतो की आज तिची नेहमीची जागा बदललीय.",
+    "C": "'open' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Harpreet म्हणजे she: 'is opening'."
+   }
+  },
+  "55": {
+   "why": "'Want' ही इच्छा आहे, चालू असलेली action नाही, म्हणून '-ing' नाही: our coach wants a big score.",
+   "wrong": {
+    "A": "'coach' ठीक आहे: काहीतरी हवं असणारा तोच आहे. 'is' नंतरचा word बघा.",
+    "C": "'batters' ठीक आहे: hit तेच करतायत. 'wanting' बघा.",
+    "D": "'hitting' ठीक आहे: आत्ता चालू असलेल्या action ला '-ing' लागतं. 'wanting' तपासा."
+   }
+  },
+  "56": {
+   "why": "'Shh!' वरून कळतं की ती आत्ता अभ्यास करतेय, म्हणून आपण शांत राहतो. My roommate म्हणजे she: 'is studying'.",
+   "wrong": {
+    "A": "'studies' सवयीसाठी असतो. 'Shh!' दाखवतो की हे याच वेळी घडतंय.",
+    "B": "'study' मध्ये 'is' पण नाही आणि '-ing' पण नाही. My roommate म्हणजे she: 'is studying'."
+   }
+  },
+  "57": {
+   "why": "'Right now' म्हणजे याच क्षणी, आणि I बरोबर 'am' आणि '-ing' form वापरतो: 'am sitting'.",
+   "wrong": {
+    "B": "'is' he, she, it साठी असतो. I बरोबर 'am' वापरा.",
+    "C": "'sitting' च्या आधी 'am' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "58": {
+   "why": "Imran आणि Joseph दोघं (they) आहेत, म्हणून 'are' वापरतो: Imran and Joseph are working.",
+   "wrong": {
+    "A": "'Imran' ठीक आहे: काम करणाऱ्या दोघांपैकी तो एक आहे. 'Joseph' नंतरचा word बघा.",
+    "C": "'working' ठीक आहे: '-ing' form बरोबर आहे. त्याच्या आधीचा word बघा.",
+    "D": "'library' ठीक आहे: जागा सांगतो. 'Joseph' नंतरचा word तपासा."
+   }
+  },
+  "59": {
+   "why": "'Today' फक्त आजचा दिवस दाखवतो, म्हणून 'not' 'is' बरोबर येतो, मग '-ing' form: 'isn't serving'.",
+   "wrong": {
+    "A": "'doesn't' '-ing' word बरोबर येत नाही. 'isn't serving' वापरा.",
+    "C": "'not serving' मध्ये 'is' नाही. 'isn't serving' म्हणा."
+   }
+  },
+  "60": {
+   "why": "'Doing' हा '-ing' word आहे आणि Lakshmi एक व्यक्ती आहे, म्हणून 'is' ने विचारतो: What is Lakshmi doing?",
+   "wrong": {
+    "A": "'does' साध्या action word बरोबर येतो (What does she do?). 'doing' बरोबर 'is' वापरा.",
+    "B": "'are' you, we, they साठी असतो. Lakshmi म्हणजे she, म्हणून 'is' वापरा."
+   }
+  },
+  "61": {
+   "why": "'This semester' आत्ताच्या आसपासचा थोडा काळ आहे, म्हणून I बरोबर 'am staying'.",
+   "wrong": {
+    "B": "'I staying' मध्ये 'am' नाही. I am staying म्हणा.",
+    "C": "'am stay' मध्ये '-ing' नाही. 'am' नंतर 'staying' वापरा.",
+    "D": "'is' he, she, it साठी असतो. I बरोबर 'am' वापरा."
+   }
+  },
+  "62": {
+   "why": "'is studying' आणि 'at the moment' दाखवतात की काम आत्ता, बोलताना चालू आहे.",
+   "wrong": {
+    "A": "'studies every evening' ही सवय आहे, आत्ताची गोष्ट नाही.",
+    "C": "'studied last night' भूतकाळातली एक संपलेली गोष्ट आहे."
+   }
+  },
+  "63": {
+   "why": "'Belong' सांगतो की वस्तू कोणाची आहे, ही state आहे, action नाही, म्हणून '-ing' नाही: this laptop belongs to Vikram.",
+   "wrong": {
+    "A": "'laptop' ठीक आहे: आपण त्याच्याबद्दलच बोलतोय. action word बघा.",
+    "C": "'please' ठीक आहे: तो request polite करतो. 'belonging' बघा.",
+    "D": "'use' ठीक आहे: 'don't' नंतर साधा form बरोबर आहे. 'belonging' तपासा."
+   }
+  },
+  "64": {
+   "why": "'Now' हा क्षण दाखवतो, आणि Mr. Rao एक व्यक्ती (he) आहेत, म्हणून 'is talking'.",
+   "wrong": {
+    "A": "'talks' सवयीसाठी असतो. ते याच क्षणी busy आहेत, म्हणून 'is talking'.",
+    "B": "'talk' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Mr. Rao म्हणजे he: 'is talking'."
+   }
+  },
+  "65": {
+   "why": "'This month' आत्ताच्या आसपासचा थोडा काळ आहे, आणि we एकापेक्षा जास्त आहेत, म्हणून 'are working'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. we बरोबर 'are' वापरा.",
+    "C": "'working' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "66": {
+   "why": "'Share' च्या शेवटी उच्चार न होणारा 'e' आहे, आणि '-ing' आधी तो 'e' जातो: 'sharing'.",
+   "wrong": {
+    "A": "'Fatima' ठीक आहे: काम तीच करतेय. '-ing' word चं spelling तपासा.",
+    "C": "'slides' ठीक आहे: ती हेच share करतेय. '-ing' word बघा.",
+    "D": "'team' ठीक आहे: slides कोणाला मिळतात ते सांगतो. '-ing' word बघा."
+   }
+  },
+  "67": {
+   "why": "ही याच क्षणाची problem आहे, आणि printer म्हणजे it, म्हणून 'isn't working'.",
+   "wrong": {
+    "B": "'doesn't' '-ing' word बरोबर येत नाही. 'isn't working' वापरा.",
+    "C": "'not working' मध्ये 'is' नाही. 'isn't working' म्हणा."
+   }
+  },
+  "68": {
+   "why": "Rahul आणि Meera दोघं आहेत, आणि 'staying' हा '-ing' word आहे, म्हणून 'are' ने विचारतो.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. Rahul आणि Meera दोघं आहेत, म्हणून 'are'.",
+    "B": "'do' साध्या action word बरोबर येतो (Why do they stay?). 'staying' बरोबर 'are' वापरा."
+   }
+  },
+  "69": {
+   "why": "'This week' थोडा काळ आहे, आणि I बरोबर 'am' आणि '-ing' form वापरतो: 'am handling'.",
+   "wrong": {
+    "A": "'I handling' मध्ये 'am' नाही. I am handling म्हणा.",
+    "B": "'am handle' मध्ये '-ing' नाही. 'am' नंतर 'handling' वापरा.",
+    "C": "'is' he, she, it साठी असतो. I बरोबर 'am' वापरा."
+   }
+  },
+  "70": {
+   "why": "इथे 'have' म्हणजे जवळ असणं (मालकीचं असणं), ही state आहे, action नाही, म्हणून '-ing' नाही: she has two laptops.",
+   "wrong": {
+    "A": "'leader' ठीक आहे: आपण तिच्याबद्दलच बोलतोय. action word बघा.",
+    "C": "'using' ठीक आहे: आज ती एक वापरतेय, ही आत्ता चालू असलेली action आहे. 'having' बघा.",
+    "D": "'today' ठीक आहे: वेळ सांगतो. 'leader' नंतरचा action word तपासा."
+   }
+  },
+  "71": {
+   "why": "प्रश्नात 'is' हा the client च्या आधी येतो, मग not आणि '-ing' form: 'is the client not answering'.",
+   "wrong": {
+    "A": "'Why the client is' नेहमीच्या क्रमात आहे. English प्रश्नात 'is' आधी येतो.",
+    "B": "'does' '-ing' word बरोबर येत नाही. 'is' वापरा.",
+    "C": "'not answer' मध्ये '-ing' नाही. 'is' ... not नंतर 'answering' वापरा."
+   }
+  },
+  "72": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि actors एकापेक्षा जास्त आहेत, म्हणून 'are dancing'.",
+   "wrong": {
+    "A": "'dance' सवयीसाठी असतो. 'Look!' म्हणजे आत्ता.",
+    "C": "'is' एका व्यक्तीसाठी असतो. Actors अनेक आहेत, म्हणून 'are' वापरा."
+   }
+  },
+  "73": {
+   "why": "'Right now' म्हणजे याच क्षणी, आणि my sister म्हणजे she, म्हणून 'is watching'.",
+   "wrong": {
+    "B": "'are' you, we, they साठी असतो. My sister म्हणजे she, म्हणून 'is' वापरा.",
+    "C": "'watches' सवयीसाठी असतो. 'Right now' साठी 'is watching'."
+   }
+  },
+  "74": {
+   "why": "Singer एक व्यक्ती आहे, म्हणून 'is' वापरतो: the singer is practising.",
+   "wrong": {
+    "A": "'Listen' ठीक आहे: काम आत्ता चालू आहे हे दाखवतो. singer नंतरचा word बघा.",
+    "C": "'practising' ठीक आहे: आत्तासाठी '-ing' form बरोबर आहे. त्याच्या आधीचा word बघा.",
+    "D": "'concert' ठीक आहे: गाणं कशासाठी ते सांगतो. singer नंतरचा word तपासा."
+   }
+  },
+  "75": {
+   "why": "'These days' दाखवतो की आत्ताच्या आसपास काही काळ काहीतरी चालू आहे, म्हणून we बरोबर: 'are watching'.",
+   "wrong": {
+    "A": "'watch' नेहमीच्या सवयीसाठी असतो. जी series आत्ता मधेच चालू आहे, त्यासाठी 'are watching'.",
+    "B": "'watches' he, she, it साठी असतो आणि सवय दाखवतो. we बरोबर: 'are watching'."
+   }
+  },
+  "76": {
+   "why": "Your parents दोघं आहेत, आणि 'watching' हा '-ing' word आहे, म्हणून प्रश्न 'Are' ने सुरू होतो.",
+   "wrong": {
+    "A": "'Is' एका व्यक्तीसाठी असतो. Your parents दोघं आहेत, म्हणून 'Are' वापरा.",
+    "C": "'Do' साध्या action word बरोबर येतो (Do they watch?). 'watching' बरोबर 'Are' वापरा."
+   }
+  },
+  "77": {
+   "why": "'Today' फक्त आजचा दिवस दाखवतो, आणि Tenzin म्हणजे he, म्हणून 'isn't singing'.",
+   "wrong": {
+    "B": "'doesn't' '-ing' word बरोबर येत नाही. 'isn't singing' वापरा.",
+    "C": "'not singing' मध्ये 'is' नाही. 'isn't singing' म्हणा.",
+    "D": "'isn't sing' मध्ये '-ing' नाही. 'isn't' नंतर 'singing' वापरा."
+   }
+  },
+  "78": {
+   "why": "'Know' ही मनातली गोष्ट आहे, एक state, action नाही, म्हणून '-ing' नाही. I बरोबर: 'know'.",
+   "wrong": {
+    "A": "'know' ही मनाची state आहे, चालू असलेली action नाही, म्हणून 'am knowing' म्हणत नाहीत.",
+    "C": "'knowing' एकटा action word होऊ शकत नाही. I बरोबर फक्त 'know' म्हणा."
+   }
+  },
+  "79": {
+   "why": "'Wave' च्या शेवटी उच्चार न होणारा 'e' आहे, आणि '-ing' आधी तो 'e' जातो: 'waving'.",
+   "wrong": {
+    "A": "'crowd' ठीक आहे: तो एक group आहे, म्हणून त्याच्याबरोबर is चालतो. '-ing' words बघा.",
+    "B": "'cheering' ठीक आहे: 'cheer' ला फक्त '-ing' लागतं. दुसरा '-ing' word बघा.",
+    "D": "'them' ठीक आहे: म्हणजे crowd. '-ing' words चं spelling तपासा."
+   }
+  },
+  "80": {
+   "why": "'Hurry up!' वरून कळतं की हे आत्ता घडतंय, आणि train एक गोष्ट (it) आहे, म्हणून 'is leaving'.",
+   "wrong": {
+    "B": "'leaves' timetable किंवा सवयीसाठी असतो. 'Hurry up!' अगदी याच क्षणाबद्दल आहे.",
+    "C": "'leave' मध्ये 'is' पण नाही आणि '-ing' पण नाही. The train म्हणजे it: 'is leaving'."
+   }
+  },
+  "81": {
+   "why": "My parents दोघं आहेत, आणि 'right now' म्हणजे याच क्षणी, म्हणून 'are packing'.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. My parents दोघं आहेत, म्हणून 'are'.",
+    "C": "'packing' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "82": {
+   "why": "I बरोबर '-ing' word च्या आधी नेहमी 'am' येतो, कधीच 'is' नाही: I am sitting.",
+   "wrong": {
+    "B": "'sitting' ठीक आहे: 'sit' चा 't' '-ing' आधी दोनदा येतो. I नंतरचा word बघा.",
+    "C": "'window' ठीक आहे: जागा सांगतो. I नंतरचा word बघा.",
+    "D": "'bus' ठीक आहे: मी कुठे आहे ते सांगतो. I नंतरचा word तपासा."
+   }
+  },
+  "83": {
+   "why": "'This week' आत्ताच्या आसपासचा थोड्या दिवसांचा stay दाखवतो, आणि Joseph एक व्यक्ती आहे, म्हणून 'is staying'.",
+   "wrong": {
+    "A": "'stays' सवयीसाठी किंवा नेहमी खऱ्या गोष्टीसाठी असतो. हा थोड्या दिवसांचा stay आहे.",
+    "B": "'stay' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Joseph म्हणजे he: 'is staying'."
+   }
+  },
+  "84": {
+   "why": "'Going' हा '-ing' word आहे आणि person you आहे, म्हणून प्रश्नात 'are' येतो: Where are you going?",
+   "wrong": {
+    "A": "'do' साध्या action word बरोबर येतो (Where do you go?). 'going' बरोबर 'are' वापरा.",
+    "B": "'is' he, she, it साठी असतो. you बरोबर 'are' वापरा."
+   }
+  },
+  "85": {
+   "why": "Bus एक गोष्ट आहे, म्हणून 'not' 'is' नंतर येतो, मग '-ing' form: 'is not moving'.",
+   "wrong": {
+    "A": "'not moving' मध्ये 'is' नाही. 'is not moving' म्हणा.",
+    "B": "'does not' '-ing' word बरोबर येत नाही. 'is not' वापरा.",
+    "C": "'are' एकापेक्षा जास्तसाठी असतो. Bus एक गोष्ट आहे: 'is'."
+   }
+  },
+  "86": {
+   "why": "'is leaving' आणि 'now' दाखवतात की काम याच क्षणी चालू आहे.",
+   "wrong": {
+    "A": "'leaves ... every evening' हे timetable आहे, रोज सारखंच.",
+    "C": "'left ... yesterday' भूतकाळातली एक संपलेली गोष्ट आहे."
+   }
+  },
+  "87": {
+   "why": "'ie' ने संपणाऱ्या words मध्ये '-ing' आधी ie चा 'y' होतो: lie चं lying, die चं dying.",
+   "wrong": {
+    "A": "'Tired' ठीक आहे: Priya ला कसं वाटतंय ते सांगतो. '-ing' word चं spelling तपासा.",
+    "B": "'Priya' ठीक आहे: काम करणारी तीच आहे. '-ing' word बघा.",
+    "D": "'bed' ठीक आहे: जागा सांगतो. '-ing' word बघा."
+   }
+  },
+  "88": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि Dad एक व्यक्ती (he) आहेत, म्हणून 'is paying'.",
+   "wrong": {
+    "B": "'pays' सवयीसाठी असतो. 'Look!' म्हणजे आत्ता.",
+    "C": "'pay' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Dad म्हणजे he: 'is paying'."
+   }
+  },
+  "89": {
+   "why": "Shopkeepers एकापेक्षा जास्त आहेत, आणि 'right now' म्हणजे याच क्षणी, म्हणून 'are changing'.",
+   "wrong": {
+    "A": "'changing' च्या आधी 'are' हवा. एकटा तो action word होऊ शकत नाही.",
+    "B": "'is' एका व्यक्तीसाठी असतो. Shopkeepers अनेक आहेत, म्हणून 'are' वापरा."
+   }
+  },
+  "90": {
+   "why": "Harpreet एक व्यक्ती आहे, म्हणून 'is' वापरतो: Harpreet is saving.",
+   "wrong": {
+    "A": "'Harpreet' ठीक आहे: बचत तीच करतेय. तिच्या नावानंतरचा word बघा.",
+    "C": "'money' ठीक आहे: ती हेच वाचवतेय. 'Harpreet' नंतरचा word तपासा.",
+    "D": "'phone' ठीक आहे: ती यासाठीच पैसे वाचवतेय. 'Harpreet' नंतरचा word तपासा."
+   }
+  },
+  "91": {
+   "why": "'This month' आत्ताच्या आसपासचा थोडा काळ आहे, म्हणून I आणि 'not' बरोबर 'am not spending'.",
+   "wrong": {
+    "B": "'don't' '-ing' word बरोबर येत नाही. I बरोबर 'am not' वापरा.",
+    "C": "'not spending' मध्ये 'am' नाही. 'am not spending' म्हणा."
+   }
+  },
+  "92": {
+   "why": "The price एक गोष्ट आहे, आणि 'going' हा '-ing' word आहे, म्हणून प्रश्नात 'is' येतो.",
+   "wrong": {
+    "B": "'are' एकापेक्षा जास्तसाठी असतो. Price एक गोष्ट आहे, नंतर tomatoes आले तरी.",
+    "C": "'does' साध्या action word बरोबर येतो (Why does it go up?). 'going' बरोबर 'is' वापरा."
+   }
+  },
+  "93": {
+   "why": "'Right now' साठी 'is' आणि '-ing' form हवा, आणि my brother म्हणजे he: 'is buying'.",
+   "wrong": {
+    "A": "'buying' च्या आधी 'is' हवा. 'is buying' म्हणा.",
+    "B": "'is buy' मध्ये '-ing' नाही. 'is' नंतर 'buying' वापरा.",
+    "C": "'are' you, we, they साठी असतो. My brother म्हणजे he: 'is'."
+   }
+  },
+  "94": {
+   "why": "'Cost' किंमत सांगतो, ही state आहे, चालू असलेली action नाही, म्हणून '-ing' नाही: this shirt costs.",
+   "wrong": {
+    "A": "'is costing' किंमतीला '-ing' लावतो. किंमत ही state आहे, म्हणून साधंच राहतं: 'costs'.",
+    "C": "'costing' एकटा action word होऊ शकत नाही. The shirt म्हणजे it: 'costs'."
+   }
+  },
+  "95": {
+   "why": "प्रश्नात 'are' हा you च्या आधी येतो, मग '-ing' form: How much are you paying?",
+   "wrong": {
+    "B": "'you are' नेहमीच्या क्रमात आहे. English प्रश्नात 'are' हा you च्या आधी येतो.",
+    "C": "'do' '-ing' word बरोबर येत नाही. 'are' वापरा.",
+    "D": "'are you pay' मध्ये '-ing' नाही. 'are' you नंतर 'paying' वापरा."
+   }
+  },
+  "96": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि Grandpa एक व्यक्ती (he) आहेत, म्हणून 'is doing'.",
+   "wrong": {
+    "A": "'does' सवयीसाठी असतो (he does yoga daily). 'Look!' म्हणजे आत्ता.",
+    "B": "'do' मध्ये 'is' पण नाही आणि '-ing' पण नाही. Grandpa म्हणजे he: 'is doing'."
+   }
+  },
+  "97": {
+   "why": "'At the moment' म्हणजे आत्ता, आणि I बरोबर 'am' आणि '-ing' form वापरतो: 'am running'.",
+   "wrong": {
+    "B": "'is' he, she, it साठी असतो. I बरोबर 'am' वापरा.",
+    "C": "'running' च्या आधी 'am' हवा. एकटा तो action word होऊ शकत नाही."
+   }
+  },
+  "98": {
+   "why": "Meera आणि Sana दोघी (they) आहेत, म्हणून 'are' वापरतो: Meera and Sana are jogging.",
+   "wrong": {
+    "A": "'Look' ठीक आहे: काम आत्ता चालू आहे हे दाखवतो. 'Sana' नंतरचा word तपासा.",
+    "B": "'Meera' ठीक आहे: धावणाऱ्या दोघींपैकी ती एक आहे. 'Sana' नंतरचा word बघा.",
+    "D": "'park' ठीक आहे: जागा सांगतो. 'Sana' नंतरचा word तपासा."
+   }
+  },
+  "99": {
+   "why": "'These days' आत्ताच्या आसपासचा काळ दाखवतो, म्हणून 'not' 'is' बरोबर येतो, मग '-ing' form: 'isn't eating'.",
+   "wrong": {
+    "A": "'doesn't' '-ing' word बरोबर येत नाही. 'isn't eating' वापरा.",
+    "C": "'not eating' मध्ये 'is' नाही. 'isn't eating' म्हणा."
+   }
+  },
+  "100": {
+   "why": "'Feeling' हा '-ing' word आहे आणि person you आहे, म्हणून 'Are' ने विचारतो: Are you feeling better?",
+   "wrong": {
+    "A": "'Do' साध्या action word बरोबर येतो (Do you feel?). 'feeling' बरोबर 'Are' वापरा.",
+    "B": "'Is' he, she, it साठी असतो. you बरोबर 'Are' वापरा."
+   }
+  },
+  "101": {
+   "why": "'This month' आत्ताच्या आसपासचा थोडा काळ आहे, आणि Lakshmi म्हणजे she, म्हणून 'is trying'.",
+   "wrong": {
+    "A": "'trying' च्या आधी 'is' हवा. 'is trying' म्हणा.",
+    "B": "'are' you, we, they साठी असतो. Lakshmi म्हणजे she: 'is'.",
+    "C": "'is try' मध्ये '-ing' नाही. 'is' नंतर 'trying' वापरा."
+   }
+  },
+  "102": {
+   "why": "'Hate' ही भावना आहे, चालू असलेली action नाही, म्हणून '-ing' नाही: Tenzin hates the gym.",
+   "wrong": {
+    "B": "'gym' ठीक आहे: त्याला हेच आवडत नाही. 'Tenzin' नंतरचा action word बघा.",
+    "C": "'running' ठीक आहे: धावणं ही सध्या चालू असलेली action आहे. 'hating' बघा.",
+    "D": "'park' ठीक आहे: तो कुठे धावतो ते सांगतो. 'Tenzin' नंतरचा action word तपासा."
+   }
+  },
+  "103": {
+   "why": "प्रश्नात 'is' हा your knee च्या आधी येतो, आणि hurt ला '-ing' लागतं: Why is your knee hurting?",
+   "wrong": {
+    "A": "'your knee is' नेहमीच्या क्रमात आहे. English प्रश्नात 'is' आधी येतो.",
+    "B": "'does' '-ing' word बरोबर येत नाही. 'is' वापरा.",
+    "C": "'are' एकापेक्षा जास्तसाठी असतो. Your knee एक गोष्ट आहे: 'is'."
+   }
+  },
+  "104": {
+   "why": "'Look!' वरून कळतं की हे आत्ता घडतंय, आणि farmers एकापेक्षा जास्त आहेत, म्हणून 'are planting'.",
+   "wrong": {
+    "B": "'plants' एका व्यक्तीसाठी असतो आणि सवय दाखवतो. 'Look!' म्हणजे आत्ता, आणि farmers अनेक आहेत.",
+    "C": "'is' एका व्यक्तीसाठी असतो. Farmers अनेक आहेत, म्हणून 'are' वापरा."
+   }
+  },
+  "105": {
+   "why": "'Right now' म्हणजे याच क्षणी, आणि Lakshmi एक व्यक्ती (she) आहे, म्हणून 'is milking'.",
+   "wrong": {
+    "A": "'milking' च्या आधी 'is' हवा. एकटा तो action word होऊ शकत नाही.",
+    "C": "'are' you, we, they साठी असतो. Lakshmi म्हणजे she, म्हणून 'is' वापरा."
+   }
+  },
+  "106": {
+   "why": "'Children' म्हणजे एकापेक्षा जास्त मुलं, म्हणून 'are' वापरतो: the children are playing.",
+   "wrong": {
+    "A": "'village' ठीक आहे: कोणती मुलं ते सांगतो. 'children' नंतरचा word बघा.",
+    "B": "'children' ठीक आहे: म्हणजे एकापेक्षा जास्त मुलं. त्याच्या नंतरचा word बघा.",
+    "D": "'rain' ठीक आहे: कधी ते सांगतो. 'children' नंतरचा word तपासा."
+   }
+  },
+  "107": {
+   "why": "'This year' आत्ताच्या आसपासचा काळ आहे, म्हणून 'not' 'is' बरोबर येतो, मग '-ing' form: 'isn't growing'.",
+   "wrong": {
+    "B": "'doesn't' '-ing' word बरोबर येत नाही. 'isn't growing' वापरा.",
+    "C": "'not growing' मध्ये 'is' नाही. 'isn't growing' म्हणा."
+   }
+  },
+  "108": {
+   "why": "Farmers एकापेक्षा जास्त आहेत, आणि 'selling' हा '-ing' word आहे, म्हणून 'are' ने विचारतो.",
+   "wrong": {
+    "A": "'is' एका व्यक्तीसाठी असतो. Farmers अनेक आहेत, म्हणून 'are' वापरा.",
+    "C": "'do' साध्या action word बरोबर येतो (What do they sell?). 'selling' बरोबर 'are' वापरा."
+   }
+  },
+  "109": {
+   "why": "Tractor एक गोष्ट (it) आहे, म्हणून 'is' वापरतो, मग '-ing' form: 'is pulling'.",
+   "wrong": {
+    "A": "'pulling' च्या आधी 'is' हवा. 'is pulling' म्हणा.",
+    "B": "'is pull' मध्ये '-ing' नाही. 'is' नंतर 'pulling' वापरा.",
+    "D": "'are' एकापेक्षा जास्तसाठी असतो. Tractor एक गोष्ट आहे: 'is'."
+   }
+  },
+  "110": {
+   "why": "'Get' हा छोटा word एक vowel आणि एक consonant ('e', 't') ने संपतो, म्हणून 't' दोनदा येतो: 'getting'.",
+   "wrong": {
+    "A": "'mangoes' ठीक आहे: एकापेक्षा जास्त आंबे, म्हणून are बरोबर आहे. '-ing' word बघा.",
+    "C": "'ripe' ठीक आहे: आंबे काय होतायत ते सांगतो. '-ing' word चं spelling तपासा.",
+    "D": "'sun' ठीक आहे: ते का पिकतायत ते सांगतो. '-ing' word बघा."
+   }
+  },
+  "111": {
+   "why": "'Own' सांगतो की तुमच्याकडे काय आहे, ही state आहे, action नाही, म्हणून '-ing' नाही. My grandfather म्हणजे he: 'owns'.",
+   "wrong": {
+    "B": "'is owning' state ला '-ing' लावतो. 'own' शक्यतो साधाच राहतो: 'owns'.",
+    "C": "'own' I, you, we, they साठी असतो. My grandfather म्हणजे he, म्हणून '-s' लावा."
+   }
+  }
+ }
+}

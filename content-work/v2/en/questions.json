@@ -1,0 +1,2068 @@
+{
+ "id": "questions",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "A yes/no question checks if something is true. To make one, move the helping verb ('am', 'is', 'are', 'was', 'were', 'can', 'will', 'has', 'have') to the front, before the person or thing: You are tired becomes Are you tired? Riya can swim becomes Can Riya swim?"
+  },
+  {
+   "n": 2,
+   "type": "pattern",
+   "en": "Are / Is / Was / Can / Will + you / Riya / the bus + ready, coming, swim → Can Riya swim?"
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "If there is no helping verb (I like, she plays, they went), start the question with 'Do' (I, you, we, they), 'Does' (he, she, it) or 'Did' (for the past). After them, the action word goes back to its simple form: Does she play? Did you go?"
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "Do / Does / Did + you / she / they + like, play, go (simple form) → Did you eat lunch?"
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To ask for information, put the question word first, then the same order as a yes/no question: Where are you going? What did Riya buy? 'Who' asks about a person, 'where' a place, 'when' a time, 'why' a reason, 'how much' a price or amount, 'how many' a number."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "Where / What / Why + do / does / did / is + you / Riya + live, buy, going → Where does Riya live?"
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "When 'who' or 'what' is the one doing the action, don't add 'do', 'does' or 'did'. Keep the normal sentence order: Who made this kheer? What happened? (not Who did make, What did happen)."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Are you ready for the exam?"
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Does Arjun play cricket?"
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Why did you miss the metro?"
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "How much does this book cost?"
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Who made this kheer?"
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "In Hindi we just add 'kya' and keep the same order. In English we change the order: 'You are coming?' becomes 'Are you coming?', and 'Where you are going?' becomes 'Where are you going?'"
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "After 'do', 'does' or 'did', the action word has no '-s' and no past form. Say 'Did you see?', not 'Did you saw?', and 'Does he work?', not 'Does he works?'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ you like mangoes?",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "With 'you', and 'like' as the action word, the question starts with 'Do': Do you like?",
+   "wrong": {
+    "B": "'Does' is for 'he', 'she', 'it'. With 'you', use 'Do'.",
+    "C": "'Are' can't go with a simple action word such as 'like'. Ask with 'Do'.",
+    "D": "'Is' is for 'he', 'she', 'it', and it can't go with 'like'. Use 'Do'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ she live in Kolkata?",
+   "options": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "'She' is one person, and 'live' is a simple action word, so the question starts with 'Does'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. With 'she', use 'Does'.",
+    "C": "'Is' can't go with a simple action word like 'live'. Ask with 'Does'.",
+    "D": "'Are' is for 'you', 'we', 'they', and it can't go with 'live'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ they at home yesterday?",
+   "options": [
+    "Did",
+    "Was",
+    "Are",
+    "Were"
+   ],
+   "answer": "D",
+   "why": "There is no action word, 'yesterday' is past, and 'they' are more than one, so we ask with 'Were'.",
+   "wrong": {
+    "A": "'Did' needs an action word after 'they', like 'go'. Here there is only 'at home'.",
+    "B": "'Was' is for 'I', 'he', 'she', 'it'. 'They' are more than one, so use 'Were'.",
+    "C": "'Are' is for now. 'Yesterday' is past, so use 'Were'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Where ___ you go last Sunday?",
+   "options": [
+    "do",
+    "did",
+    "does",
+    "were"
+   ],
+   "answer": "B",
+   "why": "'Last Sunday' is past, so we ask with 'did', and 'go' stays simple: Where did you go?",
+   "wrong": {
+    "A": "'do' is for now or habits. 'Last Sunday' is past, so use 'did'.",
+    "C": "'does' is for 'he', 'she', 'it' and for now. With 'you' in the past, use 'did'.",
+    "D": "'were' can't go with a simple action word like 'go'. Ask with 'did'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Does Arjun ___ English well?",
+   "options": [
+    "speak",
+    "speaks",
+    "spoke",
+    "speaking"
+   ],
+   "answer": "A",
+   "why": "After 'does', the action word stays simple, with no '-s': Does Arjun speak?",
+   "wrong": {
+    "B": "'speaks' has an extra '-s'. 'Does' already carries it, so say 'speak'.",
+    "C": "'spoke' is the past form. After 'does', use the simple form: 'speak'.",
+    "D": "'speaking' needs 'is' before it. After 'does', use the simple form."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ is your favourite cricketer?",
+   "options": [
+    "Where",
+    "When",
+    "Who",
+    "Why"
+   ],
+   "answer": "C",
+   "why": "Your favourite cricketer is a person, so we ask with 'Who'.",
+   "wrong": {
+    "A": "'Where' asks about a place. A cricketer is a person.",
+    "B": "'When' asks about a time. Here we ask about a person.",
+    "D": "'Why' asks for a reason. Here we want to know which person."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ does the train leave? — At 6:30.",
+   "options": [
+    "Where",
+    "When",
+    "Who",
+    "Which"
+   ],
+   "answer": "B",
+   "why": "The answer is a time ('at 6:30'), so we ask with 'When'.",
+   "wrong": {
+    "A": "'Where' asks about a place, like a platform. The answer is a time.",
+    "C": "'Who' asks about a person. The answer here is a time.",
+    "D": "'Which' needs a thing after it, like 'which train'. The answer is a time."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "How ___ does this book cost?",
+   "options": [
+    "many",
+    "much",
+    "long",
+    "far"
+   ],
+   "answer": "B",
+   "why": "This asks about the price, and for a price we say 'How much': How much does it cost?",
+   "wrong": {
+    "A": "'How many' is for things we count, like books. For a price, say 'How much'.",
+    "C": "'How long' asks about time, not price.",
+    "D": "'How far' asks about distance, not price."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where you are going?",
+    "Where you going are?",
+    "Where going are you?",
+    "Where are you going?"
+   ],
+   "answer": "D",
+   "why": "In a question, 'are' comes before 'you', then the '-ing' word: Where are you going?",
+   "wrong": {
+    "A": "This keeps the Hindi order. In an English question, 'are' comes before 'you'.",
+    "B": "'are' can't go at the end. Put it right after 'Where', before 'you'.",
+    "C": "'going' comes after 'you', not before. The order is 'Where', 'are', 'you', 'going'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "What did Riya buy at the market?",
+    "What did Riya bought at the market?",
+    "What Riya bought at the market?",
+    "What does Riya bought at the market?"
+   ],
+   "answer": "A",
+   "why": "For the past, put 'did' before Riya, and the action word stays simple: What did Riya buy?",
+   "wrong": {
+    "B": "'bought' shows the past twice. After 'did', use the simple form: 'buy'.",
+    "C": "This keeps the Hindi order. English needs 'did' before Riya.",
+    "D": "'does' is for now, and 'bought' is past. Use 'did' with 'buy'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Does your brother works in Delhi?",
+   "options": [
+    "Does",
+    "brother",
+    "works",
+    "Delhi"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', which already carries the '-s', so the action word stays simple: 'work'.",
+   "wrong": {
+    "A": "'Does' is right for your brother, one person. Look at the action word after it.",
+    "B": "'brother' is fine: he is the person we ask about. Check 'works'.",
+    "D": "'Delhi' is fine: it says where. Look at 'works'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Did you saw the new film?",
+   "options": [
+    "Did",
+    "saw",
+    "new",
+    "film"
+   ],
+   "answer": "B",
+   "why": "'Did' already shows the past, so the action word stays simple: Did you see?",
+   "wrong": {
+    "A": "'Did' is right for a question about the past. The problem is the next action word.",
+    "C": "'new' is fine: it describes the film. Look at 'saw'.",
+    "D": "'film' is fine: it is what you saw. Check the action word after you."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Do Riya and Arjun lives near the school?",
+   "options": [
+    "Do",
+    "and",
+    "lives",
+    "school"
+   ],
+   "answer": "C",
+   "why": "Riya and Arjun are two people, so we ask with 'Do', and the action word has no '-s': 'live'.",
+   "wrong": {
+    "A": "'Do' is right for two people. Look at the action word after their names.",
+    "B": "'and' is fine: it joins the two names. Check 'lives'.",
+    "D": "'school' is fine: it says where. Look at 'lives'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'I live in Lucknow.'",
+   "options": [
+    "Where do you live?",
+    "Where you live?",
+    "Where does you live?",
+    "Where are you live?"
+   ],
+   "answer": "A",
+   "why": "The answer gives a place, so we ask 'Where', then 'do' before 'you', and 'live' stays simple.",
+   "wrong": {
+    "B": "This keeps the Hindi order. English needs 'do' before 'you'.",
+    "C": "'does' is for 'he', 'she', 'it'. With 'you', use 'do'.",
+    "D": "'are' can't go with a simple action word like 'live'. Use 'do'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'तुमने नाश्ते में क्या खाया?'",
+   "options": [
+    "What you ate for breakfast?",
+    "What did you eat for breakfast?",
+    "What did you ate for breakfast?",
+    "What do you eat for breakfast?"
+   ],
+   "answer": "B",
+   "why": "'Khaya' is about the past, so we ask with 'did', and 'eat' stays simple: What did you eat?",
+   "wrong": {
+    "A": "This keeps the Hindi order. For the past, English needs 'did' before 'you'.",
+    "C": "'did' with 'ate' shows the past twice. After 'did', use 'eat'.",
+    "D": "'do you eat' asks about a habit now. 'Khaya' is about the past."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ your mother make idlis on Sundays?",
+   "options": [
+    "Do",
+    "Is",
+    "Does"
+   ],
+   "answer": "C",
+   "why": "Your mother is one person ('she'), and 'make' is a simple action word, so the question starts with 'Does'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. Your mother is 'she', so use 'Does'.",
+    "B": "'Is' can't go with a simple action word like 'make'. Ask with 'Does'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ the chai ready yet?",
+   "options": [
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": "C",
+   "why": "There is no action word here, only 'ready', and the chai is one thing, so we ask with 'Is'.",
+   "wrong": {
+    "A": "'Does' needs an action word after it, like 'make' or 'taste'. Here there is only 'ready'.",
+    "B": "'Are' is for 'you', 'we', 'they' or many things. The chai is one thing."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ is the salt? — In the blue box on the shelf.",
+   "options": [
+    "Where",
+    "Who",
+    "When"
+   ],
+   "answer": "A",
+   "why": "The answer is a place ('in the blue box'), so we ask with 'Where'.",
+   "wrong": {
+    "B": "'Who' asks about a person. The answer here is a place.",
+    "C": "'When' asks about a time. 'In the blue box' is a place."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "How ___ onions do we need for the biryani?",
+   "options": [
+    "many",
+    "much",
+    "long"
+   ],
+   "answer": "A",
+   "why": "Onions can be counted (one onion, two onions), so we ask 'How many'.",
+   "wrong": {
+    "B": "'How much' is for things we don't count one by one, like oil. Onions are counted.",
+    "C": "'How long' asks about time, like how long it cooks. Here we count onions."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did you added salt to the dal?",
+    "Did you adding salt to the dal?",
+    "Do you added salt to the dal?",
+    "Did you add salt to the dal?"
+   ],
+   "answer": "D",
+   "why": "'Did' already shows the past, so the action word stays simple, and 'did' comes before 'you': Did you add?",
+   "wrong": {
+    "A": "'added' shows the past twice. After 'did', use the simple form: 'add'.",
+    "B": "'adding' needs 'is' or 'are' before it. After 'did', use the simple form: 'add'.",
+    "C": "'Do' is for now, and 'added' is past. For the past, use 'did' with 'add'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Does Imran cooks biryani for every family function?",
+   "options": [
+    "Does",
+    "Imran",
+    "cooks",
+    "function"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', which already carries the '-s', so the action word stays simple: 'cook'.",
+   "wrong": {
+    "A": "'Does' is right for Imran, one person. Look at the action word after his name.",
+    "B": "'Imran' is fine: he is the person we ask about. Check 'cooks'.",
+    "D": "'function' is fine: it says when he cooks. Look at 'cooks'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Who ___ this delicious kheer? — My grandmother did.",
+   "options": [
+    "did made",
+    "make",
+    "made"
+   ],
+   "answer": "C",
+   "why": "'Who' asks about the cook, the one doing the action, so we don't add 'did'. Just use the past form: 'made'.",
+   "wrong": {
+    "A": "'did made' shows the past twice. And 'who' is the cook here, the doer, so no 'did'.",
+    "B": "'make' doesn't show the past, but the answer 'did' does. Use the past form: 'made'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'I usually cook dinner at eight.'",
+   "options": [
+    "What time you usually cook dinner?",
+    "What time do you usually cooking dinner?",
+    "What time are you usually cook dinner?",
+    "What time do you usually cook dinner?"
+   ],
+   "answer": "D",
+   "why": "The answer gives a time, so we ask 'What time', then 'do' before 'you', and 'cook' stays simple.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'do' before 'you'.",
+    "B": "After 'do', the action word stays simple: 'cook', not 'cooking'.",
+    "C": "'are' can't go with a simple action word like 'cook'. A habit takes 'do'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ you use UPI to pay at shops?",
+   "options": [
+    "Does",
+    "Do",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "With 'you', and 'use' as the action word, the question starts with 'Do'.",
+   "wrong": {
+    "A": "'Does' is for 'he', 'she', 'it'. With 'you', use 'Do'.",
+    "C": "'Are' can't go with a simple action word like 'use'. Ask with 'Do'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ your laptop working now?",
+   "options": [
+    "Is",
+    "Does",
+    "Do"
+   ],
+   "answer": "A",
+   "why": "'Working' is an '-ing' word, and the laptop is one thing, so the question starts with 'Is'.",
+   "wrong": {
+    "B": "'Does' goes with a simple action word (Does it work?). With 'working', use 'Is'.",
+    "C": "'Do' is for 'I', 'you', 'we', 'they' and a simple action word. Here we have 'working'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ app do you use for online classes?",
+   "options": [
+    "Which",
+    "Who",
+    "Where"
+   ],
+   "answer": "A",
+   "why": "We choose one app from many, and 'app' comes right after the blank, so we ask 'Which app'.",
+   "wrong": {
+    "B": "'Who' asks about a person. An app is a thing.",
+    "C": "'Where' asks about a place, and it can't go right before 'app'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Did your brother fixed the Wi-Fi router yesterday?",
+   "options": [
+    "Did",
+    "brother",
+    "fixed",
+    "yesterday"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: 'fix'.",
+   "wrong": {
+    "A": "'Did' is right: 'yesterday' is past. The problem is the next action word.",
+    "B": "'brother' is fine: he is the person we ask about. Look at 'fixed'.",
+    "D": "'yesterday' is fine: it shows the past, which 'did' already marks. Check 'fixed'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How this robot knows my name?",
+    "How does this robot knows my name?",
+    "How do this robot know my name?",
+    "How does this robot know my name?"
+   ],
+   "answer": "D",
+   "why": "After 'How', put 'does' before 'this robot', and the action word stays simple: 'know'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'does' before 'this robot'.",
+    "B": "After 'does', the '-s' comes off the action word: 'know', not 'knows'.",
+    "C": "'do' is for 'I', 'you', 'we', 'they'. This robot is 'it', so use 'does'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ can I reset my password? — Click 'Forgot password' on the login page.",
+   "options": [
+    "Why",
+    "How",
+    "Who"
+   ],
+   "answer": "B",
+   "why": "The answer explains the way to do it (click 'Forgot password'), so we ask with 'How'.",
+   "wrong": {
+    "A": "'Why' asks for a reason. The answer here is a way to do it.",
+    "C": "'Who' asks about a person. The answer tells us the way to do it."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Who ___ the first message in our class WhatsApp group? — Tenzin did.",
+   "options": [
+    "sent",
+    "did sent",
+    "send"
+   ],
+   "answer": "A",
+   "why": "'Who' asks about the sender, the one doing the action, so we don't add 'did'. Just use the past form: 'sent'.",
+   "wrong": {
+    "B": "'did sent' shows the past twice. And 'who' is the sender here, so no 'did'.",
+    "C": "'send' doesn't show the past, but the answer 'did' does. Use the past form: 'sent'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "What means AI?",
+    "What does AI means?",
+    "What is AI mean?",
+    "What does AI mean?"
+   ],
+   "answer": "D",
+   "why": "Here 'what' is the meaning, not the doer, so 'does' comes before 'AI', and 'mean' stays simple.",
+   "wrong": {
+    "A": "Here 'what' is not the doer: it is the meaning. So English needs 'does' before 'AI'.",
+    "B": "After 'does', the '-s' comes off the action word: 'mean', not 'means'.",
+    "C": "'is' can't go with a simple action word like 'mean'. Ask with 'does'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ you free for a phone interview tomorrow?",
+   "options": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "answer": "C",
+   "why": "There is no action word, only 'free', and with 'you' we use 'Are'.",
+   "wrong": {
+    "A": "'Do' needs an action word after 'you', like 'come' or 'have'. Here there is only 'free'.",
+    "B": "'Is' is for 'he', 'she', 'it'. With 'you', use 'Are'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ you have any questions for us?",
+   "options": [
+    "Are",
+    "Do",
+    "Does"
+   ],
+   "answer": "B",
+   "why": "With 'you', and 'have' as the action word, the question starts with 'Do'.",
+   "wrong": {
+    "A": "'Are' can't go with a simple action word like 'have'. Ask with 'Do'.",
+    "C": "'Does' is for 'he', 'she', 'it'. With 'you', use 'Do'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ do you want to join our company? — I want to grow in sales.",
+   "options": [
+    "Where",
+    "Why",
+    "When"
+   ],
+   "answer": "B",
+   "why": "The answer gives a reason ('I want to grow in sales'), so we ask with 'Why'.",
+   "wrong": {
+    "A": "'Where' asks about a place. The answer here is a reason.",
+    "C": "'When' asks about a time. The answer gives a reason."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "How ___ have you worked at your current job? — For three years.",
+   "options": [
+    "much",
+    "many",
+    "long"
+   ],
+   "answer": "C",
+   "why": "The answer is a length of time ('for three years'), so we ask 'How long'.",
+   "wrong": {
+    "A": "'How much' asks about an amount or a price, not a length of time.",
+    "B": "'How many' needs a thing we count after it, like 'how many years'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Why does Ananya wants to leave her current job?",
+   "options": [
+    "Why",
+    "does",
+    "wants",
+    "current"
+   ],
+   "answer": "C",
+   "why": "The question already has 'does', which carries the '-s', so the action word stays simple: 'want'.",
+   "wrong": {
+    "A": "'Why' is fine: it asks for her reason. Look at the action word after Ananya.",
+    "B": "'does' is right for Ananya, one person. The problem is the '-s' after it.",
+    "D": "'current' is fine: it says which job. Check 'wants'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "What are your strengths?",
+    "What your strengths are?",
+    "What is your strengths?"
+   ],
+   "answer": "A",
+   "why": "'Strengths' means more than one, so we use 'are', and 'are' comes before 'your strengths'.",
+   "wrong": {
+    "B": "This keeps the Hindi order. In a question, 'are' comes before 'your strengths'.",
+    "C": "'is' is for one thing. 'Strengths' are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'I heard about this job from a friend.'",
+   "options": [
+    "How you heard about this job?",
+    "How did you heard about this job?",
+    "How do you heard about this job?",
+    "How did you hear about this job?"
+   ],
+   "answer": "D",
+   "why": "The answer is about the past, so we ask 'How did you', then the simple form: 'hear'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. For the past, English needs 'did' before 'you'.",
+    "B": "'did' already shows the past, so the action word stays simple: 'hear'.",
+    "C": "'do' is for now, and 'heard' is past. For the past, use 'did' with 'hear'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Who ___ you for this interview? — Ms Kaur from HR did.",
+   "options": [
+    "called",
+    "did called",
+    "does call"
+   ],
+   "answer": "A",
+   "why": "'Who' asks about the caller, the one doing the action, so we don't add 'did'. Just use the past form: 'called'.",
+   "wrong": {
+    "B": "'did called' shows the past twice. And 'who' is the caller here, so no 'did'.",
+    "C": "'does call' talks about now, but the answer 'did' shows the past."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ plants need sunlight to make food?",
+   "options": [
+    "Does",
+    "Do",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "Plants are more than one ('they'), and 'need' is a simple action word, so we ask with 'Do'.",
+   "wrong": {
+    "A": "'Does' is for one thing. Plants are more than one, so use 'Do'.",
+    "C": "'Are' can't go with a simple action word like 'need'. Ask with 'Do'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ the Moon bigger than the Earth?",
+   "options": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "There is no action word, only 'bigger', and the Moon is one thing, so we ask with 'Is'.",
+   "wrong": {
+    "A": "'Does' needs an action word after the Moon. Here there is only 'bigger'.",
+    "C": "'Are' is for more than one thing. The Moon is one, so use 'Is'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ did ISRO launch Chandrayaan-3? — In July 2023.",
+   "options": [
+    "Where",
+    "Who",
+    "When"
+   ],
+   "answer": "C",
+   "why": "The answer is a time ('in July 2023'), so we ask with 'When'.",
+   "wrong": {
+    "A": "'Where' asks about a place, like Sriharikota. The answer is a time.",
+    "B": "'Who' asks about a person. The answer here is a time."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "How ___ bones are there in an adult's body? — 206.",
+   "options": [
+    "many",
+    "much",
+    "long"
+   ],
+   "answer": "A",
+   "why": "Bones can be counted, and the answer is a number, so we ask 'How many'.",
+   "wrong": {
+    "B": "'How much' is for things we don't count one by one, like water. Bones are counted.",
+    "C": "'How long' asks about time or length, not a number of things."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Did the scientists found water on the Moon?",
+   "options": [
+    "Did",
+    "scientists",
+    "found",
+    "Moon"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: 'find'.",
+   "wrong": {
+    "A": "'Did' is right for a question about the past. Look at the next action word.",
+    "B": "'scientists' is fine: they are the people we ask about. Check 'found'.",
+    "D": "'Moon' is fine: it says where. Look at 'found'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Why ice floats on water?",
+    "Why does ice floats on water?",
+    "Why do ice float on water?",
+    "Why does ice float on water?"
+   ],
+   "answer": "D",
+   "why": "Ice is one thing ('it'), so after 'Why' we put 'does' before 'ice', and 'float' stays simple.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'does' before 'ice'.",
+    "B": "After 'does', the '-s' comes off the action word: 'float', not 'floats'.",
+    "C": "'do' is for 'I', 'you', 'we', 'they'. Ice is 'it', so use 'does'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "How ___ is the Sun from the Earth? — About 150 million kilometres.",
+   "options": [
+    "far",
+    "long",
+    "much"
+   ],
+   "answer": "A",
+   "why": "The answer is a distance ('150 million kilometres'), so we ask 'How far'.",
+   "wrong": {
+    "B": "'How long' asks about time, like how long a trip takes. The answer is a distance.",
+    "C": "'How much' asks about an amount or a price, not a distance."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? How many planets does our solar system has?",
+   "options": [
+    "many",
+    "planets",
+    "does",
+    "has"
+   ],
+   "answer": "D",
+   "why": "After 'does', the action word stays simple, so 'has' goes back to 'have': does it have.",
+   "wrong": {
+    "A": "'many' is right: planets can be counted. Look at the last action word.",
+    "B": "'planets' is fine: more than one, after 'How many'. Check 'has'.",
+    "C": "'does' is right for our solar system, one thing. The problem is 'has'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ India win the 2011 World Cup?",
+   "options": [
+    "Does",
+    "Did",
+    "Was"
+   ],
+   "answer": "B",
+   "why": "2011 is in the past, and 'win' is a simple action word, so we ask with 'Did'.",
+   "wrong": {
+    "A": "'Does' is for now or habits. 2011 is past, so use 'Did'.",
+    "C": "'Was' can't go with a simple action word like 'win'. For the past, ask with 'Did'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ the players in the nets right now?",
+   "options": [
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "answer": "B",
+   "why": "There is no action word, and the players are more than one, so we ask with 'Are'.",
+   "wrong": {
+    "A": "'Is' is for one person or thing. The players are more than one, so use 'Are'.",
+    "C": "'Do' needs an action word after the players. Here there is none."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ is the captain of your gully cricket team? — Harpreet.",
+   "options": [
+    "Whose",
+    "Where",
+    "Who"
+   ],
+   "answer": "C",
+   "why": "The answer is a person (Harpreet), so we ask with 'Who'.",
+   "wrong": {
+    "A": "'Whose' asks who owns something, like 'whose bat'. Here we want the person.",
+    "B": "'Where' asks about a place. The answer is a person."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Why did the umpire gave him out?",
+   "options": [
+    "Why",
+    "did",
+    "gave",
+    "out"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: 'give'.",
+   "wrong": {
+    "A": "'Why' is fine: it asks for the reason. Look at the action word after umpire.",
+    "B": "'did' is right for a question about the past. The problem is the next action word.",
+    "D": "'out' is fine: it says what the umpire decided. Check 'gave'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "How ___ do you practise in the nets? — Four times a week.",
+   "options": [
+    "often",
+    "much",
+    "long"
+   ],
+   "answer": "A",
+   "why": "The answer says how many times ('four times a week'), so we ask 'How often'.",
+   "wrong": {
+    "B": "'How much' asks about an amount or a price, not how many times.",
+    "C": "'How long' asks about time, like two hours. 'Four times a week' answers 'How often'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Which team winned the IPL last year?",
+    "Which team did won the IPL last year?",
+    "Which team wins the IPL last year?",
+    "Which team won the IPL last year?"
+   ],
+   "answer": "D",
+   "why": "'Which team' is the doer here, so we don't add 'did'. 'Last year' is past, so we use 'won'.",
+   "wrong": {
+    "A": "'winned' is not a word. 'Win' has a special past form: 'won'.",
+    "B": "'did won' shows the past twice. And 'which team' is the doer here, so no 'did'.",
+    "C": "'wins' talks about now or habits, but 'last year' is past."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'Meera bowled the last over.'",
+   "options": [
+    "Who did bowled the last over?",
+    "Who bowl the last over?",
+    "Whom bowled the last over?",
+    "Who bowled the last over?"
+   ],
+   "answer": "D",
+   "why": "We ask about the bowler, the doer, so 'Who' comes first with the past form and no 'did': 'bowled'.",
+   "wrong": {
+    "A": "'did bowled' shows the past twice. 'Who' is the doer, so just use 'bowled'.",
+    "B": "'bowl' is the simple form, but the answer is in the past: 'bowled'.",
+    "C": "'Whom' is for the person an action happens to. The bowler is the doer: 'Who'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Does Kabir and his brother play gully cricket on Sundays?",
+   "options": [
+    "Does",
+    "brother",
+    "play",
+    "Sundays"
+   ],
+   "answer": "A",
+   "why": "Kabir and his brother are two people ('they'), so the question starts with 'Do', not 'Does'.",
+   "wrong": {
+    "B": "'brother' is fine: he is the second person. Look at the first word, which must match two people.",
+    "C": "'play' is right: no '-s' after 'Do' or 'Does'. Look at the first word.",
+    "D": "'Sundays' is fine: it says when they play. Check the first word."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ Priya and Ravi in the same class?",
+   "options": [
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "answer": "B",
+   "why": "There is no action word, and Priya and Ravi are two people, so we ask with 'Are'.",
+   "wrong": {
+    "A": "'Is' is for one person. Priya and Ravi are two, so use 'Are'.",
+    "C": "'Do' needs an action word after the names. Here there is none."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ you go to the college fest last week?",
+   "options": [
+    "Do",
+    "Did",
+    "Were"
+   ],
+   "answer": "B",
+   "why": "'Last week' is past, and 'go' is a simple action word, so we ask with 'Did'.",
+   "wrong": {
+    "A": "'Do' is for now or habits. 'Last week' is past, so use 'Did'.",
+    "C": "'Were' can't go with a simple action word like 'go'. Ask with 'Did'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ is the canteen? — Next to the library.",
+   "options": [
+    "When",
+    "What",
+    "Where"
+   ],
+   "answer": "C",
+   "why": "The answer is a place ('next to the library'), so we ask with 'Where'.",
+   "wrong": {
+    "A": "'When' asks about a time. 'Next to the library' is a place.",
+    "B": "'What' asks about a thing. 'Next to the library' is a place."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "What time ___ the exam start tomorrow?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "A",
+   "why": "The exam is one thing ('it'), and 'start' is a simple action word, so we ask with 'does'.",
+   "wrong": {
+    "B": "'do' is for 'I', 'you', 'we', 'they'. The exam is 'it', so use 'does'.",
+    "C": "'is' can't go with a simple action word like 'start'. Ask with 'does'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Where does your roommates keep their books?",
+   "options": [
+    "does",
+    "roommates",
+    "keep",
+    "their"
+   ],
+   "answer": "A",
+   "why": "Your roommates are more than one ('they'), so the question needs 'do', not 'does'.",
+   "wrong": {
+    "B": "'roommates' is fine: more than one, and 'their' matches it. Look at the word after 'Where'.",
+    "C": "'keep' is right: no '-s' after 'do' or 'does'. Look at the word before 'your'.",
+    "D": "'their' is fine: it matches 'roommates'. Check the word after 'Where'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Who your favourite teacher is?",
+    "Who is your favourite teacher?",
+    "Who are your favourite teacher?"
+   ],
+   "answer": "B",
+   "why": "'Who' comes first, then 'is', because your favourite teacher is one person.",
+   "wrong": {
+    "A": "This keeps the Hindi order. In a question, 'is' comes right after 'Who'.",
+    "C": "'are' is for more than one. Your favourite teacher is one person: 'is'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'The project is due on Friday.'",
+   "options": [
+    "When the project is due?",
+    "When does the project due?",
+    "Where is the project due?",
+    "When is the project due?"
+   ],
+   "answer": "D",
+   "why": "The answer is a day (Friday), so we ask 'When', then 'is' before 'the project'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. In a question, 'is' comes before 'the project'.",
+    "B": "'due' is not an action word, so we don't use 'does'. Use 'is'.",
+    "C": "'Where' asks about a place. The answer here is a day."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? What did you and Fatima studied for the chemistry test?",
+   "options": [
+    "did",
+    "Fatima",
+    "studied",
+    "test"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: 'study'.",
+   "wrong": {
+    "A": "'did' is right for a question about the past. Look at the next action word.",
+    "B": "'Fatima' is fine: she is one of the people we ask about. Check 'studied'.",
+    "D": "'test' is fine: it says what they studied for. Look at 'studied'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ you join the meeting at 3 o'clock?",
+   "options": [
+    "Can",
+    "Does",
+    "Are"
+   ],
+   "answer": "A",
+   "why": "To ask if someone is able to, put 'can' before 'you', and 'join' stays simple.",
+   "wrong": {
+    "B": "'Does' is for 'he', 'she', 'it'. It can't go with 'you'.",
+    "C": "'Are' can't go with a simple action word like 'join'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ the meeting at 10 or at 11?",
+   "options": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "There is no action word, and the meeting is one thing, so we ask with 'Is'.",
+   "wrong": {
+    "A": "'Does' needs an action word after the meeting. Here there is none.",
+    "C": "'Are' is for more than one thing. The meeting is one, so use 'Is'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ did you take leave last Monday? — I had a fever.",
+   "options": [
+    "When",
+    "Where",
+    "Why"
+   ],
+   "answer": "C",
+   "why": "The answer gives a reason ('I had a fever'), so we ask with 'Why'.",
+   "wrong": {
+    "A": "'When' asks about a time. The answer gives a reason.",
+    "B": "'Where' asks about a place. The answer gives a reason."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "___ Mr Joseph be in the office tomorrow?",
+   "options": [
+    "Will",
+    "Does",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "'Tomorrow' is the future, and 'be' comes after the name, so we ask with 'Will'.",
+   "wrong": {
+    "B": "'Does' can't go before 'be'. For tomorrow, ask with 'Will'.",
+    "C": "'Is' can't go before another 'be'. For tomorrow, use 'Will'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Has the team finish the client presentation?",
+   "options": [
+    "Has",
+    "team",
+    "finish",
+    "presentation"
+   ],
+   "answer": "C",
+   "why": "After 'has', we use the third form of the verb, the one that goes after 'have': 'finished'.",
+   "wrong": {
+    "A": "'Has' is right for the team, one group. Look at the action word after it.",
+    "B": "'team' is fine: it is the group we ask about. Check 'finish'.",
+    "D": "'presentation' is fine: it is what they made. Look at 'finish'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "How ___ leave do we get in a year? — Twenty-four days.",
+   "options": [
+    "many",
+    "much",
+    "long"
+   ],
+   "answer": "B",
+   "why": "'Leave' (time off work) is not counted one by one, so we ask 'How much leave'.",
+   "wrong": {
+    "A": "'How many' needs things we count, like days. 'Leave' itself is not counted.",
+    "C": "'How long' can't go before 'leave' like this. Ask 'How much leave'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How many people does work in your team?",
+    "How many people works in your team?",
+    "How many people are work in your team?",
+    "How many people work in your team?"
+   ],
+   "answer": "D",
+   "why": "'How many people' are the doers here, so we don't add 'do'. People are many, so 'work' has no '-s'.",
+   "wrong": {
+    "A": "'does' doesn't belong here: the people are the doers, so no 'does'.",
+    "B": "'works' is for one person. People are many, so no '-s': 'work'.",
+    "C": "'are' can't go with a simple action word like 'work'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "___ laptop is this on the meeting table? — It's Tenzin's.",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "A",
+   "why": "The answer shows the owner (Tenzin's), so we ask with 'Whose', then the thing: Whose laptop.",
+   "wrong": {
+    "B": "'Who's' means 'who is'. 'Who is laptop' makes no sense; we need the owner word.",
+    "C": "'Who' asks about a person, but 'laptop' comes right after, so we need the owner word 'Whose'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ the songs in this film good?",
+   "options": [
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "answer": "B",
+   "why": "There is no action word, and the songs are more than one, so we ask with 'Are'.",
+   "wrong": {
+    "A": "'Is' is for one thing. The songs are more than one, so use 'Are'.",
+    "C": "'Do' needs an action word after the songs. Here there is only 'good'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ does the movie start? — At 9:15 tonight.",
+   "options": [
+    "Where",
+    "Why",
+    "When"
+   ],
+   "answer": "C",
+   "why": "The answer is a time ('at 9:15'), so we ask with 'When'.",
+   "wrong": {
+    "A": "'Where' asks about a place, like which hall. The answer is a time.",
+    "B": "'Why' asks for a reason. The answer here is a time."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? Does your sister likes Punjabi songs?",
+   "options": [
+    "Does",
+    "sister",
+    "likes",
+    "songs"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', which already carries the '-s', so the action word stays simple: 'like'.",
+   "wrong": {
+    "A": "'Does' is right for your sister, one person. Look at the action word after her.",
+    "B": "'sister' is fine: she is the person we ask about. Check 'likes'.",
+    "D": "'songs' is fine: it is what she likes. Look at 'likes'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "How ___ is the film? — Almost three hours.",
+   "options": [
+    "long",
+    "much",
+    "far"
+   ],
+   "answer": "A",
+   "why": "The answer is a length of time ('almost three hours'), so we ask 'How long'.",
+   "wrong": {
+    "B": "'How much' asks about an amount or a price, like a ticket.",
+    "C": "'How far' asks about distance. Three hours is a length of time."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where they shot this film?",
+    "Where did they shot this film?",
+    "Where do they shot this film?",
+    "Where did they shoot this film?"
+   ],
+   "answer": "D",
+   "why": "For the past, put 'did' before 'they', and the action word stays simple: Where did they shoot?",
+   "wrong": {
+    "A": "This keeps the Hindi order. For the past, English needs 'did' before 'they'.",
+    "B": "'did' already shows the past, so the action word stays simple: 'shoot'.",
+    "C": "'do' is for now, and 'shot' is past. Use 'did' with 'shoot'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "___ song from the film do you like best?",
+   "options": [
+    "Who",
+    "Which",
+    "Whose"
+   ],
+   "answer": "B",
+   "why": "We choose one song from the songs in the film, so we ask 'Which song'.",
+   "wrong": {
+    "A": "'Who' asks about a person. A song is a thing.",
+    "C": "'Whose' asks who owns something. Here we choose one song from the film."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? What time does the concert begins on Saturday?",
+   "options": [
+    "time",
+    "does",
+    "begins",
+    "Saturday"
+   ],
+   "answer": "C",
+   "why": "The question already has 'does', which carries the '-s', so the action word stays simple: 'begin'.",
+   "wrong": {
+    "A": "'time' is fine: 'What time' asks for the hour. Look at the action word.",
+    "B": "'does' is right for the concert, one thing. The problem is the '-s' after it.",
+    "D": "'Saturday' is fine: it says which day. Check 'begins'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'We are watching a Malayalam thriller.'",
+   "options": [
+    "What you are watching?",
+    "What are you watch?",
+    "What do you watching?",
+    "What are you watching?"
+   ],
+   "answer": "D",
+   "why": "The answer uses 'are watching', so the question puts 'are' before 'you' and keeps 'watching'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. In a question, 'are' comes before 'you'.",
+    "B": "After 'are', the action word needs '-ing': 'watching'.",
+    "C": "'do' can't go with an '-ing' word. Use 'are' with 'watching'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ this train go to Jaipur?",
+   "options": [
+    "Do",
+    "Does",
+    "Is"
+   ],
+   "answer": "B",
+   "why": "This train is one thing ('it'), and 'go' is a simple action word, so we ask with 'Does'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. This train is 'it', so use 'Does'.",
+    "C": "'Is' can't go with a simple action word like 'go'. Ask with 'Does'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ we late for the bus?",
+   "options": [
+    "Are",
+    "Do",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "There is no action word, only 'late', and with 'we' we use 'Are'.",
+   "wrong": {
+    "B": "'Do' needs an action word after 'we'. Here there is only 'late'.",
+    "C": "'Is' is for 'he', 'she', 'it'. With 'we', use 'Are'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ is the nearest railway station? — Near the bus stand.",
+   "options": [
+    "Where",
+    "Who",
+    "When"
+   ],
+   "answer": "A",
+   "why": "The answer is a place ('near the bus stand'), so we ask with 'Where'.",
+   "wrong": {
+    "B": "'Who' asks about a person. The answer here is a place.",
+    "C": "'When' asks about a time. 'Near the bus stand' is a place."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "How ___ does the bus take to reach Ooty? — About four hours.",
+   "options": [
+    "far",
+    "long",
+    "often"
+   ],
+   "answer": "B",
+   "why": "The answer is a length of time ('about four hours'), so we ask 'How long'.",
+   "wrong": {
+    "A": "'How far' asks about distance. Four hours is a length of time.",
+    "C": "'How often' asks how many times. The answer is a length of time."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Where is your parents going for the holidays?",
+   "options": [
+    "is",
+    "parents",
+    "going",
+    "holidays"
+   ],
+   "answer": "A",
+   "why": "Your parents are more than one, so the question needs 'are', not 'is'.",
+   "wrong": {
+    "B": "'parents' is fine: they are the people we ask about. Look at the word after 'Where'.",
+    "C": "'going' is right with 'is' or 'are'. Look at the word after 'Where'.",
+    "D": "'holidays' is fine: it says when. Check the word after 'Where'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "What time the flight leaves?",
+    "What time does the flight leaves?",
+    "What time do the flight leave?",
+    "What time does the flight leave?"
+   ],
+   "answer": "D",
+   "why": "The flight is one thing ('it'), so we put 'does' before it, and 'leave' stays simple.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'does' before the flight.",
+    "B": "After 'does', the '-s' comes off the action word: 'leave', not 'leaves'.",
+    "C": "'do' is for 'I', 'you', 'we', 'they'. The flight is 'it', so use 'does'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "___ you ever been to Kerala?",
+   "options": [
+    "Did",
+    "Are",
+    "Have"
+   ],
+   "answer": "C",
+   "why": "'Ever been' needs 'have' before 'you', because 'been' is the form that goes after 'have'.",
+   "wrong": {
+    "A": "'Did' needs the simple form after it (Did you go?). 'Been' goes with 'have'.",
+    "B": "'Are' can't go before 'been'. 'Been' goes after 'have'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? How many luggage can I take on the flight?",
+   "options": [
+    "many",
+    "luggage",
+    "take",
+    "flight"
+   ],
+   "answer": "A",
+   "why": "'Luggage' is not counted one by one (we don't say 'luggages'), so we ask 'How much luggage'.",
+   "wrong": {
+    "B": "'luggage' is fine: it has no plural (no 'luggages'). The problem is the word before it.",
+    "C": "'take' is right after 'can'. Look at the word after 'How'.",
+    "D": "'flight' is fine: it says where. Check the word after 'How'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "___ I pay with UPI here?",
+   "options": [
+    "Am",
+    "Can",
+    "Does"
+   ],
+   "answer": "B",
+   "why": "To ask if something is possible, put 'can' before 'I', and 'pay' stays simple.",
+   "wrong": {
+    "A": "'Am' can't go with a simple action word like 'pay'.",
+    "C": "'Does' is for 'he', 'she', 'it'. It can't go with 'I'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "___ the vegetables fresh today?",
+   "options": [
+    "Is",
+    "Do",
+    "Are"
+   ],
+   "answer": "C",
+   "why": "There is no action word, and the vegetables are more than one, so we ask with 'Are'.",
+   "wrong": {
+    "A": "'Is' is for one thing. The vegetables are more than one, so use 'Are'.",
+    "B": "'Do' needs an action word after the vegetables. Here there is only 'fresh'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "How ___ is this phone cover? — Two hundred rupees.",
+   "options": [
+    "many",
+    "much",
+    "long"
+   ],
+   "answer": "B",
+   "why": "The answer is a price ('two hundred rupees'), so we ask 'How much'.",
+   "wrong": {
+    "A": "'How many' is for things we count, like covers. For a price, say 'How much'.",
+    "C": "'How long' asks about time or length, not a price."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Did Rohan paid the electricity bill on time?",
+   "options": [
+    "Did",
+    "Rohan",
+    "paid",
+    "time"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: 'pay'.",
+   "wrong": {
+    "A": "'Did' is right for a question about the past. Look at the next action word.",
+    "B": "'Rohan' is fine: he is the person we ask about. Check 'paid'.",
+    "D": "'time' is fine: 'on time' says when. Look at 'paid'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "___ do you save money every month? — I put some in a piggy bank.",
+   "options": [
+    "Why",
+    "How",
+    "Who"
+   ],
+   "answer": "B",
+   "why": "The answer tells us the way ('I put some in a piggy bank'), so we ask with 'How'.",
+   "wrong": {
+    "A": "'Why' asks for a reason. The answer tells us the way, not a reason.",
+    "C": "'Who' asks about a person. The answer tells us the way."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How much money you spend on snacks?",
+    "How many money do you spend on snacks?",
+    "How much money does you spend on snacks?",
+    "How much money do you spend on snacks?"
+   ],
+   "answer": "D",
+   "why": "Money is not counted one by one, so we ask 'How much', then 'do' comes before 'you'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'do' before 'you'.",
+    "B": "'many' is for things we count, like coins. Money takes 'much'.",
+    "C": "'does' is for 'he', 'she', 'it'. With 'you', use 'do'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'I bought these shoes online.'",
+   "options": [
+    "Where you bought these shoes?",
+    "Where did you bought these shoes?",
+    "Where do you buy these shoes?",
+    "Where did you buy these shoes?"
+   ],
+   "answer": "D",
+   "why": "The answer is about the past and a place ('online'), so we ask 'Where did you', then 'buy'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. For the past, English needs 'did' before 'you'.",
+    "B": "'did' already shows the past, so the action word stays simple: 'buy'.",
+    "C": "'do you buy' asks about a habit now. 'Bought' in the answer is past."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Why does the prices go up during Diwali?",
+   "options": [
+    "does",
+    "prices",
+    "go",
+    "Diwali"
+   ],
+   "answer": "A",
+   "why": "The prices are more than one ('they'), so the question needs 'do', not 'does'.",
+   "wrong": {
+    "B": "'prices' is fine: they are the things we ask about. Look at the word after 'Why'.",
+    "C": "'go' is right: no '-s' after 'do' or 'does'. Check the word after 'Why'.",
+    "D": "'Diwali' is fine: it says when. Look at the word after 'Why'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ you do yoga every morning?",
+   "options": [
+    "Are",
+    "Does",
+    "Do"
+   ],
+   "answer": "C",
+   "why": "'Every morning' is a habit, and with 'you' the question starts with 'Do'.",
+   "wrong": {
+    "A": "'Are' can't go with a simple action word like 'do'. Ask with 'Do'.",
+    "B": "'Does' is for 'he', 'she', 'it'. With 'you', use 'Do'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ your father feeling better today?",
+   "options": [
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": "C",
+   "why": "'Feeling' is an '-ing' word, and your father is one person, so the question starts with 'Is'.",
+   "wrong": {
+    "A": "'Does' goes with a simple action word (Does he feel?). With 'feeling', use 'Is'.",
+    "B": "'Are' is for 'you', 'we', 'they'. Your father is one person, so use 'Is'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ should I drink water? — Before and after the run.",
+   "options": [
+    "When",
+    "Who",
+    "Where"
+   ],
+   "answer": "A",
+   "why": "The answer is a time ('before and after the run'), so we ask with 'When'.",
+   "wrong": {
+    "B": "'Who' asks about a person. The answer here is a time.",
+    "C": "'Where' asks about a place. 'Before and after the run' is a time."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "___ did the doctor say about your knee? — It needs rest.",
+   "options": [
+    "Who",
+    "What",
+    "When"
+   ],
+   "answer": "B",
+   "why": "The answer gives the doctor's words ('it needs rest'), so we ask with 'What'.",
+   "wrong": {
+    "A": "'Who' asks about a person. The answer is what the doctor said.",
+    "C": "'When' asks about a time. The answer is what the doctor said."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Do your grandfather walk in the park every evening?",
+   "options": [
+    "Do",
+    "grandfather",
+    "walk",
+    "park"
+   ],
+   "answer": "A",
+   "why": "Your grandfather is one person ('he'), so the question starts with 'Does', and 'walk' stays simple.",
+   "wrong": {
+    "B": "'grandfather' is fine: he is the person we ask about. Look at the first word.",
+    "C": "'walk' is right: no '-s' after 'Do' or 'Does'. Look at the first word.",
+    "D": "'park' is fine: it says where. Check the first word."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Are you go to the gym today?",
+    "Do you going to the gym today?",
+    "Is you going to the gym today?",
+    "Are you going to the gym today?"
+   ],
+   "answer": "D",
+   "why": "With 'you' and the '-ing' word 'going', the question starts with 'Are'.",
+   "wrong": {
+    "A": "After 'are', the action word needs '-ing': 'going'.",
+    "B": "'Do' can't go with an '-ing' word. Use 'Are' with 'going'.",
+    "C": "'Is' is for 'he', 'she', 'it'. With 'you', use 'Are'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'I run five kilometres every day.'",
+   "options": [
+    "How far you run every day?",
+    "How far are you run every day?",
+    "How long do you run every day?",
+    "How far do you run every day?"
+   ],
+   "answer": "D",
+   "why": "The answer is a distance ('five kilometres'), so we ask 'How far', then 'do' before 'you'.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'do' before 'you'.",
+    "B": "'are' can't go with a simple action word like 'run'. Use 'do'.",
+    "C": "'How long' asks about time, like thirty minutes. The answer is a distance."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Have you ever tried yoga, or does you prefer running?",
+   "options": [
+    "Have",
+    "tried",
+    "does",
+    "prefer"
+   ],
+   "answer": "C",
+   "why": "With 'you', the question needs 'do', not 'does': 'do you prefer'.",
+   "wrong": {
+    "A": "'Have' is right: Have you ever tried. Look at the second question.",
+    "B": "'tried' is right after 'have'. Check the word before 'you prefer'.",
+    "D": "'prefer' is right: no '-s' after 'do' or 'does'. Look at the word before 'you'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ your cows give a lot of milk?",
+   "options": [
+    "Does",
+    "Do",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "Your cows are more than one ('they'), and 'give' is a simple action word, so we ask with 'Do'.",
+   "wrong": {
+    "A": "'Does' is for one animal or thing. Your cows are more than one.",
+    "C": "'Are' can't go with a simple action word like 'give'. Ask with 'Do'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ it raining in your village today?",
+   "options": [
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": "C",
+   "why": "'Raining' is an '-ing' word, and with 'it' we use 'Is'.",
+   "wrong": {
+    "A": "'Does' goes with a simple action word (Does it rain?). With 'raining', use 'Is'.",
+    "B": "'Are' is for 'you', 'we', 'they'. With 'it', use 'Is'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ does the village fair start? — Next Monday.",
+   "options": [
+    "When",
+    "Where",
+    "Who"
+   ],
+   "answer": "A",
+   "why": "The answer is a time ('next Monday'), so we ask with 'When'.",
+   "wrong": {
+    "B": "'Where' asks about a place. The answer is a day.",
+    "C": "'Who' asks about a person. The answer here is a day."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "___ the farmers happy with the rain last year?",
+   "options": [
+    "Did",
+    "Were",
+    "Was"
+   ],
+   "answer": "B",
+   "why": "'Last year' is past, there is no action word, and the farmers are many, so we ask with 'Were'.",
+   "wrong": {
+    "A": "'Did' needs an action word after the farmers. Here there is only 'happy'.",
+    "C": "'Was' is for one person or thing. The farmers are more than one."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? When did your grandfather bought this land?",
+   "options": [
+    "When",
+    "grandfather",
+    "bought",
+    "land"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: 'buy'.",
+   "wrong": {
+    "A": "'When' is fine: it asks about a time. Look at the action word.",
+    "B": "'grandfather' is fine: he is the person we ask about. Check 'bought'.",
+    "D": "'land' is fine: it is what he got. Look at 'bought'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Why are the crops dry this year?",
+    "Why the crops are dry this year?",
+    "Why is the crops dry this year?"
+   ],
+   "answer": "A",
+   "why": "The crops are more than one, so we use 'are', and 'are' comes before 'the crops'.",
+   "wrong": {
+    "B": "This keeps the Hindi order. In a question, 'are' comes before 'the crops'.",
+    "C": "'is' is for one thing. The crops are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the question for this answer: 'We sell our wheat at the mandi.'",
+   "options": [
+    "Where you sell your wheat?",
+    "Where does you sell your wheat?",
+    "Where are you sell your wheat?",
+    "Where do you sell your wheat?"
+   ],
+   "answer": "D",
+   "why": "The answer gives a place ('the mandi'), so we ask 'Where', then 'do' before 'you', and 'sell' stays simple.",
+   "wrong": {
+    "A": "This keeps the Hindi order. English needs 'do' before 'you'.",
+    "B": "'does' is for 'he', 'she', 'it'. With 'you', use 'do'.",
+    "C": "'are' can't go with a simple action word like 'sell'. Use 'do'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Who does milks the cows every morning?",
+    "Who milks the cows every morning?",
+    "Who milk the cows every morning?"
+   ],
+   "answer": "B",
+   "why": "'Who' asks about the doer, so we don't add 'does', and 'who' works like 'he' or 'she': 'milks'.",
+   "wrong": {
+    "A": "'does milks' has two '-s' marks, and 'who' is the doer here, so no 'does'.",
+    "C": "'milk' has no '-s', but 'who' works like 'he' or 'she' here, so add '-s'."
+   }
+  }
+ ]
+}

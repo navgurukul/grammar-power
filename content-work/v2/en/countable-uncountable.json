@@ -1,0 +1,1740 @@
+{
+ "id": "countable-uncountable",
+ "topic": {
+  "title": "Advice, Information, Luggage: Uncountable Nouns",
+  "summary": "Nouns we don't count, and how to count them"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Some nouns name a mass or a whole idea, not separate things, so English doesn't count them: 'advice', 'information', 'furniture', 'luggage', 'equipment', 'news', 'homework', 'work', 'knowledge', 'traffic', 'research', 'feedback', 'software', 'money'. They never take 'a' or 'an', and never take '-s', even if we can count them in our own language."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "These nouns take the verb for one thing: The news is good. Your luggage is heavy. To count them, put a word you can count in front: 'a piece of advice', 'an item of news', 'two pieces of furniture', 'a bag of rice', 'three cups of tea'."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "a piece of / two pieces of / some + advice, information, furniture, luggage → The coach gave me a useful piece of advice."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "With nouns we don't count, use 'much', 'a little', 'less' and 'the amount of': 'less money', 'the amount of time'. With nouns we count, use 'many', 'a few', 'fewer' and 'the number of': 'fewer people', 'the number of students'. 'A lot of' works with both."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "less / the amount of + time, money, traffic, and fewer / the number of + people, cars, mistakes → There was less traffic today, so fewer people were late."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "Some nouns change meaning. 'Coffee' (the drink) but 'two coffees' (two cups). 'Hair' on your head, but 'a hair' in the soup (one single hair). 'Experience' (skill from doing a job) but 'an experience' (one event). 'Work' (a job, tasks) but 'a work of art'."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Can you give me some advice about my interview?"
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "The news from the village is good."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "We bought two pieces of furniture for the new flat."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Fewer students came to class because there was so much rain."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Teaching at a village school was an experience I will never forget."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't say 'informations', 'furnitures', 'luggages' or 'an advice'. Say 'some information', 'some furniture', 'my luggage' and 'a piece of advice'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't say 'a good news' or 'the news are'. Say 'good news' and 'the news is'. And for people, say 'fewer people', not 'lesser people'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Nani gave me some useful ___ about making soft rotis.",
+   "options": [
+    "advices",
+    "advice",
+    "advise"
+   ],
+   "answer": "B",
+   "why": "'Advice' can't be counted in English, so after 'some useful' it stays 'advice', with no '-s'.",
+   "wrong": {
+    "A": "'Advice' is never counted in English, so it never takes '-s', even for 'many' ideas.",
+    "C": "'advise' is the verb (I advise you). After 'some useful' we need the noun: 'advice'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Please buy two ___ from the kirana shop for the week.",
+   "options": [
+    "rices",
+    "rice",
+    "kilo of rice",
+    "kilos of rice"
+   ],
+   "answer": "D",
+   "why": "'Rice' can't be counted, so to give a number we count something else: 'two kilos of rice'.",
+   "wrong": {
+    "A": "'Rice' is never counted grain by grain, so it never takes '-s'. Count the kilos instead.",
+    "B": "'two rice' puts a number before 'rice', which we can't count. Count kilos or bags.",
+    "C": "After two we need more than one: 'kilos', with '-s' on 'kilo'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The new kitchen ___ very expensive.",
+   "options": [
+    "equipment is",
+    "equipments are",
+    "equipments is"
+   ],
+   "answer": "A",
+   "why": "'Equipment' can't be counted, so it has no '-s' and takes the verb for one thing: 'equipment is'.",
+   "wrong": {
+    "B": "'Equipment' never takes '-s', even when there are 'many' machines. Use it like one thing: 'is'.",
+    "C": "'equipments' has an '-s' that 'equipment' never takes. Keep 'is' and drop the '-s'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The chef shared some informations about the new menu.",
+   "options": [
+    "chef",
+    "shared",
+    "some",
+    "informations"
+   ],
+   "answer": "D",
+   "why": "'Information' can't be counted, so it never takes '-s': 'some information'.",
+   "wrong": {
+    "A": "'chef' is fine: the chef is the person sharing. Look at what he shared.",
+    "B": "'shared' is fine: it tells us what the chef did. Check the word after some.",
+    "C": "'some' works with things we don't count, like some rice. Check the next word."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "There are ___ customers at the dhaba today than yesterday.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer"
+   ],
+   "answer": "C",
+   "why": "'Customers' can be counted one by one, so for a smaller number we say 'fewer customers'.",
+   "wrong": {
+    "A": "'less' goes with things we don't count, like 'less oil'. Customers can be counted.",
+    "B": "'lesser' means lower in value or importance (a lesser-known dish). For a smaller number, say 'fewer'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Two coffee and one tea, please.",
+    "Two coffees and one cup tea, please.",
+    "Two coffees and one tea, please."
+   ],
+   "answer": "C",
+   "why": "When we order drinks, we count cups, so 'coffee' and 'tea' can be counted: 'two coffees', 'one tea'.",
+   "wrong": {
+    "A": "When we order cups, 'coffee' can be counted, so two needs '-s': 'two coffees'.",
+    "B": "'one cup tea' misses 'of'. Say 'one cup of tea', or just 'one tea'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Check the ___ of sugar in this recipe; the kheer is too sweet.",
+   "options": [
+    "number",
+    "amount",
+    "numbers"
+   ],
+   "answer": "B",
+   "why": "'Sugar' can't be counted one grain at a time, so we talk about 'the amount of sugar'.",
+   "wrong": {
+    "A": "'number' is for things we count, like eggs or spoons. 'Sugar' can't be counted.",
+    "C": "'numbers' is for things we count, and more than one list. 'Sugar' is one amount."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence talks about one single hair?",
+   "options": [
+    "Priya has long, black hair.",
+    "Please tie your hair before you cook.",
+    "The cook found a hair in the dal."
+   ],
+   "answer": "C",
+   "why": "'A hair' with 'a' means one single 'hair'. 'Hair' without 'a' means all the 'hair' on a head.",
+   "wrong": {
+    "A": "Here 'hair' means all the 'hair' on her head, so it has no 'a'.",
+    "B": "Here 'hair' means all the 'hair' on your head, which we don't count."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Ravi's startup makes ___ for small shops.",
+   "options": [
+    "software",
+    "softwares",
+    "a software"
+   ],
+   "answer": "A",
+   "why": "'Software' can't be counted, so it has no 'a' and no '-s': 'makes software'.",
+   "wrong": {
+    "B": "'Software' is never counted, so it never takes '-s', even for 'many' programs.",
+    "C": "'Software' can't take 'a'. For one, say 'an app' or 'a software program'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "The latest tech news ___ very exciting today.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'News' looks like more than one, but it is one thing that can't be counted, so it takes 'is'.",
+   "wrong": {
+    "B": "'news' ends in '-s' but means one thing, so it takes 'is', not 'are'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Please give your feedbacks on our new app.",
+   "options": [
+    "feedbacks",
+    "our",
+    "new",
+    "app"
+   ],
+   "answer": "A",
+   "why": "'Feedback' can't be counted, so it never takes '-s': 'your feedback'.",
+   "wrong": {
+    "B": "'our' is fine: it says whose app. Look at the word after your.",
+    "C": "'new' is fine: it describes the app. Look at the word after your.",
+    "D": "'app' is fine: an app can be counted. Look at the word after your."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "My new phone has ___ storage than my old one.",
+   "options": [
+    "less",
+    "fewer",
+    "lesser"
+   ],
+   "answer": "A",
+   "why": "'Storage' can't be counted one by one, so a smaller amount of it is 'less storage'.",
+   "wrong": {
+    "B": "'fewer' goes with things we count, like 'fewer apps'. 'Storage' is an amount.",
+    "C": "'lesser' means lower in value or importance. For a smaller amount, say 'less'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our team did many researches on AI tools.",
+    "Our team did a research on AI tools.",
+    "Our team did a lot of researches on AI tools.",
+    "Our team did a lot of research on AI tools."
+   ],
+   "answer": "D",
+   "why": "'Research' can't be counted, so it takes no 'a' and no '-s'. 'A lot of' works with it.",
+   "wrong": {
+    "A": "'Research' can't be counted, so no '-s' and no 'many'. Say 'a lot of research'.",
+    "B": "'Research' can't take 'a'. Say 'some research' or 'a research project'.",
+    "C": "'Research' never takes '-s', even after 'a lot of'. Say 'a lot of research'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The cyber police gave us ___ about strong passwords.",
+   "options": [
+    "a useful piece of advice",
+    "a useful advice",
+    "useful advices"
+   ],
+   "answer": "A",
+   "why": "'Advice' can't be counted, so for one idea we say 'a piece of advice'.",
+   "wrong": {
+    "B": "'Advice' can't take 'a'. To talk about one, say 'a piece of advice'.",
+    "C": "'Advice' never takes '-s'. Say 'useful advice' or 'a useful piece of advice'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "The ___ of people who pay with UPI has grown a lot this year.",
+   "options": [
+    "number",
+    "amount",
+    "numbers"
+   ],
+   "answer": "A",
+   "why": "'People' can be counted, so we talk about 'the number of people', and it takes 'has'.",
+   "wrong": {
+    "B": "'amount' is for things we don't count, like money or time. People can be counted.",
+    "C": "'numbers' doesn't match 'has'. For one total, say 'the number of people'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our AI chatbot answers less questions than the old one.",
+   "options": [
+    "AI",
+    "chatbot",
+    "answers",
+    "less"
+   ],
+   "answer": "D",
+   "why": "'Questions' can be counted, so for a smaller number we say 'fewer questions', not 'less'.",
+   "wrong": {
+    "A": "'AI' is fine: it says what kind of chatbot. Look at the word before questions.",
+    "B": "'chatbot' is fine: it is one thing doing the action. Look at the word before questions.",
+    "C": "'answers' is fine: the chatbot is one thing, so the verb has '-s'. Check the word after it."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I have two years of ___ in sales and customer service.",
+   "options": [
+    "experiences",
+    "experienced",
+    "experience"
+   ],
+   "answer": "C",
+   "why": "Here 'experience' means skill you got from working, which can't be counted: 'two years of experience'.",
+   "wrong": {
+    "A": "'Experience' meaning skill from doing a job can't be counted, so it takes no '-s'.",
+    "B": "'experienced' describes a person (an experienced manager). After 'two years of' we need the noun."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR manager asked for ___ about my last job.",
+   "options": [
+    "information",
+    "informations",
+    "an information"
+   ],
+   "answer": "A",
+   "why": "'Information' can't be counted, so it takes no 'a' or 'an', and no '-s'.",
+   "wrong": {
+    "B": "'Information' is never counted, so it never takes '-s', even for 'many' details.",
+    "C": "'Information' can't take 'an'. For one detail, say 'a piece of information'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "HR called, and the news are good: I got the job!",
+    "HR called with a good news: I got the job!",
+    "HR called with good news: I got the job!"
+   ],
+   "answer": "C",
+   "why": "'News' can't be counted, so it takes no 'a': 'good news'. It also takes 'is', never are.",
+   "wrong": {
+    "A": "'News' means one thing, so it takes 'is', not 'are': 'the news is good'.",
+    "B": "'News' can't be counted, so it takes no 'a'. Say 'good news' or 'a piece of good news'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? In my last job, I handled all the equipments for the events team.",
+   "options": [
+    "handled",
+    "all",
+    "equipments",
+    "events"
+   ],
+   "answer": "C",
+   "why": "'Equipment' can't be counted, so it never takes '-s', even for 'many' machines: 'all the equipment'.",
+   "wrong": {
+    "A": "'handled' is fine: the job is finished, so the past form fits. Look at what you handled.",
+    "B": "'all the' works with things we don't count too (all the money). Check the next noun.",
+    "D": "'events' is fine: we can count events. Look at the noun after 'all the'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I told the panel that volunteering at a village school was ___ I will never forget.",
+   "options": [
+    "an experience",
+    "experience",
+    "experiences"
+   ],
+   "answer": "A",
+   "why": "Here 'experience' means one event that happened to you, so it can be counted: 'an experience'.",
+   "wrong": {
+    "B": "'Experience' without 'an' means skill from working. Here it is one event, so say 'an experience'.",
+    "C": "'experiences' is more than one, but 'was' points to one event: 'an experience'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I don't have ___ knowledge of accounting, but I learn fast.",
+   "options": [
+    "many",
+    "much",
+    "a few"
+   ],
+   "answer": "B",
+   "why": "'Knowledge' can't be counted, so with not we use 'much': 'not much knowledge'.",
+   "wrong": {
+    "A": "'many' is for things we count, like 'many skills'. 'Knowledge' can't be counted.",
+    "C": "'a few' is for things we count, like 'a few courses'. 'Knowledge' is an amount."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In my last job, I had a lot of works and many responsibilities.",
+    "In my last job, I had many work and many responsibilities.",
+    "In my last job, I had a lot of work and many responsibilities.",
+    "In my last job, I had a lot of work and many responsibility."
+   ],
+   "answer": "C",
+   "why": "'Work' meaning tasks can't be counted: 'a lot of work'. Responsibilities can be counted: 'many responsibilities'.",
+   "wrong": {
+    "A": "'Work' meaning tasks or a job can't be counted, so it takes no '-s'.",
+    "B": "'many' is for things we count. 'Work' here can't be counted, so say 'a lot of work'.",
+    "D": "Responsibility can be counted here, so after 'many' it needs '-s': 'responsibilities'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My last company had about forty staffs.",
+    "My last company had about forty staff member.",
+    "My last company had about forty staff members."
+   ],
+   "answer": "C",
+   "why": "'Staff' means the whole group, so it has no '-s'. To count people, say 'forty staff members'.",
+   "wrong": {
+    "A": "'Staff' means the whole group of workers, so it takes no '-s'. Count 'staff members'.",
+    "B": "After forty we need more than one: 'staff members', with '-s' on 'members'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Science helps us gain ___ about the world around us.",
+   "options": [
+    "knowledges",
+    "knowledge",
+    "a knowledge"
+   ],
+   "answer": "B",
+   "why": "'Knowledge' can't be counted, so after gain it takes no 'a' and no '-s': 'gain knowledge'.",
+   "wrong": {
+    "A": "'Knowledge' is never counted, so it never takes '-s'.",
+    "C": "'Knowledge' here can't take 'a'. Just say 'gain knowledge'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Plants need sunlight, air and ___ to grow.",
+   "options": [
+    "waters",
+    "water",
+    "a water"
+   ],
+   "answer": "B",
+   "why": "'Water' can't be counted one by one, so it takes no 'a' and no '-s'.",
+   "wrong": {
+    "A": "'Water' is never counted, so it takes no '-s'. We measure it: 'a litre of water'.",
+    "C": "'Water' can't take 'a'. For a measured amount, say 'a glass of water'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? Our teacher gave us an advice for the science fair.",
+   "options": [
+    "teacher",
+    "an",
+    "advice",
+    "fair"
+   ],
+   "answer": "B",
+   "why": "'Advice' can't be counted, so it never takes 'an'. Say 'some advice' or 'a piece of advice'.",
+   "wrong": {
+    "A": "'teacher' is fine: the teacher is the person giving. Look at the small word before 'advice'.",
+    "C": "'advice' is fine with no '-s'. Check the small word in front of it.",
+    "D": "'fair' is fine: one science fair. Look at the small word before 'advice'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The Arctic gets ___ sunlight in winter than in summer.",
+   "options": [
+    "fewer",
+    "lesser",
+    "less"
+   ],
+   "answer": "C",
+   "why": "'Sunlight' can't be counted one by one, so a smaller amount of it is 'less sunlight'.",
+   "wrong": {
+    "A": "'fewer' goes with things we count, like 'fewer days'. 'Sunlight' is an amount.",
+    "B": "'lesser' means lower in value or importance. For a smaller amount, say 'less'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The weather news ___ that heavy rain is coming to Kerala.",
+   "options": [
+    "say",
+    "are saying",
+    "says"
+   ],
+   "answer": "C",
+   "why": "'News' means one thing, even with its '-s', so the verb is the one for one thing: 'says'.",
+   "wrong": {
+    "A": "'say' is for more than one. 'News' is one thing, so the verb gets '-s': 'says'.",
+    "B": "'are' is for more than one. 'News' takes the verb for one thing."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "For the experiment, leave ___ in a warm, damp place for a week.",
+   "options": [
+    "a slice of bread",
+    "a bread",
+    "one bread"
+   ],
+   "answer": "A",
+   "why": "'Bread' can't be counted, so for one piece we use a counting word: 'a slice of bread'.",
+   "wrong": {
+    "B": "'Bread' can't take 'a'. For one piece, say 'a slice of bread' or 'a loaf of bread'.",
+    "C": "'Bread' can't be counted with numbers. Count slices: 'one slice of bread'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Doctors say we lose about 100 hair every day.",
+    "Doctors say we lose about 100 hairs every day.",
+    "Doctors say we lose about 100 piece of hair every day."
+   ],
+   "answer": "B",
+   "why": "Here 'hair' means single 'hairs' we count one by one, so it takes '-s': '100 hairs'.",
+   "wrong": {
+    "A": "Here we count single 'hairs' one by one, so after 100 'hair' needs '-s'.",
+    "C": "We count single 'hairs' directly, so no 'piece of' is needed: '100 hairs'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? A large amount of students joined the ISRO space quiz this year.",
+   "options": [
+    "amount",
+    "students",
+    "joined",
+    "year"
+   ],
+   "answer": "A",
+   "why": "'Students' can be counted, so we say 'a large number of students'. 'Amount' is for things we don't count.",
+   "wrong": {
+    "B": "'students' is fine: we count students. Look at the word that goes before 'of students'.",
+    "C": "'joined' is fine: this year's quiz is done. Check the word after large.",
+    "D": "'year' is fine: this year's quiz. Check the word after large."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The team's ___ is already on the bus to the airport.",
+   "options": [
+    "luggages",
+    "baggages",
+    "luggage"
+   ],
+   "answer": "C",
+   "why": "'Luggage' means all the bags together and can't be counted, so it takes no '-s' and takes 'is'.",
+   "wrong": {
+    "A": "'Luggage' is never counted, so it never takes '-s', even for 'many' bags.",
+    "B": "'Baggage', like luggage, is never counted, so it never takes '-s'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "There was a lot of ___ near the stadium before the IPL final.",
+   "options": [
+    "traffic",
+    "traffics"
+   ],
+   "answer": "A",
+   "why": "'Traffic' can't be counted, so it takes no '-s': 'a lot of traffic'.",
+   "wrong": {
+    "B": "'Traffic' means all the cars and buses together, so it never takes '-s'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? The coach gave us some advices before the final over.",
+   "options": [
+    "coach",
+    "gave",
+    "some",
+    "advices"
+   ],
+   "answer": "D",
+   "why": "'Advice' can't be counted, so it never takes '-s': 'some advice'.",
+   "wrong": {
+    "A": "'coach' is fine: the coach is the person giving. Look at what he gave.",
+    "B": "'gave' is fine: the giving is finished. Look at what the coach gave.",
+    "C": "'some' works with things we don't count, like some advice. Check the next word."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Our team scored ___ runs than the other team in the powerplay.",
+   "options": [
+    "less",
+    "fewer",
+    "lesser"
+   ],
+   "answer": "B",
+   "why": "'Runs' can be counted one by one, so for a smaller number we say 'fewer runs'.",
+   "wrong": {
+    "A": "'less' goes with things we don't count, like 'less time'. Runs can be counted.",
+    "C": "'lesser' means lower in value or importance. For a smaller number, say 'fewer'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The ___ of money in the IPL auction surprises many fans.",
+   "options": [
+    "amount",
+    "number",
+    "numbers"
+   ],
+   "answer": "A",
+   "why": "'Money' is an amount, not separate things, so we say 'the amount of money'.",
+   "wrong": {
+    "B": "'number' is for things we count, like players. 'Money' is an amount.",
+    "C": "'numbers' is for things we count, and it doesn't match surprises. 'Money' is an amount."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The cricket kit has a bat, pads and other equipments.",
+    "The cricket kit has a bat, pads and other equipment.",
+    "The cricket kit has a bat, pads and another equipment."
+   ],
+   "answer": "B",
+   "why": "'Equipment' can't be counted, so it takes no '-s' and no 'another': 'other equipment'.",
+   "wrong": {
+    "A": "'Equipment' never takes '-s', even for 'many' things: 'other equipment'.",
+    "C": "'another' means one more, but 'equipment' can't be counted. Say 'other equipment'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "The young bowler said that playing in a World Cup was ___.",
+   "options": [
+    "amazing experience",
+    "amazing experiences",
+    "a amazing experience",
+    "an amazing experience"
+   ],
+   "answer": "D",
+   "why": "Here 'experience' means one event in his life, so it can be counted: 'an amazing experience'.",
+   "wrong": {
+    "A": "'Experience' without 'an' means skill from doing a job. One event needs 'an'.",
+    "B": "'experiences' is more than one, but 'was' points to one event.",
+    "C": "Before a vowel sound, like the 'a' in 'amazing', we use 'an', not 'a'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Here is an important news: the match starts at 3 p.m.",
+    "Here are an important news: the match starts at 3 p.m.",
+    "Here is an important piece of news: the match starts at 3 p.m."
+   ],
+   "answer": "C",
+   "why": "'News' can't be counted, so to talk about one item we say 'a piece of news'.",
+   "wrong": {
+    "A": "'News' can't take 'an'. For one item, say 'a piece of news'.",
+    "B": "'News' can't take 'an', and it never takes 'are'. Say 'a piece of news'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We have a lot of ___ to finish before Monday's class.",
+   "options": [
+    "homework",
+    "homeworks",
+    "home works"
+   ],
+   "answer": "A",
+   "why": "'Homework' can't be counted, so it takes no '-s': 'a lot of homework'.",
+   "wrong": {
+    "B": "'Homework' is never counted, so it never takes '-s', even for 'many' tasks.",
+    "C": "'Homework' is one word, and it never takes '-s'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We need to buy ___ for our new hostel room.",
+   "options": [
+    "some furniture",
+    "furnitures",
+    "a furniture"
+   ],
+   "answer": "A",
+   "why": "'Furniture' can't be counted, so it takes no 'a' and no '-s': 'some furniture'.",
+   "wrong": {
+    "B": "'Furniture' is never counted, so it never takes '-s', even for 'many' chairs.",
+    "C": "'Furniture' can't take 'a'. For one thing, say 'a piece of furniture' or 'a chair'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? The library has a lot of informations about old Indian coins.",
+   "options": [
+    "library",
+    "lot",
+    "informations",
+    "coins"
+   ],
+   "answer": "C",
+   "why": "'Information' can't be counted, so it never takes '-s': 'a lot of information'.",
+   "wrong": {
+    "A": "'library' is fine: one place, so has fits. Look at the word after 'a lot of'.",
+    "B": "'a lot of' works with things we don't count too. Check the word after it.",
+    "D": "'coins' is fine: we can count coins. Look at the word after 'a lot of'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "There were ___ students in class today because of the college fest.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer"
+   ],
+   "answer": "C",
+   "why": "'Students' can be counted one by one, so for a smaller number we say 'fewer students'.",
+   "wrong": {
+    "A": "'less' goes with things we don't count, like 'less time'. Students can be counted.",
+    "B": "'lesser' means lower in value or importance. For a smaller number, say 'fewer'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Our professor's ___ very helpful for the project.",
+   "options": [
+    "feedbacks were",
+    "feedback was",
+    "feedbacks was"
+   ],
+   "answer": "B",
+   "why": "'Feedback' can't be counted, so it has no '-s' and takes the verb for one thing: 'feedback was'.",
+   "wrong": {
+    "A": "'Feedback' is never counted, so it takes no '-s', and it takes 'was', not 'were'.",
+    "C": "'feedbacks' has an '-s' that 'feedback' never takes. Keep 'was' and drop the '-s'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A large number of students came to the placement talk.",
+    "A large amount of students came to the placement talk.",
+    "A large number of student came to the placement talk."
+   ],
+   "answer": "A",
+   "why": "'Students' can be counted, so we say 'a large number of students', with '-s'.",
+   "wrong": {
+    "B": "'amount' is for things we don't count, like money. Students can be counted.",
+    "C": "After 'a large number of' we need more than one: 'students'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "In which sentence does paper mean one exam?",
+   "options": [
+    "I need some paper to write my notes on.",
+    "This file is made of paper.",
+    "Our physics paper is on Monday."
+   ],
+   "answer": "C",
+   "why": "Our physics 'paper' means one exam, so here 'paper' can be counted. As a material, it can't.",
+   "wrong": {
+    "A": "Here 'paper' is the material we write on, which we don't count.",
+    "B": "Here 'paper' is the material the file is made of, which we don't count."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? The news about the results are finally on the college website.",
+   "options": [
+    "news",
+    "about",
+    "results",
+    "are"
+   ],
+   "answer": "D",
+   "why": "The subject is the 'news', not the results, and 'news' takes 'is': The news about the results is.",
+   "wrong": {
+    "A": "'news' is fine: it is the subject. Check the verb that goes with it.",
+    "B": "'about' is fine: 'news' about something. Check the verb that goes with 'news'.",
+    "C": "'results' is fine: it says what the news is about. The verb must match 'news'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please send me ___ about tomorrow's meeting by email.",
+   "options": [
+    "the informations",
+    "the information",
+    "an information"
+   ],
+   "answer": "B",
+   "why": "'Information' can't be counted, so it takes no 'a' or 'an', and no '-s': 'the information'.",
+   "wrong": {
+    "A": "'Information' is never counted, so it never takes '-s', even for 'many' details.",
+    "C": "'Information' can't take 'an'. For one detail, say 'a piece of information'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "There ___ a lot of work to finish before the deadline.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'Work' here means tasks to do, which can't be counted, so it takes 'is': There is a lot of work.",
+   "wrong": {
+    "B": "'a lot of' takes 'are' only with things we count. 'Work' here can't be counted, so 'is'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? Our manager asked for feedbacks on the new leave policy.",
+   "options": [
+    "feedbacks",
+    "new",
+    "leave",
+    "policy"
+   ],
+   "answer": "A",
+   "why": "'Feedback' can't be counted, so it never takes '-s': 'asked for feedback'.",
+   "wrong": {
+    "B": "'new' is fine: it describes the policy. Look at the word after 'asked for'.",
+    "C": "'leave' is fine: it says what the policy is about. Look at the word after for.",
+    "D": "'policy' is fine: one policy. Look at the word after 'asked for'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "We have ___ time than we thought, so let's keep the meeting short.",
+   "options": [
+    "less",
+    "fewer",
+    "lesser"
+   ],
+   "answer": "A",
+   "why": "'Time' here is an amount, not separate things, so a smaller amount of it is 'less' time.",
+   "wrong": {
+    "B": "'fewer' goes with things we count, like 'fewer minutes'. 'Time' here is an amount.",
+    "C": "'lesser' means lower in value or importance. For a smaller amount, say 'less'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Lesser people came to the office on Friday.",
+    "Less people came to the office on Friday.",
+    "Fewer people came to the office on Friday."
+   ],
+   "answer": "C",
+   "why": "'People' can be counted, so for a smaller number we say 'fewer people'.",
+   "wrong": {
+    "A": "'lesser' means lower in value, not a smaller number. People can be counted: 'fewer'.",
+    "B": "'less' is for amounts we don't count, like 'less work'. People can be counted."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The new office ___ arrived: ten desks and twenty chairs.",
+   "options": [
+    "furnitures have",
+    "furniture has",
+    "furniture have"
+   ],
+   "answer": "B",
+   "why": "'Furniture' can't be counted, so it has no '-s' and takes the verb for one thing: 'furniture has'.",
+   "wrong": {
+    "A": "'Furniture' is never counted, so it takes no '-s', and it takes 'has', not 'have'.",
+    "C": "'have' is for more than one. 'Furniture' takes the verb for one thing: 'has'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have a lot of works today, so I'll leave late.",
+    "I have a lot of work today, so I'll leave late.",
+    "I have many works today, so I'll leave late."
+   ],
+   "answer": "B",
+   "why": "'Work' here means tasks to do, which can't be counted: a lot of work, with no '-s'.",
+   "wrong": {
+    "A": "'Work' meaning tasks or a job can't be counted, so it takes no '-s'.",
+    "C": "'many' and '-s' are for things we count. 'Work' here can't be counted."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "In which sentence does experience mean one event?",
+   "options": [
+    "Kiran has five years of experience in HR.",
+    "This job needs experience with Excel.",
+    "Our first client visit was a funny experience."
+   ],
+   "answer": "C",
+   "why": "'A funny experience' has 'a', so it means one event. 'Experience' without 'a' means skill from working.",
+   "wrong": {
+    "A": "Here 'experience' means skill from working, so it has no 'a' and can't be counted.",
+    "B": "Here 'experience' means skill from practice, which can't be counted, so no 'a'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The news about the new film ___ everywhere on social media.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'News' looks like more than one, but it is one thing that can't be counted, so it takes 'is'.",
+   "wrong": {
+    "B": "'news' ends in '-s' but means one thing, so it takes 'is', not 'are'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "In the wedding song, the actress wears heavy gold ___.",
+   "options": [
+    "jewelleries",
+    "jewellery"
+   ],
+   "answer": "B",
+   "why": "'Jewellery' can't be counted, so it takes no '-s'. For one item, say 'a piece of jewellery'.",
+   "wrong": {
+    "A": "'Jewellery' means all the pieces together, so it never takes '-s'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? The film shows lovely sceneries of Kashmir and Ladakh.",
+   "options": [
+    "film",
+    "shows",
+    "sceneries",
+    "Kashmir"
+   ],
+   "answer": "C",
+   "why": "'Scenery' means the whole view around you, so it can't be counted: 'lovely scenery'.",
+   "wrong": {
+    "A": "'film' is fine: one film, so shows fits. Look at the word after lovely.",
+    "B": "'shows' is fine: the film is one thing, so it has '-s'. Check the word after lovely.",
+    "D": "'Kashmir' is fine: it names a place. Look at the word after lovely."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "We missed the start of the film because there was ___ traffic.",
+   "options": [
+    "many",
+    "a",
+    "a lot of"
+   ],
+   "answer": "C",
+   "why": "'Traffic' can't be counted, so we say 'a lot of traffic', not 'many traffic' or 'a traffic'.",
+   "wrong": {
+    "A": "'many' is for things we count, like 'many cars'. 'Traffic' can't be counted.",
+    "B": "'Traffic' can't take 'a'. Say 'a lot of traffic' or 'heavy traffic'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The director gave the actors two advices.",
+    "The director gave the actors two advice.",
+    "The director gave the actors two piece of advice.",
+    "The director gave the actors two pieces of advice."
+   ],
+   "answer": "D",
+   "why": "'Advice' can't be counted, so to give a number we say 'two pieces of advice'.",
+   "wrong": {
+    "A": "'Advice' is never counted, so it never takes '-s'. Count pieces: 'two pieces of advice'.",
+    "B": "We can't put a number before 'advice'. Count pieces: 'two pieces of advice'.",
+    "C": "After two we need more than one: 'pieces', with '-s' on 'piece'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The new season of the OTT show has ___ episodes than the first one.",
+   "options": [
+    "less",
+    "fewer",
+    "lesser"
+   ],
+   "answer": "B",
+   "why": "'Episodes' can be counted one by one, so for a smaller number we say 'fewer episodes'.",
+   "wrong": {
+    "A": "'less' goes with things we don't count, like 'less time'. Episodes can be counted.",
+    "C": "'lesser' means lower in value or importance. For a smaller number, say 'fewer'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "The ___ of money spent on this film was over 300 crore rupees.",
+   "options": [
+    "amount",
+    "number",
+    "numbers"
+   ],
+   "answer": "A",
+   "why": "'Money' is an amount, not separate things, so we say 'the amount of money'.",
+   "wrong": {
+    "B": "'number' is for things we count, like actors. 'Money' is an amount.",
+    "C": "'numbers' is for things we count, and it doesn't match 'was'. 'Money' is an amount."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "In which sentence can work be counted?",
+   "options": [
+    "The actors had a lot of work during the shoot.",
+    "This old film is a great work of art.",
+    "The editing work took six months."
+   ],
+   "answer": "B",
+   "why": "'A work of art' means one film or painting, so here 'work' can be counted, with 'a'.",
+   "wrong": {
+    "A": "Here 'work' means tasks to do, which we don't count: 'a lot of work'.",
+    "C": "Here 'work' means the job of editing, which we don't count, so no 'a'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "My ___ too heavy for the rack above the train seat.",
+   "options": [
+    "luggages are",
+    "luggages is",
+    "luggage is"
+   ],
+   "answer": "C",
+   "why": "'Luggage' means all your bags together and can't be counted, so: 'luggage is'.",
+   "wrong": {
+    "A": "'Luggage' is never counted, so it takes no '-s', and it takes 'is', not 'are'.",
+    "B": "'luggages' has an '-s' that 'luggage' never takes. Keep 'is' and drop the '-s'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The guide gave us ___ about the old fort.",
+   "options": [
+    "some information",
+    "an information",
+    "informations"
+   ],
+   "answer": "A",
+   "why": "'Information' can't be counted, so it takes no 'a' or 'an', and no '-s': 'some information'.",
+   "wrong": {
+    "B": "'Information' can't take 'an'. For one detail, say 'a piece of information'.",
+    "C": "'Information' is never counted, so it never takes '-s', even for 'many' details."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? We put all our baggages on the roof of the bus.",
+   "options": [
+    "put",
+    "all",
+    "our",
+    "baggages"
+   ],
+   "answer": "D",
+   "why": "'Baggage', like luggage, can't be counted, so it never takes '-s': 'all our baggage'.",
+   "wrong": {
+    "A": "'put' is fine: its past form is also put. Look at the word after 'all our'.",
+    "B": "'all our' works with things we don't count too (all our money). Check the next word.",
+    "C": "'our' is fine: it says whose bags. Check the word after it."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The road to Munnar is long, but the ___ is beautiful.",
+   "options": [
+    "sceneries",
+    "scenery"
+   ],
+   "answer": "B",
+   "why": "'Scenery' means the whole view, which can't be counted, so it takes no '-s' and takes 'is'.",
+   "wrong": {
+    "A": "'Scenery' means the whole view around you, so it never takes '-s'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "A large ___ of tourists visit Ooty every summer.",
+   "options": [
+    "amount",
+    "numbers",
+    "number"
+   ],
+   "answer": "C",
+   "why": "'Tourists' can be counted, so we say 'a large number of tourists'.",
+   "wrong": {
+    "A": "'amount' is for things we don't count, like money. Tourists can be counted.",
+    "B": "'a large numbers' mixes one and 'many'. Say 'a large number of tourists'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There were less tourists in Goa this monsoon.",
+    "There were fewer tourists in Goa this monsoon.",
+    "There were lesser tourists in Goa this monsoon."
+   ],
+   "answer": "B",
+   "why": "'Tourists' can be counted, so for a smaller number we say 'fewer tourists'.",
+   "wrong": {
+    "A": "'less' is for amounts we don't count, like 'less rain'. Tourists can be counted.",
+    "C": "'lesser' means lower in value, not a smaller number. Tourists can be counted: 'fewer'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Our trip to Goa was short, but we had ___.",
+   "options": [
+    "a lot of fun",
+    "a great fun",
+    "many funs"
+   ],
+   "answer": "A",
+   "why": "'Fun' can't be counted, so it takes no 'a' and no '-s'. 'A lot of' works with it.",
+   "wrong": {
+    "B": "'Fun' can't be counted, so it takes no 'a'. Say 'a lot of fun' or 'great fun'.",
+    "C": "'Fun' is never counted, so no 'many' and no '-s'. Say 'a lot of fun'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have two luggages and one small backpack.",
+    "I have two piece of luggage and one small backpack.",
+    "I have two pieces of luggages and one small backpack.",
+    "I have two pieces of luggage and one small backpack."
+   ],
+   "answer": "D",
+   "why": "'Luggage' can't be counted, so we count pieces: 'two pieces of luggage'. A backpack can be counted.",
+   "wrong": {
+    "A": "'Luggage' is never counted, so no '-s'. Count pieces: 'two pieces of luggage'.",
+    "B": "After two we need more than one: 'pieces', with '-s' on 'piece'.",
+    "C": "'Luggage' never takes '-s', even after 'pieces of'. Count the pieces, not the 'luggage'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I don't have ___ money left after paying the rent.",
+   "options": [
+    "many",
+    "much",
+    "a few"
+   ],
+   "answer": "B",
+   "why": "'Money' can't be counted one by one, so with not we use 'much': 'not much money'.",
+   "wrong": {
+    "A": "'many' is for things we count, like 'many coins'. 'Money' is an amount.",
+    "C": "'a few' is for things we count, like 'a few notes'. 'Money' is an amount."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This week, the ___ on sale in this shop.",
+   "options": [
+    "furniture is",
+    "furnitures are",
+    "furnitures is"
+   ],
+   "answer": "A",
+   "why": "'Furniture' can't be counted, so it has no '-s' and takes the verb for one thing: 'furniture is'.",
+   "wrong": {
+    "B": "'Furniture' is never counted, so it takes no '-s', and it takes 'is', not 'are'.",
+    "C": "'furnitures' has an '-s' that 'furniture' never takes. Keep 'is' and drop the '-s'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? My father gave me an advice about saving money.",
+   "options": [
+    "father",
+    "an",
+    "advice",
+    "saving"
+   ],
+   "answer": "B",
+   "why": "'Advice' can't be counted, so it never takes 'an'. Say 'some advice' or 'a piece of advice'.",
+   "wrong": {
+    "A": "'father' is fine: he is the one giving. Look at the small word before 'advice'.",
+    "C": "'advice' is fine with no '-s'. Check the small word in front of it.",
+    "D": "'saving' is fine: after about we use the '-ing' form. Look at the word before 'advice'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "This month, I spent ___ money on food than last month.",
+   "options": [
+    "fewer",
+    "lesser",
+    "less"
+   ],
+   "answer": "C",
+   "why": "'Money' is an amount, not separate things, so a smaller amount of it is 'less money'.",
+   "wrong": {
+    "A": "'fewer' goes with things we count, like 'fewer meals'. 'Money' is an amount.",
+    "B": "'lesser' means lower in value or importance. For a smaller amount, say 'less'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Don't carry a large ___ of cash when you travel.",
+   "options": [
+    "number",
+    "amount",
+    "numbers"
+   ],
+   "answer": "B",
+   "why": "'Cash' is an amount of money, not separate things, so we say 'a large amount of cash'.",
+   "wrong": {
+    "A": "'number' is for things we count, like notes or coins. 'Cash' is an amount.",
+    "C": "'numbers' is for things we count. 'Cash' is one amount of money."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The news about the price rise are all over the papers.",
+    "The newses about the price rise are all over the papers.",
+    "The news about the price rise were all over the papers.",
+    "The news about the price rise is all over the papers."
+   ],
+   "answer": "D",
+   "why": "'News' can't be counted, so it takes the verb for one thing: 'The news is'.",
+   "wrong": {
+    "A": "'News' means one thing, so it takes 'is', not 'are'.",
+    "B": "'News' never takes another '-s', and it takes 'is', not 'are'.",
+    "C": "'News' takes the verb for one thing: 'is' or 'was', never 'were'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "The café bill shows two ___ at 120 rupees each.",
+   "options": [
+    "coffees",
+    "coffee",
+    "cup coffee"
+   ],
+   "answer": "A",
+   "why": "'Each' shows we are counting cups, so 'coffee' can be counted here: 'two coffees'.",
+   "wrong": {
+    "B": "Here we count cups, and after two we need '-s': 'two coffees'.",
+    "C": "'cup coffee' misses 'of' and '-s'. Say 'two cups of coffee', or 'two coffees'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? We bought lesser vegetables this week because prices went up.",
+   "options": [
+    "bought",
+    "lesser",
+    "vegetables",
+    "prices"
+   ],
+   "answer": "B",
+   "why": "'Vegetables' can be counted, so for a smaller number we say 'fewer vegetables'. 'Lesser' means lower in value.",
+   "wrong": {
+    "A": "'bought' is fine: the buying is finished. Look at the word before vegetables.",
+    "C": "'vegetables' is fine: we count vegetables. Look at the word before it.",
+    "D": "'prices' is fine: more than one price went up. Check the word before vegetables."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor gave me some ___ about my diet.",
+   "options": [
+    "advices",
+    "advise",
+    "advice"
+   ],
+   "answer": "C",
+   "why": "'Advice' can't be counted, so after some it stays 'advice', with no '-s'.",
+   "wrong": {
+    "A": "'Advice' is never counted in English, so it never takes '-s', even for 'many' ideas.",
+    "B": "'advise' is the verb (The doctor advised me). After some we need the noun: 'advice'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Our gym has new ___ for weight training.",
+   "options": [
+    "equipments",
+    "equipment"
+   ],
+   "answer": "B",
+   "why": "'Equipment' can't be counted, so it takes no '-s', even when there are 'many' machines.",
+   "wrong": {
+    "A": "'Equipment' is never counted, so it never takes '-s', even for 'many' machines."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? Drinking more waters every day is good for your skin.",
+   "options": [
+    "Drinking",
+    "waters",
+    "every",
+    "skin"
+   ],
+   "answer": "B",
+   "why": "'Water' can't be counted, so it never takes '-s': 'more water'.",
+   "wrong": {
+    "A": "'Drinking' is fine: the '-ing' form can name an activity. Look at what you drink.",
+    "C": "'every day' is fine: it shows a habit. Check the word after more.",
+    "D": "'skin' is fine: your skin as a whole. Look at the word after more."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "For a healthy heart, try to eat ___ sugar and more fruit.",
+   "options": [
+    "less",
+    "fewer",
+    "lesser"
+   ],
+   "answer": "A",
+   "why": "'Sugar' can't be counted one by one, so a smaller amount of it is 'less sugar'.",
+   "wrong": {
+    "B": "'fewer' goes with things we count, like 'fewer sweets'. 'Sugar' is an amount.",
+    "C": "'lesser' means lower in value or importance. For a smaller amount, say 'less'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Yoga can reduce the ___ of stress you feel at work.",
+   "options": [
+    "number",
+    "numbers",
+    "amount"
+   ],
+   "answer": "C",
+   "why": "'Stress' can't be counted, so we talk about 'the amount of stress'.",
+   "wrong": {
+    "A": "'number' is for things we count, like problems. 'Stress' is an amount.",
+    "B": "'numbers' is for things we count. 'Stress' is one amount, not separate things."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My grandfather's hair are completely white.",
+    "My grandfather's hair is completely white.",
+    "My grandfather's hairs are completely white."
+   ],
+   "answer": "B",
+   "why": "Here 'hair' means all the 'hair' on his head, which can't be counted, so it takes 'is'.",
+   "wrong": {
+    "A": "'Hair' on the head is one mass that we don't count, so it takes 'is', not 'are'.",
+    "C": "'hairs' means single 'hairs' counted one by one. For all the 'hair' on his head, say 'hair is'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "New ___ shows that a short walk after meals helps blood sugar.",
+   "options": [
+    "research",
+    "researches",
+    "a research"
+   ],
+   "answer": "A",
+   "why": "'Research' can't be counted, so it takes no 'a' and no '-s', and the verb shows fits.",
+   "wrong": {
+    "B": "'Research' is never counted, so it takes no '-s'. 'Shows' also needs one thing.",
+    "C": "'Research' can't take 'a'. Say 'new research' or 'a new study'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The doctor had two good news for us.",
+    "The doctor had two good newses for us.",
+    "The doctor had two piece of good news for us.",
+    "The doctor had two pieces of good news for us."
+   ],
+   "answer": "D",
+   "why": "'News' can't be counted, so to give a number we say 'two pieces of news'.",
+   "wrong": {
+    "A": "We can't put a number before 'news'. Count pieces: 'two pieces of news'.",
+    "B": "'News' never takes another '-s'. To count it, say 'two pieces of news'.",
+    "C": "After two we need more than one: 'pieces', with '-s' on 'piece'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmer sold ten ___ at the mandi this morning.",
+   "options": [
+    "rices",
+    "rice",
+    "sack of rice",
+    "sacks of rice"
+   ],
+   "answer": "D",
+   "why": "'Rice' can't be counted, so to give a number we count something else: 'ten sacks of rice'.",
+   "wrong": {
+    "A": "'Rice' is never counted grain by grain, so it never takes '-s'. Count sacks instead.",
+    "B": "'ten rice' puts a number before 'rice', which we can't count. Count sacks or kilos.",
+    "C": "After ten we need more than one: 'sacks', with '-s' on 'sack'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "We get our drinking ___ from the village well.",
+   "options": [
+    "water",
+    "waters"
+   ],
+   "answer": "A",
+   "why": "'Water' can't be counted one by one, so it takes no '-s': 'our drinking water'.",
+   "wrong": {
+    "B": "'Water' is never counted, so it takes no '-s'. We measure it: 'a bucket of water'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? The panchayat shared informations about the new water scheme.",
+   "options": [
+    "informations",
+    "new",
+    "water",
+    "scheme"
+   ],
+   "answer": "A",
+   "why": "'Information' can't be counted, so it never takes '-s': 'shared information'.",
+   "wrong": {
+    "B": "'new' is fine: it describes the scheme. Look at the word after shared.",
+    "C": "'water' is fine: it says what kind of scheme. Look at the word after shared.",
+    "D": "'scheme' is fine: one new scheme. Look at the word after shared."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "With the new tractor, the farm needs ___ workers this year.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer"
+   ],
+   "answer": "C",
+   "why": "'Workers' can be counted one by one, so for a smaller number we say 'fewer workers'.",
+   "wrong": {
+    "A": "'less' goes with things we don't count, like 'less water'. 'Workers' can be counted.",
+    "B": "'lesser' means lower in value or importance. For a smaller number, say 'fewer'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The news from the mandi ___ good: wheat prices are up.",
+   "options": [
+    "are",
+    "is"
+   ],
+   "answer": "B",
+   "why": "'News' looks like more than one, but it is one thing that can't be counted, so it takes 'is'.",
+   "wrong": {
+    "A": "'news' ends in '-s' but means one thing, so it takes 'is', not 'are'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Dadi gave us some good advices about the cows.",
+    "Dadi gave us a good advice about the cows.",
+    "Dadi gave us some good advice about the cows."
+   ],
+   "answer": "C",
+   "why": "'Advice' can't be counted, so it takes no 'a' and no '-s': 'some good advice'.",
+   "wrong": {
+    "A": "'Advice' is never counted, so it never takes '-s'.",
+    "B": "'Advice' can't take 'a'. Say 'some advice' or 'a piece of advice'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "The ___ of rain in our village this monsoon was very low.",
+   "options": [
+    "amount",
+    "number",
+    "numbers"
+   ],
+   "answer": "A",
+   "why": "'Rain' can't be counted one drop at a time, so we talk about 'the amount of rain'.",
+   "wrong": {
+    "B": "'number' is for things we count, like rainy days. 'Rain' is an amount.",
+    "C": "'numbers' is for things we count, and it doesn't fit 'was'. 'Rain' is an amount."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "At the village fair, Ramesh ordered ___ for his friends.",
+   "options": [
+    "three tea",
+    "three cup tea",
+    "three teas"
+   ],
+   "answer": "C",
+   "why": "'For his friends' shows we count cups, so 'tea' can be counted here: 'three teas'.",
+   "wrong": {
+    "A": "Here we count cups, and after three we need '-s': 'three teas'.",
+    "B": "'three cup tea' misses 'of' and '-s'. Say 'three cups of tea', or 'three teas'."
+   }
+  }
+ ]
+}

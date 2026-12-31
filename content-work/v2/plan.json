@@ -1,0 +1,420 @@
+{
+ "levels": [
+  {
+   "n": 1,
+   "name": "Starter",
+   "description": "Nouns, a / an / the, is / am / are, there is, some and any, prepositions."
+  },
+  {
+   "n": 2,
+   "name": "Basic",
+   "description": "Everyday tenses, questions, negatives, instructions, comparing."
+  },
+  {
+   "n": 3,
+   "name": "Everyday",
+   "description": "Have done, used to, modals, agreement, who / which, linking words."
+  },
+  {
+   "n": 4,
+   "name": "Confident",
+   "description": "Passive voice, reported speech, if sentences and more."
+  },
+  {
+   "n": 5,
+   "name": "Fluent",
+   "description": "Should have, I wish, phrasal verbs, choosing the right tense."
+  },
+  {
+   "n": 6,
+   "name": "Polished",
+   "description": "Polite requests, confusing word pairs, formal linking, natural English at work."
+  },
+  {
+   "n": 7,
+   "name": "Advanced",
+   "description": "Questions inside sentences, must be / can't be, uncountable nouns, prepositions after words, suggest / advise, had better."
+  },
+  {
+   "n": 8,
+   "name": "Expert",
+   "description": "Mixed if sentences, -ing clauses, it is said that, Never have I..., It was Riya who..., each / either / neither."
+  }
+ ],
+ "themes": [
+  "kitchen",
+  "tech",
+  "interview",
+  "science",
+  "cricket",
+  "college",
+  "office",
+  "movies",
+  "travel",
+  "money",
+  "health",
+  "village"
+ ],
+ "topics": [
+  {
+   "id": "nouns-pronouns",
+   "level": 1
+  },
+  {
+   "id": "articles",
+   "level": 1
+  },
+  {
+   "id": "be-verbs",
+   "level": 1
+  },
+  {
+   "id": "there-is-are",
+   "level": 1,
+   "new": true,
+   "title": "There Is, There Are",
+   "summary": "Saying that something exists: there is a bus, there are two",
+   "scope": "there is + one thing / uncountable, there are + more than one, there isn't / aren't, Is there...? Are there...?, there was / were, there vs their vs they're is NOT in scope. Hindi 'hai' learners say 'In my village have a school' / 'Is a park near my house'."
+  },
+  {
+   "id": "has-have",
+   "level": 1
+  },
+  {
+   "id": "this-that",
+   "level": 1
+  },
+  {
+   "id": "possessive-s",
+   "level": 1,
+   "new": true,
+   "title": "Riya's Bag: 's and of",
+   "summary": "Showing whose: Riya's phone, my parents' house",
+   "scope": "name/person + 's, plural ending in s + ' (my parents' house), irregular plural + 's (children's), the X of the Y for things (the top of the hill, the name of the film), 's vs is (Riya's here), whose. Indian learners: 'my friend house', 'the house of my uncle' (prefer my uncle's house), apostrophe on plurals 'apple's'."
+  },
+  {
+   "id": "singular-plural",
+   "level": 1
+  },
+  {
+   "id": "some-any-much-many",
+   "level": 1,
+   "new": true,
+   "title": "Some, Any, Much, Many",
+   "summary": "Things you can count and can't: many bottles, much water",
+   "scope": "countable vs uncountable (water, rice, information, money, advice, furniture, luggage, homework), some in positive and offers, any in negatives and questions, much with uncountable, many with countable, a lot of with both, how much / how many, a few / a little. Indian errors: 'informations', 'advices', 'much people', 'luggages'."
+  },
+  {
+   "id": "prepositions-place",
+   "level": 1
+  },
+  {
+   "id": "prepositions-time",
+   "level": 1
+  },
+  {
+   "id": "present-simple",
+   "level": 2
+  },
+  {
+   "id": "present-continuous",
+   "level": 2
+  },
+  {
+   "id": "imperatives",
+   "level": 2,
+   "new": true,
+   "title": "Instructions and Requests",
+   "summary": "Sit down, please wait, don't run, let's go",
+   "scope": "imperative with the simple verb (Open the window), negative Don't + verb (Don't touch), please for politeness, Let's / Let's not for suggestions, Do + verb for emphasis is out of scope. Indian errors: 'Don't to run', 'Please to sit', 'You open the door' as an order, 'Let's to go', 'Not touch'."
+  },
+  {
+   "id": "past-simple",
+   "level": 2
+  },
+  {
+   "id": "past-continuous",
+   "level": 2
+  },
+  {
+   "id": "future-simple",
+   "level": 2
+  },
+  {
+   "id": "questions",
+   "level": 2
+  },
+  {
+   "id": "negatives",
+   "level": 2
+  },
+  {
+   "id": "comparatives",
+   "level": 2
+  },
+  {
+   "id": "ed-ing-adjectives",
+   "level": 2,
+   "new": true,
+   "title": "Bored or Boring?",
+   "summary": "-ed and -ing words: excited, exciting, tired, tiring",
+   "scope": "-ed = how a person feels (bored, interested, tired, excited, confused, surprised, worried, embarrassed), -ing = what causes the feeling (boring, interesting, tiring...). Indian error: 'I am boring' meaning 'I am bored', 'I am very exciting for the trip', 'The film was very bored'."
+  },
+  {
+   "id": "prepositions-movement",
+   "level": 2,
+   "new": true,
+   "title": "To, Into, Across, Through",
+   "summary": "Where things move: go to, get into, walk across",
+   "scope": "to, into, out of, onto, off, across, through, along, up, down, past, towards, from...to; go home (no to), arrive in/at (not arrive to), reach (no to: reach Delhi). Indian errors: 'go to home', 'reach to the station', 'enter into the room', 'get down from the bus' (acceptable in India but get off is standard)."
+  },
+  {
+   "id": "present-perfect",
+   "level": 3
+  },
+  {
+   "id": "present-perfect-continuous",
+   "level": 3
+  },
+  {
+   "id": "past-perfect",
+   "level": 3
+  },
+  {
+   "id": "used-to",
+   "level": 3,
+   "new": true,
+   "title": "Used To",
+   "summary": "Past habits and states: I used to play cricket",
+   "scope": "used to + simple verb for past habits/states that are no longer true, didn't use to, Did you use to...?, would for repeated past actions (not states), contrast with be used to + -ing (accustomed) and get used to briefly at the end. Indian errors: 'I use to go' for the past, 'I am used to go', 'didn't used to', 'I used to going'."
+  },
+  {
+   "id": "modals",
+   "level": 3
+  },
+  {
+   "id": "subject-verb-agreement",
+   "level": 3
+  },
+  {
+   "id": "adverbs",
+   "level": 3
+  },
+  {
+   "id": "too-enough",
+   "level": 3,
+   "new": true,
+   "title": "Too and Enough",
+   "summary": "too hot to drink, old enough to vote",
+   "scope": "too + adjective (+ to do) = more than needed, a problem; adjective + enough; enough + noun; not ... enough; too much / too many; too vs very ('too good' is not praise in standard English). Indian errors: 'The film was too good' as praise, 'enough old', 'too much people', 'He is too tall to touch the ceiling' (logic reversed)."
+  },
+  {
+   "id": "relative-clauses",
+   "level": 3,
+   "new": true,
+   "title": "Who, Which, That, Where",
+   "summary": "Adding information: the girl who won, the bus that goes to Pune",
+   "scope": "who for people, which for things, that for both, where for places, whose for possession, no extra pronoun ('the book which I bought it'), commas with extra information (brief). Indian errors: 'the man which', 'the phone what I bought', 'the place which I was born', repeating the pronoun."
+  },
+  {
+   "id": "conjunctions",
+   "level": 3
+  },
+  {
+   "id": "future-continuous-perfect",
+   "level": 4
+  },
+  {
+   "id": "active-passive",
+   "level": 4
+  },
+  {
+   "id": "causative",
+   "level": 4,
+   "new": true,
+   "title": "Getting Things Done",
+   "summary": "I got my phone repaired; she had her hair cut",
+   "scope": "have / get + thing + third form (I had my bike serviced, I got my eyes tested) when someone else does it for you, in different tenses (am getting, got, will get), make / let / have someone do something (My mother made me eat; let me go). Indian errors: 'I cut my hair' (when a barber did it), 'I got repaired my phone', 'made me to study', 'let me to go'."
+  },
+  {
+   "id": "direct-indirect",
+   "level": 4
+  },
+  {
+   "id": "conditionals",
+   "level": 4
+  },
+  {
+   "id": "gerunds-infinitives",
+   "level": 4
+  },
+  {
+   "id": "question-tags",
+   "level": 4
+  },
+  {
+   "id": "common-mistakes",
+   "level": 4
+  },
+  {
+   "id": "modals-past",
+   "level": 5,
+   "new": true,
+   "title": "Should Have, Could Have, Must Have",
+   "summary": "Regrets, guesses and missed chances in the past",
+   "scope": "should have + third form (regret/advice about the past), shouldn't have, could have (a chance you didn't take, or a possibility), must have (a strong guess about the past), can't have / couldn't have (sure it didn't happen), might have. Indian errors: 'should have went', 'must had', 'I should have to study', using 'should' alone for past regret."
+  },
+  {
+   "id": "wishes",
+   "level": 5,
+   "new": true,
+   "title": "I Wish and If Only",
+   "summary": "Wishing things were different, now and in the past",
+   "scope": "wish + past form for now (I wish I had a bike, I wish I knew), wish + were (I wish I were taller), wish + had + third form for the past (I wish I had studied), wish + would for annoyance (I wish it would stop raining), if only. Indian errors: 'I wish I have', 'I wish I will', 'I wish I studied' for past regret, 'I wish you would be happy' for good wishes (use hope)."
+  },
+  {
+   "id": "phrasal-verbs",
+   "level": 5,
+   "new": true,
+   "title": "Phrasal Verbs",
+   "summary": "look after, give up, find out, run out of",
+   "scope": "Common phrasal verbs and their meanings: look after, look for, look forward to (+ -ing), give up, find out, run out of, turn on/off, put off, set up, come across, take off, get along with, carry on, fill in/out, pick up, call off. Separable vs not (turn it off, not turn off it). Indian errors: 'I am looking forward to meet you', 'turn off it', 'cope up with', 'pick up' meaning answer the phone is fine."
+  },
+  {
+   "id": "choosing-tenses",
+   "level": 5,
+   "new": true,
+   "title": "Which Tense? Putting It Together",
+   "summary": "Choosing between the tenses you know, from clue words",
+   "scope": "Mixed practice choosing between present simple / continuous, past simple / continuous, present perfect / past simple, future forms, past perfect, using time clues (yesterday, since, right now, every day, by the time, already, ago, next week). The rules section is a short map of clue words. Indian errors: present perfect with past time words, continuous for habits and states, simple past in place of past perfect."
+  },
+  {
+   "id": "polite-english",
+   "level": 6,
+   "new": true,
+   "title": "Polite Requests and Offers",
+   "summary": "Could you, would you mind, may I, would you like",
+   "scope": "Could you / Would you + simple verb, Would you mind + -ing, Can I / Could I / May I for permission, Would you like (offer) vs Do you want, I'd like vs I want, polite softeners (please, just, a bit), replying (Sure, Of course, I'm afraid not). Indian errors: 'Would you mind to help', 'Kindly do the needful', 'I want one chai' (blunt), 'Can you please revert'. Grammar first, politeness second."
+  },
+  {
+   "id": "confusing-pairs",
+   "level": 6,
+   "new": true,
+   "title": "Say or Tell? Confusing Pairs",
+   "summary": "say/tell, lend/borrow, bring/take, rise/raise, lose/loose",
+   "scope": "say vs tell (tell someone), speak vs talk, lend vs borrow, bring vs take, rise vs raise, lie vs lay, lose vs loose, its vs it's, your vs you're, there vs their, affect vs effect, advice vs advise, practice vs practise (Indian/British spelling: noun practice, verb practise), fewer vs less, between vs among. Indian errors: 'He told that', 'Can you borrow me your pen', 'I will bring you to the station'."
+  },
+  {
+   "id": "formal-connectors",
+   "level": 6,
+   "new": true,
+   "title": "However, Therefore, Despite",
+   "summary": "Linking ideas in emails, essays and interviews",
+   "scope": "however, therefore, moreover, in addition, as a result, on the other hand, although / even though (+ sentence), despite / in spite of (+ noun or -ing), because vs because of, so that, whereas, unless. Punctuation basics (However, ... ; ...; however,). Indian errors: 'Although ... but ...', 'despite of', 'in spite the rain', 'because of it was raining', 'Inspite'."
+  },
+  {
+   "id": "natural-english",
+   "level": 6,
+   "new": true,
+   "title": "Natural English at Work",
+   "summary": "Instead of 'prepone' or 'do the needful': what to say",
+   "scope": "Common Indian English forms that confuse people outside India, and the standard form: prepone -> bring forward, do the needful -> please do what is needed, revert back -> reply, discuss about -> discuss, cousin brother -> cousin, out of station -> out of town, pass out (graduate) -> graduate, today morning -> this morning, myself Riya -> I'm Riya, I am having a doubt -> I have a question, return back -> return, could you please tell me 'only' emphasis. Keep the tone respectful: Indian English is valid; this lesson is about being understood everywhere, e.g. in interviews and with global teams."
+  },
+  {
+   "id": "embedded-questions",
+   "level": 7,
+   "new": true,
+   "title": "Questions Inside Sentences",
+   "summary": "Can you tell me where the bank is?",
+   "scope": "Questions inside another sentence or polite request keep statement word order: Can you tell me where the bank is? Do you know what time it starts? I don't know what his name is. I wonder if/whether she will come. Yes/no questions use if or whether; no do/does/did inside (Could you tell me when the train left? not 'when did the train leave'). Also after know, remember, understand, explain, ask. Indian errors: 'Can you tell me where is the bank?', 'I don't know what is his name', 'Tell me what did you eat', 'I asked him that where he lives'. Not reported speech tense changes (direct-indirect covers that)."
+  },
+  {
+   "id": "modals-deduction",
+   "level": 7,
+   "new": true,
+   "title": "Must Be, Can't Be, Might Be",
+   "summary": "Making a guess about now from a clue",
+   "scope": "Deduction about the present: must be (sure it's true), can't be (sure it's not true; not 'mustn't be'), might / may / could be (perhaps), and the continuous form (She must be sleeping; he can't be working today). Using the clue in the sentence. Contrast with must for rules (brief). Indian errors: 'He mustn't be at home' for 'can't be', 'She must be knowing', 'It can be true' for 'might be', 'may be' vs 'maybe'. Past deduction (must have) is NOT in scope (modals-past covers it)."
+  },
+  {
+   "id": "countable-uncountable",
+   "level": 7,
+   "new": true,
+   "title": "Advice, Information, Luggage: Uncountable Nouns",
+   "summary": "Nouns we don't count, and how to count them",
+   "scope": "Uncountable nouns: advice, information, furniture, luggage, baggage, equipment, news, homework, work, knowledge, traffic, money, bread, rice, water, research, feedback, software, jewellery, scenery, staff (as group). No a/an, no -s, singular verb (The news is good). Counting them: a piece of advice, an item of news, a bag of rice, two pieces of furniture. much/a little/less vs many/a few/fewer; a lot of for both; amount vs number. Nouns countable in one meaning and not in another (a coffee, two coffees; hair vs a hair; experience vs an experience; work vs a work of art). Indian errors: 'informations', 'furnitures', 'an advice', 'luggages', 'the news are', 'lesser people', 'a good news'."
+  },
+  {
+   "id": "dependent-prepositions",
+   "level": 7,
+   "new": true,
+   "title": "Good At, Interested In: Words That Take a Preposition",
+   "summary": "Which little word comes after an adjective, verb or noun",
+   "scope": "Fixed prepositions after adjectives (good at, interested in, afraid of, proud of, angry with a person / about a thing, married to, responsible for, similar to, different from, famous for, aware of, capable of), verbs (depend on, listen to, wait for, apply for, belong to, agree with someone / on or about something, believe in, congratulate on, insist on, complain about, succeed in, arrive at / in) and nouns (reason for, solution to, interest in, increase in, effect on). Verbs with NO preposition: discuss, enter, reach, marry, request, attend, emphasise. After a preposition, use -ing. Indian errors: 'angry on', 'married with', 'depend of', 'reach to the station', 'enter into the room', 'request for', 'good in maths', 'reason of'."
+  },
+  {
+   "id": "reporting-verbs",
+   "level": 7,
+   "new": true,
+   "title": "Suggest, Advise, Refuse: Reporting Verbs",
+   "summary": "Saying what someone suggested, promised or warned",
+   "scope": "Reporting verbs and their patterns: verb + to (agree, refuse, offer, promise, threaten, decide); verb + person + to (advise, ask, tell, warn, remind, encourage, persuade, invite, order); verb + -ing (suggest, recommend, deny, admit, regret); verb + that (suggest that we..., explain that, insist that, admit that); verb + preposition + -ing (apologise for, insist on, accuse someone of, thank someone for, blame someone for). suggest/recommend never take person + to. Indian errors: 'He suggested me to go', 'She explained me the plan', 'He told to me', 'They insisted to pay', 'I recommend you to try', 'He denied to take it'. Not the basic said/told/asked tense changes (direct-indirect covers that)."
+  },
+  {
+   "id": "had-better-would-rather",
+   "level": 7,
+   "new": true,
+   "title": "Had Better, Would Rather, It's Time",
+   "summary": "Strong advice, preferences and things that should happen now",
+   "scope": "had better + simple verb ('d better, had better not) for strong advice about now or soon, with a warning feeling; would rather + simple verb (I'd rather walk) and would rather + person + past (I'd rather you didn't tell her); would rather ... than; prefer + -ing / to + verb, prefer X to Y, would prefer to; it's time + to-verb, it's (high) time + person + past (It's time we left). Indian errors: 'You had better to go', 'You better go' in writing, 'I would rather to stay', 'I prefer tea than coffee', 'It's time we leave', 'had better' for the past."
+  },
+  {
+   "id": "mixed-conditionals",
+   "level": 8,
+   "new": true,
+   "title": "Mixed If Sentences and Unless, In Case",
+   "summary": "If sentences that mix past and present, and other ways to say if",
+   "scope": "Mixed conditionals: past condition, present result (If I had taken the job, I would be in Mumbai now); present condition, past result (If she weren't so careful, she would have lost it). were for all persons in formal English (If I were you). Other condition words: unless, provided / providing (that), as long as, in case (a precaution, not 'if'), otherwise, suppose / supposing, even if. Should / were / had inversion is NOT in scope (inversion topic). Indian errors: 'If I would have known', 'If I had studied, I would have been a doctor now', 'in case' used as 'if' ('In case it rains, we will cancel' meaning if), 'unless you don't hurry'. Basic zero/first/second/third conditionals are NOT the focus (conditionals covers them); use them only as a contrast."
+  },
+  {
+   "id": "participle-clauses",
+   "level": 8,
+   "new": true,
+   "title": "Walking Home, Having Finished: -ing and -ed Clauses",
+   "summary": "Short clauses that make writing smoother",
+   "scope": "Participle clauses: present (-ing) for actions at the same time or a reason (Walking home, I met Riya. Feeling tired, she went to bed.); perfect (Having finished the report, he left.) for an earlier action; past participle (-ed / third form) with passive meaning (Built in 1650, the fort is now a museum.); reduced relative clauses (the man sitting near the door, a book written by Premchand, people waiting for the bus). The subject of the participle must be the subject of the main clause: avoid dangling participles ('Walking to college, the rain started' should be 'Walking to college, I got caught in the rain'). Indian errors: dangling participles, 'Having went', 'After finished the work', 'The man sat there is my uncle', 'Being a rainy day, the school was closed'."
+  },
+  {
+   "id": "advanced-passive",
+   "level": 8,
+   "new": true,
+   "title": "It Is Said That: The Passive in Formal English",
+   "summary": "Reporting what people say, believe or expect",
+   "scope": "Impersonal passive: It is said / believed / expected / reported / thought that...; Person + is said / believed / thought + to + verb (He is said to be the best cook in town), + to have + third form for the past (The fort is believed to have been built in 1600), + to be -ing (She is thought to be working on a new book). Passive with modals (must be submitted, should have been done), passive -ing and to-forms (I don't like being interrupted; She expects to be promoted), need + -ing / need to be + third form (The car needs washing), get passive (got selected, got hurt), have something done is NOT in scope (causative covers it). Indian errors: 'It is said him to be rich', 'He is believed that he is', 'The form must submitted', 'I hate to be disturbed' vs being (both fine: don't test), 'got selected' is fine informal."
+  },
+  {
+   "id": "inversion-emphasis",
+   "level": 8,
+   "new": true,
+   "title": "Never Have I Seen: Inversion and Emphasis",
+   "summary": "Starting with never, not only or hardly for a strong sentence",
+   "scope": "Negative/limiting adverbials at the start with question word order: Never have I seen..., Rarely does she..., Not only did he win, but he also..., Hardly / Scarcely had I sat down when..., No sooner had the bus left than..., Only then / Only after ... did..., Under no circumstances should..., Little did they know...; inverted conditionals (Had I known..., Should you need help..., Were I in your place...). Emphasis with do/does/did (I did finish it!), so + adjective / such + a + adjective + noun ... that. Indian errors: 'Never I have seen', 'Not only he won but also', 'No sooner had he left when', 'Hardly had I sat than', 'Little they knew', 'such beautiful view', 'so much beautiful'. Formal / written English; say that it sounds formal or dramatic."
+  },
+  {
+   "id": "cleft-sentences",
+   "level": 8,
+   "new": true,
+   "title": "It Was Riya Who: Cleft Sentences",
+   "summary": "Pointing to the most important part of a sentence",
+   "scope": "It-clefts: It was Riya who called (not Arjun). It's the price that worries me. It was in 2011 that India won the World Cup. who for people, that for things/times/places, the verb after who agrees with the person (It is I/me who am... - keep simple: It's you who are...). Wh-clefts: What I need is a break. What she did was (to) call the manager. All I want is some sleep. The reason (why) ... is that; The place where...; The thing that... is. Indian errors: 'It was Riya who she called' (extra pronoun), 'What I need it is rest', 'The reason is because', 'It was in 2011 when India won' (use that), 'All I want is that some sleep'."
+  },
+  {
+   "id": "quantifiers-determiners",
+   "level": 8,
+   "new": true,
+   "title": "Each, Every, Either, Neither: Quantifiers",
+   "summary": "Talking about how many in a precise way",
+   "scope": "each vs every (each for two or more seen one by one; every for three or more as a group; every one vs everyone); each of / every one of / none of / neither of / either of + the/my + plural noun, then singular verb in careful English (Each of the students has a book; Neither of them is ready); either ... or / neither ... nor (verb agrees with the nearer subject); both / both of / both ... and; all / the whole (all the day vs the whole day; all day); no / none; most (most people, most of the people, not 'most of people'); few / a few, little / a little (meaning difference: few = not many, a negative feeling). Indian errors: 'Each students', 'Every of', 'Neither of them are', 'Both of them are not coming' (say neither), 'most of people', 'the whole people', 'all the both', 'Either he nor she'."
+  }
+ ]
+}

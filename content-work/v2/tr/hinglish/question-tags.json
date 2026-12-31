@@ -1,0 +1,843 @@
+{
+ "title": "Question Tags: hai na?",
+ "lesson": {
+  "1": "Question tag sentence ke end mein laga ek chhota sa sawaal hai, jaise Hindi mein 'na?' ya 'hai na?'. Isse hum woh baat check karte hain jo humein sach lagti hai, ya saamne wale se haami lete hain: It's hot today, isn't it?",
+  "2": "Positive sentence ke saath 'not' wala tag lagta hai, aur 'not' wale sentence ke saath positive tag: You are coming, aren't you? You aren't coming, are you? 'never', 'nobody', 'nothing' aur 'hardly' jaise words bhi sentence ko 'not' bana dete hain.",
+  "3": "Tag sentence ka helping verb ('is', 'are', 'was', 'can', 'will', 'has', 'had') copy karta hai, phir person ke liye 'he', 'she', 'it', 'we', 'you' ya 'they' lagta hai. Helping verb na ho to 'do', 'does' ya 'did' lagao, jaise sawaal mein lagate hain: She likes tea, doesn't she?",
+  "4": "Sentence mein is, can ya has ho to tag mein wahi word 'not' ke saath: isn't she? / can't they? / hasn't he? → Priya can drive, can't she?",
+  "5": "likes, works jaise verb ke baad doesn't she?, aur went, played jaise past verb ke baad didn't he? → Arjun played well, didn't he?",
+  "6": "isn't, can't, never jaise 'not' wale sentence ke baad positive tag: is it? / can they? / does he? → They can't swim, can they?",
+  "7": "Kuch tags fixed hote hain. 'I am' ke saath 'aren't I'. 'Let's' ke saath 'shall we'. 'Pass the salt' jaisi request ke saath 'will you'. 'There is' ke saath 'isn't there'. 'Everyone', 'nobody' aur 'somebody' ke saath 'they'.",
+  "8": "Riya doctor hai, hai na?",
+  "9": "Tumhe coffee pasand nahi hai, hai na?",
+  "10": "Arjun ne achha khela, hai na?",
+  "11": "Mujhe der ho gayi hai, hai na?",
+  "12": "Chalo meeting shuru karte hain, theek hai?",
+  "13": "Har sentence ke baad 'isn't it?' mat lagao, jaise hum 'na?' lagate hain. 'You are coming, aren't you?' bolo, 'You are coming, isn't it?' nahi.",
+  "14": "Tag mein naam ya cheez dobara nahi aati. 'Riya is ready, isn't she?' bolo, 'Riya is ready, isn't Riya?' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "Sentence positive hai aur usme 'is' hai, aur Riya 'she' hai, isliye tag hoga 'isn't she'.",
+   "wrong": {
+    "A": "'is she' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai: 'isn't'.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'is' hai.",
+    "D": "'isn't it' cheezon ke liye hai. Riya ek insaan hai, isliye tag mein 'she' aayega."
+   }
+  },
+  "2": {
+   "why": "'Like' ke saath koi helping verb nahi hai, isliye tag mein 'do' lagega. Sentence positive hai, to: 'don't you'.",
+   "wrong": {
+    "B": "'do you' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'aren't' 'are' ko copy karta hai, par sentence mein 'are' nahi hai. 'Like' ke saath 'do' lagta hai.",
+    "D": "'isn't it' 'it is' ke liye hai. 'You like' ke saath tag mein 'do' aur 'you' aate hain."
+   }
+  },
+  "3": {
+   "why": "Sentence mein 'can't' ('not') hai, isliye tag positive hoga aur 'can' dohrayega: 'can they'.",
+   "wrong": {
+    "A": "'can't they' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "B": "'do' tab lagta hai jab sentence mein helping verb na ho. Isme 'can' hai.",
+    "D": "'them' tag mein nahi lagta. 'they' lagao, aur tag positive hona chahiye."
+   }
+  },
+  "4": {
+   "why": "'Went' past hai aur helping verb nahi hai, isliye tag mein 'did' lagega, aur sentence positive hai: 'didn't he'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ko copy karta hai, par sentence mein 'was' nahi hai. 'Went' ke saath 'did' lagta hai.",
+    "C": "'doesn't' abhi ke liye hai. 'Went' past dikhata hai, isliye 'did' lagao.",
+    "D": "'did he' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "5": {
+   "why": "Sentence mein 'has' hai ('has finished'), isliye tag mein 'has' 'not' ke saath aayega: 'hasn't she'.",
+   "wrong": {
+    "A": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'has' hai.",
+    "B": "'doesn't' tab lagta hai jab helping verb na ho. Yahan 'has' pehle se hai.",
+    "C": "'isn't' 'is' ko copy karta hai, par sentence mein 'is' nahi, 'has' hai."
+   }
+  },
+  "6": {
+   "why": "Sentence mein 'are' hai aur person 'you' hai, isliye tag hoga 'aren't you'.",
+   "wrong": {
+    "A": "'isn't it' 'it is' ke liye hai. 'You are' ke saath tag mein 'are' aur 'you' aate hain.",
+    "B": "'don't' tab lagta hai jab sentence mein helping verb na ho. Isme 'are' hai.",
+    "D": "'they' 'you' se match nahi karta. Tag mein wahi person aata hai: 'you'."
+   }
+  },
+  "7": {
+   "why": "Tag mein usi person ka word aata hai. Arjun ladka hai, isliye tag hoga 'won't he'.",
+   "wrong": {
+    "A": "'will' theek hai: tag ise 'won't' banake dohrata hai. Aakhri word dekho.",
+    "B": "'come' 'will' ke baad sahi hai. Tag mein person check karo.",
+    "C": "'tomorrow' theek hai: yeh will ke saath jaata hai. Tag dekho."
+   }
+  },
+  "8": {
+   "why": "'Garmi hai' matlab 'it is', aur sentence positive hai, isliye tag hoga 'isn't it'.",
+   "wrong": {
+    "A": "'is it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'is' hai.",
+    "D": "Tag mein 'today' jaisa word kabhi nahi aata. Usme 'it', 'he', 'she' ya 'they' aata hai."
+   }
+  },
+  "9": {
+   "why": "'I am' ke saath 'not' wala tag 'aren't I' hota hai. English mein 'amn't I' nahi bolte.",
+   "wrong": {
+    "A": "'am not I' bola nahi jaata. Tag mein 'aren't I' bolo.",
+    "B": "'isn't' 'he', 'she', 'it' ke saath jaata hai, 'I' ke saath kabhi nahi.",
+    "D": "'don't' tab lagta hai jab sentence mein helping verb na ho. Isme 'am' hai."
+   }
+  },
+  "10": {
+   "why": "Sentence 'there is' se shuru hota hai, isliye tag mein 'there' rehta hai: 'isn't there'.",
+   "wrong": {
+    "A": "'There is' ke saath tag mein 'there' rehta hai, 'it' nahi.",
+    "C": "'is there' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "D": "'aren't' ek se zyada ke liye hai. Sentence mein 'is' hai, isliye 'isn't' lagao."
+   }
+  },
+  "11": {
+   "why": "'Never' sentence ko 'not' bana deta hai, isliye tag positive hoga, aur 'comes' ke saath 'does' lagega: 'does he'.",
+   "wrong": {
+    "A": "'Never' pehle se sentence ko 'not' bana deta hai, isliye tag positive hona chahiye.",
+    "B": "'isn't' 'is' ko copy karta hai, par sentence mein 'is' nahi hai, aur tag positive hona chahiye.",
+    "C": "'is' 'is' ko copy karta hai, par 'comes' ke saath helping verb nahi hai. 'does' lagao."
+   }
+  },
+  "12": {
+   "why": "'Let's' se shuru hone wale sentence ka tag hamesha 'shall we' hota hai.",
+   "wrong": {
+    "A": "'will we' 'Let's' ke baad nahi lagta. Fixed tag hai 'shall we'.",
+    "B": "'don't we' 'do' ko copy karta hai, par 'Let's' ek suggestion hai. Uska tag 'shall we' hai.",
+    "D": "'do we' 'Let's' ke baad nahi lagta. Fixed tag hai 'shall we'."
+   }
+  },
+  "13": {
+   "why": "'Nobody' sentence ko 'not' bana deta hai, isliye tag positive hoga. 'Called' ke saath 'did', aur 'nobody' ke saath 'they'.",
+   "wrong": {
+    "A": "'Nobody' ka matlab hi 'not anyone' hai, isliye tag positive hona chahiye.",
+    "C": "Tag mein 'nobody' ke saath 'they' aata hai, aur tag positive hona chahiye.",
+    "D": "'hasn't' 'has' ko copy karta hai, par 'called' ke saath helping verb nahi hai. 'did' lagao."
+   }
+  },
+  "14": {
+   "why": "'Enjoyed' past hai aur helping verb nahi hai, isliye tag mein 'did'. 'Everyone' ke saath 'they': 'didn't they'.",
+   "wrong": {
+    "B": "'wasn't it' 'was' ko copy karta hai, par yahan 'was' nahi hai. Aur 'everyone' ke saath 'they' aata hai.",
+    "C": "'weren't' 'were' ko copy karta hai, par 'enjoyed' ke saath helping verb nahi hai. 'did' lagao.",
+    "D": "'hadn't' 'had' ko copy karta hai, par sentence mein 'had' nahi hai. 'Enjoyed' ke saath 'did' lagta hai."
+   }
+  },
+  "15": {
+   "why": "Sentence mein 'had' hai ('had left'), isliye tag mein 'had' 'not' ke saath aayega: 'hadn't they'.",
+   "wrong": {
+    "A": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'had' hai.",
+    "B": "'haven't' abhi ke liye hai. Sentence mein 'had' hai, isliye tag mein 'had' lagega.",
+    "D": "'weren't' 'were' ko copy karta hai, par sentence mein 'had' hai."
+   }
+  },
+  "16": {
+   "why": "Sentence positive hai aur usme 'is' hai, aur dal 'it' hai, isliye tag hoga 'isn't it'.",
+   "wrong": {
+    "B": "'is it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'is' hai."
+   }
+  },
+  "17": {
+   "why": "'Makes' ke saath helping verb nahi hai, isliye tag mein 'does'. Sentence positive hai, to: 'doesn't she'.",
+   "wrong": {
+    "B": "'isn't' 'is' ko copy karta hai, par sentence mein 'is' nahi hai. 'Makes' ke saath 'does' lagta hai.",
+    "C": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Your mother 'she' hai, isliye 'doesn't' lagao."
+   }
+  },
+  "18": {
+   "why": "Sentence mein 'aren't' ('not') hai, isliye tag positive hoga, aur these mangoes 'they' hain: 'are they'.",
+   "wrong": {
+    "B": "'aren't they' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'it' ek cheez ke liye hai. These mangoes ek se zyada hain: 'they'."
+   }
+  },
+  "19": {
+   "why": "Sentence positive hai aur usme 'should' hai, isliye tag mein should 'not' ke saath: 'shouldn't we'.",
+   "wrong": {
+    "B": "'should we' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'don't' tab lagta hai jab sentence mein helping verb na ho. Isme 'should' hai."
+   }
+  },
+  "20": {
+   "why": "'Whistled' past hai aur helping verb nahi hai, isliye tag mein 'did', aur cooker 'it' hai: 'didn't it'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ko copy karta hai, par sentence mein 'was' nahi hai. 'Whistled' ke saath 'did' lagta hai.",
+    "B": "'they' ek se zyada ke liye hai. Pressure cooker ek cheez hai: 'it'.",
+    "C": "'did it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "21": {
+   "why": "Sentence mein 'has' hai ('has bought'), isliye tag mein 'has' 'not' ke saath aayega: 'hasn't she'.",
+   "wrong": {
+    "A": "'has' theek hai: 'has bought'. Tag ko ise copy karna hai. Tag dekho.",
+    "B": "'bought' has ke baad sahi hai. Tag ka helping verb check karo.",
+    "D": "'she' Meera ke liye sahi hai. she se pehle wala word dekho."
+   }
+  },
+  "22": {
+   "why": "'Nobody' sentence ko 'not' bana deta hai, isliye tag positive hoga, aur 'nobody' ke saath 'they': 'do they'.",
+   "wrong": {
+    "A": "'Nobody' ka matlab hi 'not anyone' hai, isliye tag positive hona chahiye.",
+    "C": "'they' ke saath 'does' ki jagah 'do' aata hai, isliye tag hai 'do they'."
+   }
+  },
+  "23": {
+   "why": "'Pass me the salt' ek request hai, aur request ka tag 'will you' hota hai.",
+   "wrong": {
+    "B": "'do you' aadat wale sentence mein lagta hai. 'Pass me' jaisi request ke liye 'will you' lagao.",
+    "C": "'are you' ke liye sentence mein 'are' chahiye. Request ka tag 'will you' hota hai."
+   }
+  },
+  "24": {
+   "why": "Sentence mein 'doesn't' ('not') hai, isliye tag 'does' ke saath positive hoga: 'does it'.",
+   "wrong": {
+    "A": "'doesn't it' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'is' 'is' ko copy karta hai, par sentence mein 'does' hai. 'does' copy karo."
+   }
+  },
+  "25": {
+   "why": "Sentence mein 'didn't' ('not') hai, isliye tag 'did' ke saath positive hoga: 'did she'.",
+   "wrong": {
+    "A": "'didn't she' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "B": "'does' abhi ke liye hai. 'Didn't' past dikhata hai, isliye tag mein 'did' lagega."
+   }
+  },
+  "26": {
+   "why": "Sentence mein 'was' hai, isliye tag mein 'was' 'not' ke saath: 'wasn't it'.",
+   "wrong": {
+    "A": "'Wi-Fi' theek hai: isi ki baat ho rahi hai. Tag dekho.",
+    "B": "'slow' theek hai: batata hai Wi-Fi kaisa tha. Tag check karo.",
+    "C": "'yesterday' theek hai: yeh 'was' ke saath jaata hai. Tag dekho."
+   }
+  },
+  "27": {
+   "why": "Sentence positive hai aur usme 'can' hai, isliye tag mein 'can' 'not' ke saath: 'can't it'.",
+   "wrong": {
+    "B": "'can it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'can' hai."
+   }
+  },
+  "28": {
+   "why": "'Works' ke saath helping verb nahi hai, isliye tag mein 'does' 'not' ke saath: 'doesn't he'.",
+   "wrong": {
+    "A": "'works' your brother ke liye sahi hai. Tag dekho, use isse match karna hai.",
+    "B": "'company' theek hai: batata hai woh kahan kaam karta hai. Tag check karo.",
+    "D": "'he' your brother ke liye sahi hai. 'he' se pehle wala word check karo."
+   }
+  },
+  "29": {
+   "why": "Sentence mein 'will' hai, isliye tag mein will 'not' ke saath. 'Will not' chhota hoke 'won't' banta hai: 'won't you'.",
+   "wrong": {
+    "A": "'willn't' koi word nahi hai. 'Will not' ka chhota roop 'won't' hai.",
+    "B": "'don't' tab lagta hai jab sentence mein helping verb na ho. Isme 'will' hai.",
+    "C": "'isn't it' 'it is' ke liye hai. Yahan sentence mein 'you will' hai."
+   }
+  },
+  "30": {
+   "why": "'Nothing' sentence ko 'not' bana deta hai, isliye tag positive hoga, aur 'nothing' ke saath 'it': 'is it'.",
+   "wrong": {
+    "A": "'Nothing' ka matlab hi 'not anything' hai, isliye tag positive hona chahiye.",
+    "C": "Tag mein 'nothing' ke saath 'it' aata hai, jaise 'something' aur 'everything' ke saath."
+   }
+  },
+  "31": {
+   "why": "'Used to' ke saath helping verb nahi hai aur yeh past ki baat hai, isliye tag mein 'did': 'didn't they'.",
+   "wrong": {
+    "B": "'don't' abhi ke liye hai. 'Used to' past ki baat hai, isliye tag mein 'did' lagega.",
+    "C": "'weren't' 'were' ko copy karta hai, par sentence mein 'were' nahi hai. 'Used to' ke saath 'did' lagta hai."
+   }
+  },
+  "32": {
+   "why": "Sentence positive hai aur usme 'are' hai, aur person 'you' hai, isliye tag hoga 'aren't you'.",
+   "wrong": {
+    "A": "'isn't it' 'it is' ke liye hai. 'You are' ke saath tag mein 'are' aur 'you' aate hain.",
+    "C": "'are you' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "33": {
+   "why": "'Sent' past hai aur helping verb nahi hai, isliye tag mein 'did' 'not' ke saath: 'didn't she'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ko copy karta hai, par sentence mein 'was' nahi hai. 'Sent' ke saath 'did' lagta hai.",
+    "B": "'doesn't' abhi ke liye hai. 'Sent' aur 'yesterday' past dikhate hain, isliye 'did' lagao."
+   }
+  },
+  "34": {
+   "why": "Sentence mein 'isn't' ('not') hai, isliye tag positive hoga aur 'is' copy karega: 'is it'.",
+   "wrong": {
+    "B": "'isn't it' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'does' tab lagta hai jab sentence mein helping verb na ho. Isme 'isn't' hai."
+   }
+  },
+  "35": {
+   "why": "Sentence mein 'will' hai aur woh positive hai, isliye tag 'will not', yaani 'won't': 'won't they'.",
+   "wrong": {
+    "A": "'will they' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'don't' tab lagta hai jab sentence mein helping verb na ho. Isme 'will' hai."
+   }
+  },
+  "36": {
+   "why": "'Have worked' mein 'have' helping verb hai, isliye tag mein have 'not' ke saath: 'haven't you'.",
+   "wrong": {
+    "A": "'have' sahi hai: 'have worked'. Tag ko ise copy karna hai. Tag dekho.",
+    "B": "'worked' 'have' ke baad sahi hai. Tag ka helping verb check karo.",
+    "D": "'you' sahi hai: sentence 'you' ke baare mein hai. you se pehle wala word dekho."
+   }
+  },
+  "37": {
+   "why": "'Seems' ke saath helping verb nahi hai, isliye tag mein 'does', aur Mr Rao 'he' hain: 'doesn't he'.",
+   "wrong": {
+    "A": "'isn't' 'is' ko copy karta hai, par 'seems' ke saath 'is' nahi hai. 'Seems' ke saath 'does' lagta hai.",
+    "B": "'it' cheez ke liye hai. Mr Rao aadmi hain: 'he'.",
+    "C": "'does he' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "38": {
+   "why": "Sentence 'there are' se shuru hota hai, isliye tag mein 'there' rehta hai: 'aren't there'.",
+   "wrong": {
+    "B": "'There is' ya 'there are' ke saath tag mein 'there' rehta hai, 'they' nahi.",
+    "C": "'isn't it' 'it is' ke liye hai. Yahan sentence mein 'there are' hai."
+   }
+  },
+  "39": {
+   "why": "'I am' ke saath 'not' wala tag 'aren't I' hota hai. English mein 'amn't I' nahi bolte.",
+   "wrong": {
+    "A": "'am not I' bola nahi jaata. Tag mein 'aren't I' bolo.",
+    "B": "'isn't' 'he', 'she', 'it' ke saath jaata hai, 'I' ke saath kabhi nahi.",
+    "C": "'isn't it' 'it is' ke liye hai. Is sentence mein 'I am' hai."
+   }
+  },
+  "40": {
+   "why": "'Boils' ke saath helping verb nahi hai, isliye tag mein 'does', aur water 'it' hai: 'doesn't it'.",
+   "wrong": {
+    "A": "'isn't' 'is' ko copy karta hai, par sentence mein 'is' nahi hai. 'Boils' ke saath 'does' lagta hai.",
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Water 'it' hai, isliye 'doesn't' lagao."
+   }
+  },
+  "41": {
+   "why": "Sentence mein 'isn't' ('not') hai, isliye tag positive hoga aur 'is' copy karega: 'is it'.",
+   "wrong": {
+    "A": "'isn't it' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'does' tab lagta hai jab sentence mein helping verb na ho. Isme 'isn't' hai."
+   }
+  },
+  "42": {
+   "why": "'Need' ke saath helping verb nahi hai, plants 'they' hain, aur sentence positive hai: 'don't they'.",
+   "wrong": {
+    "A": "'it' ek cheez ke liye hai. Plants ek se zyada hain: 'they', 'don't' ke saath.",
+    "C": "'aren't' 'are' ko copy karta hai, par sentence mein 'are' nahi hai. 'Need' ke saath 'do' lagta hai."
+   }
+  },
+  "43": {
+   "why": "'Landed' past hai aur helping verb nahi hai, isliye tag mein 'did', aur Chandrayaan-3 'it' hai: 'didn't it'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ko copy karta hai, par sentence mein 'was' nahi hai. 'Landed' ke saath 'did' lagta hai.",
+    "B": "'doesn't' abhi ke liye hai. 'Landed' aur '2023' past dikhate hain, isliye 'did' lagao."
+   }
+  },
+  "44": {
+   "why": "Sentence mein 'were' hai, aur the scientists 'they' hain, isliye tag hoga 'weren't they'.",
+   "wrong": {
+    "A": "'were' scientists ke liye sahi hai. Tag ko ise copy karna hai. Tag dekho.",
+    "B": "'testing' 'were' ke baad sahi hai. Tag ka helping verb check karo.",
+    "D": "'they' scientists ke liye sahi hai. 'they' se pehle wala word dekho."
+   }
+  },
+  "45": {
+   "why": "Sentence positive hai aur usme 'can' hai, isliye tag mein 'can' 'not' ke saath: 'can't you'.",
+   "wrong": {
+    "A": "'can you' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'don't' tab lagta hai jab sentence mein helping verb na ho. Isme 'can' hai.",
+    "C": "'isn't it' 'it is' ke liye hai. Yahan sentence mein 'you can' hai."
+   }
+  },
+  "46": {
+   "why": "'Hardly' ka matlab hai lagbhag nahi, isliye sentence 'not' wala maana jaata hai aur tag positive hoga: 'did they'.",
+   "wrong": {
+    "B": "'Hardly' pehle se sentence ko 'not' bana deta hai, isliye tag positive hona chahiye.",
+    "C": "'it' cheez ke liye hai. 'Anyone' matlab log, isliye tag mein 'they' aata hai."
+   }
+  },
+  "47": {
+   "why": "Tag mein 'this' aur 'that' 'it' ban jaate hain. Sentence mein 'was' hai, isliye tag hoga 'wasn't it'.",
+   "wrong": {
+    "B": "Tag mein 'that' dobara nahi bolte. 'This' aur 'that' 'it' ban jaate hain.",
+    "C": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'was' hai."
+   }
+  },
+  "48": {
+   "why": "Sentence positive hai aur usme 'was' hai, aur match 'it' hai, isliye tag hoga 'wasn't it'.",
+   "wrong": {
+    "A": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'was' hai.",
+    "C": "'was it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "49": {
+   "why": "'Play' ke saath helping verb nahi hai, isliye tag mein 'do' 'not' ke saath: 'don't you'.",
+   "wrong": {
+    "A": "'play' 'you' ke liye sahi hai. Tag dekho, use isse match karna hai.",
+    "B": "'cricket' theek hai: yeh woh hai jo tum khelte ho. Tag check karo.",
+    "C": "'Sunday' theek hai: 'every Sunday' aadat dikhata hai. Tag dekho."
+   }
+  },
+  "50": {
+   "why": "Sentence mein 'isn't' ('not') hai, isliye tag positive hoga aur 'is' copy karega: 'is he'.",
+   "wrong": {
+    "A": "'isn't he' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'does' tab lagta hai jab sentence mein helping verb na ho. Isme 'isn't' hai."
+   }
+  },
+  "51": {
+   "why": "The bowlers ek se zyada hain, isliye tag mein 'they' aayega: 'didn't they'.",
+   "wrong": {
+    "A": "'bowlers' theek hai: inhi logon ki baat ho rahi hai. Aakhri word dekho.",
+    "B": "'practised' past ke liye sahi hai. Tag mein person check karo.",
+    "C": "'didn't' sahi hai: 'practised' ke saath helping verb nahi, isliye 'did'. Aakhri word dekho."
+   }
+  },
+  "52": {
+   "why": "Sentence positive hai aur usme 'should' hai, isliye tag mein should 'not' ke saath: 'shouldn't he'.",
+   "wrong": {
+    "A": "'should he' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'should' hai."
+   }
+  },
+  "53": {
+   "why": "Sentence mein 'won't' ('not') hai aur woh 'there' se shuru hota hai, isliye tag positive hoga aur 'there' rahega: 'will there'.",
+   "wrong": {
+    "B": "'won't there' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'There is' ya 'there will be' ke saath tag mein 'there' rehta hai, 'it' nahi."
+   }
+  },
+  "54": {
+   "why": "'Let's' se shuru hone wale sentence ka tag hamesha 'shall we' hota hai.",
+   "wrong": {
+    "A": "'will we' 'Let's' ke baad nahi lagta. Fixed tag hai 'shall we'.",
+    "C": "'don't we' 'do' ko copy karta hai, par 'Let's' ek suggestion hai. Uska tag 'shall we' hai."
+   }
+  },
+  "55": {
+   "why": "Tag mein 'everyone' ke saath 'they' aata hai, aur 'they' ke saath 'were' bolte hain: 'weren't they'.",
+   "wrong": {
+    "A": "'they' ke saath 'was' ki jagah 'were' aata hai, isliye tag hai 'weren't they'.",
+    "B": "'it' cheez ke liye hai. 'Everyone' matlab log: 'they'."
+   }
+  },
+  "56": {
+   "why": "Sentence positive hai aur usme 'are' hai, aur Aman aur Ritu 'they' hain, isliye tag hoga 'aren't they'.",
+   "wrong": {
+    "B": "'isn't it' 'it is' ke liye hai. Aman aur Ritu do log hain: 'they'.",
+    "C": "'are they' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "57": {
+   "why": "Sentence mein 'didn't' ('not') hai, isliye tag 'did' ke saath positive hoga: 'did you'.",
+   "wrong": {
+    "A": "'didn't you' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'do' abhi ke liye hai. 'Didn't' past dikhata hai, isliye tag mein 'did' lagega."
+   }
+  },
+  "58": {
+   "why": "Sentence positive hai aur usme 'can' hai, aur Sana 'she' hai, isliye tag hoga 'can't she'.",
+   "wrong": {
+    "A": "'can she' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'can' hai.",
+    "C": "'he' ladke ya aadmi ke liye hai. Sana 'she' hai."
+   }
+  },
+  "59": {
+   "why": "Sentence mein 'have' hai ('have submitted'), isliye tag mein have 'not' ke saath: 'haven't you'.",
+   "wrong": {
+    "B": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'have' hai.",
+    "C": "'don't' tab lagta hai jab helping verb na ho, jaise 'you submit'. Yahan 'have' hai."
+   }
+  },
+  "60": {
+   "why": "'Never' sentence ko 'not' bana deta hai, isliye tag positive hoga: 'does she'.",
+   "wrong": {
+    "A": "'never' theek hai: yeh sentence ko 'not' banata hai. To tag check karo.",
+    "B": "'misses' our principal ke liye sahi hai. Tag dekho.",
+    "D": "'she' yahan our principal ke liye sahi hai. 'she' se pehle wala word dekho."
+   }
+  },
+  "61": {
+   "why": "Sentence mein 'were' hai, aur your roommates 'they' hain, isliye tag hoga 'weren't they'.",
+   "wrong": {
+    "A": "'wasn't' ek person ya cheez ke liye hai. 'they' ke saath 'weren't' lagao.",
+    "B": "'it' cheez ke liye hai. Your roommates log hain: 'they'.",
+    "C": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'were' hai."
+   }
+  },
+  "62": {
+   "why": "'Left' past hai aur helping verb nahi hai, isliye tag mein 'did'. 'Somebody' ke saath 'they': 'didn't they'.",
+   "wrong": {
+    "A": "'did they' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'wasn't' 'was' ko copy karta hai, par sentence mein 'was' nahi hai. 'Left' ke saath 'did' lagta hai."
+   }
+  },
+  "63": {
+   "why": "'Don't be late' ek order hai, aur order ke baad tag 'will you' hota hai.",
+   "wrong": {
+    "B": "'Don't' wale order ke baad tag positive rehta hai: 'will you'.",
+    "C": "'do you' aadat wale sentence mein lagta hai. Order ya request ke saath 'will you' lagta hai."
+   }
+  },
+  "64": {
+   "why": "Sentence positive hai aur usme 'is' hai, aur Mr Iyer 'he' hain, isliye tag hoga 'isn't he'.",
+   "wrong": {
+    "A": "'is he' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'it' cheez ke liye hai. Mr Iyer aadmi hain: 'he'."
+   }
+  },
+  "65": {
+   "why": "Sentence mein 'don't' ('not') hai, isliye tag 'do' ke saath positive hoga: 'do we'.",
+   "wrong": {
+    "A": "'don't we' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "B": "Yahan 'have' action word hai, aur 'not' 'don't' se aa raha hai. Isliye tag mein 'do' lagega."
+   }
+  },
+  "66": {
+   "why": "'Stopped' past hai aur helping verb nahi hai, isliye tag mein 'did' 'not' ke saath: 'didn't it'.",
+   "wrong": {
+    "A": "'printer' theek hai: isi cheez ki baat ho rahi hai. Tag dekho.",
+    "B": "'stopped' past ke liye sahi hai. Tag check karo.",
+    "C": "'again' theek hai: batata hai yeh pehle bhi hua tha. Tag dekho."
+   }
+  },
+  "67": {
+   "why": "Sentence mein 'will' hai aur woh positive hai, isliye tag 'will not', yaani 'won't': 'won't he'.",
+   "wrong": {
+    "B": "'will he' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'will' hai."
+   }
+  },
+  "68": {
+   "why": "Sentence mein 'haven't' ('not') hai, isliye tag 'have' copy karega aur positive hoga: 'have they'.",
+   "wrong": {
+    "A": "'clients' theek hai: inhi logon ki baat ho rahi hai. Tag dekho.",
+    "B": "'replied' 'haven't' ke baad sahi hai. Tag check karo.",
+    "C": "'email' theek hai: batata hai kis cheez ka reply nahi aaya. Tag dekho."
+   }
+  },
+  "69": {
+   "why": "Sentence positive hai aur usme 'could' hai, isliye tag mein could 'not' ke saath: 'couldn't she'.",
+   "wrong": {
+    "A": "'could she' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'can't' helping verb badal deta hai. Tag 'could' ko bilkul waise hi copy karta hai.",
+    "C": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'could' hai."
+   }
+  },
+  "70": {
+   "why": "Sentence mein 'no' word use 'not' banata hai, aur sentence 'there' se shuru hota hai, isliye tag positive aur 'there' ke saath: 'were there'.",
+   "wrong": {
+    "A": "Sentence mein 'no' word pehle se sentence ko 'not' bana deta hai, isliye tag positive hona chahiye.",
+    "C": "'There is' ya 'there are' ke saath tag mein 'there' rehta hai, 'they' nahi."
+   }
+  },
+  "71": {
+   "why": "'Nobody' sentence ko 'not' bana deta hai, isliye tag positive hoga. 'Nobody' ke saath 'they', aur 'they' ke saath 'have'.",
+   "wrong": {
+    "B": "'Nobody' ka matlab hi 'not anyone' hai, isliye tag positive hona chahiye.",
+    "C": "'they' ke saath 'has' ki jagah 'have' aata hai, isliye tag hai 'have they'."
+   }
+  },
+  "72": {
+   "why": "Sentence positive hai aur usme 'is' hai, aur this song 'it' hai, isliye tag hoga 'isn't it'.",
+   "wrong": {
+    "A": "'is it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'is' hai."
+   }
+  },
+  "73": {
+   "why": "'Watched' past hai aur helping verb nahi hai, isliye tag mein 'did' 'not' ke saath: 'didn't you'.",
+   "wrong": {
+    "A": "'weren't' 'were' ko copy karta hai, par sentence mein 'were' nahi hai. 'Watched' ke saath 'did' lagta hai.",
+    "B": "'don't' abhi ke liye hai. 'Watched' past dikhata hai, isliye 'did' lagao.",
+    "C": "'isn't it' 'it is' ke liye hai. Yahan 'you watched' ke liye tag chahiye."
+   }
+  },
+  "74": {
+   "why": "Sentence mein 'don't' ('not') hai, isliye tag positive hoga, aur your cousins 'they' hain: 'do they'.",
+   "wrong": {
+    "A": "'don't they' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "B": "Your cousins ek se zyada hain: 'they'. 'they' ke saath 'do' lagao."
+   }
+  },
+  "75": {
+   "why": "Sentence positive hai aur usme 'were' hai, aur the actors 'they' hain, isliye tag hoga 'weren't they'.",
+   "wrong": {
+    "A": "'it' cheez ke liye hai. Actors log hain, ek se zyada: 'they'.",
+    "C": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'were' hai."
+   }
+  },
+  "76": {
+   "why": "Sentence positive hai aur helping verb nahi hai, isliye tag mein 'does' 'not' ke saath: 'doesn't she'.",
+   "wrong": {
+    "A": "'sings' Ananya ke liye sahi hai. Tag dekho, use isse match karna hai.",
+    "B": "'songs' theek hai: yeh woh hai jo woh gaati hai. Tag check karo.",
+    "C": "'beautifully' theek hai: batata hai woh kaise gaati hai. Tag dekho."
+   }
+  },
+  "77": {
+   "why": "Sentence mein 'has' hai ('has started'), isliye tag mein 'has' 'not' ke saath, aur concert 'it' hai.",
+   "wrong": {
+    "A": "'isn't' 'is' ko copy karta hai, par sentence mein 'has' hai ('has started').",
+    "B": "'she' ladki ya aurat ke liye hai. Concert ek cheez hai: 'it'.",
+    "C": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'has' hai."
+   }
+  },
+  "78": {
+   "why": "Tag mein 'these' aur 'those' 'they' ban jaate hain. Sentence mein 'were' hai, isliye tag hoga 'weren't they'.",
+   "wrong": {
+    "B": "Tag mein 'those' dobara nahi bolte. 'These' aur 'those' 'they' ban jaate hain.",
+    "C": "'it' ek cheez ke liye hai. Those songs ek se zyada hain: 'they'."
+   }
+  },
+  "79": {
+   "why": "Sentence mein 'I'm not' hai, isliye tag positive hoga aur 'am' copy karega: 'am I'.",
+   "wrong": {
+    "A": "'aren't I' 'I am' ka 'not' wala tag hai. Is sentence mein pehle se 'not' hai.",
+    "B": "'isn't' 'he', 'she', 'it' ke saath jaata hai, 'I' ke saath kabhi nahi."
+   }
+  },
+  "80": {
+   "why": "Sentence positive hai aur usme 'is' hai, aur the train 'it' hai, isliye tag hoga 'isn't it'.",
+   "wrong": {
+    "A": "'is it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'is' hai."
+   }
+  },
+  "81": {
+   "why": "'Packed' past hai aur helping verb nahi hai, isliye tag mein 'did' 'not' ke saath: 'didn't you'.",
+   "wrong": {
+    "B": "'haven't' 'have' ko copy karta hai, par sentence mein 'have' nahi hai. 'Packed' ke saath 'did' lagta hai.",
+    "C": "'don't' abhi ke liye hai. 'Packed' past dikhata hai, isliye 'did' lagao."
+   }
+  },
+  "82": {
+   "why": "Sentence mein 'doesn't' ('not') hai, isliye tag 'does' ke saath positive hoga: 'does it'.",
+   "wrong": {
+    "A": "'doesn't it' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "Yahan 'have' action word hai, aur 'not' 'doesn't' se aa raha hai. Isliye tag mein 'does' lagega."
+   }
+  },
+  "83": {
+   "why": "Sentence mein 'can' hai, isliye tag mein 'can' 'not' ke saath: 'can't we'.",
+   "wrong": {
+    "A": "'take' 'can' ke baad sahi hai. Tag dekho, use 'can' copy karna hai.",
+    "B": "'auto' theek hai: isi se hum jaate hain. Tag check karo.",
+    "C": "'station' theek hai: batata hai kahan se. Tag dekho."
+   }
+  },
+  "84": {
+   "why": "Your parents ek se zyada hain, isliye tag mein 'they' aayega: 'didn't they'.",
+   "wrong": {
+    "A": "'parents' theek hai: inhi logon ki baat ho rahi hai. Aakhri word dekho.",
+    "B": "'went' past ke liye sahi hai. Tag mein person check karo.",
+    "C": "'didn't' sahi hai: 'went' ke saath helping verb nahi, isliye 'did'. Aakhri word dekho."
+   }
+  },
+  "85": {
+   "why": "Sentence mein 'weren't' ('not') hai, isliye tag positive hoga, 'were' copy karega aur 'they' lagega: 'were they'.",
+   "wrong": {
+    "B": "'weren't they' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'it' ek cheez ke liye hai. The buses ek se zyada hain: 'they', 'were' ke saath.",
+    "D": "'did' tab lagta hai jab sentence mein helping verb na ho. Isme 'weren't' hai."
+   }
+  },
+  "86": {
+   "why": "Sentence mein 'no' word use 'not' banata hai, aur sentence 'there is' se shuru hota hai, isliye tag hai 'is there'.",
+   "wrong": {
+    "A": "Sentence mein 'no' word pehle se sentence ko 'not' bana deta hai, isliye tag positive hona chahiye.",
+    "C": "'There is' ke saath tag mein 'there' rehta hai, 'it' nahi."
+   }
+  },
+  "87": {
+   "why": "Tag mein 'somebody' ke saath 'they' aata hai, aur 'they' ke saath 'has' ki jagah 'have': 'haven't they'.",
+   "wrong": {
+    "A": "'they' ke saath 'has' ki jagah 'have' aata hai, isliye tag hai 'haven't they'.",
+    "B": "'it' cheez ke liye hai. 'Somebody' ek insaan hai: 'they'."
+   }
+  },
+  "88": {
+   "why": "'Pay' ke saath helping verb nahi hai, isliye tag mein 'do'. Sentence positive hai, to: 'don't you'.",
+   "wrong": {
+    "A": "'aren't' 'are' ko copy karta hai, par sentence mein 'are' nahi hai. 'Pay' ke saath 'do' lagta hai.",
+    "B": "'isn't it' 'it is' ke liye hai. 'You pay' ke saath tag mein 'do' aur 'you' aate hain."
+   }
+  },
+  "89": {
+   "why": "Sentence mein 'didn't' ('not') hai, isliye tag 'did' ke saath positive hoga: 'did he'.",
+   "wrong": {
+    "B": "'didn't he' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'does' abhi ke liye hai. 'Didn't' past dikhata hai, isliye tag mein 'did' lagega."
+   }
+  },
+  "90": {
+   "why": "Sentence positive hai aur usme 'are' hai, aur these shoes 'they' hain, isliye tag hoga 'aren't they'.",
+   "wrong": {
+    "A": "'isn't it' 'is' ke saath ek cheez ke liye hai. These shoes ek se zyada hain: 'they'.",
+    "C": "'are they' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "91": {
+   "why": "Meena 'she' hai, aur 'saves' ke saath helping verb nahi hai, isliye tag hoga 'doesn't she'.",
+   "wrong": {
+    "A": "'saves' Meena ke liye sahi hai. Tag dekho, use Meena se match karna hai.",
+    "B": "'money' theek hai: yeh woh hai jo woh bachati hai. Tag check karo.",
+    "D": "'she' Meena ke liye sahi hai. 'she' se pehle wala word dekho."
+   }
+  },
+  "92": {
+   "why": "Sentence mein 'will' hai aur woh positive hai, isliye tag 'will not', yaani 'won't': 'won't it'.",
+   "wrong": {
+    "B": "'will it' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "C": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'will' hai."
+   }
+  },
+  "93": {
+   "why": "Sentence mein 'have' hai ('have paid'), isliye tag mein 'have' 'not' ke saath: 'haven't you'.",
+   "wrong": {
+    "A": "'didn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'have' hai.",
+    "B": "'don't' tab lagta hai jab helping verb na ho. Yahan 'have' helping verb hai.",
+    "C": "'isn't it' 'it is' ke liye hai. Yahan sentence mein 'you have' hai."
+   }
+  },
+  "94": {
+   "why": "Tag mein 'everybody' ke saath 'they' aata hai, aur 'loves' ke saath helping verb nahi hai, isliye tag hoga 'don't they'.",
+   "wrong": {
+    "A": "'they' ke saath 'does' ki jagah 'do' aata hai, isliye tag hai 'don't they'.",
+    "C": "'isn't it' 'it is' ke liye hai. Yahan 'everybody' ke liye tag chahiye."
+   }
+  },
+  "95": {
+   "why": "'Let's' se shuru hone wale sentence ka tag hamesha 'shall we' hota hai.",
+   "wrong": {
+    "A": "'will we' 'Let's' ke baad nahi lagta. Fixed tag hai 'shall we'.",
+    "B": "'don't we' 'do' ko copy karta hai, par 'Let's' ek suggestion hai. Uska tag 'shall we' hai."
+   }
+  },
+  "96": {
+   "why": "'Go' ke saath helping verb nahi hai, isliye tag mein 'do'. Sentence positive hai, to: 'don't you'.",
+   "wrong": {
+    "B": "'aren't' 'are' ko copy karta hai, par sentence mein 'are' nahi hai. 'Go' ke saath 'do' lagta hai.",
+    "C": "'do you' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "97": {
+   "why": "Sentence mein 'isn't' ('not') hai, isliye tag positive hoga aur 'is' copy karega: 'is she'.",
+   "wrong": {
+    "A": "'isn't she' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'does' tab lagta hai jab sentence mein helping verb na ho. Isme 'isn't' hai."
+   }
+  },
+  "98": {
+   "why": "Sentence mein 'is' hai, isliye tag mein 'is' 'not' ke saath: 'isn't it'.",
+   "wrong": {
+    "A": "'Yoga' theek hai: isi cheez ki baat ho rahi hai. Tag dekho.",
+    "B": "'good' theek hai: batata hai yoga kaisa hai. Tag check karo.",
+    "C": "'body' theek hai: batata hai yoga kisme madad karta hai. Tag dekho."
+   }
+  },
+  "99": {
+   "why": "'Slept' past hai aur helping verb nahi hai, isliye tag mein 'did' 'not' ke saath: 'didn't you'.",
+   "wrong": {
+    "A": "'weren't' 'were' ko copy karta hai, par sentence mein 'were' nahi hai. 'Slept' ke saath 'did' lagta hai.",
+    "B": "'don't' abhi ke liye hai. 'Slept' past dikhata hai, isliye 'did' lagao."
+   }
+  },
+  "100": {
+   "why": "Sentence mein 'won't' ('will not') hai, isliye tag 'will' copy karega aur positive hoga: 'will you'.",
+   "wrong": {
+    "A": "'skip' 'won't' ke baad sahi hai. Tag dekho, use 'will' copy karna hai.",
+    "B": "'gym' theek hai: yeh woh hai jo tum skip nahi karoge. Tag check karo.",
+    "C": "'today' theek hai: batata hai kab. Tag dekho."
+   }
+  },
+  "101": {
+   "why": "'Walk' ke saath helping verb nahi hai, isliye tag mein 'do', aur your grandparents 'they' hain: 'don't they'.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' ke liye hai. 'they' ke saath 'don't' lagao.",
+    "C": "'aren't' 'are' ko copy karta hai, par sentence mein 'are' nahi hai. 'Walk' ke saath 'do' lagta hai."
+   }
+  },
+  "102": {
+   "why": "'Used to' ke saath helping verb nahi hai aur yeh past ki baat hai, isliye tag mein 'did': 'didn't you'.",
+   "wrong": {
+    "A": "'don't' abhi ke liye hai. 'Used to' past ki baat hai, isliye tag mein 'did' lagega.",
+    "C": "'weren't' 'were' ko copy karta hai, par sentence mein 'were' nahi hai. 'Used to' ke saath 'did' lagta hai."
+   }
+  },
+  "103": {
+   "why": "'Few' ka matlab hai lagbhag koi nahi, isliye sentence 'not' wala maana jaata hai aur tag positive hoga: 'do they'.",
+   "wrong": {
+    "A": "'Few' pehle se sentence ko 'not' bana deta hai, isliye tag positive hona chahiye.",
+    "B": "'it' ek cheez ke liye hai. People ek se zyada hain: 'they', 'do' ke saath."
+   }
+  },
+  "104": {
+   "why": "'Rained' past hai aur helping verb nahi hai, isliye tag mein 'did' 'not' ke saath: 'didn't it'.",
+   "wrong": {
+    "B": "'wasn't' 'was' ko copy karta hai, par sentence mein 'was' nahi hai. 'Rained' ke saath 'did' lagta hai.",
+    "C": "'doesn't' abhi ke liye hai. 'Rained' past dikhata hai, isliye 'did' lagao."
+   }
+  },
+  "105": {
+   "why": "Sentence positive hai aur usme 'are' hai, aur the cows 'they' hain, isliye tag hoga 'aren't they'.",
+   "wrong": {
+    "A": "'it' ek cheez ke liye hai. The cows ek se zyada hain: 'they'.",
+    "C": "'are they' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "106": {
+   "why": "Sentence positive hai aur usme 'can' hai, isliye tag mein 'can' 'not' ke saath: 'can't he'.",
+   "wrong": {
+    "A": "'can he' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai.",
+    "B": "'doesn't' tab lagta hai jab sentence mein helping verb na ho. Isme 'can' hai."
+   }
+  },
+  "107": {
+   "why": "Sentence mein 'weren't' ('not') hai, isliye tag positive hoga, 'were' copy karega aur 'they' lagega: 'were they'.",
+   "wrong": {
+    "B": "'weren't they' mein 'not' reh gaya. 'not' wale sentence ke saath positive tag lagta hai.",
+    "C": "'it' ek cheez ke liye hai. The farmers ek se zyada hain: 'they', 'were' ke saath."
+   }
+  },
+  "108": {
+   "why": "Sentence mein 'will' hai, isliye tag mein 'will' 'not' ke saath: 'won't it'.",
+   "wrong": {
+    "A": "'meeting' theek hai: isi cheez ki baat ho rahi hai. Tag dekho.",
+    "B": "'will' sahi hai: yeh future dikhata hai. Tag ko ise copy karna hai.",
+    "C": "'ten' theek hai: yeh time batata hai. Tag check karo."
+   }
+  },
+  "109": {
+   "why": "'Grows' ke saath helping verb nahi hai, isliye tag mein 'does', aur sentence positive hai: 'doesn't she'.",
+   "wrong": {
+    "A": "'isn't' 'is' ko copy karta hai, par sentence mein 'is' nahi hai. 'Grows' ke saath 'does' lagta hai.",
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Lakshmi 'she' hai: 'doesn't'.",
+    "C": "'does she' mein tag positive hi reh gaya. Positive sentence ke saath 'not' wala tag lagta hai."
+   }
+  },
+  "110": {
+   "why": "Sentence 'there were' se shuru hota hai aur positive hai, isliye tag mein 'there' rehta hai: 'weren't there'.",
+   "wrong": {
+    "A": "'There is' ya 'there are' ke saath tag mein 'there' rehta hai, 'they' nahi.",
+    "C": "'wasn't it' 'it was' ke liye hai. Yahan sentence 'there were' se shuru hota hai."
+   }
+  },
+  "111": {
+   "why": "'Nothing' sentence ko 'not' bana deta hai, isliye tag positive hoga. 'Nothing' ke saath 'it', aur 'grew' ke saath 'did': 'did it'.",
+   "wrong": {
+    "B": "'Nothing' ka matlab hi 'not anything' hai, isliye tag positive hona chahiye.",
+    "C": "Tag mein 'nothing' ke saath 'it' aata hai, jaise 'something' aur 'everything' ke saath."
+   }
+  }
+ }
+}

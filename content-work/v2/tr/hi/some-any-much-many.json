@@ -1,0 +1,696 @@
+{
+ "title": "कितना और कितने: some, any, much, many",
+ "lesson": {
+  "1": "कुछ चीज़ें हम एक-एक करके गिन सकते हैं: one egg, two eggs. कुछ को गिन नहीं सकते, उन्हें नापते हैं: water, rice, money, information, advice, furniture, luggage, homework. इन words के साथ कभी '-s' नहीं लगता, और 'a' या 'an' भी नहीं।",
+  "2": "Positive sentence में, और कुछ offer करते या माँगते समय, 'some' लगाइए: We have some rice. Would you like some chai? 'Not' वाले sentence और ज़्यादातर सवालों में 'any' लगाइए: There isn't any milk. Do you have any questions?",
+  "3": "eggs, rotis जैसी गिनी जाने वाली चीज़ों के साथ भी, और rice, milk जैसी न गिनी जाने वाली चीज़ों के साथ भी some या any: We have some rice, but we don't have any eggs.",
+  "4": "गिनी जाने वाली चीज़ों के लिए 'many', और न गिनी जाने वाली चीज़ों के लिए 'much', ज़्यादातर 'not' और सवालों में: not many people, not much time. 'A lot of' दोनों के साथ चलता है, और positive sentence में natural लगता है: a lot of friends, a lot of fun.",
+  "5": "चीज़ों की गिनती पूछनी हो तो 'How many' (How many rotis?), और मात्रा या दाम पूछना हो तो 'How much' (How much rice? How much is this?). थोड़ी गिनती के लिए 'a few' (a few friends), थोड़ी मात्रा के लिए 'a little' (a little salt)।",
+  "6": "eggs, people, rupees जैसी गिनी जाने वाली चीज़ों के साथ many, a few या How many: How many people are coming to the party?",
+  "7": "water, time, money जैसी न गिनी जाने वाली चीज़ों के साथ much, a little या How much: I don't have much time today.",
+  "8": "फ्रिज में बिल्कुल दूध नहीं है।",
+  "9": "क्या मुझे थोड़ा पानी मिल सकता है, प्लीज़?",
+  "10": "ट्रिप के लिए तुम्हें कितने पैसे चाहिए?",
+  "11": "कुछ दोस्त आए, और हमने बहुत मज़े किए।",
+  "12": "'information', 'advice', 'luggage', 'furniture' और 'homework' के साथ '-s' मत लगाइए। 'some information' बोलिए, 'some informations' नहीं। एक के लिए 'a piece of advice' बोलिए।",
+  "13": "People गिने जा सकते हैं, इसलिए 'many people' या 'a lot of people' बोलिए, 'much people' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "यह positive sentence है, हमारे पास eggs हैं, इसलिए 'some' लगता है: 'some eggs'.",
+   "wrong": {
+    "A": "'any' 'not' वाले sentences और सवालों के लिए है। यह sentence कह रहा है कि eggs हैं।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है, जैसे milk. Eggs गिने जा सकते हैं।"
+   }
+  },
+  "2": {
+   "why": "'Isn't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: There isn't any milk.",
+   "wrong": {
+    "A": "'some' positive sentences के लिए है। 'Isn't' के साथ 'any' बोलिए।",
+    "B": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे cups. Milk एक-एक करके गिना नहीं जाता।"
+   }
+  },
+  "3": {
+   "why": "Rotis गिन सकते हैं (one roti, two rotis), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "A": "'How much' न गिनी जाने वाली चीज़ों के लिए है, जैसे rice या dal. Rotis गिन सकते हैं।"
+   }
+  },
+  "4": {
+   "why": "Salt एक-एक करके गिना नहीं जाता, इसलिए थोड़े salt के लिए 'a little salt' बोलते हैं।",
+   "wrong": {
+    "A": "'a few' गिनी जाने वाली चीज़ों के लिए है, जैसे 'a few chillies'. Salt नापा जाता है, गिना नहीं।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Salt एक-एक करके गिना नहीं जाता।"
+   }
+  },
+  "5": {
+   "why": "Vegetables गिन सकते हैं, इसलिए 'much' यहाँ fit नहीं होता। 'A lot of vegetables' या 'many vegetables' बोलिए।",
+   "wrong": {
+    "A": "'bought' ठीक है: यह आज पहले हुआ। 'Vegetables' से पहले वाला word देखिए।",
+    "C": "'vegetables' ठीक है: इन्हें हम गिनते हैं। इससे पहले वाला word देखिए।",
+    "D": "'market' ठीक है: यह बताता है कहाँ। 'Vegetables' से पहले वाला word देखिए।"
+   }
+  },
+  "6": {
+   "why": "यह कुछ माँगने की polite request है, इसलिए सवाल होते हुए भी 'some' लगता है।",
+   "wrong": {
+    "B": "'any' ज़्यादातर सवालों में लगता है, पर जब polite तरीके से कुछ माँगते हैं तो 'some' बोलते हैं।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। पानी एक-एक करके गिना नहीं जाता।"
+   }
+  },
+  "7": {
+   "why": "Onions गिन सकते हैं, इसलिए 'a few onions'. Ghee गिना नहीं जाता, इसलिए 'a little ghee'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है, पर onions गिन सकते हैं: 'a few onions'.",
+    "C": "'a few' गिनी जाने वाली चीज़ों के लिए है। Ghee नापा जाता है, गिना नहीं: 'a little ghee'."
+   }
+  },
+  "8": {
+   "why": "हम one 'tomato', two tomatoes बोल सकते हैं, इसलिए tomato गिना जा सकता है।",
+   "wrong": {
+    "B": "Rice cups या kilo में नापा जाता है। हम 'two rices' नहीं बोलते।",
+    "C": "Flour नापा जाता है, गिना नहीं। हम 'two flours' नहीं बोलते।",
+    "D": "Oil litre या चम्मच में नापा जाता है। यहाँ हम 'two oils' नहीं बोलते।"
+   }
+  },
+  "9": {
+   "why": "'Don't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: I don't have any apps.",
+   "wrong": {
+    "B": "'some' positive sentences के लिए है। 'Don't' के बाद 'any' लगाइए।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Apps गिन सकते हैं: one app, two apps."
+   }
+  },
+  "10": {
+   "why": "Storage एक मात्रा है, अलग-अलग गिनी जाने वाली चीज़ें नहीं, इसलिए 'How much' पूछते हैं।",
+   "wrong": {
+    "B": "'How many' गिनी जाने वाली चीज़ों के लिए है, जैसे photos. Storage एक मात्रा है।"
+   }
+  },
+  "11": {
+   "why": "यह bugs के बारे में सवाल है, और bugs गिन सकते हैं, इसलिए 'any' लगता है: Are there any bugs?",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Bugs गिन सकते हैं: one bug, two bugs.",
+    "B": "'a' एक चीज़ के लिए है, पर 'Are there' और 'bugs' का मतलब एक से ज़्यादा।"
+   }
+  },
+  "12": {
+   "why": "Software गिना नहीं जाता, इसलिए उसके साथ कभी '-s' नहीं लगता: 'a lot of software'.",
+   "wrong": {
+    "A": "'laptop' ठीक है: यह एक चीज़ है। 'a lot of' के बाद वाला word देखिए।",
+    "B": "'has' एक laptop के लिए ठीक है। 'a lot of' के बाद वाला word देखिए।",
+    "C": "'a lot of' ठीक है: यह हर तरह के word के साथ चलता है। अगला word देखिए।"
+   }
+  },
+  "13": {
+   "why": "'Information' गिनी नहीं जाती, इसलिए उसके साथ 'an' नहीं लगता। Positive sentence में 'some information' बोलिए।",
+   "wrong": {
+    "A": "'an' का मतलब एक गिनी जाने वाली चीज़। Information गिनी नहीं जाती।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Information एक-एक करके गिनी नहीं जाती।"
+   }
+  },
+  "14": {
+   "why": "Feedback गिना नहीं जाता, इसलिए '-s' नहीं लगता। 'A lot of' इसके साथ चलता है: 'a lot of feedback'.",
+   "wrong": {
+    "A": "English में feedback का plural नहीं होता। बिना '-s' के 'a lot of feedback' बोलिए।",
+    "B": "'many' गिनी जाने वाली चीज़ों के लिए है। Feedback गिना नहीं जाता, इसलिए 'a lot of' बोलिए।"
+   }
+  },
+  "15": {
+   "why": "Apps गिन सकते हैं, इसलिए 'not' वाले sentence में 'many' लगता है: 'not many good apps'.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Apps गिन सकते हैं।",
+    "B": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Apps एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "16": {
+   "why": "Hours गिन सकते हैं (one hour, two hours), इसलिए 'How many hours' पूछते हैं।",
+   "wrong": {
+    "B": "'hours' ठीक है: घंटे हम गिनते हैं। इससे पहले वाला word देखिए।",
+    "C": "'spend' 'do you' के बाद ठीक है। 'Hours' से पहले वाला word देखिए।",
+    "D": "'phone' ठीक है। 'How' के ठीक बाद वाला word देखिए।"
+   }
+  },
+  "17": {
+   "why": "यह positive sentence है, और यहाँ 'experience' एक मात्रा है, इसलिए 'some experience' बोलते हैं।",
+   "wrong": {
+    "A": "'any' 'not' वाले sentences और सवालों के लिए है। यह sentence कह रहा है कि experience है।",
+    "B": "'many' गिनी जाने वाली चीज़ों के लिए है। यहाँ experience एक मात्रा है, गिना नहीं जाता।"
+   }
+  },
+  "18": {
+   "why": "यह सवाल है, और questions गिन सकते हैं, इसलिए 'any' से पूछते हैं: 'any questions'?",
+   "wrong": {
+    "B": "'much' न गिनी जाने वाली चीज़ों के लिए है। Questions गिन सकते हैं।",
+    "C": "'a' एक चीज़ के लिए है, पर 'questions' में '-s' है: एक से ज़्यादा।"
+   }
+  },
+  "19": {
+   "why": "Advice गिनी नहीं जाती, इसलिए न 'a' लगता है न '-s': 'some good advice'.",
+   "wrong": {
+    "A": "'a' एक गिनी जाने वाली चीज़ के लिए है। Advice गिनी नहीं जाती: 'some advice', या 'a piece of advice'.",
+    "C": "English में advice का plural नहीं होता। बिना '-s' के 'some advice' बोलिए।"
+   }
+  },
+  "20": {
+   "why": "Candidates गिन सकते हैं (one candidate, two candidates), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' न गिनी जाने वाली चीज़ों के लिए है, जैसे time. Candidates लोग हैं, उन्हें गिनते हैं।"
+   }
+  },
+  "21": {
+   "why": "'Information' गिनी नहीं जाती, इसलिए उसके साथ कभी '-s' नहीं लगता: 'much information'.",
+   "wrong": {
+    "A": "'don't' 'I' के साथ ठीक है। 'Much' के बाद वाला word देखिए।",
+    "B": "'much' ठीक है: यह न गिनी जाने वाली चीज़ों के साथ लगता है। अगला word देखिए।",
+    "D": "'company' ठीक है। 'Much' के बाद वाला word देखिए।"
+   }
+  },
+  "22": {
+   "why": "Questions गिन सकते हैं, इसलिए थोड़े questions के लिए 'a few questions'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है, जैसे time. Questions गिन सकते हैं।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Questions एक-एक करके गिन सकते हैं।"
+   }
+  },
+  "23": {
+   "why": "'People' मतलब एक से ज़्यादा लोग, और उन्हें गिन सकते हैं, इसलिए 'many people' बोलते हैं।",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। People गिन सकते हैं: 'many people'.",
+    "B": "'People' का मतलब पहले से एक से ज़्यादा लोग है, इसलिए '-s' नहीं लगता।"
+   }
+  },
+  "24": {
+   "why": "Skills गिन सकते हैं और यहाँ experience नहीं। 'A lot of' दोनों के साथ चलता है, इसलिए दोनों जगह fit होता है।",
+   "wrong": {
+    "B": "'much' 'experience' के साथ fit है, पर skills गिन सकते हैं, इसलिए 'much skills' नहीं चलता।",
+    "C": "'many' 'skills' के साथ fit है, पर यहाँ experience गिना नहीं जाता, इसलिए 'many experience' नहीं चलता।"
+   }
+  },
+  "25": {
+   "why": "Drops गिन सकते हैं (one drop, two drops), इसलिए थोड़ी drops के लिए 'a few drops'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Drops गिनी जाती हैं: 'a few'.",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Drops एक-एक करके गिन सकते हैं।"
+   }
+  },
+  "26": {
+   "why": "Planets गिन सकते हैं (one planet, eight planets), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' न गिनी जाने वाली चीज़ों के लिए है, जैसे water. Planets गिन सकते हैं।"
+   }
+  },
+  "27": {
+   "why": "'Isn't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: There isn't any oxygen.",
+   "wrong": {
+    "A": "'some' positive sentences के लिए है। 'Isn't' के साथ 'any' बोलिए।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Oxygen एक gas है: इसे एक-एक करके गिन नहीं सकते।"
+   }
+  },
+  "28": {
+   "why": "Homework गिना नहीं जाता, इसलिए उसके साथ कभी '-s' नहीं लगता: 'a lot of homework'.",
+   "wrong": {
+    "A": "'teacher' ठीक है: homework उन्होंने दिया। 'a lot of' के बाद वाला word देखिए।",
+    "B": "'gave' ठीक है: काम हो चुका है। 'a lot of' के बाद वाला word देखिए।",
+    "C": "'a lot of' ठीक है: यह हर तरह के word के साथ चलता है। अगला word देखिए।"
+   }
+  },
+  "29": {
+   "why": "यह experiments के बारे में positive sentence है, इसलिए 'some' लगता है: 'some experiments'.",
+   "wrong": {
+    "A": "'any' 'not' वाले sentences और सवालों के लिए है। यह sentence कह रहा है कि experiments किए।",
+    "B": "'much' न गिनी जाने वाली चीज़ों के लिए है। Experiments गिन सकते हैं।"
+   }
+  },
+  "30": {
+   "why": "यहाँ rain मतलब पानी की मात्रा, अलग-अलग चीज़ें नहीं, इसलिए 'How much' पूछते हैं।",
+   "wrong": {
+    "B": "'How many' गिनी जाने वाली चीज़ों के लिए है, जैसे days. बारिश नापी जाती है, गिनी नहीं।"
+   }
+  },
+  "31": {
+   "why": "सवाल में 'any' लगता है, और water गिना नहीं जाता, इसलिए '-s' नहीं लगता: 'any water'.",
+   "wrong": {
+    "A": "Water गिना नहीं जाता, इसलिए यहाँ '-s' नहीं लगता: 'any water'.",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। पानी एक-एक करके गिना नहीं जाता।"
+   }
+  },
+  "32": {
+   "why": "Electricity power की मात्रा है, अलग-अलग चीज़ें नहीं, इसलिए 'two electricities' नहीं बोल सकते।",
+   "wrong": {
+    "B": "'star' गिन सकते हैं: one star, two stars.",
+    "C": "'battery' गिन सकते हैं: one battery, two batteries.",
+    "D": "'planet' गिन सकते हैं: one planet, eight planets."
+   }
+  },
+  "33": {
+   "why": "Runs गिन सकते हैं, और 'a lot of' positive sentences में चलता है: 'a lot of runs'.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Runs गिन सकते हैं: one run, two runs.",
+    "C": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Runs एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "34": {
+   "why": "Wickets गिन सकते हैं (one wicket, two wickets), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' न गिनी जाने वाली चीज़ों के लिए है। Wickets गिन सकते हैं।"
+   }
+  },
+  "35": {
+   "why": "'Didn't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: We didn't buy any tickets.",
+   "wrong": {
+    "A": "'some' positive sentences के लिए है। 'Didn't' के बाद 'any' लगाइए।",
+    "B": "'much' न गिनी जाने वाली चीज़ों के लिए है। Tickets गिन सकते हैं।"
+   }
+  },
+  "36": {
+   "why": "Fans गिन सकते हैं, इसलिए 'much' यहाँ fit नहीं होता। 'Many fans' या 'a lot of fans' बोलिए।",
+   "wrong": {
+    "A": "'were' ठीक है: 'fans' एक से ज़्यादा हैं। Fans से पहले वाला word देखिए।",
+    "C": "'fans' ठीक है: fans हम गिनते हैं। इससे पहले वाला word देखिए।",
+    "D": "'stadium' ठीक है: यह बताता है कहाँ। 'Fans' से पहले वाला word देखिए।"
+   }
+  },
+  "37": {
+   "why": "यहाँ time एक मात्रा है जिसे गिन नहीं सकते, इसलिए थोड़े time के लिए 'a little time'.",
+   "wrong": {
+    "A": "'a few' गिनी जाने वाली चीज़ों के लिए है, जैसे 'a few overs'. यहाँ time एक मात्रा है।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। यहाँ time एक मात्रा है जिसे गिन नहीं सकते।"
+   }
+  },
+  "38": {
+   "why": "यह सवाल है, और news गिनी नहीं जाती, इसलिए 'any' से पूछते हैं: 'any news'.",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है। News के आखिर में 's' है, फिर भी वह गिनी नहीं जाती।",
+    "B": "News गिनी नहीं जाती, इसलिए उसके साथ 'a' नहीं लगता।"
+   }
+  },
+  "39": {
+   "why": "Equipment मतलब bats, pads वगैरह सब मिलाकर। यह गिना नहीं जाता, इसलिए '-s' नहीं: 'a lot of equipment'.",
+   "wrong": {
+    "B": "English में equipment का plural नहीं होता। बिना '-s' के 'a lot of equipment' बोलिए।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Equipment गिना नहीं जाता, इसलिए 'a lot of' बोलिए।"
+   }
+  },
+  "40": {
+   "why": "Practice एक मात्रा है, अलग-अलग चीज़ें नहीं, इसलिए 'How much practice' पूछते हैं।",
+   "wrong": {
+    "A": "Sixes गिन सकते हैं, इसलिए यहाँ 'How many' है: यह गिनती के बारे में है।",
+    "C": "Players गिन सकते हैं, इसलिए यहाँ 'How many' है: यह गिनती के बारे में है।"
+   }
+  },
+  "41": {
+   "why": "Homework गिना नहीं जाता, और यह positive sentence है, इसलिए 'some homework' बोलते हैं।",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है। Homework एक-एक करके गिना नहीं जाता।",
+    "B": "'a few' गिनी जाने वाली चीज़ों के लिए है। Homework गिना नहीं जाता।"
+   }
+  },
+  "42": {
+   "why": "Students गिन सकते हैं, इसलिए 'not' वाले sentence में 'many' लगता है: 'not many students'.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Students गिन सकते हैं।",
+    "B": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Students एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "43": {
+   "why": "Assignments गिन सकते हैं, इसलिए 'much' यहाँ fit नहीं होता। 'A lot of assignments' बोलिए।",
+   "wrong": {
+    "A": "'has' Riya के लिए ठीक है, वह एक इंसान है। 'Assignments' से पहले वाला word देखिए।",
+    "C": "'assignments' ठीक है: इन्हें हम गिनते हैं। इससे पहले वाला word देखिए।",
+    "D": "'submit' 'to' के बाद ठीक है। 'Assignments' से पहले वाला word देखिए।"
+   }
+  },
+  "44": {
+   "why": "जब दाम या पैसों की मात्रा पूछते हैं, तो 'How much' बोलते हैं।",
+   "wrong": {
+    "B": "'How many' चीज़ें गिनने के लिए है, जैसे rooms. दाम के लिए 'How much' बोलिए।"
+   }
+  },
+  "45": {
+   "why": "Furniture मतलब beds, tables और chairs सब मिलाकर। यह गिना नहीं जाता, इसलिए '-s' नहीं लगता।",
+   "wrong": {
+    "B": "English में furniture का plural नहीं होता। बिना '-s' के 'a lot of furniture' बोलिए।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Furniture गिना नहीं जाता, इसलिए 'a lot of' बोलिए।"
+   }
+  },
+  "46": {
+   "why": "यह friends के बारे में सवाल है, और friends गिन सकते हैं, इसलिए 'any' से पूछते हैं: 'any new friends'?",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Friends गिन सकते हैं।",
+    "C": "'a' एक चीज़ के लिए है, पर 'friends' में '-s' है: एक से ज़्यादा।"
+   }
+  },
+  "47": {
+   "why": "Students गिन सकते हैं, इसलिए थोड़े students के लिए 'a few': 'only a few students'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Students गिन सकते हैं।",
+    "B": "'much' न गिनी जाने वाली चीज़ों के लिए है। Students एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "48": {
+   "why": "Wasn't की वजह से यह 'not' वाला sentence है, इसलिए 'any' लगता है: there 'wasn't' any food left.",
+   "wrong": {
+    "A": "'a lot of fun' ठीक है: 'a lot of', 'fun' के साथ चलता है। Sentence का आखिरी हिस्सा देखिए।",
+    "B": "'fun' ठीक है: यह गिना नहीं जाता, इसलिए '-s' नहीं लगता। 'Wasn't' के बाद देखिए।",
+    "C": "'wasn't' food के लिए ठीक है, food एक मात्रा है। इसके बाद वाला word देखिए।"
+   }
+  },
+  "49": {
+   "why": "Meetings गिन सकते हैं, और 'a lot of' positive sentences में चलता है: 'a lot of meetings'.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Meetings गिन सकते हैं।",
+    "C": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Meetings एक-एक करके गिनी जाती हैं।"
+   }
+  },
+  "50": {
+   "why": "यहाँ time गिना नहीं जाता, और यह 'not' वाला sentence है, इसलिए 'much' बोलते हैं: 'not much time'.",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे emails. यहाँ time गिना नहीं जाता।",
+    "B": "'a few' गिनी जाने वाली चीज़ों के लिए है। यहाँ time एक मात्रा है।"
+   }
+  },
+  "51": {
+   "why": "यह photos के बारे में positive request है, इसलिए 'some' लगता है: 'some photos'.",
+   "wrong": {
+    "B": "'any' 'not' वाले sentences और सवालों के लिए है। यह sentence photos लाने को कह रहा है।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Photos गिन सकते हैं।"
+   }
+  },
+  "52": {
+   "why": "'Work' यानी करने वाला काम गिना नहीं जाता, इसलिए '-s' नहीं लगता: 'a lot of work'.",
+   "wrong": {
+    "A": "'have' 'I' के साथ ठीक है। 'a lot of' के बाद वाला word देखिए।",
+    "B": "'a lot of' ठीक है: यह हर तरह के word के साथ चलता है। अगला word देखिए।",
+    "D": "'deadline' ठीक है: यह एक तारीख है। 'a lot of' के बाद वाला word देखिए।"
+   }
+  },
+  "53": {
+   "why": "Emails गिन सकते हैं (one email, two emails), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "A": "'How much' न गिनी जाने वाली चीज़ों के लिए है। Emails गिन सकते हैं।"
+   }
+  },
+  "54": {
+   "why": "यह polite request है, इसलिए 'some' लगता है, और help गिनी नहीं जाती: 'some help'.",
+   "wrong": {
+    "B": "'many' गिनी जाने वाली चीज़ों के लिए है। Help गिनी नहीं जाती।",
+    "C": "'a few' गिनी जाने वाली चीज़ों के लिए है। Help एक मात्रा है।"
+   }
+  },
+  "55": {
+   "why": "Traffic गिना नहीं जाता, इसलिए उसके साथ 'isn't' और 'much' लगते हैं: There isn't much traffic.",
+   "wrong": {
+    "A": "Traffic गिना नहीं जाता, इसलिए वह एक चीज़ की तरह चलता है: 'isn't', 'aren't' नहीं।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे cars. Traffic गिना नहीं जाता।"
+   }
+  },
+  "56": {
+   "why": "Days गिन सकते हैं, इसलिए थोड़े दिनों के लिए 'a few days'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Days गिन सकते हैं।",
+    "B": "'a few' का मतलब एक से ज़्यादा, इसलिए उसके बाद वाले word में '-s' चाहिए: 'days'."
+   }
+  },
+  "57": {
+   "why": "यह offer है, और यहाँ popcorn एक मात्रा है, इसलिए 'some' लगता है: Would you like some popcorn?",
+   "wrong": {
+    "B": "'many' गिनी जाने वाली चीज़ों के लिए है। यहाँ popcorn एक मात्रा है जिसे हम गिनते नहीं।",
+    "C": "'a few' गिनी जाने वाली चीज़ों के लिए है। यहाँ popcorn एक मात्रा है।"
+   }
+  },
+  "58": {
+   "why": "दाम पूछना हो तो 'How much' बोलते हैं: How much did they cost?",
+   "wrong": {
+    "B": "'How many' चीज़ें गिनने के लिए है, जैसे tickets. दाम के लिए 'How much' बोलिए।"
+   }
+  },
+  "59": {
+   "why": "'Aren't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: There aren't any good films.",
+   "wrong": {
+    "A": "'aren't' ठीक है: films एक से ज़्यादा हैं। इसके बाद वाला word देखिए।",
+    "C": "'good' ठीक है: यह films के बारे में बताता है। इससे पहले वाला word देखिए।",
+    "D": "'films' ठीक है: films हम गिनते हैं। 'Aren't' के बाद वाला word देखिए।"
+   }
+  },
+  "60": {
+   "why": "Music गिना नहीं जाता, और 'a lot of' positive sentences में इसके साथ चलता है: 'a lot of music'.",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे songs. Music एक-एक करके गिना नहीं जाता।",
+    "B": "'a few' गिनी जाने वाली चीज़ों के लिए है, जैसे 'a few songs'. Music गिना नहीं जाता।"
+   }
+  },
+  "61": {
+   "why": "Actors गिन सकते हैं, इसलिए थोड़े actors के लिए 'a few': 'a few more actors'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Actors गिन सकते हैं।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Actors एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "62": {
+   "why": "News के आखिर में 's' है, फिर भी वह गिनी नहीं जाती, इसलिए न 'a' लगता है न extra '-s': 'any news'.",
+   "wrong": {
+    "A": "News के आखिर में पहले से 's' है, और वह गिनी नहीं जाती, इसलिए एक और '-s' कभी नहीं लगता।",
+    "B": "News गिनी नहीं जाती, इसलिए उसके साथ 'a' नहीं लगता। 'Any news' बोलिए।"
+   }
+  },
+  "63": {
+   "why": "People गिन सकते हैं, इसलिए उनकी गिनती के साथ 'not' हो तो 'not many': Not many people.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। People गिन सकते हैं: 'many people'.",
+    "C": "'a little' न गिनी जाने वाली चीज़ों के लिए है। People एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "64": {
+   "why": "Songs गिन सकते हैं और chai नहीं। Positive sentence में 'some' दोनों के साथ चलता है।",
+   "wrong": {
+    "A": "'many' 'songs' के साथ fit है, पर chai गिनी नहीं जाती, इसलिए 'many chai' नहीं चलता।",
+    "C": "'much' 'not' वाले sentences में 'chai' के साथ fit है, पर songs गिन सकते हैं: 'much songs' नहीं चलता।"
+   }
+  },
+  "65": {
+   "why": "Luggage गिना नहीं जाता, इसलिए 'two luggages' नहीं बोल सकते। Bags गिन सकते हैं: 'two bags'.",
+   "wrong": {
+    "A": "Luggage का plural नहीं होता। गिनने के लिए 'bags' बोलिए: 'two bags'.",
+    "B": "Luggage को number के साथ गिन नहीं सकते। 'Two bags' बोलिए, या 'some luggage'."
+   }
+  },
+  "66": {
+   "why": "यह trains के बारे में सवाल है, और trains गिन सकते हैं, इसलिए 'any' से पूछते हैं: 'any trains'?",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Trains गिन सकते हैं।",
+    "B": "'a' एक चीज़ के लिए है, पर 'Are there' और 'trains' का मतलब एक से ज़्यादा।"
+   }
+  },
+  "67": {
+   "why": "यह snacks के बारे में positive sentence है, इसलिए 'some' लगता है: 'some snacks'.",
+   "wrong": {
+    "A": "'any' 'not' वाले sentences और सवालों के लिए है। यह sentence कह रहा है कि snacks pack किए।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Snacks गिन सकते हैं।"
+   }
+  },
+  "68": {
+   "why": "Luggage गिना नहीं जाता, इसलिए मात्रा पूछते हैं: 'How much luggage'?",
+   "wrong": {
+    "B": "'How many' गिनी जाने वाली चीज़ों के लिए है, जैसे bags. Luggage गिना नहीं जाता।"
+   }
+  },
+  "69": {
+   "why": "यहाँ space मतलब जगह, जो गिनी नहीं जाती, इसलिए 'isn't much space' बोलते हैं।",
+   "wrong": {
+    "A": "'isn't' ठीक है: space एक मात्रा है। इसके बाद वाला word देखिए।",
+    "C": "'space' ठीक है: यहाँ इसका मतलब जगह है। इससे पहले वाला word देखिए।",
+    "D": "'bags' ठीक है: bags हम गिनते हैं। 'Space' से पहले वाला word देखिए।"
+   }
+  },
+  "70": {
+   "why": "Days गिन सकते हैं, इसलिए थोड़े दिनों के लिए 'a few days'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Days गिन सकते हैं।",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Days एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "71": {
+   "why": "Scenery मतलब सारे नज़ारे मिलाकर। यह गिना नहीं जाता, इसलिए न '-s' लगता है न 'a'.",
+   "wrong": {
+    "A": "Scenery मतलब सारे नज़ारे मिलाकर, और यह गिना नहीं जाता, इसलिए '-s' नहीं।",
+    "B": "Scenery गिना नहीं जाता, इसलिए उसके साथ 'a' नहीं लगता।"
+   }
+  },
+  "72": {
+   "why": "Rupees हम गिनते हैं, पर money एक मात्रा है जो गिनी नहीं जाती, इसलिए 'How much money' पूछते हैं।",
+   "wrong": {
+    "B": "'How many' गिनी जाने वाली चीज़ों के लिए है। Money एक मात्रा है, इसलिए 'How much' बोलिए।",
+    "C": "Rupees गिन सकते हैं, इसलिए यहाँ 'How many rupees' होता।"
+   }
+  },
+  "73": {
+   "why": "'Don't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: I don't have any money.",
+   "wrong": {
+    "A": "'some' positive sentences के लिए है। 'Don't' के बाद 'any' लगाइए।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे coins. Money गिनी नहीं जाती।"
+   }
+  },
+  "74": {
+   "why": "दाम पूछना हो तो 'How much' बोलते हैं: How much is this kurta?",
+   "wrong": {
+    "B": "'How many' चीज़ें गिनने के लिए है। दाम के लिए 'How much' बोलिए।"
+   }
+  },
+  "75": {
+   "why": "Shops गिन सकते हैं, और 'a lot of' positive sentences में चलता है: 'a lot of shops'.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Shops गिन सकते हैं।",
+    "B": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Shops एक-एक करके गिनी जाती हैं।"
+   }
+  },
+  "76": {
+   "why": "Jewellery मतलब rings, chains वगैरह सब मिलाकर। यह गिनी नहीं जाती: 'some silver jewellery'.",
+   "wrong": {
+    "A": "'bought' ठीक है: काम हो चुका है। 'at' से पहले वाला आखिरी word देखिए।",
+    "B": "'some' positive sentence में ठीक है। 'Silver' के बाद वाला word देखिए।",
+    "C": "'silver' ठीक है: यह बताता है किस तरह की। इसके बाद वाला word देखिए।"
+   }
+  },
+  "77": {
+   "why": "Coins गिन सकते हैं, इसलिए थोड़े coins के लिए 'a few coins'.",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Coins गिन सकते हैं।",
+    "B": "'much' न गिनी जाने वाली चीज़ों के लिए है। Coins एक-एक करके गिने जाते हैं।"
+   }
+  },
+  "78": {
+   "why": "यह सवाल है, और change (वापस मिले पैसे) गिना नहीं जाता, इसलिए 'any' से पूछते हैं: 'any change'?",
+   "wrong": {
+    "B": "'many' गिनी जाने वाली चीज़ों के लिए है। Change, यानी वापस मिले पैसे, गिना नहीं जाता।",
+    "C": "यहाँ change मतलब वापस मिले पैसे। यह गिना नहीं जाता, इसलिए उसके साथ 'a' नहीं लगता।"
+   }
+  },
+  "79": {
+   "why": "Money गिनी नहीं जाती, इसलिए 'not much money'. Ideas गिन सकते हैं, और positive sentence में 'a lot of' fit होता है।",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है। Money एक मात्रा है: 'not much money'.",
+    "C": "'much' न गिनी जाने वाली चीज़ों के लिए है। Ideas गिन सकते हैं: 'a lot of ideas'."
+   }
+  },
+  "80": {
+   "why": "'How many' गिनी जाने वाली चीज़ों की गिनती पूछता है, जैसे packets.",
+   "wrong": {
+    "A": "दाम के लिए वह 'How much?' पूछता, 'How many?' नहीं।",
+    "B": "Oil गिना नहीं जाता, इसलिए वह 'How much oil?' पूछता।"
+   }
+  },
+  "81": {
+   "why": "Water गिना नहीं जाता, और यह positive sentence है, इसलिए 'some water' बोलते हैं।",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है। पानी एक-एक करके गिना नहीं जाता।",
+    "B": "'a few' गिनी जाने वाली चीज़ों के लिए है, जैसे glasses. पानी एक मात्रा है।"
+   }
+  },
+  "82": {
+   "why": "Push-ups गिन सकते हैं (one push-up, ten push-ups), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' न गिनी जाने वाली चीज़ों के लिए है। Push-ups गिन सकते हैं।"
+   }
+  },
+  "83": {
+   "why": "Sweets गिन सकते हैं, इसलिए 'not' वाले sentence में 'many' लगता है: 'not many sweets'.",
+   "wrong": {
+    "A": "'much' न गिनी जाने वाली चीज़ों के लिए है। Sweets गिन सकते हैं।",
+    "B": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Sweets एक-एक करके गिनी जाती हैं।"
+   }
+  },
+  "84": {
+   "why": "Advice गिनी नहीं जाती, इसलिए उसके साथ 'an' नहीं लगता। 'Some advice' या 'a piece of advice' बोलिए।",
+   "wrong": {
+    "A": "'doctor' ठीक है: 'advice' उन्होंने दी। Advice से पहले वाला word देखिए।",
+    "B": "'gave' ठीक है: काम हो चुका है। 'Advice' से पहले वाला word देखिए।",
+    "D": "'sleep' ठीक है। 'Advice' से पहले वाला छोटा word देखिए।"
+   }
+  },
+  "85": {
+   "why": "Honey गिना नहीं जाता, इसलिए थोड़े honey के लिए 'a little honey'.",
+   "wrong": {
+    "A": "'a few' गिनी जाने वाली चीज़ों के लिए है। Honey नापा जाता है, गिना नहीं।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Honey एक-एक करके गिना नहीं जाता।"
+   }
+  },
+  "86": {
+   "why": "यह सवाल है, और sugar गिनी नहीं जाती, इसलिए 'any' से पूछते हैं: 'any sugar'?",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है। Sugar एक-एक करके गिनी नहीं जाती।",
+    "B": "Sugar गिनी नहीं जाती, इसलिए उसके साथ 'a' नहीं लगता। 'Any' से पूछिए।"
+   }
+  },
+  "87": {
+   "why": "Calories गिन सकते हैं, इसलिए 'How many' पूछते हैं, और word में '-s' लगता है: 'How many calories'.",
+   "wrong": {
+    "B": "'How much' न गिनी जाने वाली चीज़ों के लिए है। Calories गिन सकते हैं।",
+    "C": "'How many' के बाद word में '-s' चाहिए, क्योंकि मतलब एक से ज़्यादा है: 'calories'."
+   }
+  },
+  "88": {
+   "why": "Hours गिन सकते हैं, इसलिए थोड़े घंटों के लिए 'a few hours', '-s' के साथ।",
+   "wrong": {
+    "A": "'a little' न गिनी जाने वाली चीज़ों के लिए है। Hours गिन सकते हैं।",
+    "C": "'a few' का मतलब एक से ज़्यादा, इसलिए उसके बाद वाले word में '-s' चाहिए: 'hours'."
+   }
+  },
+  "89": {
+   "why": "यह cows के बारे में positive sentence है, इसलिए 'some' लगता है: 'some cows'.",
+   "wrong": {
+    "A": "'any' 'not' वाले sentences और सवालों के लिए है। यह sentence कह रहा है कि उनके पास cows हैं।",
+    "B": "'much' न गिनी जाने वाली चीज़ों के लिए है। Cows गिन सकते हैं।"
+   }
+  },
+  "90": {
+   "why": "'Wasn't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: There wasn't any rain.",
+   "wrong": {
+    "A": "'some' positive sentences के लिए है। 'Wasn't' के साथ 'any' बोलिए।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे days. बारिश गिनी नहीं जाती।"
+   }
+  },
+  "91": {
+   "why": "Wheat kilo या quintal में नापा जाता है, दाना-दाना गिना नहीं जाता, इसलिए 'How much' पूछते हैं।",
+   "wrong": {
+    "A": "'How many' गिनी जाने वाली चीज़ों के लिए है, जैसे sacks. Wheat kilo में नापा जाता है।"
+   }
+  },
+  "92": {
+   "why": "'Doesn't' से यह 'not' वाला sentence बन जाता है, इसलिए 'any' लगता है: 'doesn't have any doctors'.",
+   "wrong": {
+    "A": "'doesn't' ठीक है: हमारा गाँव एक जगह है। 'Have' के बाद वाला word देखिए।",
+    "B": "'have' 'doesn't' के बाद ठीक है। अगला word देखिए।",
+    "D": "'doctors' ठीक है: doctors हम गिनते हैं। इससे पहले वाला word देखिए।"
+   }
+  },
+  "93": {
+   "why": "Diesel गिना नहीं जाता, इसलिए थोड़े diesel के लिए 'a little diesel'.",
+   "wrong": {
+    "B": "'a few' गिनी जाने वाली चीज़ों के लिए है। Diesel litre में नापा जाता है।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Diesel एक-एक करके गिना नहीं जाता।"
+   }
+  },
+  "94": {
+   "why": "सवाल में 'any' लगता है, और information गिनी नहीं जाती, इसलिए '-s' नहीं लगता।",
+   "wrong": {
+    "A": "Information का plural नहीं होता। बिना '-s' के 'any information' बोलिए।",
+    "C": "'many' गिनी जाने वाली चीज़ों के लिए है। Information गिनी नहीं जाती।"
+   }
+  },
+  "95": {
+   "why": "Water गिना नहीं जाता, इसलिए उसकी मात्रा के साथ 'not' हो तो 'not much': Not much water.",
+   "wrong": {
+    "A": "'many' गिनी जाने वाली चीज़ों के लिए है, जैसे buckets. पानी गिना नहीं जाता।",
+    "B": "'a few' गिनी जाने वाली चीज़ों के लिए है। पानी एक मात्रा है।"
+   }
+  },
+  "96": {
+   "why": "Milk litre में नापा जाता है, गिना नहीं, इसलिए 'two milks' नहीं बोल सकते।",
+   "wrong": {
+    "B": "'goat' गिन सकते हैं: one goat, two goats.",
+    "C": "'tractor' गिन सकते हैं: one tractor, two tractors.",
+    "D": "'farmer' गिन सकते हैं: one farmer, many farmers."
+   }
+  }
+ }
+}

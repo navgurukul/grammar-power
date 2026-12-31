@@ -1,0 +1,843 @@
+{
+ "title": "વાક્યના અંતે નાનો પ્રશ્ન",
+ "lesson": {
+  "1": "Question tag એટલે વાક્યના અંતે આવતો નાનો પ્રશ્ન, જેમ ગુજરાતીમાં 'ને?' કે 'ખરું ને?'. આપણને જે સાચું લાગે છે એ check કરવા, કે સામેવાળાની હા મેળવવા એ વાપરીએ છીએ: It's hot today, isn't it?",
+  "2": "Positive વાક્ય સાથે 'not' વાળો tag આવે, અને 'not' વાળા વાક્ય સાથે positive tag: You are coming, aren't you? You aren't coming, are you? 'never', 'nobody', 'nothing' અને 'hardly' જેવા words પણ વાક્યને 'not' બનાવી દે છે.",
+  "3": "Tag વાક્યનું helping verb ('is', 'are', 'was', 'can', 'will', 'has', 'had') copy કરે છે, પછી person માટે 'he', 'she', 'it', 'we', 'you' કે 'they' વાપરે છે. Helping verb ન હોય તો પ્રશ્નમાં વાપરીએ એમ 'do', 'does' કે 'did' વાપરો: She likes tea, doesn't she?",
+  "4": "વાક્યમાં is, can કે has હોય તો tag માં એ જ word 'not' સાથે: isn't she? / can't they? / hasn't he? → Priya can drive, can't she?",
+  "5": "likes, works જેવા verb પછી doesn't she?, અને went, played જેવા past verb પછી didn't he? → Arjun played well, didn't he?",
+  "6": "isn't, can't, never જેવા 'not' વાળા વાક્ય પછી positive tag: is it? / can they? / does he? → They can't swim, can they?",
+  "7": "અમુક tags નક્કી હોય છે. 'I am' સાથે 'aren't I'. 'Let's' સાથે 'shall we'. 'Pass the salt' જેવી request સાથે 'will you'. 'There is' સાથે 'isn't there'. 'Everyone', 'nobody' અને 'somebody' સાથે 'they'.",
+  "8": "રિયા ડૉક્ટર છે, ખરું ને?",
+  "9": "તને કૉફી નથી ભાવતી, ખરું ને?",
+  "10": "અર્જુન સારું રમ્યો, નહીં?",
+  "11": "મને મોડું થઈ ગયું છે, ખરું ને?",
+  "12": "ચાલો, મીટિંગ શરૂ કરીએ, બરાબર?",
+  "13": "આપણે 'ને?' બોલીએ એમ દરેક વાક્ય પછી 'isn't it?' ન લગાડો. 'You are coming, aren't you?' બોલો, 'You are coming, isn't it?' નહીં.",
+  "14": "Tag માં નામ કે વસ્તુ ફરી નથી આવતી. 'Riya is ready, isn't she?' બોલો, 'Riya is ready, isn't Riya?' નહીં."
+ },
+ "questions": {
+  "1": {
+   "why": "વાક્ય positive છે, એમાં 'is' છે, અને Riya એટલે 'she', એટલે tag થાય 'isn't she'.",
+   "wrong": {
+    "A": "'is she' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે: 'isn't'.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'is' છે.",
+    "D": "'isn't it' વસ્તુઓ માટે છે. Riya એક વ્યક્તિ છે, એટલે tag માં 'she' આવે."
+   }
+  },
+  "2": {
+   "why": "'Like' સાથે કોઈ helping verb નથી, એટલે tag માં 'do' આવે. વાક્ય positive છે, એટલે: 'don't you'.",
+   "wrong": {
+    "B": "'do you' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'aren't' 'are' ને copy કરે છે, પણ વાક્યમાં 'are' નથી. 'Like' સાથે 'do' આવે.",
+    "D": "'isn't it' 'it is' માટે છે. 'You like' સાથે tag માં 'do' અને 'you' આવે."
+   }
+  },
+  "3": {
+   "why": "વાક્યમાં 'can't' ('not') છે, એટલે tag positive થાય અને 'can' ફરી આવે: 'can they'.",
+   "wrong": {
+    "A": "'can't they' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "B": "'do' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'can' છે.",
+    "D": "'them' tag માં નથી વપરાતું. 'they' વાપરો, અને tag positive હોવો જોઈએ."
+   }
+  },
+  "4": {
+   "why": "'Went' past છે અને helping verb નથી, એટલે tag માં 'did', અને વાક્ય positive છે: 'didn't he'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ને copy કરે છે, પણ વાક્યમાં 'was' નથી. 'Went' સાથે 'did' આવે.",
+    "C": "'doesn't' અત્યારના સમય માટે છે. 'Went' past બતાવે છે, એટલે 'did' વાપરો.",
+    "D": "'did he' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "5": {
+   "why": "વાક્યમાં 'has' છે ('has finished'), એટલે tag માં 'has' 'not' સાથે આવે: 'hasn't she'.",
+   "wrong": {
+    "A": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'has' છે.",
+    "B": "'doesn't' helping verb ન હોય ત્યારે વપરાય. અહીં 'has' પહેલેથી છે.",
+    "C": "'isn't' 'is' ને copy કરે છે, પણ વાક્યમાં 'is' નથી, 'has' છે."
+   }
+  },
+  "6": {
+   "why": "વાક્યમાં 'are' છે અને person 'you' છે, એટલે tag થાય 'aren't you'.",
+   "wrong": {
+    "A": "'isn't it' 'it is' માટે છે. 'You are' સાથે tag માં 'are' અને 'you' આવે.",
+    "B": "'don't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'are' છે.",
+    "D": "'they' 'you' સાથે મેળ નથી ખાતું. Tag માં એ જ person આવે: 'you'."
+   }
+  },
+  "7": {
+   "why": "Tag માં એ જ person માટેનો word આવે. Arjun છોકરો છે, એટલે tag થાય 'won't he'.",
+   "wrong": {
+    "A": "'will' બરાબર છે: tag એને 'won't' બનાવીને ફરી વાપરે છે. છેલ્લો word જુઓ.",
+    "B": "'come' 'will' પછી બરાબર છે. Tag માં person check કરો.",
+    "C": "'tomorrow' બરાબર છે: એ will સાથે જાય છે. Tag જુઓ."
+   }
+  },
+  "8": {
+   "why": "'Garmi hai' એટલે 'it is', અને વાક્ય positive છે, એટલે tag થાય 'isn't it'.",
+   "wrong": {
+    "A": "'is it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'is' છે.",
+    "D": "Tag માં 'today' જેવો word ક્યારેય નથી આવતો. એમાં 'it', 'he', 'she' કે 'they' આવે."
+   }
+  },
+  "9": {
+   "why": "'I am' સાથે 'not' વાળો tag 'aren't I' થાય. English માં 'amn't I' નથી બોલતા.",
+   "wrong": {
+    "A": "'am not I' બોલાતું નથી. Tag માં 'aren't I' બોલો.",
+    "B": "'isn't' 'he', 'she', 'it' સાથે જાય, 'I' સાથે ક્યારેય નહીં.",
+    "D": "'don't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'am' છે."
+   }
+  },
+  "10": {
+   "why": "વાક્ય 'there is' થી શરૂ થાય છે, એટલે tag માં 'there' રહે: 'isn't there'.",
+   "wrong": {
+    "A": "'There is' સાથે tag માં 'there' રહે, 'it' નહીં.",
+    "C": "'is there' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "D": "'aren't' એકથી વધારે માટે છે. વાક્યમાં 'is' છે, એટલે 'isn't' વાપરો."
+   }
+  },
+  "11": {
+   "why": "'Never' વાક્યને 'not' બનાવે છે, એટલે tag positive થાય, અને 'comes' સાથે 'does' આવે: 'does he'.",
+   "wrong": {
+    "A": "'Never' પહેલેથી વાક્યને 'not' બનાવે છે, એટલે tag positive હોવો જોઈએ.",
+    "B": "'isn't' 'is' ને copy કરે છે, પણ વાક્યમાં 'is' નથી, અને tag positive હોવો જોઈએ.",
+    "C": "'is' 'is' ને copy કરે છે, પણ 'comes' સાથે helping verb નથી. 'does' વાપરો."
+   }
+  },
+  "12": {
+   "why": "'Let's' થી શરૂ થતા વાક્યનો tag હંમેશા 'shall we' હોય.",
+   "wrong": {
+    "A": "'will we' 'Let's' પછી નથી વપરાતું. નક્કી tag છે 'shall we'.",
+    "B": "'don't we' 'do' ને copy કરે છે, પણ 'Let's' એક સૂચન છે. એનો tag 'shall we' છે.",
+    "D": "'do we' 'Let's' પછી નથી વપરાતું. નક્કી tag છે 'shall we'."
+   }
+  },
+  "13": {
+   "why": "'Nobody' વાક્યને 'not' બનાવે છે, એટલે tag positive થાય. 'Called' સાથે 'did', અને 'nobody' સાથે 'they'.",
+   "wrong": {
+    "A": "'Nobody' નો અર્થ જ 'not anyone' છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "Tag માં 'nobody' સાથે 'they' આવે, અને tag positive હોવો જોઈએ.",
+    "D": "'hasn't' 'has' ને copy કરે છે, પણ 'called' સાથે helping verb નથી. 'did' વાપરો."
+   }
+  },
+  "14": {
+   "why": "'Enjoyed' past છે અને helping verb નથી, એટલે tag માં 'did'. 'Everyone' સાથે 'they': 'didn't they'.",
+   "wrong": {
+    "B": "'wasn't it' 'was' ને copy કરે છે, પણ અહીં 'was' નથી. અને 'everyone' સાથે 'they' આવે.",
+    "C": "'weren't' 'were' ને copy કરે છે, પણ 'enjoyed' સાથે helping verb નથી. 'did' વાપરો.",
+    "D": "'hadn't' 'had' ને copy કરે છે, પણ વાક્યમાં 'had' નથી. 'Enjoyed' સાથે 'did' આવે."
+   }
+  },
+  "15": {
+   "why": "વાક્યમાં 'had' છે ('had left'), એટલે tag માં 'had' 'not' સાથે આવે: 'hadn't they'.",
+   "wrong": {
+    "A": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'had' છે.",
+    "B": "'haven't' અત્યારના સમય માટે છે. વાક્યમાં 'had' છે, એટલે tag માં 'had' આવે.",
+    "D": "'weren't' 'were' ને copy કરે છે, પણ વાક્યમાં 'had' છે."
+   }
+  },
+  "16": {
+   "why": "વાક્ય positive છે, એમાં 'is' છે, અને dal એટલે 'it', એટલે tag થાય 'isn't it'.",
+   "wrong": {
+    "B": "'is it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'is' છે."
+   }
+  },
+  "17": {
+   "why": "'Makes' સાથે helping verb નથી, એટલે tag માં 'does'. વાક્ય positive છે, એટલે: 'doesn't she'.",
+   "wrong": {
+    "B": "'isn't' 'is' ને copy કરે છે, પણ વાક્યમાં 'is' નથી. 'Makes' સાથે 'does' આવે.",
+    "C": "'don't' 'I', 'you', 'we', 'they' માટે છે. Your mother એટલે 'she', એટલે 'doesn't' વાપરો."
+   }
+  },
+  "18": {
+   "why": "વાક્યમાં 'aren't' ('not') છે, એટલે tag positive થાય, અને these mangoes એટલે 'they': 'are they'.",
+   "wrong": {
+    "B": "'aren't they' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'it' એક વસ્તુ માટે છે. These mangoes એકથી વધારે છે: 'they'."
+   }
+  },
+  "19": {
+   "why": "વાક્ય positive છે અને એમાં 'should' છે, એટલે tag માં should 'not' સાથે: 'shouldn't we'.",
+   "wrong": {
+    "B": "'should we' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'don't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'should' છે."
+   }
+  },
+  "20": {
+   "why": "'Whistled' past છે અને helping verb નથી, એટલે tag માં 'did', અને cooker એટલે 'it': 'didn't it'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ને copy કરે છે, પણ વાક્યમાં 'was' નથી. 'Whistled' સાથે 'did' આવે.",
+    "B": "'they' એકથી વધારે માટે છે. Pressure cooker એક વસ્તુ છે: 'it'.",
+    "C": "'did it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "21": {
+   "why": "વાક્યમાં 'has' છે ('has bought'), એટલે tag માં 'has' 'not' સાથે આવે: 'hasn't she'.",
+   "wrong": {
+    "A": "'has' બરાબર છે: 'has bought'. Tag એ એને copy કરવાનું છે. Tag જુઓ.",
+    "B": "'bought' has પછી બરાબર છે. Tag નું helping verb check કરો.",
+    "D": "'she' Meera માટે બરાબર છે. she પહેલાંનો word જુઓ."
+   }
+  },
+  "22": {
+   "why": "'Nobody' વાક્યને 'not' બનાવે છે, એટલે tag positive, અને 'nobody' સાથે 'they': 'do they'.",
+   "wrong": {
+    "A": "'Nobody' નો અર્થ જ 'not anyone' છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "'they' સાથે 'does' ને બદલે 'do' આવે, એટલે tag છે 'do they'."
+   }
+  },
+  "23": {
+   "why": "'Pass me the salt' એક request છે, અને request નો tag 'will you' હોય.",
+   "wrong": {
+    "B": "'do you' ટેવ વાળા વાક્ય સાથે આવે. 'Pass me' જેવી request માટે 'will you' વાપરો.",
+    "C": "'are you' માટે વાક્યમાં 'are' જોઈએ. Request નો tag 'will you' હોય."
+   }
+  },
+  "24": {
+   "why": "વાક્યમાં 'doesn't' ('not') છે, એટલે tag 'does' સાથે positive થાય: 'does it'.",
+   "wrong": {
+    "A": "'doesn't it' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'is' 'is' ને copy કરે છે, પણ વાક્યમાં 'does' છે. 'does' copy કરો."
+   }
+  },
+  "25": {
+   "why": "વાક્યમાં 'didn't' ('not') છે, એટલે tag 'did' સાથે positive થાય: 'did she'.",
+   "wrong": {
+    "A": "'didn't she' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "B": "'does' અત્યારના સમય માટે છે. 'Didn't' past બતાવે છે, એટલે tag માં 'did' આવે."
+   }
+  },
+  "26": {
+   "why": "વાક્યમાં 'was' છે, એટલે tag માં 'was' 'not' સાથે: 'wasn't it'.",
+   "wrong": {
+    "A": "'Wi-Fi' બરાબર છે: એની જ વાત થાય છે. Tag જુઓ.",
+    "B": "'slow' બરાબર છે: Wi-Fi કેવું હતું એ કહે છે. Tag check કરો.",
+    "C": "'yesterday' બરાબર છે: એ 'was' સાથે જાય છે. Tag જુઓ."
+   }
+  },
+  "27": {
+   "why": "વાક્ય positive છે અને એમાં 'can' છે, એટલે tag માં 'can' 'not' સાથે: 'can't it'.",
+   "wrong": {
+    "B": "'can it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'can' છે."
+   }
+  },
+  "28": {
+   "why": "'Works' સાથે helping verb નથી, એટલે tag માં 'does' 'not' સાથે: 'doesn't he'.",
+   "wrong": {
+    "A": "'works' your brother માટે બરાબર છે. Tag જુઓ, એણે આની સાથે મેળ ખાવો જોઈએ.",
+    "B": "'company' બરાબર છે: એ ક્યાં કામ કરે છે એ કહે છે. Tag check કરો.",
+    "D": "'he' your brother માટે બરાબર છે. 'he' પહેલાંનો word check કરો."
+   }
+  },
+  "29": {
+   "why": "વાક્યમાં 'will' છે, એટલે tag માં will 'not' સાથે. 'Will not' નું ટૂંકું રૂપ 'won't' છે: 'won't you'.",
+   "wrong": {
+    "A": "'willn't' કોઈ word નથી. 'Will not' નું ટૂંકું રૂપ 'won't' છે.",
+    "B": "'don't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'will' છે.",
+    "C": "'isn't it' 'it is' માટે છે. અહીં વાક્યમાં 'you will' છે."
+   }
+  },
+  "30": {
+   "why": "'Nothing' વાક્યને 'not' બનાવે છે, એટલે tag positive, અને 'nothing' સાથે 'it': 'is it'.",
+   "wrong": {
+    "A": "'Nothing' નો અર્થ જ 'not anything' છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "Tag માં 'nothing' સાથે 'it' આવે, જેમ 'something' અને 'everything' સાથે."
+   }
+  },
+  "31": {
+   "why": "'Used to' સાથે helping verb નથી અને એ past ની વાત છે, એટલે tag માં 'did': 'didn't they'.",
+   "wrong": {
+    "B": "'don't' અત્યારના સમય માટે છે. 'Used to' past ની વાત છે, એટલે tag માં 'did' આવે.",
+    "C": "'weren't' 'were' ને copy કરે છે, પણ વાક્યમાં 'were' નથી. 'Used to' સાથે 'did' આવે."
+   }
+  },
+  "32": {
+   "why": "વાક્ય positive છે, એમાં 'are' છે, અને person 'you' છે, એટલે tag થાય 'aren't you'.",
+   "wrong": {
+    "A": "'isn't it' 'it is' માટે છે. 'You are' સાથે tag માં 'are' અને 'you' આવે.",
+    "C": "'are you' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "33": {
+   "why": "'Sent' past છે અને helping verb નથી, એટલે tag માં 'did' 'not' સાથે: 'didn't she'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ને copy કરે છે, પણ વાક્યમાં 'was' નથી. 'Sent' સાથે 'did' આવે.",
+    "B": "'doesn't' અત્યારના સમય માટે છે. 'Sent' અને 'yesterday' past બતાવે છે, એટલે 'did' વાપરો."
+   }
+  },
+  "34": {
+   "why": "વાક્યમાં 'isn't' ('not') છે, એટલે tag positive થાય અને 'is' copy કરે: 'is it'.",
+   "wrong": {
+    "B": "'isn't it' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'does' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'isn't' છે."
+   }
+  },
+  "35": {
+   "why": "વાક્યમાં 'will' છે અને એ positive છે, એટલે tag 'will not', એટલે કે 'won't': 'won't they'.",
+   "wrong": {
+    "A": "'will they' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'don't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'will' છે."
+   }
+  },
+  "36": {
+   "why": "'Have worked' માં 'have' helping verb છે, એટલે tag માં have 'not' સાથે: 'haven't you'.",
+   "wrong": {
+    "A": "'have' બરાબર છે: 'have worked'. Tag એ એને copy કરવાનું છે. Tag જુઓ.",
+    "B": "'worked' 'have' પછી બરાબર છે. Tag નું helping verb check કરો.",
+    "D": "'you' બરાબર છે: વાક્ય 'you' વિશે છે. you પહેલાંનો word જુઓ."
+   }
+  },
+  "37": {
+   "why": "'Seems' સાથે helping verb નથી, એટલે tag માં 'does', અને Mr Rao એટલે 'he': 'doesn't he'.",
+   "wrong": {
+    "A": "'isn't' 'is' ને copy કરે છે, પણ 'seems' સાથે 'is' નથી. 'Seems' સાથે 'does' આવે.",
+    "B": "'it' વસ્તુ માટે છે. Mr Rao પુરુષ છે: 'he'.",
+    "C": "'does he' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "38": {
+   "why": "વાક્ય 'there are' થી શરૂ થાય છે, એટલે tag માં 'there' રહે: 'aren't there'.",
+   "wrong": {
+    "B": "'There is' કે 'there are' સાથે tag માં 'there' રહે, 'they' નહીં.",
+    "C": "'isn't it' 'it is' માટે છે. અહીં વાક્યમાં 'there are' છે."
+   }
+  },
+  "39": {
+   "why": "'I am' સાથે 'not' વાળો tag 'aren't I' થાય. English માં 'amn't I' નથી બોલતા.",
+   "wrong": {
+    "A": "'am not I' બોલાતું નથી. Tag માં 'aren't I' બોલો.",
+    "B": "'isn't' 'he', 'she', 'it' સાથે જાય, 'I' સાથે ક્યારેય નહીં.",
+    "C": "'isn't it' 'it is' માટે છે. આ વાક્યમાં 'I am' છે."
+   }
+  },
+  "40": {
+   "why": "'Boils' સાથે helping verb નથી, એટલે tag માં 'does', અને water એટલે 'it': 'doesn't it'.",
+   "wrong": {
+    "A": "'isn't' 'is' ને copy કરે છે, પણ વાક્યમાં 'is' નથી. 'Boils' સાથે 'does' આવે.",
+    "B": "'don't' 'I', 'you', 'we', 'they' માટે છે. Water એટલે 'it', એટલે 'doesn't' વાપરો."
+   }
+  },
+  "41": {
+   "why": "વાક્યમાં 'isn't' ('not') છે, એટલે tag positive થાય અને 'is' copy કરે: 'is it'.",
+   "wrong": {
+    "A": "'isn't it' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'does' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'isn't' છે."
+   }
+  },
+  "42": {
+   "why": "'Need' સાથે helping verb નથી, plants એટલે 'they', અને વાક્ય positive છે: 'don't they'.",
+   "wrong": {
+    "A": "'it' એક વસ્તુ માટે છે. Plants એકથી વધારે છે: 'they', 'don't' સાથે.",
+    "C": "'aren't' 'are' ને copy કરે છે, પણ વાક્યમાં 'are' નથી. 'Need' સાથે 'do' આવે."
+   }
+  },
+  "43": {
+   "why": "'Landed' past છે અને helping verb નથી, એટલે tag માં 'did', અને Chandrayaan-3 એટલે 'it': 'didn't it'.",
+   "wrong": {
+    "A": "'wasn't' 'was' ને copy કરે છે, પણ વાક્યમાં 'was' નથી. 'Landed' સાથે 'did' આવે.",
+    "B": "'doesn't' અત્યારના સમય માટે છે. 'Landed' અને '2023' past બતાવે છે, એટલે 'did' વાપરો."
+   }
+  },
+  "44": {
+   "why": "વાક્યમાં 'were' છે, અને the scientists એટલે 'they', એટલે tag થાય 'weren't they'.",
+   "wrong": {
+    "A": "'were' scientists માટે બરાબર છે. Tag એ એને copy કરવાનું છે. Tag જુઓ.",
+    "B": "'testing' 'were' પછી બરાબર છે. Tag નું helping verb check કરો.",
+    "D": "'they' scientists માટે બરાબર છે. 'they' પહેલાંનો word જુઓ."
+   }
+  },
+  "45": {
+   "why": "વાક્ય positive છે અને એમાં 'can' છે, એટલે tag માં 'can' 'not' સાથે: 'can't you'.",
+   "wrong": {
+    "A": "'can you' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'don't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'can' છે.",
+    "C": "'isn't it' 'it is' માટે છે. અહીં વાક્યમાં 'you can' છે."
+   }
+  },
+  "46": {
+   "why": "'Hardly' એટલે લગભગ નહીં, એટલે વાક્ય 'not' વાળું ગણાય અને tag positive થાય: 'did they'.",
+   "wrong": {
+    "B": "'Hardly' પહેલેથી વાક્યને 'not' બનાવે છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "'it' વસ્તુ માટે છે. 'Anyone' એટલે લોકો, એટલે tag માં 'they' આવે."
+   }
+  },
+  "47": {
+   "why": "Tag માં 'this' અને 'that' નું 'it' થઈ જાય. વાક્યમાં 'was' છે, એટલે tag થાય 'wasn't it'.",
+   "wrong": {
+    "B": "Tag માં 'that' ફરી નથી બોલતા. 'This' અને 'that' નું 'it' થઈ જાય.",
+    "C": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'was' છે."
+   }
+  },
+  "48": {
+   "why": "વાક્ય positive છે, એમાં 'was' છે, અને match એટલે 'it', એટલે tag થાય 'wasn't it'.",
+   "wrong": {
+    "A": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'was' છે.",
+    "C": "'was it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "49": {
+   "why": "'Play' સાથે helping verb નથી, એટલે tag માં 'do' 'not' સાથે: 'don't you'.",
+   "wrong": {
+    "A": "'play' 'you' માટે બરાબર છે. Tag જુઓ, એણે આની સાથે મેળ ખાવો જોઈએ.",
+    "B": "'cricket' બરાબર છે: તમે શું રમો છો એ કહે છે. Tag check કરો.",
+    "C": "'Sunday' બરાબર છે: 'every Sunday' ટેવ બતાવે છે. Tag જુઓ."
+   }
+  },
+  "50": {
+   "why": "વાક્યમાં 'isn't' ('not') છે, એટલે tag positive થાય અને 'is' copy કરે: 'is he'.",
+   "wrong": {
+    "A": "'isn't he' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'does' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'isn't' છે."
+   }
+  },
+  "51": {
+   "why": "The bowlers એકથી વધારે છે, એટલે tag માં 'they' આવે: 'didn't they'.",
+   "wrong": {
+    "A": "'bowlers' બરાબર છે: એમની જ વાત થાય છે. છેલ્લો word જુઓ.",
+    "B": "'practised' past માટે બરાબર છે. Tag માં person check કરો.",
+    "C": "'didn't' બરાબર છે: 'practised' સાથે helping verb નથી, એટલે 'did'. છેલ્લો word જુઓ."
+   }
+  },
+  "52": {
+   "why": "વાક્ય positive છે અને એમાં 'should' છે, એટલે tag માં should 'not' સાથે: 'shouldn't he'.",
+   "wrong": {
+    "A": "'should he' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'should' છે."
+   }
+  },
+  "53": {
+   "why": "વાક્યમાં 'won't' ('not') છે અને એ 'there' થી શરૂ થાય છે, એટલે tag positive અને 'there' રહે: 'will there'.",
+   "wrong": {
+    "B": "'won't there' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'There is' કે 'there will be' સાથે tag માં 'there' રહે, 'it' નહીં."
+   }
+  },
+  "54": {
+   "why": "'Let's' થી શરૂ થતા વાક્યનો tag હંમેશા 'shall we' હોય.",
+   "wrong": {
+    "A": "'will we' 'Let's' પછી નથી વપરાતું. નક્કી tag છે 'shall we'.",
+    "C": "'don't we' 'do' ને copy કરે છે, પણ 'Let's' એક સૂચન છે. એનો tag 'shall we' છે."
+   }
+  },
+  "55": {
+   "why": "Tag માં 'everyone' સાથે 'they' આવે, અને 'they' સાથે 'were' બોલાય: 'weren't they'.",
+   "wrong": {
+    "A": "'they' સાથે 'was' ને બદલે 'were' આવે, એટલે tag છે 'weren't they'.",
+    "B": "'it' વસ્તુ માટે છે. 'Everyone' એટલે લોકો: 'they'."
+   }
+  },
+  "56": {
+   "why": "વાક્ય positive છે, એમાં 'are' છે, અને Aman અને Ritu એટલે 'they', એટલે tag થાય 'aren't they'.",
+   "wrong": {
+    "B": "'isn't it' 'it is' માટે છે. Aman અને Ritu બે લોકો છે: 'they'.",
+    "C": "'are they' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "57": {
+   "why": "વાક્યમાં 'didn't' ('not') છે, એટલે tag 'did' સાથે positive થાય: 'did you'.",
+   "wrong": {
+    "A": "'didn't you' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'do' અત્યારના સમય માટે છે. 'Didn't' past બતાવે છે, એટલે tag માં 'did' આવે."
+   }
+  },
+  "58": {
+   "why": "વાક્ય positive છે, એમાં 'can' છે, અને Sana એટલે 'she', એટલે tag થાય 'can't she'.",
+   "wrong": {
+    "A": "'can she' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'can' છે.",
+    "C": "'he' છોકરા કે પુરુષ માટે છે. Sana એટલે 'she'."
+   }
+  },
+  "59": {
+   "why": "વાક્યમાં 'have' છે ('have submitted'), એટલે tag માં have 'not' સાથે: 'haven't you'.",
+   "wrong": {
+    "B": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'have' છે.",
+    "C": "'don't' helping verb ન હોય ત્યારે વપરાય, જેમ 'you submit'. અહીં 'have' છે."
+   }
+  },
+  "60": {
+   "why": "'Never' વાક્યને 'not' બનાવે છે, એટલે tag positive થાય: 'does she'.",
+   "wrong": {
+    "A": "'never' બરાબર છે: એ વાક્યને 'not' બનાવે છે. એટલે tag check કરો.",
+    "B": "'misses' our principal માટે બરાબર છે. Tag જુઓ.",
+    "D": "'she' અહીં our principal માટે બરાબર છે. 'she' પહેલાંનો word જુઓ."
+   }
+  },
+  "61": {
+   "why": "વાક્યમાં 'were' છે, અને your roommates એટલે 'they', એટલે tag થાય 'weren't they'.",
+   "wrong": {
+    "A": "'wasn't' એક વ્યક્તિ કે વસ્તુ માટે છે. 'they' સાથે 'weren't' વાપરો.",
+    "B": "'it' વસ્તુ માટે છે. Your roommates લોકો છે: 'they'.",
+    "C": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'were' છે."
+   }
+  },
+  "62": {
+   "why": "'Left' past છે અને helping verb નથી, એટલે tag માં 'did'. 'Somebody' સાથે 'they': 'didn't they'.",
+   "wrong": {
+    "A": "'did they' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'wasn't' 'was' ને copy કરે છે, પણ વાક્યમાં 'was' નથી. 'Left' સાથે 'did' આવે."
+   }
+  },
+  "63": {
+   "why": "'Don't be late' એક હુકમ છે, અને હુકમ પછી tag 'will you' હોય.",
+   "wrong": {
+    "B": "'Don't' વાળા હુકમ પછી tag positive જ રહે: 'will you'.",
+    "C": "'do you' ટેવ વાળા વાક્ય સાથે આવે. હુકમ કે request સાથે 'will you' આવે."
+   }
+  },
+  "64": {
+   "why": "વાક્ય positive છે, એમાં 'is' છે, અને Mr Iyer એટલે 'he', એટલે tag થાય 'isn't he'.",
+   "wrong": {
+    "A": "'is he' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'it' વસ્તુ માટે છે. Mr Iyer પુરુષ છે: 'he'."
+   }
+  },
+  "65": {
+   "why": "વાક્યમાં 'don't' ('not') છે, એટલે tag 'do' સાથે positive થાય: 'do we'.",
+   "wrong": {
+    "A": "'don't we' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "B": "અહીં 'have' action word છે, અને 'not' 'don't' માંથી આવે છે. એટલે tag માં 'do' આવે."
+   }
+  },
+  "66": {
+   "why": "'Stopped' past છે અને helping verb નથી, એટલે tag માં 'did' 'not' સાથે: 'didn't it'.",
+   "wrong": {
+    "A": "'printer' બરાબર છે: એ જ વસ્તુની વાત થાય છે. Tag જુઓ.",
+    "B": "'stopped' past માટે બરાબર છે. Tag check કરો.",
+    "C": "'again' બરાબર છે: આ પહેલાં પણ થયું હતું એ કહે છે. Tag જુઓ."
+   }
+  },
+  "67": {
+   "why": "વાક્યમાં 'will' છે અને એ positive છે, એટલે tag 'will not', એટલે કે 'won't': 'won't he'.",
+   "wrong": {
+    "B": "'will he' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'will' છે."
+   }
+  },
+  "68": {
+   "why": "વાક્યમાં 'haven't' ('not') છે, એટલે tag 'have' copy કરે અને positive થાય: 'have they'.",
+   "wrong": {
+    "A": "'clients' બરાબર છે: એમની જ વાત થાય છે. Tag જુઓ.",
+    "B": "'replied' 'haven't' પછી બરાબર છે. Tag check કરો.",
+    "C": "'email' બરાબર છે: શેનો reply નથી આવ્યો એ કહે છે. Tag જુઓ."
+   }
+  },
+  "69": {
+   "why": "વાક્ય positive છે અને એમાં 'could' છે, એટલે tag માં could 'not' સાથે: 'couldn't she'.",
+   "wrong": {
+    "A": "'could she' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'can't' helping verb બદલી નાખે છે. Tag 'could' ને એમ જ copy કરે છે.",
+    "C": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'could' છે."
+   }
+  },
+  "70": {
+   "why": "વાક્યમાંનો 'no' word એને 'not' બનાવે છે, અને વાક્ય 'there' થી શરૂ થાય છે, એટલે tag positive અને 'there' સાથે: 'were there'.",
+   "wrong": {
+    "A": "વાક્યમાંનો 'no' word એને પહેલેથી 'not' બનાવે છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "'There is' કે 'there are' સાથે tag માં 'there' રહે, 'they' નહીં."
+   }
+  },
+  "71": {
+   "why": "'Nobody' વાક્યને 'not' બનાવે છે, એટલે tag positive થાય. 'Nobody' સાથે 'they', અને 'they' સાથે 'have'.",
+   "wrong": {
+    "B": "'Nobody' નો અર્થ જ 'not anyone' છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "'they' સાથે 'has' ને બદલે 'have' આવે, એટલે tag છે 'have they'."
+   }
+  },
+  "72": {
+   "why": "વાક્ય positive છે, એમાં 'is' છે, અને this song એટલે 'it', એટલે tag થાય 'isn't it'.",
+   "wrong": {
+    "A": "'is it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'is' છે."
+   }
+  },
+  "73": {
+   "why": "'Watched' past છે અને helping verb નથી, એટલે tag માં 'did' 'not' સાથે: 'didn't you'.",
+   "wrong": {
+    "A": "'weren't' 'were' ને copy કરે છે, પણ વાક્યમાં 'were' નથી. 'Watched' સાથે 'did' આવે.",
+    "B": "'don't' અત્યારના સમય માટે છે. 'Watched' past બતાવે છે, એટલે 'did' વાપરો.",
+    "C": "'isn't it' 'it is' માટે છે. અહીં 'you watched' માટે tag જોઈએ."
+   }
+  },
+  "74": {
+   "why": "વાક્યમાં 'don't' ('not') છે, એટલે tag positive થાય, અને your cousins એટલે 'they': 'do they'.",
+   "wrong": {
+    "A": "'don't they' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "B": "Your cousins એકથી વધારે છે: 'they'. 'they' સાથે 'do' વાપરો."
+   }
+  },
+  "75": {
+   "why": "વાક્ય positive છે, એમાં 'were' છે, અને the actors એટલે 'they', એટલે tag થાય 'weren't they'.",
+   "wrong": {
+    "A": "'it' વસ્તુ માટે છે. Actors લોકો છે, એકથી વધારે: 'they'.",
+    "C": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'were' છે."
+   }
+  },
+  "76": {
+   "why": "વાક્ય positive છે અને helping verb નથી, એટલે tag માં 'does' 'not' સાથે: 'doesn't she'.",
+   "wrong": {
+    "A": "'sings' Ananya માટે બરાબર છે. Tag જુઓ, એણે આની સાથે મેળ ખાવો જોઈએ.",
+    "B": "'songs' બરાબર છે: એ શું ગાય છે એ કહે છે. Tag check કરો.",
+    "C": "'beautifully' બરાબર છે: એ કેવી રીતે ગાય છે એ કહે છે. Tag જુઓ."
+   }
+  },
+  "77": {
+   "why": "વાક્યમાં 'has' છે ('has started'), એટલે tag માં 'has' 'not' સાથે, અને concert એટલે 'it'.",
+   "wrong": {
+    "A": "'isn't' 'is' ને copy કરે છે, પણ વાક્યમાં 'has' છે ('has started').",
+    "B": "'she' છોકરી કે સ્ત્રી માટે છે. Concert એક વસ્તુ છે: 'it'.",
+    "C": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'has' છે."
+   }
+  },
+  "78": {
+   "why": "Tag માં 'these' અને 'those' નું 'they' થઈ જાય. વાક્યમાં 'were' છે, એટલે tag થાય 'weren't they'.",
+   "wrong": {
+    "B": "Tag માં 'those' ફરી નથી બોલતા. 'These' અને 'those' નું 'they' થઈ જાય.",
+    "C": "'it' એક વસ્તુ માટે છે. Those songs એકથી વધારે છે: 'they'."
+   }
+  },
+  "79": {
+   "why": "વાક્યમાં 'I'm not' છે, એટલે tag positive થાય અને 'am' copy કરે: 'am I'.",
+   "wrong": {
+    "A": "'aren't I' એ 'I am' નો 'not' વાળો tag છે. આ વાક્યમાં પહેલેથી 'not' છે.",
+    "B": "'isn't' 'he', 'she', 'it' સાથે જાય, 'I' સાથે ક્યારેય નહીં."
+   }
+  },
+  "80": {
+   "why": "વાક્ય positive છે, એમાં 'is' છે, અને the train એટલે 'it', એટલે tag થાય 'isn't it'.",
+   "wrong": {
+    "A": "'is it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'is' છે."
+   }
+  },
+  "81": {
+   "why": "'Packed' past છે અને helping verb નથી, એટલે tag માં 'did' 'not' સાથે: 'didn't you'.",
+   "wrong": {
+    "B": "'haven't' 'have' ને copy કરે છે, પણ વાક્યમાં 'have' નથી. 'Packed' સાથે 'did' આવે.",
+    "C": "'don't' અત્યારના સમય માટે છે. 'Packed' past બતાવે છે, એટલે 'did' વાપરો."
+   }
+  },
+  "82": {
+   "why": "વાક્યમાં 'doesn't' ('not') છે, એટલે tag 'does' સાથે positive થાય: 'does it'.",
+   "wrong": {
+    "A": "'doesn't it' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "અહીં 'have' action word છે, અને 'not' 'doesn't' માંથી આવે છે. એટલે tag માં 'does' આવે."
+   }
+  },
+  "83": {
+   "why": "વાક્યમાં 'can' છે, એટલે tag માં 'can' 'not' સાથે: 'can't we'.",
+   "wrong": {
+    "A": "'take' 'can' પછી બરાબર છે. Tag જુઓ, એણે 'can' copy કરવાનું છે.",
+    "B": "'auto' બરાબર છે: આપણે શેમાં જઈએ છીએ એ કહે છે. Tag check કરો.",
+    "C": "'station' બરાબર છે: ક્યાંથી એ કહે છે. Tag જુઓ."
+   }
+  },
+  "84": {
+   "why": "Your parents એકથી વધારે છે, એટલે tag માં 'they' આવે: 'didn't they'.",
+   "wrong": {
+    "A": "'parents' બરાબર છે: એમની જ વાત થાય છે. છેલ્લો word જુઓ.",
+    "B": "'went' past માટે બરાબર છે. Tag માં person check કરો.",
+    "C": "'didn't' બરાબર છે: 'went' સાથે helping verb નથી, એટલે 'did'. છેલ્લો word જુઓ."
+   }
+  },
+  "85": {
+   "why": "વાક્યમાં 'weren't' ('not') છે, એટલે tag positive થાય, 'were' copy કરે અને 'they' વાપરે: 'were they'.",
+   "wrong": {
+    "B": "'weren't they' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'it' એક વસ્તુ માટે છે. The buses એકથી વધારે છે: 'they', 'were' સાથે.",
+    "D": "'did' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'weren't' છે."
+   }
+  },
+  "86": {
+   "why": "વાક્યમાંનો 'no' word એને 'not' બનાવે છે, અને વાક્ય 'there is' થી શરૂ થાય છે, એટલે tag છે 'is there'.",
+   "wrong": {
+    "A": "વાક્યમાંનો 'no' word એને પહેલેથી 'not' બનાવે છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "'There is' સાથે tag માં 'there' રહે, 'it' નહીં."
+   }
+  },
+  "87": {
+   "why": "Tag માં 'somebody' સાથે 'they' આવે, અને 'they' સાથે 'has' ને બદલે 'have': 'haven't they'.",
+   "wrong": {
+    "A": "'they' સાથે 'has' ને બદલે 'have' આવે, એટલે tag છે 'haven't they'.",
+    "B": "'it' વસ્તુ માટે છે. 'Somebody' એટલે એક વ્યક્તિ: 'they'."
+   }
+  },
+  "88": {
+   "why": "'Pay' સાથે helping verb નથી, એટલે tag માં 'do'. વાક્ય positive છે, એટલે: 'don't you'.",
+   "wrong": {
+    "A": "'aren't' 'are' ને copy કરે છે, પણ વાક્યમાં 'are' નથી. 'Pay' સાથે 'do' આવે.",
+    "B": "'isn't it' 'it is' માટે છે. 'You pay' સાથે tag માં 'do' અને 'you' આવે."
+   }
+  },
+  "89": {
+   "why": "વાક્યમાં 'didn't' ('not') છે, એટલે tag 'did' સાથે positive થાય: 'did he'.",
+   "wrong": {
+    "B": "'didn't he' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'does' અત્યારના સમય માટે છે. 'Didn't' past બતાવે છે, એટલે tag માં 'did' આવે."
+   }
+  },
+  "90": {
+   "why": "વાક્ય positive છે, એમાં 'are' છે, અને these shoes એટલે 'they', એટલે tag થાય 'aren't they'.",
+   "wrong": {
+    "A": "'isn't it' 'is' સાથે એક વસ્તુ માટે છે. These shoes એકથી વધારે છે: 'they'.",
+    "C": "'are they' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "91": {
+   "why": "Meena એટલે 'she', અને 'saves' સાથે helping verb નથી, એટલે tag થાય 'doesn't she'.",
+   "wrong": {
+    "A": "'saves' Meena માટે બરાબર છે. Tag જુઓ, એણે Meena સાથે મેળ ખાવો જોઈએ.",
+    "B": "'money' બરાબર છે: એ શું બચાવે છે એ કહે છે. Tag check કરો.",
+    "D": "'she' Meena માટે બરાબર છે. 'she' પહેલાંનો word જુઓ."
+   }
+  },
+  "92": {
+   "why": "વાક્યમાં 'will' છે અને એ positive છે, એટલે tag 'will not', એટલે કે 'won't': 'won't it'.",
+   "wrong": {
+    "B": "'will it' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "C": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'will' છે."
+   }
+  },
+  "93": {
+   "why": "વાક્યમાં 'have' છે ('have paid'), એટલે tag માં 'have' 'not' સાથે: 'haven't you'.",
+   "wrong": {
+    "A": "'didn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'have' છે.",
+    "B": "'don't' helping verb ન હોય ત્યારે વપરાય. અહીં 'have' helping verb છે.",
+    "C": "'isn't it' 'it is' માટે છે. અહીં વાક્યમાં 'you have' છે."
+   }
+  },
+  "94": {
+   "why": "Tag માં 'everybody' સાથે 'they' આવે, અને 'loves' સાથે helping verb નથી, એટલે tag થાય 'don't they'.",
+   "wrong": {
+    "A": "'they' સાથે 'does' ને બદલે 'do' આવે, એટલે tag છે 'don't they'.",
+    "C": "'isn't it' 'it is' માટે છે. અહીં 'everybody' માટે tag જોઈએ."
+   }
+  },
+  "95": {
+   "why": "'Let's' થી શરૂ થતા વાક્યનો tag હંમેશા 'shall we' હોય.",
+   "wrong": {
+    "A": "'will we' 'Let's' પછી નથી વપરાતું. નક્કી tag છે 'shall we'.",
+    "B": "'don't we' 'do' ને copy કરે છે, પણ 'Let's' એક સૂચન છે. એનો tag 'shall we' છે."
+   }
+  },
+  "96": {
+   "why": "'Go' સાથે helping verb નથી, એટલે tag માં 'do'. વાક્ય positive છે, એટલે: 'don't you'.",
+   "wrong": {
+    "B": "'aren't' 'are' ને copy કરે છે, પણ વાક્યમાં 'are' નથી. 'Go' સાથે 'do' આવે.",
+    "C": "'do you' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "97": {
+   "why": "વાક્યમાં 'isn't' ('not') છે, એટલે tag positive થાય અને 'is' copy કરે: 'is she'.",
+   "wrong": {
+    "A": "'isn't she' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'does' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'isn't' છે."
+   }
+  },
+  "98": {
+   "why": "વાક્યમાં 'is' છે, એટલે tag માં 'is' 'not' સાથે: 'isn't it'.",
+   "wrong": {
+    "A": "'Yoga' બરાબર છે: એ જ વસ્તુની વાત થાય છે. Tag જુઓ.",
+    "B": "'good' બરાબર છે: yoga કેવો છે એ કહે છે. Tag check કરો.",
+    "C": "'body' બરાબર છે: yoga શેમાં મદદ કરે છે એ કહે છે. Tag જુઓ."
+   }
+  },
+  "99": {
+   "why": "'Slept' past છે અને helping verb નથી, એટલે tag માં 'did' 'not' સાથે: 'didn't you'.",
+   "wrong": {
+    "A": "'weren't' 'were' ને copy કરે છે, પણ વાક્યમાં 'were' નથી. 'Slept' સાથે 'did' આવે.",
+    "B": "'don't' અત્યારના સમય માટે છે. 'Slept' past બતાવે છે, એટલે 'did' વાપરો."
+   }
+  },
+  "100": {
+   "why": "વાક્યમાં 'won't' ('will not') છે, એટલે tag 'will' copy કરે અને positive થાય: 'will you'.",
+   "wrong": {
+    "A": "'skip' 'won't' પછી બરાબર છે. Tag જુઓ, એણે 'will' copy કરવાનું છે.",
+    "B": "'gym' બરાબર છે: તમે શું skip નહીં કરો એ કહે છે. Tag check કરો.",
+    "C": "'today' બરાબર છે: ક્યારે એ કહે છે. Tag જુઓ."
+   }
+  },
+  "101": {
+   "why": "'Walk' સાથે helping verb નથી, એટલે tag માં 'do', અને your grandparents એટલે 'they': 'don't they'.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' માટે છે. 'they' સાથે 'don't' વાપરો.",
+    "C": "'aren't' 'are' ને copy કરે છે, પણ વાક્યમાં 'are' નથી. 'Walk' સાથે 'do' આવે."
+   }
+  },
+  "102": {
+   "why": "'Used to' સાથે helping verb નથી અને એ past ની વાત છે, એટલે tag માં 'did': 'didn't you'.",
+   "wrong": {
+    "A": "'don't' અત્યારના સમય માટે છે. 'Used to' past ની વાત છે, એટલે tag માં 'did' આવે.",
+    "C": "'weren't' 'were' ને copy કરે છે, પણ વાક્યમાં 'were' નથી. 'Used to' સાથે 'did' આવે."
+   }
+  },
+  "103": {
+   "why": "'Few' એટલે લગભગ કોઈ નહીં, એટલે વાક્ય 'not' વાળું ગણાય અને tag positive થાય: 'do they'.",
+   "wrong": {
+    "A": "'Few' પહેલેથી વાક્યને 'not' બનાવે છે, એટલે tag positive હોવો જોઈએ.",
+    "B": "'it' એક વસ્તુ માટે છે. People એકથી વધારે છે: 'they', 'do' સાથે."
+   }
+  },
+  "104": {
+   "why": "'Rained' past છે અને helping verb નથી, એટલે tag માં 'did' 'not' સાથે: 'didn't it'.",
+   "wrong": {
+    "B": "'wasn't' 'was' ને copy કરે છે, પણ વાક્યમાં 'was' નથી. 'Rained' સાથે 'did' આવે.",
+    "C": "'doesn't' અત્યારના સમય માટે છે. 'Rained' past બતાવે છે, એટલે 'did' વાપરો."
+   }
+  },
+  "105": {
+   "why": "વાક્ય positive છે, એમાં 'are' છે, અને the cows એટલે 'they', એટલે tag થાય 'aren't they'.",
+   "wrong": {
+    "A": "'it' એક વસ્તુ માટે છે. The cows એકથી વધારે છે: 'they'.",
+    "C": "'are they' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "106": {
+   "why": "વાક્ય positive છે અને એમાં 'can' છે, એટલે tag માં 'can' 'not' સાથે: 'can't he'.",
+   "wrong": {
+    "A": "'can he' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે.",
+    "B": "'doesn't' ત્યારે વપરાય જ્યારે વાક્યમાં helping verb ન હોય. આમાં 'can' છે."
+   }
+  },
+  "107": {
+   "why": "વાક્યમાં 'weren't' ('not') છે, એટલે tag positive થાય, 'were' copy કરે અને 'they' વાપરે: 'were they'.",
+   "wrong": {
+    "B": "'weren't they' માં 'not' રહી ગયું. 'not' વાળા વાક્ય સાથે positive tag આવે.",
+    "C": "'it' એક વસ્તુ માટે છે. The farmers એકથી વધારે છે: 'they', 'were' સાથે."
+   }
+  },
+  "108": {
+   "why": "વાક્યમાં 'will' છે, એટલે tag માં 'will' 'not' સાથે: 'won't it'.",
+   "wrong": {
+    "A": "'meeting' બરાબર છે: એ જ વસ્તુની વાત થાય છે. Tag જુઓ.",
+    "B": "'will' બરાબર છે: એ future બતાવે છે. Tag એ એને copy કરવાનું છે.",
+    "C": "'ten' બરાબર છે: એ સમય કહે છે. Tag check કરો."
+   }
+  },
+  "109": {
+   "why": "'Grows' સાથે helping verb નથી, એટલે tag માં 'does', અને વાક્ય positive છે: 'doesn't she'.",
+   "wrong": {
+    "A": "'isn't' 'is' ને copy કરે છે, પણ વાક્યમાં 'is' નથી. 'Grows' સાથે 'does' આવે.",
+    "B": "'don't' 'I', 'you', 'we', 'they' માટે છે. Lakshmi એટલે 'she': 'doesn't'.",
+    "C": "'does she' માં tag positive જ રહી ગયો. Positive વાક્ય સાથે 'not' વાળો tag આવે."
+   }
+  },
+  "110": {
+   "why": "વાક્ય 'there were' થી શરૂ થાય છે અને positive છે, એટલે tag માં 'there' રહે: 'weren't there'.",
+   "wrong": {
+    "A": "'There is' કે 'there are' સાથે tag માં 'there' રહે, 'they' નહીં.",
+    "C": "'wasn't it' 'it was' માટે છે. અહીં વાક્ય 'there were' થી શરૂ થાય છે."
+   }
+  },
+  "111": {
+   "why": "'Nothing' વાક્યને 'not' બનાવે છે, એટલે tag positive થાય. 'Nothing' સાથે 'it', અને 'grew' સાથે 'did': 'did it'.",
+   "wrong": {
+    "B": "'Nothing' નો અર્થ જ 'not anything' છે, એટલે tag positive હોવો જોઈએ.",
+    "C": "Tag માં 'nothing' સાથે 'it' આવે, જેમ 'something' અને 'everything' સાથે."
+   }
+  }
+ }
+}

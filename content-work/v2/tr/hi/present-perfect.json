@@ -1,0 +1,847 @@
+{
+ "title": "पूर्ण वर्तमान काल",
+ "lesson": {
+  "1": "Present perfect तब लगाते हैं जब कोई काम अभी से पहले हुआ और उसका असर अभी भी है, पर हम यह नहीं बताते कि कब हुआ। Riya has finished her homework (इसलिए वह अब free है)। I have lost my phone (इसलिए फ़ोन अभी मेरे पास नहीं है)। ज़िंदगी के अनुभव के लिए भी: I have seen the sea.",
+  "2": "'have' (I, you, we, they) या 'has' (he, she, it, एक व्यक्ति) बोलिए, फिर verb का third form, जो 'have' के बाद आता है: 'finished', 'played', 'seen'. कई आम verbs का third form अलग होता है: 'go' से 'gone', 'eat' से 'eaten', 'write' से 'written', 'buy' से 'bought', 'know' से 'known'.",
+  "3": "I, you, we, they के साथ have, फिर finished, eaten, seen जैसा third form: We have seen this film.",
+  "4": "he, she, it या Riya जैसे एक व्यक्ति के साथ has, फिर finished, eaten, seen: Riya has finished her homework.",
+  "5": "'not' के लिए haven't या hasn't, और सवाल के लिए Have या Has से शुरू कीजिए, फिर called, started, been जैसा third form: Has the exam started yet?",
+  "6": "'Just' (अभी-अभी), 'already' (सोचे हुए से पहले ही) और 'never', 'have' और third form के बीच आते हैं: I have just made chai. 'Yet' सवाल और 'not' वाले वाक्य के आख़िर में आता है: Has the bus come yet? ज़िंदगी के अनुभव के बारे में पूछने के लिए 'ever' लगाइए: Have you ever been to Goa?",
+  "7": "जो बात past में शुरू हुई और अभी भी सच है, उसके साथ 'for' और कितना समय ('for three years'), या 'since' और शुरू होने का समय ('since 2018') लगाइए। पर ख़त्म हो चुके समय के साथ ('yesterday', 'last week', 'in 2020', 'two days ago') 'have' हटा दीजिए और past form लगाइए: I met him yesterday.",
+  "8": "रिया ने अपना होमवर्क पूरा कर लिया है।",
+  "9": "हम 2015 से पुणे में रह रहे हैं।",
+  "10": "अर्जुन ने अभी तक मुझे फ़ोन नहीं किया है।",
+  "11": "मैंने अभी-अभी चाय बनाई है।",
+  "12": "क्या तुम कभी शिमला गए हो?",
+  "13": "'yesterday' या 'last year' जैसे ख़त्म हो चुके समय के साथ present perfect मत लगाइए। हिंदी का 'मैंने देखा है' इसे ठीक दिखाता है, पर 'I saw him yesterday' कहिए, 'I have seen him yesterday' नहीं।",
+  "14": "हिंदी में 'से' 'since' और 'for' दोनों का काम करता है। 'for two years' (कितना समय) और 'since 2022' (शुरू होने का समय) कहिए, और 'have' लगाइए: 'I have lived here for two years', 'I am living here since two years' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'So now she can watch TV' अभी का नतीजा दिखाता है। Riya she है, इसलिए 'has' और third form: 'has finished'.",
+   "wrong": {
+    "A": "'have' I, you, we, they के लिए है। Riya एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "B": "'finishing' से पहले 'is' चाहिए और इसका मतलब है अभी चल रहा है। होमवर्क तो हो चुका है।",
+    "D": "'has' के बाद verb का third form आता है: 'finished', 'finish' नहीं।"
+   }
+  },
+  "2": {
+   "why": "2018 शुरू होने का समय है, और हम अभी भी वहाँ रहते हैं, इसलिए 'since': 'since 2018'.",
+   "wrong": {
+    "B": "'for' कितने समय के साथ आता है ('for six years')। 2018 शुरू होने का समय है।",
+    "C": "'from' के साथ end point भी चाहिए ('from 2018 to 2020')। अभी तक के लिए 'since' लगाइए।",
+    "D": "'in 2018' एक ख़त्म हो चुका समय है, जो lived के साथ जाता है, 'have lived' के साथ नहीं।"
+   }
+  },
+  "3": {
+   "why": "'Three years' बताता है कितना समय, इसलिए 'for': 'for three years'.",
+   "wrong": {
+    "A": "हिंदी में 'से' दोनों का काम करता है, पर 'since' को शुरू होने का समय चाहिए, जैसे 'since 2021'.",
+    "C": "'from three years' हिंदी के 'तीन साल से' की नकल है। कितने समय के साथ 'for' लगाइए।"
+   }
+  },
+  "4": {
+   "why": "'not' वाले वाक्य में 'not up to now' (अभी तक नहीं) आख़िर में 'yet' से बोलते हैं: 'haven't finished yet'.",
+   "wrong": {
+    "B": "'already' मतलब सोचे हुए से पहले, और यह positive वाक्य में आता है: I have already finished.",
+    "C": "'just' मतलब अभी-अभी, और यह third form से पहले आता है: I have just finished.",
+    "D": "'since' के बाद शुरू होने का समय चाहिए ('since Monday')। यहाँ उसके बाद कुछ नहीं है।"
+   }
+  },
+  "5": {
+   "why": "'Look!' बताता है कि यह अभी-अभी हुआ, इसलिए 'has' और third form के बीच 'just': 'has just left'.",
+   "wrong": {
+    "A": "'yet' सवाल और 'not' वाले वाक्य के आख़िर में आता है, यहाँ बीच में नहीं।",
+    "B": "'ever' ज़िंदगी के अनुभव वाले सवाल के लिए है: Have you ever been to Goa?",
+    "D": "'since' के बाद शुरू होने का समय चाहिए, जैसे 'since 9 a.m.'"
+   }
+  },
+  "6": {
+   "why": "यह उसकी अभी तक की पूरी ज़िंदगी की बात है। she के साथ present perfect में 'has' आता है: 'has never been'.",
+   "wrong": {
+    "A": "'have' I, you, we, they के लिए है। She एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "B": "'is' यहाँ 'been' के साथ नहीं जाता। ज़िंदगी के अनुभव के लिए 'has' never been कहिए।",
+    "C": "'was' यहाँ 'been' के साथ नहीं जाता। अभी तक की पूरी ज़िंदगी के लिए 'has' never been कहिए।"
+   }
+  },
+  "7": {
+   "why": "'have' के बाद third form आता है। 'Buy' का third form अलग है: 'bought'.",
+   "wrong": {
+    "B": "'buy' simple form है। 'have' के बाद third form लगाइए: 'bought'.",
+    "C": "'buyed' में '-ed' लगा दिया, पर 'buy' अलग है: 'buy', 'bought', 'bought'.",
+    "D": "'buying' से पहले 'are' चाहिए ('are buying')। 'have' के बाद 'bought' लगाइए।"
+   }
+  },
+  "8": {
+   "why": "'Yesterday' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form, बिना 'have': 'saw'.",
+   "wrong": {
+    "A": "'have seen' yesterday जैसे ख़त्म हो चुके समय के साथ नहीं जाता। हिंदी का 'देखा है' इसे ठीक दिखाता है।",
+    "B": "'have saw' दो forms मिला देता है। और yesterday ख़त्म हो चुका समय है, इसलिए 'have' हटाइए।",
+    "D": "'seen' अकेला नहीं आ सकता; उसे 'have' चाहिए। Yesterday के लिए past form लगाइए: 'saw'."
+   }
+  },
+  "9": {
+   "why": "'Five years' बताता है अभी तक कितना समय हुआ, इसलिए 'has lived' और 'for': 'for five years'.",
+   "wrong": {
+    "A": "'since' को शुरू होने का समय चाहिए ('since 2020')। 'Five years' कितना समय है, इसलिए 'for'.",
+    "B": "'lives' आज की आदत और facts के लिए है। अभी तक के समय के लिए 'has lived' और 'for' लगाइए।",
+    "C": "'is living since' हिंदी के 'रह रही है' की नकल है। अभी तक के समय के लिए 'has lived' और 'for' लगाइए।"
+   }
+  },
+  "10": {
+   "why": "Priya एक व्यक्ति (she) है, इसलिए present perfect में 'has' चाहिए, 'have' नहीं: 'has already eaten'.",
+   "wrong": {
+    "A": "'Priya' ठीक है: उसी ने खाना खाया। उसके नाम के बाद वाला word देखिए।",
+    "C": "'already' ठीक है और सही जगह, eaten से पहले है। 'have' देखिए।",
+    "D": "'lunch' ठीक है: यही उसने खाया। 'Priya' के बाद वाला word देखिए।"
+   }
+  },
+  "11": {
+   "why": "'have' के बाद verb का third form आता है। 'Know': 'know', 'knew', 'known', इसलिए: 'have known'.",
+   "wrong": {
+    "A": "'We' ठीक है: यह बताता है कौन। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' we के लिए सही है। दिक़्क़त उसके बाद वाले word में है।",
+    "D": "'since' ठीक है: 2010 शुरू होने का समय है। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "12": {
+   "why": "'Ten years' कितना समय है, इसलिए 'for' चाहिए, 'since' नहीं: 'for ten years'.",
+   "wrong": {
+    "A": "'have' I के लिए सही है, और अभी तक का समय दिखाता है। समय वाला word देखिए।",
+    "B": "'been' 'be' का third form है, इसलिए 'have been a teacher' ठीक है। 'since' देखिए।",
+    "C": "'teacher' ठीक है: यह job है। 'ten years' से पहले वाला word देखिए।"
+   }
+  },
+  "13": {
+   "why": "'Abhi-abhi' मतलब थोड़ी देर पहले, यानी just, जो 'have' और third form के बीच आता है: 'have just eaten'.",
+   "wrong": {
+    "A": "'already' मतलब सोचे हुए से पहले (पहले ही), थोड़ी देर पहले (अभी-अभी) नहीं।",
+    "C": "'am eating' मतलब खाना अभी चल रहा है। 'खाया है' मतलब हो चुका है।",
+    "D": "'I just eat' आदत जैसा लगता है, अभी-अभी ख़त्म हुआ काम नहीं।"
+   }
+  },
+  "14": {
+   "why": "'Kabhi gaye ho' अभी तक की ज़िंदगी का अनुभव पूछता है, इसलिए 'Have' you ever और third form: 'been'.",
+   "wrong": {
+    "A": "'Did you go' past के एक समय के बारे में पूछता है और इसमें 'ever' (कभी) नहीं है।",
+    "B": "'Are you ever going' future के बारे में पूछता है, अभी तक की ज़िंदगी के बारे में नहीं।",
+    "D": "'went' past form है। 'have' के बाद third form लगाइए: 'been'."
+   }
+  },
+  "15": {
+   "why": "पूछने के लिए 'Has' को the exam से पहले रखिए, फिर third form: 'started'. 'Yet' आख़िर में आता है।",
+   "wrong": {
+    "B": "'Did ... started' में past दो बार है। 'did' के बाद verb simple रहता है।",
+    "C": "'has' के बाद verb का third form आता है: 'started', 'start' नहीं।",
+    "D": "सवाल में जिसके बारे में पूछते हैं, वह 'Has' के ठीक बाद, 'started' से पहले आता है।"
+   }
+  },
+  "16": {
+   "why": "'So we can eat now' अभी का नतीजा दिखाता है। Mummy she है, इसलिए 'has' और third form: 'has cooked'.",
+   "wrong": {
+    "A": "'have' I, you, we, they के लिए है। Mummy एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "C": "'has' के बाद verb का third form आता है: 'cooked', 'cook' नहीं।"
+   }
+  },
+  "17": {
+   "why": "'have' के बाद third form आता है। 'Eat': 'eat', 'ate', 'eaten', इसलिए: 'have eaten'.",
+   "wrong": {
+    "B": "'ate' past form है, जो अकेला आता है (I ate)। 'have' के बाद 'eaten' लगाइए।",
+    "C": "'eat' simple form है। 'have' के बाद third form लगाइए: 'eaten'."
+   }
+  },
+  "18": {
+   "why": "'Oh no!' बताता है कि यह अभी-अभी हुआ, इसलिए 'has' और third form के बीच 'just': 'has just boiled'.",
+   "wrong": {
+    "A": "'yet' सवाल और 'not' वाले वाक्य के आख़िर में आता है, यहाँ 'has' के बाद नहीं।",
+    "B": "'ever' ज़िंदगी के अनुभव वाले सवाल के लिए है, जैसे Have you ever made biryani?"
+   }
+  },
+  "19": {
+   "why": "Imran एक व्यक्ति (he) है, इसलिए present perfect में 'has' चाहिए, 'have' नहीं: 'has never tasted'.",
+   "wrong": {
+    "A": "'Imran' ठीक है: यही वह व्यक्ति है। उसके नाम के बाद वाला word देखिए।",
+    "C": "'never' ठीक है और सही जगह, 'tasted' से पहले है। 'have' देखिए।",
+    "D": "'tasted' 'has' के बाद सही third form है। 'never' से पहले वाला word देखिए।"
+   }
+  },
+  "20": {
+   "why": "2019 शुरू होने का समय है, और ढाबा अभी भी चल रहा है, इसलिए 'since': 'since 2019'.",
+   "wrong": {
+    "B": "'for' कितने समय के साथ आता है ('for five years')। 2019 शुरू होने का समय है।",
+    "C": "'from' के साथ end point भी चाहिए ('from 2019 to 2022')। अभी तक के लिए 'since' लगाइए।"
+   }
+  },
+  "21": {
+   "why": "'Last Sunday' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form, बिना 'have': 'made'.",
+   "wrong": {
+    "A": "'have made' last Sunday जैसे ख़त्म हो चुके समय के साथ नहीं जाता। have हटाइए।",
+    "B": "'have make' में third form नहीं है, और last Sunday के साथ 'have' चाहिए ही नहीं।",
+    "D": "'am made' आपका किया हुआ काम नहीं दिखाता। Last Sunday के लिए made कहिए।"
+   }
+  },
+  "22": {
+   "why": "'Has just baked' मतलब baking अभी-अभी ख़त्म हुई, इसलिए नतीजा, यानी cake, अभी तैयार है।",
+   "wrong": {
+    "A": "'is baking' मतलब baking अभी चल रही है, इसलिए cake अभी तैयार नहीं है।",
+    "B": "'was baking' बताता है कि past में किसी समय वह क्या कर रही थी, अभी का नतीजा नहीं।",
+    "C": "'bakes cakes' आदत की बात है, अभी तैयार cake की नहीं।"
+   }
+  },
+  "23": {
+   "why": "'not' वाले वाक्य में 'not up to now' के लिए आख़िर में 'yet' चाहिए, 'already' नहीं: 'hasn't washed the dishes yet'.",
+   "wrong": {
+    "A": "'brother' ठीक है: यही वह व्यक्ति है। आख़िर में समय वाला word देखिए।",
+    "B": "'hasn't' my brother, यानी एक व्यक्ति, के लिए सही है। आख़िरी word देखिए।",
+    "C": "'washed' 'hasn't' के बाद सही third form है। 'already' को देखिए।"
+   }
+  },
+  "24": {
+   "why": "'Can you call it' अभी की परेशानी दिखाता है। I के साथ 'have' और third form: 'have lost'.",
+   "wrong": {
+    "B": "'has' he, she, it या एक व्यक्ति के लिए है। I के साथ 'have' लगाइए।",
+    "C": "'have' के बाद verb का third form आता है: 'lost', 'lose' नहीं।"
+   }
+  },
+  "25": {
+   "why": "Arjun एक व्यक्ति (he) है, इसलिए present perfect में 'has': 'has downloaded'.",
+   "wrong": {
+    "A": "'have' I, you, we, they के लिए है। Arjun he है, इसलिए 'has' लगाइए।",
+    "C": "'is downloaded' का मतलब होगा Arjun के साथ कुछ किया गया। उसके काम के लिए 'has' लगाइए।"
+   }
+  },
+  "26": {
+   "why": "'has' के बाद third form आता है। 'Write': 'write', 'wrote', 'written', इसलिए: 'has written'.",
+   "wrong": {
+    "B": "'wrote' past form है, जो अकेला आता है। 'has' के बाद 'written' लगाइए।",
+    "C": "'write' simple form है। 'has' के बाद third form लगाइए: 'written'."
+   }
+  },
+  "27": {
+   "why": "'not' वाले वाक्य में 'not up to now' आख़िर में 'yet' से बोलते हैं: 'hasn't finished yet'.",
+   "wrong": {
+    "A": "'already' मतलब सोचे हुए से पहले, और यह positive वाक्य में आता है, 'hasn't' के साथ नहीं।",
+    "C": "'never' में पहले से not है, इसलिए 'hasn't' के साथ वाक्य दो बार 'not' बोलता है।"
+   }
+  },
+  "28": {
+   "why": "'has' के बाद third form आता है। 'Forget': 'forget', 'forgot', 'forgotten', इसलिए: 'has forgotten'.",
+   "wrong": {
+    "A": "'sister' ठीक है: यही वह व्यक्ति है। 'has' के बाद वाला verb देखिए।",
+    "B": "'has' my sister, यानी एक व्यक्ति, के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'password' ठीक है: यही वह भूल गई। 'has' के बाद वाला verb देखिए।"
+   }
+  },
+  "29": {
+   "why": "'Three years' बताता है अभी तक कितना समय हुआ, इसलिए 'have used' और 'for': 'for three years'.",
+   "wrong": {
+    "A": "'since' को शुरू होने का समय चाहिए ('since 2022')। 'Three years' कितना समय है, इसलिए 'for'.",
+    "B": "'use' आज की आदत के लिए है। अभी तक के समय के लिए 'have used' और 'for' लगाइए।",
+    "D": "'are using since' हिंदी के 'use कर रहे हैं' की नकल है। अभी तक के समय के लिए 'have used' और 'for' चाहिए।"
+   }
+  },
+  "30": {
+   "why": "'Have you ever' ज़िंदगी में अभी तक कभी भी के बारे में पूछता है, यही life experience है।",
+   "wrong": {
+    "A": "'Are you using ... now' इसी पल के बारे में पूछता है, पूरी ज़िंदगी के बारे में नहीं।",
+    "B": "'Did you use ... yesterday' एक ख़त्म हो चुके समय के बारे में पूछता है, पूरी ज़िंदगी के बारे में नहीं।",
+    "C": "'Do you use ... every day' आदत के बारे में पूछता है, अनुभव के बारे में नहीं।"
+   }
+  },
+  "31": {
+   "why": "'Since I dropped it' शुरू होने का समय देता है, और परेशानी अभी भी है, इसलिए 'hasn't worked'.",
+   "wrong": {
+    "B": "'isn't working since' हिंदी के 'नहीं चल रहा' की नकल है। 'since' के साथ 'hasn't worked' लगाइए।",
+    "C": "'didn't work' सिर्फ़ past की बात है, पर 'since' अभी तक चलता है।"
+   }
+  },
+  "32": {
+   "why": "'And now' बताता है कि नतीजा अभी मायने रखता है। I के साथ present perfect में 'have': 'have completed'.",
+   "wrong": {
+    "B": "'has' he, she, it या एक व्यक्ति के लिए है। I के साथ 'have' लगाइए।",
+    "C": "'am completed' आपका किया हुआ काम नहीं दिखाता। 'have' और third form लगाइए।"
+   }
+  },
+  "33": {
+   "why": "'This week' अभी ख़त्म नहीं हुआ। 'has' के बाद third form आता है। 'Give': 'give', 'gave', 'given': 'has given'.",
+   "wrong": {
+    "B": "'give' simple form है। 'has' के बाद third form लगाइए: 'given'.",
+    "C": "'gave' past form है, जो अकेला आता है। 'has' के बाद 'given' लगाइए।"
+   }
+  },
+  "34": {
+   "why": "'Since 2021' अभी तक चलता है। Joseph एक व्यक्ति (he) है, इसलिए present perfect में 'has': 'has worked'.",
+   "wrong": {
+    "A": "'is worked' उसका किया हुआ काम नहीं दिखाता। अभी तक के समय के लिए 'has worked' लगाइए।",
+    "B": "'have' I, you, we, they के लिए है। Joseph he है, इसलिए 'has' लगाइए।"
+   }
+  },
+  "35": {
+   "why": "'have' के बाद verb का third form आता है: learnt या learned, 'learn' नहीं।",
+   "wrong": {
+    "A": "'have' I के लिए सही है। उसके बाद वाला verb देखिए।",
+    "C": "'lot' ठीक है: 'a lot' मतलब बहुत। 'have' के बाद वाला verb देखिए।",
+    "D": "'internship' ठीक है: यह बताता है कहाँ सीखा। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "36": {
+   "why": "'Last March' शुरू होने का समय है, और आप अभी भी टीम सँभालते हैं, इसलिए 'since': 'since last March'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for eight months')। Last March शुरू होने का समय है।",
+    "C": "'from' के साथ end point भी चाहिए ('from March to June')। अभी तक के लिए 'since' लगाइए।"
+   }
+  },
+  "37": {
+   "why": "HR manager एक व्यक्ति है, इसलिए 'has', फिर third form: 'has already called'.",
+   "wrong": {
+    "A": "'has' के बाद verb का third form आता है: 'called', 'call' नहीं।",
+    "B": "'have' I, you, we, they के लिए है। HR manager एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "C": "'is ... called' manager का किया हुआ काम नहीं दिखाता। 'has called' लगाइए।"
+   }
+  },
+  "38": {
+   "why": "'In 2023' ख़त्म हो चुका समय है, इसलिए 'have' हटाइए और सिर्फ़ past form लगाइए: I completed.",
+   "wrong": {
+    "B": "'completed' ख़त्म हुए काम के लिए सही form है। दिक़्क़त उससे पहले वाले word में है।",
+    "C": "'degree' ठीक है: यही आपने पूरी की। 'completed' से पहले वाला word देखिए।",
+    "D": "'at' ठीक है: यह बताता है कहाँ। 'in 2023' ध्यान में रखकर 'completed' से पहले वाला word देखिए।"
+   }
+  },
+  "39": {
+   "why": "Short answer में वही word आता है जिससे सवाल शुरू होता है। 'Have you...?' का जवाब 'Yes, I have.'",
+   "wrong": {
+    "A": "'did' Did वाले सवाल का जवाब है (Did you lead...?)। यह सवाल 'Have' से शुरू होता है।",
+    "B": "'am' Are वाले सवाल का जवाब है (Are you...?)। यह सवाल 'Have' से शुरू होता है।"
+   }
+  },
+  "40": {
+   "why": "'Scientists' मतलब एक से ज़्यादा लोग (they), इसलिए present perfect में 'have': 'have found'.",
+   "wrong": {
+    "A": "'has' एक व्यक्ति या चीज़ के लिए है। Scientists कई लोग हैं, इसलिए 'have' लगाइए।",
+    "C": "'are found' का मतलब होगा किसी ने scientists को ढूँढा। उनके काम के लिए 'have' लगाइए।"
+   }
+  },
+  "41": {
+   "why": "'has' के बाद third form आता है। 'Grow': 'grow', 'grew', 'grown', इसलिए: 'has grown'.",
+   "wrong": {
+    "A": "'grow' simple form है। 'has' के बाद third form लगाइए: 'grown'.",
+    "B": "'grew' past form है, जो अकेला आता है। 'has' के बाद 'grown' लगाइए।"
+   }
+  },
+  "42": {
+   "why": "यह ज़िंदगी के अनुभव के बारे में पूछता है, इसलिए 'ever', you और third form के बीच आता है: Have you ever seen.",
+   "wrong": {
+    "B": "'yet' सवाल के आख़िर में आता है और उस चीज़ के बारे में पूछता है जिसका हम इंतज़ार कर रहे हैं।",
+    "C": "'already' ज़िंदगी के अनुभव के बारे में नहीं पूछता। 'ज़िंदगी में कभी भी' के लिए 'ever' लगाइए।"
+   }
+  },
+  "43": {
+   "why": "Our science teacher एक व्यक्ति हैं, इसलिए present perfect में 'has' चाहिए, 'have' नहीं: 'has shown'.",
+   "wrong": {
+    "A": "'teacher' ठीक है: उन्होंने ही दिखाया। उसके बाद वाला word देखिए।",
+    "C": "'shown' 'show' का सही third form है। उससे पहले वाला word देखिए।",
+    "D": "'rainbow' ठीक है: यही उन्होंने समझाया। 'teacher' के बाद वाला word देखिए।"
+   }
+  },
+  "44": {
+   "why": "'Since the start of June' अभी तक चलता है, इसलिए 'hasn't' और third form: 'hasn't rained'.",
+   "wrong": {
+    "B": "'didn't' के साथ simple form (didn't rain) और ख़त्म हो चुका समय चाहिए। Since June अभी तक चलता है।",
+    "C": "'doesn't' के साथ simple form (doesn't rain) आता है और यह आदत के लिए है। 'since' के साथ 'hasn't rained' चाहिए।"
+   }
+  },
+  "45": {
+   "why": "Ravi एक व्यक्ति है, इसलिए 'has', फिर 'do' का third form: 'done'.",
+   "wrong": {
+    "A": "'did' past form है, जो अकेला आता है। 'has' के बाद done लगाइए।",
+    "C": "'have' I, you, we, they के लिए है। Ravi एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "D": "'do' simple form है। 'has' के बाद third form लगाइए: 'done'."
+   }
+  },
+  "46": {
+   "why": "'In August 2023' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form, बिना 'has': 'landed'.",
+   "wrong": {
+    "B": "'has landed' August 2023 जैसे ख़त्म हो चुके समय के साथ नहीं जाता। has हटाइए।",
+    "C": "'has land' में third form नहीं है, और ख़त्म हो चुके समय के साथ 'has' चाहिए ही नहीं।"
+   }
+  },
+  "47": {
+   "why": "'Has worked ... for ten years' past को अभी से जोड़ता है, इसलिए वे अभी भी वहाँ काम करते हैं।",
+   "wrong": {
+    "A": "'worked ... for ten years' ख़त्म हो चुके समय की बात है। वे दस साल ख़त्म हो गए।",
+    "B": "'worked ... in 2010' past के एक ख़त्म हो चुके समय की बात है।"
+   }
+  },
+  "48": {
+   "why": "Harpreet एक व्यक्ति है, और यह season अभी ख़त्म नहीं हुआ, इसलिए present perfect में 'has': 'has scored'.",
+   "wrong": {
+    "B": "'have' I, you, we, they के लिए है। Harpreet एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "C": "'is scored' का मतलब होगा किसी ने Harpreet को score किया। Harpreet के काम के लिए 'has' लगाइए।"
+   }
+  },
+  "49": {
+   "why": "'So far' मतलब अभी तक। 'have' के बाद third form आता है: 'bowled'.",
+   "wrong": {
+    "B": "'bowl' simple form है। 'have' के बाद third form लगाइए: 'bowled'.",
+    "C": "'bowling' से पहले 'are' चाहिए। 'have' के बाद third form लगाइए: 'bowled'."
+   }
+  },
+  "50": {
+   "why": "'Hit' एक अलग verb है: 'hit', 'hit', 'hit'. 'has' के बाद भी third form hit ही है।",
+   "wrong": {
+    "A": "'hitted' में '-ed' लगा दिया, पर 'hit' कभी नहीं बदलता: 'hit', 'hit', hit.",
+    "B": "'hitting' से पहले 'is' चाहिए। 'has' के बाद third form लगाइए: 'hit'."
+   }
+  },
+  "51": {
+   "why": "'have' के बाद third form आता है, past form 'went' नहीं: have never been (या gone) to a match.",
+   "wrong": {
+    "A": "'have' I और ज़िंदगी के अनुभव के लिए सही है। 'never' के बाद वाला verb देखिए।",
+    "B": "'never' ठीक है: इसका मतलब है कभी नहीं। उसके बाद वाला word देखिए।",
+    "D": "'match' ठीक है: यह बताता है कहाँ गए। 'never' के बाद वाला verb देखिए।"
+   }
+  },
+  "52": {
+   "why": "January शुरू होने का समय है, और हार का सिलसिला अभी भी चल रहा है, इसलिए 'since': 'since January'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for two months')। January शुरू होने का समय है।",
+    "C": "'from' के साथ end point भी चाहिए ('from January to March')। अभी तक के लिए 'since' लगाइए।"
+   }
+  },
+  "53": {
+   "why": "'In 2011' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form, बिना 'has': India won.",
+   "wrong": {
+    "A": "'has won' 2011 जैसे ख़त्म हो चुके समय के साथ नहीं जाता। has हटाइए।",
+    "B": "'have' के बाद 'win' की जगह 'won' होना चाहिए, और 2011 ख़त्म हो चुका समय है, इसलिए 'have' चाहिए ही नहीं।",
+    "C": "'is won' India का किया हुआ काम नहीं दिखाता। 2011 के लिए won कहिए।"
+   }
+  },
+  "54": {
+   "why": "'Have' you के बाद third form आता है। 'See': 'see', 'saw', 'seen', इसलिए: Have you ever seen.",
+   "wrong": {
+    "A": "'Have' ज़िंदगी के अनुभव वाला सवाल शुरू करने के लिए सही है। verb देखिए।",
+    "B": "'ever' ठीक है: मतलब ज़िंदगी में कभी भी। उसके बाद वाला word देखिए।",
+    "D": "'match' ठीक है: यही आपने देखा। 'ever' के बाद वाला verb देखिए।"
+   }
+  },
+  "55": {
+   "why": "'Since he was nineteen' past से अभी तक चलता है, इसलिए 'has been': 'has been in the team'.",
+   "wrong": {
+    "A": "'is ... since' हिंदी के 'टीम में है' की नकल है। 'since' के साथ 'has been' लगाइए।",
+    "C": "'was' सिर्फ़ past की बात है, पर 'since' he was nineteen आज तक चलता है।"
+   }
+  },
+  "56": {
+   "why": "'So we can go' अभी का नतीजा दिखाता है। we के साथ present perfect में 'have': 'have finished'.",
+   "wrong": {
+    "A": "'has' he, she, it या एक व्यक्ति के लिए है। we के साथ 'have' लगाइए।",
+    "C": "'had finished' past के किसी और समय से पहले के लिए है। यहाँ नतीजा अभी मायने रखता है।"
+   }
+  },
+  "57": {
+   "why": "'has' के बाद third form आता है। 'Tell': 'tell', 'told', 'told', इसलिए: 'has told'.",
+   "wrong": {
+    "B": "'tell' simple form है। 'has' के बाद third form लगाइए: 'told'.",
+    "C": "'telled' में '-ed' लगा दिया, पर 'tell' अलग है: 'tell', 'told', 'told'."
+   }
+  },
+  "58": {
+   "why": "Monday शुरू होने का समय है, और आपने अभी तक उसे नहीं देखा, इसलिए 'since': 'since Monday'.",
+   "wrong": {
+    "B": "'for' कितने समय के साथ आता है ('for three days')। Monday शुरू होने का समय है।",
+    "C": "'from' के साथ end point भी चाहिए ('from Monday to Friday')। अभी तक के लिए 'since' लगाइए।"
+   }
+  },
+  "59": {
+   "why": "'The results' मतलब एक से ज़्यादा (they), इसलिए 'have', 'has' नहीं: 'have just come out'.",
+   "wrong": {
+    "A": "'results' ठीक है: यह बताता है क्या आया। उसके बाद वाला word देखिए।",
+    "C": "'just' ठीक है और सही जगह, third form से पहले है। 'has' देखिए।",
+    "D": "'out' ठीक है: 'come out' मतलब सामने आना। 'results' के बाद वाला word देखिए।"
+   }
+  },
+  "60": {
+   "why": "पूछने के लिए 'Have' से शुरू कीजिए, फिर you, फिर third form: 'submitted'. 'Yet' आख़िर में आता है।",
+   "wrong": {
+    "A": "'Did ... submitted' में past दो बार है। 'did' के बाद verb simple रहता है।",
+    "B": "'have' के बाद verb का third form आता है: 'submitted', 'submit' नहीं।",
+    "D": "हिंदी सवाल में क्रम वही रहता है, पर English में 'Have', you से पहले आता है।"
+   }
+  },
+  "61": {
+   "why": "'For two years now' past से आज तक चलता है, इसलिए 'has lived' लगाइए।",
+   "wrong": {
+    "A": "'lives' आज की आदत और facts के लिए है। अभी तक के समय के लिए 'has lived' लगाइए।",
+    "B": "'is living for' हिंदी के 'रह रहा है' की नकल है। अभी तक के समय के लिए 'has lived' चाहिए।"
+   }
+  },
+  "62": {
+   "why": "'Yesterday' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form: 'lost'. 'Hasn't found it yet' अभी की बात है।",
+   "wrong": {
+    "B": "'has lost' yesterday जैसे ख़त्म हो चुके समय के साथ नहीं जाता। has हटाइए।",
+    "C": "'have' I, you, we, they के लिए है, और yesterday के साथ 'have' चाहिए ही नहीं।"
+   }
+  },
+  "63": {
+   "why": "'has' के बाद third form आता है। 'Write': 'write', 'wrote', 'written', इसलिए: 'has already written'.",
+   "wrong": {
+    "A": "'class' ठीक है: यही वह group है जिसने tests दिए। verb देखिए।",
+    "B": "'already' ठीक है और सही जगह, third form से पहले है। 'wrote' देखिए।",
+    "D": "'month' ठीक है: यह महीना अभी ख़त्म नहीं हुआ। 'already' के बाद वाला verb देखिए।"
+   }
+  },
+  "64": {
+   "why": "I के साथ present perfect में 'have', फिर third form: 'have sent'.",
+   "wrong": {
+    "A": "'has' he, she, it या एक व्यक्ति के लिए है। I के साथ 'have' लगाइए।",
+    "C": "'am sent' का मतलब होगा किसी ने आपको भेजा। आपके काम के लिए 'have sent' लगाइए।"
+   }
+  },
+  "65": {
+   "why": "'has' के बाद verb का third form आता है: 'has moved'.",
+   "wrong": {
+    "B": "'move' simple form है। 'has' के बाद third form लगाइए: 'moved'.",
+    "C": "'moving' से पहले 'is' चाहिए। 'has' के बाद third form लगाइए: 'moved'."
+   }
+  },
+  "66": {
+   "why": "'Ten years' बताता है कितना समय, इसलिए 'for': 'for ten years'.",
+   "wrong": {
+    "A": "हिंदी में 'से' दोनों का काम करता है, पर 'since' को शुरू होने का समय चाहिए, जैसे 'since 2015'.",
+    "C": "'from ten years' हिंदी के 'दस साल से' की नकल है। कितने समय के साथ 'for' लगाइए।"
+   }
+  },
+  "67": {
+   "why": "'Two days' कितना समय है, इसलिए 'for' चाहिए, 'since' नहीं: 'for two days'.",
+   "wrong": {
+    "A": "'client' ठीक है: उसी ने reply नहीं किया। समय वाला word देखिए।",
+    "B": "'hasn't' client, यानी एक व्यक्ति, के लिए सही है। 'two days' से पहले वाला word देखिए।",
+    "C": "'replied' 'hasn't' के बाद सही third form है। 'since' को देखिए।"
+   }
+  },
+  "68": {
+   "why": "you के बाद verb finished है, जो third form है, इसलिए सवाल 'Have' से शुरू होता है।",
+   "wrong": {
+    "A": "'Did' के बाद simple form आता है (Did you finish?)। यहाँ verb finished है।",
+    "C": "'Are' यहाँ finished और the slides के साथ नहीं जाता। 'Have' से पूछिए।"
+   }
+  },
+  "69": {
+   "why": "Team leader एक व्यक्ति है, इसलिए 'has' और 'go' का third form: 'has gone'.",
+   "wrong": {
+    "A": "'went' past form है, जो अकेला आता है। 'has' के बाद gone लगाइए।",
+    "B": "'have' I, you, we, they के लिए है। Team leader एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "D": "'gone' अकेला नहीं आ सकता; उससे पहले 'has' चाहिए।"
+   }
+  },
+  "70": {
+   "why": "'Last year' ख़त्म हो चुका समय है, इसलिए 'have' हटाइए और सिर्फ़ past form लगाइए: I joined.",
+   "wrong": {
+    "B": "'joined' ख़त्म हुए काम के लिए सही form है। दिक़्क़त उससे पहले वाले word में है।",
+    "C": "'company' ठीक है: यह बताता है आप कहाँ काम करते हैं। 'joined' से पहले वाला word देखिए।",
+    "D": "'trainee' ठीक है: यह आपकी पहली job बताता है। 'last year' और 'joined' से पहले वाला word देखिए।"
+   }
+  },
+  "71": {
+   "why": "'I've just written it' मतलब लिखना अभी-अभी ख़त्म हुआ, इसलिए report अभी तैयार है।",
+   "wrong": {
+    "A": "'I'm writing it now' मतलब काम अभी चल रहा है, इसलिए report तैयार नहीं है।",
+    "B": "'I write it every week' आदत की बात है, यह नहीं बताता कि अभी तैयार है या नहीं।"
+   }
+  },
+  "72": {
+   "why": "we के साथ present perfect में 'have', फिर third form: 'have watched'.",
+   "wrong": {
+    "B": "'has' he, she, it या एक व्यक्ति के लिए है। we के साथ 'have' लगाइए।",
+    "C": "'are watched' का मतलब होगा किसी ने हमें देखा। हमारे काम के लिए 'have' लगाइए।"
+   }
+  },
+  "73": {
+   "why": "यह ज़िंदगी के अनुभव के बारे में पूछता है, इसलिए 'ever' third form से पहले आता है: Have you ever heard.",
+   "wrong": {
+    "A": "'yet' सवाल के आख़िर में आता है, heard से पहले नहीं।",
+    "C": "'since' के बाद शुरू होने का समय चाहिए, जैसे 'since 2020'."
+   }
+  },
+  "74": {
+   "why": "'has' के बाद third form आता है। 'Make': 'make', 'made', 'made', इसलिए: 'has made'.",
+   "wrong": {
+    "B": "'make' simple form है। 'has' के बाद third form लगाइए: 'made'.",
+    "C": "'making' से पहले 'is' चाहिए। 'has' के बाद third form लगाइए: 'made'."
+   }
+  },
+  "75": {
+   "why": "My cousin एक व्यक्ति है, इसलिए present perfect में 'has' चाहिए, 'have' नहीं: 'has seen'.",
+   "wrong": {
+    "A": "'cousin' ठीक है: यह बताता है कौन। उसके बाद वाला word देखिए।",
+    "C": "'seen' 'see' का सही third form है। उससे पहले वाला word देखिए।",
+    "D": "'year' ठीक है: यह साल अभी ख़त्म नहीं हुआ। 'cousin' के बाद वाला word देखिए।"
+   }
+  },
+  "76": {
+   "why": "'Since Friday' past से अभी तक चलता है, इसलिए 'has' और third form: 'has crossed'.",
+   "wrong": {
+    "B": "'crossed' सिर्फ़ past की बात है, पर 'since' Friday आज तक चलता है।",
+    "C": "'crosses' आदत और facts के लिए है। 'since' के साथ 'has crossed' लगाइए।"
+   }
+  },
+  "77": {
+   "why": "'haven't' के साथ third form 'watched' लगाइए, और 'yet' बिल्कुल आख़िर में रखिए।",
+   "wrong": {
+    "A": "'didn't watched' में past दो बार है। 'didn't' के बाद verb simple रहता है।",
+    "B": "'haven't' के बाद verb का third form आता है: 'watched', 'watch' नहीं।",
+    "C": "'yet' वाक्य के बिल्कुल आख़िर में आता है, बीच में नहीं।"
+   }
+  },
+  "78": {
+   "why": "'On Sunday' ख़त्म हो चुका समय देता है, इसलिए past form 'saw' लगता है, बिना 'have'.",
+   "wrong": {
+    "A": "'have seen many' अभी तक के अनुभव की बात है, कोई पक्का समय नहीं।",
+    "B": "'have just seen' मतलब अभी-अभी, पर यह समय का नाम नहीं बताता।"
+   }
+  },
+  "79": {
+   "why": "'has' के बाद third form आता है। 'Sing': 'sing', 'sang', 'sung', इसलिए: 'has sung'.",
+   "wrong": {
+    "A": "'has' Kavya और 'so far' के लिए सही है। उसके बाद वाला verb देखिए।",
+    "C": "'songs' ठीक है: यही उसने गाए। 'has' के बाद वाला verb देखिए।",
+    "D": "'far' ठीक है: 'so far' मतलब अभी तक। 'has' के बाद वाला verb देखिए।"
+   }
+  },
+  "80": {
+   "why": "यह उनकी अभी तक की पूरी ज़िंदगी की बात है। My parents दो लोग (they) हैं, इसलिए 'have' लगाइए।",
+   "wrong": {
+    "B": "'has' एक व्यक्ति के लिए है। My parents दो हैं, इसलिए 'have' लगाइए।",
+    "C": "'are never travelled' उनका किया हुआ काम नहीं दिखाता। 'have' और third form लगाइए।"
+   }
+  },
+  "81": {
+   "why": "'Hurry!' बताता है कि यह अभी-अभी हुआ, इसलिए 'has' और third form के बीच 'just': 'has just arrived'.",
+   "wrong": {
+    "B": "'yet' सवाल और 'not' वाले वाक्य के आख़िर में आता है, यहाँ 'has' के बाद नहीं।",
+    "C": "'ever' ज़िंदगी के अनुभव वाले सवाल के लिए है: Have you ever been to Chennai?"
+   }
+  },
+  "82": {
+   "why": "'have' के बाद verb का third form आता है: 'have packed'.",
+   "wrong": {
+    "A": "'pack' simple form है। 'have' के बाद third form लगाइए: 'packed'.",
+    "B": "'packing' से पहले 'are' चाहिए। 'have' के बाद third form लगाइए: 'packed'."
+   }
+  },
+  "83": {
+   "why": "'Have' you के बाद third form आता है। 'Be': 'be', 'was', 'been', इसलिए: Have you ever been.",
+   "wrong": {
+    "A": "'Have' ज़िंदगी के अनुभव वाला सवाल शुरू करने के लिए सही है। verb देखिए।",
+    "B": "'ever' ठीक है: मतलब ज़िंदगी में कभी भी। उसके बाद वाला word देखिए।",
+    "D": "'winter' ठीक है: यह बताता है कब। 'ever' के बाद वाला verb देखिए।"
+   }
+  },
+  "84": {
+   "why": "'Yet' और 'still waiting' बताते हैं 'not up to now' (अभी तक नहीं), इसलिए 'hasn't' और third form: 'hasn't come'.",
+   "wrong": {
+    "A": "'isn't come' दो forms मिला देता है। 'अभी तक नहीं' के लिए 'hasn't come' लगाइए।",
+    "C": "'doesn't come' आदत के लिए है। यहाँ मतलब है bus अभी तक नहीं आई।"
+   }
+  },
+  "85": {
+   "why": "'Two years ago' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form, बिना 'have': 'visited'.",
+   "wrong": {
+    "A": "'have visited' 'ago' के साथ नहीं जाता, क्योंकि वह ख़त्म हो चुका समय है। have हटाइए।",
+    "B": "'have visit' में third form नहीं है, और 'ago' के साथ 'have' चाहिए ही नहीं।",
+    "C": "'am visited' आपका किया हुआ काम नहीं दिखाता। 'two years ago' के लिए 'visited' कहिए।"
+   }
+  },
+  "86": {
+   "why": "'So far' मतलब अभी तक, और verb visited third form है, इसलिए सवाल में 'have' चाहिए।",
+   "wrong": {
+    "A": "'did' के बाद simple form आता है (did you visit)। यहाँ verb visited है।",
+    "B": "'are' यहाँ visited के साथ नहीं जाता। 'So far' के लिए 'have' से पूछिए।"
+   }
+  },
+  "87": {
+   "why": "Meera and Joseph दो लोग (they) हैं, इसलिए 'have', 'has' नहीं: 'have already booked'.",
+   "wrong": {
+    "A": "'Meera' ठीक है: वह यात्रियों में से एक है। 'Joseph' के बाद वाला word देखिए।",
+    "C": "'already' ठीक है और सही जगह, 'booked' से पहले है। 'has' देखिए।",
+    "D": "'booked' सही third form है। 'already' से पहले वाला word देखिए।"
+   }
+  },
+  "88": {
+   "why": "'This month' अभी ख़त्म नहीं हुआ। I के साथ present perfect में 'have', फिर third form: 'have saved'.",
+   "wrong": {
+    "A": "'has' he, she, it या एक व्यक्ति के लिए है। I के साथ 'have' लगाइए।",
+    "C": "'am saved' आपका किया हुआ काम नहीं दिखाता। 'have' और third form लगाइए।"
+   }
+  },
+  "89": {
+   "why": "'has' के बाद third form आता है। 'Pay' अलग है: pay, paid, paid, इसलिए: 'has paid'.",
+   "wrong": {
+    "B": "'payed' में '-ed' लगा दिया, पर 'pay' अलग है: 'pay', 'paid', 'paid'.",
+    "C": "'pay' simple form है। 'has' के बाद third form लगाइए: 'paid'."
+   }
+  },
+  "90": {
+   "why": "आख़िर में 'Yet' बताता है 'not up to now' (अभी तक नहीं), इसलिए 'hasn't' और third form: 'hasn't arrived'.",
+   "wrong": {
+    "A": "'didn't' के बाद simple form आता है (didn't arrive)। यहाँ verb arrived है।",
+    "C": "'isn't arrived' दो forms मिला देता है। 'अभी तक नहीं' के लिए 'hasn't' लगाइए।"
+   }
+  },
+  "91": {
+   "why": "'Prices' मतलब एक से ज़्यादा (they), इसलिए 'have', 'has' नहीं: 'have gone up'.",
+   "wrong": {
+    "A": "'Prices' ठीक है: यह बताता है क्या बढ़ा। 'gone' से पहले वाला word देखिए।",
+    "C": "'gone' 'go' का सही third form है। उससे पहले वाला word देखिए।",
+    "D": "'since' ठीक है: last week शुरू होने का समय है। 'gone' से पहले वाला word देखिए।"
+   }
+  },
+  "92": {
+   "why": "'Ten years' बताता है कितना समय, इसलिए 'for': 'for ten years'.",
+   "wrong": {
+    "A": "हिंदी में 'से' दोनों का काम करता है, पर 'since' को शुरू होने का समय चाहिए, जैसे 'since 2014'.",
+    "B": "'from ten years' हिंदी के 'दस साल से' की नकल है। कितने समय के साथ 'for' लगाइए।"
+   }
+  },
+  "93": {
+   "why": "Rahul एक व्यक्ति है, इसलिए 'has'. 'Spend': 'spend', 'spent', 'spent', इसलिए: 'has spent'.",
+   "wrong": {
+    "A": "'has' के बाद verb का third form आता है: 'spent', 'spend' नहीं।",
+    "B": "'have' I, you, we, they के लिए है। Rahul एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "C": "'spended' में '-ed' लगा दिया, पर 'spend' अलग है: 'spend', 'spent', 'spent'."
+   }
+  },
+  "94": {
+   "why": "'Has sold' ख़त्म हुआ काम दिखाता है जिसका नतीजा अभी है: फ़ोन अब किसी और का है।",
+   "wrong": {
+    "A": "'is selling' मतलब बेचना अभी चल रहा है, इसलिए फ़ोन शायद अभी भी उसके पास है।",
+    "C": "'wants to sell' मतलब फ़ोन अभी उसके पास है और वह उसे बेचना चाहती है।"
+   }
+  },
+  "95": {
+   "why": "'Yesterday' ख़त्म हो चुका समय है, इसलिए सिर्फ़ past form, बिना 'have': 'checked'.",
+   "wrong": {
+    "B": "'have checked' yesterday जैसे ख़त्म हो चुके समय के साथ नहीं जाता। have हटाइए।",
+    "C": "'has' he, she, it के लिए है, और yesterday के साथ 'has' चाहिए ही नहीं।"
+   }
+  },
+  "96": {
+   "why": "Grandpa एक व्यक्ति (he) हैं, इसलिए present perfect में 'has': 'has started'.",
+   "wrong": {
+    "B": "'have' I, you, we, they के लिए है। Grandpa एक व्यक्ति हैं, इसलिए 'has' लगाइए।",
+    "C": "'is started' Grandpa का किया हुआ काम नहीं दिखाता। 'has' और third form लगाइए।"
+   }
+  },
+  "97": {
+   "why": "'have' के बाद third form आता है। 'Drink': 'drink', 'drank', 'drunk', इसलिए: 'have drunk'.",
+   "wrong": {
+    "A": "'drank' past form है, जो अकेला आता है। 'have' के बाद 'drunk' लगाइए।",
+    "C": "'drink' simple form है। 'have' के बाद third form लगाइए: 'drunk'."
+   }
+  },
+  "98": {
+   "why": "7 a.m. शुरू होने का समय है, और वह अभी भी वहाँ है, इसलिए 'since': 'since 7 a.m.'",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for two hours')। 7 a.m. शुरू होने का समय है।",
+    "C": "'from' के साथ end point भी चाहिए ('from 7 to 9')। अभी तक के लिए 'since' लगाइए।"
+   }
+  },
+  "99": {
+   "why": "'has' के बाद third form आता है। 'Give': 'give', 'gave', 'given', इसलिए: 'has given'.",
+   "wrong": {
+    "A": "'doctor' ठीक है: उन्होंने ही tablets दीं। verb देखिए।",
+    "B": "'has' doctor, यानी एक व्यक्ति, के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'tablets' ठीक है: यही आपको मिला। 'has' के बाद वाला verb देखिए।"
+   }
+  },
+  "100": {
+   "why": "'In years' मतलब अभी तक, और verb felt third form है, इसलिए 'haven't' लगाइए: 'haven't felt'.",
+   "wrong": {
+    "A": "'didn't' के बाद simple form आता है (didn't feel)। यहाँ verb felt है।",
+    "B": "'don't' के बाद simple form आता है (don't feel)। यहाँ verb felt है।"
+   }
+  },
+  "101": {
+   "why": "'Run' अलग है: 'run', 'ran', 'run'. 'has' के बाद third form run है: 'has run'.",
+   "wrong": {
+    "B": "'ran' past form है, जो अकेला आता है। 'has' के बाद run लगाइए।",
+    "C": "'have' I, you, we, they के लिए है। She एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "D": "'has running' नहीं चलता। 'has' के बाद third form लगाइए: 'run'."
+   }
+  },
+  "102": {
+   "why": "'Three days' कितना समय है, इसलिए 'for' चाहिए, 'since' नहीं: 'for three days'.",
+   "wrong": {
+    "A": "'have' I और अभी तक के समय के लिए सही है। समय वाला word देखिए।",
+    "B": "'had' 'have' का third form है, इसलिए 'have had' ठीक है। 'since' देखिए।",
+    "C": "'fever' ठीक है: यही आपको है। 'three days' से पहले वाला word देखिए।"
+   }
+  },
+  "103": {
+   "why": "'Since she joined' past से अभी तक चलता है, इसलिए 'hasn't' और third form: 'hasn't eaten'.",
+   "wrong": {
+    "A": "'didn't eat' सिर्फ़ past की बात है, पर 'since' she joined अभी तक चलता है।",
+    "C": "'doesn't eat' आज की आदत के लिए है। 'since' के साथ 'hasn't eaten' लगाइए।"
+   }
+  },
+  "104": {
+   "why": "The farmers एक से ज़्यादा (they) हैं, इसलिए 'have', फिर third form: 'have sown'.",
+   "wrong": {
+    "B": "'has' एक व्यक्ति या चीज़ के लिए है। Farmers कई हैं, इसलिए 'have' लगाइए।",
+    "C": "'are sown' का मतलब होगा किसी ने farmers को बोया। उनके काम के लिए 'have' लगाइए।"
+   }
+  },
+  "105": {
+   "why": "'Come' अलग है: 'come', 'came', 'come'. 'has' के बाद third form come है: 'has come'.",
+   "wrong": {
+    "A": "'came' past form है, जो अकेला आता है। 'has' के बाद 'come' लगाइए।",
+    "C": "'coming' से पहले 'is' चाहिए। 'has' के बाद third form लगाइए: 'come'."
+   }
+  },
+  "106": {
+   "why": "Our cow एक जानवर (it) है, इसलिए 'has', फिर third form: 'has given'.",
+   "wrong": {
+    "A": "'have' I, you, we, they के लिए है। Our cow it है, इसलिए 'has' लगाइए।",
+    "B": "'is given' का मतलब होगा किसी ने गाय को दिया। गाय के काम के लिए 'has' लगाइए।"
+   }
+  },
+  "107": {
+   "why": "'Last month' ख़त्म हो चुका समय है, इसलिए 'has' हटाइए और सिर्फ़ past form लगाइए: Ramesh bought.",
+   "wrong": {
+    "A": "'Ramesh' ठीक है: उसी ने ख़रीदा। उसके नाम के बाद वाला word देखिए।",
+    "C": "'bought' ख़त्म हुए काम के लिए सही form है। दिक़्क़त उससे पहले वाले word में है।",
+    "D": "'tractor' ठीक है: यही उसने ख़रीदा। 'last month' और 'Ramesh' के बाद वाला word देखिए।"
+   }
+  },
+  "108": {
+   "why": "'Since July' past से अभी तक चलता है, इसलिए 'has been': There has been no rain.",
+   "wrong": {
+    "A": "'was' सिर्फ़ past की बात है, पर 'since' July आज तक चलता है।",
+    "B": "'is ... since' हिंदी की नकल है। 'since' के साथ 'has been' लगाइए।"
+   }
+  },
+  "109": {
+   "why": "सरपंच एक व्यक्ति है, इसलिए 'has', फिर third form: 'has already fixed'.",
+   "wrong": {
+    "B": "'has' के बाद verb का third form आता है: 'fixed', 'fix' नहीं।",
+    "C": "'have' I, you, we, they के लिए है। सरपंच एक व्यक्ति है, इसलिए 'has' लगाइए।",
+    "D": "'is ... fixed' सरपंच का किया हुआ काम नहीं दिखाता। 'has fixed' लगाइए।"
+   }
+  },
+  "110": {
+   "why": "'Five years' कितना समय है, इसलिए 'for' चाहिए, 'since' नहीं: 'for five years'.",
+   "wrong": {
+    "A": "'uncle' ठीक है: बकरियाँ उनकी हैं। समय वाला word देखिए।",
+    "B": "'kept' 'keep' का सही third form है। 'five years' से पहले वाला word देखिए।",
+    "C": "'goats' ठीक है: यही वे पालते हैं। 'since' को देखिए।"
+   }
+  },
+  "111": {
+   "why": "आख़िर में 'Yet' पूछता है कि जिस चीज़ का इंतज़ार है, वह अभी तक हुई या नहीं।",
+   "wrong": {
+    "A": "'Have you ever' ज़िंदगी के अनुभव के बारे में पूछता है, इंतज़ार वाली चीज़ के बारे में नहीं।",
+    "C": "'Did ... last May' past के एक ख़त्म हो चुके समय के बारे में पूछता है।"
+   }
+  }
+ }
+}

@@ -1,0 +1,715 @@
+{
+ "title": "Good At, Interested In: किस word के साथ कौन-सा preposition",
+ "lesson": {
+  "1": "बहुत से adjectives, verbs और nouns के बाद हमेशा एक तय छोटा word (preposition) आता है: 'good at', 'interested in', 'afraid of', 'proud of', 'married to', 'depend on', 'wait for', 'belong to', 'the reason for', 'a solution to'. इन्हें जोड़ी में याद कीजिए, क्योंकि हिंदी के 'से', 'में' और 'पर' इनसे एक-एक करके मेल नहीं खाते।",
+  "2": "किसी चीज़ या इंसान से पहले good at, interested in, afraid of, proud of, famous for: Meera is good at maths and interested in science.",
+  "3": "किसी चीज़ या इंसान से पहले depend on, listen to, wait for, apply for, belong to, believe in: We are waiting for the bus.",
+  "4": "किसी चीज़ से पहले the reason for, a solution to, an increase in, an effect on: We found a solution to the problem.",
+  "5": "कुछ words आगे क्या आता है, उसके हिसाब से बदलते हैं। इंसान के साथ 'angry with', चीज़ के साथ 'angry about'. इंसान के साथ 'agree with', plan या date के साथ 'agree on'. Station या airport जैसी जगह के लिए 'arrive at', पर शहर या देश के लिए 'arrive in'.",
+  "6": "कुछ verbs के बाद कोई छोटा word नहीं आता: 'discuss the plan', 'enter the room', 'reach the station', 'marry someone', 'request leave', 'attend a class', 'emphasise a point'. इनके बाद 'about', 'into', 'to', 'with' या 'for' मत लगाइए।",
+  "7": "इन छोटे words के बाद verb हमेशा '-ing' form में आता है: 'good at cooking', 'interested in joining', 'insist on paying', 'succeed in getting a job'.",
+  "8": "मेरी बहन drawing में बहुत अच्छी है।",
+  "9": "अर्जुन की शादी पुणे की एक डॉक्टर से हुई है।",
+  "10": "हमने meeting में project पर बात की।",
+  "11": "सब कुछ कल के मौसम पर निर्भर करता है।",
+  "12": "देरी की वजह क्या है?",
+  "13": "'married with', 'angry on' या 'depend of' मत बोलिए। बोलिए 'married to', 'angry with someone' और 'depend on'.",
+  "14": "'discuss', 'enter' या 'reach' के बाद छोटा word मत लगाइए। बोलिए 'We reached the station', 'We reached to the station' नहीं, और 'discuss the plan', 'discuss about the plan' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "किसी skill के लिए English में 'good at' लगता है, और 'at' के बाद verb '-ing' form में आता है: 'good at making'.",
+   "wrong": {
+    "A": "'good in' हिंदी के 'में' से आता है। Skill के लिए English में 'good at' बोलते हैं।",
+    "B": "'good on' skill के लिए नहीं लगता। जो काम आप अच्छा करते हैं, उसके लिए 'good at' बोलिए।",
+    "C": "'good with' लोगों या tools के लिए है ('good with children'). Skill के लिए 'good at' बोलिए।"
+   }
+  },
+  "2": {
+   "why": "'Afraid' के साथ English में हमेशा 'of' लगता है: 'afraid of the whistle', 'afraid of dogs'.",
+   "wrong": {
+    "A": "हिंदी में 'से डरना' बोलते हैं, इसलिए 'from' लगाने का मन करता है। English में 'afraid of' बोलते हैं।",
+    "B": "'afraid with' इस्तेमाल नहीं होता। डर के साथ हमेशा 'of' लगता है: 'afraid of'."
+   }
+  },
+  "3": {
+   "why": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'discuss the menu'.",
+   "wrong": {
+    "B": "'menu' ठीक है: इसी के बारे में बात करनी है। उससे पहले वाला word देखिए।",
+    "C": "'Diwali' ठीक है: यह त्योहार का नाम है। discuss के ठीक बाद वाला word देखिए।",
+    "D": "'dinner' ठीक है: the Diwali dinner. discuss के ठीक बाद वाला word देखिए।"
+   }
+  },
+  "4": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'the taste depends on the rice'.",
+   "wrong": {
+    "A": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "C": "'depend from' इस्तेमाल नहीं होता। English में एक चीज़ दूसरी चीज़ पर 'depends on' होती है।"
+   }
+  },
+  "5": {
+   "why": "'Interested' के साथ हमेशा 'in' लगता है, और 'in' के बाद verb '-ing' form में आता है: 'interested in becoming'.",
+   "wrong": {
+    "A": "'interested on' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं।",
+    "B": "'interested for' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं, फिर '-ing' form."
+   }
+  },
+  "6": {
+   "why": "जिस चीज़ से कोई जगह जानी जाती है, उसके साथ 'famous for' लगता है: 'famous for its fish curry'.",
+   "wrong": {
+    "A": "'famous of' इस्तेमाल नहीं होता। जगह उस चीज़ के लिए 'famous for' होती है जिससे लोग उसे जानते हैं।",
+    "C": "'famous with' वजह बताने के लिए नहीं लगता। बोलिए 'famous for' its fish curry."
+   }
+  },
+  "7": {
+   "why": "'Insist' के साथ हमेशा 'on' लगता है, और 'on' के बाद verb '-ing' form में आता है: 'insisted on serving'.",
+   "wrong": {
+    "B": "'insisted to serve' लोग अक्सर बोल देते हैं। 'Insist' के साथ 'on', फिर '-ing' form.",
+    "C": "'insist for' इस्तेमाल नहीं होता। 'Insist' के साथ 'on' लगता है: 'insisted on serving'."
+   }
+  },
+  "8": {
+   "why": "Problem के लिए 'a solution to' बोलते हैं, बिल्कुल जैसे सवाल के लिए an answer to.",
+   "wrong": {
+    "A": "'solution of' हिंदी के 'का हल' से आता है। Problem के हल के लिए English में solution to बोलते हैं।",
+    "B": "'solution on' इस्तेमाल नहीं होता। Problem के साथ solution to लगता है।"
+   }
+  },
+  "9": {
+   "why": "चीज़ किसकी है, यह बताने के लिए 'belong to' लगता है: 'the charger belongs to my sister'.",
+   "wrong": {
+    "B": "'belong with' का मतलब है साथ में ठीक लगना। मालिक बताने के लिए 'belongs to' बोलिए।",
+    "C": "'belong for' इस्तेमाल नहीं होता। मालिक बताने के लिए English में 'belong to' बोलते हैं।"
+   }
+  },
+  "10": {
+   "why": "जिस चीज़ का इंतज़ार है, उससे पहले 'wait' के साथ 'for' लगता है: 'waiting for the update'.",
+   "wrong": {
+    "A": "'wait to' के बाद verb चाहिए ('wait to see'). किसी चीज़ से पहले 'wait for' बोलिए।",
+    "C": "'wait from' इस्तेमाल नहीं होता। जिसका इंतज़ार है, उसके लिए 'wait for' लगता है।"
+   }
+  },
+  "11": {
+   "why": "'Enter' का मतलब ही 'अंदर जाना' है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'enter the server room'.",
+   "wrong": {
+    "B": "'server' ठीक है: यह बताता है कौन-सा room. enter के बाद वाला word देखिए।",
+    "C": "'room' ठीक है: इसी जगह के अंदर जाना है। enter के बाद वाला word देखिए।",
+    "D": "'card' ठीक है: an ID card. enter के ठीक बाद वाला word देखिए।"
+   }
+  },
+  "12": {
+   "why": "जो काम या ज़िम्मेदारी आपकी है, उसके लिए 'responsible for' बोलते हैं: 'responsible for the website'.",
+   "wrong": {
+    "A": "'responsible of' इस्तेमाल नहीं होता। काम या ज़िम्मेदारी के साथ 'for' लगता है: 'responsible for'.",
+    "B": "'responsible on' इस्तेमाल नहीं होता। जो काम आप संभालते हैं, उसके लिए 'responsible for' बोलिए।"
+   }
+  },
+  "13": {
+   "why": "जो चीज़ बदलती है, उससे पहले 'an effect on' बोलते हैं: 'an effect on the way students study'.",
+   "wrong": {
+    "A": "'effect to' इस्तेमाल नहीं होता। एक चीज़ का दूसरी चीज़ पर effect on होता है।",
+    "C": "'effect at' इस्तेमाल नहीं होता। जो चीज़ बदलती है, वह 'on' के बाद आती है।"
+   }
+  },
+  "14": {
+   "why": "'Listen' के बाद, सुनने वाली चीज़ से पहले हमेशा 'to' लगता है: 'listen to the instructions'.",
+   "wrong": {
+    "A": "'Listen' के बाद, सुनने वाली चीज़ से पहले 'to' चाहिए: 'listen to the instructions'.",
+    "B": "'listen at' इस्तेमाल नहीं होता। जो सुनते हैं, वह 'to' के बाद आता है।"
+   }
+  },
+  "15": {
+   "why": "Standard English में 'aware' के साथ हमेशा 'of' लगता है: 'aware of the dangers'.",
+   "wrong": {
+    "B": "'aware about' भारत में बहुत बोला जाता है। Standard English में 'aware of' बोलते हैं।",
+    "C": "'aware from' इस्तेमाल नहीं होता। किसी चीज़ के बारे में पता होना मतलब 'aware of'."
+   }
+  },
+  "16": {
+   "why": "'Succeed' के साथ 'in' लगता है, फिर '-ing' form: 'succeeded in fixing the bug'.",
+   "wrong": {
+    "A": "'Our' ठीक है: यह बताता है किसकी team. succeeded के बाद वाला word देखिए।",
+    "B": "'team' ठीक है: team ने ही काम किया। succeeded के बाद वाला word देखिए।",
+    "C": "'succeeded' सही verb है। उसके बाद वाला छोटा word देखिए।"
+   }
+  },
+  "17": {
+   "why": "'Interested' के साथ हमेशा 'in' लगता है: 'interested in this job', 'interested in music'.",
+   "wrong": {
+    "A": "'interested for' इस्तेमाल नहीं होता, भले ही job के लिए 'apply for' बोलते हैं। बोलिए 'interested in'.",
+    "B": "'interested on' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं।",
+    "C": "'interested about' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं।"
+   }
+  },
+  "18": {
+   "why": "लिखकर job माँगने के लिए English में 'apply for' बोलते हैं: 'applied for three jobs'.",
+   "wrong": {
+    "A": "'apply on' job के लिए नहीं लगता। Job, loan या visa के लिए 'apply for' करते हैं।",
+    "C": "'apply of' इस्तेमाल नहीं होता। जो चीज़ चाहिए, वह 'for' के बाद आती है: 'apply for a job'."
+   }
+  },
+  "19": {
+   "why": "'Reach' का मतलब ही 'पहुँचना' ('arrive at') है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'reach the office'.",
+   "wrong": {
+    "B": "'office' ठीक है: यह जगह है। उससे पहले वाला word देखिए।",
+    "C": "'your' ठीक है: यह बताता है किसका interview. reach के ठीक बाद वाला word देखिए।",
+    "D": "'interview' ठीक है: your interview. reach के ठीक बाद वाला word देखिए।"
+   }
+  },
+  "20": {
+   "why": "Skill के लिए 'good at' बोलते हैं, फिर '-ing' form: 'good at working in a team'.",
+   "wrong": {
+    "B": "'good in' हिंदी के 'में' से आता है। Skill के लिए English में 'good at' बोलते हैं।",
+    "C": "'good with' लोगों या tools के लिए है ('good with children'). Skill के लिए 'good at' बोलिए।"
+   }
+  },
+  "21": {
+   "why": "किसी चीज़ या घटना से पहले 'reason' के साथ 'for' लगता है: 'the reason for my gap year'.",
+   "wrong": {
+    "A": "'reason of' हिंदी के 'का कारण' से आता है। English में 'the reason for' बोलते हैं।",
+    "B": "'reason to' के बाद verb चाहिए ('a reason to smile'). किसी चीज़ से पहले 'reason for' बोलिए।"
+   }
+  },
+  "22": {
+   "why": "दो चीज़ें एक जैसी नहीं हैं, यह तुलना करके बताने के लिए 'different from' बोलते हैं।",
+   "wrong": {
+    "B": "'different with' इस्तेमाल नहीं होता। तुलना के लिए English में 'different from' बोलते हैं।",
+    "C": "'different of' इस्तेमाल नहीं होता। दो चीज़ों की तुलना में 'different from' बोलिए।"
+   }
+  },
+  "23": {
+   "why": "'Emphasise' के बाद कोई छोटा word नहीं आता: 'emphasised my skills'. सिर्फ़ noun के साथ 'on' लगता है: 'put emphasis on'.",
+   "wrong": {
+    "A": "'answer' ठीक है: यह बताता है कहाँ कहा। emphasised के बाद वाला word देखिए।",
+    "B": "'I' ठीक है: आप ही बोल रहे हैं। emphasised के बाद वाला word देखिए।",
+    "C": "'emphasised' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।"
+   }
+  },
+  "24": {
+   "why": "किसी को किसी बात के लिए congratulate करने में 'on' लगता है, और on के बाद verb '-ing' form में: 'on clearing'.",
+   "wrong": {
+    "A": "'congratulate to' इस्तेमाल नहीं होता। Congratulate के साथ on लगता है, फिर '-ing' form.",
+    "C": "'congratulate about' इस्तेमाल नहीं होता। English में 'congratulate someone on' something बोलते हैं।"
+   }
+  },
+  "25": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'plants depend on sunlight'.",
+   "wrong": {
+    "B": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "C": "'depend from' इस्तेमाल नहीं होता। English में जीव किसी चीज़ पर 'depend on' करते हैं।"
+   }
+  },
+  "26": {
+   "why": "दो चीज़ें एक जैसी नहीं हैं, यह तुलना करके बताने के लिए 'different from' बोलते हैं।",
+   "wrong": {
+    "A": "'different with' इस्तेमाल नहीं होता। तुलना के लिए English में 'different from' बोलते हैं।",
+    "B": "'different of' इस्तेमाल नहीं होता। दो चीज़ों की तुलना में 'different from' बोलिए।"
+   }
+  },
+  "27": {
+   "why": "Talk या class 'attend' करने में कोई छोटा word नहीं लगता। 'Attend to' का मतलब है किसी चीज़ का ध्यान रखना।",
+   "wrong": {
+    "A": "'class' ठीक है: हमारी class ही गई थी। attended के बाद वाला word देखिए।",
+    "B": "'attended' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।",
+    "D": "'scientist' ठीक है: वही talk दे रहे थे। attended के बाद वाला word देखिए।"
+   }
+  },
+  "28": {
+   "why": "जिस चीज़ से कोई मशहूर हुआ, उसके साथ 'famous for' लगता है: 'famous for her work'.",
+   "wrong": {
+    "A": "'famous of' इस्तेमाल नहीं होता। कोई इंसान अपने काम के लिए 'famous for' होता है।",
+    "C": "'famous with' वजह बताने के लिए नहीं लगता। बोलिए 'famous for' her work."
+   }
+  },
+  "29": {
+   "why": "जो चीज़ बदलती है, उससे पहले 'an effect on' बोलते हैं: 'an effect on your eyes'.",
+   "wrong": {
+    "A": "'effect to' इस्तेमाल नहीं होता। एक चीज़ का दूसरी चीज़ पर effect on होता है।",
+    "B": "'effect at' इस्तेमाल नहीं होता। जो चीज़ बदलती है, वह 'on' के बाद आती है।"
+   }
+  },
+  "30": {
+   "why": "Problem के लिए 'a solution to' बोलते हैं, बिल्कुल जैसे सवाल के लिए an answer to.",
+   "wrong": {
+    "A": "'solution of' हिंदी के 'का हल' से आता है। Problem के साथ solution to लगता है।",
+    "C": "'solution on' इस्तेमाल नहीं होता। Problem के साथ solution to लगता है।"
+   }
+  },
+  "31": {
+   "why": "किसी idea पर भरोसा बताने के लिए 'believe in' लगता है, फिर '-ing' form: 'believes in learning'.",
+   "wrong": {
+    "B": "'believe on' इस्तेमाल नहीं होता। किसी idea पर भरोसे के लिए 'in' लगता है: 'believe in'.",
+    "C": "'believe to' यहाँ नहीं लगता। जिस idea पर भरोसा है, उसके लिए 'believe in', फिर '-ing'."
+   }
+  },
+  "32": {
+   "why": "जो चीज़ बढ़ती है, उससे पहले 'an increase in' बोलते हैं: 'an increase in the number of cars'.",
+   "wrong": {
+    "A": "'increase on' इस्तेमाल नहीं होता। किसी चीज़ के बढ़ने को increase in बोलते हैं।",
+    "C": "'increase at' इस्तेमाल नहीं होता। जो चीज़ बढ़ती है, वह 'in' के बाद आती है।"
+   }
+  },
+  "33": {
+   "why": "इंसान के साथ 'angry' 'with' लगता है: 'angry with us'. चीज़ के साथ angry 'about'.",
+   "wrong": {
+    "A": "'angry on' हिंदी के 'पर गुस्सा' से आता है। इंसान के साथ English में 'angry with' बोलते हैं।",
+    "C": "'angry to' इस्तेमाल नहीं होता। इंसान के साथ 'angry with' बोलिए।"
+   }
+  },
+  "34": {
+   "why": "Skill के लिए 'good at' बोलते हैं, फिर '-ing' form: 'good at bowling'.",
+   "wrong": {
+    "A": "'good in' हिंदी के 'में' से आता है। Skill के लिए English में 'good at' बोलते हैं।",
+    "B": "'good on' skill के लिए नहीं लगता। जो काम आप अच्छा करते हैं, उसके लिए 'good at' बोलिए।"
+   }
+  },
+  "35": {
+   "why": "'Reach' का मतलब ही 'पहुँचना' ('arrive at') है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'reached the stadium'.",
+   "wrong": {
+    "A": "'team' ठीक है: यह बताता है कौन-सी bus. reached के बाद वाला word देखिए।",
+    "B": "'bus' ठीक है: team bus ही पहुँची। reached के बाद वाला word देखिए।",
+    "C": "'reached' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।"
+   }
+  },
+  "36": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'the result depends on the last two overs'.",
+   "wrong": {
+    "B": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "C": "'depend from' इस्तेमाल नहीं होता। English में एक चीज़ दूसरी चीज़ पर 'depends on' होती है।"
+   }
+  },
+  "37": {
+   "why": "Hotel या station जैसी building या जगह के लिए 'arrive at' बोलते हैं: 'arrived at the hotel'.",
+   "wrong": {
+    "A": "'arrive to' इस्तेमाल नहीं होता, भले ही 'go to' बोलते हैं। जगह के लिए 'arrive at' बोलिए।",
+    "B": "'arrive on' दिनों के लिए है ('arrive on Monday'), hotel जैसी जगह के लिए नहीं।"
+   }
+  },
+  "38": {
+   "why": "'Proud' के साथ English में हमेशा 'of' लगता है: 'proud of his team'.",
+   "wrong": {
+    "A": "'proud on' हिंदी के 'पर गर्व' से आता है। English में 'proud of' बोलते हैं।",
+    "B": "'proud with' इस्तेमाल नहीं होता। गर्व के साथ हमेशा 'of': 'proud of'.",
+    "C": "'proud for' इस्तेमाल नहीं होता। गर्व के साथ हमेशा 'of': 'proud of'."
+   }
+  },
+  "39": {
+   "why": "किसी problem की शिकायत 'complain about' से करते हैं: 'complained about the high prices'.",
+   "wrong": {
+    "B": "'complain on' इस्तेमाल नहीं होता। Problem की शिकायत 'complain about' से करते हैं।",
+    "C": "'complain for' इस्तेमाल नहीं होता। Problem 'about' के बाद आती है।"
+   }
+  },
+  "40": {
+   "why": "'Capable' के साथ हमेशा 'of' लगता है, और 'of' के बाद verb '-ing' form में: 'capable of bowling'.",
+   "wrong": {
+    "A": "'capable to' लोग अक्सर बोल देते हैं। 'Capable' के साथ 'of', फिर '-ing' form.",
+    "C": "'capable for' इस्तेमाल नहीं होता। 'Capable' के साथ 'of' लगता है: 'capable of bowling'."
+   }
+  },
+  "41": {
+   "why": "'Interested' के साथ हमेशा 'in' लगता है, और 'in' के बाद verb '-ing' form में आता है: 'interested in joining'.",
+   "wrong": {
+    "B": "'interested on' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं।",
+    "C": "'interested for' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं, फिर '-ing' form."
+   }
+  },
+  "42": {
+   "why": "इंसान के साथ 'agree' के बाद 'with' लगता है: I 'agree with' you.",
+   "wrong": {
+    "A": "'agree to' किसी plan या offer को मानने के लिए है, इंसान के लिए नहीं। बोलिए 'agree with' you.",
+    "B": "'agree on' plan या date के लिए है, इंसान के लिए नहीं। बोलिए 'agree with' you."
+   }
+  },
+  "43": {
+   "why": "'Enter' का मतलब ही 'अंदर जाना' है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'entered the hall'.",
+   "wrong": {
+    "B": "'hall' ठीक है: यह जगह है। उससे पहले वाला word देखिए।",
+    "C": "'sat' ठीक है: यह sit का past form है। entered के बाद वाला word देखिए।",
+    "D": "'quietly' ठीक है: यह बताता है कैसे बैठे। entered के बाद वाला word देखिए।"
+   }
+  },
+  "44": {
+   "why": "लगभग एक जैसी चीज़ों के लिए 'similar to' बोलते हैं: 'similar to mine'.",
+   "wrong": {
+    "A": "'similar with' लोग अक्सर बोल देते हैं। English में 'similar to' बोलते हैं।",
+    "B": "'from' 'different' के साथ लगता है। लगभग एक जैसी चीज़ों के लिए 'similar to' बोलिए।",
+    "C": "'similar as' इस्तेमाल नहीं होता। बोलिए 'similar to', या 'the same as'."
+   }
+  },
+  "45": {
+   "why": "काम या ज़िम्मेदारी के लिए 'responsible for' बोलते हैं, फिर '-ing' form: 'responsible for organising'.",
+   "wrong": {
+    "A": "'responsible of' इस्तेमाल नहीं होता। काम या ज़िम्मेदारी के साथ 'for' लगता है: 'responsible for'.",
+    "C": "'responsible on' इस्तेमाल नहीं होता। जो काम आप संभालते हैं, उसके लिए 'responsible for' बोलिए।"
+   }
+  },
+  "46": {
+   "why": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए topic सीधे इसके बाद आता है: 'discussed our project'.",
+   "wrong": {
+    "A": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए इसके साथ 'about' नहीं लगता।",
+    "B": "'Discuss' के बाद कोई छोटा word नहीं आता, इसलिए 'on' हटा दीजिए।",
+    "C": "'Discuss' के बाद 'regarding' या 'about' जैसा word नहीं चाहिए। Topic सीधे इसके बाद आता है।"
+   }
+  },
+  "47": {
+   "why": "'Succeed' के साथ 'in' लगता है, और 'in' के बाद verb '-ing' form में: 'succeeded in getting'.",
+   "wrong": {
+    "A": "'succeed to' यहाँ नहीं लगता। 'Succeed' के साथ 'in', फिर '-ing' form.",
+    "B": "'succeed on' इस्तेमाल नहीं होता। 'Succeed' के साथ 'in' लगता है: 'succeeded in getting'."
+   }
+  },
+  "48": {
+   "why": "किसी चीज़ या घटना से पहले 'reason' के साथ 'for' लगता है: 'the reason for the change'.",
+   "wrong": {
+    "B": "'reason of' हिंदी के 'का कारण' से आता है। English में 'the reason for' बोलते हैं।",
+    "C": "'reason on' इस्तेमाल नहीं होता। किसी चीज़ या घटना से पहले 'reason for' बोलिए।"
+   }
+  },
+  "49": {
+   "why": "जिस चीज़ का इंतज़ार है, उससे पहले 'wait' के साथ 'for' लगता है: 'waiting for my manager's reply'.",
+   "wrong": {
+    "A": "'wait to' के बाद verb चाहिए ('wait to hear'). किसी चीज़ से पहले 'wait for' बोलिए।",
+    "C": "'wait from' इस्तेमाल नहीं होता, भले ही reply उनकी तरफ़ से आएगा। बोलिए 'wait for'."
+   }
+  },
+  "50": {
+   "why": "चीज़ किसकी है, यह बताने के लिए 'belong to' लगता है: 'belongs to the IT team'.",
+   "wrong": {
+    "A": "'belong with' का मतलब है साथ में ठीक लगना। मालिक बताने के लिए 'belongs to' बोलिए।",
+    "B": "'belong for' इस्तेमाल नहीं होता। मालिक बताने के लिए English में 'belong to' बोलते हैं।"
+   }
+  },
+  "51": {
+   "why": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'discuss the budget'.",
+   "wrong": {
+    "A": "'discuss' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।",
+    "C": "'budget' ठीक है: इसी के बारे में बात करनी है। उससे पहले वाला word देखिए।",
+    "D": "'Friday' ठीक है: before Friday deadline बताता है। discuss के बाद वाला word देखिए।"
+   }
+  },
+  "52": {
+   "why": "किसी चीज़ या घटना के साथ 'angry' 'about' लगता है: 'angry about the delay'. इंसान के साथ angry 'with'.",
+   "wrong": {
+    "B": "'angry on' हिंदी के 'पर गुस्सा' से आता है। चीज़ के साथ English में 'angry about' बोलते हैं।",
+    "C": "'angry to' इस्तेमाल नहीं होता। Delay जैसी चीज़ के साथ 'angry about' बोलिए।"
+   }
+  },
+  "53": {
+   "why": "Verb 'request' के बाद कोई छोटा word नहीं आता: 'requested two days of leave'. Noun के साथ 'for' लगता है: 'a request for leave'.",
+   "wrong": {
+    "A": "Verb 'request' के साथ 'for' नहीं लगता। सिर्फ़ noun के साथ लगता है: 'a request for leave'.",
+    "B": "Verb 'request' के बाद कोई छोटा word नहीं आता। जो माँग रहे हैं, वह सीधे इसके बाद आता है।"
+   }
+  },
+  "54": {
+   "why": "Problem के लिए 'a solution to' बोलते हैं, बिल्कुल जैसे सवाल के लिए an answer to.",
+   "wrong": {
+    "A": "'solution of' हिंदी के 'का हल' से आता है। Problem के साथ solution to लगता है।",
+    "C": "'solution on' इस्तेमाल नहीं होता। Problem के साथ solution to लगता है।"
+   }
+  },
+  "55": {
+   "why": "जब लोग मिलकर कुछ तय करते हैं, जैसे date या plan, तो 'agree on' बोलते हैं।",
+   "wrong": {
+    "A": "'agree with' इंसान के लिए है ('agree with Priya'). Date या plan के लिए 'agree on' बोलिए।",
+    "B": "'agree for' इस्तेमाल नहीं होता। जब लोग मिलकर date तय करते हैं, तो 'agree on' बोलते हैं।"
+   }
+  },
+  "56": {
+   "why": "किसी को किसी अच्छी बात के लिए congratulate करने में on लगता है: 'congratulated Priya on her promotion'.",
+   "wrong": {
+    "B": "'congratulate to' इस्तेमाल नहीं होता। Congratulate के साथ on लगता है।",
+    "C": "'congratulate about' इस्तेमाल नहीं होता। खुशी वाली बात 'on' के बाद आती है।"
+   }
+  },
+  "57": {
+   "why": "'Listen' के बाद, सुनने वाली चीज़ से पहले हमेशा 'to' लगता है: 'listening to old songs'.",
+   "wrong": {
+    "B": "'listen on' device के लिए है ('listen on headphones'). जो सुनते हैं, उससे पहले 'to' बोलिए।",
+    "C": "'listen with' सुनने वाली चीज़ के लिए नहीं लगता। बोलिए 'listen to'."
+   }
+  },
+  "58": {
+   "why": "जिस चीज़ से कोई मशहूर हुआ, उसके साथ 'famous for' लगता है: 'famous for his dance moves'.",
+   "wrong": {
+    "A": "'famous of' इस्तेमाल नहीं होता। कोई इंसान उस चीज़ के लिए 'famous for' होता है जो वह अच्छा करता है।",
+    "B": "'famous with' वजह बताने के लिए नहीं लगता। बोलिए 'famous for' his dance moves."
+   }
+  },
+  "59": {
+   "why": "'Marry' के बाद कोई छोटा word नहीं आता: 'marries a girl'. 'Married to' बोलते हैं, 'married with' कभी नहीं।",
+   "wrong": {
+    "A": "'film' ठीक है: यह बताता है यह कहाँ हो रहा है। marries के बाद वाला word देखिए।",
+    "B": "'hero' ठीक है: वही शादी कर रहा है। marries के बाद वाला word देखिए।",
+    "C": "'marries' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।"
+   }
+  },
+  "60": {
+   "why": "'Interested' के साथ हमेशा 'in' लगता है, और 'in' के बाद verb '-ing' form में आता है: 'interested in watching'.",
+   "wrong": {
+    "A": "'interested on' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं।",
+    "C": "'interested for' इस्तेमाल नहीं होता। English में 'interested in' बोलते हैं, फिर '-ing' form."
+   }
+  },
+  "61": {
+   "why": "दो चीज़ें एक जैसी नहीं हैं, यह तुलना करके बताने के लिए 'different from' बोलते हैं।",
+   "wrong": {
+    "B": "'different with' इस्तेमाल नहीं होता। तुलना के लिए English में 'different from' बोलते हैं।",
+    "C": "'different of' इस्तेमाल नहीं होता। दो चीज़ों की तुलना में 'different from' बोलिए।"
+   }
+  },
+  "62": {
+   "why": "किसी का पति या पत्नी कौन है, यह बताने के लिए 'is married to' बोलते हैं।",
+   "wrong": {
+    "B": "'married with' हिंदी के 'के साथ शादी' से आता है। English में 'married to' बोलते हैं।",
+    "C": "'married to' से पहले 'is' या 'got' चाहिए। उनके बिना बोलिए 'she married a coach'."
+   }
+  },
+  "63": {
+   "why": "'Insist' के साथ हमेशा 'on' लगता है, और 'on' के बाद verb '-ing' form में आता है: 'insisted on hearing'.",
+   "wrong": {
+    "A": "'insisted to hear' लोग अक्सर बोल देते हैं। 'Insist' के साथ 'on', फिर '-ing' form.",
+    "B": "'insist for' इस्तेमाल नहीं होता। 'Insist' के साथ 'on' लगता है: 'insisted on hearing'."
+   }
+  },
+  "64": {
+   "why": "Noun 'interest' के साथ भी adjective की तरह 'in' लगता है: 'interest in Korean dramas'.",
+   "wrong": {
+    "A": "'interest on' वह पैसा है जो bank देता है। किसी चीज़ का शौक 'interest in' होता है।",
+    "B": "'interest for' इस्तेमाल नहीं होता। जो चीज़ पसंद है, वह 'in' के बाद आती है।",
+    "C": "'interest about' इस्तेमाल नहीं होता। जो चीज़ पसंद है, वह 'in' के बाद आती है।"
+   }
+  },
+  "65": {
+   "why": "Airport या station जैसी building या जगह के लिए 'arrive at' बोलते हैं।",
+   "wrong": {
+    "B": "'arrive to' इस्तेमाल नहीं होता, भले ही 'go to' बोलते हैं। जगह के लिए 'arrive at' बोलिए।",
+    "C": "'arrive on' दिनों के लिए है ('arrive on Monday'), airport जैसी जगह के लिए नहीं।"
+   }
+  },
+  "66": {
+   "why": "जिस चीज़ का इंतज़ार है, उससे पहले 'wait' के साथ 'for' लगता है: 'waited for the bus'.",
+   "wrong": {
+    "A": "'wait to' के बाद verb चाहिए ('wait to board'). किसी चीज़ से पहले 'wait for' बोलिए।",
+    "B": "'wait from' इस्तेमाल नहीं होता। जिसका इंतज़ार है, उसके लिए 'wait for' लगता है।"
+   }
+  },
+  "67": {
+   "why": "'Reach' का मतलब ही 'पहुँचना' ('arrive at') है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'reached Manali'.",
+   "wrong": {
+    "A": "'reached' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।",
+    "C": "'Manali' ठीक है: यह जगह है। उससे पहले वाला word देखिए।",
+    "D": "'night' ठीक है: late at night समय बताता है। reached के बाद वाला word देखिए।"
+   }
+  },
+  "68": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'the price depends on the season'.",
+   "wrong": {
+    "A": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "C": "'depend from' इस्तेमाल नहीं होता। English में एक चीज़ दूसरी चीज़ पर 'depends on' होती है।"
+   }
+  },
+  "69": {
+   "why": "Problem के लिए 'a solution to' बोलते हैं, बिल्कुल जैसे सवाल के लिए an answer to.",
+   "wrong": {
+    "A": "'solution of' हिंदी के 'का हल' से आता है। Problem के साथ solution to लगता है।",
+    "B": "'solution on' इस्तेमाल नहीं होता। Problem के साथ solution to लगता है।"
+   }
+  },
+  "70": {
+   "why": "शहर, राज्य या देश के लिए 'arrive in' बोलते हैं: 'arrived in Goa'.",
+   "wrong": {
+    "A": "'arrive to' इस्तेमाल नहीं होता, भले ही 'go to' Goa बोलते हैं। बोलिए 'arrive in'.",
+    "C": "'arrive on' दिनों के लिए है ('arrive on Monday'), जगहों के लिए नहीं।"
+   }
+  },
+  "71": {
+   "why": "'Afraid' के साथ 'of' लगता है, और 'of' के बाद verb '-ing' form में: 'afraid of flying'.",
+   "wrong": {
+    "B": "हिंदी में 'से डरना' बोलते हैं, इसलिए 'from' लगाने का मन करता है। English में 'afraid of' बोलते हैं।",
+    "C": "'afraid to' के बाद verb का simple form आता है ('afraid to fly'). Flying के साथ 'afraid of' बोलिए।"
+   }
+  },
+  "72": {
+   "why": "Standard English में 'aware' के साथ हमेशा 'of' लगता है: 'aware of the new rules'.",
+   "wrong": {
+    "A": "'aware about' भारत में बहुत बोला जाता है। Standard English में 'aware of' बोलते हैं।",
+    "C": "'aware from' इस्तेमाल नहीं होता। किसी चीज़ के बारे में पता होना मतलब 'aware of'."
+   }
+  },
+  "73": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'saving depends on spending'.",
+   "wrong": {
+    "A": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "B": "'depend from' इस्तेमाल नहीं होता। English में एक चीज़ दूसरी चीज़ पर 'depends on' होती है।"
+   }
+  },
+  "74": {
+   "why": "'Proud' के साथ English में हमेशा 'of' लगता है: 'proud of his shop'.",
+   "wrong": {
+    "A": "'proud on' हिंदी के 'पर गर्व' से आता है। English में 'proud of' बोलते हैं।",
+    "C": "'proud for' इस्तेमाल नहीं होता। गर्व के साथ हमेशा 'of': 'proud of'."
+   }
+  },
+  "75": {
+   "why": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'discuss our budget'.",
+   "wrong": {
+    "A": "'discuss' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।",
+    "C": "'budget' ठीक है: इसी के बारे में बात करनी है। discuss के बाद वाला word देखिए।",
+    "D": "'month' ठीक है: next month. discuss के ठीक बाद वाला word देखिए।"
+   }
+  },
+  "76": {
+   "why": "जो चीज़ ऊपर जाती है, उससे पहले 'an increase in' बोलते हैं: 'an increase in the price'.",
+   "wrong": {
+    "B": "'increase on' इस्तेमाल नहीं होता। किसी चीज़ के बढ़ने को increase in बोलते हैं।",
+    "C": "'increase at' इस्तेमाल नहीं होता। जो चीज़ बढ़ती है, वह 'in' के बाद आती है।"
+   }
+  },
+  "77": {
+   "why": "लिखकर कुछ माँगने के लिए, जैसे loan, English में 'apply for' बोलते हैं।",
+   "wrong": {
+    "A": "'apply on' loan के लिए नहीं लगता। Loan, job या visa के लिए 'apply for' करते हैं।",
+    "B": "'apply of' इस्तेमाल नहीं होता। जो चीज़ चाहिए, वह 'for' के बाद आती है।"
+   }
+  },
+  "78": {
+   "why": "किसी problem की शिकायत 'complain about' से करते हैं: 'complained about the late delivery'.",
+   "wrong": {
+    "A": "'complain on' इस्तेमाल नहीं होता। Problem की शिकायत 'complain about' से करते हैं।",
+    "C": "'complain for' इस्तेमाल नहीं होता। Problem 'about' के बाद आती है।"
+   }
+  },
+  "79": {
+   "why": "किसी चीज़ या घटना से पहले 'reason' के साथ 'for' लगता है: 'the reason for the rise'.",
+   "wrong": {
+    "A": "'reason of' हिंदी के 'का कारण' से आता है। English में 'the reason for' बोलते हैं।",
+    "C": "'reason to' के बाद verb चाहिए ('a reason to buy'). किसी चीज़ से पहले 'reason for' बोलिए।"
+   }
+  },
+  "80": {
+   "why": "Standard English में 'aware' के साथ 'of' लगता है: 'aware of the hidden charges'.",
+   "wrong": {
+    "A": "'shoppers' ठीक है: इन्हीं लोगों की बात हो रही है। aware के बाद वाला word देखिए।",
+    "B": "'aware' सही word है। उसके बाद आने वाला छोटा word देखिए।",
+    "D": "'charges' ठीक है: the hidden charges. aware के बाद वाला word देखिए।"
+   }
+  },
+  "81": {
+   "why": "हिंदी में 'se' (से) लगता है, फिर भी English में 'afraid' के साथ हमेशा 'of' आता है: 'afraid of injections'.",
+   "wrong": {
+    "A": "हिंदी में 'से डरना' बोलते हैं, इसलिए 'from' लगाने का मन करता है। English में 'afraid of' बोलते हैं।",
+    "C": "'afraid with' इस्तेमाल नहीं होता। डर के साथ हमेशा 'of' लगता है: 'afraid of'."
+   }
+  },
+  "82": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'health depends on sleep and food'.",
+   "wrong": {
+    "A": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "B": "'depend from' इस्तेमाल नहीं होता। English में एक चीज़ दूसरी चीज़ पर 'depends on' होती है।"
+   }
+  },
+  "83": {
+   "why": "Class 'attend' करने में कोई छोटा word नहीं लगता। 'Attend to' का मतलब है किसी चीज़ का ध्यान रखना।",
+   "wrong": {
+    "A": "'attend' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।",
+    "C": "'class' ठीक है: a yoga class. attend के ठीक बाद वाला word देखिए।",
+    "D": "'morning' ठीक है: every morning आदत बताता है। attend के बाद वाला word देखिए।"
+   }
+  },
+  "84": {
+   "why": "जो चीज़ बदलती है, उससे पहले 'an effect on' बोलते हैं: 'a good effect on your mood'.",
+   "wrong": {
+    "B": "'effect to' इस्तेमाल नहीं होता। एक चीज़ का दूसरी चीज़ पर effect on होता है।",
+    "C": "'effect at' इस्तेमाल नहीं होता। जो चीज़ बदलती है, वह 'on' के बाद आती है।"
+   }
+  },
+  "85": {
+   "why": "किसी skill या sport के लिए 'good at' बोलते हैं: 'good at long-distance running'.",
+   "wrong": {
+    "A": "'good in' हिंदी के 'में' से आता है। Skill या sport के लिए English में 'good at' बोलते हैं।",
+    "C": "'good on' skill के लिए नहीं लगता। जो काम आप अच्छा करते हैं, उसके लिए 'good at' बोलिए।"
+   }
+  },
+  "86": {
+   "why": "कोई चीज़ काम करती है या अच्छी है, इस भरोसे के लिए 'believe in' लगता है।",
+   "wrong": {
+    "A": "'believe on' इस्तेमाल नहीं होता। किसी idea पर भरोसे के लिए 'in' लगता है: 'believe in'.",
+    "B": "'believe to' इस्तेमाल नहीं होता। कोई चीज़ काम करती है, इस भरोसे के लिए 'believe in' बोलिए।"
+   }
+  },
+  "87": {
+   "why": "किसी को किसी बात के लिए congratulate करने में 'on' लगता है, और on के बाद verb '-ing' form में: 'on losing'.",
+   "wrong": {
+    "B": "'congratulate to' इस्तेमाल नहीं होता। 'Congratulate' के साथ 'on' लगता है, फिर '-ing' form.",
+    "C": "'congratulate about' इस्तेमाल नहीं होता। अच्छी खबर 'on' के बाद आती है: 'on losing'."
+   }
+  },
+  "88": {
+   "why": "जो चीज़ बढ़ती है, उससे पहले 'an increase in' बोलते हैं: 'an increase in diabetes'.",
+   "wrong": {
+    "A": "'increase on' इस्तेमाल नहीं होता। किसी चीज़ के बढ़ने को increase in बोलते हैं।",
+    "B": "'increase at' इस्तेमाल नहीं होता। जो चीज़ बढ़ती है, वह 'in' के बाद आती है।"
+   }
+  },
+  "89": {
+   "why": "चीज़ किसकी है, यह बताने के लिए 'belong to' लगता है: 'the cows belong to my uncle'.",
+   "wrong": {
+    "A": "'belong with' का मतलब है साथ में ठीक लगना। मालिक बताने के लिए 'belong to' बोलिए।",
+    "C": "'belong for' इस्तेमाल नहीं होता। मालिक बताने के लिए English में 'belong to' बोलते हैं।"
+   }
+  },
+  "90": {
+   "why": "जिस चीज़ से कोई जगह जानी जाती है, उसके साथ 'famous for' लगता है: 'famous for its orchards'.",
+   "wrong": {
+    "B": "'famous of' इस्तेमाल नहीं होता। जगह उस चीज़ के लिए 'famous for' होती है जिससे लोग उसे जानते हैं।",
+    "C": "'famous with' वजह बताने के लिए नहीं लगता। बोलिए 'famous for' its orchards."
+   }
+  },
+  "91": {
+   "why": "'Reach' का मतलब ही 'पहुँचना' ('arrive at') है, इसलिए इसके बाद कोई छोटा word नहीं आता: 'reached the mandi'.",
+   "wrong": {
+    "A": "'farmers' ठीक है: काम इन्होंने ही किया। reached के बाद वाला word देखिए।",
+    "B": "'reached' सही verb है। दिक्कत उसके बाद वाले छोटे word में है।",
+    "D": "'mandi' ठीक है: यह जगह है। उससे पहले वाला word देखिए।"
+   }
+  },
+  "92": {
+   "why": "'Depend' के साथ English में हमेशा 'on' लगता है: 'the crop depends on the rains'.",
+   "wrong": {
+    "A": "'depend of' लोग अक्सर बोल देते हैं। 'Depend' के साथ हमेशा 'on' लगता है।",
+    "B": "'depend from' इस्तेमाल नहीं होता। English में एक चीज़ दूसरी चीज़ पर 'depends on' होती है।"
+   }
+  },
+  "93": {
+   "why": "इंसान के साथ 'angry' 'with' लगता है: 'angry with his neighbour'. चीज़ के साथ angry 'about'.",
+   "wrong": {
+    "B": "'angry on' हिंदी के 'पर गुस्सा' से आता है। इंसान के साथ English में 'angry with' बोलते हैं।",
+    "C": "'angry to' इस्तेमाल नहीं होता। इंसान के साथ 'angry with' बोलिए।"
+   }
+  },
+  "94": {
+   "why": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए topic सीधे इसके बाद आता है: 'discussed the new road'.",
+   "wrong": {
+    "A": "'Discuss' का मतलब ही 'के बारे में बात करना' है, इसलिए इसके साथ 'about' नहीं लगता।",
+    "B": "'Discuss' के बाद कोई छोटा word नहीं आता, इसलिए 'on' हटा दीजिए।",
+    "C": "'Discuss' के बाद 'regarding' या 'about' जैसा word नहीं चाहिए। Topic सीधे इसके बाद आता है।"
+   }
+  },
+  "95": {
+   "why": "'Succeed' के साथ 'in' लगता है, और 'in' के बाद verb '-ing' form में: 'succeeded in building'.",
+   "wrong": {
+    "A": "'succeed to' यहाँ नहीं लगता। 'Succeed' के साथ 'in', फिर '-ing' form.",
+    "C": "'succeed on' इस्तेमाल नहीं होता। 'Succeed' के साथ 'in' लगता है: 'succeeded in building'."
+   }
+  },
+  "96": {
+   "why": "Noun 'interest' के साथ भी adjective की तरह 'in' लगता है: 'interest in drip irrigation'.",
+   "wrong": {
+    "A": "'interest on' वह पैसा है जो bank देता है। किसी चीज़ को पसंद करना या चाहना 'interest in' है।",
+    "B": "'interest for' इस्तेमाल नहीं होता। जिस चीज़ के बारे में जानना चाहते हैं, वह 'in' के बाद आती है।"
+   }
+  }
+ }
+}

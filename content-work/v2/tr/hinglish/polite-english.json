@@ -1,0 +1,729 @@
+{
+ "title": "Polite Requests aur Offers: tameez se poochna",
+ "lesson": {
+  "1": "Kisi se tameez se kuch karne ko kehna ho, to 'Could you' ya 'Would you' se shuru karo, phir verb ka simple form: Could you send me the notes? Yeh 'Can you' se zyada soft lagta hai. 'please', 'just', 'a bit' aur 'possibly' jaise words ise aur soft bana dete hain: Could you just wait a bit?",
+  "2": "'Would you mind' bahut polite hai. Iska matlab hai 'Is it a problem for you?', isliye iske baad verb mein '-ing' lagta hai: Would you mind waiting? Haan kehna ho to bolo 'Not at all' ya 'Sure'. Kisi bhi request ko pyaar se mana karna ho to bolo 'I'm afraid I can't'.",
+  "3": "Khud kuch karne ki permission maangni ho to 'Can I' (dosti wala), 'Could I' (zyada polite) ya 'May I' (formal) bolo, phir verb ka simple form: May I come in? Could I borrow your pen?",
+  "4": "Kuch offer karna ho 'to' 'Would you like' ke baad cheez bolo (Would you like some chai?) ya to + verb (Would you like to sit?). Kuch maangna ho to 'I'd like' ('I would like'), 'I want' se zyada achha lagta hai: I'd like a masala dosa, please.",
+  "5": "Could you ya Would you, phir chahein to please, phir send, check, help jaisa simple verb: Could you please check my form?",
+  "6": "Would you mind ke baad -ing wala verb, jaise waiting, closing, helping: Would you mind closing the door?",
+  "7": "Would you like ya I'd like ke baad koi cheez (some chai) ya to + sit, join: Would you like to join us for lunch?",
+  "8": "Kya main kuch minute ke liye aapka charger use kar sakta hoon?",
+  "9": "Kya aap mujhe aaj raat notes bhej denge?",
+  "10": "Mujhe do plate idli chahiye, please.",
+  "11": "Maaf kijiye, main Sunday ko nahin aa paunga, par poochne ke liye thank you.",
+  "12": "'Would you mind to help me?' mat bolo. Bolo 'Would you mind helping me?'. 'mind' ke baad hamesha '-ing' form aata hai.",
+  "13": "'Kindly do the needful' aur 'Please revert' bahut se English bolne walon ko samajh nahin aate. Saaf batao ki aapko kya chahiye: 'Could you please send the form by Friday?'"
+ },
+ "questions": {
+  "1": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you pass the salt?",
+   "wrong": {
+    "A": "'passing' '-ing' form hai. 'Could you' ke baad simple form lagao: 'pass'.",
+    "C": "'Could you' ke baad 'to' nahin lagta. Bas 'pass' bolo."
+   }
+  },
+  "2": {
+   "why": "Khaana pyaar se offer karne ke liye 'Would you like' bolte hain: Would you like some more dal?",
+   "wrong": {
+    "A": "'Do you like' poochta hai ki aapko koi cheez pasand hai ya nahin. Isse kuch offer nahin hota.",
+    "B": "'Are' yahan 'like' ke saath nahin aata. Offer ke liye bolo 'Would you like'."
+   }
+  },
+  "3": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind turning?",
+   "wrong": {
+    "B": "'turn' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'turning'.",
+    "C": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'turning'."
+   }
+  },
+  "4": {
+   "why": "'I'd like' ke saath please polite aur friendly lagta hai. 'I want' aur 'Give me' waiter ko bahut seedha lagta hai.",
+   "wrong": {
+    "A": "Order karte waqt 'I want' rookha lagta hai. 'I'd like' zyada soft hai.",
+    "C": "'Give me' ek hukum hai, isliye waiter ko rude lagta hai."
+   }
+  },
+  "5": {
+   "why": "'Could you please' ke baad simple form aata hai, bina 'to' ke: Could you please add?",
+   "wrong": {
+    "A": "'Could' theek hai: isse polite request shuru hoti hai. 'add' se pehle wala word dekho.",
+    "B": "'please' 'Could you' ke baad theek hai. 'add' ke theek pehle wala word check karo.",
+    "D": "'add' sahi simple form hai. Extra word iske pehle aata hai."
+   }
+  },
+  "6": {
+   "why": "Khud kuch karne ki permission maangni ho to 'May I' + simple form bolo: May I taste?",
+   "wrong": {
+    "B": "'Would I' se permission nahin maangte. 'May I', 'Can I' ya 'Could I' bolo.",
+    "C": "'Am' 'taste' ke saath nahin aata. Permission ke liye bolo 'May I taste'."
+   }
+  },
+  "7": {
+   "why": "'Would you like' ke baad kaam batana ho 'to' to + simple form aata hai: Would you like to join?",
+   "wrong": {
+    "A": "'joining' 'Would you mind' ke baad aata hai, 'Would you like' ke baad nahin.",
+    "C": "'would like' ke baad kaam se pehle 'to' lagao: 'to join'."
+   }
+  },
+  "8": {
+   "why": "'Would you mind' ke baad hamesha '-ing' form aata hai: 'washing'.",
+   "wrong": {
+    "A": "'mind to wash' bahut log bolte hain, par English mein 'mind' ke baad '-ing' aata hai: 'washing'.",
+    "B": "'wash' simple form hai. 'mind' ke baad 'washing' lagao.",
+    "C": "'washed' past form hai. 'mind' ke baad 'washing' lagao."
+   }
+  },
+  "9": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s' na '-ing': 'charge'.",
+   "wrong": {
+    "B": "'charging' '-ing' form hai. 'Could you' ke baad 'charge' lagao.",
+    "C": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'charge'."
+   }
+  },
+  "10": {
+   "why": "Khud kuch karne ki permission ke liye 'Can I' se shuru karo, phir simple form: Can I use?",
+   "wrong": {
+    "A": "'Am I' 'use' ke saath nahin aata. Permission ke liye bolo 'Can I use'.",
+    "B": "'Does' 'he', 'she', 'it' ke saath aata hai, 'I' ke saath nahin. Permission ke liye 'Can I' bolo."
+   }
+  },
+  "11": {
+   "why": "Sure kisi request ko haan kehne ka friendly tareeka hai, aur 'here it is' password de deta hai.",
+   "wrong": {
+    "A": "'I'm afraid not' polite tareeke se na kehna hai, haan nahin.",
+    "B": "'No, thank you' kisi offer ko mana karta hai. Yahan dost ne aapse kuch maanga hai."
+   }
+  },
+  "12": {
+   "why": "'Would you mind' ke baad verb mein '-ing' lagta hai: Would you mind checking my code?",
+   "wrong": {
+    "A": "'Would' theek hai: isse polite request shuru hoti hai. 'mind' ke baad wala word dekho.",
+    "B": "'mind' theek hai: 'Would you mind' ek polite phrase hai. Agla word check karo.",
+    "D": "'deadline' theek hai: yeh batata hai kab tak. 'mind' ke baad wala verb dekho."
+   }
+  },
+  "13": {
+   "why": "Madad offer karne ke liye bolo 'Would you like me' + 'to' + simple form: 'to install'.",
+   "wrong": {
+    "A": "'would like me' ke baad 'to' + simple form lagao, '-ing' nahin.",
+    "C": "'would like me' ke baad kaam se pehle 'to' lagao: 'to install'."
+   }
+  },
+  "14": {
+   "why": "'can't' ke baad verb ka simple form aata hai: I'm afraid I can't fix your phone.",
+   "wrong": {
+    "A": "'afraid' theek hai: 'I'm afraid' se na polite lagta hai. 'can't' ke baad wala verb dekho.",
+    "B": "'can't' polite na ke liye theek hai. Iske baad wala word check karo.",
+    "D": "'today' theek hai: yeh batata hai kab. 'can't' ke baad wala verb dekho."
+   }
+  },
+  "15": {
+   "why": "'Could you' ke saath 'possibly' request ko soft bana deta hai, isliye yeh hukum nahin, pyaar bhara lagta hai.",
+   "wrong": {
+    "B": "'Fix my laptop' ek hukum hai. Padosi ko yeh rude lagega.",
+    "C": "'You fix ... today' hukum jaisa lagta hai, na sawaal hai na please."
+   }
+  },
+  "16": {
+   "why": "'May I' ke baad verb ka simple form aata hai: May I borrow?",
+   "wrong": {
+    "A": "'May I' ke baad 'to' nahin lagta. Bas 'borrow' bolo.",
+    "B": "'borrowing' '-ing' form hai. 'May I' ke baad 'borrow' lagao.",
+    "C": "'May I' ke baad verb mein '-s' nahin lagta: 'borrow'."
+   }
+  },
+  "17": {
+   "why": "Polite tareeke se permission maangne ke liye 'May I' + simple form bolo: May I come in?",
+   "wrong": {
+    "B": "'Am I' yahan 'come' ke saath nahin aata. Permission ke liye bolo 'May I come in'.",
+    "C": "'Does' 'he', 'she', 'it' ke saath aata hai, 'I' ke saath nahin. Permission ke liye 'May I' bolo."
+   }
+  },
+  "18": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you repeat?",
+   "wrong": {
+    "A": "'repeating' '-ing' form hai. 'Could you' ke baad 'repeat' lagao.",
+    "C": "'Could you' ke baad 'to' nahin lagta. Bas 'repeat' bolo."
+   }
+  },
+  "19": {
+   "why": "Polite tareeke se ichha batani ho to 'I would like' ('I'd like') bolo, 'I will like' nahin: I would like to tell you.",
+   "wrong": {
+    "B": "'like' theek hai: 'would like' polite phrase hai. Iske pehle wala word dekho.",
+    "C": "'tell' 'to' ke baad sahi hai. 'like' se pehle wala word check karo.",
+    "D": "'project' theek hai: aap isi ke baare mein bataoge. 'like' se pehle wala word dekho."
+   }
+  },
+  "20": {
+   "why": "'Would you mind' ka matlab hai 'Is it a problem?', isliye 'Not at all' ka matlab hai aap khushi se wait karoge.",
+   "wrong": {
+    "A": "'Yes, I mind' ka matlab hai wait karna aapke liye problem hai.",
+    "C": "'Yes, I would' ka matlab hai aapko problem hai, to lagta hai aap mana kar rahe ho."
+   }
+  },
+  "21": {
+   "why": "'slower' se pehle 'A bit' request ko soft banata hai, aur yahi natural phrase hai: 'a bit slower'.",
+   "wrong": {
+    "B": "'a few' ginne wali cheezon ke saath aata hai, jaise a 'few' questions, 'slower' ke saath nahin.",
+    "C": "'a much slower' nahin bolte. 'a bit slower' bolo."
+   }
+  },
+  "22": {
+   "why": "'Could you please' reply saaf batata hai ki kya chahiye, polite bhi hai, aur sabko samajh aata hai.",
+   "wrong": {
+    "A": "'revert back' Indian office English hai. Zyadatar log 'reply' bolte hain; 'revert' ka matlab hai wapas jaana.",
+    "C": "'Do the needful' purana aur gol-mol lagta hai. Saaf batao ki kya chahiye."
+   }
+  },
+  "23": {
+   "why": "'Would you like' ke baad kaam batana ho 'to' to + simple form aata hai: Would you like to have?",
+   "wrong": {
+    "A": "'having' 'Would you mind' ke baad aata hai, 'Would you like' ke baad nahin.",
+    "B": "'would like' ke baad kaam se pehle 'to' lagao: 'to have'."
+   }
+  },
+  "24": {
+   "why": "'would like' ke baad kaam batana ho 'to' to + simple form aata hai: 'would like to apply'.",
+   "wrong": {
+    "A": "'would like' ke baad kaam se pehle 'to' lagao: 'to apply'.",
+    "B": "'applying' '-ing' form hai. 'would like' ke baad 'to apply' lagao.",
+    "C": "'would' ke baad verb mein '-s' nahin lagta: 'would like'."
+   }
+  },
+  "25": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s' na '-ing': Could you give?",
+   "wrong": {
+    "A": "'giving' '-ing' form hai. 'Could you' ke baad 'give' lagao.",
+    "C": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'give'."
+   }
+  },
+  "26": {
+   "why": "'May I' ke baad verb ka simple form aata hai: May I use the telescope?",
+   "wrong": {
+    "A": "'May' theek hai: yeh permission maangta hai. 'I' ke baad wala verb dekho.",
+    "C": "'telescope' theek hai: yahi cheez aap use karna chahte ho. Verb check karo.",
+    "D": "'next' theek hai: yeh batata hai kab. 'May I' ke baad wala verb dekho."
+   }
+  },
+  "27": {
+   "why": "'Would you like' ke baad kaam batana ho 'to' to + simple form aata hai: Would you like to visit?",
+   "wrong": {
+    "B": "'visiting' 'Would you mind' ke baad aata hai, 'Would you like' ke baad nahin.",
+    "C": "'would like' ke baad kaam se pehle 'to' lagao: 'to visit'."
+   }
+  },
+  "28": {
+   "why": "'may I' ke baad simple form aata hai, bina '-s' ke: May I ask a question?",
+   "wrong": {
+    "A": "'may' theek hai: yeh polite tareeke se permission maangta hai. 'I' ke baad wala verb dekho.",
+    "C": "'question' theek hai: yahi aap poochna chahte ho. Verb check karo.",
+    "D": "'holes' theek hai: black holes topic hai. 'may I' ke baad wala verb dekho."
+   }
+  },
+  "29": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind opening?",
+   "wrong": {
+    "A": "'open' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'opening'.",
+    "B": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'opening'."
+   }
+  },
+  "30": {
+   "why": "Kuch karne ka offer maanna ho to bolo 'Yes, I'd love to' ya 'Yes, please'.",
+   "wrong": {
+    "B": "'would like' ke baad kuch chahiye: I would like to. Akela adhoora lagta hai.",
+    "C": "'Yes, I like' 'Do you like ...?' ka jawab hai, offer ka nahin."
+   }
+  },
+  "31": {
+   "why": "Madad offer karne ka polite tareeka hai 'Would you like me to' + simple form: me to show.",
+   "wrong": {
+    "A": "'You want I show' English ka word order nahin hai. Bolo 'Would you like me to show'.",
+    "B": "'want that I show' English nahin hai. Bolo 'Would you like me to show'."
+   }
+  },
+  "32": {
+   "why": "'Could you please' ke baad verb apne simple form mein rehta hai: 'check'.",
+   "wrong": {
+    "A": "'checking' '-ing' form hai. 'Could you please' ke baad 'check' lagao.",
+    "B": "'please' ke baad 'to' mat lagao. Bas 'check' bolo.",
+    "C": "'checked' past form hai. 'Could you please' ke baad 'check' lagao."
+   }
+  },
+  "33": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you pass me the bat?",
+   "wrong": {
+    "B": "'passing' '-ing' form hai. 'Could you' ke baad 'pass' lagao.",
+    "C": "'passed' past form hai. 'Could you' ke baad 'pass' lagao."
+   }
+  },
+  "34": {
+   "why": "'Can I' ke baad verb simple rehta hai, na '-s' na '-ing': Can I practise?",
+   "wrong": {
+    "A": "'practising' '-ing' form hai. 'Can I' ke baad 'practise' lagao.",
+    "B": "'Can I' ke baad verb mein kabhi '-s' nahin lagta: 'practise'."
+   }
+  },
+  "35": {
+   "why": "Kisi ko invite karne ke liye bolte hain 'Would you like to' + simple form: Would you like to watch?",
+   "wrong": {
+    "A": "'Are' 'like' ke saath nahin aata. Invite karne ke liye bolo 'Would you like'.",
+    "B": "'Will you like' invitation ke liye nahin bolte. 'Would you like' bolo."
+   }
+  },
+  "36": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you bowl a few overs?",
+   "wrong": {
+    "A": "'Could' theek hai: isse polite request shuru hoti hai. 'you' ke baad wala verb dekho.",
+    "C": "'slow' theek hai: yeh batata hai kaise overs. Verb check karo.",
+    "D": "'overs' theek hai: yahi aap bowl karwana chahte ho. 'you' ke baad wala verb dekho."
+   }
+  },
+  "37": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you watch?",
+   "wrong": {
+    "A": "'watching' '-ing' form hai. 'Could you' ke baad 'watch' lagao.",
+    "B": "'Could you' ke baad 'to' nahin lagta. Bas 'watch' bolo.",
+    "C": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'watch'."
+   }
+  },
+  "38": {
+   "why": "'I'm afraid I can't' kisi request ko polite tareeke se na kehna hai; isme sorry feel hota hai, rudeness nahin.",
+   "wrong": {
+    "B": "'No. I don't want' rude aur adhoora lagta hai. Bolo 'I'm afraid I can't'.",
+    "C": "'Not possible' bahut chhota hai aur thanda lagta hai. 'I'm afraid I can't' jodo."
+   }
+  },
+  "39": {
+   "why": "Kisi ko kuch rokne ko kehna ho to '-ing' form se pehle 'not' lagao: Would you mind not shouting?",
+   "wrong": {
+    "B": "'don't shout' hukum hai, aur 'mind' ke baad '-ing' form chahiye: 'not shouting'.",
+    "C": "'mind' ke baad '-ing' form aata hai, isliye 'not shouting', 'not to shout' nahin."
+   }
+  },
+  "40": {
+   "why": "Khud kuch karne ka offer dena ho to bolo 'Would you like me to' + simple form: 'me to bowl'.",
+   "wrong": {
+    "A": "'would like me' ke baad kaam se pehle 'to' lagao: 'to bowl'.",
+    "B": "'like that I bowl' English nahin hai. Bolo 'Would you like me to bowl'.",
+    "C": "'bowling' '-ing' form hai. 'would like me' ke baad 'to bowl' lagao."
+   }
+  },
+  "41": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s' na '-ing': Could you lend?",
+   "wrong": {
+    "A": "'lending' '-ing' form hai. 'Could you' ke baad 'lend' lagao.",
+    "B": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'lend'."
+   }
+  },
+  "42": {
+   "why": "Khud kuch karne ki permission ke liye bolo 'can I' + simple form: 'can I' sit?",
+   "wrong": {
+    "A": "'am I' 'sit' ke saath nahin aata. Permission ke liye bolo 'can I sit'.",
+    "C": "'does' 'he', 'she', 'it' ke saath aata hai, 'I' ke saath nahin. Permission ke liye 'can I' bolo."
+   }
+  },
+  "43": {
+   "why": "'Could I' aur please ke saath permission pyaar se maangi jaati hai, isliye yeh sabse polite hai.",
+   "wrong": {
+    "A": "'Give me' hukum hai, isliye dost ko bhi rude lagta hai.",
+    "C": "'I want' maang jaisa lagta hai. 'Could I' zyada soft hai."
+   }
+  },
+  "44": {
+   "why": "'would like to' ke baad verb ka simple form aata hai: Would you like to come?",
+   "wrong": {
+    "A": "'Would' theek hai: isse polite invitation shuru hota hai. 'to' ke baad wala verb dekho.",
+    "B": "'like' theek hai: 'Would you like' kisi ko invite karta hai. 'to' ke baad wala word check karo.",
+    "D": "'fest' theek hai: yeh event hai. 'to' ke baad wala verb dekho."
+   }
+  },
+  "45": {
+   "why": "'could I' ke baad verb ka simple form aata hai: could I submit my project?",
+   "wrong": {
+    "A": "'could' theek hai: 'Could I' polite tareeke se permission maangta hai. 'I' ke baad wala verb dekho.",
+    "C": "'project' theek hai: yahi aap submit karna chahte ho. Verb check karo.",
+    "D": "'late' theek hai: 'a day late' batata hai kab. 'I' ke baad wala verb dekho."
+   }
+  },
+  "46": {
+   "why": "Jawab maangna ho to 'reply' bolo, aur 'Could you' ke baad verb simple rehta hai: 'reply'.",
+   "wrong": {
+    "B": "Indian offices mein 'revert' ka matlab 'reply' hota hai, par zyadatar English bolne wale ise 'go back' ke liye use karte hain.",
+    "C": "'replying' '-ing' form hai. 'Could you' ke baad 'reply' lagao."
+   }
+  },
+  "47": {
+   "why": "'Would you mind' ke baad hamesha '-ing' form aata hai: 'lending'.",
+   "wrong": {
+    "A": "'lend' simple form hai. 'mind' ke baad 'lending' lagao.",
+    "B": "'mind to lend' bahut log bolte hain, par English mein 'mind' ke baad '-ing' aata hai: 'lending'."
+   }
+  },
+  "48": {
+   "why": "'Would you mind' + '-ing', saath mein 'a bit', poochne ka sabse soft tareeka hai; saamne wale ko na kehne ki jagah milti hai.",
+   "wrong": {
+    "B": "'Turn the music down' hukum hai, isme koi sawaal hi nahin.",
+    "C": "Doston ke saath 'Can you' theek hai, par yeh 'Would you mind' se zyada seedha hai."
+   }
+  },
+  "49": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you send me the file?",
+   "wrong": {
+    "A": "'sending' '-ing' form hai. 'Could you' ke baad 'send' lagao.",
+    "C": "'sent' past form hai. 'Could you' ke baad 'send' lagao."
+   }
+  },
+  "50": {
+   "why": "'May I' ke baad verb ka simple form aata hai: May I take?",
+   "wrong": {
+    "A": "'May I' ke baad 'to' nahin lagta. Bas 'take' bolo.",
+    "B": "'taking' '-ing' form hai. 'May I' ke baad 'take' lagao.",
+    "C": "'took' past form hai. 'May I' ke baad 'take' lagao."
+   }
+  },
+  "51": {
+   "why": "'Could I' ke baad verb apne simple form mein rehta hai: Could I speak?",
+   "wrong": {
+    "B": "'speaking' '-ing' form hai. 'Could I' ke baad 'speak' lagao.",
+    "C": "'spoke' past form hai. 'Could I' ke baad 'speak' lagao."
+   }
+  },
+  "52": {
+   "why": "'could you please' ke baad verb ka simple form aata hai: could you please switch off?",
+   "wrong": {
+    "A": "'leave' theek hai: 'before you leave' batata hai kab. 'please' ke baad wala verb dekho.",
+    "B": "'could' theek hai: isse polite request shuru hoti hai. 'please' ke baad wala verb check karo.",
+    "C": "'please' 'could you' ke baad theek hai. Iske baad wala verb dekho."
+   }
+  },
+  "53": {
+   "why": "'Would you mind' ke baad '-ing' form aata hai, aur earlier ke liye 'move' bolo: Would you mind moving the meeting?",
+   "wrong": {
+    "A": "'move' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'moving'.",
+    "B": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'moving'.",
+    "C": "'Prepone' Indian office English hai, India ke bahar bahut log ise nahin jaante. Bolo 'moving' ... earlier."
+   }
+  },
+  "54": {
+   "why": "'Could you please' ke saath saaf batana ki kya chahiye, clear bhi hai aur polite bhi. 'Do the needful' yeh nahin batata ki kya.",
+   "wrong": {
+    "A": "'Do the needful' ab bhi nahin batata ki kya karna hai, aur 'fast' hukum jaisa lagta hai.",
+    "B": "'Kindly do needful' ab bhi gol-mol hai; yeh kabhi nahin batata ki kya chahiye."
+   }
+  },
+  "55": {
+   "why": "Aage ke kisi time ke liye polite na kehna ho to 'won't be able to' + simple form lagao: won't be able to join.",
+   "wrong": {
+    "A": "'not able' ke baad 'to' chahiye: not able to join.",
+    "C": "'Can't' aur 'able' ka matlab ek hi hai, isliye ek hi lagao: can't join ya won't be able to join."
+   }
+  },
+  "56": {
+   "why": "'Just' request ko soft banata hai, aur 'Could you just' ke baad verb simple rehta hai: 'check'.",
+   "wrong": {
+    "A": "'checking' '-ing' form hai. 'Could you just' ke baad 'check' lagao.",
+    "B": "'just' ke baad 'to' mat lagao. Bas 'check' bolo.",
+    "C": "'checked' past form hai. 'Could you just' ke baad 'check' lagao."
+   }
+  },
+  "57": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s' na '-ing': Could you lower?",
+   "wrong": {
+    "B": "'lowering' '-ing' form hai. 'Could you' ke baad 'lower' lagao.",
+    "C": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'lower'."
+   }
+  },
+  "58": {
+   "why": "Polite tareeke se kuch maangna ho to 'I'd like' (I would like) bolo: I'd like two tickets.",
+   "wrong": {
+    "A": "'I like' ka matlab hai aapko koi cheez aam taur par pasand hai. Tickets maangne ke liye 'I'd like' bolo.",
+    "B": "'I liking' mein koi sahi verb nahin hai. 'I'd like' bolo."
+   }
+  },
+  "59": {
+   "why": "'Can I' ke baad verb ka simple form aata hai: Can I borrow?",
+   "wrong": {
+    "A": "'borrowing' '-ing' form hai. 'Can I' ke baad 'borrow' lagao.",
+    "B": "'borrowed' past form hai. 'Can I' ke baad 'borrow' lagao."
+   }
+  },
+  "60": {
+   "why": "'Would you mind not' ke baad '-ing' form aata hai: Would you mind not talking?",
+   "wrong": {
+    "A": "'Would' theek hai: isse polite request shuru hoti hai. Aakhri verb dekho.",
+    "B": "'mind' theek hai: 'Would you mind' ek polite phrase hai. 'not' ke baad wala verb check karo.",
+    "C": "'not' theek hai: yeh saamne wale ko rukne ko kehta hai. Iske baad wala verb dekho."
+   }
+  },
+  "61": {
+   "why": "'would like me to' ke baad verb ka simple form aata hai: Would you like me to book?",
+   "wrong": {
+    "A": "'like' theek hai: 'Would you like' madad offer karta hai. 'to' ke baad wala verb dekho.",
+    "B": "'me' theek hai: aap khud karne ka offer de rahe ho. 'to' ke baad wala verb check karo.",
+    "D": "'online' theek hai: yeh batata hai kaise. 'to' ke baad wala verb dekho."
+   }
+  },
+  "62": {
+   "why": "Kisi offer ko polite tareeke se mana karna ho to bolo 'No, thank you'. Yeh chhota aur pyaara hai.",
+   "wrong": {
+    "B": "'I don't like' ke baad ek word chahiye (I don't like it), aur yahan yeh rude lagta hai.",
+    "C": "'I don't want it' rookha lagta hai. 'No, thank you' zyada soft hai."
+   }
+  },
+  "63": {
+   "why": "'Possibly' request ko soft banata hai, aur 'Could you possibly' ke baad verb simple rehta hai: 'move'.",
+   "wrong": {
+    "A": "'moving' '-ing' form hai. 'Could you possibly' ke baad 'move' lagao.",
+    "B": "'possibly' ke baad 'to' mat lagao. Bas 'move' bolo.",
+    "C": "'moved' past form hai. 'Could you possibly' ke baad 'move' lagao."
+   }
+  },
+  "64": {
+   "why": "'Would you mind' polite tareeke se poochta hai ki kya koi problem hai, aur 'a bit' ka matlab hai thoda sa time.",
+   "wrong": {
+    "A": "'Do you enjoy waiting?' poochta hai ki pasand hai ya nahin, yeh polite request nahin hai.",
+    "C": "'Must' hukum deta hai, aur 'a bit' ka matlab thoda time hai, lamba nahin."
+   }
+  },
+  "65": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s', na '-ing', na to: Could you tell me?",
+   "wrong": {
+    "A": "'telling' '-ing' form hai. 'Could you' ke baad 'tell' lagao.",
+    "B": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'tell'.",
+    "C": "'Could you' ke baad 'to' nahin lagta. Bas 'tell' bolo."
+   }
+  },
+  "66": {
+   "why": "'May I' ke baad verb ka simple form aata hai: May I see your ticket?",
+   "wrong": {
+    "A": "'seeing' '-ing' form hai. 'May I' ke baad 'see' lagao.",
+    "B": "'saw' past form hai. 'May I' ke baad 'see' lagao.",
+    "C": "'May I' ke baad 'to' nahin lagta. Bas 'see' bolo."
+   }
+  },
+  "67": {
+   "why": "'I'd like' ke baad kaam batana ho 'to' to + simple form aata hai: I'd like to book.",
+   "wrong": {
+    "A": "'booking' '-ing' form hai. 'I'd like' ke baad 'to book' lagao.",
+    "C": "'I'd like' ke baad kaam se pehle 'to' lagao: 'to book'."
+   }
+  },
+  "68": {
+   "why": "'would you mind' ke baad verb ka '-ing' form aata hai: would you mind helping me?",
+   "wrong": {
+    "A": "'Excuse' theek hai: Excuse me baat shuru karne ka polite tareeka hai. 'mind' ke baad wala verb dekho.",
+    "B": "'would' theek hai: isse polite request shuru hoti hai. 'mind' ke baad wala verb check karo.",
+    "C": "'mind' theek hai: 'would you mind' ek polite phrase hai. Iske baad wala verb dekho."
+   }
+  },
+  "69": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind taking?",
+   "wrong": {
+    "B": "'take' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'taking'.",
+    "C": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'taking'."
+   }
+  },
+  "70": {
+   "why": "Offer polite tareeke se maanna ho to Yes, please bolo, aur thank you bolo ya bolo ki achha lagega.",
+   "wrong": {
+    "A": "'would like' ke baad kuch chahiye: I would like one. Akela adhoora lagta hai.",
+    "C": "'Yes, give' hukum hai aur rude lagta hai. Yes, please bolo."
+   }
+  },
+  "71": {
+   "why": "'Please' seedha 'Could you' ke baad aa sakta hai, aur verb simple rehta hai: Could you please slow down?",
+   "wrong": {
+    "A": "'Could you please' ke baad 'to' mat lagao: 'please slow down'.",
+    "B": "'Could you' ke baad 'to' mat lagao. Bolo 'Could you please slow down'."
+   }
+  },
+  "72": {
+   "why": "'I'm afraid' buri khabar ko soft banata hai. Phir 'we' ke saath normal 'not' wala form lagao: 'we don't have'.",
+   "wrong": {
+    "A": "'have' yahan paas hone ke matlab mein hai, isliye isme '-ing' nahin lagta. Bolo 'we don't have'.",
+    "B": "'no' se 'have' negative nahin banta. Bolo 'we don't have'.",
+    "C": "'doesn't' 'he', 'she', 'it' ke liye hai. 'we' ke saath 'don't have' bolo."
+   }
+  },
+  "73": {
+   "why": "'Could you' ke baad verb ka simple form aata hai: Could you bring me the bill?",
+   "wrong": {
+    "A": "'bringing' '-ing' form hai. 'Could you' ke baad 'bring' lagao.",
+    "B": "'brought' past form hai. 'Could you' ke baad 'bring' lagao.",
+    "C": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'bring'."
+   }
+  },
+  "74": {
+   "why": "'Can I' ke baad verb ka simple form aata hai: Can I pay?",
+   "wrong": {
+    "A": "'paying' '-ing' form hai. 'Can I' ke baad 'pay' lagao.",
+    "B": "'paid' past form hai. 'Can I' ke baad 'pay' lagao.",
+    "C": "'Can I' ke baad 'to' nahin lagta. Bas 'pay' bolo."
+   }
+  },
+  "75": {
+   "why": "'Could you' aur please request ko pyaar bhare sawaal mein badal dete hain, isliye yeh sabse polite hai.",
+   "wrong": {
+    "B": "'Show me' hukum hai, isliye dukaandaar ko rude lagta hai.",
+    "C": "'I want see' rookha lagta hai aur isme 'to' nahin hai: I want to see. 'Could you' behtar hai."
+   }
+  },
+  "76": {
+   "why": "'Could you please' ke baad verb ka simple form aata hai: Could you please give me a discount?",
+   "wrong": {
+    "A": "'Could' theek hai: isse polite request shuru hoti hai. 'please' ke baad wala verb dekho.",
+    "B": "'please' 'Could you' ke baad theek hai. Iske baad wala verb check karo.",
+    "D": "'discount' theek hai: yahi aap maang rahe ho. 'please' ke baad wala verb dekho."
+   }
+  },
+  "77": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind changing?",
+   "wrong": {
+    "B": "'change' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'changing'.",
+    "C": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'changing'."
+   }
+  },
+  "78": {
+   "why": "'I'd like' ke baad kaam batana ho 'to' to + simple form aata hai: I'd like to exchange.",
+   "wrong": {
+    "A": "'exchanging' '-ing' form hai. 'I'd like' ke baad 'to exchange' lagao.",
+    "C": "'I'd like' ke baad kaam se pehle 'to' lagao: 'to exchange'."
+   }
+  },
+  "79": {
+   "why": "'I'm afraid' aaram se na kehta hai, aur pay karne ka doosra tareeka batana baat ko friendly rakhta hai.",
+   "wrong": {
+    "A": "'Yes, I mind' grammar mein theek hai par rude lagta hai. 'I'm afraid' zyada soft hai.",
+    "C": "'Not at all' ka matlab hai aap khushi se cash doge, jo yahan sach nahin hai."
+   }
+  },
+  "80": {
+   "why": "'Could I' ke baad verb ka simple form aata hai: Could I have the bill?",
+   "wrong": {
+    "A": "'having' '-ing' form hai. 'Could I' ke baad 'have' lagao.",
+    "B": "'Could I' ke baad 'to' nahin lagta. Bas 'have' bolo.",
+    "C": "'has' 'he', 'she', 'it' ke liye hai. 'Could I' ke baad 'have' lagao."
+   }
+  },
+  "81": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s', na '-ing', na to: Could you check?",
+   "wrong": {
+    "A": "'checking' '-ing' form hai. 'Could you' ke baad 'check' lagao.",
+    "B": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'check'.",
+    "C": "'Could you' ke baad 'to' nahin lagta. Bas 'check' bolo."
+   }
+  },
+  "82": {
+   "why": "'Would you like' ke baad kaam batana ho 'to' to + simple form aata hai: Would you like to do?",
+   "wrong": {
+    "A": "'doing' 'Would you mind' ke baad aata hai, 'Would you like' ke baad nahin.",
+    "B": "'would like' ke baad kaam se pehle 'to' lagao: 'to do'."
+   }
+  },
+  "83": {
+   "why": "'May I' ke baad verb ka simple form aata hai: May I have some water?",
+   "wrong": {
+    "A": "'having' '-ing' form hai. 'May I' ke baad 'have' lagao.",
+    "B": "'has' 'he', 'she', 'it' ke liye hai. 'May I' ke baad 'have' lagao.",
+    "C": "'had' past form hai. 'May I' ke baad 'have' lagao."
+   }
+  },
+  "84": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind opening the window?",
+   "wrong": {
+    "A": "'hot' theek hai: yeh poochne ki wajah batata hai. 'mind' ke baad wala verb dekho.",
+    "B": "'gym' theek hai: yeh batata hai kahan. 'mind' ke baad wala verb check karo.",
+    "C": "'mind' theek hai: 'Would you mind' ek polite phrase hai. Iske baad wala verb dekho."
+   }
+  },
+  "85": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind running?",
+   "wrong": {
+    "B": "'run' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'running'.",
+    "C": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'running'."
+   }
+  },
+  "86": {
+   "why": "'Would you like me to' + simple form se aap saamne wale ke liye kuch karne ka offer dete ho.",
+   "wrong": {
+    "A": "'Could you hold my bottle' saamne wale se apni madad maangta hai.",
+    "B": "'Can I have your bottle' apne liye kuch lene ki baat hai."
+   }
+  },
+  "87": {
+   "why": "'Could I' ke saath 'possibly' request ko soft aur polite banata hai, busy doctor se poochne ke liye achha hai.",
+   "wrong": {
+    "B": "'I want' maang jaisa lagta hai. 'Could I' zyada soft hai.",
+    "C": "'Give me' hukum hai, na sawaal hai na please."
+   }
+  },
+  "88": {
+   "why": "'Would you mind' ke baad hamesha '-ing' form aata hai: 'showing'.",
+   "wrong": {
+    "A": "'mind to show' bahut log bolte hain, par English mein 'mind' ke baad '-ing' aata hai: 'showing'.",
+    "C": "'show' simple form hai. 'mind' ke baad 'showing' lagao.",
+    "D": "'showed' past form hai. 'mind' ke baad 'showing' lagao."
+   }
+  },
+  "89": {
+   "why": "'Could you' ke baad verb simple rehta hai, na '-s', na '-ing', na to: Could you take?",
+   "wrong": {
+    "A": "'taking' '-ing' form hai. 'Could you' ke baad 'take' lagao.",
+    "C": "'Could you' ke baad verb mein kabhi '-s' nahin lagta: 'take'.",
+    "D": "'Could you' ke baad 'to' nahin lagta. Bas 'take' bolo."
+   }
+  },
+  "90": {
+   "why": "'May I' ke baad verb ka simple form aata hai: May I 'use' your tractor?",
+   "wrong": {
+    "B": "'using' '-ing' form hai. 'May I' ke baad simple form lagao: 'use'.",
+    "C": "'used' past form hai. 'May I' ke baad simple form lagao: 'use'."
+   }
+  },
+  "91": {
+   "why": "'Would you like' ke baad kaam batana ho 'to' to + simple form aata hai: Would you like to come?",
+   "wrong": {
+    "A": "'coming' 'Would you mind' ke baad aata hai, 'Would you like' ke baad nahin.",
+    "B": "'would like' ke baad kaam se pehle 'to' lagao: 'to come'."
+   }
+  },
+  "92": {
+   "why": "'Could you please' ke baad verb ka simple form aata hai: Could you please tell the sarpanch?",
+   "wrong": {
+    "A": "'Could' theek hai: isse polite request shuru hoti hai. 'please' ke baad wala verb dekho.",
+    "B": "'please' 'Could you' ke baad theek hai. Iske baad wala verb check karo.",
+    "D": "'handpump' theek hai: yahi toota hua hai. 'please' ke baad wala verb dekho."
+   }
+  },
+  "93": {
+   "why": "'Would you mind' ke baad verb ka '-ing' form aata hai: Would you mind looking after?",
+   "wrong": {
+    "B": "'look' simple form hai. 'Would you mind' ko '-ing' form chahiye: 'looking'.",
+    "C": "'mind to' bolna aasaan lagta hai, par English mein 'mind' ke baad '-ing' aata hai: 'looking'."
+   }
+  },
+  "94": {
+   "why": "'Of course' kisi request ko haan kehne ka pyaara tareeka hai, aur time poochna dikhata hai ki aap madad karoge.",
+   "wrong": {
+    "A": "'I'm afraid not' polite tareeke se na kehna hai, haan nahin.",
+    "C": "'No, thanks' kisi offer ko mana karta hai. Yahan chacha ne aapse madad maangi hai."
+   }
+  },
+  "95": {
+   "why": "'Could you please let us know' polite hai aur saaf batata hai ki aap kya sunna chahte ho.",
+   "wrong": {
+    "A": "'Revert back' Indian office English hai, aur 'revert' ka matlab pehle se hi 'go back' hai. Bolo 'let us know'.",
+    "B": "'Revert fast' hukum jaisa lagta hai, aur bahut se English bolne wale 'revert' nahin samjhenge."
+   }
+  },
+  "96": {
+   "why": "Kisi ko kuch karna band karne ko kehna ho to bolo 'Would you mind not' + '-ing' form: not 'letting'.",
+   "wrong": {
+    "A": "'don't let' hukum hai, aur 'mind' ke baad '-ing' form chahiye: 'not letting'.",
+    "B": "'mind' ke baad '-ing' form aata hai, isliye 'not letting', 'not to let' nahin.",
+    "C": "'no' se verb negative nahin banta. 'not' lagao: 'not letting'."
+   }
+  }
+ }
+}

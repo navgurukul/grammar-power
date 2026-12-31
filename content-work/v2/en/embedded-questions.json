@@ -1,0 +1,1748 @@
+{
+ "id": "embedded-questions",
+ "topic": {
+  "title": "Questions Inside Sentences",
+  "summary": "Polite questions: Can you tell me where the bank is?"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "To sound polite, we often put a question inside a longer sentence: 'Can you tell me...?' 'Do you know...?' 'I don't know...' 'I wonder...' Inside, the question part uses normal sentence order: first the person or thing, then the verb. Where is the bank? becomes Can you tell me where the bank is?"
+  },
+  {
+   "n": 2,
+   "type": "pattern",
+   "en": "Can you tell me / Do you know / I don't know + where, what, when + the bank is, his name is, she lives → Do you know where Meera lives?"
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "If the question has 'do', 'does' or 'did', drop it inside the longer sentence. The verb then shows the time by itself: What time does the show start? becomes Do you know what time the show starts? When did the train leave? becomes Could you tell me when the train left?"
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "For a yes/no question (one with no question word), join it with 'if' or 'whether': Is she coming? becomes I wonder if she is coming. 'Whether' is best when there are two choices: I don't know whether the class is online or offline."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "I wonder / I'm not sure / Can you ask him + if, whether + she is coming, the shop is open, he will call → I wonder if the shop is open today."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "The same order comes after 'know', 'remember', 'understand', 'explain', 'ask' and 'wonder': I don't understand why the bus is late. Use a question mark only when the whole sentence is a question: Do you know where he is? but I don't know where he is."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Can you tell me where the nearest ATM is?"
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Do you know what time the movie starts?"
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Could you tell me when the last train left?"
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "I wonder whether Priya got the job."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I don't understand why the bus is late."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "We learn 'Where is the bank?' by heart, so it's easy to keep that order. Inside a longer sentence, say 'Can you tell me where the bank is?', not 'where is the bank'. Say 'I don't know what his name is', not 'what is his name'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't keep 'do', 'does' or 'did' inside, and don't add 'that' before the question word. Say 'Tell me what you ate', not 'Tell me what did you eat'. Say 'I asked him where he lives', not 'I asked him that where he lives'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Amma, do you know ___? I need it for the kheer.",
+   "options": [
+    "where the sugar is",
+    "where is the sugar",
+    "where does the sugar"
+   ],
+   "answer": "A",
+   "why": "Inside 'do you know', the question part uses normal order: the thing first, then 'is': 'where the sugar is'.",
+   "wrong": {
+    "B": "'where is the sugar' is the order of a direct question. After 'do you know', put the sugar before 'is'.",
+    "C": "'does' has no place here, and there is no verb after it. Say 'where the sugar is'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "I wonder ___ the dal is cooked yet.",
+   "options": [
+    "that",
+    "if",
+    "what"
+   ],
+   "answer": "B",
+   "why": "'Is the dal cooked?' is a yes/no question, so inside 'I wonder' we join it with 'if'.",
+   "wrong": {
+    "A": "'I wonder that' is not how we ask. For a yes/no question, use 'if' or 'whether'.",
+    "C": "'what' asks for a thing, but 'Is the dal cooked?' has a yes or no answer. Use 'if'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can you tell me how you make this chutney?",
+    "Can you tell me how do you make this chutney?",
+    "Can you tell me that how you make this chutney?"
+   ],
+   "answer": "A",
+   "why": "Inside a polite request, the question part has normal order and no 'do': 'how you make this chutney'.",
+   "wrong": {
+    "B": "'do you make' is the order of a direct question. Inside 'Can you tell me', drop 'do'.",
+    "C": "'that' isn't used before a question word like 'how'. Start straight with 'how'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Could you tell me what time ___ for lunch?",
+   "options": [
+    "does the restaurant open",
+    "the restaurant opens",
+    "the restaurant open"
+   ],
+   "answer": "B",
+   "why": "Inside 'Could you tell me', drop 'does'. The restaurant is one thing, so the verb takes -s: the restaurant opens.",
+   "wrong": {
+    "A": "'does the restaurant open' is direct question order. Inside a request, drop 'does'.",
+    "C": "Without 'does', the verb carries the -s itself, because the restaurant is one thing: opens."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Do you know how long this dal take to cook?",
+   "options": [
+    "know",
+    "long",
+    "take",
+    "cook"
+   ],
+   "answer": "C",
+   "why": "There is no 'does' inside the sentence, so the verb carries the -s for one thing: this dal takes.",
+   "wrong": {
+    "A": "'know' is fine: Do you know is the polite start. Look at the verb after 'this dal'.",
+    "B": "'long' is fine: how long asks about time. Check the verb after 'this dal'.",
+    "D": "'cook' is fine after to. Look at the verb right after 'this dal'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Make 'Where is the garam masala?' polite. Which is right?",
+   "options": [
+    "Do you know where the garam masala is?",
+    "Do you know where is the garam masala?",
+    "Do you know that where the garam masala is?"
+   ],
+   "answer": "A",
+   "why": "After 'Do you know', the question part uses normal order: 'where the garam masala is'.",
+   "wrong": {
+    "B": "'where is the garam masala' keeps the direct question order. Put the garam masala before 'is'.",
+    "C": "'that' isn't used before a question word like 'where'. Start with 'where'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "I can't remember ___ the saffron last time.",
+   "options": [
+    "where did we buy",
+    "where we buy",
+    "where we bought"
+   ],
+   "answer": "C",
+   "why": "Inside 'I can't remember', drop 'did'. 'Last time' is the past, so the verb shows it: 'where we bought'.",
+   "wrong": {
+    "A": "'did we buy' is direct question order. Inside a sentence, drop 'did' and use the past form: bought.",
+    "B": "'we buy' is for habits or now. 'Last time' is the past, so say we bought."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know who made this halwa?",
+    "Do you know who did make this halwa?",
+    "Do you know who this halwa made?"
+   ],
+   "answer": "A",
+   "why": "Here 'who' is the person doing the action, so the order stays the same as the question: 'who made this halwa'.",
+   "wrong": {
+    "B": "'did make' isn't needed here. When 'who' is the doer, just use the past form: 'who made'.",
+    "C": "'this halwa made' mixes up the order. 'Who' is the doer, so the verb comes right after 'who'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Can you tell me ___ this app works?",
+   "options": [
+    "how",
+    "how does",
+    "that how"
+   ],
+   "answer": "A",
+   "why": "Inside 'Can you tell me', use just the question word, then normal order: 'how this app works'.",
+   "wrong": {
+    "B": "'how does' is for a direct question ('How does it work?'). Inside a request, drop 'does'.",
+    "C": "'that' isn't used before a question word. Start straight with 'how'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Do you know ___ the Wi-Fi password is?",
+   "options": [
+    "if",
+    "that",
+    "what"
+   ],
+   "answer": "C",
+   "why": "We want the password itself, a piece of information, so we use 'what': 'what the Wi-Fi password is'.",
+   "wrong": {
+    "A": "'if' is for yes/no questions. The password is a piece of information, so ask with 'what'.",
+    "B": "'that' doesn't ask anything. To ask for the password itself, use 'what'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know where I can charge my phone?",
+    "Do you know where can I charge my phone?",
+    "Do you know where I can to charge my phone?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know', the person comes before 'can': 'where I can charge my phone'.",
+   "wrong": {
+    "B": "'can I charge' is direct question order. Inside the sentence, put I before 'can'.",
+    "C": "After 'can', the verb comes without to: can charge."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Ask the shopkeeper ___ this phone supports 5G.",
+   "options": [
+    "that",
+    "if",
+    "does"
+   ],
+   "answer": "B",
+   "why": "'Does this phone support 5G?' is a yes/no question, so after ask we join it with 'if': 'if this phone supports 5G'.",
+   "wrong": {
+    "A": "'that' joins a statement, not a question. After ask, a yes/no question needs if or 'whether'.",
+    "C": "'does' belongs in a direct question. After ask, use 'if' and keep supports."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? I wonder that the new update will fix the bug.",
+   "options": [
+    "wonder",
+    "that",
+    "update",
+    "fix"
+   ],
+   "answer": "B",
+   "why": "'Will it fix the bug?' is a yes/no question, so after I wonder we use 'if' or 'whether', not 'that'.",
+   "wrong": {
+    "A": "'wonder' is fine: it means you would like to know. Look at the joining word after it.",
+    "C": "'update' is fine: it is the thing we are asking about. Check the word after wonder.",
+    "D": "'fix' is fine after 'will'. Look at the joining word after wonder."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Do you know whether ___ the code yet?",
+   "options": [
+    "Ravi has pushed",
+    "has Ravi pushed",
+    "did Ravi push"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know whether', the person comes before 'has': 'whether Ravi has pushed the code yet'.",
+   "wrong": {
+    "B": "'has Ravi pushed' is direct question order. After 'whether', put Ravi before 'has'.",
+    "C": "'did' belongs in a direct question. After 'whether', use normal order, and yet goes with has pushed."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence should end with a full stop, not a question mark?",
+   "options": [
+    "Do you know how this robot works",
+    "Can you tell me how this robot works",
+    "I don't know how this robot works"
+   ],
+   "answer": "C",
+   "why": "'I don't know...' is a statement, so it ends with a full stop, even with a question inside it.",
+   "wrong": {
+    "A": "'Do you know' makes the whole sentence a question, so it needs a question mark.",
+    "B": "'Can you tell me' is a request in question form, so it ends with a question mark."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can you tell me what happened to my files?",
+    "Can you tell me what did happen to my files?",
+    "Can you tell me what happen to my files?"
+   ],
+   "answer": "A",
+   "why": "Here 'what' is the thing doing the action, so we keep the order and use the past form: 'what happened'.",
+   "wrong": {
+    "B": "'did happen' isn't needed. When 'what' is the doer, just use the past form: happened.",
+    "C": "'happen' doesn't show the past. Something already happened to the files, so say happened."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Can you tell me ___ you want to join our company?",
+   "options": [
+    "why do",
+    "that why",
+    "why"
+   ],
+   "answer": "C",
+   "why": "Inside 'Can you tell me', use the question word and then normal order: 'why you want to join'.",
+   "wrong": {
+    "A": "'why do' starts a direct question. Inside 'Can you tell me', drop 'do'.",
+    "B": "'that' isn't used before 'why'. Start straight with 'why'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I don't know what ___. I forgot to write it down.",
+   "options": [
+    "the interviewer's name is",
+    "is the interviewer's name",
+    "the interviewer's name"
+   ],
+   "answer": "A",
+   "why": "After 'I don't know what', put the name first, then 'is': 'what the interviewer's name is'.",
+   "wrong": {
+    "B": "'is the interviewer's name' is direct question order. Put the name first, then 'is'.",
+    "C": "This part needs a verb at the end: 'what the interviewer's name is'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you tell me when is the HR round?",
+    "Could you tell me when the HR round?",
+    "Could you tell me when the HR round is?"
+   ],
+   "answer": "C",
+   "why": "Inside 'Could you tell me', the thing comes first and then 'is': 'when the HR round is'.",
+   "wrong": {
+    "A": "'when is the HR round' is direct question order. Put the HR round before 'is'.",
+    "B": "This part has no verb. Add 'is' at the end: 'when the HR round is'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Please tell us what you do in your last job.",
+   "options": [
+    "tell",
+    "what",
+    "do",
+    "last"
+   ],
+   "answer": "C",
+   "why": "'Your last job' is the past. Without 'did' inside the sentence, the verb shows the past itself: 'what you did'.",
+   "wrong": {
+    "A": "'tell' is fine: Please tell us is a polite request. Look at the verb after 'you'.",
+    "B": "'what' is fine: it asks about your work. Check the verb after 'you'.",
+    "D": "'last' is fine: it shows the past. So the verb after 'you' must show it too."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? They will ask you that where you see yourself in five years.",
+   "options": [
+    "ask",
+    "that",
+    "see",
+    "years"
+   ],
+   "answer": "B",
+   "why": "Before a question word like 'where', we don't add 'that': They will ask you where you see yourself.",
+   "wrong": {
+    "A": "'ask' is fine after 'will'. Look at the word just before 'where'.",
+    "C": "'see' is fine: it is about now and the future. Look at the word before 'where'.",
+    "D": "'years' is fine: five years is more than one. Check the word before 'where'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which question is polite and correct in an interview?",
+   "options": [
+    "May I ask what the salary range is?",
+    "May I ask what is the salary range?",
+    "May I ask that what the salary range is?"
+   ],
+   "answer": "A",
+   "why": "After 'May I ask', the question part uses normal order: 'what the salary range is'.",
+   "wrong": {
+    "B": "'what is the salary range' is direct question order. Put the salary range before 'is'.",
+    "C": "'that' isn't used before 'what'. Start straight with 'what'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "I'd like to know when ___ about the results.",
+   "options": [
+    "will I hear",
+    "do I hear",
+    "I will hear"
+   ],
+   "answer": "C",
+   "why": "After 'I'd like to know when', the person comes before 'will': 'when I will hear about the results'.",
+   "wrong": {
+    "A": "'will I hear' is direct question order. Inside the sentence, put I before 'will'.",
+    "B": "'do' belongs in a direct question, and the hearing is in the future: I will hear."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you explain why you left your previous job?",
+    "Could you explain why did you leave your previous job?",
+    "Could you explain why you leave your previous job?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Could you explain', drop 'did' and show the past in the verb: 'why you left your previous job'.",
+   "wrong": {
+    "B": "'did you leave' is direct question order. Inside the sentence, drop 'did': you left.",
+    "C": "'leave' doesn't show the past. Leaving your previous job is finished, so say left."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Do you know why ___ during the day?",
+   "options": [
+    "is the sky blue",
+    "the sky is blue",
+    "the sky blue"
+   ],
+   "answer": "B",
+   "why": "Inside 'Do you know why', the thing comes before 'is': 'why the sky is blue'.",
+   "wrong": {
+    "A": "'is the sky blue' is the order of a direct question. Put the sky first, then 'is'.",
+    "C": "This part needs a verb: 'why the sky is blue'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Our science teacher explained ___ plants make their food.",
+   "options": [
+    "how do",
+    "that how",
+    "how"
+   ],
+   "answer": "C",
+   "why": "After explained, use the question word and then normal order: 'how plants make their food'.",
+   "wrong": {
+    "A": "'do' belongs in a direct question ('How do plants make food?'). After explained, drop it.",
+    "B": "'that' isn't used before 'how'. Start straight with 'how'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know how many planets there are in our solar system?",
+    "Do you know how many planets are there in our solar system?",
+    "Do you know how many planets there is in our solar system?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know', the order is there are, not are there: 'how many planets there are'.",
+   "wrong": {
+    "B": "'are there' is direct question order. Inside the sentence, say there are.",
+    "C": "'there is' is for one thing. Planets are more than one: there are."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Nobody knows what there is water on that planet.",
+   "options": [
+    "knows",
+    "what",
+    "water",
+    "planet"
+   ],
+   "answer": "B",
+   "why": "'Is there water?' is a yes/no question, so inside the sentence we use 'whether' or 'if', not what.",
+   "wrong": {
+    "A": "'knows' is fine: nobody takes -s, like one person. Look at the joining word after it.",
+    "C": "'water' is fine: it is what we are asking about. Look at the word after knows.",
+    "D": "'planet' is fine: it says where. Check the joining word after knows."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The students want to know ___ the experiment worked.",
+   "options": [
+    "whether",
+    "did",
+    "what"
+   ],
+   "answer": "A",
+   "why": "'Did it work?' is a yes/no question, so we use 'whether' and drop 'did': 'whether the experiment worked'.",
+   "wrong": {
+    "B": "'did' belongs in a direct question. Inside the sentence, use 'whether', and worked already shows the past.",
+    "C": "'what' asks for a thing. 'Did it work?' has a yes or no answer, so use 'whether'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which sentence asks the other person for information?",
+   "options": [
+    "You know when the rocket launches.",
+    "Do you know when the rocket launches?",
+    "I know when the rocket launches."
+   ],
+   "answer": "B",
+   "why": "'Do you know...?' asks the other person something. The question part inside keeps normal order: 'when the rocket launches'.",
+   "wrong": {
+    "A": "'You know...' with no Do is a statement: it says the other person knows.",
+    "C": "'I know...' tells others what you know. It doesn't ask anything."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Do you know who ___ the telephone?",
+   "options": [
+    "did invent",
+    "invent",
+    "invented"
+   ],
+   "answer": "C",
+   "why": "Here 'who' is the person who 'did' the action, so the past form comes straight after it: 'who invented'.",
+   "wrong": {
+    "A": "'did' isn't needed when 'who' is the doer. Just use the past form: 'who invented'.",
+    "B": "'invent' doesn't show the past. The telephone came long ago, so say 'who invented'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can you explain why does ice float on water?",
+    "Can you explain why ice float on water?",
+    "Can you explain that why ice floats on water?",
+    "Can you explain why ice floats on water?"
+   ],
+   "answer": "D",
+   "why": "After 'Can you explain why', use normal order with no 'does'. Ice is one thing, so floats.",
+   "wrong": {
+    "A": "'does ice float' is direct question order. Inside the sentence, drop 'does'.",
+    "B": "Without 'does', the -s goes back on the verb: ice floats.",
+    "C": "'that' isn't used before 'why'. Start straight with 'why'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Do you know what ___ in the IPL match right now?",
+   "options": [
+    "is the score",
+    "the score is",
+    "the score"
+   ],
+   "answer": "B",
+   "why": "Inside 'Do you know what', put the score before 'is': 'what the score is'.",
+   "wrong": {
+    "A": "'is the score' is the order of a direct question. Put the score first, then 'is'.",
+    "C": "This part has no verb. End it with 'is': 'what the score is'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The fans are wondering ___ the Test match will start on time.",
+   "options": [
+    "whether",
+    "that",
+    "what"
+   ],
+   "answer": "A",
+   "why": "'Will the match start on time?' is a yes/no question, so after wondering we join it with 'whether'.",
+   "wrong": {
+    "B": "'wondering that' is not how we ask. For a yes/no question, use 'whether' or 'if'.",
+    "C": "'what' asks for a thing. 'Will it start on time?' has a yes or no answer."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know where are the practice nets?",
+    "Do you know where the practice nets is?",
+    "Do you know where the practice nets are?"
+   ],
+   "answer": "C",
+   "why": "Inside 'Do you know where', put the nets before the verb. Nets are more than one, so 'are'.",
+   "wrong": {
+    "A": "'where are the practice nets' is direct question order. Put the practice nets before 'are'.",
+    "B": "'is' is for one thing. The practice nets are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Can you tell me how many runs Arjun score yesterday?",
+   "options": [
+    "tell",
+    "many",
+    "score",
+    "yesterday"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is the past. Without 'did' inside the sentence, the verb shows the past itself: 'how many runs Arjun scored'.",
+   "wrong": {
+    "A": "'tell' is fine after Can you. Look at the verb after Arjun.",
+    "B": "'many' is fine: runs can be counted. Check the verb after Arjun.",
+    "D": "'yesterday' is fine: it shows the past. So the verb after Arjun must show it too."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Nobody knows when the new captain arrive for the series.",
+   "options": [
+    "knows",
+    "when",
+    "arrive",
+    "series"
+   ],
+   "answer": "C",
+   "why": "There is no 'does' inside the sentence, so the verb takes -s for one person: 'when the new captain arrives'.",
+   "wrong": {
+    "A": "'knows' is fine: nobody takes -s, like one person. Check the verb after captain.",
+    "B": "'when' is fine: it asks about the time. Check the verb after captain.",
+    "D": "'series' is fine: it is the same word for one or more. Look at the verb after captain."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Make 'Why did the umpire stop play?' start with 'Do you know'. Which is right?",
+   "options": [
+    "Do you know why the umpire stopped play?",
+    "Do you know why did the umpire stop play?",
+    "Do you know why the umpire stop play?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know', drop 'did' and show the past in the verb: 'why the umpire stopped play'.",
+   "wrong": {
+    "B": "'did the umpire stop' is direct question order. Drop 'did' and say stopped.",
+    "C": "'stop' doesn't show the past. Without 'did', the verb becomes stopped."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Do you know which team ___ the toss?",
+   "options": [
+    "did win",
+    "won",
+    "win"
+   ],
+   "answer": "B",
+   "why": "'Which team' is the doer here, so the verb comes straight after it, in the past: 'which team won'.",
+   "wrong": {
+    "A": "'did' isn't needed when 'which team' is the doer. Just use the past form: 'won'.",
+    "C": "'win' doesn't show the past. The toss has already happened, so say won."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I don't understand why was the match called off.",
+    "I don't understand why did the match call off.",
+    "I don't understand that why the match was called off.",
+    "I don't understand why the match was called off."
+   ],
+   "answer": "D",
+   "why": "After 'I don't understand why', put the match before 'was': 'why the match was called off'.",
+   "wrong": {
+    "A": "'was the match' is direct question order. Put the match before 'was'.",
+    "B": "'did' doesn't belong inside, and the match didn't call anything off: it was called off.",
+    "C": "'that' isn't used before 'why'. Start straight with 'why'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Do you know when ___ out?",
+   "options": [
+    "the exam results will come",
+    "will the exam results come",
+    "do the exam results come"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know when', the thing comes before 'will': 'when the exam results will come out'.",
+   "wrong": {
+    "B": "'will the exam results come' is direct question order. Put the results before 'will'.",
+    "C": "'do' belongs in a direct question. Inside the sentence, say the results will come."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I don't remember ___ room our chemistry class is in.",
+   "options": [
+    "that",
+    "which",
+    "if"
+   ],
+   "answer": "B",
+   "why": "We want one room out of many, so we use 'which', then normal order: 'which room the class is in'.",
+   "wrong": {
+    "A": "'that' doesn't ask anything. To pick one room out of many, use 'which'.",
+    "C": "'if' is for yes/no questions. Here we want a room, so use 'which'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know what our project topic is?",
+    "Do you know what is our project topic?",
+    "Do you know that what our project topic is?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know what', the topic comes first and is comes at the end: 'what our project topic is'.",
+   "wrong": {
+    "B": "'what is our project topic' is direct question order. Put our project topic before 'is'.",
+    "C": "'that' isn't used before 'what'. Start straight with 'what'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Please ask Ma'am that the assignment is due on Friday.",
+   "options": [
+    "ask",
+    "that",
+    "assignment",
+    "due"
+   ],
+   "answer": "B",
+   "why": "'Is it due on Friday?' is a yes/no question, so after ask we use 'if' or 'whether', not 'that'.",
+   "wrong": {
+    "A": "'ask' is fine: we want an answer from Ma'am. Look at the joining word after Ma'am.",
+    "C": "'assignment' is fine: it is what we are asking about. Check the word after Ma'am.",
+    "D": "'due' is fine: it means it must be given by then. Check the word after Ma'am."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Could you tell me how ___ for a hostel room?",
+   "options": [
+    "can I apply",
+    "I can applying",
+    "I can apply"
+   ],
+   "answer": "C",
+   "why": "Inside 'Could you tell me how', the person comes before 'can': 'how I can apply'.",
+   "wrong": {
+    "A": "'can I apply' is direct question order. Inside the sentence, put I before 'can'.",
+    "B": "After 'can', use the simple form of the verb: apply, not applying."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which sentence is a polite and correct way to ask about the fest?",
+   "options": [
+    "Could you tell me when does the college fest start?",
+    "Could you tell me when the college fest starts?",
+    "When the college fest starts?"
+   ],
+   "answer": "B",
+   "why": "'Could you tell me' makes it polite, and inside it we use normal order with no 'does': 'when the fest starts'.",
+   "wrong": {
+    "A": "'does the college fest start' is direct question order. Inside the request, drop 'does': the fest starts.",
+    "C": "A direct question needs 'does' ('When does the fest start?'). Better still, add a polite start."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "I wonder ___ Kavya got into IIT or not.",
+   "options": [
+    "whether",
+    "that",
+    "did"
+   ],
+   "answer": "A",
+   "why": "'Did she get in or not?' is a yes/no question, so we use 'whether' and drop 'did': 'whether Kavya got in'.",
+   "wrong": {
+    "B": "'I wonder that' is not how we ask. 'Or not' shows a yes/no question, so use 'whether'.",
+    "C": "'did' belongs in a direct question. Here use 'whether', and got already shows the past."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I'd like to know how much is the hostel fee this year.",
+    "I'd like to know how much the hostel fee is this year.",
+    "I'd like to know how much does the hostel fee this year."
+   ],
+   "answer": "B",
+   "why": "After 'I'd like to know how much', put the hostel fee first, then 'is': 'how much the hostel fee is'.",
+   "wrong": {
+    "A": "'how much is the hostel fee' is direct question order. Put the hostel fee before 'is'.",
+    "C": "'does' belongs in a direct question, and this part needs is: the hostel fee is."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Do you know ___ the team meeting starts?",
+   "options": [
+    "what time does",
+    "that what time",
+    "what time"
+   ],
+   "answer": "C",
+   "why": "Inside 'Do you know', use the question words and then normal order: 'what time the meeting starts'.",
+   "wrong": {
+    "A": "'does' belongs in a direct question. Inside the sentence, drop it: the meeting starts.",
+    "B": "'that' isn't used before a question word. Start straight with 'what' time."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Could you ask Neha ___ she can join the client call?",
+   "options": [
+    "that",
+    "if",
+    "what"
+   ],
+   "answer": "B",
+   "why": "'Can she join the call?' is a yes/no question, so after ask we join it with 'if': 'if she can join'.",
+   "wrong": {
+    "A": "'that' joins a statement. After ask, a yes/no question needs if or 'whether'.",
+    "C": "'what' asks for a thing. 'Can she join?' has a yes or no answer, so use 'if'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please let me know when you are free.",
+    "Please let me know when are you free.",
+    "Please let me know that when you are free."
+   ],
+   "answer": "A",
+   "why": "After 'let me know when', the person comes before 'are': 'when you are free'.",
+   "wrong": {
+    "B": "'are you free' is direct question order. Put you before 'are'.",
+    "C": "'that' isn't used before 'when'. Start straight with 'when'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Could you explain why ___ late?",
+   "options": [
+    "was the report",
+    "the report was",
+    "did the report"
+   ],
+   "answer": "B",
+   "why": "Inside 'Could you explain why', put the report before 'was': 'why the report was late'.",
+   "wrong": {
+    "A": "'was the report' is direct question order. Put the report first, then 'was'.",
+    "C": "'did' can't go before late. Use 'was': 'why the report was late'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Do you remember what time the call end yesterday?",
+   "options": [
+    "remember",
+    "time",
+    "end",
+    "yesterday"
+   ],
+   "answer": "C",
+   "why": "Without 'did' inside the sentence, the verb shows the past itself. 'Yesterday' is the past, so the call ended.",
+   "wrong": {
+    "A": "'remember' is fine after Do you. Look at the verb after 'the call'.",
+    "B": "'time' is fine: what time asks about the hour. Check the verb after 'the call'.",
+    "D": "'yesterday' is fine: it shows the past. So the verb after 'the call' must show it too."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Make 'Has my salary been credited?' polite. Which is right?",
+   "options": [
+    "Do you know if has my salary been credited?",
+    "Do you know if my salary has been credited?",
+    "Do you know has my salary been credited?"
+   ],
+   "answer": "B",
+   "why": "It's a yes/no question, so we join it with 'if', then use normal order: my salary has been credited.",
+   "wrong": {
+    "A": "'has my salary' is direct question order. After 'if', put my salary first.",
+    "C": "This keeps a direct question inside. Add 'if' and put my salary before 'has'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Could you tell me ___ for this project?",
+   "options": [
+    "how much budget do we have",
+    "how much budget have we",
+    "how much budget we have"
+   ],
+   "answer": "C",
+   "why": "Inside 'Could you tell me', drop 'do' and use normal order, person first: 'how much budget we have'.",
+   "wrong": {
+    "A": "'do we have' is direct question order. Inside a request, drop 'do': we have.",
+    "B": "'have we' still puts the verb before the person. Say we have."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know why the printer isn't working?",
+    "Do you know why isn't the printer working?",
+    "Do you know why the printer not working?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know why', put the printer first, then isn't: 'why the printer isn't working'.",
+   "wrong": {
+    "B": "'isn't the printer' is direct question order. Put the printer before isn't.",
+    "C": "This part needs is: the printer isn't working."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Do you know ___ the new Marathi film releases?",
+   "options": [
+    "when does",
+    "that",
+    "when"
+   ],
+   "answer": "C",
+   "why": "Inside 'Do you know', use 'when' and then normal order: 'when the new film releases'.",
+   "wrong": {
+    "A": "'when does' starts a direct question. Inside the sentence, drop 'does': the film releases.",
+    "B": "'that' doesn't ask anything. To ask about the time, use 'when'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Let's ask Meera ___ the movie is worth watching.",
+   "options": [
+    "if",
+    "that",
+    "is"
+   ],
+   "answer": "A",
+   "why": "'Is it worth watching?' is a yes/no question, so after ask we join it with 'if': 'if the movie is worth watching'.",
+   "wrong": {
+    "B": "'that' joins a statement. After ask, a yes/no question needs if or 'whether'.",
+    "C": "'is' would come twice. Use 'if', and keep 'the movie is' in normal order."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know what is this song called?",
+    "Do you know what this song is called?",
+    "Do you know what this song called?"
+   ],
+   "answer": "B",
+   "why": "Inside 'Do you know what', put this song before 'is': 'what this song is called'.",
+   "wrong": {
+    "A": "'is this song called' is direct question order. Put this song before 'is'.",
+    "C": "This part needs is: 'what this song is called'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Nobody knows what the ending of the series mean.",
+   "options": [
+    "knows",
+    "what",
+    "ending",
+    "mean"
+   ],
+   "answer": "D",
+   "why": "There is no 'does' inside the sentence, so the verb takes -s for one thing: 'what the ending means'.",
+   "wrong": {
+    "A": "'knows' is fine: nobody takes -s, like one person. Check the verb at the end.",
+    "B": "'what' is fine: it asks about the meaning. Look at the last verb.",
+    "C": "'ending' is fine: it is the thing we ask about. Look at the verb at the end."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Can you explain how ___ in the end?",
+   "options": [
+    "did the hero escape",
+    "the hero escape",
+    "the hero escaped"
+   ],
+   "answer": "C",
+   "why": "Inside 'Can you explain how', drop 'did' and show the past in the verb: 'how the hero escaped'.",
+   "wrong": {
+    "A": "'did the hero escape' is direct question order. Drop 'did' and say escaped.",
+    "B": "'escape' doesn't show the past. Without 'did', the verb becomes escaped."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which sentence is a statement, not a question?",
+   "options": [
+    "I wonder who directed this film.",
+    "Do you know who directed this film?",
+    "Can you tell me who directed this film?"
+   ],
+   "answer": "A",
+   "why": "'I wonder...' is a statement about what you'd like to know, so it ends with a full stop.",
+   "wrong": {
+    "B": "'Do you know' makes the whole sentence a question.",
+    "C": "'Can you tell me' turns the whole sentence into a question."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "I can't remember ___ in that web series.",
+   "options": [
+    "who did play the doctor",
+    "who played the doctor",
+    "who was play the doctor"
+   ],
+   "answer": "B",
+   "why": "Here 'who' is the doer, so the past form comes straight after it: 'who played the doctor'.",
+   "wrong": {
+    "A": "'did play' isn't needed when 'who' is the doer. Just say 'who played'.",
+    "C": "'was play' mixes two forms. For a finished action, say 'who played'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know whether will the film be released on OTT?",
+    "Do you know will the film be released on OTT?",
+    "Do you know that whether the film will be released on OTT?",
+    "Do you know whether the film will be released on OTT?"
+   ],
+   "answer": "D",
+   "why": "For a yes/no question inside a sentence, use 'whether' and then normal order: the film will be released.",
+   "wrong": {
+    "A": "'will the film' is direct question order. After 'whether', put the film first.",
+    "B": "This keeps a direct question inside. Add 'whether' and put the film before 'will'.",
+    "C": "'that' isn't used before 'whether'. Start straight with 'whether'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Excuse me, could you tell me where ___?",
+   "options": [
+    "is platform 4",
+    "platform 4",
+    "platform 4 is"
+   ],
+   "answer": "C",
+   "why": "Inside 'Could you tell me where', put platform 4 before 'is': 'where platform 4 is'.",
+   "wrong": {
+    "A": "'is platform 4' is direct question order. Put platform 4 first, then 'is'.",
+    "B": "This part needs a verb at the end: 'where platform 4 is'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Please ask the conductor ___ this bus goes to Shimla.",
+   "options": [
+    "if",
+    "that",
+    "does"
+   ],
+   "answer": "A",
+   "why": "'Does this bus go to Shimla?' is a yes/no question, so after ask we use 'if', and goes keeps its -s.",
+   "wrong": {
+    "B": "'that' joins a statement. After ask, a yes/no question needs if or 'whether'.",
+    "C": "'does' belongs in a direct question. After ask, use 'if': 'if this bus goes'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you tell me how much does a sleeper ticket to Goa cost?",
+    "Could you tell me how much costs a sleeper ticket to Goa?",
+    "Could you tell me how much a sleeper ticket to Goa costs?"
+   ],
+   "answer": "C",
+   "why": "Inside 'Could you tell me', drop 'does'. A ticket is one thing, so costs comes after it.",
+   "wrong": {
+    "A": "'does a sleeper ticket cost' is direct question order. Inside a request, drop 'does': a ticket costs.",
+    "B": "'costs a sleeper ticket' puts the verb before the ticket. Say a ticket costs."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? I asked the guard that where the waiting room was.",
+   "options": [
+    "asked",
+    "that",
+    "waiting",
+    "was"
+   ],
+   "answer": "B",
+   "why": "Before a question word like 'where', we don't add 'that': I asked the guard where the waiting room was.",
+   "wrong": {
+    "A": "'asked' is fine: it shows you wanted to know. Look at the word before 'where'.",
+    "C": "'waiting' is fine: a waiting room is where you wait. Check the word before 'where'.",
+    "D": "'was' is fine: it comes after the waiting room, in normal order. Check the word before 'where'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "We can't decide ___ we should take the train or the flight to Kochi.",
+   "options": [
+    "whether",
+    "that",
+    "what"
+   ],
+   "answer": "A",
+   "why": "We are choosing between two things, the train or the flight, so we use 'whether'.",
+   "wrong": {
+    "B": "'that' joins a statement. For a choice between two things, use 'whether'.",
+    "C": "'what' asks about a thing (what to pack). For two choices joined by or, use 'whether'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Make 'Is the hotel near the beach?' polite. Which is right?",
+   "options": [
+    "Do you know if is the hotel near the beach?",
+    "Do you know if the hotel is near the beach?",
+    "Do you know is the hotel near the beach?"
+   ],
+   "answer": "B",
+   "why": "A yes/no question takes if inside a sentence, then normal order: 'if the hotel is near the beach'.",
+   "wrong": {
+    "A": "'is the hotel' is direct question order. After 'if', put the hotel first.",
+    "C": "This keeps a direct question inside. Add 'if' and put the hotel before 'is'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Do you know which platform ___ from?",
+   "options": [
+    "does the Duronto leave",
+    "leaves the Duronto",
+    "the Duronto leaves"
+   ],
+   "answer": "C",
+   "why": "Inside 'Do you know which platform', drop 'does'. The train is one thing: the Duronto leaves from.",
+   "wrong": {
+    "A": "'does the Duronto leave' is direct question order. Drop 'does': the Duronto leaves.",
+    "B": "'leaves the Duronto' puts the verb before the train. Say the Duronto leaves."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Could you tell me how long does it take to reach Ooty?",
+    "Could you tell me how long it take to reach Ooty?",
+    "Could you tell me how long will it take to reach Ooty?",
+    "Could you tell me how long it takes to reach Ooty?"
+   ],
+   "answer": "D",
+   "why": "Inside 'Could you tell me', drop 'does' and keep normal order. It takes -s: 'how long it takes'.",
+   "wrong": {
+    "A": "'does it take' is direct question order. Drop 'does': it takes.",
+    "B": "Without 'does', the verb needs -s for it: it takes.",
+    "C": "'will it take' is direct question order. Say 'how long it will take'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Bhaiya, can you tell me how much ___ per kilo?",
+   "options": [
+    "these mangoes are",
+    "are these mangoes",
+    "these mangoes"
+   ],
+   "answer": "A",
+   "why": "Inside 'Can you tell me how much', put the mangoes before 'are': 'how much these mangoes are'.",
+   "wrong": {
+    "B": "'are these mangoes' is direct question order. Put these mangoes first, then 'are'.",
+    "C": "This part needs a verb at the end: 'how much these mangoes are'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I wonder ___ this shop accepts UPI.",
+   "options": [
+    "that",
+    "if",
+    "does"
+   ],
+   "answer": "B",
+   "why": "'Does it accept UPI?' is a yes/no question, so after I wonder we use 'if', and accepts keeps its -s.",
+   "wrong": {
+    "A": "'I wonder that' is not how we ask. For a yes/no question, use 'if' or 'whether'.",
+    "C": "'does' belongs in a direct question. After I wonder, use 'if': 'if this shop accepts'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know where is the nearest ATM?",
+    "Do you know where the nearest ATM?",
+    "Do you know where the nearest ATM is?"
+   ],
+   "answer": "C",
+   "why": "Inside 'Do you know where', put the nearest ATM before 'is': 'where the nearest ATM is'.",
+   "wrong": {
+    "A": "'is the nearest ATM' is direct question order. Put the ATM first, then 'is'.",
+    "B": "This part needs a verb at the end: 'where the nearest ATM is'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Could you tell me ___ on groceries last month?",
+   "options": [
+    "how much did we spend",
+    "how much we spent",
+    "how much we spend"
+   ],
+   "answer": "B",
+   "why": "Inside 'Could you tell me', drop 'did'. 'Last month' is the past, so say we spent.",
+   "wrong": {
+    "A": "'did we spend' is direct question order. Inside a request, drop 'did': we spent.",
+    "C": "'we spend' is for habits or now. 'Last month' needs the past: we spent."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Do you remember how much you pay for the phone last year?",
+   "options": [
+    "remember",
+    "much",
+    "pay",
+    "year"
+   ],
+   "answer": "C",
+   "why": "Without 'did' inside the sentence, the verb shows the past itself. 'Last year' is the past, so you paid.",
+   "wrong": {
+    "A": "'remember' is fine after Do you. Look at the verb after 'you'.",
+    "B": "'much' is fine: how much asks about money. Check the verb after 'you'.",
+    "D": "'year' is fine: last year shows the past. So the verb must show it too."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "'Is there a discount?' Which sentence puts this question inside correctly?",
+   "options": [
+    "I'd like to know if there is a discount.",
+    "I'd like to know if is there a discount.",
+    "I'd like to know is there a discount."
+   ],
+   "answer": "A",
+   "why": "A yes/no question takes if inside a sentence, then normal order: 'if there is a discount'.",
+   "wrong": {
+    "B": "'is there' is direct question order. After 'if', say there is.",
+    "C": "This keeps a direct question inside. Add 'if' and say there is."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Do you know how many people ___ to the Diwali sale yesterday?",
+   "options": [
+    "did come",
+    "came",
+    "come"
+   ],
+   "answer": "B",
+   "why": "'How many people' is the doer here, so the past form comes straight after it: 'how many people came'.",
+   "wrong": {
+    "A": "'did' isn't needed when 'how' many people is the doer. Just say came.",
+    "C": "'come' doesn't show the past. 'Yesterday' needs the past form: came."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I can't decide whether should I buy a phone or save the money.",
+    "I can't decide that I should buy a phone or save the money.",
+    "I can't decide whether I should buy a phone or save the money."
+   ],
+   "answer": "C",
+   "why": "After 'whether', the person comes before should: whether I should buy a phone or save the money.",
+   "wrong": {
+    "A": "'should I buy' is direct question order. After 'whether', put I first.",
+    "B": "'that' joins a statement. For a choice between two things, use 'whether'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Do you know ___ the gym opens on Sundays?",
+   "options": [
+    "when",
+    "when does",
+    "that"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know', use 'when' and then normal order: 'when the gym opens on Sundays'.",
+   "wrong": {
+    "B": "'when does' starts a direct question. Inside the sentence, drop 'does': the gym opens.",
+    "C": "'that' doesn't ask anything. To ask about the time, use 'when'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I don't know ___ I should take this medicine before or after food.",
+   "options": [
+    "what",
+    "whether",
+    "that"
+   ],
+   "answer": "B",
+   "why": "There are two choices, before or after food, so we use 'whether': 'whether I should take it'.",
+   "wrong": {
+    "A": "'what' asks for a thing. Here you choose between two times, so use 'whether'.",
+    "C": "'that' joins a statement. For a choice between two things, use 'whether'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can you tell me what is my blood pressure?",
+    "Can you tell me what my blood pressure?",
+    "Can you tell me what my blood pressure is?"
+   ],
+   "answer": "C",
+   "why": "Inside 'Can you tell me what', put my blood pressure first and 'is' at the end.",
+   "wrong": {
+    "A": "'what is my blood pressure' is direct question order. Put my blood pressure first.",
+    "B": "This part needs a verb at the end: 'what my blood pressure is'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The doctor wants to know that how often I exercise.",
+   "options": [
+    "wants",
+    "that",
+    "often",
+    "exercise"
+   ],
+   "answer": "B",
+   "why": "Before a question word like 'how', we don't add 'that': The doctor wants to know how often I exercise.",
+   "wrong": {
+    "A": "'wants' is fine: the doctor is one person. Look at the word before 'how'.",
+    "C": "'often' is fine: how often asks how many times. Check the word before 'how'.",
+    "D": "'exercise' is fine after I. Check the word before 'how'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Do you know how many hours ___ every night?",
+   "options": [
+    "should a teenager sleep",
+    "a teenager should sleeps",
+    "a teenager should sleep"
+   ],
+   "answer": "C",
+   "why": "Inside 'Do you know', the person comes before should: 'how many hours a teenager should sleep'.",
+   "wrong": {
+    "A": "'should a teenager sleep' is direct question order. Put a teenager before should.",
+    "B": "After should, the verb has no -s: should sleep."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Make 'Why does my knee hurt?' start with 'I don't know'. Which is right?",
+   "options": [
+    "I don't know why my knee hurts.",
+    "I don't know why does my knee hurt.",
+    "I don't know why hurts my knee."
+   ],
+   "answer": "A",
+   "why": "Inside the sentence, drop 'does'. My knee is one thing, so the verb takes -s: 'why my knee hurts'.",
+   "wrong": {
+    "B": "'does my knee hurt' is direct question order. Drop 'does': my knee hurts.",
+    "C": "'hurts my knee' puts the verb before the knee. Say my knee hurts."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "I wonder ___ more: sleep or exercise.",
+   "options": [
+    "which does help",
+    "which help",
+    "which helps"
+   ],
+   "answer": "C",
+   "why": "'Which' is the doer here, so the verb comes straight after it, with -s: 'which helps more'.",
+   "wrong": {
+    "A": "'does help' isn't needed when 'which' is the doer. Just say 'which helps'.",
+    "B": "Without 'does', the verb needs -s for one thing: 'which helps'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know whether does this juice have any sugar in it?",
+    "Do you know whether this juice have any sugar in it?",
+    "Do you know that whether this juice has any sugar in it?",
+    "Do you know whether this juice has any sugar in it?"
+   ],
+   "answer": "D",
+   "why": "After 'whether', use normal order with no 'does'. The juice is one thing, so the verb is has.",
+   "wrong": {
+    "A": "'does this juice have' is direct question order. Drop 'does': this juice has.",
+    "B": "Without 'does', use has for one thing: this juice has.",
+    "C": "'that' isn't used before 'whether'. Start straight with 'whether'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "I wonder ___ the mandi is open today.",
+   "options": [
+    "that",
+    "if",
+    "is"
+   ],
+   "answer": "B",
+   "why": "'Is the mandi open?' is a yes/no question, so after I wonder we join it with 'if'.",
+   "wrong": {
+    "A": "'I wonder that' is not how we ask. For a yes/no question, use 'if' or 'whether'.",
+    "C": "'is' would come twice. Use 'if', then 'the mandi is' in normal order."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Can you tell me where ___?",
+   "options": [
+    "is the panchayat office",
+    "the panchayat office",
+    "the panchayat office is"
+   ],
+   "answer": "C",
+   "why": "Inside 'Can you tell me where', put the panchayat office before 'is'.",
+   "wrong": {
+    "A": "'is the panchayat office' is direct question order. Put the office first, then 'is'.",
+    "B": "This part needs a verb at the end: 'where the panchayat office is'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do you know when the monsoon will arrive this year?",
+    "Do you know when will the monsoon arrive this year?",
+    "Do you know that when the monsoon will arrive this year?"
+   ],
+   "answer": "A",
+   "why": "Inside 'Do you know when', put the monsoon before 'will': 'when the monsoon will arrive'.",
+   "wrong": {
+    "B": "'will the monsoon arrive' is direct question order. Put the monsoon before 'will'.",
+    "C": "'that' isn't used before 'when'. Start straight with 'when'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Could you explain why ___ better for our fields?",
+   "options": [
+    "is this new seed",
+    "this new seed is",
+    "does this new seed"
+   ],
+   "answer": "B",
+   "why": "After 'Could you explain why', put this new seed before 'is': 'why this new seed is better'.",
+   "wrong": {
+    "A": "'is this new seed' is direct question order. Put the seed first, then 'is'.",
+    "C": "'does' can't go before better. Use 'is': this new seed is better."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ask the farmer that when he plants the wheat.",
+   "options": [
+    "Ask",
+    "that",
+    "plants",
+    "wheat"
+   ],
+   "answer": "B",
+   "why": "Before a question word like 'when', we don't add 'that': Ask the farmer when he plants the wheat.",
+   "wrong": {
+    "A": "'Ask' is fine: it starts a request. Look at the word before 'when'.",
+    "C": "'plants' is fine: he is one person, so it takes -s. Look at the word before 'when'.",
+    "D": "'wheat' is fine: it is the crop. Look at the word before 'when'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Make 'How many cows does Lakshmi have?' start with 'Do you know'. Which is right?",
+   "options": [
+    "Do you know how many cows does Lakshmi have?",
+    "Do you know how many cows Lakshmi have?",
+    "Do you know how many cows Lakshmi has?"
+   ],
+   "answer": "C",
+   "why": "Inside the sentence, drop 'does'. Lakshmi is one person, so have becomes has: 'how many cows Lakshmi has'.",
+   "wrong": {
+    "A": "'does Lakshmi have' is direct question order. Drop 'does': Lakshmi has.",
+    "B": "Without 'does', use has for one person: Lakshmi has."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Nobody knows who ___ the cattle shed gate open last night.",
+   "options": [
+    "left",
+    "did leave",
+    "leave"
+   ],
+   "answer": "A",
+   "why": "Here 'who' is the doer, so the past form comes right after it: 'who left the gate open'.",
+   "wrong": {
+    "B": "'did' isn't needed when 'who' is the doer. Just use the past form: 'who left'.",
+    "C": "'leave' doesn't show the past. 'Last night' needs the past form: left."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can you tell me how much rain did the village get last week?",
+    "Can you tell me how much rain the village gets last week?",
+    "Can you tell me how much rain got the village last week?",
+    "Can you tell me how much rain the village got last week?"
+   ],
+   "answer": "D",
+   "why": "Inside 'Can you tell me', drop 'did'. 'Last week' is the past, so say the village got.",
+   "wrong": {
+    "A": "'did the village get' is direct question order. Drop 'did': the village got.",
+    "B": "'gets' is for habits or now. 'Last week' needs the past: got.",
+    "C": "'got the village' puts the verb before the village. Say the village got."
+   }
+  }
+ ]
+}

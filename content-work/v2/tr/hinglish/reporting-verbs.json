@@ -1,0 +1,728 @@
+{
+ "title": "Suggest, Advise, Refuse: kisne kya kaha, kaise batayein",
+ "lesson": {
+  "1": "Reporting verbs batate hain ki kisi ne kaise baat kahi: 'suggested', 'promised', 'refused', 'warned'. Har ek ka apna pattern hota hai, isliye inhe groups mein yaad karo. 'Agree', 'refuse', 'offer', 'promise', 'threaten' aur 'decide' ke baad 'to' aur simple form aata hai: Meera offered 'to' help. 'not' lagana ho to 'not' ko to se pehle rakho: He promised not to be late.",
+  "2": "agreed, refused, offered, promised ke baad to aur simple form (to help, to pay, not to tell): My brother promised not to tell Mum.",
+  "3": "Kuch verbs ke baad pehle person aata hai, phir 'to': 'advise', 'ask', 'tell', 'warn', 'remind', 'encourage', 'persuade', 'invite', 'order'. Yahan kaam doosra person karta hai: The doctor advised me to rest. The guide warned us not to swim.",
+  "4": "advised, reminded, warned, asked ke baad person (me, her, the team), phir to rest, to call, not to swim: The coach reminded us to drink water.",
+  "5": "'Suggest', 'recommend', 'deny', 'admit' aur 'regret' ke baad '-ing' form aata hai: He denied taking the money. 'Suggest' aur 'recommend' ke baad 'that' aur poora idea bhi aa sakta hai: She suggested 'that' we leave early. 'Suggest' ke baad kabhi person aur 'to' nahin aata. 'Explain', 'insist' aur 'admit' ke baad bhi that aa sakta hai: He explained that the bus was late.",
+  "6": "Kuch verbs ke baad ek chhota word aata hai, phir '-ing' form: 'apologise for', 'insist on', 'thank someone for', 'accuse someone of', 'blame someone for'. Riya apologised for being late. He insisted on paying.",
+  "7": "apologised for, insisted on, thanked me for, accused him of ke baad -ing form (paying, helping, being late): Meera thanked me for helping her.",
+  "8": "Mere dost ne kaha ki metro le lete hain.",
+  "9": "Doctor ne mere papa ko roz walk karne ki salah di.",
+  "10": "Arjun ne mujhe apni bike dene se mana kar diya.",
+  "11": "Usne meeting miss karne ke liye sorry bola.",
+  "12": "Teacher ne humein apne ID card laana yaad dilaya.",
+  "13": "'He suggested me to go' mat bolo. Bolo 'He suggested going' ya 'He suggested that I go'. Recommend ke saath bhi yahi safe patterns hain: 'I recommend trying it' ya 'I recommend that you try it'. Person aur 'to' ke saath 'advise' lagao: 'He advised me to go.'",
+  "14": "Chhote words par dhyan do. 'She explained the plan to me' bolo, 'She explained me the plan' nahin. 'He told me' bolo, 'He told to me' nahin. 'They insisted on paying' bolo, 'They insisted to pay' nahin, aur 'He denied taking it' bolo, 'He denied to take it' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'Offered' matlab woh yeh karne ko taiyaar thi, aur 'offer' ke baad 'to' lagta hai: 'offered to make'.",
+   "wrong": {
+    "B": "'making' 'offer' ke baad nahin aata. 'Offer', 'agree', 'promise' aur 'refuse' ke baad 'to' lagta hai: 'offered to make'.",
+    "C": "'Offer' ke baad 'for' nahin aata. 'to' aur simple form lagao: 'offered to make'."
+   }
+  },
+  "2": {
+   "why": "'told' aur person ('us') ke baad 'to' aur verb ka simple form lagta hai: 'told us to wash'.",
+   "wrong": {
+    "A": "'wash' akela 'told us' ke baad nahin aa sakta. Pehle 'to' lagao: 'told us to wash'.",
+    "C": "'washing' 'told us' ke baad nahin aata. 'Tell' ke saath person ho 'to' to lagta hai: 'to wash'."
+   }
+  },
+  "3": {
+   "why": "'Remind' matlab kisi ko bhoolne na dena. Iske baad person, phir 'to' aata hai: 'reminded me to switch off'.",
+   "wrong": {
+    "B": "'switching off' 'reminded me' ke baad nahin aata. 'Remind' ke saath person ho 'to' to lagta hai: 'to switch off'.",
+    "C": "'Remind' ke baad kaam ke liye 'for' nahin aata. Bolo 'reminded me to switch off'."
+   }
+  },
+  "4": {
+   "why": "'for' jaise chhote word ke baad verb '-ing' leta hai: Ravi apologised for burning the rotis.",
+   "wrong": {
+    "A": "'apologised' theek hai: Ravi ne sorry bola. 'for' ke turant baad wala verb dekho.",
+    "B": "'for' theek hai: hum kisi cheez ke liye apologise karte hain. Uske baad wala verb dekho.",
+    "D": "'rotis' theek hai: ek se zyada roti. 'for' ke baad wala verb dekho."
+   }
+  },
+  "5": {
+   "why": "'Suggest' ke turant baad '-ing' form aata hai, person aur 'to' kabhi nahin: 'suggested trying' the paneer tikka.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'suggested trying', ya 'suggested that we try'.",
+    "C": "'to try' 'suggest' ke baad nahin aata. '-ing' form lagao: 'suggested trying'."
+   }
+  },
+  "6": {
+   "why": "Hum person ko kisi cheez ke liye thank karte hain, aur 'for' ke baad verb '-ing' leta hai: 'thanked her neighbour for sending'.",
+   "wrong": {
+    "A": "'to send' 'thank' ke baad nahin aata. Hum thank someone for something bolte hain, '-ing' ke saath: 'for sending'.",
+    "B": "'Thank' ke turant baad person aata hai, 'to' nahin: 'thanked her neighbour'.",
+    "C": "'for' ke baad verb ko '-ing' chahiye: 'for sending', 'for send' nahin."
+   }
+  },
+  "7": {
+   "why": "'Admit' matlab maan lena ki haan, maine kiya. Iske baad '-ing' form aata hai: Arjun admitted eating the gulab jamuns.",
+   "wrong": {
+    "B": "'to eat' 'admit' ke baad nahin aata. 'Admit' ke baad '-ing' form aata hai: 'admitted eating'.",
+    "C": "'Admit' ke baad 'for' nahin aata. Bolo 'admitted eating', ya 'admitted that he ate them'."
+   }
+  },
+  "8": {
+   "why": "'You should' salah deta hai, isliye 'advise' lagao, phir person, phir 'to': 'advised me to add'.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. 'me' aur 'to' ke saath 'advised' lagao.",
+    "B": "'advised me' ke baad 'to' aur simple form lagao: 'advised me to add'.",
+    "C": "'Explain' matlab kuch samjhana, salah dena nahin. Iske turant baad 'me' bhi nahin aa sakta."
+   }
+  },
+  "9": {
+   "why": "'Remind' ke turant baad person aata hai, phir 'to' aur simple form: 'reminded Priya to pay'.",
+   "wrong": {
+    "A": "'paying' 'reminded Priya' ke baad nahin aata. 'to' aur simple form lagao: 'to pay'.",
+    "C": "'for pay' 'remind' ke baad nahin aata. Bolo 'reminded Priya to pay'."
+   }
+  },
+  "10": {
+   "why": "'Refuse' matlab kuch karne se mana karna, aur iske baad 'to' aur simple form aata hai: 'refused to share'.",
+   "wrong": {
+    "B": "'sharing' 'refuse' ke baad nahin aata. 'Refuse', 'agree' aur 'promise' ke baad 'to' lagta hai: 'refused to share'.",
+    "C": "'Refuse' ke baad 'for' nahin aata. Bolo 'refused to share'."
+   }
+  },
+  "11": {
+   "why": "'Warn' ke baad person aata hai, phir jo nahin karna hai uske liye 'not to': 'warned us not to click'.",
+   "wrong": {
+    "A": "'don't click' team ke asli shabd hain. Report mein bolo 'warned us not to click'.",
+    "C": "'warned us' ke baad 'not' ke saath 'to' chahiye: 'not to click'."
+   }
+  },
+  "12": {
+   "why": "'Explain' ke turant baad person nahin aata. Bolo 'explained how it works', ya 'explained it to me'.",
+   "wrong": {
+    "A": "'trainer' theek hai: yahi samjha raha hai. 'explained' ke turant baad wala word dekho.",
+    "B": "'explained' yahan sahi verb hai. Dikkat iske turant baad wale word mein hai.",
+    "D": "'works' theek hai: software ek cheez hai. 'explained' ke baad wala word dekho."
+   }
+  },
+  "13": {
+   "why": "'Deny' matlab kehna ki maine nahin kiya, aur iske baad '-ing' form aata hai: Kabir denied posting the photo.",
+   "wrong": {
+    "B": "'to post' 'deny' ke baad nahin aata. 'Deny' ke baad '-ing' form aata hai: 'denied posting'.",
+    "C": "'Deny' ke baad 'for' nahin aata. Bolo 'denied posting'."
+   }
+  },
+  "14": {
+   "why": "'Recommend' 'suggest' jaisa hi hai: iske turant baad '-ing' form aata hai, isliye 'recommended updating' sahi hai.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'recommended updating', ya 'suggested updating'.",
+    "B": "'to update' 'recommend' ke baad nahin aata. '-ing' form lagao: 'recommended updating'.",
+    "C": "'recommend' ke baad verb '-ing' leta hai: 'updating', 'update' nahin."
+   }
+  },
+  "15": {
+   "why": "'Encourage' matlab kisi ko kuch karne ka hausla dena. Iske baad person, phir 'to': 'encouraged her to apply'.",
+   "wrong": {
+    "A": "'applying' 'encouraged her' ke baad nahin aata. 'to' aur simple form lagao: 'to apply'.",
+    "C": "'Encourage' ke baad 'that' nahin aata. 'encouraged her' ke baad 'to' lagao: 'to apply'."
+   }
+  },
+  "16": {
+   "why": "'Apologise' matlab sorry bolna. Iske baad 'for' aur '-ing' form aata hai: 'apologised for deleting' the file.",
+   "wrong": {
+    "A": "'admitted' matlab usne maana ki haan, usne kiya. Isme sorry bolne ki baat nahin hai.",
+    "B": "'denied' matlab usne kaha ki usne nahin kiya, sorry bolne ka ulta.",
+    "C": "'refused to delete' matlab usne mana kar diya aur file delete hi nahin ki."
+   }
+  },
+  "17": {
+   "why": "Request ke liye 'ask' ke baad person, phir 'to' aur simple form aata hai: 'asked me to send'.",
+   "wrong": {
+    "A": "'sending' 'asked me' ke baad nahin aata. 'to' aur simple form lagao: 'to send'.",
+    "C": "'send' akela 'asked me' ke baad nahin aa sakta. Pehle 'to' lagao: 'to send'."
+   }
+  },
+  "18": {
+   "why": "'Agree' matlab kuch karne ke liye haan bolna, aur iske baad 'to' aur simple form aata hai: 'agreed to attend'.",
+   "wrong": {
+    "B": "'attending' 'agree' ke baad nahin aata. 'Agree' ke baad 'to' lagta hai: 'agreed to attend'.",
+    "C": "'Agree' ke baad kaam ke liye 'for' nahin aata. Bolo 'agreed to attend'."
+   }
+  },
+  "19": {
+   "why": "'Invite' ke baad person, phir 'to' aur verb ka simple form aata hai: 'invited me to join'.",
+   "wrong": {
+    "B": "'joining' 'invited me' ke baad nahin aata. 'to' aur simple form lagao: 'to join'.",
+    "C": "'for join' nahin chalta. Verb se pehle 'invite' ke saath 'to' lagta hai: 'invited me to join'."
+   }
+  },
+  "20": {
+   "why": "'thank someone for' ke baad verb '-ing' leta hai: the panel thanked Vikram for sharing his project.",
+   "wrong": {
+    "A": "'panel' theek hai: yeh interview lene wala group hai. 'for' ke baad wala verb dekho.",
+    "B": "'thanked' theek hai, aur uske baad 'for' bhi sahi hai. 'for' ke baad wala verb dekho.",
+    "D": "'clearly' theek hai: yeh batata hai ki usne kaise share kiya. 'for' ke baad wala verb dekho."
+   }
+  },
+  "21": {
+   "why": "'Advise' ke baad person, phir 'to' aata hai. 'not' lagana ho 'to' 'not' ko to se pehle rakho: 'advised me not to discuss'.",
+   "wrong": {
+    "A": "'advised me' ke baad 'to' aur simple form lagao: 'not to discuss'.",
+    "C": "'don't discuss' coach ke asli shabd hain. Report mein bolo 'advised me not to discuss'."
+   }
+  },
+  "22": {
+   "why": "'Tell' ke turant baad person aata hai, phir 'to' aur simple form: 'told me to wait'.",
+   "wrong": {
+    "A": "'Tell' ke turant baad person aata hai, beech mein 'to' nahin: 'told me'.",
+    "B": "'Say' ke baad person nahin aata. 'me' ke saath 'told' lagao: 'told me to wait'.",
+    "C": "'told me' ke baad verb se pehle 'to' lagao: 'to wait'."
+   }
+  },
+  "23": {
+   "why": "'Insist' matlab zor dekar kehna ki main yeh karunga. Iske baad 'on' aur '-ing' form aata hai: 'insisted on bringing'.",
+   "wrong": {
+    "A": "'to bring' 'insist' ke baad nahin aata. 'Insist' ke baad 'on', phir '-ing': 'on bringing'.",
+    "C": "'on' ke baad verb ko '-ing' chahiye: 'on bringing', 'on bring' nahin."
+   }
+  },
+  "24": {
+   "why": "'Promise' matlab kehna ki main pakka karunga, aur iske baad 'to' aata hai: she promised to come.",
+   "wrong": {
+    "A": "'refused' matlab usne mana kiya. Yeh promise ka ulta hai.",
+    "B": "'threatened' kuch bura hone ki dhamki ke liye hai, achhe promise ke liye nahin.",
+    "C": "'denied coming' matlab usne kaha ki woh nahin aayi. Yeh beete samay ki baat hai."
+   }
+  },
+  "25": {
+   "why": "'told' aur person ('us') ke baad 'to' aur verb ka simple form lagta hai: 'told us to clean'.",
+   "wrong": {
+    "B": "'cleaning' 'told us' ke baad nahin aata. 'Tell' ke saath person ho 'to' to lagta hai: 'to clean'.",
+    "C": "'for cleaning' 'told us' ke baad nahin aata. Bolo 'told us to clean'."
+   }
+  },
+  "26": {
+   "why": "'Promise' matlab kehna ki main pakka karunga, aur iske baad 'to' aur simple form aata hai: 'promised to visit'.",
+   "wrong": {
+    "A": "'visiting' 'promise' ke baad nahin aata. 'Promise' ke baad 'to' lagta hai: 'promised to visit'.",
+    "C": "'Promise' ke baad 'for' nahin aata. Bolo 'promised to visit'."
+   }
+  },
+  "27": {
+   "why": "'Persuade' matlab kisi ko samjha-bujhakar manana. Iske baad person, phir 'to': 'persuaded her parents to let'.",
+   "wrong": {
+    "B": "'letting' 'persuaded her parents' ke baad nahin aata. 'to' aur simple form lagao: 'to let'.",
+    "C": "'Persuade' ke baad kaam ke liye 'for' nahin aata. Bolo 'persuaded her parents to let'."
+   }
+  },
+  "28": {
+   "why": "'Accuse' matlab kisi par kuch bura karne ka ilzaam lagana. Iske baad person, phir 'of' aur '-ing' form: 'of breaking'.",
+   "wrong": {
+    "B": "'Accuse' ke saath 'of' lagta hai, 'for' nahin. (Blame someone for something hota hai.) Bolo 'accused Rohan of breaking'.",
+    "C": "'to break' 'accuse' ke baad nahin aata. Bolo 'accused Rohan of breaking'."
+   }
+  },
+  "29": {
+   "why": "Problem ke liye kisi ko 'blame' karte hain to 'for' lagta hai: the professor blamed the hot weather for the failed experiment.",
+   "wrong": {
+    "A": "'professor' theek hai: yahi blame kar raha hai. 'weather' ke baad wala chhota word dekho.",
+    "B": "'blamed' yahan sahi verb hai. the weather ke baad aane wala chhota word dekho.",
+    "D": "'failed' theek hai: yeh experiment ke baare mein batata hai. Isse pehle wala chhota word dekho."
+   }
+  },
+  "30": {
+   "why": "'Suggest' ke baad 'that' aur poora idea aa sakta hai: 'suggested that we test'. Iske baad person aur 'to' kabhi nahin aata.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'suggested that we test', ya 'suggested testing'.",
+    "B": "'to test' 'suggest' ke baad nahin aata. '-ing' lagao ('suggested testing') ya 'that we test'.",
+    "C": "'Suggest' ke turant baad 'me' nahin aa sakta. Bolo 'suggested that we test'."
+   }
+  },
+  "31": {
+   "why": "Hum kuch kisi ko explain karte hain, isliye person se pehle 'to' chahiye: 'explained to the students' how vaccines work.",
+   "wrong": {
+    "A": "'Explain' ke turant baad person nahin aata. 'to' lagao: 'explained to the students'.",
+    "C": "'with' 'explain' ke saath nahin aata. Hum explain something to someone bolte hain."
+   }
+  },
+  "32": {
+   "why": "'Don't' chetavni deta hai, isliye 'warn', phir person, phir 'not to' lagao: she warned us not to look.",
+   "wrong": {
+    "A": "'to not looking' do forms ko mila deta hai. 'warned us' ke baad bolo 'not to look'.",
+    "B": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Humein chetavni dene ke liye 'warned' lagao.",
+    "C": "'don't look' teacher ke asli shabd hain. Report mein bolo 'not to look'."
+   }
+  },
+  "33": {
+   "why": "'told' aur logon (the bowlers) ke baad 'to' aur simple form lagta hai: 'told the bowlers to practise'.",
+   "wrong": {
+    "B": "'practising' 'told the bowlers' ke baad nahin aata. 'to' aur simple form lagao: 'to practise'.",
+    "C": "'practise' akela 'told the bowlers' ke baad nahin aa sakta. Pehle 'to' lagao: 'to practise'."
+   }
+  },
+  "34": {
+   "why": "Hum kisi ko kisi cheez ke liye thank karte hain, aur 'for' ke baad verb '-ing' leta hai: 'thanked his coach for teaching'.",
+   "wrong": {
+    "A": "'to teach' 'thank' ke baad nahin aata. Hum thank someone for something bolte hain: 'for teaching'.",
+    "C": "'Thank' ke saath 'for' lagta hai, 'of' nahin. Bolo 'thanked his coach for teaching'."
+   }
+  },
+  "35": {
+   "why": "'Decide' ke baad 'to' aur verb ka simple form aata hai: our captain decided to bat first.",
+   "wrong": {
+    "A": "'captain' theek hai: usi ne faisla kiya. 'to' ke baad wala verb dekho.",
+    "B": "'decided' theek hai, aur uske baad 'to' bhi sahi hai. 'to' ke baad wala verb dekho.",
+    "D": "'winning' theek hai: after ke baad '-ing' lagta hai. 'decided to' ke baad wala verb dekho."
+   }
+  },
+  "36": {
+   "why": "'Accuse' ke saath 'of' lagta hai, 'for' nahin: the umpire accused the bowler of changing the ball. (Blame someone for something hota hai.)",
+   "wrong": {
+    "A": "'umpire' theek hai: yahi ilzaam laga raha hai. 'bowler' ke baad wala chhota word dekho.",
+    "B": "'accused' yahan sahi verb hai. the bowler ke baad aane wala chhota word dekho.",
+    "D": "'changing' sahi hai: chhote word ke baad '-ing' form aata hai. Woh chhota word dekho."
+   }
+  },
+  "37": {
+   "why": "'Blame' matlab kehna ki problem kisi ki wajah se hui. Iske baad person, phir 'for' aur '-ing' form: 'for losing'.",
+   "wrong": {
+    "B": "'Blame' ke saath 'for' lagta hai, 'of' nahin. (Accuse someone of something hota hai.) Bolo 'blamed the fielders for losing'.",
+    "C": "'to lose' 'blame' ke baad nahin aata. 'for' aur '-ing' form lagao: 'for losing'."
+   }
+  },
+  "38": {
+   "why": "'Recommend' ke turant baad '-ing' form aata hai: the physio recommended taking a break. 'Recommended that he take one' bhi chalta hai.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'recommended taking', ya 'suggested taking'.",
+    "B": "'to take' 'recommend' ke baad nahin aata. '-ing' form lagao: 'recommended taking'.",
+    "C": "'Recommend' ke baad 'for' nahin aata. Turant '-ing' form lagao: 'recommended taking'."
+   }
+  },
+  "39": {
+   "why": "Jo kaam kar chuke uska afsos ho to 'regret' ke baad '-ing' form aata hai: he regretted batting carelessly, yaani use afsos hai ki usne aisa kiya.",
+   "wrong": {
+    "A": "Kiye hue kaam ka afsos ho to 'regret' ke baad '-ing' aata hai: 'regretted batting'.",
+    "C": "'Regret' ke baad 'for' nahin aata. Bolo 'regretted batting'."
+   }
+  },
+  "40": {
+   "why": "Baat na maanne par kuch bura karne ki baat kehna 'threaten' hai, aur iske baad 'to' aata hai: 'threatened to drop'.",
+   "wrong": {
+    "A": "'Promise' kisi achhe kaam ke liye hota hai jo aap pakka karoge. Yeh kuch bure ki chetavni hai.",
+    "B": "'refused to drop' matlab usne kaha ki woh use drop nahin karega. Yeh ulta hai.",
+    "C": "'apologised' matlab usne sorry bola. Yahan usne chetavni di."
+   }
+  },
+  "41": {
+   "why": "'Remind' ke turant baad person aata hai, phir 'to' aur simple form: 'reminded us to submit'.",
+   "wrong": {
+    "A": "'submitting' 'reminded us' ke baad nahin aata. 'to' aur simple form lagao: 'to submit'.",
+    "C": "'submit' akela 'reminded us' ke baad nahin aa sakta. Pehle 'to' lagao: 'to submit'."
+   }
+  },
+  "42": {
+   "why": "'Agree' matlab kuch karne ke liye haan bolna, aur iske baad 'to' aur simple form aata hai: 'agreed to move'.",
+   "wrong": {
+    "B": "'moving' 'agree' ke baad nahin aata. 'Agree' ke baad 'to' lagta hai: 'agreed to move'.",
+    "C": "'Agree' ke baad kaam ke liye 'for' nahin aata. Bolo 'agreed to move'."
+   }
+  },
+  "43": {
+   "why": "'Persuade' matlab kisi ko samjha-bujhakar manana. Iske baad person, phir 'to': 'persuaded me to sign up'.",
+   "wrong": {
+    "B": "'signing' 'persuaded me' ke baad nahin aata. 'to' aur simple form lagao: 'to sign up'.",
+    "C": "'sign' akela 'persuaded me' ke baad nahin aa sakta. Pehle 'to' lagao: 'to sign up'."
+   }
+  },
+  "44": {
+   "why": "'insist on' ke baad verb '-ing' leta hai: Aditi insisted on paying for everyone's samosas.",
+   "wrong": {
+    "A": "'insisted' theek hai, aur uske baad 'on' bhi sahi hai. 'on' ke baad wala verb dekho.",
+    "B": "'on' sahi hai: hum 'insist on' bolte hain. Uske baad aane wala verb dekho.",
+    "D": "'samosas' theek hai: ek se zyada samosa. 'on' ke baad wala verb dekho."
+   }
+  },
+  "45": {
+   "why": "'Order' matlab kisi ko sakhti se kuch karne ko kehna. Iske baad person, phir 'to': 'ordered us to turn'.",
+   "wrong": {
+    "A": "'turning' 'ordered us' ke baad nahin aata. 'to' aur simple form lagao: 'to turn'.",
+    "C": "'turn' akela 'ordered us' ke baad nahin aa sakta. Pehle 'to' lagao: 'to turn'."
+   }
+  },
+  "46": {
+   "why": "'Deny' matlab kehna ki maine nahin kiya, aur iske baad '-ing' form aata hai: Kiran denied copying.",
+   "wrong": {
+    "B": "'to copy' 'deny' ke baad nahin aata. 'Deny' ke baad '-ing' form aata hai: 'denied copying'.",
+    "C": "'Deny' ke baad 'for' nahin aata. Bolo 'denied copying'."
+   }
+  },
+  "47": {
+   "why": "'Why don't we...?' ek idea deta hai, isliye 'suggest' aur '-ing' form lagao: she suggested starting a club.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'suggested starting', ya 'suggested that we start'.",
+    "B": "'asked to start' matlab usne poochha ki kya woh khud shuru kar sakti hai. 'Why don't we' ek idea deta hai.",
+    "C": "'Why don't we' ek halka sa idea hai, zid nahin. Aur 'insist' ke saath 'on' lagta hai, 'to' nahin."
+   }
+  },
+  "48": {
+   "why": "'apologise for' ke baad verb '-ing' leta hai: the professor apologised for announcing the results late.",
+   "wrong": {
+    "A": "'professor' theek hai: yahi sorry bol raha hai. 'for' ke baad wala verb dekho.",
+    "B": "'apologised' theek hai, aur uske baad 'for' bhi sahi hai. 'for' ke baad wala verb dekho.",
+    "D": "'results' theek hai: ek se zyada result. 'for' ke baad wala verb dekho."
+   }
+  },
+  "49": {
+   "why": "'told' aur person (Imran) ke baad 'to' aur verb ka simple form lagta hai: 'told Imran to call'.",
+   "wrong": {
+    "A": "'calling' 'told Imran' ke baad nahin aata. 'to' aur simple form lagao: 'to call'.",
+    "C": "'call' akela 'told Imran' ke baad nahin aa sakta. Pehle 'to' lagao: 'to call'."
+   }
+  },
+  "50": {
+   "why": "'Promise' matlab kehna ki main pakka karunga, aur iske baad 'to' aur simple form aata hai: 'promised to finish'.",
+   "wrong": {
+    "A": "'finishing' 'promise' ke baad nahin aata. 'Promise' ke baad 'to' lagta hai: 'promised to finish'.",
+    "C": "'Promise' ke baad 'for' nahin aata. Bolo 'promised to finish'."
+   }
+  },
+  "51": {
+   "why": "'Refuse' matlab kuch karne se mana karna, aur iske baad 'to' aur simple form aata hai: 'refused to approve'.",
+   "wrong": {
+    "A": "'approving' 'refuse' ke baad nahin aata. 'Refuse' ke baad 'to' lagta hai: 'refused to approve'.",
+    "B": "'Refuse' ke baad 'for' nahin aata. Bolo 'refused to approve'."
+   }
+  },
+  "52": {
+   "why": "Hum kuch kisi ko explain karte hain, isliye person se pehle 'to' chahiye: 'explained the policy to us'.",
+   "wrong": {
+    "B": "'Explain' mein cheez ke turant baad 'us' nahin aa sakta. Hum explain something to someone bolte hain: 'to us'.",
+    "C": "'with' 'explain' ke saath nahin aata. Hum explain something to someone bolte hain: 'to us'."
+   }
+  },
+  "53": {
+   "why": "'Tell' ke turant baad person aata hai, 'to' nahin: Neha's boss told her that the meeting was cancelled.",
+   "wrong": {
+    "A": "'boss' theek hai: boss hi bata raha hai. 'told' ke turant baad wala word dekho.",
+    "B": "'told' person ke saath sahi verb hai. Iske turant baad wala word dekho.",
+    "D": "'cancelled' theek hai: yeh batata hai ki meeting ka kya hua. 'told' ke baad wala word dekho."
+   }
+  },
+  "54": {
+   "why": "'Recommend' ke baad 'that' aur poora idea aa sakta hai: 'recommended that we use'. 'Recommended using' bhi chalta hai.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'suggested that we use', ya 'recommended that we use'.",
+    "B": "'to us use' mein verb adhoora latak jaata hai. Bolo 'recommended that we use', ya 'recommended using'.",
+    "C": "'to use' 'recommend' ke baad nahin aata. '-ing' lagao ('recommended using') ya 'that we use'."
+   }
+  },
+  "55": {
+   "why": "'Accuse' matlab kisi par kuch bura karne ka ilzaam lagana. Iske baad person, phir 'of' aur '-ing' form: 'of missing'.",
+   "wrong": {
+    "B": "'Accuse' ke saath 'of' lagta hai, 'for' nahin. (Blame someone for something hota hai.) Bolo 'accused our team of missing'.",
+    "C": "'to miss' 'accuse' ke baad nahin aata. Bolo 'accused our team of missing'."
+   }
+  },
+  "56": {
+   "why": "'Shall I...?' matlab woh aapke liye yeh karne ko taiyaar hai, isliye 'offer', phir 'to' lagao: 'offered to cover'.",
+   "wrong": {
+    "A": "'asked me to cover her shift' matlab woh chahti thi ki main uski jagah kaam karun. Yeh ulta hai.",
+    "B": "'refused' matlab usne mana kiya. 'Shall I' dikhata hai ki woh khushi se madad karna chahti hai.",
+    "C": "'Offer' ke baad 'me' aur 'to' nahin aata. Bolo 'offered to cover my shift'."
+   }
+  },
+  "57": {
+   "why": "Request ke liye 'ask' ke baad log, phir 'to' aur simple form aata hai: 'asked the actors to learn'.",
+   "wrong": {
+    "A": "'learning' 'asked the actors' ke baad nahin aata. 'to' aur simple form lagao: 'to learn'.",
+    "B": "'learn' akela 'asked the actors' ke baad nahin aa sakta. Pehle 'to' lagao: 'to learn'."
+   }
+  },
+  "58": {
+   "why": "'Refuse' matlab kuch karne se mana karna, aur iske baad 'to' aur simple form aata hai: 'refused to watch'.",
+   "wrong": {
+    "A": "'watching' 'refuse' ke baad nahin aata. 'Refuse' ke baad 'to' lagta hai: 'refused to watch'.",
+    "C": "'Refuse' ke baad 'for' nahin aata. Bolo 'refused to watch'."
+   }
+  },
+  "59": {
+   "why": "'Invite' ke baad person, phir 'to' aur verb ka simple form aata hai: 'invited his friends to attend'.",
+   "wrong": {
+    "A": "'attending' 'invited his friends' ke baad nahin aata. 'to' aur simple form lagao: 'to attend'.",
+    "C": "'for attend' nahin chalta. Verb se pehle 'invite' ke saath 'to' lagta hai: 'invited his friends to attend'."
+   }
+  },
+  "60": {
+   "why": "'Apologise' ke saath 'for' aata hai, phir '-ing' form: the singer apologised for cancelling the concert.",
+   "wrong": {
+    "A": "'singer' theek hai: yahi sorry bol rahi hai. 'apologised' ke baad wala chhota word dekho.",
+    "B": "'apologised' sorry bolne ke liye sahi verb hai. Iske baad wala chhota word dekho.",
+    "D": "'cancelling' sahi hai: chhote word ke baad '-ing' form aata hai. Woh chhota word dekho."
+   }
+  },
+  "61": {
+   "why": "'Recommend' ke turant baad '-ing' form aata hai, 'suggest' ki tarah: critics recommended watching the film in a theatre.",
+   "wrong": {
+    "B": "'to watch' 'recommend' ke baad nahin aata. '-ing' form lagao: 'recommended watching'.",
+    "C": "'Recommend' ke baad 'for' nahin aata. Turant '-ing' form lagao: 'recommended watching'."
+   }
+  },
+  "62": {
+   "why": "'Admit' matlab maan lena ki haan, maine kiya, aur iske baad '-ing' form aata hai: the actor admitted forgetting his lines.",
+   "wrong": {
+    "A": "'to forget' 'admit' ke baad nahin aata. '-ing' form lagao: 'admitted forgetting'.",
+    "B": "'Admit' ke baad 'for' nahin aata. Bolo 'admitted forgetting'."
+   }
+  },
+  "63": {
+   "why": "'Threaten' matlab dhamki dena ki main kuch bura karunga. Iske baad 'to' aur simple form aata hai: 'threatened to cancel'.",
+   "wrong": {
+    "A": "'cancelling' 'threaten' ke baad nahin aata. 'Threaten' ke baad 'to' lagta hai: 'threatened to cancel'.",
+    "B": "'Threaten' ke baad kaam se pehle 'of' nahin aata. Bolo 'threatened to cancel'."
+   }
+  },
+  "64": {
+   "why": "'No, no, I will pay!' matlab woh mana sunne ko taiyaar nahin tha, isliye 'insist on' aur '-ing' lagao: 'insisted on paying'.",
+   "wrong": {
+    "A": "'Insist' ke baad 'to' nahin aata. 'on' aur '-ing' form lagao: 'insisted on paying'.",
+    "B": "'denied paying' matlab usne kaha ki usne pay nahin kiya. Woh to khud pay karna chahta tha.",
+    "C": "'admitted paying' matlab usne maana ki usne pay kiya tha. Woh to khud pay karna chahta tha."
+   }
+  },
+  "65": {
+   "why": "Request ke liye 'ask' ke baad person, phir 'to' aur simple form aata hai: 'asked us to show'.",
+   "wrong": {
+    "A": "'showing' 'asked us' ke baad nahin aata. 'to' aur simple form lagao: 'to show'.",
+    "C": "'show' akela 'asked us' ke baad nahin aa sakta. Pehle 'to' lagao: 'to show'."
+   }
+  },
+  "66": {
+   "why": "'Decide' ke baad 'to' aur verb ka simple form aata hai: Dad decided to take the night train.",
+   "wrong": {
+    "B": "'taking' 'decide' ke baad nahin aata. 'Decide' ke baad 'to' lagta hai: 'decided to take'.",
+    "C": "'Decide' ke baad kaam ke liye 'for' nahin aata. Bolo 'decided to take'."
+   }
+  },
+  "67": {
+   "why": "'Apologise' matlab sorry bolna. Iske baad 'for' aur '-ing' form aata hai: the manager apologised for making us wait.",
+   "wrong": {
+    "B": "'to make' 'apologise' ke baad nahin aata. 'Apologise' ke baad 'for' aur '-ing' form aata hai: 'for making'.",
+    "C": "'Apologise' ke saath 'for' lagta hai, 'of' nahin. Bolo 'apologised for making'."
+   }
+  },
+  "68": {
+   "why": "'Persuade' ke baad person, phir 'to' aur simple form aata hai: the agent persuaded us to book a cheaper hotel.",
+   "wrong": {
+    "A": "'agent' theek hai: agent ne hi manaya. 'us' ke baad wala word dekho.",
+    "B": "'persuaded' yahan sahi verb hai. 'us' ke baad aane wala word dekho.",
+    "D": "'book' yahan sahi simple form hai. Isse pehle wala chhota word dekho."
+   }
+  },
+  "69": {
+   "why": "'Warn' ke baad person aata hai, phir jo nahin karna hai uske liye 'not to': warned the tourists not to feed the monkeys.",
+   "wrong": {
+    "A": "'warned the tourists' ke baad 'to' aur simple form lagao: 'not to feed'.",
+    "B": "'don't feed' guide ke asli shabd hain. Report mein bolo 'warned them not to feed'."
+   }
+  },
+  "70": {
+   "why": "'Advise' ke turant baad person aata hai, phir 'to' aur simple form: my uncle advised us to book.",
+   "wrong": {
+    "A": "'advised us' ke baad 'to' aur simple form lagao: 'to book'.",
+    "B": "'Advise' ke turant baad person aata hai, beech mein 'to' nahin: 'advised us'.",
+    "C": "'Suggest' ke baad kabhi person aur 'to' nahin aata. 'us' aur 'to' ke saath 'advised' lagao."
+   }
+  },
+  "71": {
+   "why": "Hum kisi wajah ko problem ke liye 'blame' karte hain. Delay mausam ki wajah se hui: the airline blamed the bad weather 'for' the delay.",
+   "wrong": {
+    "A": "'Blame' ke saath 'for' lagta hai, 'of' nahin. (Accuse someone of something hota hai.) Bolo 'blamed the weather for the delay'.",
+    "C": "'on' baat ko ulta kar deta hai: 'blame a problem on a cause'. Yahan weather wajah hai, isliye 'for' lagao."
+   }
+  },
+  "72": {
+   "why": "'Let's' sabke liye idea deta hai, isliye 'suggest' aur '-ing' form lagao: he suggested taking the toy train.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'suggested taking', ya 'suggested that we take'.",
+    "B": "'offered' matlab woh aapke liye kuch karne ko taiyaar tha. 'Let's' sabke liye idea deta hai.",
+    "C": "'Tell' ke turant baad person chahiye, aur 'Let's' ek idea hai, isliye 'suggested' lagao."
+   }
+  },
+  "73": {
+   "why": "'Agree' matlab kuch karne ke liye haan bolna, aur iske baad 'to' aur simple form aata hai: 'agreed to lower'.",
+   "wrong": {
+    "B": "'lowering' 'agree' ke baad nahin aata. 'Agree' ke baad 'to' lagta hai: 'agreed to lower'.",
+    "C": "'Agree' ke baad kaam ke liye 'for' nahin aata. Bolo 'agreed to lower'."
+   }
+  },
+  "74": {
+   "why": "'Remind' ke turant baad person aata hai, phir 'to' aur simple form: Mum reminded me to keep the bill.",
+   "wrong": {
+    "A": "'keeping' 'reminded me' ke baad nahin aata. 'to' aur simple form lagao: 'to keep'.",
+    "C": "'keep' akela 'reminded me' ke baad nahin aa sakta. Pehle 'to' lagao: 'to keep'."
+   }
+  },
+  "75": {
+   "why": "'Offer' matlab kehna ki main yeh karne ko taiyaar hoon, aur iske baad 'to' aata hai: my friend offered to lend me money.",
+   "wrong": {
+    "A": "'lending' 'offer' ke baad nahin aata. 'Offer' ke baad 'to' lagta hai: 'offered to lend'.",
+    "B": "'Offer' ke baad 'for' nahin aata. Bolo 'offered to lend'."
+   }
+  },
+  "76": {
+   "why": "Request ke liye 'ask' ke baad person, phir 'to' aur simple form aata hai: the bank asked customers to update.",
+   "wrong": {
+    "A": "'bank' theek hai: bank ne hi request ki. 'customers' ke baad wala word dekho.",
+    "B": "'asked' request ke liye sahi verb hai. 'customers' ke baad aane wala word dekho.",
+    "D": "'details' theek hai: ek se zyada detail. 'customers' ke baad wala word dekho."
+   }
+  },
+  "77": {
+   "why": "'Persuade' matlab kisi ko samjha-bujhakar manana. Iske baad person, phir 'to': 'persuaded my mother to buy'.",
+   "wrong": {
+    "A": "'buying' 'persuaded my mother' ke baad nahin aata. 'to' aur simple form lagao: 'to buy'.",
+    "C": "'Persuade' ke baad kaam ke liye 'for' nahin aata. Bolo 'persuaded my mother to buy'."
+   }
+  },
+  "78": {
+   "why": "Pehle kiye kaam ka afsos ho to 'regret' ke baad '-ing' form aata hai: Nisha regretted buying the phone, yaani use afsos hai ki usne phone liya.",
+   "wrong": {
+    "A": "Kiye hue kaam ka afsos ho to 'regret' ke baad '-ing' aata hai: 'regretted buying'.",
+    "B": "'Regret' ke baad 'for' nahin aata. Bolo 'regretted buying'."
+   }
+  },
+  "79": {
+   "why": "Kisi baat ko zor dekar kehne ke liye 'insist that' lagta hai: the customer insisted that he had already paid.",
+   "wrong": {
+    "B": "'Insist on' ke baad koi cheez ya '-ing' form aata hai (insisted on a refund). Poore idea se pehle 'that' lagao.",
+    "C": "'Insist' ke baad 'to' nahin aata. 'he' wale poore idea se pehle 'that' lagao."
+   }
+  },
+  "80": {
+   "why": "'Explain' ke turant baad person nahin aata. Bolo 'explained why', ya 'explained to us why'.",
+   "wrong": {
+    "A": "'accountant' theek hai: yahi samjha rahi hai. 'explained' ke turant baad wala word dekho.",
+    "B": "'explained' yahan sahi verb hai. Dikkat iske turant baad wale word mein hai.",
+    "D": "'higher' theek hai: yeh amount ki tulna karta hai. 'explained' ke baad wala word dekho."
+   }
+  },
+  "81": {
+   "why": "'Advise' ke baad person, phir 'to' aur verb ka simple form aata hai: the doctor advised Sunita to drink.",
+   "wrong": {
+    "A": "'drinking' 'advised Sunita' ke baad nahin aata. 'to' aur simple form lagao: 'to drink'.",
+    "B": "'drink' akela 'advised Sunita' ke baad nahin aa sakta. Pehle 'to' lagao: 'to drink'."
+   }
+  },
+  "82": {
+   "why": "'Promise' matlab kehna ki main pakka karunga, aur iske baad 'to' aur simple form aata hai: 'promised to take'.",
+   "wrong": {
+    "B": "'taking' 'promise' ke baad nahin aata. 'Promise' ke baad 'to' lagta hai: 'promised to take'.",
+    "C": "'Promise' ke baad 'for' nahin aata. Bolo 'promised to take'."
+   }
+  },
+  "83": {
+   "why": "'Encourage' ke baad person, phir 'to' aur verb ka simple form aata hai: 'encouraged us to breathe'.",
+   "wrong": {
+    "A": "'breathing' 'encouraged us' ke baad nahin aata. 'to' aur simple form lagao: 'to breathe'.",
+    "C": "'breathe' akela 'encouraged us' ke baad nahin aa sakta. Pehle 'to' lagao: 'to breathe'."
+   }
+  },
+  "84": {
+   "why": "Hum kisi wajah ko problem ke liye 'blame' karte hain: Dr Joseph blamed my late nights 'for' my headaches.",
+   "wrong": {
+    "A": "'blamed' yahan sahi verb hai. 'nights' ke baad wala chhota word dekho.",
+    "B": "'nights' theek hai: ek se zyada raat. Iske baad wala chhota word dekho.",
+    "D": "'headaches' theek hai: yeh problem ka naam hai. 'my headaches' se pehle wala chhota word dekho."
+   }
+  },
+  "85": {
+   "why": "'Admit' matlab maan lena ki haan, maine kiya. Iske baad '-ing' form aata hai: Aarti admitted skipping her medicine.",
+   "wrong": {
+    "B": "'to skip' 'admit' ke baad nahin aata. 'Admit' ke baad '-ing' form aata hai: 'admitted skipping'.",
+    "C": "'Admit' ke baad 'for' nahin aata. Bolo 'admitted skipping'."
+   }
+  },
+  "86": {
+   "why": "'Suggest' ke baad 'that' aur poora idea aa sakta hai: 'suggested that I run'. Iske baad person aur 'to' kabhi nahin aata.",
+   "wrong": {
+    "A": "'Suggest' ke baad kabhi person aur 'to' nahin aata. Bolo 'suggested that I run'.",
+    "B": "'Suggest' ke turant baad 'me' nahin aa sakta. Bolo 'suggested running', ya 'suggested that I run'.",
+    "C": "'to run' 'suggest' ke baad nahin aata. '-ing' lagao ('suggested running') ya 'that I run'."
+   }
+  },
+  "87": {
+   "why": "'thank someone for' ke baad verb '-ing' leta hai, 'be' bhi: I thanked the nurse for being so patient.",
+   "wrong": {
+    "A": "'to be' 'thank' ke baad nahin aata. 'Thank someone for', phir '-ing': 'for being'.",
+    "B": "'for' ke baad verb ko '-ing' chahiye, 'be' ko bhi: 'for being'."
+   }
+  },
+  "88": {
+   "why": "'Deny' matlab kehna ki maine nahin kiya. Iske baad '-ing' form aata hai: he denied skipping his medicine.",
+   "wrong": {
+    "A": "'admitted skipping' matlab usne maana ki haan, usne dawa chhodi. Yeh ulta hai.",
+    "B": "'regretted skipping' matlab usne dawa chhodi aur ab use afsos hai.",
+    "C": "'apologised for skipping' matlab usne sorry bola, yaani usne dawa chhodi thi."
+   }
+  },
+  "89": {
+   "why": "Request ke liye 'ask' ke baad log, phir 'to' aur simple form aata hai: 'asked the farmers to meet'.",
+   "wrong": {
+    "A": "'meeting' 'asked the farmers' ke baad nahin aata. 'to' aur simple form lagao: 'to meet'.",
+    "C": "'meet' akela 'asked the farmers' ke baad nahin aa sakta. Pehle 'to' lagao: 'to meet'."
+   }
+  },
+  "90": {
+   "why": "'Decide' ke baad 'to' aur verb ka simple form aata hai: my uncle decided to grow wheat.",
+   "wrong": {
+    "A": "'growing' 'decide' ke baad nahin aata. 'Decide' ke baad 'to' lagta hai: 'decided to grow'.",
+    "B": "'Decide' ke baad kaam ke liye 'for' nahin aata. Bolo 'decided to grow'."
+   }
+  },
+  "91": {
+   "why": "'Advise' ke baad person, phir 'to' aur verb ka simple form aata hai: the vet advised Gopal to give.",
+   "wrong": {
+    "B": "'giving' 'advised Gopal' ke baad nahin aata. 'to' aur simple form lagao: 'to give'.",
+    "C": "'give' akela 'advised Gopal' ke baad nahin aa sakta. Pehle 'to' lagao: 'to give'."
+   }
+  },
+  "92": {
+   "why": "Verb se pehle 'invite' ke baad person, phir 'to' aata hai: the school invited the parents to join the function.",
+   "wrong": {
+    "A": "'school' theek hai: school ne hi invite bheja. 'parents' ke baad wala word dekho.",
+    "B": "'invited' yahan sahi verb hai. the parents ke baad wala chhota word dekho.",
+    "D": "'function' theek hai: yeh event ka naam hai. 'parents' ke baad wala word dekho."
+   }
+  },
+  "93": {
+   "why": "'Recommend' ke turant baad '-ing' form aata hai: the officer recommended using less water.",
+   "wrong": {
+    "A": "'to use' 'recommend' ke baad nahin aata. '-ing' form lagao: 'recommended using'.",
+    "C": "'Recommend' ke baad 'for' nahin aata. Turant '-ing' form lagao: 'recommended using'."
+   }
+  },
+  "94": {
+   "why": "'Remind' ke turant baad person aata hai, phir 'to' aur simple form: Grandpa reminded me to feed the goats.",
+   "wrong": {
+    "A": "'reminded me' ke baad 'to' aur simple form lagao: 'to feed'.",
+    "B": "'Remind' ke turant baad person aata hai, beech mein 'to' nahin: 'reminded me'.",
+    "C": "'Remind' ke baad kaam ke liye 'for' nahin aata. Bolo 'reminded me to feed'."
+   }
+  },
+  "95": {
+   "why": "'Apologise' ke baad person se pehle to, phir wajah ke liye 'for' aur '-ing' form: apologised to his neighbour for parking.",
+   "wrong": {
+    "A": "'to park' wajah nahin batata. 'apologised to his neighbour' ke baad bolo 'for parking'.",
+    "C": "'Apologise' ke saath 'for' lagta hai, 'of' nahin. Bolo 'apologised to his neighbour for parking'."
+   }
+  },
+  "96": {
+   "why": "'I will not' kuch karne se mana karta hai, isliye 'refuse' lagao, jiske baad 'to' aata hai: he refused to allow plastic bags.",
+   "wrong": {
+    "A": "'denied allowing' matlab usne kaha ki usne pehle allow nahin kiya tha. Yeh aage ki baat hai.",
+    "B": "'agreed to allow' matlab usne plastic bags ke liye haan kaha. Yeh ulta hai.",
+    "C": "'allowing' 'refuse' ke baad nahin aata. 'Refuse' ke baad 'to' lagta hai: 'refused to allow'."
+   }
+  }
+ }
+}

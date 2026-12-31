@@ -1,0 +1,1737 @@
+{
+ "id": "too-enough",
+ "topic": {
+  "title": "Too and Enough",
+  "summary": "too hot to drink, old enough to vote"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "'Too' before a describing word means more than is good or needed, so there is a problem: The chai is too hot to drink means I can't drink it now. 'Too' is not praise. For something good, say 'very': The film was very good."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "'Enough' means as much as needed. It comes after a describing word ('old enough', 'fast enough') but before a naming word ('enough money', 'enough time'). 'Not ... enough' means less than needed: He isn't tall enough."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "too + hot, late, heavy, expensive (+ to + the action) → This bag is too heavy to lift."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "old, tall, fast + enough (+ to + the action) → Meera is old enough to vote."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "enough + money, time, chairs → We don't have enough chairs for everyone."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "'Too much' goes before things we don't count ('too much sugar', 'too much noise'). 'Too many' goes before things we count ('too many people', 'too many cars'). Before a describing word, use 'too' alone: 'too hot', not 'too much hot'."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "This chai is too hot to drink."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "My little brother isn't old enough to drive."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "There are too many people on this bus."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Do we have enough rice for dinner?"
+  },
+  {
+   "n": 11,
+   "type": "tip",
+   "en": "Don't say 'The film was too good' to praise it. Say 'The film was very good'. 'Too' always hints at a problem: 'too good to be true'."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Enough goes after the describing word: say 'old enough', not 'enough old'. And check the meaning: 'too short to reach the shelf' makes sense, 'too tall to reach the shelf' does not."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "This chai is ___ hot to drink right now.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "'To drink right now' shows a problem: it is hotter than you can drink, so we use 'too'.",
+   "wrong": {
+    "B": "'very hot' just means a lot of heat. It doesn't say you can't drink it; for a problem, use 'too'.",
+    "C": "'enough' goes after the describing word ('hot enough'), and here the heat is a problem."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "There is ___ salt in the dal; I can't eat it.",
+   "options": [
+    "too much",
+    "too many",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "Salt is something we don't count, and 'I can't eat it' shows a problem: 'too much salt'.",
+   "wrong": {
+    "B": "'too many' is for things we count, like onions. Salt is not counted.",
+    "C": "'enough salt' means the right amount, but 'I can't eat it' shows a problem."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Is the water hot ___ for the pasta?",
+   "options": [
+    "enough",
+    "too",
+    "very"
+   ],
+   "answer": "A",
+   "why": "'Enough' comes after the describing word and means as much as needed: is it 'hot enough'?",
+   "wrong": {
+    "B": "'too' can't come after 'hot' here. To ask about the right amount, say 'hot enough'.",
+    "C": "'very' goes before 'hot' ('very hot'), and it doesn't ask about the right amount."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The rotis are enough soft for Dadi.",
+    "The rotis are soft enough for Dadi.",
+    "The rotis are too soft enough for Dadi."
+   ],
+   "answer": "B",
+   "why": "'Enough' comes after the describing word: 'soft enough'. It means they are as soft as she needs.",
+   "wrong": {
+    "A": "'enough soft' puts 'enough' first. With a describing word, 'enough' comes after: 'soft enough'.",
+    "C": "'too' and 'enough' can't go together. Say 'soft enough'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "We don't have ___ for twenty guests.",
+   "options": [
+    "enough plates",
+    "plates enough",
+    "too plates"
+   ],
+   "answer": "A",
+   "why": "Before a naming word, 'enough' comes first: 'enough plates'. It means as many as we need.",
+   "wrong": {
+    "B": "'plates enough' puts 'enough' after the naming word. Say 'enough plates'.",
+    "C": "'too' can't go straight before a naming word. We say 'too many plates', or 'enough plates'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meera added too many sugar, so the halwa is very sweet.",
+   "options": [
+    "too",
+    "many",
+    "sugar",
+    "sweet"
+   ],
+   "answer": "B",
+   "why": "Sugar is something we don't count, so we say 'too much sugar', not 'too many sugar'.",
+   "wrong": {
+    "A": "'too' is fine: it shows more than needed. Look at the word after it.",
+    "C": "'sugar' is fine: it is what she added. Check the word before it.",
+    "D": "'sweet' is fine: it says how the halwa tastes. Look at 'too many'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "This pot is too small ___ all the rice.",
+   "options": [
+    "for hold",
+    "to hold",
+    "holding"
+   ],
+   "answer": "B",
+   "why": "After 'too' and a describing word, the action comes with 'to': 'too small to hold'.",
+   "wrong": {
+    "A": "'for' goes before a person or thing ('for us'). Before an action, use 'to': 'to hold'.",
+    "C": "After 'too small', the action needs 'to': 'to hold', not 'holding'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence praises the biryani?",
+   "options": [
+    "The biryani was too good.",
+    "The biryani was too much good.",
+    "The biryani was too spicy to eat.",
+    "The biryani was very good."
+   ],
+   "answer": "D",
+   "why": "'Very' means a lot, so 'very good' is praise. 'Too' means more than needed, so it points to a problem.",
+   "wrong": {
+    "A": "'too good' sounds like a problem in standard English. To praise, say 'very good'.",
+    "B": "'too much' goes before naming words ('too much oil'). To praise, say 'very good'.",
+    "C": "'too spicy to eat' shows a problem: you couldn't eat it."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This video file is ___ big to send on WhatsApp.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "'To send on WhatsApp' shows a problem: the file is bigger than WhatsApp allows, so 'too big'.",
+   "wrong": {
+    "B": "'very big' just means a lot. To show you can't send it, use 'too'.",
+    "C": "'enough' goes after 'big' ('big enough') and means the right size, not a problem."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My old phone isn't fast ___ for this game.",
+   "options": [
+    "too",
+    "enough",
+    "very"
+   ],
+   "answer": "B",
+   "why": "'Isn't ... enough' means less than needed. 'Enough' goes after the describing word: 'fast enough'.",
+   "wrong": {
+    "A": "'too' can't come after 'fast' here. With isn't, say 'fast enough'.",
+    "C": "'very' can't come after 'fast'. Say 'fast enough'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I get ___ notifications; I can't focus on my work.",
+   "options": [
+    "too many",
+    "enough",
+    "too much"
+   ],
+   "answer": "A",
+   "why": "Notifications can be counted, and 'I can't focus' shows a problem: 'too many notifications'.",
+   "wrong": {
+    "B": "'enough' means the right number, but 'I can't focus' shows a problem.",
+    "C": "'too much' is for things we don't count, like noise. Notifications are counted."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My laptop is enough powerful for coding.",
+    "My laptop is powerful enough for coding.",
+    "My laptop is too much powerful for coding."
+   ],
+   "answer": "B",
+   "why": "'Enough' comes after the describing word: 'powerful enough'. It means as powerful as coding needs.",
+   "wrong": {
+    "A": "'enough powerful' puts 'enough' first. With a describing word, it comes after: 'powerful enough'.",
+    "C": "'too much' goes before naming words ('too much data'). Before powerful, it can't be used."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Your password is ___ short to be safe.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "'To be safe' shows a problem: it is shorter than a safe password, so we say 'too short'.",
+   "wrong": {
+    "B": "'very short' just means a lot. To show it isn't safe, use 'too'.",
+    "C": "'enough' goes after 'short' ('short enough'), and it means the right amount, not a problem."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Do you have ___ to finish the coding test?",
+   "options": [
+    "too many time",
+    "enough of time",
+    "enough time"
+   ],
+   "answer": "C",
+   "why": "Before a naming word, 'enough' comes straight before it, with no 'of': 'enough time'.",
+   "wrong": {
+    "A": "'too many' is for things we count. Time is not counted, and here we ask about the right amount.",
+    "B": "'enough of' needs 'the', 'this' or 'my' after it ('enough of my time'). Say 'enough time'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "The robot's arm isn't long ___ the top shelf.",
+   "options": [
+    "enough reach",
+    "enough to reach",
+    "too to reach"
+   ],
+   "answer": "B",
+   "why": "After 'long enough', the action comes with 'to': 'long enough to reach'.",
+   "wrong": {
+    "A": "'enough reach' is missing 'to'. Say 'long enough to reach'.",
+    "C": "'too to' can't go together. With isn't, use 'long enough to reach'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence means the laptop can't run the software?",
+   "options": [
+    "The laptop is too slow to run the software.",
+    "The laptop is fast enough to run the software.",
+    "The laptop is slow, but it runs the software."
+   ],
+   "answer": "A",
+   "why": "'Too slow to run' means it is slower than needed, so it can't run the software.",
+   "wrong": {
+    "B": "'fast enough to run' means it can run the software.",
+    "C": "'but it runs the software' says it can run it, even if slowly."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Aditi spoke ___ softly; the panel couldn't hear her answers.",
+   "options": [
+    "enough",
+    "much",
+    "too"
+   ],
+   "answer": "C",
+   "why": "'Couldn't hear' shows a problem: she spoke more softly than was right, so 'too softly'.",
+   "wrong": {
+    "A": "'enough' goes after 'softly' ('softly enough') and means the right amount.",
+    "B": "'much' can't go before 'softly' alone. For a problem, say 'too softly'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Your résumé is ___ long for a fresher; keep it to one page.",
+   "options": [
+    "enough",
+    "too",
+    "too much"
+   ],
+   "answer": "B",
+   "why": "'Keep it to one page' shows a problem: it is longer than needed, so 'too long'.",
+   "wrong": {
+    "A": "'enough' would come after 'long' and mean the right length. Here the length is a problem.",
+    "C": "'too much' goes before a naming word ('too much text'). Before long, just say 'too'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I am not ___ for this sales job; I have never worked in sales.",
+   "options": [
+    "experienced enough",
+    "enough experienced",
+    "too much experienced"
+   ],
+   "answer": "A",
+   "why": "'Enough' comes after the describing word: 'experienced enough'. 'Not ... enough' means less than needed.",
+   "wrong": {
+    "B": "'enough experienced' puts 'enough' first. It comes after: 'experienced enough'.",
+    "C": "'too much' goes before naming words ('too much work'). Here we mean less than needed: 'experienced enough'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? There were too much candidates for only two jobs.",
+   "options": [
+    "were",
+    "too",
+    "much",
+    "candidates"
+   ],
+   "answer": "C",
+   "why": "Candidates can be counted, so we say 'too many candidates', not 'too much'.",
+   "wrong": {
+    "A": "'were' is fine: candidates are more than one. Look at the word before 'candidates'.",
+    "B": "'too' is fine: it shows more than needed. Check the word after it.",
+    "D": "'candidates' is fine: they are the people. Look at the word before it."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Ravi is 19, so he is ___ to apply; the job is for people over 21.",
+   "options": [
+    "old enough",
+    "enough young",
+    "too young"
+   ],
+   "answer": "C",
+   "why": "Ravi is younger than the job needs, and that is a problem, so he is 'too young to apply'.",
+   "wrong": {
+    "A": "'old enough' means he can apply, but 19 is under 21.",
+    "B": "'enough young' puts 'enough' first. And his age is a problem here, so say 'too young'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I can't take this job; the office is ___ far from my home to travel every day.",
+   "options": [
+    "enough",
+    "too",
+    "very"
+   ],
+   "answer": "B",
+   "why": "'To travel every day' shows a problem: it is farther than you can manage, so 'too far'.",
+   "wrong": {
+    "A": "'enough' goes after 'far' ('far enough') and means the right distance, not a problem.",
+    "C": "'very far' just means a long way. To show you can't travel daily, use 'too'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which sentence says Neha was right for the role?",
+   "options": [
+    "Neha was skilled enough for the role.",
+    "Neha was too nervous to answer well.",
+    "Neha wasn't confident enough for the role."
+   ],
+   "answer": "A",
+   "why": "'Skilled enough' means she had as much skill as the role needed.",
+   "wrong": {
+    "B": "'too nervous to answer well' shows a problem in her interview.",
+    "C": "'wasn't confident enough' means less confidence than needed, a problem."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Kiran is too smart to crack the case study round.",
+    "Kiran is enough smart to crack the case study round.",
+    "Kiran is smart enough to crack the case study round."
+   ],
+   "answer": "C",
+   "why": "'Smart enough to crack' means Kiran has as much skill as needed, so Kiran can do it.",
+   "wrong": {
+    "A": "'too smart to crack' says being smart stops Kiran, which makes no sense.",
+    "B": "'enough smart' puts 'enough' first. It comes after: 'smart enough'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "It is ___ cold on Mars for people to live there without a space suit.",
+   "options": [
+    "very",
+    "too",
+    "enough"
+   ],
+   "answer": "B",
+   "why": "'For people to live there' shows a problem: it is colder than people can bear, so 'too cold'.",
+   "wrong": {
+    "A": "'very cold' just means a lot of cold. To show people can't live there, use 'too'.",
+    "C": "'enough' goes after 'cold' ('cold enough') and means the right amount."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The seeds didn't get ___ water, so they didn't grow.",
+   "options": [
+    "enough",
+    "too",
+    "too many"
+   ],
+   "answer": "A",
+   "why": "Before a naming word, 'enough' means as much as needed. They got less, so they didn't grow.",
+   "wrong": {
+    "B": "'too' can't go straight before 'water'. For less than needed, say 'not enough water'.",
+    "C": "'too many' is for things we count. Water is not counted."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Sun is ___ bright to look at directly.",
+   "options": [
+    "very",
+    "enough",
+    "too"
+   ],
+   "answer": "C",
+   "why": "'To look at directly' shows a problem: it is brighter than our eyes can take, so 'too bright'.",
+   "wrong": {
+    "A": "'very bright' just means a lot of light. To show you can't look at it, use 'too'.",
+    "B": "'enough' goes after 'bright' ('bright enough') and means the right amount."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The ice isn't enough thick to walk on.",
+    "The ice isn't thick enough to walk on.",
+    "The ice is too much thin to walk on."
+   ],
+   "answer": "B",
+   "why": "'Enough' comes after the describing word: 'thick enough'. 'Not thick enough' means thinner than is safe.",
+   "wrong": {
+    "A": "'enough thick' puts 'enough' first. With a describing word, 'enough' comes after: 'thick enough'.",
+    "C": "'too much' goes before naming words ('too much water'). Before thin, just say 'too'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "There are ___ stars in the sky; nobody can count them all.",
+   "options": [
+    "too many",
+    "too much",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "Stars can be counted, and 'nobody can count them all' shows more than we can manage: 'too many'.",
+   "wrong": {
+    "B": "'too much' is for things we don't count, like light. Stars are counted.",
+    "C": "'enough stars' means the right number, but the sentence says there are more than we can count."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The sample was too much small to see without a microscope.",
+   "options": [
+    "sample",
+    "too",
+    "much",
+    "small"
+   ],
+   "answer": "C",
+   "why": "Before a describing word like small, use 'too' alone: 'too small'. 'Too much' goes before naming words.",
+   "wrong": {
+    "A": "'sample' is fine: it is the thing we look at. Check the words before 'small'.",
+    "B": "'too' is fine: it shows the problem. Look at the word after it.",
+    "D": "'small' is fine: it describes the sample. Check the word before it."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "This school telescope isn't ___ to show Saturn's rings clearly.",
+   "options": [
+    "enough powerful",
+    "very powerful",
+    "powerful enough"
+   ],
+   "answer": "C",
+   "why": "'Not ... enough' means less than needed, and 'enough' comes after the describing word: 'powerful enough'.",
+   "wrong": {
+    "A": "'enough powerful' puts 'enough' first. It comes after: 'powerful enough'.",
+    "B": "'very powerful' just describes it. With 'to show', use 'enough': 'powerful enough to show'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence makes sense?",
+   "options": [
+    "Bacteria are too big to see without a microscope.",
+    "Bacteria are too small to see without a microscope.",
+    "Bacteria are enough small to see without a microscope."
+   ],
+   "answer": "B",
+   "why": "'Too small to see' means they are smaller than our eyes can see, so we need a microscope.",
+   "wrong": {
+    "A": "'too big to see' says their size stops us seeing them, but big things are easy to see.",
+    "C": "'enough small' puts 'enough' first, and 'small enough to see' would mean we can see them."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The ball was ___ high for the fielder to catch.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "'For the fielder to catch' shows a problem: it was higher than he could reach, so 'too high'.",
+   "wrong": {
+    "B": "'very high' just means a lot. To show he couldn't catch it, use 'too'.",
+    "C": "'enough' goes after 'high' ('high enough') and means the right height, not a problem."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our team didn't score ___ runs to win the match.",
+   "options": [
+    "too",
+    "too much",
+    "enough"
+   ],
+   "answer": "C",
+   "why": "Before a naming word like runs, 'enough' means as many as needed. They scored fewer, so they lost.",
+   "wrong": {
+    "A": "'too' can't go straight before 'runs'. For fewer than needed, say 'not enough runs'.",
+    "B": "'too much' is for things we don't count. Runs are counted, and here we need 'enough'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "There were ___ people at the stadium gate; we couldn't find our friends.",
+   "options": [
+    "too much",
+    "too many",
+    "enough"
+   ],
+   "answer": "B",
+   "why": "People can be counted, and 'couldn't find our friends' shows a problem: 'too many people'.",
+   "wrong": {
+    "A": "'too much' is for things we don't count, like noise. People are counted.",
+    "C": "'enough people' means the right number, but the sentence shows a problem."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? There is too many dew on the ground tonight.",
+   "options": [
+    "is",
+    "too",
+    "many",
+    "dew"
+   ],
+   "answer": "C",
+   "why": "Dew is something we don't count, so we say 'too much dew', not 'too many'.",
+   "wrong": {
+    "A": "'is' is fine: dew is one mass, not many things. Look at the word before 'dew'.",
+    "B": "'too' is fine: it shows more than is good for the bowlers. Check the word after it.",
+    "D": "'dew' is fine: it is the wet layer on the grass. Look at the word before it."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Aman is strong enough to bowl ten overs.",
+    "Aman is enough strong to bowl ten overs.",
+    "Aman is too strong to bowl ten overs."
+   ],
+   "answer": "A",
+   "why": "'Strong enough to bowl' means he has the strength needed. 'Enough' comes after the describing word.",
+   "wrong": {
+    "B": "'enough strong' puts 'enough' first. It comes after: 'strong enough'.",
+    "C": "'too strong to bowl' says strength stops him bowling, which makes no sense."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The pitch was flat, so 120 runs were not ___ to win.",
+   "options": [
+    "too",
+    "too many",
+    "enough"
+   ],
+   "answer": "C",
+   "why": "'Not enough' means less than needed: 120 runs were fewer than the team needed to win.",
+   "wrong": {
+    "A": "'not too' needs a describing word after it, and here we mean less than needed.",
+    "B": "'too many' would mean more than needed, but 120 was fewer."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which sentence means the umpires stopped play?",
+   "options": [
+    "The light was good enough to play in.",
+    "The light was too poor to play in.",
+    "The light was very poor, but they played on."
+   ],
+   "answer": "B",
+   "why": "'Too poor to play in' means the light was worse than needed, so play had to stop.",
+   "wrong": {
+    "A": "'good enough to play in' means they could keep playing.",
+    "C": "'but they played on' says play did not stop."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The boundary was too near for him to clear.",
+    "The boundary was enough far for him to clear.",
+    "The boundary was too much far for him to clear.",
+    "The boundary was too far for him to clear."
+   ],
+   "answer": "D",
+   "why": "'Too far for him to clear' means the boundary was farther than he could hit the ball.",
+   "wrong": {
+    "A": "'too near' says being near stops him clearing it, which makes no sense.",
+    "B": "'enough far' puts 'enough' first. It comes after: 'far enough'.",
+    "C": "'too much' goes before naming words. Before far, just say 'too'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The hostel room is ___ small for three students.",
+   "options": [
+    "too",
+    "enough",
+    "too much"
+   ],
+   "answer": "A",
+   "why": "'For three students' shows a problem: the room is smaller than three people need, so 'too small'.",
+   "wrong": {
+    "B": "'enough' goes after 'small' ('small enough'), and it means the right size.",
+    "C": "'too much' goes before naming words ('too much noise'). Before small, just say 'too'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Are your marks high ___ for admission to this college?",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "C",
+   "why": "'Enough' after 'high' asks if they are as high as the college needs: 'high enough'.",
+   "wrong": {
+    "A": "'too' can't come after 'high' here. To ask about the right level, say 'high enough'.",
+    "B": "'very' can't come after 'high'. Say 'high enough'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I have ___ assignments this week; I can't finish them all.",
+   "options": [
+    "enough",
+    "too many",
+    "too much"
+   ],
+   "answer": "B",
+   "why": "Assignments can be counted, and 'I can't finish them all' shows a problem: 'too many'.",
+   "wrong": {
+    "A": "'enough' means the right number, but 'I can't finish them' shows a problem.",
+    "C": "'too much' is for things we don't count, like work. Assignments are counted."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? We don't have enough of chairs for the fest.",
+   "options": [
+    "have",
+    "enough",
+    "of",
+    "chairs"
+   ],
+   "answer": "C",
+   "why": "Before a naming word, 'enough' comes straight before it, with no 'of': 'enough chairs'.",
+   "wrong": {
+    "A": "'have' is fine after don't. Look at the words before 'chairs'.",
+    "B": "'enough' is fine before chairs. Check the small word after it.",
+    "D": "'chairs' is fine: they are what's missing. Look at the word before it."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "The professor spoke ___ fast for us to take notes.",
+   "options": [
+    "too",
+    "enough",
+    "very"
+   ],
+   "answer": "A",
+   "why": "'For us to take notes' shows a problem: he spoke faster than we could write, so 'too fast'.",
+   "wrong": {
+    "B": "'enough' goes after 'fast' ('fast enough') and means the right speed.",
+    "C": "'very fast' just means a lot. To show we couldn't take notes, use 'too'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The fest was too good; everyone loved it.",
+    "The fest was enough good; everyone loved it.",
+    "The fest was very good; everyone loved it."
+   ],
+   "answer": "C",
+   "why": "'Everyone loved it' is praise, and 'very' means a lot: 'very good'. 'Too' means more than needed.",
+   "wrong": {
+    "A": "'too good' sounds like a problem in standard English. For praise, say 'very good'.",
+    "B": "'enough good' puts 'enough' first, and 'good enough' means only just OK."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence means the hall can't hold all the students?",
+   "options": [
+    "The hall is big enough for all the students.",
+    "The hall isn't big enough for all the students.",
+    "The hall is very big, so all the students fit."
+   ],
+   "answer": "B",
+   "why": "'Isn't big enough' means smaller than needed, so not all the students fit.",
+   "wrong": {
+    "A": "'big enough' means it has room for everyone.",
+    "C": "'so all the students fit' says the hall can hold them."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Our classmate Kavya is ___ to get a driving licence; she turned 18 last month.",
+   "options": [
+    "too old",
+    "enough old",
+    "too young",
+    "old enough"
+   ],
+   "answer": "D",
+   "why": "She turned 18, the age you need, so she is 'old enough'. 'Enough' comes after 'old'.",
+   "wrong": {
+    "A": "'too old' says her age stops her, but there is no top age for a licence.",
+    "B": "'enough old' puts 'enough' first. It comes after: 'old enough'.",
+    "C": "'too young' means under the age needed, but she is already 18."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "I have ___ work today to take a long lunch break.",
+   "options": [
+    "too much",
+    "too many",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "Work is something we don't count, and 'to take a long lunch break' shows a problem: 'too much work'.",
+   "wrong": {
+    "B": "'too many' is for things we count, like emails. Work is not counted.",
+    "C": "'enough work' means the right amount; it doesn't explain why you can't take a break."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "My salary isn't high ___ to rent a flat in Mumbai.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "C",
+   "why": "'Isn't ... enough' means less than needed. 'Enough' comes after the describing word: 'high enough'.",
+   "wrong": {
+    "A": "'too' can't come after 'high' here. For less than needed, say 'isn't high enough'.",
+    "B": "'very' can't come after 'high'. Say 'high enough'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The deadline is ___ close for us to finish the full report.",
+   "options": [
+    "very",
+    "too",
+    "enough"
+   ],
+   "answer": "B",
+   "why": "'For us to finish' shows a problem: the deadline is nearer than we need, so 'too close'.",
+   "wrong": {
+    "A": "'very close' just means soon. To show we can't finish, use 'too'.",
+    "C": "'enough' goes after 'close' ('close enough') and means the right distance, not a problem."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The new intern is too much shy to speak in meetings.",
+   "options": [
+    "intern",
+    "too",
+    "much",
+    "speak"
+   ],
+   "answer": "C",
+   "why": "Before a describing word like shy, use 'too' alone: 'too shy'. 'Too much' goes before naming words.",
+   "wrong": {
+    "A": "'intern' is fine: he is the person. Check the words before 'shy'.",
+    "B": "'too' is fine: being shy is a problem here. Look at the word after it.",
+    "D": "'speak' is fine after to. Look at the word before 'shy'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "We don't have ___ staff for the night shift, so two people must stay late.",
+   "options": [
+    "enough",
+    "too",
+    "enough of"
+   ],
+   "answer": "A",
+   "why": "Before a naming word like staff, 'enough' means as many as needed. Two must stay late, so there's a lack.",
+   "wrong": {
+    "B": "'too' can't go straight before 'staff'. For a lack, say 'not enough staff'.",
+    "C": "'enough of' needs 'the', 'our' or 'this' after it ('enough of our staff'). Say 'enough staff'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Priya is enough experienced to lead the team.",
+    "Priya is too experienced enough to lead the team.",
+    "Priya is experienced enough to lead the team."
+   ],
+   "answer": "C",
+   "why": "'Experienced enough to lead' means she has as much experience as the job needs.",
+   "wrong": {
+    "A": "'enough experienced' puts 'enough' first. It comes after: 'experienced enough'.",
+    "B": "'too' and 'enough' can't go together. Say 'experienced enough'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence makes sense?",
+   "options": [
+    "The office is too near to walk to, so I take the bus.",
+    "The office is too far to walk to, so I take the bus.",
+    "The office is near enough to walk to, so I take the bus."
+   ],
+   "answer": "B",
+   "why": "'Too far to walk to' means it is farther than you can walk, so taking the bus makes sense.",
+   "wrong": {
+    "A": "'too near to walk to' says being near stops you walking, which makes no sense.",
+    "C": "'near enough to walk to' means you can walk, so the bus isn't needed."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "This laptop bag isn't ___ to hold my files and charger.",
+   "options": [
+    "big enough",
+    "too big",
+    "enough big"
+   ],
+   "answer": "A",
+   "why": "'Not ... enough' means smaller than needed, and 'enough' comes after the describing word: 'big enough'.",
+   "wrong": {
+    "B": "'isn't too big' means it is not more than needed, which doesn't explain the problem.",
+    "C": "'enough big' puts 'enough' first. It comes after: 'big enough'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "This horror film is ___ scary for small children to watch.",
+   "options": [
+    "enough",
+    "too much",
+    "too"
+   ],
+   "answer": "C",
+   "why": "'For small children to watch' shows a problem: it is scarier than they can handle, so 'too scary'.",
+   "wrong": {
+    "A": "'enough' goes after 'scary' ('scary enough') and means the right amount.",
+    "B": "'too much' goes before naming words ('too much noise'). Before scary, just say 'too'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We didn't have ___ money for the concert tickets.",
+   "options": [
+    "too",
+    "enough",
+    "too many"
+   ],
+   "answer": "B",
+   "why": "Before a naming word like money, 'enough' means as much as needed. We had less.",
+   "wrong": {
+    "A": "'too' can't go straight before 'money'. For less than needed, say 'not enough money'.",
+    "C": "'too many' is for things we count. Money is not counted, and here we mean a lack."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "There were ___ songs in the film; the story felt very slow.",
+   "options": [
+    "too many",
+    "too much",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "Songs can be counted, and 'felt very slow' shows a problem: 'too many songs'.",
+   "wrong": {
+    "B": "'too much' is for things we don't count, like music. Songs are counted.",
+    "C": "'enough songs' means the right number, but the film felt slow, a problem."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The theatre had too much people for the first show.",
+   "options": [
+    "theatre",
+    "too",
+    "much",
+    "people"
+   ],
+   "answer": "C",
+   "why": "People can be counted, so we say 'too many people', not 'too much'.",
+   "wrong": {
+    "A": "'theatre' is fine: it is the place. Look at the word before 'people'.",
+    "B": "'too' is fine: it shows more than needed. Check the word after it.",
+    "D": "'people' is fine: they are who came. Look at the word before it."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The actor is enough famous to fill any theatre.",
+    "The actor is too famous to fill any theatre.",
+    "The actor is famous enough to fill any theatre."
+   ],
+   "answer": "C",
+   "why": "'Famous enough to fill' means as famous as needed, so people come. 'Enough' goes after 'famous'.",
+   "wrong": {
+    "A": "'enough famous' puts 'enough' first. It comes after: 'famous enough'.",
+    "B": "'too famous to fill' says fame stops him filling theatres, which makes no sense."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Is the screen big ___ for everyone in the hall to see?",
+   "options": [
+    "too",
+    "enough",
+    "very"
+   ],
+   "answer": "B",
+   "why": "'Enough' after big asks if it is as big as needed: 'big enough' for everyone to see.",
+   "wrong": {
+    "A": "'too' can't come after 'big' here. To ask about the right size, say 'big enough'.",
+    "C": "'very' can't come after 'big'. Say 'big enough'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence means Arjun couldn't watch the film?",
+   "options": [
+    "Arjun was old enough to watch the film.",
+    "Arjun was very young, but he watched the film.",
+    "Arjun was enough young to watch the film.",
+    "Arjun was too young to watch the film."
+   ],
+   "answer": "D",
+   "why": "'Too young to watch' means younger than the film allows, so he couldn't watch it.",
+   "wrong": {
+    "A": "'old enough to watch' means he could watch it.",
+    "B": "'but he watched the film' says he did watch it.",
+    "C": "'enough young' puts 'enough' first, and 'young enough to watch' would mean he could."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "The concert tickets were ___ to buy, so we watched it online.",
+   "options": [
+    "too expensive for us",
+    "too much expensive for us",
+    "expensive enough for us"
+   ],
+   "answer": "A",
+   "why": "'So we watched it online' shows a problem: they cost more than we could pay, so 'too expensive'.",
+   "wrong": {
+    "B": "'too much' goes before naming words. Before expensive, just say 'too'.",
+    "C": "'expensive enough for us to buy' doesn't explain why we watched online; the price was a problem."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "This bag is ___ heavy to carry up the hill.",
+   "options": [
+    "very",
+    "enough",
+    "too"
+   ],
+   "answer": "C",
+   "why": "'To carry up the hill' shows a problem: it is heavier than you can carry, so 'too heavy'.",
+   "wrong": {
+    "A": "'very heavy' just means a lot. To show you can't carry it, use 'too'.",
+    "B": "'enough' goes after 'heavy' ('heavy enough') and means the right weight, not a problem."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "There aren't ___ seats on the bus for all of us.",
+   "options": [
+    "too",
+    "enough",
+    "much"
+   ],
+   "answer": "B",
+   "why": "'Aren't enough seats' means fewer seats than we need. 'Enough' comes before the naming word.",
+   "wrong": {
+    "A": "'too' can't go straight before 'seats'. For fewer than needed, say 'not enough seats'.",
+    "C": "'much' is for things we don't count. Seats are counted, and here we need 'enough'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "It's ___ late to catch the last bus; let's take an auto.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "'To catch the last bus' shows a problem: it is later than the bus, so 'too late'.",
+   "wrong": {
+    "B": "'very late' just means a lot. To show we can't catch the bus, use 'too'.",
+    "C": "'enough' goes after 'late' ('late enough') and means the right time, not a problem."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? There was too many luggage in the car for five people.",
+   "options": [
+    "was",
+    "too",
+    "many",
+    "luggage"
+   ],
+   "answer": "C",
+   "why": "Luggage is something we don't count, so we say 'too much luggage', not 'too many'.",
+   "wrong": {
+    "A": "'was' is fine: luggage is one mass, not many things. Look at the word before 'luggage'.",
+    "B": "'too' is fine: it shows more than the car can hold. Check the word after it.",
+    "D": "'luggage' is fine: it is the bags we carry. Look at the word before it."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Is the sea water warm ___ for a swim?",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "C",
+   "why": "'Enough' after warm asks if it is as warm as a swim needs: 'warm enough'.",
+   "wrong": {
+    "A": "'too' can't come after 'warm' here. To ask about the right amount, say 'warm enough'.",
+    "B": "'very' can't come after 'warm'. Say 'warm enough'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The hotel was too nice; we want to go again.",
+    "The hotel was very nice; we want to go again.",
+    "The hotel was enough nice; we want to go again."
+   ],
+   "answer": "B",
+   "why": "'We want to go again' is praise, and 'very' means a lot: 'very nice'. 'Too' means more than needed.",
+   "wrong": {
+    "A": "'too nice' sounds like a problem in standard English. For praise, say 'very nice'.",
+    "C": "'enough nice' puts 'enough' first, and 'nice enough' means only just OK."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence makes sense?",
+   "options": [
+    "The river was too deep to cross on foot.",
+    "The river was too shallow to cross on foot.",
+    "The river was enough deep to cross on foot."
+   ],
+   "answer": "A",
+   "why": "'Too deep to cross on foot' means it was deeper than is safe for walking, so you can't cross.",
+   "wrong": {
+    "B": "'too shallow to cross on foot' makes no sense: shallow water is easy to walk across.",
+    "C": "'enough deep' puts 'enough' first, and depth doesn't help you walk across."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Kochi is ___ from Delhi to reach by bus in one day.",
+   "options": [
+    "far enough",
+    "enough far",
+    "too far"
+   ],
+   "answer": "C",
+   "why": "Kochi is farther than a bus can go in one day, so it is a problem: 'too far to reach'.",
+   "wrong": {
+    "A": "'far enough' means the right distance, but here distance is the problem.",
+    "B": "'enough far' puts 'enough' first. Here distance is the problem, so say 'too far'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This phone is ___ expensive for me to buy.",
+   "options": [
+    "too much",
+    "too",
+    "enough"
+   ],
+   "answer": "B",
+   "why": "'For me to buy' shows a problem: it costs more than you can pay, so 'too expensive'.",
+   "wrong": {
+    "A": "'too much' goes before naming words ('too much money'). Before expensive, just say 'too'.",
+    "C": "'enough' goes after 'expensive', and 'expensive enough' doesn't show a problem here."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I saved ___ money to buy a new cycle.",
+   "options": [
+    "enough",
+    "too",
+    "too many"
+   ],
+   "answer": "A",
+   "why": "Before a naming word like money, 'enough' means as much as needed: 'enough money' for the cycle.",
+   "wrong": {
+    "B": "'too' can't go straight before 'money'. Say 'enough money'.",
+    "C": "'too many' is for things we count. Money is not counted."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I spent ___ money on snacks; now I can't pay my phone bill.",
+   "options": [
+    "enough",
+    "too many",
+    "too much"
+   ],
+   "answer": "C",
+   "why": "Money is something we don't count, and 'can't pay my bill' shows a problem: 'too much money'.",
+   "wrong": {
+    "A": "'enough' means the right amount, but 'can't pay my bill' shows a problem.",
+    "B": "'too many' is for things we count, like coins. Money is not counted."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? This shop's prices are very high to pay every week.",
+   "options": [
+    "prices",
+    "very",
+    "high",
+    "week"
+   ],
+   "answer": "B",
+   "why": "'To pay every week' shows a problem: the prices are higher than you can manage, so 'too high'.",
+   "wrong": {
+    "A": "'prices' is fine: they are what is high. Look at the word before 'high'.",
+    "C": "'high' is fine: it describes the prices. Check the word before it.",
+    "D": "'week' is fine: it shows how often. Look at the word before 'high'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "My pocket money isn't big ___ for a new phone.",
+   "options": [
+    "too",
+    "enough",
+    "much"
+   ],
+   "answer": "B",
+   "why": "'Isn't ... enough' means less than needed, and 'enough' comes after the describing word: 'big enough'.",
+   "wrong": {
+    "A": "'too' can't come after 'big' here. For less than needed, say 'big enough'.",
+    "C": "'much' can't come after 'big'. Say 'big enough'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The bag was cheap enough for me to buy.",
+    "The bag was enough cheap for me to buy.",
+    "The bag was too much cheap for me to buy."
+   ],
+   "answer": "A",
+   "why": "'Cheap enough to buy' means the price was 'low enough' for you. 'Enough' comes after 'cheap'.",
+   "wrong": {
+    "B": "'enough cheap' puts 'enough' first. It comes after: 'cheap enough'.",
+    "C": "'too much' goes before naming words. And 'too' would show a problem, not a good price."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence means Sunil can buy the bike?",
+   "options": [
+    "Sunil doesn't have enough money for the bike.",
+    "The bike is too expensive for Sunil.",
+    "Sunil has enough money for the bike."
+   ],
+   "answer": "C",
+   "why": "'Has enough money' means he has as much as the bike costs, so he can buy it.",
+   "wrong": {
+    "A": "'doesn't have enough' means he has less money than the bike costs.",
+    "B": "'too expensive for Sunil' means it costs more than he can pay."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "There were ___ people at the sale; we couldn't even get into the shop.",
+   "options": [
+    "too much",
+    "enough",
+    "much",
+    "too many"
+   ],
+   "answer": "D",
+   "why": "People can be counted, and 'couldn't even get in' shows a problem: 'too many people'.",
+   "wrong": {
+    "A": "'too much' is for things we don't count. People are counted: 'too many'.",
+    "B": "'enough people' means the right number, but the sentence shows a problem.",
+    "C": "'much' is for things we don't count, and it doesn't show a problem. Say 'too many'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "It's ___ hot to run outside at noon in May.",
+   "options": [
+    "very",
+    "too",
+    "enough"
+   ],
+   "answer": "B",
+   "why": "'To run outside' shows a problem: it is hotter than is safe for running, so 'too hot'.",
+   "wrong": {
+    "A": "'very hot' just means a lot of heat. To show you shouldn't run, use 'too'.",
+    "C": "'enough' goes after 'hot' ('hot enough') and means the right amount, not a problem."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Are you getting ___ sleep before your exams?",
+   "options": [
+    "enough",
+    "too",
+    "too many"
+   ],
+   "answer": "A",
+   "why": "Before a naming word like sleep, 'enough' means as much as you need: 'enough sleep'.",
+   "wrong": {
+    "B": "'too' can't go straight before 'sleep'. Ask about the right amount: 'enough sleep'.",
+    "C": "'too many' is for things we count. Sleep is not counted."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Don't eat ___ chips; they have a lot of salt.",
+   "options": [
+    "too much",
+    "enough",
+    "too many"
+   ],
+   "answer": "C",
+   "why": "Chips can be counted, so we say 'too many chips'. It means more than is good for you.",
+   "wrong": {
+    "A": "'too much' is for things we don't count, like salt. Chips are counted.",
+    "B": "'enough' means the right number; it doesn't warn against eating more than is good."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The doctor said I am too weak for run a marathon.",
+   "options": [
+    "doctor",
+    "too",
+    "weak",
+    "for"
+   ],
+   "answer": "D",
+   "why": "After 'too' and a describing word, the action needs 'to': 'too weak to run a marathon'.",
+   "wrong": {
+    "A": "'doctor' is fine: it is who said it. Look at the small word before 'run'.",
+    "B": "'too' is fine: being weak is a problem here. Check the word before 'run'.",
+    "C": "'weak' is fine: it describes you. Look at the word before 'run'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "At 75, my grandmother is ___ to do yoga every morning.",
+   "options": [
+    "enough fit",
+    "fit enough",
+    "too fit"
+   ],
+   "answer": "B",
+   "why": "'Fit enough to do yoga' means she has as much fitness as yoga needs. 'Enough' comes after 'fit'.",
+   "wrong": {
+    "A": "'enough fit' puts 'enough' first. It comes after: 'fit enough'.",
+    "C": "'too fit to do yoga' says fitness stops her, which makes no sense."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The gym is too crowded in the evening.",
+    "The gym is too much crowded in the evening.",
+    "The gym is enough crowded in the evening."
+   ],
+   "answer": "A",
+   "why": "Before a describing word like crowded, 'too' stands alone: 'too crowded', more people than is comfortable.",
+   "wrong": {
+    "B": "'too much' goes before naming words ('too much noise'). Before crowded, use 'too'.",
+    "C": "'enough' would go after 'crowded', and it means the right amount, not a problem."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which sentence means Sana can't run the marathon yet?",
+   "options": [
+    "Sana is fit enough to run the marathon.",
+    "Sana is very fit, so she will run the marathon.",
+    "Sana isn't fit enough to run the marathon yet."
+   ],
+   "answer": "C",
+   "why": "'Isn't fit enough' means less fit than the marathon needs, so she can't run it yet.",
+   "wrong": {
+    "A": "'fit enough to run' means she can run it.",
+    "B": "'so she will run the marathon' says she can and will run it."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "The doctor says I'm still ___ to lift heavy weights after my illness.",
+   "options": [
+    "weak enough",
+    "too weak",
+    "enough weak"
+   ],
+   "answer": "B",
+   "why": "Being weak is the problem: you are weaker than lifting needs, so 'too weak to lift'.",
+   "wrong": {
+    "A": "'weak enough to lift' sounds like weakness helps you lift, which makes no sense.",
+    "C": "'enough weak' puts 'enough' first, and weakness is the problem here, so say 'too weak'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The bullock cart is ___ slow to reach the mandi before noon.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "A",
+   "why": "'To reach the mandi before noon' shows a problem: it is slower than needed, so 'too slow'.",
+   "wrong": {
+    "B": "'very slow' just means a lot. To show it can't reach in time, use 'too'.",
+    "C": "'enough' goes after 'slow' ('slow enough') and means the right speed, not a problem."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Did the fields get ___ rain this monsoon?",
+   "options": [
+    "too",
+    "too many",
+    "enough"
+   ],
+   "answer": "C",
+   "why": "Before a naming word like rain, 'enough' means as much as needed: did they get 'enough rain'?",
+   "wrong": {
+    "A": "'too' can't go straight before 'rain'. Ask about the right amount: 'enough rain'.",
+    "B": "'too many' is for things we count. Rain is not counted."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There are ___ mosquitoes near the pond; please sleep under a net.",
+   "options": [
+    "too much",
+    "too many",
+    "enough"
+   ],
+   "answer": "B",
+   "why": "Mosquitoes can be counted, and 'please sleep under a net' shows a problem: 'too many mosquitoes'.",
+   "wrong": {
+    "A": "'too much' is for things we don't count, like water. Mosquitoes are counted.",
+    "C": "'enough mosquitoes' means the right number, but they are a problem here."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The panchayat hall was very small to hold the whole village.",
+   "options": [
+    "hall",
+    "very",
+    "small",
+    "village"
+   ],
+   "answer": "B",
+   "why": "'To hold the whole village' shows a problem: the hall is smaller than needed, so 'too small'.",
+   "wrong": {
+    "A": "'hall' is fine: it is the place. Look at the word before 'small'.",
+    "C": "'small' is fine: it describes the hall. Check the word before it.",
+    "D": "'village' is fine: it is who needs the space. Look at the word before 'small'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The mangoes aren't ripe ___ to eat yet.",
+   "options": [
+    "enough",
+    "too",
+    "very"
+   ],
+   "answer": "A",
+   "why": "'Aren't ... enough' means less than needed, and 'enough' comes after the describing word: 'ripe enough'.",
+   "wrong": {
+    "B": "'too' can't come after 'ripe' here. For less than needed, say 'ripe enough'.",
+    "C": "'very' can't come after 'ripe'. Say 'ripe enough'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our well is enough deep to give water all summer.",
+    "Our well is too deep to give water all summer.",
+    "Our well is deep enough to give water all summer."
+   ],
+   "answer": "C",
+   "why": "'Deep enough to give water' means it is as deep as needed. 'Enough' comes after 'deep'.",
+   "wrong": {
+    "A": "'enough deep' puts 'enough' first. It comes after: 'deep enough'.",
+    "B": "'too deep to give water' says depth stops it giving water, which makes no sense."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence means Ramu can't buy the tractor?",
+   "options": [
+    "Ramu has enough money for the tractor.",
+    "The tractor is too expensive for Ramu.",
+    "The tractor is cheap enough for Ramu."
+   ],
+   "answer": "B",
+   "why": "'Too expensive for Ramu' means it costs more than he can pay, so he can't buy it.",
+   "wrong": {
+    "A": "'has enough money' means he can pay for it.",
+    "C": "'cheap enough for Ramu' means he can afford it."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "This year's harvest was ___ to pay back the whole loan.",
+   "options": [
+    "enough good",
+    "too good",
+    "too much good",
+    "good enough"
+   ],
+   "answer": "D",
+   "why": "'Good enough to pay back' means the harvest gave as much as the loan needed. 'Enough' goes after 'good'.",
+   "wrong": {
+    "A": "'enough good' puts 'enough' first. It comes after: 'good enough'.",
+    "B": "'too good to pay back' says a good harvest stops you paying, which makes no sense.",
+    "C": "'too much' goes before naming words. Before good, it can't be used."
+   }
+  }
+ ]
+}

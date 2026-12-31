@@ -1,0 +1,708 @@
+{
+ "title": "कामाच्या ठिकाणी सहज English",
+ "lesson": {
+  "1": "Indian English पण खरी English आहे. पण काही Indian शब्द India बाहेर कोणाला माहीत नसतात, किंवा तिथे त्यांचा अर्थ वेगळा असतो. Interview मध्ये आणि global team बरोबर सगळ्यांना समजणारा शब्द वापरा: 'bring forward' ('prepone' नाही), 'out of town' ('out of station' नाही), 'graduate' ('pass out' नाही, त्याचा अर्थ बेशुद्ध पडणं), 'cousin' ('cousin brother' नाही).",
+  "2": "रोजचे आणखी काही बदल: 'update' ('updation' नाही), 'inform' किंवा 'let me know' ('intimate' नाही), 'turn off the fan' ('off the fan' नाही), 'hometown' ('native place' नाही), 'What's your name?' ('What is your good name?' नाही). आणि 'do the needful' ऐवजी तुम्हाला नक्की काय हवंय ते स्पष्ट सांगा.",
+  "3": "जे शब्दाच्या अर्थातच आहे, ते परत जोडू नका: 'discuss', 'discuss about' नाही; 'return', 'return back' नाही; 'get back to you' किंवा reply, 'revert back' नाही. आजच्या एखाद्या भागासाठी 'this morning' किंवा 'this evening' म्हणा, 'today morning' नाही. कालच्या रात्रीसाठी 'last night' म्हणा.",
+  "4": "आपलं नाव सांगताना 'I'm Riya' किंवा 'My name is Riya' म्हणा, 'Myself Riya' नाही. काही विचारायचं असेल तर 'I have a question' म्हणा, 'I am having a doubt' नाही. India बाहेर doubt म्हणजे एखादी गोष्ट खरी आहे की नाही याची शंका.",
+  "5": "आजच्या भागासाठी this बरोबर morning, afternoon, evening, आणि कालच्या रात्रीसाठी last night: I called the client this morning.",
+  "6": "नाव सांगायला I'm किंवा My name is, मग तुमचं नाव: Hi, I'm Lakshmi from the Pune team.",
+  "7": "bring the meeting forward, get back to you किंवा let me know नंतर कधी ते सांगा: I'll get back to you by Friday.",
+  "8": "आपण meeting आधी घेऊन Monday ला ठेवू शकतो का?",
+  "9": "मी 2023 मध्ये Anna University मधून graduation केलं.",
+  "10": "मी Thursday पर्यंत गावाबाहेर असेन.",
+  "11": "मला दुसऱ्या slide बद्दल एक प्रश्न आहे.",
+  "12": "कृपया सही केलेला form मला संध्याकाळी 5 वाजेपर्यंत पाठवा.",
+  "13": "हिंदीतलं 'kal hi' आणि 'yahin' बऱ्याचदा 'yesterday only' आणि 'here only' होतं. India बाहेर 'only' म्हणजे 'no more than', म्हणजे यापेक्षा जास्त नाही, म्हणून लोक गोंधळतात. 'just yesterday' आणि 'right here' म्हणा.",
+  "14": "'I am having fever' म्हणू नका. 'I have a fever' किंवा 'I have a cold' म्हणा: आजार आपल्याला 'असतो', म्हणून have वापरतात."
+ },
+ "questions": {
+  "1": {
+   "why": "आजच्या एखाद्या भागासाठी English मध्ये 'this' वापरतात: 'this morning', 'this evening'.",
+   "wrong": {
+    "B": "'today morning' हिंदीतल्या 'aaj subah' वरून येतं. आजच्या भागासाठी English मध्ये 'this' म्हणतात: 'this morning'.",
+    "C": "'this morning' च्या आधी 'at' लागत नाही. फक्त 'this morning' म्हणा."
+   }
+  },
+  "2": {
+   "why": "आपलं नाव सांगायला 'I'm' किंवा 'My name is' म्हणा: 'I'm Meera'.",
+   "wrong": {
+    "A": "'Myself Meera' India मध्ये नेहमीचं आहे, पण 'myself' फक्त 'I' कडे परत बोट दाखवतो (I cooked it myself).",
+    "C": "'Me Meera' मध्ये action word नाही. नाव सांगायला 'I'm Meera' म्हणा."
+   }
+  },
+  "3": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून menu लगेच त्याच्यानंतर येतो: discuss the menu.",
+   "wrong": {
+    "A": "'discuss about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "B": "'discuss on' एक छोटा शब्द जोडतो ज्याची 'discuss' ला गरज नाही."
+   }
+  },
+  "4": {
+   "why": "'Return' चा अर्थच 'come back' आहे, म्हणून 'back' जास्तीचा आहे: the chef will return to the kitchen.",
+   "wrong": {
+    "A": "'chef' बरोबर आहे: chef च परत येतोय. 'return' नंतरचा शब्द बघा.",
+    "B": "'return' बरोबर आहे: त्याचा अर्थ come back. त्याच्या लगेच नंतरचा शब्द बघा.",
+    "D": "'break' बरोबर आहे: short break म्हणजे थोडी विश्रांती. 'return' नंतरचा शब्द बघा."
+   }
+  },
+  "5": {
+   "why": "'Out of town' म्हणजे आपल्या शहराबाहेर, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "B": "'out of station' Indian English आहे. बाहेर लोकांना railway station वाटू शकतं. 'out of town' म्हणा.",
+    "C": "'out from town' हा ठरलेला phrase नाही. नेहमीचा phrase 'out of town' आहे."
+   }
+  },
+  "6": {
+   "why": "काही विचारायचं असेल तर 'I have a question' म्हणा. India बाहेर doubt म्हणजे एखादी गोष्ट खरी आहे की नाही याची शंका.",
+   "wrong": {
+    "A": "'having a doubt' Indian classroom English आहे. बाहेर वाटतं की तुमचा gravy वर विश्वास नाही.",
+    "C": "'doubting' म्हणजे एखादी गोष्ट न मानणं. विचारायला 'I have a question' म्हणा."
+   }
+  },
+  "7": {
+   "why": "स्पष्ट request मध्ये नक्की कोणतं काम ते सांगितलेलं असतं: confirm the menu and the price. 'Do the needful' हे सांगत नाही.",
+   "wrong": {
+    "A": "'do the needful' Indian offices मध्ये नेहमीचं आहे, पण काय हवंय ते सांगत नाही, आणि बाहेर जुनं वाटतं.",
+    "B": "'do needful' मध्ये 'the' सुटला, आणि तरीही caterer ने काय करायचं ते सांगत नाही."
+   }
+  },
+  "8": {
+   "why": "'Just yesterday' सांगतं की गोष्ट अगदी अलीकडची आहे, आणि हे सगळीकडे स्पष्ट आहे.",
+   "wrong": {
+    "B": "'yesterday only' हिंदीतल्या 'kal hi' वरून येतं. बाहेर 'only' म्हणजे 'यापेक्षा जास्त नाही', म्हणून गोंधळ होतो.",
+    "C": "'yesterday itself' हे 'kal hi' चं Indian English आहे. 'just yesterday' म्हणा."
+   }
+  },
+  "9": {
+   "why": "मशीन बंद करायला English मध्ये 'turn off' किंवा 'switch off' म्हणतात: turn off the router.",
+   "wrong": {
+    "A": "'off the router' हिंदीतल्या 'band karo' वरून येतं. 'Off' च्या आधी 'turn' किंवा 'switch' हवा.",
+    "C": "'close' दारं, apps आणि खिडक्यांसाठी आहे. Router किंवा light साठी 'turn off' म्हणा."
+   }
+  },
+  "10": {
+   "why": "'Get back to you' म्हणजे 'reply to you later', म्हणजे नंतर उत्तर देणं, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "A": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', आणि 'back' जास्तीचा आहे. 'get back to' म्हणा.",
+    "B": "'return back' मध्ये 'back' दोनदा आहे, आणि असं वाटतं की तुम्ही स्वतः कुठेतरी परत जाताय."
+   }
+  },
+  "11": {
+   "why": "नेहमीचा शब्द 'update' आहे: an app update. हा सगळीकडे लोकांना माहीत आहे.",
+   "wrong": {
+    "B": "'updation' हा 'creation' सारखा बनवलाय, पण फक्त India मध्ये वापरतात. 'update' म्हणा.",
+    "C": "'an' नंतर तुम्ही install करता ती गोष्ट हवी: an update, an updating नाही."
+   }
+  },
+  "12": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून tool लगेच त्याच्यानंतर येतो: discussed the new AI tool.",
+   "wrong": {
+    "A": "'discussed about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "C": "'discussed on' एक छोटा शब्द जोडतो ज्याची 'discuss' ला गरज नाही."
+   }
+  },
+  "13": {
+   "why": "एखाद्याला बातमी द्यायला 'inform' किंवा 'let me know' म्हणा: please inform me.",
+   "wrong": {
+    "A": "Indian offices मध्ये 'intimate' म्हणजे 'tell' असू शकतं, पण बाहेर त्याचा अर्थ खूप जवळचं किंवा खासगी असा आहे.",
+    "B": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', 'tell' नाही. 'inform' म्हणा."
+   }
+  },
+  "14": {
+   "why": "आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात, 'yesterday night' नाही.",
+   "wrong": {
+    "A": "'app' बरोबर आहे: app च crash झालं. शेवटचे time words बघा.",
+    "B": "'crashed' बरोबर आहे: संपलेल्या वेळेसाठी past form. Time words बघा.",
+    "C": "'twice' बरोबर आहे: म्हणजे दोनदा. 'night' च्या आधीचा शब्द बघा."
+   }
+  },
+  "15": {
+   "why": "11 a.m. ही वेळ 4 p.m. च्या आधी आहे, आणि एखादी गोष्ट आधी करणं म्हणजे 'bringing it forward'.",
+   "wrong": {
+    "B": "'postponed' म्हणजे नंतरच्या वेळेवर ढकललं. 11 a.m. ही वेळ 4 p.m. च्या आधी आहे.",
+    "C": "'prepone' Indian English आहे, आणि 'back' जास्तीचा आहे. 'brought forward' म्हणा."
+   }
+  },
+  "16": {
+   "why": "College पूर्ण झालं हे सांगायला 'graduated' म्हणा. India बाहेर 'passed out' म्हणजे बहुतेक वेळा बेशुद्ध पडणं.",
+   "wrong": {
+    "A": "'passed out' म्हणजे बहुतेक देशांत बेशुद्ध पडणं. College पूर्ण झालं हे सांगायला 'graduated' म्हणा.",
+    "C": "'passed from' college पूर्ण करण्यासाठी वापरत नाहीत. Exam pass करतात; college मधून graduate होतात."
+   }
+  },
+  "17": {
+   "why": "आपलं नाव सांगायला 'I'm' किंवा 'My name is' म्हणा: I'm Ananya Rao.",
+   "wrong": {
+    "A": "'Myself Ananya' India मध्ये नेहमीचं आहे, पण 'myself' फक्त 'I' कडे परत बोट दाखवतो (I did it myself).",
+    "B": "'Me Ananya' मध्ये action word नाही. 'I'm Ananya' किंवा 'My name is Ananya' म्हणा."
+   }
+  },
+  "18": {
+   "why": "Degree पूर्ण झाली हे सांगायला 'graduated' from म्हणा. हे सगळ्यांना समजतं.",
+   "wrong": {
+    "B": "'passed out' म्हणजे बहुतेक देशांत बेशुद्ध पडणं. College पूर्ण झालं हे सांगायला 'graduated' म्हणा.",
+    "C": "Exam pass करतात, पण university मधून graduate होतात. 'graduated' म्हणा."
+   }
+  },
+  "19": {
+   "why": "काही विचारायचं असेल तर 'I have a question' म्हणा. इथे 'have' ही एक स्थिती आहे, चालू असलेलं काम नाही.",
+   "wrong": {
+    "A": "'am having a question' हे 'having a doubt' ची नक्कल आहे. Question बरोबर फक्त 'I have' म्हणा.",
+    "C": "'having' एकटा action word होऊ शकत नाही. 'I have a question' म्हणा."
+   }
+  },
+  "20": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून topic लगेच त्याच्यानंतर येतो: discussed climate change.",
+   "wrong": {
+    "A": "'discussed about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "B": "'discussed on' एक छोटा शब्द जोडतो ज्याची 'discuss' ला गरज नाही."
+   }
+  },
+  "21": {
+   "why": "तुम्ही ज्या गावाचे आहात ते तुमचं 'hometown', आणि हा शब्द सगळीकडे लोकांना माहीत आहे.",
+   "wrong": {
+    "B": "'native place' India मध्ये समजतं, पण बाहेर लोक 'hometown' म्हणतात.",
+    "C": "'native' माणसाबद्दल सांगतो (a 'native' of Udupi). ती जागा म्हणजे तुमचं 'hometown'."
+   }
+  },
+  "22": {
+   "why": "Question बरोबर 'have' ही एक स्थिती आहे, चालू काम नाही, म्हणून '-ing' लागत नाही: I have one question.",
+   "wrong": {
+    "A": "'end' बरोबर आहे: म्हणजे interview संपवणं. 'I am' नंतरचा action word बघा.",
+    "C": "'question' बरोबर आहे: विचारण्यासाठी हाच शब्द. त्याच्या आधीचा action word बघा.",
+    "D": "'role' बरोबर आहे: म्हणजे job. 'I am' नंतरचा action word बघा."
+   }
+  },
+  "23": {
+   "why": "स्पष्ट request मध्ये नक्की काम आणि वेळ असते: move my interview to Thursday.",
+   "wrong": {
+    "A": "'do the needful' HR ने काय करायचं ते सांगत नाही, आणि India बाहेर जुनं वाटतं.",
+    "C": "'do needful' मध्ये 'the' सुटला, आणि तरीही तुम्हाला काय हवंय ते सांगत नाही."
+   }
+  },
+  "24": {
+   "why": "'Bring forward' म्हणजे आधीच्या वेळेवर आणणं. Indian 'prepone' साठी हाच नेहमीचा शब्द आहे.",
+   "wrong": {
+    "A": "नंतर असतं तर 'postponed' किंवा 'pushed back' म्हणाले असते. 'Brought forward' म्हणजे आधी.",
+    "B": "'Cancelled' म्हणजे होणारच नाही. 'Brought forward' म्हणजे आधी होईल."
+   }
+  },
+  "25": {
+   "why": "आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+   "wrong": {
+    "B": "'yesterday night' हिंदीतल्या 'kal raat' वरून येतं. आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+    "C": "'past night' एका रात्रीसाठी वापरत नाहीत. 'last night' म्हणा."
+   }
+  },
+  "26": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून results लगेच त्याच्यानंतर येतो: discuss the results.",
+   "wrong": {
+    "A": "'discuss about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "C": "'discussion' ही एक गोष्ट आहे, action नाही. 'will' नंतर action word वापरा: discuss."
+   }
+  },
+  "27": {
+   "why": "'Return' चा अर्थच 'come back' आहे, म्हणून 'back' ची गरज नाही. 'will' नंतर simple form वापरा: return.",
+   "wrong": {
+    "A": "'return back' मध्ये 'back' दोनदा आहे: return चा अर्थच come back आहे.",
+    "B": "'will' नंतर action word ला '-s' लागत नाही: will return."
+   }
+  },
+  "28": {
+   "why": "काही विचारायचं असेल तर 'I have a question' about it म्हणा. India बाहेर doubt म्हणजे ते खरं आहे की नाही याची शंका.",
+   "wrong": {
+    "B": "'having a doubt in' Indian classroom English आहे. बाहेर वाटतं की तुम्ही formula खरा मानत नाही.",
+    "C": "'doubting this formula' म्हणजे तुम्ही तो मानत नाही. विचारायला 'I have a question' म्हणा."
+   }
+  },
+  "29": {
+   "why": "'Let us know' म्हणजे एखाद्याकडून बातमी मागण्याची friendly, नेहमीची पद्धत.",
+   "wrong": {
+    "A": "India बाहेर 'intimate' म्हणजे खूप जवळचं किंवा खासगी. आणि ते 'know' बरोबर येत नाही.",
+    "C": "'inform' नंतर 'know' लागत नाही: 'inform us'. 'know' बरोबर 'let' वापरा."
+   }
+  },
+  "30": {
+   "why": "नेहमीचा शब्द 'update' आहे: an update of its safety rules. 'Updation' फक्त India मध्ये वापरतात.",
+   "wrong": {
+    "A": "'lab' बरोबर आहे: याच जागेबद्दल बोलतोय. 'an' नंतरचा शब्द बघा.",
+    "B": "'needs' बरोबर आहे: lab म्हणजे it, म्हणून -s लागतो. 'an' नंतरचा शब्द बघा.",
+    "D": "'rules' बरोबर आहे: safety rules अनेक आहेत. 'an' नंतरचा शब्द बघा."
+   }
+  },
+  "31": {
+   "why": "10 March ही तारीख 20 March च्या आधी आहे, आणि एखादी गोष्ट आधी करणं म्हणजे 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' म्हणजे नंतर ढकलणं. 10 March हा 20 March च्या आधी येतो.",
+    "B": "'pushed back' म्हणजे नंतर ढकलणं, 'postponed' सारखं. इथे fair आधी होतोय."
+   }
+  },
+  "32": {
+   "why": "English मध्ये 'cousin' मुलगा आणि मुलगी दोघांसाठी आहे, म्हणून 'brother' जास्तीचा आहे: my cousin works at ISRO.",
+   "wrong": {
+    "A": "'cousin' बरोबर आहे: म्हणजे काका, मामा, आत्या किंवा मावशीचं मूल. त्याच्या नंतरचा शब्द बघा.",
+    "C": "'scientist' बरोबर आहे: हे त्याचं काम आहे. 'cousin' नंतरचा शब्द बघा.",
+    "D": "'ISRO' बरोबर आहे: तो कुठे काम करतो ते सांगतं. 'cousin' नंतरचा शब्द बघा."
+   }
+  },
+  "33": {
+   "why": "आजच्या एखाद्या भागासाठी English मध्ये 'this' वापरतात: 'this evening'.",
+   "wrong": {
+    "B": "'today evening' हिंदीतल्या 'aaj' वरून येतं. आजच्या भागासाठी English मध्ये 'this' म्हणतात: 'this evening'.",
+    "C": "'at evening' म्हणत नाहीत. आजच्या संध्याकाळसाठी 'this evening' म्हणा."
+   }
+  },
+  "34": {
+   "why": "English मध्ये 'cousin' मुलगा आणि मुलगी दोघांसाठी आहे, म्हणून 'brother' ची गरज नाही: my cousin Dev.",
+   "wrong": {
+    "A": "'cousin brother' India मध्ये नेहमीचं आहे, पण बाहेर फक्त 'cousin' पुरेसं आहे.",
+    "C": "'brother cousin' हा English मध्ये phrase नाही. फक्त 'cousin' म्हणा."
+   }
+  },
+  "35": {
+   "why": "'Out of town' म्हणजे आपल्या शहराबाहेर, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "A": "'out of station' Indian English आहे. बाहेर लोकांना railway station वाटू शकतं. 'out of town' म्हणा.",
+    "B": "'outstation' Indian English आहे. India बाहेर 'out of town' किंवा away म्हणा."
+   }
+  },
+  "36": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून 'about' जास्तीचा आहे: the players discussed the batting order.",
+   "wrong": {
+    "A": "'players' बरोबर आहे: बोलणं त्यांनीच केलं. 'discussed' नंतरचा शब्द बघा.",
+    "B": "'discussed' action word म्हणून बरोबर आहे. त्याच्या नंतरचा छोटा शब्द बघा.",
+    "D": "'order' बरोबर आहे: batting order म्हणजे batters ची list. 'discussed' नंतरचा शब्द बघा."
+   }
+  },
+  "37": {
+   "why": "'The very first ball' किती लवकर झालं यावर जोर देतं, आणि हे सगळीकडे स्पष्ट आहे.",
+   "wrong": {
+    "B": "'first ball only' हिंदीतल्या 'pehli ball pe hi' वरून येतं. बाहेर त्याचा अर्थ वाटतो 'दुसऱ्या कोणत्याही ball वर नाही'.",
+    "C": "'first ball itself' हे 'pehli ball pe hi' चं Indian English आहे. 'the very first ball' म्हणा."
+   }
+  },
+  "38": {
+   "why": "'Get back to' म्हणजे 'reply later', म्हणजे नंतर उत्तर देणं, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "A": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', आणि 'back' जास्तीचा आहे. 'get back' म्हणा.",
+    "C": "'return back' मध्ये 'back' दोनदा आहे, आणि असं वाटतं की तुम्ही स्वतः कुठेतरी परत जाताय."
+   }
+  },
+  "39": {
+   "why": "3 p.m. ही वेळ 7 p.m. च्या आधी आहे, आणि एखादी गोष्ट आधी करणं म्हणजे 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' म्हणजे नंतरच्या वेळेवर ढकललं. 3 p.m. ही वेळ 7 p.m. च्या आधी आहे.",
+    "B": "'prepone' Indian English आहे, आणि 'back' जास्तीचा आहे. 'brought forward' म्हणा."
+   }
+  },
+  "40": {
+   "why": "आपलं नाव सांगायला 'I'm Sunil' किंवा 'My name is Sunil' म्हणा. 'Myself' फक्त 'I' कडे परत बोट दाखवतो.",
+   "wrong": {
+    "B": "'Myself Sunil' India मध्ये नेहमीचं आहे, पण 'myself' फक्त 'I' कडे परत बोट दाखवतो (I trained myself).",
+    "C": "'Me Sunil' मध्ये action word नाही. 'I'm Sunil' म्हणा."
+   }
+  },
+  "41": {
+   "why": "काही विचारायचं असेल तर 'I have a question' म्हणा. इथे 'have' ही एक स्थिती आहे, चालू असलेलं काम नाही.",
+   "wrong": {
+    "A": "'am having a question' हे 'having a doubt' ची नक्कल आहे. Question बरोबर फक्त 'I have' म्हणा.",
+    "C": "'having' एकटा action word होऊ शकत नाही. 'I have a question' म्हणा."
+   }
+  },
+  "42": {
+   "why": "कोणी degree पूर्ण केली हे सांगायला 'graduated' from म्हणा. हे सगळ्यांना समजतं.",
+   "wrong": {
+    "A": "'passed out' म्हणजे बहुतेक देशांत बेशुद्ध पडणं. College पूर्ण झालं हे सांगायला 'graduated' म्हणा.",
+    "B": "'pass out' म्हणजे India बाहेर बेशुद्ध पडणं, आणि last year साठी past form हवा. 'graduated' म्हणा."
+   }
+  },
+  "43": {
+   "why": "आजच्या एखाद्या भागासाठी English मध्ये 'this' वापरतात: 'this afternoon'.",
+   "wrong": {
+    "B": "'today afternoon' हिंदीतल्या 'aaj' वरून येतं. आजच्या भागासाठी English मध्ये 'this' म्हणतात: 'this afternoon'.",
+    "C": "'in afternoon' आजसाठी म्हणत नाहीत. 'this afternoon' म्हणा."
+   }
+  },
+  "44": {
+   "why": "तुम्ही ज्या गावाचे आहात ते तुमचं 'hometown', आणि हा शब्द सगळीकडे लोकांना माहीत आहे.",
+   "wrong": {
+    "A": "'native place' India मध्ये समजतं, पण बाहेर लोक 'hometown' म्हणतात.",
+    "C": "'natives' म्हणजे एखाद्या जागी जन्मलेली माणसं, जागा नाही. 'hometowns' म्हणा."
+   }
+  },
+  "45": {
+   "why": "'Inform' म्हणजे 'give news to someone', म्हणजे एखाद्याला बातमी देणं, आणि हे सगळ्यांना समजतं.",
+   "wrong": {
+    "A": "Indian offices मध्ये 'intimate' म्हणजे 'tell' असू शकतं, पण बाहेर त्याचा अर्थ खूप जवळचं किंवा खासगी असा आहे.",
+    "B": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', 'tell' नाही."
+   }
+  },
+  "46": {
+   "why": "'Return' चा अर्थच 'come back' आहे, म्हणून 'back' जास्तीचा आहे: Rahul will return to the hostel.",
+   "wrong": {
+    "A": "'return' बरोबर आहे: त्याचा अर्थ come back. त्याच्या लगेच नंतरचा शब्द बघा.",
+    "C": "'hostel' बरोबर आहे: तो कुठे जातोय ते सांगतं. 'return' नंतरचा शब्द बघा.",
+    "D": "'break' बरोबर आहे: म्हणजे सुट्टी. 'return' नंतरचा शब्द बघा."
+   }
+  },
+  "47": {
+   "why": "English मध्ये 'cousin' मुलगा आणि मुलगी दोघांसाठी आहे, आणि 'her' आधीच सांगतं की ती मुलगी आहे: my 'cousin'.",
+   "wrong": {
+    "B": "'cousin sister' India मध्ये नेहमीचं आहे, पण बाहेर फक्त 'cousin' पुरेसं आहे. 'Her' सांगतं की ती मुलगी आहे.",
+    "C": "'sister cousin' हा English मध्ये phrase नाही. फक्त 'cousin' म्हणा."
+   }
+  },
+  "48": {
+   "why": "मशीन बंद करायला English मध्ये 'turn off' किंवा 'switch off' म्हणतात. India बाहेर 'off' एकटा action word नाही.",
+   "wrong": {
+    "A": "'off the fan' हिंदीतल्या 'band karo' वरून येतं. 'Off' च्या आधी 'turn' किंवा 'switch' हवा.",
+    "C": "'close' दारं आणि खिडक्यांसाठी आहे. Fan किंवा light साठी 'turn off' म्हणा."
+   }
+  },
+  "49": {
+   "why": "'Get back to' म्हणजे 'reply later', म्हणजे नंतर उत्तर देणं, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "A": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', आणि 'back' जास्तीचा आहे. 'get back' म्हणा.",
+    "B": "'return back' मध्ये 'back' दोनदा आहे, आणि असं वाटतं की तुम्ही स्वतः कुठेतरी परत जाताय."
+   }
+  },
+  "50": {
+   "why": "'Out of town' म्हणजे आपल्या शहराबाहेर, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "B": "'out of station' Indian English आहे. बाहेर लोकांना railway station वाटू शकतं. 'out of town' म्हणा.",
+    "C": "'outstation' Indian English आहे. India बाहेर 'out of town' किंवा away म्हणा."
+   }
+  },
+  "51": {
+   "why": "Wednesday हा Friday च्या आधी येतो, आणि एखादी गोष्ट आधी करणं म्हणजे 'bringing it forward'.",
+   "wrong": {
+    "A": "'prepone' India मध्ये चालतं, पण बाहेर बऱ्याच लोकांना ते माहीत नाही. 'bring forward' म्हणा.",
+    "C": "'postpone' म्हणजे नंतरच्या वेळेवर ढकलणं. Wednesday हा Friday च्या आधी येतो."
+   }
+  },
+  "52": {
+   "why": "स्पष्ट request मध्ये नक्की काम आणि तारखा असतात: approve my leave for 12 and 13 May.",
+   "wrong": {
+    "A": "'do the needful' काय करायचं ते सांगत नाही, आणि India बाहेर जुनं वाटतं.",
+    "B": "'do the needful' काय करायचं ते सांगत नाही, आणि India बाहेर 'revert' म्हणजे 'go back'."
+   }
+  },
+  "53": {
+   "why": "India बाहेर 'intimate' म्हणजे खूप जवळचं किंवा खासगी. बातमी द्यायला 'inform' किंवा 'tell' म्हणा.",
+   "wrong": {
+    "A": "'Please' बरोबर आहे: request नम्र करतो. त्याच्या नंतरचा action word बघा.",
+    "C": "'manager' बरोबर आहे: कोणाला सांगायचं ते सांगतो. त्याच्या आधीचा action word बघा.",
+    "D": "'leave' बरोबर आहे: office English मध्ये म्हणजे सुट्टीचे दिवस. 'Please' नंतरचा action word बघा."
+   }
+  },
+  "54": {
+   "why": "आजच्या एखाद्या भागासाठी English मध्ये 'this' म्हणतात: I sent the invoice this morning.",
+   "wrong": {
+    "A": "'sent' बरोबर आहे: संपलेल्या कामासाठी past form. शेवटचे time words बघा.",
+    "B": "'invoice' बरोबर आहे: म्हणजे bill. शेवटचे time words बघा.",
+    "C": "'client' बरोबर आहे: कोणाला मिळालं ते सांगतो. 'morning' च्या आधीचा शब्द बघा."
+   }
+  },
+  "55": {
+   "why": "काही विचारायचं असेल तर 'I have a question' म्हणा. इथे 'have' ही एक स्थिती आहे, म्हणून '-ing' लागत नाही.",
+   "wrong": {
+    "B": "'having a doubt' Indian office English आहे. बाहेर doubt म्हणजे तुम्हाला वाटतं की गोष्ट खरी नाही.",
+    "C": "'am having' 'have' ला चालू काम बनवतो. Question बरोबर फक्त 'I have' म्हणा."
+   }
+  },
+  "56": {
+   "why": "'Right here' तुम्ही अगदी जवळ आहात यावर जोर देतं, आणि हे सगळीकडे स्पष्ट आहे.",
+   "wrong": {
+    "A": "'here only' हिंदीतल्या 'yahin' वरून येतं. बाहेर त्याचा अर्थ वाटतो 'फक्त इथे, दुसरीकडे कुठे नाही'.",
+    "C": "'here itself' हे 'yahin' चं Indian English आहे. 'right here' म्हणा."
+   }
+  },
+  "57": {
+   "why": "आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+   "wrong": {
+    "A": "'yesterday night' हिंदीतल्या 'kal raat' वरून येतं. आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+    "B": "'past night' एका रात्रीसाठी वापरत नाहीत. 'last night' म्हणा."
+   }
+  },
+  "58": {
+   "why": "आपलं नाव सांगायला 'I'm' किंवा 'My name is' म्हणा: 'I'm Lakshmi'.",
+   "wrong": {
+    "B": "'Myself Lakshmi' India मध्ये नेहमीचं आहे, पण 'myself' फक्त 'I' कडे परत बोट दाखवतो (I edit the videos 'myself').",
+    "C": "'Me Lakshmi' मध्ये action word नाही. 'I'm Lakshmi' म्हणा."
+   }
+  },
+  "59": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून music लगेच त्याच्यानंतर येतो: discussed the film's music.",
+   "wrong": {
+    "A": "'discussed about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "C": "'discussed on' एक छोटा शब्द जोडतो ज्याची 'discuss' ला गरज नाही."
+   }
+  },
+  "60": {
+   "why": "Wednesday हा Friday च्या आधी येतो, आणि एखादी गोष्ट आधी करणं म्हणजे 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' म्हणजे नंतरच्या वेळेवर ढकललं. Wednesday हा Friday च्या आधी येतो.",
+    "B": "'prepone' Indian English आहे, आणि 'back' जास्तीचा आहे. 'brought forward' म्हणा."
+   }
+  },
+  "61": {
+   "why": "English मध्ये 'cousin' मुलगा आणि मुलगी दोघांसाठी आहे, म्हणून 'brother' जास्तीचा आहे: my cousin acted in a film.",
+   "wrong": {
+    "A": "'cousin' बरोबर आहे: म्हणजे काका, मामा, आत्या किंवा मावशीचं मूल. त्याच्या नंतरचा शब्द बघा.",
+    "C": "'acted' बरोबर आहे: last year साठी past form. 'cousin' नंतरचा शब्द बघा.",
+    "D": "'film' बरोबर आहे: short film म्हणजे छोटा movie. 'cousin' नंतरचा शब्द बघा."
+   }
+  },
+  "62": {
+   "why": "'Return' चा अर्थच 'come back' आहे, म्हणून 'back' ची गरज नाही. 'will' नंतर simple form वापरा: return.",
+   "wrong": {
+    "B": "'return back' मध्ये 'back' दोनदा आहे: return चा अर्थच come back आहे.",
+    "C": "'will' नंतर action word ला '-s' लागत नाही, आणि 'return' मध्ये 'back' आधीच आहे."
+   }
+  },
+  "63": {
+   "why": "'Just last week' सांगतं की गोष्ट अगदी अलीकडची आहे, आणि हे सगळीकडे स्पष्ट आहे.",
+   "wrong": {
+    "A": "'last week only' हिंदीतल्या 'pichhle hafte hi' वरून येतं. बाहेर 'only' म्हणजे 'यापेक्षा जास्त नाही'.",
+    "C": "'last week itself' हे 'pichhle hafte hi' चं Indian English आहे. 'just last week' म्हणा."
+   }
+  },
+  "64": {
+   "why": "'What's your name?' हा नाव विचारण्याचा नेहमीचा, friendly प्रश्न आहे. 'Good name' हिंदीतल्या 'shubh naam' वरून येतं.",
+   "wrong": {
+    "A": "'good name' हिंदीतल्या 'shubh naam' वरून येतं. बाहेर ते विचित्र वाटतं. फक्त 'What's your name?' विचारा.",
+    "B": "'Tell your good name' हुकूम दिल्यासारखं वाटतं आणि त्यात 'good name' पण आहे. 'What's your name?' विचारा."
+   }
+  },
+  "65": {
+   "why": "'Out of town' म्हणजे आपल्या शहराबाहेर, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "B": "'out of station' Indian English आहे. बाहेर लोकांना railway station वाटू शकतं. 'out of town' म्हणा.",
+    "C": "'outside station' हे railway station जवळची जागा असं वाटतं. 'out of town' म्हणा."
+   }
+  },
+  "66": {
+   "why": "'Return' चा अर्थच 'come back' आहे, म्हणून 'back' ची गरज नाही. 'will' नंतर simple form वापरा: return.",
+   "wrong": {
+    "A": "'return back' मध्ये 'back' दोनदा आहे: return चा अर्थच come back आहे.",
+    "C": "'will' नंतर simple form वापरा, '-ing' नाही. आणि 'return' मध्ये 'back' आधीच आहे."
+   }
+  },
+  "67": {
+   "why": "आजच्या एखाद्या भागासाठी English मध्ये 'this' वापरतात: 'this morning'.",
+   "wrong": {
+    "A": "'today morning' हिंदीतल्या 'aaj' वरून येतं. आजच्या भागासाठी English मध्ये 'this' म्हणतात: 'this morning'.",
+    "B": "'at morning' म्हणत नाहीत. आजच्या सकाळसाठी 'this morning' म्हणा."
+   }
+  },
+  "68": {
+   "why": "'Get back to us' म्हणजे 'reply to us later', म्हणजे नंतर उत्तर देणं, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "B": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', आणि 'back' जास्तीचा आहे. 'get back to us' म्हणा.",
+    "C": "'return back' मध्ये 'back' दोनदा आहे, आणि असं वाटतं की कोणी स्वतः परत येतंय."
+   }
+  },
+  "69": {
+   "why": "स्पष्ट request मध्ये नक्की काम आणि वेळ असते: arrange a taxi at 7 a.m.",
+   "wrong": {
+    "A": "'do the needful' काय करायचं ते सांगत नाही, आणि India बाहेर जुनं वाटतं.",
+    "C": "'do the needful' काय करायचं ते सांगत नाही, आणि 'revert back' मध्ये एक 'back' जास्तीचा आहे."
+   }
+  },
+  "70": {
+   "why": "आपलं नाव सांगायला 'I'm Joseph' किंवा 'My name is Joseph' म्हणा. 'Myself' फक्त 'I' कडे परत बोट दाखवतो.",
+   "wrong": {
+    "B": "'Joseph' बरोबर आहे: हे त्याचं नाव आहे. त्याच्या आधीचा शब्द बघा.",
+    "C": "'guide' बरोबर आहे: trip मध्ये हेच त्याचं काम आहे. पहिला शब्द बघा.",
+    "D": "'trip' बरोबर आहे: म्हणजे प्रवास. पहिला शब्द बघा."
+   }
+  },
+  "71": {
+   "why": "6 p.m. ही वेळ 9 p.m. च्या आधी आहे, आणि एखादी गोष्ट आधी करणं म्हणजे 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' म्हणजे नंतरच्या वेळेवर ढकललं. 6 p.m. ही वेळ 9 p.m. च्या आधी आहे.",
+    "B": "'prepone' Indian English आहे, आणि 'back' जास्तीचा आहे. 'brought forward' म्हणा."
+   }
+  },
+  "72": {
+   "why": "मशीन सुरू करायला English मध्ये 'turn on' किंवा 'switch on' म्हणतात. India बाहेर 'on' एकटा action word नाही.",
+   "wrong": {
+    "B": "'on the heater' हिंदीतल्या 'chalu karo' वरून येतं. 'On' च्या आधी 'turn' किंवा 'switch' हवा.",
+    "C": "'open' दारं, डबे आणि apps साठी आहे. Heater साठी 'turn on' म्हणा."
+   }
+  },
+  "73": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून budget लगेच त्याच्यानंतर येतो: discuss the budget.",
+   "wrong": {
+    "A": "'discuss about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "C": "'discuss on' एक छोटा शब्द जोडतो ज्याची 'discuss' ला गरज नाही."
+   }
+  },
+  "74": {
+   "why": "आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+   "wrong": {
+    "A": "'yesterday night' हिंदीतल्या 'kal raat' वरून येतं. आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+    "B": "'before night' कोणती रात्र ते सांगत नाही. आजच्या आधीच्या रात्रीसाठी 'last night' म्हणा."
+   }
+  },
+  "75": {
+   "why": "'Get back to me' म्हणजे 'reply to me later', म्हणजे नंतर उत्तर देणं, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "B": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', आणि 'back' जास्तीचा आहे. 'get back' म्हणा.",
+    "C": "'return back' मध्ये 'back' दोनदा आहे, आणि असं वाटतं की कोणी स्वतः परत येतंय."
+   }
+  },
+  "76": {
+   "why": "English मध्ये 'cousin' मुलगा आणि मुलगी दोघांसाठी आहे, म्हणून 'sister' ची गरज नाही: my cousin Shalini.",
+   "wrong": {
+    "A": "'cousin sister' India मध्ये नेहमीचं आहे, पण बाहेर फक्त 'cousin' पुरेसं आहे.",
+    "C": "'sister cousin' हा English मध्ये phrase नाही. फक्त 'cousin' म्हणा."
+   }
+  },
+  "77": {
+   "why": "नेहमीचा शब्द 'update' आहे: an update of my KYC details. 'Updation' फक्त India मध्ये वापरतात.",
+   "wrong": {
+    "A": "'bank' बरोबर आहे: request bank नेच केली. 'an' नंतरचा शब्द बघा.",
+    "B": "'asked' बरोबर आहे: asked for म्हणजे मागितलं. 'an' नंतरचा शब्द बघा.",
+    "D": "'details' बरोबर आहे: KYC details अनेक आहेत. 'an' नंतरचा शब्द बघा."
+   }
+  },
+  "78": {
+   "why": "एखाद्याला बातमी द्यायला 'inform' किंवा 'tell' म्हणा: please inform me.",
+   "wrong": {
+    "A": "Indian offices मध्ये 'intimate' म्हणजे 'tell' असू शकतं, पण बाहेर त्याचा अर्थ खूप जवळचं किंवा खासगी असा आहे.",
+    "B": "India बाहेर 'revert' म्हणजे 'जुन्या स्थितीत परत जाणं', 'tell' नाही. 'inform' म्हणा."
+   }
+  },
+  "79": {
+   "why": "स्पष्ट request मध्ये नक्की काम आणि रक्कम असते: refund 799 rupees for the shoes.",
+   "wrong": {
+    "B": "'do the needful' काय करायचं ते सांगत नाही, आणि India बाहेर जुनं वाटतं.",
+    "C": "'do needful' मध्ये 'the' सुटला, आणि तरीही shop ने काय करायचं ते सांगत नाही."
+   }
+  },
+  "80": {
+   "why": "'Discuss' नंतर लगेच गोष्ट येते: discussed the price. With the shopkeeper नंतर येऊ शकतं, पण 'about' कधीच नाही.",
+   "wrong": {
+    "A": "'Discuss' बरोबर 'about' येत नाही, वाक्यात पुढेसुद्धा नाही. the price 'discussed' च्या लगेच नंतर ठेवा.",
+    "C": "'discussed about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे."
+   }
+  },
+  "81": {
+   "why": "आजार आपल्याला 'असतो', ते चालू असलेलं काम नाही: I have a fever.",
+   "wrong": {
+    "A": "'am having fever' हिंदीतल्या 'bukhaar ho raha hai' वरून येतं. आजारासाठी 'I have a fever' म्हणा.",
+    "B": "'having' एकटा action word होऊ शकत नाही. 'I have a fever' म्हणा."
+   }
+  },
+  "82": {
+   "why": "आजच्या एखाद्या भागासाठी English मध्ये 'this' वापरतात: 'this evening'.",
+   "wrong": {
+    "B": "'today evening' हिंदीतल्या 'aaj' वरून येतं. आजच्या भागासाठी English मध्ये 'this' म्हणतात: 'this evening'.",
+    "C": "'this evening' च्या आधी 'in' लागत नाही. फक्त 'this evening' म्हणा."
+   }
+  },
+  "83": {
+   "why": "आपलं नाव सांगायला 'I'm' किंवा 'My name is' म्हणा: 'I'm Dr Harpreet'.",
+   "wrong": {
+    "A": "'Myself Dr Harpreet' India मध्ये नेहमीचं आहे, पण 'myself' फक्त 'I' कडे परत बोट दाखवतो (I did it myself).",
+    "C": "'Me Dr Harpreet' मध्ये action word नाही. 'I'm Dr Harpreet' म्हणा."
+   }
+  },
+  "84": {
+   "why": "काही विचारायचं असेल तर 'I have a question' म्हणा. India बाहेर doubt म्हणजे एखादी गोष्ट खरी आहे की नाही याची शंका.",
+   "wrong": {
+    "A": "'having a doubt' प्रश्नासाठीचं Indian English आहे. बाहेर वाटतं की तुमचा tablets वर विश्वास नाही.",
+    "B": "'am having' 'have' ला चालू काम बनवतो, आणि 'a' पण सुटला. 'I have a question' म्हणा."
+   }
+  },
+  "85": {
+   "why": "'Returned' चा अर्थच 'came back' आहे, म्हणून 'back' जास्तीचा आहे: my uncle returned home.",
+   "wrong": {
+    "A": "'operation' बरोबर आहे: आधी काय झालं ते सांगतो. 'returned' नंतरचा शब्द बघा.",
+    "B": "'uncle' बरोबर आहे: तेच घरी आले. 'returned' नंतरचा शब्द बघा.",
+    "C": "'returned' बरोबर आहे: म्हणजे came back. त्याच्या लगेच नंतरचा शब्द बघा."
+   }
+  },
+  "86": {
+   "why": "'Out of town' म्हणजे आपल्या शहराबाहेर, आणि हे सगळीकडे लोकांना समजतं.",
+   "wrong": {
+    "B": "'out of station' Indian English आहे. बाहेर लोकांना railway station वाटू शकतं. 'out of town' म्हणा.",
+    "C": "'outstation' Indian English आहे. India बाहेर 'out of town' किंवा away म्हणा."
+   }
+  },
+  "87": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून 'about' जास्तीचा आहे: we discussed my meal plan.",
+   "wrong": {
+    "A": "'dietitian' बरोबर आहे: ती आहाराची expert आहे. 'discussed' नंतरचा शब्द बघा.",
+    "B": "'discussed' action word म्हणून बरोबर आहे. त्याच्या नंतरचा छोटा शब्द बघा.",
+    "D": "'plan' बरोबर आहे: meal plan म्हणजे काय खायचं ते. 'discussed' नंतरचा शब्द बघा."
+   }
+  },
+  "88": {
+   "why": "'Bring forward' म्हणजे आधीच्या वेळेवर आणणं. Indian 'prepone' साठी हाच नेहमीचा शब्द आहे.",
+   "wrong": {
+    "A": "नंतर असतं तर 'postponed' किंवा 'pushed back' म्हणाले असते. 'Brought forward' म्हणजे आधी.",
+    "C": "'Cancelled' म्हणजे होणारच नाही. 'Brought forward' म्हणजे आधी होईल."
+   }
+  },
+  "89": {
+   "why": "तुम्ही ज्या गावचे आहात ते तुमचं home village (शहर असेल तर 'hometown').",
+   "wrong": {
+    "A": "'native place' India मध्ये समजतं, पण बाहेर लोक home village किंवा 'hometown' म्हणतात.",
+    "B": "'native' माणसाबद्दल सांगतो (a 'native' of Nashik). ती जागा म्हणजे तुमचं home village."
+   }
+  },
+  "90": {
+   "why": "आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+   "wrong": {
+    "B": "'yesterday night' हिंदीतल्या 'kal raat' वरून येतं. आजच्या आधीच्या रात्रीसाठी English मध्ये 'last night' म्हणतात.",
+    "C": "'past night' एका रात्रीसाठी वापरत नाहीत. 'last night' म्हणा."
+   }
+  },
+  "91": {
+   "why": "English मध्ये 'cousin' मुलगा आणि मुलगी दोघांसाठी आहे, म्हणून 'brother' ची गरज नाही: my cousin helps.",
+   "wrong": {
+    "A": "'cousin brother' India मध्ये नेहमीचं आहे, पण बाहेर फक्त 'cousin' पुरेसं आहे.",
+    "C": "'brother cousin' हा English मध्ये phrase नाही. फक्त 'cousin' म्हणा."
+   }
+  },
+  "92": {
+   "why": "'Discuss' चा अर्थच 'talk about' आहे, म्हणून price लगेच त्याच्यानंतर येतो: discussed the price.",
+   "wrong": {
+    "A": "'discussed about' मध्ये 'about' दोनदा येतो: discuss चा अर्थच 'talk about' आहे.",
+    "B": "'discussed on' एक छोटा शब्द जोडतो ज्याची 'discuss' ला गरज नाही."
+   }
+  },
+  "93": {
+   "why": "मशीन बंद करायला English मध्ये 'turn off' किंवा 'switch off' म्हणतात. India बाहेर 'off' एकटा action word नाही.",
+   "wrong": {
+    "B": "'off the pump' हिंदीतल्या 'band karo' वरून येतं. 'Off' च्या आधी 'turn' किंवा 'switch' हवा.",
+    "C": "'close' दारं आणि gate साठी आहे. Pump किंवा light साठी 'turn off' म्हणा."
+   }
+  },
+  "94": {
+   "why": "आपलं नाव सांगायला 'I'm Kamla Devi' किंवा 'My name is Kamla Devi' म्हणा. 'Myself' फक्त 'I' कडे परत बोट दाखवतो.",
+   "wrong": {
+    "B": "'Kamla' बरोबर आहे: हे त्यांचं नाव आहे. त्याच्या आधीचा शब्द बघा.",
+    "C": "'sarpanch' बरोबर आहे: panchayat मध्ये हीच त्यांची भूमिका आहे. पहिला शब्द बघा.",
+    "D": "'village' बरोबर आहे: त्या कुठल्या sarpanch आहेत ते सांगतो. पहिला शब्द बघा."
+   }
+  },
+  "95": {
+   "why": "स्पष्ट notice मध्ये नक्की काम, जागा आणि तारीख असते: register crops at the office by 30 June.",
+   "wrong": {
+    "A": "'do the needful' काय करायचं ते सांगत नाही, आणि India बाहेर जुनं वाटतं.",
+    "C": "'do needful' काय करायचं ते सांगत नाही, आणि India बाहेर 'revert' म्हणजे 'go back'."
+   }
+  },
+  "96": {
+   "why": "कोणी college पूर्ण केलं हे सांगायला 'graduated' म्हणा. India बाहेर 'passed out' म्हणजे बहुतेक वेळा बेशुद्ध पडणं.",
+   "wrong": {
+    "A": "'passed out' म्हणजे बहुतेक देशांत बेशुद्ध पडणं. College पूर्ण झालं हे सांगायला 'graduated' म्हणा.",
+    "B": "Exam pass करतात, पण college मधून graduate होतात. 'graduated' म्हणा."
+   }
+  }
+ }
+}

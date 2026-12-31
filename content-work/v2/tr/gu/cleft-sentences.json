@@ -1,0 +1,716 @@
+{
+ "title": "It Was Riya Who: એક ભાગ પર ભાર મૂકવો",
+ "lesson": {
+  "1": "વાતના એક ભાગને spotlight માં લાવવા cleft sentence વાપરીએ છીએ, ઘણી વાર કોઈની વાત સુધારવા. 'It is' કે 'It was' થી શરૂ કરો, પછી મહત્વનો ભાગ, પછી 'who' કે 'that', પછી બાકીની વાત: Arjun didn't call you. It was Riya who called.",
+  "2": "મહત્વના ભાગ પછી વ્યક્તિ હોય તો 'who', અને વસ્તુ, સમય કે જગ્યા હોય તો 'that' વાપરીએ છીએ: It's the price that worries me. 'It was' in 2011 that India won the World Cup. 'It is' અને It was ક્યારેય બદલાતા નથી, એક કરતાં વધારે હોય તો પણ: It was the bowlers who won the match.",
+  "3": "It is કે It was, પછી Riya, the price, in 2011 જેવો મહત્વનો ભાગ, પછી who કે that, પછી બાકીની વાત: It was Riya who called the manager.",
+  "4": "'who' કે 'that' પછીનું verb મહત્વના ભાગ સાથે match થાય છે: It's my parents who 'pay' my fees (એક કરતાં વધારે, એટલે pay). It's you who are late. 'Who' કે 'that' પહેલેથી એ વ્યક્તિ કે વસ્તુની જગ્યાએ છે, એટલે 'he', 'she', 'it' કે 'them' ફરી ન લગાડો.",
+  "5": "મહત્વનો ભાગ છેલ્લે રાખવો હોય તો 'What' થી શરૂ કરો: 'What I need' is a break. What she did was call the manager. All I want is some sleep (મારે બસ આ એક જ વસ્તુ જોઈએ). 'The reason', 'The place where' અને 'The thing that' પણ આમ જ ચાલે છે. Order normal રાખો: What I need, 'What do I need' નહીં.",
+  "6": "What I need, What she did, All I want પછી is કે was, પછી a break, call the manager, some sleep જેવી મહત્વની વાત: What I need is a good night's sleep.",
+  "7": "The reason I left, The place where we met, The thing that worries me પછી is, પછી that the pay was low, a small café, the cost જેવી વાત: The reason I'm late is that the metro stopped.",
+  "8": "મને સાઇકલ ચલાવતાં મારી બહેને જ શીખવ્યું હતું.",
+  "9": "મને મોડું traffic ને લીધે થાય છે, alarm ને લીધે નહીં.",
+  "10": "Kerala ની મને સૌથી વધુ ગમતી વસ્તુ ત્યાંનું ખાવાનું છે.",
+  "11": "અમને બસ થોડો વધુ સમય જોઈએ છે.",
+  "12": "મેં આ course એટલે પસંદ કર્યો કારણ કે મને coding કરવાની મજા આવે છે.",
+  "13": "Extra 'he', 'she' કે 'it' ન ઉમેરો. 'It was Riya who called' બોલો, 'It was Riya who she called' નહીં. 'What I need is rest' બોલો, 'What I need it is rest' નહીં.",
+  "14": "'The reason is that ...' બોલો, 'The reason is because ...' નહીં: 'reason' નો અર્થ જ 'કેમ' છે. 'It was' પછી સમય હોય તો 'that' વાપરો: 'It was in 2011 that India won', 'when' નહીં."
+ },
+ "questions": {
+  "1": {
+   "why": "My grandmother એક વ્યક્તિ છે, એટલે 'It was my grandmother' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે, લોકો માટે નહીં. Grandmother એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "C": "'what' વ્યક્તિને બાકીના sentence સાથે જોડી શકતું નથી. વ્યક્તિ પછી 'who' વાપરો."
+   }
+  },
+  "2": {
+   "why": "Green chillies વસ્તુઓ છે, એટલે 'It's the green chillies' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'who' લોકો માટે વપરાય છે. Chillies વસ્તુઓ છે, એટલે 'that' વાપરો.",
+    "B": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "3": {
+   "why": "'It was Ravi who...' Ravi ને spotlight માં લાવે છે, એટલે કે જમવાનું Ravi એ બનાવ્યું, બીજા કોઈએ નહીં.",
+   "wrong": {
+    "B": "'It was the biryani that...' dish પર ભાર મૂકે છે, જાણે Ravi એ દાળ નહીં, biryani બનાવી.",
+    "C": "'What Ravi cooked was the biryani' પણ dish પર ભાર મૂકે છે, બનાવનાર વ્યક્તિ પર નહીં."
+   }
+  },
+  "4": {
+   "why": "'That' પહેલેથી onions ની જગ્યાએ છે, એટલે 'they' ફરી નથી લગાડતા: the onions that made my eyes water.",
+   "wrong": {
+    "A": "'onions' બરાબર છે: એની તરફ જ ઇશારો છે. 'that' પછીનો word જુઓ.",
+    "B": "'that' onions જેવી વસ્તુઓ પછી બરાબર છે. Extra word એની તરત પછી છે.",
+    "D": "'water' બરાબર છે: made my eyes water એટલે આંખમાં પાણી આવી ગયું. 'that' પછીનો word જુઓ."
+   }
+  },
+  "5": {
+   "why": "'What I need for this recipe' subject છે, એટલે એની તરત પછી 'is', પછી વસ્તુ: a cup of curd.",
+   "wrong": {
+    "B": "'it' ફરીથી 'What I need' જ કહે છે, જે પહેલેથી subject છે. સીધું 'is' વાપરો.",
+    "C": "'that' આખા sentence પહેલાં આવે છે ('is' that the curd is fresh). ફક્ત એક વસ્તુ પહેલાં is બોલો."
+   }
+  },
+  "6": {
+   "why": "'What' થી શરૂ કરો, order normal રાખો ('we need'), પછી 'is' અને મહત્વની વાત: more tomatoes.",
+   "wrong": {
+    "A": "'What do we need' પ્રશ્નનો order છે. આ sentence ની અંદર normal order રાખો: 'What we need'.",
+    "B": "'it' ફરીથી 'What we need' જ કહે છે. 'need' પછી સીધું 'is' વાપરો.",
+    "C": "'That' થી આ sentence શરૂ નથી થતું. 'the thing which' નો અર્થ જોઈતો હોય તો 'What' થી શરૂ કરો."
+   }
+  },
+  "7": {
+   "why": "'It was' અને 'in Lucknow' જેવી જગ્યા પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'in' પહેલેથી જગ્યા કહે છે, એટલે 'where' થી જગ્યા બે વાર આવે છે. 'It was in Lucknow' પછી 'that' વાપરો.",
+    "C": "'which' કોઈ વસ્તુ તરફ ઇશારો કરે છે. 'in Lucknow' જેવી જગ્યા પછી 'that' થી જોડો."
+   }
+  },
+  "8": {
+   "why": "'All the dal needs' એટલે દાળને બસ આટલું જ જોઈએ. સીધું 'is', પછી વસ્તુ: a pinch of salt.",
+   "wrong": {
+    "A": "'All what' વપરાતું નથી. 'All the dal needs' કે 'All that the dal needs' બોલો.",
+    "C": "'that' આખા sentence પહેલાં આવે છે. a pinch of salt જેવી ફક્ત એક વસ્તુ પહેલાં એને કાઢી નાખો."
+   }
+  },
+  "9": {
+   "why": "Fatima એક વ્યક્તિ છે, એટલે 'It was Fatima' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે. Fatima એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "B": "'where' જગ્યા માટે વપરાય છે. Fatima એક વ્યક્તિ છે, એટલે 'who' વાપરો."
+   }
+  },
+  "10": {
+   "why": "Battery એક વસ્તુ છે, એટલે 'It's the big battery' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'who' લોકો માટે વપરાય છે. Battery એક વસ્તુ છે, એટલે 'that' વાપરો.",
+    "C": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "11": {
+   "why": "'Who' પહેલેથી Kunal ની જગ્યાએ છે, એટલે 'he' નથી ઉમેરતા: It was Kunal who built the chatbot.",
+   "wrong": {
+    "A": "'Kunal' બરાબર છે: એ જ spotlight માં છે. 'who' પછી તરત જુઓ.",
+    "B": "'who' Kunal જેવી વ્યક્તિ માટે બરાબર છે. Extra word એની તરત પછી છે.",
+    "D": "'chatbot' બરાબર છે: એ જ એણે બનાવ્યું. 'who' પછીનો word જુઓ."
+   }
+  },
+  "12": {
+   "why": "'Who' અહીં my younger brothers માટે છે, એક કરતાં વધારે લોકો, એટલે verb માં '-s' નહીં: 'help'.",
+   "wrong": {
+    "A": "'helps' એક વ્યક્તિ માટે છે. અહીં 'who' એટલે મારા ભાઈઓ, એક કરતાં વધારે, એટલે: 'help'.",
+    "C": "'is' એક વ્યક્તિ માટે છે. 'Who' એટલે મારા ભાઈઓ, એક કરતાં વધારે, એટલે: 'help'."
+   }
+  },
+  "13": {
+   "why": "'What this old laptop needs' એક idea છે, subject, એટલે એની તરત પછી 'is': 'is more memory'.",
+   "wrong": {
+    "B": "'are' એક કરતાં વધારે માટે છે. 'What this laptop needs' એક idea છે, અને memory એક amount છે.",
+    "C": "'that' આખા sentence પહેલાં આવે છે. more memory જેવી ફક્ત એક વસ્તુ પહેલાં 'is' બોલો."
+   }
+  },
+  "14": {
+   "why": "'It was on Sunday night that...' સમયને spotlight માં લાવે છે, જાણે કોઈને લાગ્યું હોય કે બીજો દિવસ હતો.",
+   "wrong": {
+    "A": "આ એક સાદું sentence છે. એમાં કોઈ ભાગને spotlight માં નથી લાવ્યા.",
+    "C": "'What was updated ... was the app' app ને spotlight માં લાવે છે, સમયને નહીં."
+   }
+  },
+  "15": {
+   "why": "'That' પહેલેથી phone ની જગ્યાએ છે, એટલે 'sold' પછી કંઈ નથી આવતું: It was this old phone that I sold.",
+   "wrong": {
+    "A": "'it' ફરીથી phone જ કહે છે. 'That' પહેલેથી એની જગ્યાએ છે, એટલે 'sold' પછીનું 'it' કાઢી નાખો.",
+    "B": "'who' લોકો માટે વપરાય છે. Phone એક વસ્તુ છે, એટલે 'that' વાપરો.",
+    "C": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "16": {
+   "why": "ધ્યાનથી લખેલા formal English માં 'The reason ... is' પછી 'that' વાપરીએ છીએ, કારણ કે 'reason' નો અર્થ જ 'કેમ' છે.",
+   "wrong": {
+    "A": "'because' 'reason' વાળી વાત ફરી કહે છે. Formal report માં 'the reason is that' બોલો.",
+    "C": "'why' 'reason' પછી તરત આવી શકે (the reason why it crashed). 'is' પછી 'that' વાપરો."
+   }
+  },
+  "17": {
+   "why": "Project એક વસ્તુ છે, એટલે 'It was my final-year project' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'who' લોકો માટે વપરાય છે. Project એક વસ્તુ છે, એટલે 'that' વાપરો.",
+    "B": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "18": {
+   "why": "'What' વાળા sentence ની અંદર order normal રાખો, 'do' નથી લાગતું: What I like most about this job is...",
+   "wrong": {
+    "B": "'do I like' પ્રશ્નનો order છે. આ statement છે, એટલે normal order: I like.",
+    "C": "'it' કોઈ વસ્તુ તરફ ઇશારો નથી કરતું, કારણ કે 'What' પહેલેથી ગમતી વસ્તુની જગ્યાએ છે."
+   }
+  },
+  "19": {
+   "why": "'All I want is...' એટલે મારે બસ આ જ જોઈએ, એટલે કે stable job જ તમારો એક goal છે.",
+   "wrong": {
+    "A": "'one thing I want' એટલે તમારે બીજી વસ્તુઓ પણ જોઈએ છે.",
+    "C": "'too' એટલે stable job પણ જોઈએ, બીજી વસ્તુઓ સાથે એક વધુ વસ્તુ."
+   }
+  },
+  "20": {
+   "why": "'The reason' પછી 'why' મૂકી શકો (કે કંઈ નહીં), પછી બાકીની વાત: The reason why I applied here is that...",
+   "wrong": {
+    "B": "'The reason' પછી તરત 'because' થી કારણ બે વાર આવે છે. 'why' વાપરો, કે કોઈ word નહીં.",
+    "C": "'what' 'The reason' પછી નથી આવતું. 'why' વાપરો, કે કોઈ word નહીં."
+   }
+  },
+  "21": {
+   "why": "Interview માં ધ્યાનથી English બોલો: 'The reason ... was' પછી 'that' બોલો: was that the shifts were too long.",
+   "wrong": {
+    "A": "'reason' બરાબર છે: એનાથી sentence શરૂ થાય છે. 'was' પછીનો word જુઓ.",
+    "B": "'left' બરાબર છે: એ past છે, 'was' ની જેમ. 'was' પછીનો word જુઓ.",
+    "D": "'shifts' બરાબર છે: એક કરતાં વધારે, 'were' સાથે. 'was' પછીનો word જુઓ."
+   }
+  },
+  "22": {
+   "why": "'It's' ક્યારેય બદલાતું નથી. 'Who' અહીં my parents માટે છે, એક કરતાં વધારે, એટલે verb 'have' છે.",
+   "wrong": {
+    "A": "'has' એક વ્યક્તિ માટે છે. 'Who' અહીં મારા parents છે, એક કરતાં વધારે, એટલે: 'have'.",
+    "B": "'It are' ક્યારેય વપરાતું નથી. શરૂઆત હંમેશા 'It is' કે 'It's' જ રહે છે, એક કરતાં વધારે હોય તો પણ.",
+    "C": "'which' વસ્તુઓ માટે વપરાય છે. Parents લોકો છે, એટલે 'who' વાપરો."
+   }
+  },
+  "23": {
+   "why": "'It was' અને 'during my internship' જેવા સમય પછી બાકીનું sentence 'that' થી જોડો.",
+   "wrong": {
+    "A": "'during' પહેલેથી સમય કહે છે, એટલે 'when' થી સમય બે વાર આવે છે. 'It was during...' પછી 'that' વાપરો.",
+    "C": "'where' જગ્યા માટે વપરાય છે. 'During my internship' એક સમય છે, અને જોડનાર word 'that' છે."
+   }
+  },
+  "24": {
+   "why": "'what I did was' પછી verb નું simple form: 'plan' (કે 'to plan'). 'Was' પહેલેથી past બતાવે છે.",
+   "wrong": {
+    "B": "'was' પહેલેથી past બતાવે છે, એટલે એની પછી verb simple રહે છે: 'plan'.",
+    "C": "'plans' 'he' કે 'she' માટે, અત્યારની વાત માટે છે. 'what I did was' પછી 'plan' બોલો."
+   }
+  },
+  "25": {
+   "why": "C. V. Raman એક વ્યક્તિ હતા, એટલે 'It was C. V. Raman' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે. C. V. Raman એક scientist, એટલે કે વ્યક્તિ હતા, એટલે 'who' વાપરો.",
+    "C": "'where' જગ્યા માટે વપરાય છે. C. V. Raman એક વ્યક્તિ હતા, એટલે 'who' વાપરો."
+   }
+  },
+  "26": {
+   "why": "Moon's pull એક વસ્તુ છે, એક force, એટલે 'It's mainly the Moon's pull' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'who' લોકો માટે વપરાય છે. Moon's pull એક force છે, એટલે 'that' વાપરો.",
+    "B": "'when' સમય માટે વપરાય છે. Moon's pull એક વસ્તુ છે, એટલે 'that' થી જોડો."
+   }
+  },
+  "27": {
+   "why": "'It was' અને 'in 1969' જેવા સમય પછી બાકીનું sentence 'that' થી જોડો: It was in 1969 that people...",
+   "wrong": {
+    "A": "'1969' બરાબર છે: આ જ સમય spotlight માં છે. એની પછીનો જોડનાર word જુઓ.",
+    "C": "'walked' બરાબર છે: એ past છે, 1969 ની જેમ. people પહેલાંનો જોડનાર word જુઓ.",
+    "D": "'Moon' બરાબર છે: ક્યાં ચાલ્યા એ કહે છે. 1969 પછીનો word જુઓ."
+   }
+  },
+  "28": {
+   "why": "'That' અહીં green plants માટે છે, એક કરતાં વધારે, અને આ general fact છે, એટલે verb માં '-s' નહીં: 'give'.",
+   "wrong": {
+    "A": "'plants' બરાબર છે: એ જ spotlight માં છે. 'that' પછીનું verb જુઓ.",
+    "B": "'that' plants જેવી વસ્તુઓ પછી બરાબર છે. એની પછીનું verb તપાસો.",
+    "D": "'oxygen' બરાબર છે: એ જ plants બહાર છોડે છે. 'out' પહેલાંનું verb જુઓ."
+   }
+  },
+  "29": {
+   "why": "'It's the Sun's light that...' Sun ના પ્રકાશને spotlight માં લાવે છે, એટલે પ્રકાશ ક્યાંથી આવે છે એ સુધારે છે.",
+   "wrong": {
+    "B": "'The Moon shines brightly at night' સાચું છે, પણ પ્રકાશ ક્યાંથી આવે છે એ નથી કહેતું.",
+    "C": "'What the Moon does is shine' ચમકવા પર ભાર મૂકે છે, પ્રકાશ ક્યાંથી આવે છે એના પર નહીં."
+   }
+  },
+  "30": {
+   "why": "'What surprised the students most' એક idea છે, અને આ past માં થયું, એટલે: 'was'.",
+   "wrong": {
+    "A": "'were' એક કરતાં વધારે માટે છે. 'What surprised the students' એક idea છે, એટલે: 'was'.",
+    "C": "'it' ફરીથી 'What surprised the students' જ કહે છે, જે પહેલેથી subject છે. 'was' બોલો."
+   }
+  },
+  "31": {
+   "why": "'The thing' પછી 'that' થી જોડો, પછી બાકીની વાત, પછી 'is': The thing that keeps us on the ground is gravity.",
+   "wrong": {
+    "B": "'what' નો અર્થ પહેલેથી 'the thing that' છે, એટલે 'The thing what' માં વાત બે વાર આવે છે. 'that' વાપરો.",
+    "C": "'it' ફરીથી 'The thing that keeps us on the ground' જ કહે છે. સીધું 'is' વાપરો.",
+    "D": "'who' લોકો માટે વપરાય છે. Gravity એક force છે, એટલે 'that' વાપરો."
+   }
+  },
+  "32": {
+   "why": "Formal report માં 'the reason ... is' પછી 'that' વાપરો, કારણ કે 'reason' નો અર્થ જ 'કેમ' છે: is that air scatters...",
+   "wrong": {
+    "A": "'report' બરાબર છે: એનાથી ખબર પડે છે કે આ formal writing છે. 'is' પછીનો word જુઓ.",
+    "B": "'sky' બરાબર છે: એ જ વાદળી દેખાય છે. 'is' પછીનો word જુઓ.",
+    "D": "'scatters' બરાબર છે: air એક વસ્તુ છે, એટલે '-s'. 'is' પછીનો word જુઓ."
+   }
+  },
+  "33": {
+   "why": "Young spinner એક વ્યક્તિ છે, એક player, એટલે 'It was the young spinner' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'which' વસ્તુઓ માટે વપરાય છે. Spinner એક player, એટલે કે વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "C": "'what' વ્યક્તિને બાકીના sentence સાથે જોડી શકતું નથી. 'who' વાપરો."
+   }
+  },
+  "34": {
+   "why": "Dew એક વસ્તુ છે, એટલે 'It's the dew' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'who' લોકો માટે વપરાય છે. Dew એક વસ્તુ છે, એટલે 'that' વાપરો.",
+    "C": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "35": {
+   "why": "'Who' પહેલેથી our captain ની જગ્યાએ છે, એટલે 'he' નથી ઉમેરતા: It was our captain who chose to bat first.",
+   "wrong": {
+    "A": "'captain' બરાબર છે: એ જ spotlight માં છે. 'who' પછી તરત જુઓ.",
+    "B": "'who' captain જેવી વ્યક્તિ માટે બરાબર છે. Extra word એની તરત પછી છે.",
+    "D": "'toss' બરાબર છે: ક્યારે પસંદ કર્યું એ કહે છે. 'who' પછીનો word જુઓ."
+   }
+  },
+  "36": {
+   "why": "Cleft sentence હંમેશા 'It is' કે 'It was' થી શરૂ થાય છે, એક કરતાં વધારે હોય તો પણ: It was the openers who...",
+   "wrong": {
+    "A": "'It were' ક્યારેય વપરાતું નથી. એક કરતાં વધારે (the openers) માટે પણ 'It was' બોલો.",
+    "C": "'They' સાથે 'were' આવે, 'was' નહીં, અને આવું sentence 'It' થી શરૂ થાય છે: 'It was'."
+   }
+  },
+  "37": {
+   "why": "'All we need' એટલે અમને બસ આટલું જ જોઈએ. સીધું 'is', પછી મહત્વની વાત: twelve runs.",
+   "wrong": {
+    "B": "'All what' વપરાતું નથી. 'All we need' કે 'All that we need' બોલો.",
+    "C": "'it' ફરીથી 'All we need' જ કહે છે, જે પહેલેથી subject છે. સીધું 'is' વાપરો."
+   }
+  },
+  "38": {
+   "why": "'It was at Eden Gardens that...' ground ને spotlight માં લાવે છે, જાણે કોઈને લાગ્યું હોય કે match બીજે ક્યાંક થઈ.",
+   "wrong": {
+    "A": "આ એક સાદું sentence છે. એમાં કોઈ ભાગને spotlight માં નથી લાવ્યા.",
+    "B": "'It was the final that...' match ને spotlight માં લાવે છે, ground ને નહીં."
+   }
+  },
+  "39": {
+   "why": "'Who' એટલે the fans, એક કરતાં વધારે લોકો, એટલે verb માં '-s' નહીં: 'who keep' the players going.",
+   "wrong": {
+    "A": "'fans' બરાબર છે: આ જ લોકો spotlight માં છે. 'who' પછીનું verb જુઓ.",
+    "B": "'stands' અહીં ground ની આસપાસની seats છે, verb નહીં. 'who' પછીનું verb જુઓ.",
+    "D": "'players' બરાબર છે: એમનો જ જોશ ટકી રહે છે. 'who' પછીનું verb જુઓ."
+   }
+  },
+  "40": {
+   "why": "'It was only' અને 'in the last over' જેવા સમય પછી બાકીનું sentence 'that' થી જોડો.",
+   "wrong": {
+    "B": "'in the last over' પહેલેથી સમય કહે છે, એટલે 'when' થી સમય બે વાર આવે છે. 'that' વાપરો.",
+    "C": "'then' નો અર્થ 'એ પછી' છે. એ બંને ભાગને જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "41": {
+   "why": "Warden એક વ્યક્તિ છે, એટલે 'It was our hostel warden' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'where' જગ્યા માટે વપરાય છે. Warden એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "B": "'which' વસ્તુઓ માટે વપરાય છે. Warden એક વ્યક્તિ છે, એટલે 'who' વાપરો."
+   }
+  },
+  "42": {
+   "why": "'What I miss most' subject છે, એક idea, એટલે એની તરત પછી 'is': is my mother's cooking.",
+   "wrong": {
+    "B": "'it' ફરીથી 'what I miss most' જ કહે છે, જે પહેલેથી subject છે. સીધું 'is' વાપરો.",
+    "C": "'are' એક કરતાં વધારે માટે છે. 'What I miss' એક idea છે, અને cooking એક વસ્તુ છે."
+   }
+  },
+  "43": {
+   "why": "Priya એક વ્યક્તિ છે, એટલે 'It was Priya' પછી 'who' વાપરીએ છીએ, 'which' નહીં: It was Priya who topped the class.",
+   "wrong": {
+    "A": "'Priya' બરાબર છે: એ જ spotlight માં છે. એના નામ પછીનો જોડનાર word જુઓ.",
+    "C": "'topped' બરાબર છે: એટલે પહેલી આવી. એની પહેલાંનો word જુઓ.",
+    "D": "'physics' બરાબર છે: આ એ subject છે જેમાં એ પહેલી આવી. 'Priya' પછીનો word જુઓ."
+   }
+  },
+  "44": {
+   "why": "'It was' અને 'in the college library' જેવી જગ્યા પછી બાકીનું sentence 'that' થી જોડો.",
+   "wrong": {
+    "A": "'in' પહેલેથી જગ્યા કહે છે, એટલે 'where' થી જગ્યા બે વાર આવે છે. 'It was in the library' પછી 'that' વાપરો.",
+    "C": "'which' કોઈ વસ્તુ તરફ ઇશારો કરે છે. 'in the library' જેવી જગ્યા પછી 'that' થી જોડો."
+   }
+  },
+  "45": {
+   "why": "'That' પહેલેથી assignment ની જગ્યાએ છે, એટલે 'finish' પછી કંઈ નથી આવતું: that I have to finish tonight.",
+   "wrong": {
+    "A": "'it' ફરીથી assignment જ કહે છે. 'That' પહેલેથી એની જગ્યાએ છે, એટલે 'finish' પછીનું 'it' કાઢી નાખો.",
+    "B": "'who' લોકો માટે વપરાય છે. Assignment એક વસ્તુ છે, એટલે 'that' વાપરો."
+   }
+  },
+  "46": {
+   "why": "'What Neha did' past નો એક idea છે, એટલે આગળ 'was', પછી કામ: was email the professor.",
+   "wrong": {
+    "A": "'did' પહેલેથી 'What Neha did' માં છે. એને કામ સાથે જોડવા 'was' વાપરો.",
+    "C": "'were' એક કરતાં વધારે માટે છે. 'What Neha did' એક idea છે, એટલે: 'was'."
+   }
+  },
+  "47": {
+   "why": "Formal letter માં 'The reason ... was' પછી 'that' વાપરો, કારણ કે 'reason' નો અર્થ જ 'કેમ' છે.",
+   "wrong": {
+    "B": "'because' 'reason' વાળી વાત ફરી કહે છે. Formal letter માં 'the reason was that' બોલો.",
+    "C": "'why' reason પછી તરત આવી શકે (the reason why I missed it). 'was' પછી 'that' વાપરો."
+   }
+  },
+  "48": {
+   "why": "'Who' અહીં 'you' માટે છે, અને આપણે 'you are' બોલીએ છીએ, એટલે 'who' પછી 'are': It's you who are always late.",
+   "wrong": {
+    "A": "'is' 'you' સાથે નથી આવતું. 'Who' અહીં 'you' છે, એટલે 'who are' બોલો.",
+    "C": "'which' વસ્તુઓ માટે વપરાય છે. તમે એક વ્યક્તિ છો, એટલે 'who' વાપરો."
+   }
+  },
+  "49": {
+   "why": "Team leader એક વ્યક્તિ છે, એટલે 'It was our team leader' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે. Team leader એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "C": "'what' વ્યક્તિને બાકીના sentence સાથે જોડી શકતું નથી. 'who' વાપરો."
+   }
+  },
+  "50": {
+   "why": "Deadline એક વસ્તુ છે, એટલે 'It's the deadline' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'who' લોકો માટે વપરાય છે. Deadline એક વસ્તુ છે, એટલે 'that' વાપરો.",
+    "C": "'where' જગ્યા માટે વપરાય છે. Deadline એક વસ્તુ છે, એટલે 'that' વાપરો."
+   }
+  },
+  "51": {
+   "why": "'It was Lakshmi who...' Lakshmi ને spotlight માં લાવે છે: report એણે લખ્યો, Imran એ નહીં.",
+   "wrong": {
+    "A": "'too' એટલે Lakshmi એ પણ બીજો એક report લખ્યો. એનાથી આ report કોણે લખ્યો એ સુધરતું નથી.",
+    "B": "'It was the report that...' report પર ભાર મૂકે છે, લખનાર વ્યક્તિ પર નહીં."
+   }
+  },
+  "52": {
+   "why": "'What' વાળા sentence ની અંદર order normal રાખો, 'do' નથી લાગતું: What we need before Friday is a clear plan.",
+   "wrong": {
+    "A": "'What' બરાબર છે: એનાથી 'the thing' વાળો ભાગ શરૂ થાય છે. આગળનો word જુઓ.",
+    "C": "'need' 'we' પછી બરાબર છે. તકલીફ 'we' પહેલાંના extra word માં છે.",
+    "D": "'plan' બરાબર છે: આ જ છેલ્લે આવતી મહત્વની વસ્તુ છે. શરૂઆતની નજીક જુઓ."
+   }
+  },
+  "53": {
+   "why": "'Who' અહીં Joseph અને Meera માટે છે, બે લોકો, અને 'this week' અત્યારની વાત છે, એટલે: 'are doing'.",
+   "wrong": {
+    "A": "'is' એક વ્યક્તિ માટે છે. 'Who' અહીં Joseph અને Meera છે, બે લોકો, એટલે: 'are'.",
+    "C": "'does' એક વ્યક્તિ માટે છે. Joseph અને Meera બે છે, અને 'this week' સાથે 'are doing' આવે છે."
+   }
+  },
+  "54": {
+   "why": "'All I asked for' એટલે મેં બસ આટલું જ માગ્યું. આ past નો એક idea છે, એટલે: 'was'.",
+   "wrong": {
+    "B": "'that' આખા sentence પહેલાં આવે છે. one day of leave જેવી ફક્ત એક વસ્તુ પહેલાં 'was' બોલો.",
+    "C": "'were' એક કરતાં વધારે માટે છે. 'All I asked for' એક idea છે, એટલે: 'was'."
+   }
+  },
+  "55": {
+   "why": "'The thing' પછી 'that' થી જોડો, પછી બાકીની વાત, પછી 'is': The thing that annoys our clients is late replies.",
+   "wrong": {
+    "A": "'what' નો અર્થ પહેલેથી 'the thing that' છે, એટલે 'The thing what' માં વાત બે વાર આવે છે. 'that' વાપરો.",
+    "C": "'it' ફરીથી 'The thing that annoys our clients' જ કહે છે. સીધું 'is' વાપરો."
+   }
+  },
+  "56": {
+   "why": "Meetings એ જગ્યામાં થાય છે, એટલે 'The place' પછી 'where' વાપરીએ છીએ: The place where we hold our meetings.",
+   "wrong": {
+    "B": "'which' એકલું અહીં બેસતું નથી, કારણ કે meetings એક જગ્યામાં થાય છે. 'where' વાપરો, એમાં in આવી જાય છે.",
+    "C": "'what' 'The place' પછી નથી આવતું. જ્યાં કંઈક થાય એ જગ્યા માટે 'where' વાપરો."
+   }
+  },
+  "57": {
+   "why": "Director એક વ્યક્તિ છે, એટલે 'It was a young director from Kerala' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે. Director એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "B": "'what' વ્યક્તિને બાકીના sentence સાથે જોડી શકતું નથી. 'who' વાપરો."
+   }
+  },
+  "58": {
+   "why": "Songs વસ્તુઓ છે, એટલે 'It's the songs' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'who' લોકો માટે વપરાય છે. Songs વસ્તુઓ છે, એટલે 'that' વાપરો.",
+    "C": "'when' સમય માટે વપરાય છે. Songs વસ્તુઓ છે, એટલે 'that' થી જોડો."
+   }
+  },
+  "59": {
+   "why": "'Who' પહેલેથી my cousin ની જગ્યાએ છે, એટલે 'she' નથી ઉમેરતા: It was my cousin who booked the tickets.",
+   "wrong": {
+    "A": "'cousin' બરાબર છે: એ જ spotlight માં છે. 'who' પછી તરત જુઓ.",
+    "B": "'who' cousin જેવી વ્યક્તિ માટે બરાબર છે. Extra word એની તરત પછી છે.",
+    "D": "'show' બરાબર છે: એ film નો show છે. 'who' પછીનો word જુઓ."
+   }
+  },
+  "60": {
+   "why": "'What I loved about the series' subject છે, એક idea, એટલે એની તરત પછી 'was'.",
+   "wrong": {
+    "B": "'it' ફરીથી 'What I loved about the series' જ કહે છે, જે પહેલેથી subject છે. 'was' બોલો.",
+    "C": "'were' એક કરતાં વધારે માટે છે. 'What I loved' એક idea છે, અને 'the way' એક વસ્તુ છે."
+   }
+  },
+  "61": {
+   "why": "'It was the songs that...' songs ને spotlight માં લાવે છે: બીજા કશાથી નહીં, songs થી film hit થઈ.",
+   "wrong": {
+    "A": "આ songs અને story બંનેને સરખું credit આપે છે, એટલે ફક્ત songs પર ભાર નથી મૂકતું.",
+    "C": "'It was the film that...' કઈ film એના પર ભાર મૂકે છે, એ hit શાનાથી થઈ એના પર નહીં."
+   }
+  },
+  "62": {
+   "why": "'It was' અને 'on Diwali' જેવા સમય પછી બાકીનું sentence 'that' થી જોડો.",
+   "wrong": {
+    "A": "'on Diwali' પહેલેથી સમય કહે છે, એટલે 'when' થી સમય બે વાર આવે છે. 'It was on Diwali' પછી 'that' વાપરો.",
+    "C": "'where' જગ્યા માટે વપરાય છે. 'On Diwali' એક સમય છે, અને જોડનાર word 'that' છે."
+   }
+  },
+  "63": {
+   "why": "'That' પહેલેથી song ની જગ્યાએ છે, એટલે 'humming' પછી કંઈ નથી આવતું: It was this song that everyone was humming.",
+   "wrong": {
+    "A": "'it' ફરીથી song જ કહે છે. 'That' પહેલેથી એની જગ્યાએ છે, એટલે 'humming' પછીનું 'it' કાઢી નાખો.",
+    "B": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો.",
+    "C": "'who' લોકો માટે વપરાય છે. Song એક વસ્તુ છે, એટલે 'that' વાપરો."
+   }
+  },
+  "64": {
+   "why": "'What the director did was' પછી verb નું simple form: 'shoot' (કે 'to shoot'). 'Was' પહેલેથી past બતાવે છે.",
+   "wrong": {
+    "A": "'was' પહેલેથી past બતાવે છે, એટલે એની પછી verb simple રહે છે: 'shoot'.",
+    "B": "'shoots' 'he' કે 'she' માટે, અત્યારની વાત માટે છે. 'What the director did was' પછી 'shoot' બોલો."
+   }
+  },
+  "65": {
+   "why": "Ticket checker એક વ્યક્તિ છે, એટલે 'It was the ticket checker' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'which' વસ્તુઓ માટે વપરાય છે. Ticket checker એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "C": "'where' જગ્યા માટે વપરાય છે. Ticket checker એક વ્યક્તિ છે, એટલે 'who' વાપરો."
+   }
+  },
+  "66": {
+   "why": "View એક વસ્તુ છે, એટલે 'It's the view of the tea gardens' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'where' જગ્યા વાળા ભાગ માટે વપરાય છે. અહીં મહત્વનો ભાગ view છે, એક વસ્તુ, એટલે 'that' વાપરો.",
+    "C": "'who' લોકો માટે વપરાય છે. View એક વસ્તુ છે, એટલે 'that' વાપરો."
+   }
+  },
+  "67": {
+   "why": "'All I want' એટલે મારે બસ આટલું જ જોઈએ. સીધું 'is', પછી વસ્તુ: some peace and quiet.",
+   "wrong": {
+    "A": "'that' આખા sentence પહેલાં આવે છે. some peace જેવી ફક્ત એક વસ્તુ પહેલાં 'is' બોલો.",
+    "B": "'it' ફરીથી 'All I want' જ કહે છે, જે પહેલેથી subject છે. સીધું 'is' વાપરો."
+   }
+  },
+  "68": {
+   "why": "'It was' અને 'in Jaipur' જેવી જગ્યા પછી બાકીનું sentence 'that' થી જોડો: It was in Jaipur that we bought...",
+   "wrong": {
+    "A": "'Jaipur' બરાબર છે: આ જ જગ્યા spotlight માં છે. એની પછીનો જોડનાર word જુઓ.",
+    "C": "'bought' બરાબર છે: એ past છે, was ની જેમ. 'we' પહેલાંનો word જુઓ.",
+    "D": "'plates' બરાબર છે: એ જ અમે ખરીદ્યું. 'Jaipur' પછીનો word જુઓ."
+   }
+  },
+  "69": {
+   "why": "'What' થી શરૂ કરો, order normal રાખો ('I remember'), પછી 'is' અને મહત્વની વાત: the clear night sky.",
+   "wrong": {
+    "B": "'What do I remember' પ્રશ્નનો order છે. આ sentence ની અંદર normal order રાખો: 'What I remember'.",
+    "C": "'it' ફરીથી 'What I remember most about Ladakh' જ કહે છે. સીધું 'is' વાપરો."
+   }
+  },
+  "70": {
+   "why": "'It was the bus that...' bus ને spotlight માં લાવે છે: મોડી bus હતી, બીજું કંઈ નહીં.",
+   "wrong": {
+    "A": "'and so was the train' એટલે bus અને train બંને મોડી હતી.",
+    "B": "'What was late was the train' train તરફ ઇશારો કરે છે, bus તરફ નહીં."
+   }
+  },
+  "71": {
+   "why": "તમને એ જગ્યામાં શાંતિ મળી, એટલે 'The place' પછી 'where' વાપરીએ છીએ: The place where I felt most at peace.",
+   "wrong": {
+    "A": "'which' એકલું અહીં બેસતું નથી, કારણ કે શાંતિ એક જગ્યામાં મળી. 'where' વાપરો, એમાં in આવી જાય છે.",
+    "C": "'what' 'The place' પછી નથી આવતું. જ્યાં કંઈક થાય એ જગ્યા માટે 'where' વાપરો."
+   }
+  },
+  "72": {
+   "why": "'That' અહીં hill stations માટે છે, એક કરતાં વધારે, અને આ દર May માં થાય છે, એટલે verb માં '-s' નહીં: 'get'.",
+   "wrong": {
+    "A": "'gets' એક જગ્યા માટે છે. 'That' અહીં hill stations છે, એક કરતાં વધારે, એટલે: 'get'.",
+    "B": "'is' એક વસ્તુ માટે છે, અને આ દર May માં થાય છે. Hill stations ઘણાં છે: 'get'."
+   }
+  },
+  "73": {
+   "why": "My father એક વ્યક્તિ છે, એટલે 'It was my father' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'what' વ્યક્તિને બાકીના sentence સાથે જોડી શકતું નથી. 'who' વાપરો.",
+    "C": "'which' વસ્તુઓ માટે વપરાય છે. પપ્પા એક વ્યક્તિ છે, એટલે 'who' વાપરો."
+   }
+  },
+  "74": {
+   "why": "Delivery charge એક વસ્તુ છે, એટલે 'It's the delivery charge' પછી બાકીનું sentence 'that' થી જોડીએ છીએ, અને extra કંઈ નહીં.",
+   "wrong": {
+    "A": "'who' લોકો માટે વપરાય છે. Delivery charge એક વસ્તુ છે, એટલે 'that' વાપરો.",
+    "B": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો.",
+    "C": "'it' ફરીથી delivery charge જ કહે છે. 'That' પહેલેથી એની જગ્યાએ છે, એટલે it કાઢી નાખો."
+   }
+  },
+  "75": {
+   "why": "'All' અહીં એટલે બસ આ એક જ વસ્તુ, એટલે 'what' નથી ઉમેરતા: All I have in my wallet, કે All that I have.",
+   "wrong": {
+    "A": "'All' બરાબર છે: એનો અર્થ બસ આટલું જ. એની તરત પછીનો word જુઓ.",
+    "C": "'wallet' બરાબર છે: પૈસા ક્યાં છે એ કહે છે. શરૂઆતની નજીક જુઓ.",
+    "D": "'rupees' બરાબર છે: fifty એક કરતાં વધારે છે. 'All' પછીનો word જુઓ."
+   }
+  },
+  "76": {
+   "why": "'The reason' પછી 'why' મૂકી શકો (કે કંઈ નહીં), પછી બાકીની વાત: The reason why I pay by UPI is that...",
+   "wrong": {
+    "A": "'what' 'The reason' પછી નથી આવતું. 'why' વાપરો, કે કોઈ word નહીં.",
+    "B": "'The reason' પછી તરત 'because' થી કારણ બે વાર આવે છે. 'why' વાપરો, કે કોઈ word નહીં."
+   }
+  },
+  "77": {
+   "why": "'What' થી શરૂ કરો, order normal રાખો ('I can't afford'), પછી 'is' અને મહત્વની વાત: a new phone.",
+   "wrong": {
+    "A": "'it' ફરીથી 'What I can't afford' જ કહે છે. 'afford' પછી સીધું 'is' વાપરો.",
+    "B": "'What can't I afford' પ્રશ્નનો order છે. આ sentence ની અંદર normal order રાખો: 'I can't afford'.",
+    "C": "'That' થી આ sentence શરૂ નથી થતું. 'the thing which' નો અર્થ જોઈતો હોય તો 'What' થી શરૂ કરો."
+   }
+  },
+  "78": {
+   "why": "'It's the price that...' price ને spotlight માં લાવે છે: ચિંતા price ની છે, quality ની નહીં.",
+   "wrong": {
+    "A": "આ price વિશે એક સાદું sentence છે. એમાં કોઈ ભાગને spotlight માં નથી લાવ્યા.",
+    "C": "'It's the quality that...' quality ને spotlight માં લાવે છે, price ને નહીં."
+   }
+  },
+  "79": {
+   "why": "'That' અહીં small daily expenses માટે છે, એક કરતાં વધારે, rent માટે નહીં, એટલે verb માં '-s' નહીં: 'eat up'.",
+   "wrong": {
+    "A": "'eats up' એક વસ્તુ માટે છે, જેમ કે rent. 'That' એટલે expenses, એક કરતાં વધારે: 'eat up'.",
+    "B": "'is' એક વસ્તુ માટે છે. 'That' એટલે expenses, એક કરતાં વધારે, એટલે: 'eat up'."
+   }
+  },
+  "80": {
+   "why": "'It was only after...' પછી બાકીનું sentence 'that' થી જોડો: It was only after I made a budget that...",
+   "wrong": {
+    "B": "'after' પહેલેથી સમય કહે છે, એટલે 'when' થી સમય બે વાર આવે છે. 'that' વાપરો.",
+    "C": "'then' નો અર્થ 'એ પછી' છે. એ અહીં બંને ભાગને જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "81": {
+   "why": "Yoga teacher એક વ્યક્તિ છે, એટલે 'It was my yoga teacher' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે. Teacher એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "C": "'where' જગ્યા માટે વપરાય છે. Teacher એક વ્યક્તિ છે, એટલે 'who' વાપરો."
+   }
+  },
+  "82": {
+   "why": "Late nights વસ્તુઓ છે, લોકો નહીં, એટલે 'It's the late nights' પછી બાકીનું sentence 'that' થી જોડીએ છીએ.",
+   "wrong": {
+    "B": "'who' લોકો માટે વપરાય છે. Late nights લોકો નથી, એટલે 'that' વાપરો.",
+    "C": "'what' અહીં વસ્તુને બાકીના sentence સાથે જોડી શકતું નથી. 'that' વાપરો."
+   }
+  },
+  "83": {
+   "why": "'All I need is...' એટલે મારે બસ આટલું જ જોઈએ, એટલે કે તમારે ફક્ત ઊંઘ જોઈએ છે.",
+   "wrong": {
+    "A": "'one thing I need' એટલે તમારે બીજી વસ્તુઓ પણ જોઈએ છે.",
+    "B": "આ કહે છે કે તમારે બે વસ્તુ જોઈએ છે, ઊંઘ અને ખાવાનું, ફક્ત ઊંઘ નહીં."
+   }
+  },
+  "84": {
+   "why": "'What my doctor told me' પહેલેથી subject છે, એટલે 'it' નથી ઉમેરતા: What my doctor told me was to walk...",
+   "wrong": {
+    "A": "'doctor' બરાબર છે: doctor એ જ સલાહ આપી. 'was' પહેલાંનો word જુઓ.",
+    "B": "'told' બરાબર છે: એ past છે, 'was' ની જેમ. 'me' પછી તરત આવતો word જુઓ.",
+    "D": "'walk' 'to' પછી બરાબર છે. 'was' પહેલાંનો word જુઓ."
+   }
+  },
+  "85": {
+   "why": "'It was' અને 'at the gym' જેવી જગ્યા પછી બાકીનું sentence 'that' થી જોડો.",
+   "wrong": {
+    "A": "'at' પહેલેથી જગ્યા કહે છે, એટલે 'where' થી જગ્યા બે વાર આવે છે. 'It was at the gym' પછી 'that' વાપરો.",
+    "C": "'which' કોઈ વસ્તુ તરફ ઇશારો કરે છે. 'at the gym' જેવી જગ્યા પછી 'that' થી જોડો."
+   }
+  },
+  "86": {
+   "why": "'Who' અહીં my grandparents માટે છે, એક કરતાં વધારે લોકો, અને આ રોજની ટેવ છે, એટલે: 'walk', '-s' વગર.",
+   "wrong": {
+    "B": "'walks' એક વ્યક્તિ માટે છે. 'Who' અહીં દાદા-દાદી છે, એક કરતાં વધારે, એટલે: 'walk'.",
+    "C": "'which' વસ્તુઓ માટે વપરાય છે. Grandparents લોકો છે, એટલે 'who' વાપરો."
+   }
+  },
+  "87": {
+   "why": "ધ્યાનથી લખેલા English માં 'The reason ... is' પછી 'that' વાપરીએ છીએ, કારણ કે 'reason' નો અર્થ જ 'કેમ' છે.",
+   "wrong": {
+    "A": "'because' 'reason' વાળી વાત ફરી કહે છે. ધ્યાનથી લખેલા English માં 'the reason is that' બોલો.",
+    "C": "'why' reason પછી તરત આવી શકે (the reason why I feel tired). 'is' પછી 'that' વાપરો."
+   }
+  },
+  "88": {
+   "why": "'what Fatima did was' પછી verb નું simple form: 'sit', આગળના 'drink' ની જેમ જ.",
+   "wrong": {
+    "B": "'was' પહેલેથી past બતાવે છે, એટલે એની પછી verb simple રહે છે: 'sit'.",
+    "C": "'sits' 'she' માટે, અત્યારની વાત માટે છે. 'what Fatima did was' પછી 'sit' બોલો."
+   }
+  },
+  "89": {
+   "why": "Sarpanch એક વ્યક્તિ છે, એટલે 'It was the sarpanch' પછી બાકીનું sentence 'who' થી જોડીએ છીએ.",
+   "wrong": {
+    "A": "'which' વસ્તુઓ માટે વપરાય છે. Sarpanch એક વ્યક્તિ છે, એટલે 'who' વાપરો.",
+    "B": "'what' વ્યક્તિને બાકીના sentence સાથે જોડી શકતું નથી. 'who' વાપરો."
+   }
+  },
+  "90": {
+   "why": "વરસાદ એક વસ્તુ છે, વ્યક્તિ નહીં, એટલે 'It's the monsoon rain' પછી બાકીનું sentence 'that' થી જોડીએ છીએ, 'who' થી નહીં.",
+   "wrong": {
+    "A": "'rain' બરાબર છે: આ જ વસ્તુ spotlight માં છે. એની પછીનો જોડનાર word જુઓ.",
+    "C": "'decides' બરાબર છે: rain એક વસ્તુ છે, એટલે '-s'. એની પહેલાંનો word જુઓ.",
+    "D": "'crop' બરાબર છે: 'rain' ની અસર એના પર જ પડે છે. rain પછીનો word જુઓ."
+   }
+  },
+  "91": {
+   "why": "'That' પહેલેથી two bullocks ની જગ્યાએ છે, એટલે 'them' નથી ઉમેરતા: the bullocks that my uncle still uses.",
+   "wrong": {
+    "A": "'bullocks' બરાબર છે: આ જ પ્રાણીઓ spotlight માં છે. Sentence નો છેલ્લો ભાગ જુઓ.",
+    "B": "'uncle' બરાબર છે: એ જ એમને use કરે છે. 'uses' પછીનો word જુઓ.",
+    "C": "'uses' બરાબર છે: uncle એક વ્યક્તિ છે, એટલે '-s'. એની તરત પછીનો word જુઓ."
+   }
+  },
+  "92": {
+   "why": "'All we want' એટલે અમારે બસ આટલું જ જોઈએ. આ એક idea છે, એટલે: is a fair price.",
+   "wrong": {
+    "B": "'are' એક કરતાં વધારે માટે છે. 'All we want' એક idea છે, અને a fair price એક વસ્તુ છે.",
+    "C": "'that' આખા sentence પહેલાં આવે છે. a fair price જેવી ફક્ત એક વસ્તુ પહેલાં 'is' બોલો."
+   }
+  },
+  "93": {
+   "why": "'It's near the old temple that...' જગ્યાને spotlight માં લાવે છે, જાણે કોઈને લાગ્યું હોય કે મેળો બીજે ક્યાંક ભરાય છે.",
+   "wrong": {
+    "A": "આ એક સાદું sentence છે. એમાં કોઈ ભાગને spotlight માં નથી લાવ્યા.",
+    "C": "'It's the fair that...' મેળાને spotlight માં લાવે છે, જગ્યાને નહીં."
+   }
+  },
+  "94": {
+   "why": "'It was' અને 'in July' જેવા સમય પછી બાકીનું sentence 'that' થી જોડો.",
+   "wrong": {
+    "A": "'in July' પહેલેથી સમય કહે છે, એટલે 'when' થી સમય બે વાર આવે છે. 'It was in July' પછી 'that' વાપરો.",
+    "B": "'where' જગ્યા માટે વપરાય છે. 'In July' એક સમય છે, અને જોડનાર word 'that' છે."
+   }
+  },
+  "95": {
+   "why": "'The reason' થી શરૂ કરો, પછી શું થયું (the crop failed), પછી 'was that' અને કારણ.",
+   "wrong": {
+    "A": "'it' ફરીથી 'The reason the crop failed' જ કહે છે, જે પહેલેથી subject છે. સીધું 'was' વાપરો.",
+    "B": "'reason of' શું થયું એની પહેલાં નથી આવતું. 'The reason the crop failed' બોલો, 'of' વગર."
+   }
+  },
+  "96": {
+   "why": "'What worries the farmers most' એક idea છે, અને price એક વસ્તુ છે, એટલે: 'is'.",
+   "wrong": {
+    "A": "'are' એક કરતાં વધારે માટે છે. 'What worries the farmers' એક idea છે, અને price એક વસ્તુ છે.",
+    "C": "'it' ફરીથી 'What worries the farmers most' જ કહે છે, જે પહેલેથી subject છે. 'is' બોલો."
+   }
+  }
+ }
+}

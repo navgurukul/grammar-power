@@ -1,0 +1,1748 @@
+{
+ "id": "modals-deduction",
+ "topic": {
+  "title": "Must Be, Can't Be, Might Be",
+  "summary": "Making a guess about now from a clue"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "When we can't check something, we guess from a clue. Use 'must be' when the clue makes you sure it's true: Riya studied all night. She must be tired. Use 'can't be' when you are sure it's not true: You just ate three parathas. You can't be hungry!"
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'might be', 'may be' or 'could be' when something is possible, but you aren't sure: Ravi isn't answering. He might be in a meeting. Don't use 'can be' for this kind of guess: say 'It might be true', not 'It can be true'. 'Can be' is for things that are sometimes true in general: Shimla can be cold in May."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "must be / can't be / might be + tired, at home, her brother → The lights are off. They must be at the temple."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "For something going on right now, use 'must be', 'can't be' or 'might be' with the '-ing' form: Her phone is busy. She must be talking to her mother. But 'know', 'like', 'want' and 'need' don't take '-ing': say 'He must know', not 'He must be knowing'."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "must be / can't be / might be + sleeping, joking, working → Listen to the cheering. India must be winning."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "'Must' can also give a rule: You must wear a helmet. In a guess, 'must' means 'I'm sure'. The opposite of the guess 'must be' is 'can't be', not 'mustn't be', because 'mustn't' means 'not allowed'."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Riya studied all night. She must be tired."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "That can't be Arjun. He is in Delhi this week."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "The phone is ringing. It might be Papa."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Listen to the cheering. India must be winning."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "He may be busy right now, so let's call later."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't say 'He mustn't be at home' when you are sure he isn't there. 'Mustn't' means 'not allowed'. Say 'He can't be at home; his scooter isn't here.'"
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Maybe' (one word) means 'perhaps' and usually starts the sentence: Maybe he is busy. 'May be' (two words) is the verb: He may be busy. Don't write 'He maybe busy'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Something smells wonderful. Dadi ___ halwa in the kitchen.",
+   "options": [
+    "must making",
+    "must be make",
+    "must be making"
+   ],
+   "answer": "C",
+   "why": "The smell is a strong clue about right now, so we say 'must be' with the '-ing' form: 'must be making'.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be making'.",
+    "B": "After 'must be', use the '-ing' form for something going on now: 'making'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "You just ate three parathas. You ___ hungry again already!",
+   "options": [
+    "can't be",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "A",
+   "why": "Three parathas make us sure it's not true, so we say 'can't be': You can't be hungry.",
+   "wrong": {
+    "B": "'mustn't' means not allowed. For a sure 'not true' guess, say 'can't be'.",
+    "C": "'must be' means you are sure it's true. After three parathas, that makes no sense."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Mummy isn't in the kitchen. She can be buying vegetables.",
+    "Mummy isn't in the kitchen. She might buying vegetables.",
+    "Mummy isn't in the kitchen. She might be buying vegetables."
+   ],
+   "answer": "C",
+   "why": "Not being in the kitchen is a small clue, so we say it's possible: she might be buying vegetables.",
+   "wrong": {
+    "A": "'can be' is for things that are sometimes true in general. For a guess about now, say 'might be'.",
+    "B": "After 'might', we need 'be' before an '-ing' word: 'might be buying'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "I'm not sure who is at the door. It ___ the tiffin service with our lunch.",
+   "options": [
+    "might be",
+    "can be",
+    "maybe"
+   ],
+   "answer": "A",
+   "why": "'I'm not sure' tells us it's only possible, so we say 'might be': It might be the tiffin service.",
+   "wrong": {
+    "B": "'can be' is for things that are sometimes true in general. For a guess about now, say 'might be'.",
+    "C": "'maybe' means 'perhaps' and isn't a verb. Say 'It might be', or 'Maybe it is'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The chef mustn't be cooking; the stove is cold.",
+   "options": [
+    "chef",
+    "mustn't",
+    "cooking",
+    "cold"
+   ],
+   "answer": "B",
+   "why": "The cold stove makes us sure he isn't cooking, so we say 'can't be cooking'. 'Mustn't' means not allowed.",
+   "wrong": {
+    "A": "'chef' is fine: he is the person we are guessing about. Look at the word before 'be'.",
+    "C": "'cooking' is fine: it is about right now, so '-ing'. Look at the word before 'be'.",
+    "D": "'cold' is fine: it is the clue. Look at the word before 'be'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Riya is a chef at a five-star hotel. She ___ how to make perfect dosas.",
+   "options": [
+    "must know",
+    "must be knowing",
+    "must knowing"
+   ],
+   "answer": "A",
+   "why": "A five-star chef is a strong clue. 'Know' is a state, not an action going on, so we say 'must know'.",
+   "wrong": {
+    "B": "'know' doesn't take '-ing'. Say 'must know', even though 'jaanti hogi' sounds continuous in Hindi.",
+    "C": "After 'must', use the simple form of the verb: 'must know'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence is a rule, not a guess?",
+   "options": [
+    "The rice must be ready now.",
+    "Mummy must be in the kitchen.",
+    "You must wash your hands before cooking."
+   ],
+   "answer": "C",
+   "why": "'You must wash...' tells someone what to do, so it is a rule. The other two guess from a clue.",
+   "wrong": {
+    "A": "'must be ready' is a guess: you feel sure from a clue, like the time.",
+    "B": "'must be in the kitchen' is a guess about where she is, not a rule."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "That mustn't be our order. We didn't ask for paneer.",
+    "That can't is our order. We didn't ask for paneer.",
+    "That must be our order. We didn't ask for paneer.",
+    "That can't be our order. We didn't ask for paneer."
+   ],
+   "answer": "D",
+   "why": "We didn't order paneer, so we are sure the food is not ours: That can't be our order.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'no', say 'can't be'.",
+    "B": "After 'can't', use 'be', not 'is': 'can't be'.",
+    "C": "'must be' means you are sure it is ours. The clue says it isn't."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Aarav played games all day without charging. His battery ___ almost empty.",
+   "options": [
+    "must be",
+    "must",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "Gaming all day without charging is a strong clue, so we are sure: his battery must be almost empty.",
+   "wrong": {
+    "B": "After 'must', we need 'be' before a describing word: 'must be empty'.",
+    "C": "'can be' is for things that are sometimes true in general. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "That phone ___ a real iPhone. It cost only 2,000 rupees.",
+   "options": [
+    "mustn't be",
+    "must be",
+    "can't be"
+   ],
+   "answer": "C",
+   "why": "2,000 rupees is far too cheap, so we are sure it isn't real: it can't be a real iPhone.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'must be' means you are sure it's real, but 2,000 rupees tells us the opposite."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Imran isn't replying on WhatsApp. He might be in a meeting.",
+    "Imran isn't replying on WhatsApp. He can be in a meeting.",
+    "Imran isn't replying on WhatsApp. He might in a meeting."
+   ],
+   "answer": "A",
+   "why": "No reply is a small clue, not proof, so we say it's possible: he might be in a meeting.",
+   "wrong": {
+    "B": "'can be' is for general facts (Shimla can be cold). For a guess about now, say 'might be'.",
+    "C": "After 'might', we need 'be' before 'in a meeting': 'might be'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Kabir must be play a game; I can hear game sounds from his phone.",
+   "options": [
+    "must",
+    "play",
+    "game",
+    "sounds"
+   ],
+   "answer": "B",
+   "why": "The sounds are a clue about right now, so after 'must be' we need the '-ing' form: Kabir must be playing.",
+   "wrong": {
+    "A": "'must' is fine: the sounds make us sure. Look at the verb after 'be'.",
+    "C": "'game' is fine: it's what he is playing. Look at the verb after 'be'.",
+    "D": "'sounds' is fine: they are the clue. Look at the verb after 'be'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Fatima has no internet at home today. She ___ chatting online right now.",
+   "options": [
+    "mustn't be",
+    "must be",
+    "can't be"
+   ],
+   "answer": "C",
+   "why": "With no internet, we are sure she isn't online, so we say 'can't be' with '-ing': 'can't be chatting'.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'must be' means you're sure she is chatting, but she has no internet."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which sentence means the speaker is not sure?",
+   "options": [
+    "The app might be down.",
+    "The app must be down.",
+    "The app can't be down."
+   ],
+   "answer": "A",
+   "why": "'Might be' shows something is possible, but you aren't sure. 'Must be' and 'can't be' show you are sure.",
+   "wrong": {
+    "B": "'must be down' means the speaker is sure it is down.",
+    "C": "'can't be down' means the speaker is sure it is not down."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "This email says I won a free laptop. It ___ a scam; I never entered a contest.",
+   "options": [
+    "can't be",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "C",
+   "why": "You never entered a contest, so you are sure the email is fake: it must be a scam.",
+   "wrong": {
+    "A": "'can't be' would mean you're sure it isn't a scam, but the clue says it is.",
+    "B": "'mustn't' means not allowed. Here you are sure it is a scam: 'must be'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ananya must know the password; she set up the Wi-Fi.",
+    "Ananya must be knowing the password; she set up the Wi-Fi.",
+    "Ananya must knows the password; she set up the Wi-Fi."
+   ],
+   "answer": "A",
+   "why": "She set up the Wi-Fi, so we are sure. 'Know' is a state, so after 'must' use the simple form: 'must know'.",
+   "wrong": {
+    "B": "'know' is a state, not an action going on, so no '-ing': 'must know'.",
+    "C": "After 'must', the verb has no '-s', even with she: 'must know'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The interviewer smiled and said, 'Great answer!' You ___ very happy now.",
+   "options": [
+    "mustn't be",
+    "can be",
+    "must be"
+   ],
+   "answer": "C",
+   "why": "Praise from the interviewer is a strong clue, so we are sure: you must be very happy.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. Here you are sure it's true, so say 'must be'.",
+    "B": "'can be' is for things that are sometimes true in general. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I'm not sure who that man in the suit is. He ___ the HR manager.",
+   "options": [
+    "might be",
+    "maybe",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "'I'm not sure' shows it is only possible, so we say 'might be': He might be the HR manager.",
+   "wrong": {
+    "B": "'maybe' means 'perhaps' and isn't a verb. Say 'He might be', or 'Maybe he is'.",
+    "C": "'can be' is for general facts. For a guess about now, say 'might be'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Neha has five job offers. She mustn't be worried about getting a job.",
+    "Neha has five job offers. She must be worried about getting a job.",
+    "Neha has five job offers. She can't be worried about getting a job."
+   ],
+   "answer": "C",
+   "why": "Five offers make us sure she isn't worried, so we say 'can't be worried'.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'no', say 'can't be'.",
+    "B": "'must be worried' means you're sure she is worried. Five offers say the opposite."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Rahul maybe nervous; this is his first interview.",
+   "options": [
+    "maybe",
+    "nervous",
+    "first",
+    "interview"
+   ],
+   "answer": "A",
+   "why": "'Maybe' is one word meaning 'perhaps', not a verb. Here we need the verb 'may be': Rahul may be nervous.",
+   "wrong": {
+    "B": "'nervous' is fine: it says how he might feel. Look at the word before it.",
+    "C": "'first' is fine: it is part of the clue. Look at the word after Rahul.",
+    "D": "'interview' is fine: it says what it is. Look at the word after Rahul."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "The panel has been talking for an hour. They ___ the final list now.",
+   "options": [
+    "must discuss",
+    "must be discuss",
+    "must be discussing"
+   ],
+   "answer": "C",
+   "why": "An hour of talking is a clue about right now, so we say 'must be' with '-ing': 'must be discussing'.",
+   "wrong": {
+    "A": "'must discuss' sounds like a rule or duty. For a guess about now, say 'must be discussing'.",
+    "B": "After 'must be', use the '-ing' form: 'discussing'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which sentence is a guess, not a rule?",
+   "options": [
+    "You must bring your ID card.",
+    "You must be the new trainee.",
+    "You must reach the office by 9 a.m."
+   ],
+   "answer": "B",
+   "why": "'You must be the new trainee' guesses who someone is from a clue. The others tell you what to do.",
+   "wrong": {
+    "A": "'must bring' tells you what to do: it is a rule.",
+    "C": "'must reach' is a rule about time, not a guess."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "I don't know why the result is late. They ___ checking the documents again.",
+   "options": [
+    "might be",
+    "can be",
+    "mustn't be"
+   ],
+   "answer": "A",
+   "why": "'I don't know why' shows you aren't sure, so we say 'might be' with '-ing': 'might be checking'.",
+   "wrong": {
+    "B": "'can be' is for general facts. For a guess about now, say 'might be'.",
+    "C": "'mustn't' means not allowed. It doesn't make a guess."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A fresher asked for ten crore a year? He mustn't be serious!",
+    "A fresher asked for ten crore a year? He can't serious!",
+    "A fresher asked for ten crore a year? He can't be serious!"
+   ],
+   "answer": "C",
+   "why": "Ten crore for a fresher is unbelievable, so you're sure he doesn't mean it: He can't be serious!",
+   "wrong": {
+    "A": "'mustn't' means not allowed. To say you're sure it's not true, use 'can't be'.",
+    "B": "After 'can't', we need 'be' before serious: 'can't be serious'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The well is dry and the plant's leaves are yellow. It ___ getting enough water.",
+   "options": [
+    "mustn't be",
+    "can't be",
+    "must be"
+   ],
+   "answer": "B",
+   "why": "Yellow leaves and a dry well make us sure it isn't getting enough water: 'can't be getting'.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not', say 'can't be'.",
+    "C": "'must be getting' would mean you're sure it gets enough water. The yellow leaves and dry well say no."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The thermometer shows 45 degrees. It ___ very hot outside.",
+   "options": [
+    "must be",
+    "must",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "45 degrees on the thermometer is a strong clue, so we are sure: it must be very hot.",
+   "wrong": {
+    "B": "After 'must', we need 'be' before a describing word: 'must be hot'.",
+    "C": "'can be' is for things that are sometimes true in general. With a clear clue, say 'must be'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I'm not sure, but that bright dot can be a planet.",
+    "I'm not sure, but that bright dot might be a planet.",
+    "I'm not sure, but that bright dot maybe a planet."
+   ],
+   "answer": "B",
+   "why": "'I'm not sure' tells us it's only possible, so we say 'might be a planet'.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about one thing now, say 'might be'.",
+    "C": "'maybe' is not a verb. Say 'it might be', or 'Maybe it is a planet'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Dr Rao must knows a lot about snakes; she has studied them for 30 years.",
+   "options": [
+    "must",
+    "knows",
+    "snakes",
+    "studied"
+   ],
+   "answer": "B",
+   "why": "After 'must', the verb stays simple, with no '-s' and no '-ing', even with she: Dr Rao must know.",
+   "wrong": {
+    "A": "'must' is fine: 30 years of study make us sure. Look at the verb after it.",
+    "C": "'snakes' is fine: it is what she knows about. Look at the verb after 'must'.",
+    "D": "'studied' is fine after has. Look at the verb after 'must'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The birds have suddenly gone quiet. Perhaps a storm is near. It ___ coming this way.",
+   "options": [
+    "might be",
+    "can be",
+    "mustn't be"
+   ],
+   "answer": "A",
+   "why": "'Perhaps' shows the speaker isn't sure, so we say 'might be' with '-ing': it might be coming.",
+   "wrong": {
+    "B": "'can be' is for general facts. For a guess about now, say 'might be'.",
+    "C": "'mustn't' means not allowed. It doesn't make a guess about the storm."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "I can see steam and big bubbles. The water ___ boiling.",
+   "options": [
+    "can be",
+    "must be",
+    "mustn't be"
+   ],
+   "answer": "B",
+   "why": "Steam and big bubbles are strong clues about right now, so we say 'must be boiling'.",
+   "wrong": {
+    "A": "'can be' is for general facts. With a clear clue about now, say 'must be'.",
+    "C": "'mustn't' means not allowed. Steam and bubbles make us sure it is boiling."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence fits? 'I'm not sure what that light in the sky is.'",
+   "options": [
+    "It must be a satellite.",
+    "It can't be a satellite.",
+    "It could be a satellite."
+   ],
+   "answer": "C",
+   "why": "'I'm not sure' means it's only possible, so we say 'could be a satellite'.",
+   "wrong": {
+    "A": "'must be' means you are sure. But the speaker isn't sure.",
+    "B": "'can't be' means you are sure it isn't. The speaker isn't sure at all."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This mustn't be a spider; it has only six legs.",
+    "This must be a spider; it has only six legs.",
+    "This can't is a spider; it has only six legs.",
+    "This can't be a spider; it has only six legs."
+   ],
+   "answer": "D",
+   "why": "Spiders have eight legs, so with six we are sure it isn't one: This can't be a spider.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'must be' means you're sure it is a spider, but spiders have eight legs.",
+    "C": "After 'can't', use 'be', not 'is': 'can't be'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The crowd is cheering loudly. India ___ winning the match.",
+   "options": [
+    "must",
+    "must be",
+    "can be"
+   ],
+   "answer": "B",
+   "why": "Loud cheering is a strong clue about right now, so we say 'must be winning'.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be winning'.",
+    "C": "'can be' is for general facts. For a sure guess about now, say 'must be'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Arjun has played 300 IPL matches. He ___ very experienced.",
+   "options": [
+    "can't be",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "C",
+   "why": "300 IPL matches is a strong clue, so we are sure: he must be very experienced.",
+   "wrong": {
+    "A": "'can't be' means you're sure it's not true, but 300 matches show he is experienced.",
+    "B": "'mustn't' means not allowed. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Listen to that sound. The batters must practising in the nets.",
+    "Listen to that sound. The batters must be practising in the nets.",
+    "Listen to that sound. The batters must be practise in the nets."
+   ],
+   "answer": "B",
+   "why": "The sound is a clue about right now, so we say 'must be' with the '-ing' form: 'must be practising'.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be practising'.",
+    "C": "After 'must be', use the '-ing' form for something going on now: 'practising'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Harpreet isn't at the nets today. I'm not sure why; she ___ ill.",
+   "options": [
+    "may be",
+    "maybe",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "'I'm not sure why' shows a possibility, so we use the verb 'may be', two words: she may be ill.",
+   "wrong": {
+    "B": "'maybe' (one word) means 'perhaps' and isn't a verb. Here you need 'may be'.",
+    "C": "'can be' is for general facts. For a guess about now, say 'may be'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Vikram can't to be bowling now; he is in the dressing room.",
+   "options": [
+    "can't",
+    "to",
+    "bowling",
+    "dressing"
+   ],
+   "answer": "B",
+   "why": "After 'can't', we never put 'to': Vikram can't be bowling now, because he is in the dressing room.",
+   "wrong": {
+    "A": "'can't' is fine: the clue makes us sure he isn't bowling. Look at the word after it.",
+    "C": "'bowling' is fine: it's about right now, so '-ing'. Look at the word after 'can't'.",
+    "D": "'dressing' is fine: the dressing room is the clue. Look at the word after 'can't'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The commentator says, 'The keeper must be tired after 90 overs.' What does must show here?",
+   "options": [
+    "The commentator is sure, from a clue.",
+    "The keeper has to rest. It is a rule.",
+    "The commentator isn't sure at all."
+   ],
+   "answer": "A",
+   "why": "'Must be' here is a guess from a clue, 90 overs, and the commentator feels sure. It is not a rule.",
+   "wrong": {
+    "B": "A rule would tell the keeper what to do (He must rest). This is a guess about how he feels.",
+    "C": "'must' shows the speaker is sure. For a weak guess, he would say 'might be'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "I don't know where Kiran is. He ___ practising in the indoor nets.",
+   "options": [
+    "can be",
+    "might",
+    "might be"
+   ],
+   "answer": "C",
+   "why": "'I don't know' shows it's only possible, and practising is going on now: he might be practising.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about now, say 'might be'.",
+    "B": "After 'might', we need 'be' before an '-ing' word: 'might be practising'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "That mustn't be the final score. The match started ten minutes ago.",
+    "That can be the final score. The match started ten minutes ago.",
+    "That must be the final score. The match started ten minutes ago.",
+    "That can't be the final score. The match started ten minutes ago."
+   ],
+   "answer": "D",
+   "why": "The match started only ten minutes ago, so we are sure it isn't over: That can't be the final score.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'can be' says it's possible, but the clue makes us sure it isn't the final score.",
+    "C": "'must be' means you're sure it is the final score, but the match has just started."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Tenzin has three exams this week. He ___ very busy.",
+   "options": [
+    "can't be",
+    "must be",
+    "mustn't be"
+   ],
+   "answer": "B",
+   "why": "Three exams in one week is a strong clue, so we are sure: he must be very busy.",
+   "wrong": {
+    "A": "'can't be' means you're sure he isn't busy, but three exams say he is.",
+    "C": "'mustn't' means not allowed. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The canteen is closed. I'm not sure why; it ___ a holiday today.",
+   "options": [
+    "could be",
+    "maybe",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "'I'm not sure why' shows a possibility, so we say 'could be': it could be a holiday.",
+   "wrong": {
+    "B": "'maybe' is not a verb. Say 'it could be', or 'Maybe it is a holiday'.",
+    "C": "'can be' is for general facts. For a guess about today, say 'could be'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Fatima is in the library at midnight. She must studying for her exam.",
+    "Fatima is in the library at midnight. She must be study for her exam.",
+    "Fatima is in the library at midnight. She must be studying for her exam."
+   ],
+   "answer": "C",
+   "why": "The library at midnight is a strong clue about now, so we say 'must be studying'.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be studying'.",
+    "B": "After 'must be', use the '-ing' form: 'studying'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ravi mustn't be in class; I just saw him in the canteen.",
+   "options": [
+    "mustn't",
+    "class",
+    "saw",
+    "canteen"
+   ],
+   "answer": "A",
+   "why": "You just saw him in the canteen, so you are sure he isn't in class: Ravi can't be in class.",
+   "wrong": {
+    "B": "'class' is fine: it says where. Look at the word before 'be'.",
+    "C": "'saw' is fine: it is the clue, from a moment ago. Look at the word before 'be'.",
+    "D": "'canteen' is fine: it is where you saw him. Look at the word before 'be'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Exam results ___ stressful for many students, so talk to someone you trust.",
+   "options": [
+    "mustn't be",
+    "maybe",
+    "can be"
+   ],
+   "answer": "C",
+   "why": "This is a general fact that is sometimes true, not a guess about now, so we use 'can be'.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. It doesn't describe something that is often true.",
+    "B": "'maybe' is not a verb. Here we need 'can be'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which sentence shows the speaker is sure it is NOT true?",
+   "options": [
+    "The fest can't be on Monday.",
+    "The fest might not be on Monday.",
+    "The fest mustn't be on Monday."
+   ],
+   "answer": "A",
+   "why": "'Can't be' means you are sure something isn't true. 'Might not be' is only a guess.",
+   "wrong": {
+    "B": "'might not be' means 'perhaps not'. The speaker isn't sure.",
+    "C": "'mustn't' means not allowed. It doesn't show a sure guess."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Kavya has been on the phone for two hours. She ___ to her friend about the fest.",
+   "options": [
+    "must talk",
+    "must be talking",
+    "can be talking"
+   ],
+   "answer": "B",
+   "why": "Two hours on the phone is a strong clue about right now, so we say 'must be talking'.",
+   "wrong": {
+    "A": "'must talk' sounds like a duty. For a guess about right now, say 'must be talking'.",
+    "C": "'can be' isn't used for a guess about now. With a strong clue, say 'must be talking'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The professor must know Sanskrit; she reads old Sanskrit texts every day.",
+    "The professor must be knowing Sanskrit; she reads old Sanskrit texts every day.",
+    "The professor can know Sanskrit; she reads old Sanskrit texts every day."
+   ],
+   "answer": "A",
+   "why": "Reading Sanskrit every day is a strong clue. 'Know' is a state, so we say 'must know', with no '-ing'.",
+   "wrong": {
+    "B": "'know' is a state, not an action going on, so no '-ing': 'must know'.",
+    "C": "'can know' doesn't make a guess. With a strong clue, say 'must know'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The boss is smiling at everyone today. He ___ in a good mood.",
+   "options": [
+    "must",
+    "must be",
+    "mustn't be"
+   ],
+   "answer": "B",
+   "why": "Smiling at everyone is a clear clue, so we are sure: he must be in a good mood.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before 'in a good mood': 'must be'.",
+    "C": "'mustn't' means not allowed. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Sunita's seat is empty. She ___ on leave, or she might be in a meeting.",
+   "options": [
+    "maybe",
+    "can be",
+    "might be"
+   ],
+   "answer": "C",
+   "why": "Two possibilities are given, so we aren't sure: she might be on leave.",
+   "wrong": {
+    "A": "'maybe' is not a verb. Say 'she might be on leave'.",
+    "B": "'can be' is for general facts. For a guess about now, say 'might be'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This mustn't be my salary slip. It has someone else's name on it.",
+    "This can't be my salary slip. It has someone else's name on it.",
+    "This must be my salary slip. It has someone else's name on it."
+   ],
+   "answer": "B",
+   "why": "Someone else's name is a clear clue, so you're sure it isn't yours: it can't be my salary slip.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "C": "'must be' means you're sure it's yours, but the name says it isn't."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? I'm not sure, but the news about a Diwali bonus can be true.",
+   "options": [
+    "sure",
+    "news",
+    "can",
+    "true"
+   ],
+   "answer": "C",
+   "why": "'I'm not sure' shows a guess about now, so we say 'might be true' or 'may be true', not 'can be'.",
+   "wrong": {
+    "A": "'sure' is fine: it is part of the clue. Look at the word before 'be'.",
+    "B": "'news' is fine: it is what we are guessing about. Look at the word before 'be'.",
+    "D": "'true' is fine: it is the guess itself. Look at the word before 'be'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Joseph hasn't answered his phone all morning. He ___ a presentation to a client.",
+   "options": [
+    "might be giving",
+    "can be giving",
+    "maybe giving"
+   ],
+   "answer": "A",
+   "why": "No answer is a clue, but not proof, so we say 'might be' with '-ing': he might be giving a presentation.",
+   "wrong": {
+    "B": "'can be' isn't used for a guess about now. Say 'might be giving'.",
+    "C": "'maybe' is not a verb. Say 'he might be giving', or 'Maybe he is giving'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "It's 11 p.m. and the office lights are off. Everyone ___ at home by now.",
+   "options": [
+    "can't be",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "C",
+   "why": "11 p.m. and dark lights are strong clues, so we are sure: everyone must be at home by now.",
+   "wrong": {
+    "A": "'can't be' means you're sure they're not at home, but the clues say they left.",
+    "B": "'mustn't' means not allowed. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "At the reception, Priya says, 'You must be Mr Iyer.' What does she mean?",
+   "options": [
+    "Mr Iyer has to come. It's a rule.",
+    "She is sure he is Mr Iyer, from a clue.",
+    "She doesn't think he is Mr Iyer."
+   ],
+   "answer": "B",
+   "why": "'You must be...' is a sure guess about who someone is, often from a clue like a visitor's badge.",
+   "wrong": {
+    "A": "A rule would say what someone has to do. 'Must be Mr Iyer' guesses who he is.",
+    "C": "For a sure 'no', she would say 'You can't be Mr Iyer'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Raj mustn't be working from home today; I saw him at his desk.",
+    "Raj can't working from home today; I saw him at his desk.",
+    "Raj must be working from home today; I saw him at his desk.",
+    "Raj can't be working from home today; I saw him at his desk."
+   ],
+   "answer": "D",
+   "why": "You saw him at his desk, so you're sure he isn't at home: he can't be working from home.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "After 'can't', we need 'be' before an '-ing' word: 'can't be working'.",
+    "C": "'must be' means you're sure he is at home, but you saw him at his desk."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Everyone in the theatre is crying. The ending ___ very sad.",
+   "options": [
+    "mustn't be",
+    "can't be",
+    "must be"
+   ],
+   "answer": "C",
+   "why": "Everyone crying is a strong clue, so we are sure: the ending must be very sad.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure guess, say 'must be'.",
+    "B": "'can't be' means you're sure it isn't sad, but everyone is crying."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "I don't recognise this song. It ___ from a new Tamil film.",
+   "options": [
+    "can be",
+    "might be",
+    "maybe"
+   ],
+   "answer": "B",
+   "why": "'I don't recognise it' shows you aren't sure, so we say it 'might be' from a new film.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about one song now, say 'might be'.",
+    "C": "'maybe' is not a verb. Say 'It might be', or 'Maybe it is from a new film'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "That mustn't be Ananya on the screen. She is sitting next to me!",
+    "That must be Ananya on the screen. She is sitting next to me!",
+    "That can't be Ananya on the screen. She is sitting next to me!"
+   ],
+   "answer": "C",
+   "why": "She is sitting next to you, so you're sure it isn't her on the screen: That can't be Ananya.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'must be' means you're sure it's her, but she is sitting next to you."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The audience must be enjoy the song; everyone is dancing.",
+   "options": [
+    "audience",
+    "enjoy",
+    "song",
+    "dancing"
+   ],
+   "answer": "B",
+   "why": "Dancing is a clue about right now, so after 'must be' we need the '-ing' form: 'must be enjoying'.",
+   "wrong": {
+    "A": "'audience' is fine: they are the people we guess about. Look at the verb after 'be'.",
+    "C": "'song' is fine: it is what they are enjoying. Look at the verb after 'be'.",
+    "D": "'dancing' is fine: it is the clue. Look at the verb after 'must be'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The music next door is very loud. Our neighbours ___ a party.",
+   "options": [
+    "must have",
+    "must be have",
+    "must be having"
+   ],
+   "answer": "C",
+   "why": "Loud music is a strong clue about right now, so we say 'must be having a party'.",
+   "wrong": {
+    "A": "'must have a party' sounds like a duty. For a guess about now, say 'must be having'.",
+    "B": "After 'must be', use the '-ing' form: 'having'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which sentence means 'perhaps'?",
+   "options": [
+    "The film could be a hit.",
+    "The film must be a hit.",
+    "The film can't be a hit."
+   ],
+   "answer": "A",
+   "why": "'Could be' shows something is possible but not sure, so it means 'perhaps' the film is a hit.",
+   "wrong": {
+    "B": "'must be' means the speaker is sure, not 'perhaps'.",
+    "C": "'can't be' means the speaker is sure it isn't."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Rohit has watched this movie five times. He ___ it a lot.",
+   "options": [
+    "must be liking",
+    "can like",
+    "must like"
+   ],
+   "answer": "C",
+   "why": "Five times is a strong clue. 'Like' is a feeling, so we use the simple form: he must like it.",
+   "wrong": {
+    "A": "'like' is a feeling, not an action going on, so no '-ing': 'must like'.",
+    "B": "'can like' doesn't make a guess. With a strong clue, say 'must like'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Kiran isn't in his seat. He maybe buying popcorn.",
+    "Kiran isn't in his seat. He can be buying popcorn.",
+    "Kiran isn't in his seat. He may buying popcorn.",
+    "Kiran isn't in his seat. He may be buying popcorn."
+   ],
+   "answer": "D",
+   "why": "An empty seat is a clue, not proof, so we say 'may be' with '-ing': he may be buying popcorn.",
+   "wrong": {
+    "A": "'maybe' (one word) isn't a verb. Write 'may be' as two words here.",
+    "B": "'can be' isn't used for a guess about now. Say 'may be or might be'.",
+    "C": "After 'may', we need 'be' before an '-ing' word: 'may be buying'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "It's Diwali week and the station is packed. Everyone ___ going home.",
+   "options": [
+    "must",
+    "must be",
+    "can't be"
+   ],
+   "answer": "B",
+   "why": "Diwali week and a packed station are strong clues, so we are sure: everyone must be going home.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be going'.",
+    "C": "'can't be' means you're sure it's not true, but the clues say they are going home."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We left Delhi only an hour ago. We ___ in Manali already.",
+   "options": [
+    "can't be",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "A",
+   "why": "Only one hour after leaving Delhi, we are sure we aren't there yet: we can't be in Manali.",
+   "wrong": {
+    "B": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "C": "'must be' means you're sure you are there, but one hour is far too short."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I'm not sure, but this can be the wrong platform.",
+    "I'm not sure, but this could be the wrong platform.",
+    "I'm not sure, but this must be the wrong platform."
+   ],
+   "answer": "B",
+   "why": "'I'm not sure' shows a possibility, so we say 'could be': this could be the wrong platform.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about now, say 'could be'.",
+    "C": "'must be' means you are sure, but you just said you aren't."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? The hotel mustn't be open; all the lights are off.",
+   "options": [
+    "hotel",
+    "mustn't",
+    "open",
+    "lights"
+   ],
+   "answer": "B",
+   "why": "All the lights off makes us sure it is closed, so we say the hotel 'can't be open'. 'Mustn't' means not allowed.",
+   "wrong": {
+    "A": "'hotel' is fine: it is the place we are guessing about. Look at the word before 'be'.",
+    "C": "'open' is fine: it's what we are guessing about. Look at the word before 'be'.",
+    "D": "'lights' is fine: they are the clue. Look at the word before 'be'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "I don't know why the taxi is so late. The driver ___ stuck in traffic.",
+   "options": [
+    "might be",
+    "maybe",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "'I don't know why' shows you aren't sure, so we say it's possible: the driver might be stuck.",
+   "wrong": {
+    "B": "'maybe' is not a verb. Say 'he might be', or 'Maybe he is stuck'.",
+    "C": "'can be' is for general facts. For a guess about now, say 'might be'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Tenzin grew up in Darjeeling. He ___ the best places to visit there.",
+   "options": [
+    "must be knowing",
+    "must knows",
+    "must know"
+   ],
+   "answer": "C",
+   "why": "Growing up there is a strong clue. 'Know' is a state, so after 'must' we use the simple form: 'must know'.",
+   "wrong": {
+    "A": "'know' is a state, not an action going on, so no '-ing': 'must know'.",
+    "B": "After 'must', the verb has no '-s', even with he: 'must know'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "'Our flight is delayed. The weather might be bad in Delhi.' How sure is the speaker?",
+   "options": [
+    "Not sure; it's one possible reason.",
+    "Completely sure the weather is bad.",
+    "Sure the weather isn't bad."
+   ],
+   "answer": "A",
+   "why": "'Might be' shows a possibility. The speaker is guessing one reason, not saying it is sure.",
+   "wrong": {
+    "B": "For complete sureness, the speaker would say 'must be bad'.",
+    "C": "For sure it isn't, the speaker would say 'can't be bad'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "It's almost ten o'clock. The guide must waiting for us at the gate.",
+    "It's almost ten o'clock. The guide must be wait for us at the gate.",
+    "It's almost ten o'clock. The guide can be waiting for us at the gate.",
+    "It's almost ten o'clock. The guide must be waiting for us at the gate."
+   ],
+   "answer": "D",
+   "why": "The time is a clue about this moment, so we say 'must be' with '-ing': 'must be waiting'.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be waiting'.",
+    "B": "After 'must be', use the '-ing' form: 'waiting'.",
+    "C": "'can be' isn't used for a guess about now. With a clear clue, say 'must be waiting'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This gold chain costs only 200 rupees. It ___ real gold.",
+   "options": [
+    "mustn't be",
+    "must be",
+    "can't be"
+   ],
+   "answer": "C",
+   "why": "200 rupees is far too cheap for gold, so we are sure: it can't be real gold.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'must be' means you're sure it's real, but 200 rupees is far too cheap."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "There is a long queue outside the shop. There ___ a big sale today.",
+   "options": [
+    "must be",
+    "must",
+    "can't be"
+   ],
+   "answer": "A",
+   "why": "A long queue is a strong clue, so we are sure: there must be a big sale today.",
+   "wrong": {
+    "B": "After 'must', we need 'be': there must be a big sale.",
+    "C": "'can't be' means you're sure there is no sale, but the long queue says there is."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "May be the price is lower online.",
+    "Maybe the price is lower online.",
+    "The price maybe lower online."
+   ],
+   "answer": "B",
+   "why": "'Maybe', one word, means 'perhaps' and starts the sentence: Maybe the price is lower online.",
+   "wrong": {
+    "A": "'May be' as two words is a verb (it may be lower). At the start, write 'Maybe'.",
+    "C": "'maybe' can't take the place of the verb. Say the price may be lower."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Kiran's UPI payment failed twice. The bank server ___ down.",
+   "options": [
+    "can be",
+    "maybe",
+    "might be"
+   ],
+   "answer": "C",
+   "why": "A failed payment is a clue but not proof, so we say it's possible: the server might be down.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about now, say 'might be'.",
+    "B": "'maybe' is not a verb. Say 'it might be', or 'Maybe the server is down'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Lakshmi has saved for years, so she mustn't be worried about money now.",
+   "options": [
+    "saved",
+    "mustn't",
+    "worried",
+    "money"
+   ],
+   "answer": "B",
+   "why": "Years of saving make us sure she isn't worried, so we say she 'can't be worried'. 'Mustn't' means not allowed.",
+   "wrong": {
+    "A": "'saved' is fine after has: it is the clue. Look at the word before 'be'.",
+    "C": "'worried' is fine: it says how she might feel. Look at the word before 'be'.",
+    "D": "'money' is fine: it says what she might worry about. Look at the word before 'be'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "'You must pay the fee by Friday.' Is must a rule or a guess here?",
+   "options": [
+    "A rule: it tells you what to do.",
+    "A guess: the speaker is sure from a clue.",
+    "A guess: the speaker isn't sure."
+   ],
+   "answer": "A",
+   "why": "'You must pay' tells someone what to do, so it is a rule, not a guess about now.",
+   "wrong": {
+    "B": "A sure guess uses 'must be' (You must be tired). Here 'must' tells you to act.",
+    "C": "A weak guess uses 'might be'. 'You must pay' is an instruction."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Sameer is comparing prices on three apps. He ___ for the cheapest phone.",
+   "options": [
+    "must look",
+    "must be looking",
+    "can be looking"
+   ],
+   "answer": "B",
+   "why": "Comparing three apps is a clue about right now, so we say 'must be' with '-ing': 'must be looking'.",
+   "wrong": {
+    "A": "'must look' sounds like a rule or duty. For a guess about right now, say 'must be looking'.",
+    "C": "'can be' isn't used for a guess about now. With a clear clue, say 'must be looking'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The bill mustn't be 5,000 rupees; we only ordered two cups of tea.",
+    "The bill must be 5,000 rupees; we only ordered two cups of tea.",
+    "The bill can't is 5,000 rupees; we only ordered two cups of tea.",
+    "The bill can't be 5,000 rupees; we only ordered two cups of tea."
+   ],
+   "answer": "D",
+   "why": "Two cups of tea can't cost that much, so we are sure: the bill can't be 5,000 rupees.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "'must be' means you're sure it is 5,000, but two teas can't cost that.",
+    "C": "After 'can't', use 'be', not 'is': 'can't be'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Arjun ran 10 km this morning. He ___ tired now.",
+   "options": [
+    "must",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "C",
+   "why": "Running 10 km is a strong clue, so we are sure: he must be tired now.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before a describing word: 'must be tired'.",
+    "B": "'mustn't' means not allowed. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I'm not sure why I have a headache. I ___ dehydrated.",
+   "options": [
+    "can be",
+    "might be",
+    "maybe"
+   ],
+   "answer": "B",
+   "why": "'I'm not sure why' shows it's only one possible reason, so we say 'might be dehydrated'.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about now, say 'might be'.",
+    "C": "'maybe' is not a verb. Say 'I might be', or 'Maybe I am dehydrated'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Dadi mustn't be sleeping; I can hear her singing bhajans.",
+    "Dadi can't sleeping; I can hear her singing bhajans.",
+    "Dadi can't be sleeping; I can hear her singing bhajans."
+   ],
+   "answer": "C",
+   "why": "Hearing her sing makes us sure she is awake, so we say 'can't be' with '-ing': 'can't be sleeping'.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "B": "After 'can't', we need 'be' before an '-ing' word: 'can't be sleeping'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Riya must be train for the marathon; she runs every morning.",
+   "options": [
+    "must",
+    "train",
+    "marathon",
+    "runs"
+   ],
+   "answer": "B",
+   "why": "Her daily runs are a clue about what's going on these days, so after 'must be' we need '-ing': 'must be training'.",
+   "wrong": {
+    "A": "'must' is fine: the clue makes us sure. Look at the verb after 'be'.",
+    "C": "'marathon' is fine: it is what she is training for. Look at the verb after 'be'.",
+    "D": "'runs' is fine: it is her daily habit, the clue. Look at the verb after 'must be'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Your knee is badly swollen. It ___ a small injury; please see a doctor.",
+   "options": [
+    "can't be",
+    "mustn't be",
+    "must be"
+   ],
+   "answer": "A",
+   "why": "Bad swelling makes us sure it isn't small, so we say 'can't be': It can't be a small injury.",
+   "wrong": {
+    "B": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "C": "'must be a small injury' means you're sure it's small, but bad swelling says no."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which sentence is right for a guess about now?",
+   "options": [
+    "The gym can be closed today.",
+    "The gym maybe closed today.",
+    "The gym may be closed today."
+   ],
+   "answer": "C",
+   "why": "'May be', two words, is the verb for a guess: The gym may be closed today.",
+   "wrong": {
+    "A": "'can be' is for things that are sometimes true. For a guess about today, say 'may be'.",
+    "B": "'maybe' (one word) isn't a verb. Write 'may be' as two words here."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Dr Shah has treated sports injuries for 20 years. He ___ exactly what to do.",
+   "options": [
+    "must know",
+    "must be knowing",
+    "can know"
+   ],
+   "answer": "A",
+   "why": "20 years of work is a strong clue. 'Know' is a state, so after 'must' we use the simple form: 'must know'.",
+   "wrong": {
+    "B": "'know' is a state, not an action going on, so no '-ing': 'must know'.",
+    "C": "'can know' doesn't make a guess. With a strong clue, say 'must know'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Meera is breathing hard and sweating. She must doing a hard workout.",
+    "Meera is breathing hard and sweating. She mustn't be doing a hard workout.",
+    "Meera is breathing hard and sweating. She can be doing a hard workout.",
+    "Meera is breathing hard and sweating. She must be doing a hard workout."
+   ],
+   "answer": "D",
+   "why": "Breathing hard and sweating are clues about right now, so we say 'must be doing' a hard workout.",
+   "wrong": {
+    "A": "After 'must', we need 'be' before an '-ing' word: 'must be doing'.",
+    "B": "'mustn't' means not allowed. And the clues show she is doing one: 'must be'.",
+    "C": "'can be' isn't used for a guess about now. With clear clues, say 'must be doing'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The cows are mooing loudly at feeding time. They ___ hungry.",
+   "options": [
+    "must be",
+    "must",
+    "can be"
+   ],
+   "answer": "A",
+   "why": "Loud mooing at feeding time is a strong clue, so we are sure: they must be hungry.",
+   "wrong": {
+    "B": "After 'must', we need 'be' before a describing word: 'must be hungry'.",
+    "C": "'can be' is for things that are sometimes true in general. For a sure guess, say 'must be'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The well is dry and it hasn't rained for months. The fields ___ green.",
+   "options": [
+    "mustn't be",
+    "can't be",
+    "must be"
+   ],
+   "answer": "B",
+   "why": "No rain and a dry well make us sure: the fields can't be green.",
+   "wrong": {
+    "A": "'mustn't' means not allowed. For a sure 'not true', say 'can't be'.",
+    "C": "'must be green' means you're sure they are green, but there's no water."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Someone is knocking. It can be Raju or the milkman.",
+    "Someone is knocking. It maybe Raju or the milkman.",
+    "Someone is knocking. It might be Raju or the milkman."
+   ],
+   "answer": "C",
+   "why": "There are two possibilities, so we aren't sure: It might be Raju or the milkman.",
+   "wrong": {
+    "A": "'can be' is for general facts. For a guess about now, say 'might be'.",
+    "B": "'maybe' is not a verb. Say 'It might be', or 'Maybe it is Raju'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Ramesh has farmed this land for 40 years. He ___ every inch of it.",
+   "options": [
+    "must be knowing",
+    "must know",
+    "must knows"
+   ],
+   "answer": "B",
+   "why": "40 years on the land is a strong clue. 'Know' is a state, so we say 'must know', with no '-ing'.",
+   "wrong": {
+    "A": "'know' is a state, not an action going on, so no '-ing': 'must know'.",
+    "C": "After 'must', the verb has no '-s', even with he: 'must know'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The tractor maybe out of diesel; it won't start.",
+   "options": [
+    "tractor",
+    "maybe",
+    "diesel",
+    "start"
+   ],
+   "answer": "B",
+   "why": "'Maybe' is one word meaning 'perhaps', not a verb. Here we need the verb 'may be': The tractor may be out of diesel.",
+   "wrong": {
+    "A": "'tractor' is fine: it is the thing we are guessing about. Look at the word after it.",
+    "C": "'diesel' is fine: it is the guess. Look at the word after tractor.",
+    "D": "'start' is fine after 'won't'. Look at the word after tractor."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "'Perhaps the tractor is in the field.' Which sentence means the same?",
+   "options": [
+    "The tractor must be in the field.",
+    "The tractor can't be in the field.",
+    "The tractor might be in the field."
+   ],
+   "answer": "C",
+   "why": "'Perhaps' shows you aren't sure, and 'might be' says the same thing: it's possible.",
+   "wrong": {
+    "A": "'must be' means the speaker is sure. 'Perhaps' means not sure.",
+    "B": "'can't be' means the speaker is sure it isn't there."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Bholu ___ the field now; his tractor is at the repair shop.",
+   "options": [
+    "can't be ploughing",
+    "mustn't be ploughing",
+    "can't ploughing"
+   ],
+   "answer": "A",
+   "why": "The tractor is at the repair shop, so we are sure he isn't ploughing: he can't be ploughing now.",
+   "wrong": {
+    "B": "'mustn't' means not allowed. For a sure 'not true', say 'can't be ploughing'.",
+    "C": "After 'can't', we need 'be' before an '-ing' word: 'can't be ploughing'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The crop must be needing water; the leaves are drooping.",
+    "The crop must need water; the leaves are drooping.",
+    "The crop must needs water; the leaves are drooping."
+   ],
+   "answer": "B",
+   "why": "Drooping leaves are a strong clue. 'Need' is a state, so after 'must' we use the simple form: 'must need'.",
+   "wrong": {
+    "A": "'need' is a state, not an action going on, so no '-ing': 'must need'.",
+    "C": "After 'must', the verb has no '-s': 'must need'."
+   }
+  }
+ ]
+}

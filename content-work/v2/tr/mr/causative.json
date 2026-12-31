@@ -1,0 +1,726 @@
+{
+ "title": "काम करून घेणं: have, get, make, let",
+ "lesson": {
+  "1": "कोणीतरी दुसरं आपल्यासाठी काम करतं (बऱ्याचदा पैसे घेऊन), तेव्हा 'have' किंवा 'get', मग वस्तू, मग verb चा third form ('cut', 'repaired', 'washed') वापरतात. 'I had my hair cut' म्हणजे न्हाव्याने केस कापले, मी केस कापून घेतले. 'I cut my hair' म्हणजे मी स्वतः कापले.",
+  "2": "have किंवा get, मग my phone, my hair, the car सारखी वस्तू, मग repaired, cut, washed: I got my phone repaired last week.",
+  "3": "आधी वस्तू, मग third form: 'I got my phone repaired', 'I got repaired my phone' नाही. वेळेनुसार फक्त 'have' किंवा 'get' बदलतो: I get my eyes tested every year. I am getting my bike serviced today. We will get the house painted next month.",
+  "4": "कोणी कोणाला जबरदस्तीने काही करायला लावतं, तेव्हा 'make', मग व्यक्ती, मग verb चा simple form ('eat', 'go', 'study') वापरतात: My mother made me eat karela. कोणी परवानगी देतं तेव्हा 'let' पण असाच वापरतात: Papa 'let' me go 'to' the fest. Make किंवा let नंतर to कधीच लावत नाहीत.",
+  "5": "made, makes, let किंवा lets, मग me, us, the players सारखी व्यक्ती, मग eat, go, run (to नाही): The coach made us run ten rounds.",
+  "6": "एखाद्या कामगाराला किंवा मदतनीसाला काम करायला सांगता, तेव्हा 'have', मग व्यक्ती, मग simple form वापरतात: I had the electrician check the wiring. We'll have the driver pick you up.",
+  "7": "मी शनिवारी माझे डोळे तपासून घेणार आहे.",
+  "8": "मीराने बहिणीच्या लग्नासाठी मेहंदी काढून घेतली.",
+  "9": "आमच्या शिक्षकांनी आम्हाला निबंध पुन्हा लिहायला लावला.",
+  "10": "माझ्या आई-बाबांनी मला कॉलेजच्या ट्रिपला जाऊ दिलं.",
+  "11": "न्हाव्याने तुमचे केस कापले असतील, तर 'I cut my hair' म्हणू नका. 'I had my hair cut' किंवा 'I got my hair cut' म्हणा. आणि क्रम लक्षात ठेवा: 'I got my phone repaired', 'I got repaired my phone' नाही.",
+  "12": "'Make' किंवा 'let' नंतर 'to' लावू नका: 'made me study', 'made me to study' नाही; 'let me go', 'let me to go' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "'Every year' ही सवय आहे, आणि chimney दुसरं कोणीतरी साफ करतं, म्हणून 'have', मग वस्तू, मग 'cleaned'.",
+   "wrong": {
+    "A": "'has' 'he', 'she', 'it' साठी असतो. 'We' बरोबर 'have' वापरा.",
+    "C": "'having' आधी 'are' हवा. एकटा तो इथे verb होऊ शकत नाही."
+   }
+  },
+  "2": {
+   "why": "Delivery वाल्याने अम्मासाठी cylinder आणला, म्हणून 'had' आणि वस्तूनंतर third form: 'delivered'.",
+   "wrong": {
+    "A": "'deliver' मुळे cylinder स्वतः deliver करतोय असं होईल. वस्तूनंतर third form वापरा: 'delivered'.",
+    "B": "'delivering' मुळे cylinder काहीतरी deliver करतोय असं वाटतं. वस्तूनंतर third form वापरा."
+   }
+  },
+  "3": {
+   "why": "'Made' म्हणजे आईने मला पर्याय दिला नाही. 'Made me' नंतर simple form, 'to' शिवाय: 'wash'.",
+   "wrong": {
+    "B": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made me wash'.",
+    "C": "'Made me' नंतर simple form येतो, '-ing' form नाही: 'made me wash'."
+   }
+  },
+  "4": {
+   "why": "Market मध्ये दुसऱ्या कोणीतरी सुऱ्यांना धार लावली, म्हणून 'got' आणि वस्तूनंतर third form: 'sharpened'.",
+   "wrong": {
+    "A": "'Ravi' बरोबर आहे: काम त्यालाच करून घ्यायचं होतं. शेवटचा verb बघा.",
+    "B": "'got' बरोबर आहे: तो past आहे, आणि काम दुसऱ्याने केलं. शेवटचा verb बघा.",
+    "C": "'knives' बरोबर आहे: तीच वस्तू आहे. त्यानंतरचा verb बघा."
+   }
+  },
+  "5": {
+   "why": "'Let' म्हणजे chef ने परवानगी दिली. 'Let' आणि व्यक्तीनंतर simple form, 'to' शिवाय: 'make'.",
+   "wrong": {
+    "A": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let the new cook make'.",
+    "B": "'let' आधीच past दाखवतो. व्यक्तीनंतरचा verb simple च राहतो: 'make'."
+   }
+  },
+  "6": {
+   "why": "Mechanic आमच्यासाठी fridge दुरुस्त करेल, म्हणून 'getting', मग वस्तू, मग third form: 'repaired'.",
+   "wrong": {
+    "A": "वस्तू third form च्या आधी येते: 'getting our fridge repaired'.",
+    "C": "'repair' हा simple form आहे. वस्तूनंतर third form वापरा: 'repaired'.",
+    "D": "'are get' एकत्र येऊ शकत नाहीत. 'Are' बरोबर '-ing' form वापरा: 'are getting'."
+   }
+  },
+  "7": {
+   "why": "'Had', मग a cake, मग third form 'made' दाखवतं की cake दुसऱ्या कोणीतरी प्रियासाठी बनवला.",
+   "wrong": {
+    "B": "'Priya made a cake' म्हणजे प्रियाने स्वतः cake बनवला.",
+    "C": "'was making' म्हणजे त्या वेळी प्रिया स्वतः cake बनवत होती."
+   }
+  },
+  "8": {
+   "why": "Made आणि व्यक्तीनंतर लगेच simple form येतो, 'to' शिवाय: Dadi 'made' us grind.",
+   "wrong": {
+    "A": "'us' बरोबर आहे: कोणाला वाटावं लागलं ते सांगतो. त्यानंतरचा शब्द बघा.",
+    "C": "'spices' बरोबर आहे: तेच आम्ही वाटलं. 'Us' नंतरचा छोटा शब्द बघा.",
+    "D": "'hand' बरोबर आहे: 'by hand' कसं ते सांगतो. 'Us' नंतरचा छोटा शब्द बघा."
+   }
+  },
+  "9": {
+   "why": "'Last week' past आहे, आणि दुकानाने माझ्यासाठी screen बदलली, म्हणून 'got my screen replaced'.",
+   "wrong": {
+    "A": "'get' आत्ता किंवा सवयीसाठी असतो. 'Last week' past आहे, म्हणून 'got' वापरा.",
+    "C": "'getting' आधी 'was' किंवा 'am' हवा. एकटा तो verb होऊ शकत नाही."
+   }
+  },
+  "10": {
+   "why": "'Let' म्हणजे बाबांनी परवानगी दिली. 'Let me' नंतर simple form, 'to' शिवाय: 'let me use'.",
+   "wrong": {
+    "A": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let me use'.",
+    "C": "'Let me' नंतर simple form येतो, '-ing' form नाही: 'use'."
+   }
+  },
+  "11": {
+   "why": "Computer दुसरं कोणीतरी check करतं, म्हणून 'get' आणि वस्तूनंतर third form: 'checked'.",
+   "wrong": {
+    "A": "'check' हा simple form आहे. 'Get' आणि वस्तूनंतर third form वापरा: 'checked'.",
+    "B": "'checking' मुळे computer स्वतः check करतोय असं वाटतं. Technician check करतो, म्हणून 'checked' म्हणा."
+   }
+  },
+  "12": {
+   "why": "Cyber cafe ने तिच्यासाठी photos scan केले, म्हणून 'had' आणि वस्तूनंतर third form: 'scanned'.",
+   "wrong": {
+    "A": "'photos' बरोबर आहे: तीच वस्तू आहे. त्यानंतरचा verb बघा.",
+    "C": "'cyber' बरोबर आहे: कसला cafe ते सांगतो. 'Photos' नंतरचा verb बघा.",
+    "D": "'cafe' बरोबर आहे: कुठे ते सांगतो. 'Photos' नंतरचा verb बघा."
+   }
+  },
+  "13": {
+   "why": "'Next week' हा plan आहे, म्हणून 'are getting', मग router, मग third form: 'fitted'.",
+   "wrong": {
+    "B": "'were getting' past आहे. 'Next week' future आहे, म्हणून 'are getting' वापरा.",
+    "C": "'got' past आहे. 'Next week' अजून यायचा आहे, म्हणून 'are getting' वापरा."
+   }
+  },
+  "14": {
+   "why": "The app ही एक वस्तू ('it') आहे, म्हणून 'makes' ला '-s'. 'Makes you' नंतर simple form, 'to' शिवाय: 'enter'.",
+   "wrong": {
+    "A": "'Makes' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'makes you enter'.",
+    "B": "The app ही एक वस्तू ('it') आहे, म्हणून 'make' ला '-s' हवा: 'makes'.",
+    "D": "'Makes you' नंतर simple form येतो, '-ing' form नाही: 'enter'."
+   }
+  },
+  "15": {
+   "why": "Battery दुसरं कोणीतरी बदलतं, म्हणून 'had' नंतर वस्तू, मग third form: 'changed'.",
+   "wrong": {
+    "A": "'change' हा simple form आहे. वस्तूनंतर third form वापरा: 'changed'.",
+    "B": "वस्तू third form च्या आधी येते: 'had your laptop battery changed'.",
+    "C": "'changing' मुळे battery स्वतः बदलतेय असं वाटतं. Third form वापरा: 'changed'."
+   }
+  },
+  "16": {
+   "why": "'Had', मग software, मग third form 'installed' दाखवतं की इम्रानसाठी काम दुसऱ्या कोणीतरी केलं.",
+   "wrong": {
+    "B": "'Imran installed' म्हणजे इम्रानने काम स्वतः केलं.",
+    "C": "'was installing' म्हणजे त्या वेळी इम्रान स्वतः ते काम करत होता."
+   }
+  },
+  "17": {
+   "why": "'Last week' past आहे, आणि काम dry cleaner ने केलं, म्हणून 'had my suit dry-cleaned'.",
+   "wrong": {
+    "A": "'have' आत्ता किंवा सवयीसाठी असतो. 'Last week' past आहे, म्हणून 'had' वापरा.",
+    "C": "'having' आधी 'was' किंवा 'am' हवा. एकटा तो verb होऊ शकत नाही."
+   }
+  },
+  "18": {
+   "why": "एक senior माझ्यासाठी résumé check करतो, म्हणून 'getting' आणि वस्तूनंतर third form: 'checked'.",
+   "wrong": {
+    "A": "'check' हा simple form आहे. 'Getting' आणि वस्तूनंतर third form वापरा: 'checked'.",
+    "B": "'checking' मुळे résumé स्वतः check करतोय असं वाटतं. Senior check करतो, म्हणून 'checked' म्हणा."
+   }
+  },
+  "19": {
+   "why": "'Let' म्हणजे manager ने परवानगी दिली. 'Let me' नंतर simple form, 'to' शिवाय: 'drink'.",
+   "wrong": {
+    "A": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let me drink'.",
+    "B": "'let' आधीच past दाखवतो. 'Me' नंतरचा verb simple च राहतो: 'drink'."
+   }
+  },
+  "20": {
+   "why": "'Made' आणि व्यक्तीनंतर लगेच simple form येतो, 'to' शिवाय: 'made me explain'.",
+   "wrong": {
+    "A": "'interviewer' बरोबर आहे: त्यानेच मला ते करायला लावलं. 'Me' नंतरचा शब्द बघा.",
+    "B": "'made' बरोबर आहे: मला पर्याय नव्हता. 'Me' नंतरचा छोटा शब्द बघा.",
+    "C": "'me' बरोबर आहे: कोणाला explain करावं लागलं ते सांगतो. त्यानंतरचा शब्द बघा."
+   }
+  },
+  "21": {
+   "why": "Copies तुमच्यासाठी दुकान काढतं, म्हणून 'get' आणि वस्तूनंतर third form: 'photocopied'.",
+   "wrong": {
+    "B": "'photocopy' हा simple form आहे. वस्तूनंतर third form वापरा: 'photocopied'.",
+    "C": "'photocopying' मुळे certificates स्वतः copy करतायत असं वाटतं. दुकान copy करतं, म्हणून 'photocopied' म्हणा."
+   }
+  },
+  "22": {
+   "why": "Photo दुसऱ्या कोणीतरी काढला, म्हणून got, मग वस्तू, मग third form: 'taken'.",
+   "wrong": {
+    "B": "वस्तू third form च्या आधी येते: 'got my photo taken'.",
+    "C": "'take' हा simple form आहे. वस्तूनंतर third form वापरा: 'taken'.",
+    "D": "'taking' मुळे photo स्वतः काहीतरी करतोय असं वाटतं. Third form वापरा: 'taken'."
+   }
+  },
+  "23": {
+   "why": "'Let' म्हणजे परवानगी देणं. 'Let me lead a team' म्हणजे manager ने अर्जुनला lead करायची संधी दिली.",
+   "wrong": {
+    "A": "जबरदस्तीसाठी 'made' असतं: 'made me lead'. 'Let me lead' म्हणजे त्याला परवानगी मिळाली.",
+    "C": "'let me lead' मध्ये lead अर्जुन करतो, manager नाही."
+   }
+  },
+  "24": {
+   "why": "Manager ने मला हे काम करायला सांगितलं, म्हणून 'had' आणि व्यक्तीनंतर simple form: 'had me train'.",
+   "wrong": {
+    "A": "'Had' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'had me train'.",
+    "C": "'had' आधीच past दाखवतो. 'Had me' नंतर verb simple च राहतो: 'train'.",
+    "D": "'Had me' नंतर simple form येतो, '-s' शिवाय: 'train'."
+   }
+  },
+  "25": {
+   "why": "'Made' म्हणजे आम्हाला पर्याय नव्हता. 'Made us' नंतर simple form, 'to' शिवाय: 'wear'.",
+   "wrong": {
+    "B": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made us wear'.",
+    "C": "'Made us' नंतर simple form येतो, '-ing' form नाही: 'wear'."
+   }
+  },
+  "26": {
+   "why": "School साठी telescope दुसऱ्या कोणीतरी दुरुस्त केला, म्हणून 'got' आणि वस्तूनंतर third form: 'repaired'.",
+   "wrong": {
+    "A": "'repair' हा simple form आहे. 'Got' आणि वस्तूनंतर third form वापरा: 'repaired'.",
+    "B": "'repairing' मुळे telescope स्वतः repair करतोय असं वाटतं. तो दुसऱ्या कोणीतरी repair केला."
+   }
+  },
+  "27": {
+   "why": "'Lets' म्हणजे teacher परवानगी देतात. 'Lets us' नंतर simple form, 'to' शिवाय: 'water'.",
+   "wrong": {
+    "A": "'Lets' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'lets us water'.",
+    "C": "'Lets us' नंतर simple form येतो, '-ing' form नाही: 'water'."
+   }
+  },
+  "28": {
+   "why": "'Made' आणि व्यक्तीनंतर verb चा simple form येतो, '-ing' form नाही: 'made the students wash'.",
+   "wrong": {
+    "B": "'hands' बरोबर आहे: students नी तेच धुतले. त्याच्या आधीचा verb बघा.",
+    "C": "'after' बरोबर आहे: कधी ते सांगतो. 'Students' नंतरचा verb बघा.",
+    "D": "'experiment' बरोबर आहे: कशानंतर ते सांगतो. 'Students' नंतरचा verb बघा."
+   }
+  },
+  "29": {
+   "why": "Scientists साठी दुसरी lab samples test करते, म्हणून 'having' आणि वस्तूनंतर third form: 'tested'.",
+   "wrong": {
+    "B": "'test' हा simple form आहे. 'Having' आणि वस्तूनंतर third form वापरा: 'tested'.",
+    "C": "'testing' मुळे दगड स्वतः test करतायत असं वाटतं. Lab test करते, म्हणून 'tested' म्हणा."
+   }
+  },
+  "30": {
+   "why": "'Last month' past आहे, आणि test lab ने केली, म्हणून 'got', मग वस्तू, मग 'tested'.",
+   "wrong": {
+    "A": "'test' हा simple form आहे. वस्तूनंतर third form वापरा: 'tested'.",
+    "B": "'get' आत्ता किंवा सवयीसाठी असतो. 'Last month' past आहे, म्हणून 'got' वापरा.",
+    "D": "वस्तू third form च्या आधी येते: 'got our well water tested'."
+   }
+  },
+  "31": {
+   "why": "'Tenzin tested the soil' मध्ये 'have' किंवा 'get' नाही, म्हणून testing तेनझिनने स्वतः केलं.",
+   "wrong": {
+    "A": "'had the soil tested' म्हणजे तेनझिनसाठी दुसऱ्या कोणीतरी test केलं.",
+    "C": "'got the soil tested' म्हणजे तेनझिनसाठी test दुसऱ्या कोणीतरी केली."
+   }
+  },
+  "32": {
+   "why": "Agency साठी engineers rocket check करतात, म्हणून 'have' आणि वस्तूनंतर third form: 'checked'.",
+   "wrong": {
+    "A": "'check' हा simple form आहे. 'Have' आणि वस्तूनंतर third form वापरा: 'checked'.",
+    "B": "'checking' मुळे rocket स्वतः check करतोय असं वाटतं. Engineers check करतात, म्हणून 'checked' म्हणा.",
+    "C": "वस्तूनंतर third form येतो, 'to' शिवाय: 'have the rocket checked'."
+   }
+  },
+  "33": {
+   "why": "'Made' म्हणजे players ना पर्याय नव्हता. 'Made' आणि व्यक्तीनंतर simple form, 'to' शिवाय: 'run'.",
+   "wrong": {
+    "A": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made the players run'.",
+    "B": "'Made the players' नंतर simple form येतो, '-ing' form नाही: 'run'."
+   }
+  },
+  "34": {
+   "why": "'Last Sunday' past आहे, आणि दुकानाने माझ्यासाठी bat दुरुस्त केली, म्हणून 'got my bat repaired'.",
+   "wrong": {
+    "A": "'get' आत्ता किंवा सवयीसाठी असतो. 'Last Sunday' past आहे, म्हणून 'got' वापरा.",
+    "C": "'am getting' आत्तासाठी किंवा plan साठी असतो. 'Last Sunday' past आहे, म्हणून 'got' वापरा."
+   }
+  },
+  "35": {
+   "why": "'Let' म्हणजे captain ने परवानगी दिली. 'Let' आणि व्यक्तीनंतर simple form, 'to' शिवाय: 'bowl'.",
+   "wrong": {
+    "B": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let the young bowler bowl'.",
+    "C": "'let' आधीच past दाखवतो. व्यक्तीनंतरचा verb simple च राहतो: 'bowl'."
+   }
+  },
+  "36": {
+   "why": "राहुलसाठी shoes दुसरं कोणीतरी धुतं, म्हणून 'gets' आणि वस्तूनंतर third form: 'washed'.",
+   "wrong": {
+    "A": "'shoes' बरोबर आहे: तीच वस्तू आहे. त्यानंतरचा verb बघा.",
+    "C": "'every' बरोबर आहे: 'after every match' सवय दाखवतो. 'Shoes' नंतरचा verb बघा.",
+    "D": "'match' बरोबर आहे: कधी ते सांगतो. 'Shoes' नंतरचा verb बघा."
+   }
+  },
+  "37": {
+   "why": "'Next month' हा plan आहे, म्हणून 'is having', मग nets, मग third form: 'put up'.",
+   "wrong": {
+    "A": "'has had' म्हणजे काम आतापर्यंत झालं आहे. 'Next month' अजून यायचा आहे.",
+    "B": "'had' past आहे. 'Next month' future आहे, म्हणून 'is having' वापरा."
+   }
+  },
+  "38": {
+   "why": "'Let' म्हणजे umpire ने परवानगी दिली. 'Let' आणि व्यक्तीनंतर simple form, 'to' शिवाय: 'change'.",
+   "wrong": {
+    "B": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let the batter change'.",
+    "C": "'let' आधीच past दाखवतो. The batter नंतरचा verb simple च राहतो: 'change'.",
+    "D": "'Let the batter' नंतर simple form येतो, '-ing' form नाही: 'change'."
+   }
+  },
+  "39": {
+   "why": "'He had no choice' म्हणजे कोणीतरी जबरदस्ती केली, आणि जबरदस्तीसाठी 'made' वापरतात: 'made him bowl'.",
+   "wrong": {
+    "B": "'let him bowl' म्हणजे त्याला bowl करायची परवानगी मिळाली, जणू त्याला स्वतः हवं होतं.",
+    "C": "त्याला bowl करायचं आहे का असं विचारणं म्हणजे पर्याय देणं. त्याला पर्याय नव्हता."
+   }
+  },
+  "40": {
+   "why": "Team साठी दुकान नावं print करतं, म्हणून 'have' आणि वस्तूनंतर third form: 'printed'.",
+   "wrong": {
+    "A": "'print' हा simple form आहे. 'Have' आणि वस्तूनंतर third form वापरा: 'printed'.",
+    "C": "'printing' मुळे jerseys स्वतः print करतायत असं वाटतं. दुकान print करतं, म्हणून 'printed' म्हणा.",
+    "D": "वस्तूनंतर third form येतो, 'to' शिवाय: 'have its jerseys printed'."
+   }
+  },
+  "41": {
+   "why": "College office माझ्यासाठी card बनवतं, म्हणून 'get' आणि वस्तूनंतर third form: 'made'.",
+   "wrong": {
+    "A": "'make' हा simple form आहे. 'Get' आणि वस्तूनंतर third form वापरा: 'made'.",
+    "B": "'making' मुळे card स्वतः काहीतरी बनवतोय असं वाटतं. Office बनवतं, म्हणून 'made' म्हणा."
+   }
+  },
+  "42": {
+   "why": "'Doesn't let' म्हणजे warden परवानगी देत नाहीत. 'Let us' नंतर simple form, 'to' शिवाय: 'go'.",
+   "wrong": {
+    "A": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let us go'.",
+    "C": "'Let us' नंतर simple form येतो, '-ing' form नाही: 'go'."
+   }
+  },
+  "43": {
+   "why": "'Last week' past आहे, आणि दुकानाने फातिमासाठी report print केला, म्हणून 'had her report printed'.",
+   "wrong": {
+    "A": "'has' आत्ता किंवा सवयीसाठी असतो. 'Last week' past आहे, म्हणून 'had' वापरा.",
+    "B": "'have' 'I', 'you', 'we', 'they' साठी असतो, आणि तो past नाही. Had वापरा."
+   }
+  },
+  "44": {
+   "why": "Professor एक व्यक्ती आहेत, आणि 'every Friday' ही सवय आहे, म्हणून 'make' ला '-s' लागेल: 'makes us submit'.",
+   "wrong": {
+    "B": "'submit' हा 'make us' नंतरचा बरोबर simple form आहे. 'Us' च्या आधीचा शब्द बघा.",
+    "C": "'assignments' बरोबर आहे: तेच आम्ही submit करतो. 'Professor' नंतरचा शब्द बघा.",
+    "D": "'Friday' बरोबर आहे: 'every Friday' सवय दाखवतो. 'Professor' नंतरचा शब्द बघा."
+   }
+  },
+  "45": {
+   "why": "Painters आमच्यासाठी room रंगवतील, म्हणून 'having' आणि वस्तूनंतर third form: 'painted'.",
+   "wrong": {
+    "A": "'paint' हा simple form आहे. 'Having' आणि वस्तूनंतर third form वापरा: 'painted'.",
+    "C": "'painting' मुळे room स्वतः paint करतेय असं वाटतं. Painters paint करतात, म्हणून 'painted' म्हणा."
+   }
+  },
+  "46": {
+   "why": "दुकानाने हरप्रीतसाठी laptop दुरुस्त केला, म्हणून 'got', मग वस्तू, मग third form: 'fixed'.",
+   "wrong": {
+    "B": "वस्तू third form च्या आधी येते: 'got her laptop fixed'.",
+    "C": "'fix' हा simple form आहे. वस्तूनंतर third form वापरा: 'fixed'.",
+    "D": "'fixing' मुळे laptop स्वतः काहीतरी दुरुस्त करतोय असं वाटतं. Third form वापरा: 'fixed'."
+   }
+  },
+  "47": {
+   "why": "'Made' म्हणजे जबरदस्ती. Teacher ने जोसेफला पर्याय दिला नाही, म्हणून जोसेफला essay पुन्हा लिहावा लागला.",
+   "wrong": {
+    "B": "'Allowed' साठी 'let' असतं: 'let Joseph rewrite'. 'Made' म्हणजे त्याला पर्याय नव्हता.",
+    "C": "'made Joseph rewrite' मध्ये पुन्हा लिहिणारा जोसेफ आहे, teacher नाही."
+   }
+  },
+  "48": {
+   "why": "'Did' नंतर 'get' simple च राहतो. मग वस्तू, मग third form: Did you get your thesis checked?",
+   "wrong": {
+    "A": "'Did' आधीच past दाखवतो, म्हणून 'get' simple च राहतो: 'Did you get'.",
+    "B": "वस्तू third form च्या आधी येते: 'get your thesis checked'.",
+    "D": "'check' हा simple form आहे. वस्तूनंतर third form वापरा: 'checked'."
+   }
+  },
+  "49": {
+   "why": "'Made' म्हणजे आम्हाला पर्याय नव्हता. 'Made us' नंतर simple form, 'to' शिवाय: 'stay'.",
+   "wrong": {
+    "A": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made us stay'.",
+    "B": "'made' आधीच past दाखवतो. 'Us' नंतरचा verb simple च राहतो: 'stay'."
+   }
+  },
+  "50": {
+   "why": "'Every Sunday' ही सवय आहे, car दुसरं कोणीतरी धुतं, आणि Mr Sharma म्हणजे 'he', म्हणून 'has his car washed'.",
+   "wrong": {
+    "A": "'have' 'I', 'you', 'we', 'they' साठी असतो. Mr Sharma म्हणजे 'he', म्हणून 'has' वापरा.",
+    "C": "'having' आधी 'is' हवा. एकटा तो verb होऊ शकत नाही."
+   }
+  },
+  "51": {
+   "why": "'Let' म्हणजे boss ने परवानगी दिली. 'Let me' नंतर simple form, 'to' शिवाय: 'work'.",
+   "wrong": {
+    "B": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let me work'.",
+    "C": "'Let me' नंतर simple form येतो, '-ing' form नाही: 'work'."
+   }
+  },
+  "52": {
+   "why": "Manager माझ्यासाठी documents sign करतो, म्हणून 'get' आणि वस्तूनंतर third form: 'signed'.",
+   "wrong": {
+    "A": "'I' बरोबर आहे: काम मला करून घ्यायचं आहे. 'Documents' नंतरचा verb बघा.",
+    "B": "'will' बरोबर आहे: 'tomorrow' future आहे. 'Documents' नंतरचा verb बघा.",
+    "C": "'documents' बरोबर आहे: तीच वस्तू आहे. त्यानंतरचा verb बघा."
+   }
+  },
+  "53": {
+   "why": "'This week' दाखवतो की हे आत्ता चालू आहे, म्हणून 'is' नंतर 'getting', मग cards, मग 'printed'.",
+   "wrong": {
+    "A": "'Is' नंतर '-ing' form वापरा: 'is getting'.",
+    "C": "'is got' एकत्र येऊ शकत नाहीत. 'Is' नंतर '-ing' form वापरा: 'getting'."
+   }
+  },
+  "54": {
+   "why": "मी assistant ला हे काम करायला सांगितलं, म्हणून 'had' आणि व्यक्तीनंतर simple form: 'bring'.",
+   "wrong": {
+    "A": "'Had' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'had the assistant bring'.",
+    "B": "'had' आधीच past दाखवतो. व्यक्तीनंतर verb simple च राहतो: 'bring'."
+   }
+  },
+  "55": {
+   "why": "'Let' म्हणजे परवानगी देणं, म्हणून 'didn't let' म्हणजे boss ने आम्हाला लवकर जायची परवानगी दिली नाही.",
+   "wrong": {
+    "B": "जबरदस्तीसाठी 'made us leave' असतं. 'Didn't let' म्हणजे परवानगी मिळाली नाही.",
+    "C": "हे वाक्य boss च्या परवानगीबद्दल आहे, आम्हाला काय हवं होतं त्याबद्दल नाही."
+   }
+  },
+  "56": {
+   "why": "Translator तुमच्यासाठी काम करतो, म्हणून 'had' आणि वस्तूनंतर third form: 'translated'.",
+   "wrong": {
+    "A": "'translate' हा simple form आहे. 'Had' आणि वस्तूनंतर third form वापरा: 'translated'.",
+    "B": "'translating' मुळे report स्वतः translate करतोय असं वाटतं. Third form वापरा: 'translated'.",
+    "C": "वस्तूनंतर third form येतो, 'to' शिवाय: 'had the report translated'."
+   }
+  },
+  "57": {
+   "why": "Make-up artist तिच्यासाठी make-up करतो, म्हणून 'gets' आणि वस्तूनंतर do चा third form: 'done'.",
+   "wrong": {
+    "B": "'do' हा simple form आहे. 'Gets' आणि वस्तूनंतर third form वापरा: 'done'.",
+    "C": "'doing' मुळे make-up स्वतः काहीतरी करतोय असं वाटतं. Artist करतो, म्हणून 'done' म्हणा."
+   }
+  },
+  "58": {
+   "why": "'Let' म्हणजे आई-बाबांनी परवानगी दिली. 'Let me' नंतर simple form, 'to' शिवाय: 'watch'.",
+   "wrong": {
+    "A": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let me watch'.",
+    "B": "'Let me' नंतर verb नेहमी simple form मध्येच राहतो: 'watch', 'watched' नाही."
+   }
+  },
+  "59": {
+   "why": "'Made' म्हणजे actors ना पर्याय नव्हता. 'Made' आणि व्यक्तीनंतर simple form, 'to' शिवाय: 'repeat'.",
+   "wrong": {
+    "A": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made the actors repeat'.",
+    "C": "'Made the actors' नंतर simple form येतो, '-ing' form नाही: 'repeat'."
+   }
+  },
+  "60": {
+   "why": "दुकानाने आमच्यासाठी songs copy केली, म्हणून 'had' आणि वस्तूनंतर third form: 'copied'.",
+   "wrong": {
+    "A": "'had' बरोबर आहे: past मध्ये काम दुसऱ्याने केलं. 'Songs' नंतरचा verb बघा.",
+    "B": "'songs' बरोबर आहे: तीच वस्तू आहे. त्यानंतरचा verb बघा.",
+    "D": "'drive' बरोबर आहे: 'songs' कुठे गेली ते सांगतो. Songs नंतरचा verb बघा."
+   }
+  },
+  "61": {
+   "why": "'Yesterday' past आहे, आणि कबीरचा photo दुसऱ्या कोणीतरी काढला, म्हणून 'got his photo taken'.",
+   "wrong": {
+    "A": "'gets' आत्ता किंवा सवयीसाठी असतो. 'Yesterday' past आहे, म्हणून 'got' वापरा.",
+    "C": "'is getting' आत्तासाठी किंवा plan साठी असतो. 'Yesterday' past आहे, म्हणून 'got' वापरा."
+   }
+  },
+  "62": {
+   "why": "Studio ने तिच्यासाठी गाणं record केलं, म्हणून 'had' आणि वस्तूनंतर third form: 'recorded'.",
+   "wrong": {
+    "A": "'record' हा simple form आहे. वस्तूनंतर third form वापरा: 'recorded'.",
+    "B": "'recording' मुळे गाणं स्वतः record करतंय असं वाटतं. Third form वापरा: 'recorded'."
+   }
+  },
+  "63": {
+   "why": "'Let' म्हणजे परवानगी देणं, म्हणून 'let the children go in' म्हणजे theatre ने मुलांना परवानगी दिली.",
+   "wrong": {
+    "B": "'made' म्हणजे मुलांना जबरदस्तीने आत पाठवलं, परवानगी दिली नाही.",
+    "C": "'stopped ... from going' म्हणजे मुलं आत जाऊ शकली नाहीत."
+   }
+  },
+  "64": {
+   "why": "Producers साठी dubbing artists काम करतात, म्हणून 'getting' आणि वस्तूनंतर third form: 'dubbed'.",
+   "wrong": {
+    "A": "'dub' हा simple form आहे. 'Getting' आणि वस्तूनंतर third form वापरा: 'dubbed'.",
+    "B": "'dubbing' मुळे film स्वतः dub करतेय असं वाटतं. Artists dub करतात, म्हणून 'dubbed' म्हणा.",
+    "D": "वस्तूनंतर third form येतो, 'to' शिवाय: 'getting the film dubbed'."
+   }
+  },
+  "65": {
+   "why": "Mechanic ने आमच्यासाठी car ची service केली, म्हणून 'got' आणि वस्तूनंतर third form: 'serviced'.",
+   "wrong": {
+    "A": "'service' हा simple form आहे. 'Got' आणि वस्तूनंतर third form वापरा: 'serviced'.",
+    "B": "'servicing' मुळे car स्वतः service करतेय असं वाटतं. Mechanic service करतो, म्हणून 'serviced' म्हणा."
+   }
+  },
+  "66": {
+   "why": "'Let' म्हणजे hotel ने परवानगी दिली. 'Let us' नंतर simple form, 'to' शिवाय: 'leave'.",
+   "wrong": {
+    "B": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let us leave'.",
+    "C": "'let' आधीच past दाखवतो. 'Us' नंतरचा verb simple च राहतो: 'leave'."
+   }
+  },
+  "67": {
+   "why": "'Yesterday' past आहे, आणि studio ने माझ्यासाठी photo काढला, म्हणून 'had my photo taken'.",
+   "wrong": {
+    "A": "'have' आत्ता किंवा सवयीसाठी असतो. 'Yesterday' past आहे, म्हणून 'had' वापरा.",
+    "C": "'am having' आत्तासाठी किंवा plan साठी असतो. 'Yesterday' past आहे, म्हणून 'had' वापरा."
+   }
+  },
+  "68": {
+   "why": "'Let' आधीच past दाखवतो, म्हणून let us नंतर verb simple form मध्येच राहतो: 'let us sit'.",
+   "wrong": {
+    "A": "'conductor' बरोबर आहे: त्यानेच परवानगी दिली. 'Us' नंतरचा verb बघा.",
+    "B": "'let' बरोबर आहे: त्याचा past form पण 'let' च आहे. 'Us' नंतरचा verb बघा.",
+    "C": "'us' बरोबर आहे: कोणाला परवानगी मिळाली ते सांगतो. त्यानंतरचा verb बघा."
+   }
+  },
+  "69": {
+   "why": "Travel agent आमच्यासाठी tickets book करतो, म्हणून 'get' आणि वस्तूनंतर third form: 'booked'.",
+   "wrong": {
+    "B": "'book' हा simple form आहे. 'Get' आणि वस्तूनंतर third form वापरा: 'booked'.",
+    "C": "'booking' मुळे tickets स्वतः book करतायत असं वाटतं. Agent book करतो, म्हणून 'booked' म्हणा."
+   }
+  },
+  "70": {
+   "why": "Mechanic bike check करेल, म्हणून 'will get', मग वस्तू, मग third form: 'checked'.",
+   "wrong": {
+    "A": "वस्तू third form च्या आधी येते: 'get his bike checked'.",
+    "B": "'Will' नंतर verb simple च राहतो, '-s' शिवाय: 'will get'.",
+    "C": "'check' हा simple form आहे. वस्तूनंतर third form वापरा: 'checked'."
+   }
+  },
+  "71": {
+   "why": "'Had', मग bags, मग third form 'carried' दाखवतं की जोसेफसाठी दुसऱ्या कोणीतरी, म्हणजे हमालाने, काम केलं.",
+   "wrong": {
+    "A": "'Joseph carried' म्हणजे जोसेफने bags स्वतः उचलल्या.",
+    "C": "'was carrying' म्हणजे जोसेफ स्वतः bags उचलत होता."
+   }
+  },
+  "72": {
+   "why": "आम्ही staff ला हे काम करायला सांगतो, म्हणून 'have' आणि व्यक्तीनंतर simple form: 'wake'.",
+   "wrong": {
+    "B": "'Have' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'have the staff wake'.",
+    "C": "'woke' हा past form आहे. 'Have' आणि व्यक्तीनंतर simple form वापरा: 'wake'.",
+    "D": "'woken' साठी आधी वस्तू हवी (have us woken). 'The staff' नंतर 'wake' वापरा."
+   }
+  },
+  "73": {
+   "why": "'Last month' past आहे, आणि सोनाराने chain दुरुस्त केली, म्हणून 'got my chain repaired'.",
+   "wrong": {
+    "A": "'get' आत्ता किंवा सवयीसाठी असतो. 'Last month' past आहे, म्हणून 'got' वापरा.",
+    "B": "'getting' आधी 'was' किंवा 'am' हवा. एकटा तो verb होऊ शकत नाही."
+   }
+  },
+  "74": {
+   "why": "'Let' म्हणजे दुकानदाराने परवानगी दिली. 'Let me' नंतर simple form, 'to' शिवाय: 'try'.",
+   "wrong": {
+    "B": "'Let' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'let me try'.",
+    "C": "'let' आधीच past दाखवतो. 'Me' नंतरचा verb simple च राहतो: 'try'."
+   }
+  },
+  "75": {
+   "why": "Bank आमच्यासाठी passbook update करते, म्हणून 'get' आणि वस्तूनंतर third form: 'updated'.",
+   "wrong": {
+    "A": "'update' हा simple form आहे. 'Get' आणि वस्तूनंतर third form वापरा: 'updated'.",
+    "B": "'updating' मुळे passbook स्वतः update करतंय असं वाटतं. Bank करते, म्हणून 'updated' म्हणा."
+   }
+  },
+  "76": {
+   "why": "'Made' आणि व्यक्तीनंतर verb चा simple form येतो, '-ing' form नाही: 'made me save'.",
+   "wrong": {
+    "B": "'half' बरोबर आहे: किती ते सांगतो. 'Me' नंतरचा verb बघा.",
+    "C": "'pocket' बरोबर आहे: 'pocket money' म्हणजे मला मिळणारे पैसे. 'Me' नंतरचा verb बघा.",
+    "D": "'money' बरोबर आहे: तेच मी वाचवलं. 'Me' नंतरचा verb बघा."
+   }
+  },
+  "77": {
+   "why": "Sign maker प्रियासाठी board बनवतो, म्हणून 'getting' आणि वस्तूनंतर third form: 'made'.",
+   "wrong": {
+    "A": "'make' हा simple form आहे. 'Getting' आणि वस्तूनंतर third form वापरा: 'made'.",
+    "C": "'making' मुळे board स्वतः काहीतरी बनवतोय असं वाटतं. Sign maker बनवतो, म्हणून 'made' म्हणा."
+   }
+  },
+  "78": {
+   "why": "'Every week' ही सवय आहे, आणि दुकान कपडे iron करतं, म्हणून 'get', मग वस्तू, मग 'ironed'.",
+   "wrong": {
+    "A": "वस्तू third form च्या आधी येते: 'get my clothes ironed'.",
+    "C": "'iron' हा simple form आहे. वस्तूनंतर third form वापरा: 'ironed'.",
+    "D": "'am get' एकत्र येऊ शकत नाहीत. सवयीसाठी फक्त 'I get' म्हणा."
+   }
+  },
+  "79": {
+   "why": "'Let' म्हणजे परवानगी देणं, म्हणून 'won't let you buy' म्हणजे बाबा नवा phone घ्यायची परवानगी देणार नाहीत.",
+   "wrong": {
+    "A": "'Must' जबरदस्तीबद्दल असतं. 'Won't let' म्हणजे ते परवानगी देणार नाहीत.",
+    "C": "'let you buy' मध्ये विकत घेणारे तुम्ही आहात, आणि 'won't' सांगतो की हे होणार नाही."
+   }
+  },
+  "80": {
+   "why": "दुकान अर्जुनसाठी bike polish करतं, म्हणून 'have' आणि वस्तूनंतर ('it') third form: 'polished'.",
+   "wrong": {
+    "B": "'polish' हा simple form आहे. 'Have' आणि वस्तूनंतर third form वापरा: 'polished'.",
+    "C": "'polishing' मुळे bike स्वतः polish करतेय असं वाटतं. दुकान polish करतं, म्हणून 'polished' म्हणा.",
+    "D": "वस्तूनंतर third form येतो, 'to' शिवाय: 'have it polished'."
+   }
+  },
+  "81": {
+   "why": "डोळ्यांचे doctor माझे डोळे test करतात, म्हणून 'get' आणि वस्तूनंतर third form: 'tested'.",
+   "wrong": {
+    "A": "'test' हा simple form आहे. 'Get' आणि वस्तूनंतर third form वापरा: 'tested'.",
+    "B": "'testing' मुळे माझे डोळे स्वतः test करतायत असं वाटतं. Doctor test करतात, म्हणून 'tested' म्हणा."
+   }
+  },
+  "82": {
+   "why": "'Made' म्हणजे मला पर्याय नव्हता. 'Made me' नंतर simple form, 'to' शिवाय: 'rest'.",
+   "wrong": {
+    "B": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made me rest'.",
+    "C": "'made' आधीच past दाखवतो. 'Me' नंतरचा verb simple च राहतो: 'rest'."
+   }
+  },
+  "83": {
+   "why": "'Yesterday' past आहे, आणि clinic ने test केली, म्हणून 'had his blood sugar checked'.",
+   "wrong": {
+    "A": "'has' आत्ता किंवा सवयीसाठी असतो. 'Yesterday' past आहे, म्हणून 'had' वापरा.",
+    "C": "'have' 'I', 'you', 'we', 'they' साठी असतो, आणि तो past नाही. 'Had' वापरा."
+   }
+  },
+  "84": {
+   "why": "'Let' आणि व्यक्तीनंतर लगेच simple form येतो, 'to' शिवाय: 'let us take'.",
+   "wrong": {
+    "A": "'trainer' बरोबर आहे: त्यानेच परवानगी दिली. 'Us' नंतरचा छोटा शब्द बघा.",
+    "B": "'let' बरोबर आहे: trainer ने आम्हाला परवानगी दिली. 'Us' नंतरचा शब्द बघा.",
+    "D": "'break' बरोबर आहे: तोच आम्ही घेतला. 'Us' नंतरचा शब्द बघा."
+   }
+  },
+  "85": {
+   "why": "'Tomorrow' बरोबर 'is' plan दाखवतो, म्हणून 'is having', मग teeth, मग third form: 'cleaned'.",
+   "wrong": {
+    "B": "'Is' नंतर '-ing' form वापरा: 'is having'.",
+    "C": "'is had' एकत्र येऊ शकत नाहीत. 'Is' नंतर '-ing' form वापरा: 'having'."
+   }
+  },
+  "86": {
+   "why": "Doctor cataract काढतील, म्हणून 'is getting', मग वस्तू, मग third form: 'removed'.",
+   "wrong": {
+    "A": "वस्तू third form च्या आधी येते: 'getting her cataract removed'.",
+    "C": "'remove' हा simple form आहे. वस्तूनंतर third form वापरा: 'removed'.",
+    "D": "'getting' आधी 'is' हवा. म्हणा 'is getting'."
+   }
+  },
+  "87": {
+   "why": "'Had', मग tooth, मग third form 'pulled' दाखवतं की रवीसाठी दुसऱ्या कोणीतरी, म्हणजे dentist ने, हे केलं.",
+   "wrong": {
+    "A": "'Ravi pulled out' म्हणजे रवीने स्वतः काढला.",
+    "B": "'was pulling out' म्हणजे त्या वेळी रवी स्वतः काढत होता."
+   }
+  },
+  "88": {
+   "why": "प्रश्नात 'you' च्या आधी 'do' हवा. मग get, वस्तू, आणि third form: 'get your blood pressure checked'.",
+   "wrong": {
+    "A": "'check' हा simple form आहे. वस्तूनंतर third form वापरा: 'checked'.",
+    "B": "प्रश्नात 'you' च्या आधी 'do' हवा: 'How often do you get'.",
+    "C": "वस्तू third form च्या आधी येते: 'get your blood pressure checked'."
+   }
+  },
+  "89": {
+   "why": "'Last week' past आहे, आणि mechanic ने tractor दुरुस्त केला, म्हणून 'got his tractor repaired'.",
+   "wrong": {
+    "A": "'gets' आत्ता किंवा सवयीसाठी असतो. 'Last week' past आहे, म्हणून 'got' वापरा.",
+    "B": "'getting' आधी 'was' किंवा 'is' हवा. एकटा तो verb होऊ शकत नाही."
+   }
+  },
+  "90": {
+   "why": "'Lets' म्हणजे आजोबा परवानगी देतात. 'Lets us' नंतर simple form, 'to' शिवाय: 'feed'.",
+   "wrong": {
+    "B": "'Lets' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'lets us feed'.",
+    "C": "'Lets us' नंतर simple form येतो, '-ing' form नाही: 'feed'."
+   }
+  },
+  "91": {
+   "why": "Lab ने शेतकऱ्यांसाठी माती test केली, म्हणून 'had' आणि वस्तूनंतर third form: 'tested'.",
+   "wrong": {
+    "A": "'test' हा simple form आहे. 'Had' आणि वस्तूनंतर third form वापरा: 'tested'.",
+    "C": "'testing' मुळे माती स्वतः test करतेय असं वाटतं. Lab test करते, म्हणून 'tested' म्हणा."
+   }
+  },
+  "92": {
+   "why": "बाबांसाठी कामगार shed दुरुस्त करतात, म्हणून 'gets' आणि वस्तूनंतर third form: 'repaired'.",
+   "wrong": {
+    "A": "'gets' बरोबर आहे: बाबा एक व्यक्ती आहेत, आणि ही सवय आहे. 'Shed' नंतरचा verb बघा.",
+    "B": "'shed' बरोबर आहे: तीच वस्तू आहे. त्यानंतरचा verb बघा.",
+    "D": "'monsoon' बरोबर आहे: कधी ते सांगतो. 'Shed' नंतरचा verb बघा."
+   }
+  },
+  "93": {
+   "why": "'Made' म्हणजे दुकानदारांना पर्याय नव्हता. 'Made' आणि व्यक्तीनंतर simple form, 'to' शिवाय: 'keep'.",
+   "wrong": {
+    "A": "'Made' आणि व्यक्तीनंतर 'to' लावत नाहीत. म्हणा 'made the shopkeepers keep'.",
+    "B": "'made' आधीच past दाखवतो. 'The shopkeepers' नंतर verb simple च राहतो: 'keep'."
+   }
+  },
+  "94": {
+   "why": "कामगार borewell खणतील, म्हणून 'are getting', मग वस्तू, मग 'dig' चा third form: 'dug'.",
+   "wrong": {
+    "A": "वस्तू third form च्या आधी येते: 'getting a new borewell dug'.",
+    "B": "'dig' हा simple form आहे. वस्तूनंतर third form वापरा: 'dug'.",
+    "D": "'getting' आधी 'are' हवा. म्हणा 'we are getting'."
+   }
+  },
+  "95": {
+   "why": "गावकऱ्यांसाठी कामगार खोदकाम करतील, म्हणून 'have' आणि वस्तूनंतर third form: 'deepened'.",
+   "wrong": {
+    "A": "'deepen' हा simple form आहे. 'Have' आणि वस्तूनंतर third form वापरा: 'deepened'.",
+    "B": "'deepening' मुळे तळं स्वतः काम करतंय असं वाटतं. कामगार ते खोल करतात, म्हणून 'deepened' म्हणा.",
+    "C": "वस्तूनंतर third form येतो, 'to' शिवाय: 'have the pond deepened'."
+   }
+  },
+  "96": {
+   "why": "Let आणि व्यक्तीनंतर लगेच simple form येतो, 'to' शिवाय: didn't 'let' me visit.",
+   "wrong": {
+    "B": "'visit' हा 'let me' नंतरचा बरोबर simple form आहे. अडचण त्याच्या आधीच्या शब्दात आहे.",
+    "C": "'village' बरोबर आहे: कोणती जत्रा ते सांगतो. 'Me' नंतरचा छोटा शब्द बघा.",
+    "D": "'alone' बरोबर आहे: म्हणजे कोणाशिवाय, एकटं. 'Me' नंतरचा छोटा शब्द बघा."
+   }
+  }
+ }
+}

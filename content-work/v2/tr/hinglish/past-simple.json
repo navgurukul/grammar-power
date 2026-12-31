@@ -1,0 +1,837 @@
+{
+ "title": "Past Simple: beeti hui baatein",
+ "lesson": {
+  "1": "Jo kaam past mein shuru hua aur khatam bhi ho gaya, uske liye past simple lagate hain. Aksar saath mein 'yesterday', 'last week', 'in 2020' ya 'two days ago' jaisa time word hota hai. Arjun played cricket yesterday.",
+  "2": "Zyaadatar verbs mein '-ed' lagakar past form banta hai: 'play' se 'played', 'watch' se 'watched'. Verb 'e' par khatam ho to sirf '-d' lagao: 'like' se 'liked'. 'Study' se 'studied' ('y' ki jagah 'i' aata hai), aur 'stop' jaise chhote words mein aakhri letter double hota hai: 'stopped'.",
+  "3": "Bahut saare common verbs ka apna alag past form hota hai, jo yaad karna padta hai: 'go' se 'went', 'eat' se 'ate', 'see' se 'saw', 'buy' se 'bought'. Past form sab ke liye same rehta hai: I went, she went, they went.",
+  "4": "I, she, we, they sab ke saath same past form (played, went, ate), aur saath mein yesterday, last week, two days ago: We went to Jaipur last Diwali.",
+  "5": "'Not' kehna ho to verb ke simple form se pehle 'didn't' lagao. Sawaal poochhna ho to 'Did' se shuru karo. 'Did' aur 'didn't' pehle se past dikhate hain, isliye unke baad verb simple rehta hai: She didn't go. Did you eat?",
+  "6": "didn't ya Did ke baad verb ka simple form (go, eat, come): Did you watch the match last night?",
+  "7": "Arjun ne kal cricket khela.",
+  "8": "Hum pichhli Diwali par Jaipur gaye.",
+  "9": "Kya tumne naashta kiya? Nahin, maine naashta nahin kiya.",
+  "10": "Meera ne do hafte pehle naya phone khareeda.",
+  "11": "Past sirf ek baar dikhao. 'Did she go?' bolo, 'Did she went?' nahin, aur 'He didn't come' bolo, 'He didn't came' nahin.",
+  "12": "'Yesterday' ya 'last year' jaise khatam ho chuke time ke saath 'has' ya 'have' mat lagao: 'I saw him yesterday' bolo, 'I have seen him yesterday' nahin. Aur 'two days ago' bolo, 'before two days' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'Yesterday' past ka khatam ho chuka time hai, isliye 'play' mein '-ed' lagta hai: 'played'.",
+   "wrong": {
+    "A": "'play' abhi ke liye ya 'did' ke baad aata hai. 'Yesterday' ke saath past form chahiye.",
+    "B": "'plays' abhi ki aadat ke liye hai (he plays every day). 'Yesterday' past hai.",
+    "D": "'playing' se pehle 'was' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "2": {
+   "why": "'Last year' khatam ho chuka time hai, isliye past form chahiye. 'Go' ka apna past form hai: 'went'.",
+   "wrong": {
+    "B": "'go' abhi ya aadaton ke liye hai. 'Last year' past hai, isliye 'went' bolo.",
+    "C": "'goes' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'We' aur 'last year' ke saath 'went' bolo.",
+    "D": "'gone' 'have' ya 'has' ke baad aata hai (we have gone). Yahan yeh akela nahin aa sakta."
+   }
+  },
+  "3": {
+   "why": "'Last week' khatam ho chuka time hai, isliye past form lagta hai. 'Write' ka apna past form hai: 'wrote'.",
+   "wrong": {
+    "A": "'write' simple form hai, abhi ke liye ya 'did' ke baad. 'Last week' ke saath 'wrote'.",
+    "C": "'written' 'has', 'have' ya 'had' ke baad aata hai. Akele mein past 'wrote' hai.",
+    "D": "'writes' abhi ki aadat ke liye hai. 'Last week' past hai."
+   }
+  },
+  "4": {
+   "why": "'Two days ago' past dikhata hai. 'Lose' mein '-ed' nahin lagta; iska past form 'lost' hai.",
+   "wrong": {
+    "A": "'losed' mein '-ed' lagaya, par 'lose' ka apna past form hai: 'lost'.",
+    "B": "'lose' abhi ya aadaton ke liye hai. 'Two days ago' ke saath past form chahiye."
+   }
+  },
+  "5": {
+   "why": "'Did' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: Did you watch?",
+   "wrong": {
+    "A": "'watched' past do baar dikhata hai. 'Did' yeh kaam pehle hi kar deta hai, isliye 'watch' lagao.",
+    "C": "'watching' 'did' ke baad nahin aa sakta. Did ke baad simple form: 'watch'.",
+    "D": "'watches' mein '-s' hai, par 'did' ke baad verb par koi ending nahin lagti."
+   }
+  },
+  "6": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: 'didn't come'.",
+   "wrong": {
+    "B": "'came' past do baar dikhata hai. 'Didn't' yeh kaam pehle hi kar deta hai, isliye 'come' lagao.",
+    "C": "'comes' mein '-s' hai, par 'didn't' ke baad verb par koi ending nahin lagti.",
+    "D": "'coming' 'didn't' ke baad nahin aa sakta. Simple form lagao: 'come'."
+   }
+  },
+  "7": {
+   "why": "'Yesterday' past hai, isliye sawaal mein 'did' aata hai, phir simple form: 'did you reach'.",
+   "wrong": {
+    "A": "'do' abhi ya aadaton ke baare mein poochhta hai. 'Yesterday' ke saath 'did'.",
+    "C": "'does' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'You' aur 'yesterday' ke saath 'did' lagao.",
+    "D": "'have' ke baad 'reached' chahiye, aur yeh 'yesterday' ke saath nahin jaata. 'Did' lagao."
+   }
+  },
+  "8": {
+   "why": "'Buy' mein '-ed' nahin lagta. Iska apna past form 'bought' hai, isliye she bought a new dress.",
+   "wrong": {
+    "A": "'buyed' mein '-ed' lagaya, par 'buy' ka apna past form hai: 'bought'.",
+    "B": "'boughted' past do baar dikhata hai. 'Bought' pehle se past hai, isliye '-ed' nahin."
+   }
+  },
+  "9": {
+   "why": "Past ka sawaal 'Did' se shuru hota hai, aur 'did' ke baad verb simple rehta hai: 'go'.",
+   "wrong": {
+    "A": "'went' past do baar dikhata hai. 'Did' ke baad simple form lagao: 'go'.",
+    "C": "'Does' abhi ke liye hai, aur 'went' past hai. Dono saath nahin aa sakte.",
+    "D": "'goes' mein '-s' hai, par 'did' ke baad verb par koi ending nahin lagti."
+   }
+  },
+  "10": {
+   "why": "'Yesterday' khatam ho chuka time hai, isliye 'meet' ka past form lagega: 'met'.",
+   "wrong": {
+    "A": "'Yesterday' theek hai: yahi batata hai ki baat past ki hai. Verb dekho.",
+    "C": "'old' theek hai: yeh friend ke baare mein batata hai. 'I' ke baad wala verb dekho.",
+    "D": "'station' theek hai: yeh batata hai kahan. 'I' ke baad wala verb dekho."
+   }
+  },
+  "11": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: 'didn't see'.",
+   "wrong": {
+    "A": "'They' theek hai: yahi log hain. Didn't ke baad wala word dekho.",
+    "C": "'the' 'film' se pehle theek hai. 'Didn't' ke baad wala verb dekho.",
+    "D": "'film' theek hai: yeh batata hai kya dekha. Didn't ke baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "'Teach' mein '-ed' nahin lagta. Iska past form 'taught' hai: My father taught me.",
+   "wrong": {
+    "A": "'My' theek hai: yeh batata hai kiske father. Verb dekho.",
+    "B": "'father' theek hai: yahi sikhane wale hain. Unke baad wala verb dekho.",
+    "D": "'ride' theek hai: 'to' ke baad simple form hi aata hai. 'Teached' ko dekho."
+   }
+  },
+  "13": {
+   "why": "'Kal ... nahin pi' kal ki baat hai, isliye 'not' ke liye 'didn't', phir simple form: 'didn't drink'.",
+   "wrong": {
+    "A": "'don't' abhi ya aadaton ke liye hai. 'Yesterday' ke saath 'didn't'.",
+    "C": "'drank' past do baar dikhata hai. 'Didn't' ke baad 'drink' lagao.",
+    "D": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'drink'."
+   }
+  },
+  "14": {
+   "why": "'Sing' ka apna past form hai, 'sang'. 'Sung' sirf 'has', 'have' ya 'had' ke baad aata hai.",
+   "wrong": {
+    "B": "'sung' se pehle 'has', 'have' ya 'had' chahiye (she has sung). Akele mein past 'sang' hai.",
+    "C": "'singed' mein '-ed' lagaya, par 'sing' ka apna past form hai: 'sang'.",
+    "D": "Has ke baad 'sung' chahiye ('has' sung), aur woh past simple nahin hai. Ek word lagao: 'sang'."
+   }
+  },
+  "15": {
+   "why": "'Last night' khatam ho chuka time hai, isliye past simple lagta hai: 'finished', 'have' ke bina.",
+   "wrong": {
+    "A": "'have finished' past ko abhi se jodta hai, isliye 'last night' jaise khatam ho chuke time ke saath nahin aata.",
+    "B": "'finish' abhi ya aadaton ke liye hai. 'Last night' ke saath '-ed' wala form chahiye.",
+    "C": "'had finish' do forms mila deta hai, aur yahan 'had' ki zaroorat nahin. Bas 'finished' bolo."
+   }
+  },
+  "16": {
+   "why": "'Yesterday' khatam ho chuka time hai, isliye 'cook' mein '-ed' lagta hai: 'cooked'.",
+   "wrong": {
+    "A": "'cook' abhi ke liye ya 'did' ke baad aata hai. 'Yesterday' ke saath past form chahiye.",
+    "B": "'cooks' abhi ki aadat ke liye hai (she cooks every day). 'Yesterday' past hai."
+   }
+  },
+  "17": {
+   "why": "'Last night' past hai. 'Drink' mein '-ed' nahin lagta; iska past form 'drank' hai.",
+   "wrong": {
+    "B": "'drinked' mein '-ed' lagaya, par 'drink' ka apna past form hai: 'drank'.",
+    "C": "'drink' abhi ya aadaton ke liye hai. 'Last night' ke saath 'drank'."
+   }
+  },
+  "18": {
+   "why": "'Made' batata hai ki kahani past ki hai. 'Fry' ke end mein consonant + 'y' hai, isliye 'y' ki jagah 'i' aata hai: 'fried'.",
+   "wrong": {
+    "A": "'fry' abhi ke liye 'I', 'you', 'we', 'they' ke saath aata hai. 'Made' batata hai ki kahani past ki hai.",
+    "B": "'fryed' mein 'y' waisa hi reh gaya. Consonant ke baad '-ed' se pehle 'y' ko 'i' karo: 'fried'."
+   }
+  },
+  "19": {
+   "why": "'Last Diwali' past hai. 'Make' mein '-ed' nahin lagta; iska past form 'made' hai.",
+   "wrong": {
+    "A": "'Dadi' theek hai: yahi khana banane wali hain. Verb dekho.",
+    "C": "'halwa' theek hai: yahi unhone banaya. Dadi ke baad wala word dekho.",
+    "D": "'last' theek hai: 'last Diwali' past dikhata hai. Verb dekho."
+   }
+  },
+  "20": {
+   "why": "'Before you served it' past ki baat hai, isliye sawaal 'Did' se shuru hota hai, phir simple form: 'add'.",
+   "wrong": {
+    "A": "'Do' abhi ya aadaton ke baare mein poochhta hai. 'Served' dikhata hai ki yeh past hai, isliye 'Did'.",
+    "B": "'Does' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'You' ke saath, past mein, 'Did' lagao."
+   }
+  },
+  "21": {
+   "why": "Past mein 'not' ke liye 'didn't' lagta hai, aur 'didn't' ke baad verb simple rehta hai: 'didn't like'.",
+   "wrong": {
+    "A": "'liked' past do baar dikhata hai. 'Didn't' ke baad 'like' lagao.",
+    "B": "'don't' abhi ke liye hai, aur 'liked' past hai. Dono saath nahin aa sakte.",
+    "C": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'like'."
+   }
+  },
+  "22": {
+   "why": "'Last Sunday' ek khatam ho chuka time batata hai, aur 'baked' past form hai, isliye yeh past simple hai.",
+   "wrong": {
+    "B": "'has baked' past ko abhi se jodta hai aur koi khatam ho chuka time nahin batata.",
+    "C": "'bakes' aur 'every Sunday' matlab yeh uski abhi ki zindagi ki aadat hai."
+   }
+  },
+  "23": {
+   "why": "Kahani past mein hai ('turned'), isliye 'whistle' mein bhi '-d' lagega: the cooker whistled.",
+   "wrong": {
+    "B": "'times' theek hai: three times, ek se zyaada. Pehla verb dekho.",
+    "C": "'turned' theek hai: yeh kahani ki tarah past mein hai. Pehla verb dekho.",
+    "D": "'gas' theek hai: yeh batata hai maine kya band kiya. 'Cooker' ke baad wala word dekho."
+   }
+  },
+  "24": {
+   "why": "'Last night' khatam ho chuka time hai, isliye 'download' mein '-ed' lagta hai: 'downloaded'.",
+   "wrong": {
+    "B": "'downloads' abhi ki aadat ke liye hai. 'Last night' past hai.",
+    "C": "'download' abhi ke liye ya 'did' ke baad aata hai. 'Last night' ke saath '-ed' wala form chahiye."
+   }
+  },
+  "25": {
+   "why": "'Broke' dikhata hai ki yeh past hai. 'Drop' jaise chhote words mein '-ed' se pehle aakhri letter double hota hai: 'dropped'.",
+   "wrong": {
+    "A": "'drop' abhi ke liye ya 'did' ke baad aata hai. 'Broke' dikhata hai ki yeh past hai.",
+    "B": "'droped' mein 'p' double nahin hua. 'Drop' aur 'stop' jaise chhote words mein yeh double hota hai: 'dropped'."
+   }
+  },
+  "26": {
+   "why": "'Yesterday' past hai. 'Send' mein '-ed' nahin lagta; iska past form 'sent' hai.",
+   "wrong": {
+    "A": "'Yesterday' theek hai: yahi past ka clue hai. Verb dekho.",
+    "C": "'file' theek hai: yahi 'Kabir' ne bheji. Kabir ke baad wala word dekho.",
+    "D": "'WhatsApp' theek hai: yeh batata hai kaise. 'Kabir' ke baad wala verb dekho."
+   }
+  },
+  "27": {
+   "why": "'Last week' past hai. 'Write' ka apna past form hai: 'wrote'.",
+   "wrong": {
+    "A": "'writes' abhi ki aadat ke liye hai. 'Last week' ke saath past form chahiye.",
+    "B": "'writed' mein '-ed' lagaya, par 'write' ka apna past form hai: 'wrote'."
+   }
+  },
+  "28": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: 'start'.",
+   "wrong": {
+    "B": "'started' past do baar dikhata hai. 'Didn't' ke baad 'start' lagao.",
+    "C": "'starts' mein '-s' hai, par 'didn't' ke baad verb par koi ending nahin lagti."
+   }
+  },
+  "29": {
+   "why": "Past ka sawaal 'Did' se shuru hota hai, aur 'Did' ke baad verb simple rehta hai: Did you pay?",
+   "wrong": {
+    "A": "'paid' past do baar dikhata hai. 'Did' yeh kaam pehle hi kar deta hai, isliye 'pay' lagao.",
+    "B": "'Do' abhi ke liye hai, aur 'paid' past hai. Dono saath nahin aa sakte.",
+    "C": "'payed' mein do dikkatein hain: 'Did' ke baad 'pay' chahiye, aur 'pay' ka past waise bhi 'paid' hota hai."
+   }
+  },
+  "30": {
+   "why": "'Forget' ka apna past form hai, 'forgot'. 'Forgotten' sirf 'has', 'have' ya 'had' ke baad aata hai.",
+   "wrong": {
+    "A": "'forgetted' mein '-ed' lagaya, par 'forget' ka apna past form hai: 'forgot'.",
+    "C": "'forgotten' se pehle 'has' ya 'had' chahiye. Akele mein past 'forgot' hai."
+   }
+  },
+  "31": {
+   "why": "'Two hours ago' khatam ho chuka time hai, isliye sirf past simple: Ananya fixed, 'has' ke bina.",
+   "wrong": {
+    "B": "'fixed' sahi past form hai. Dikkat isse pehle wale word mein hai.",
+    "C": "'router' theek hai: yeh batata hai usne kya theek kiya. 'Ananya' ke baad wala word dekho.",
+    "D": "'hours' theek hai: 'two hours ago' time ka clue hai. 'Ananya' ke baad wala word dekho."
+   }
+  },
+  "32": {
+   "why": "'In 2023' khatam ho chuka time hai, isliye 'complete' mein '-d' lagta hai: 'completed'.",
+   "wrong": {
+    "A": "'completes' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'I' aur '2023' ke saath 'completed' bolo.",
+    "B": "'complete' abhi ke liye ya 'did' ke baad aata hai. 'In 2023' past hai."
+   }
+  },
+  "33": {
+   "why": "'Last year' khatam ho chuka time hai, isliye 'work' mein '-ed' lagta hai: 'worked'.",
+   "wrong": {
+    "B": "'works' uski abhi ki naukri ke liye hai. 'Last year' past hai.",
+    "C": "'working' se pehle 'was' chahiye. Akela yeh verb ka kaam nahin kar sakta."
+   }
+  },
+  "34": {
+   "why": "'Last month' past hai. 'Give' ka apna past form hai: 'gave'.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last month' time ka clue hai. Verb dekho.",
+    "C": "'first' theek hai: yeh batata hai kaunsa interview. 'I' ke baad wala word dekho.",
+    "D": "'company' theek hai: yeh batata hai kahan. 'I' ke baad wala verb dekho."
+   }
+  },
+  "35": {
+   "why": "'Yesterday' past ka khatam ho chuka time hai, isliye 'ask' mein '-ed' lagta hai: 'asked'.",
+   "wrong": {
+    "B": "'ask' abhi ke liye ya 'did' ke baad aata hai. 'Yesterday' ke saath 'asked'.",
+    "C": "'asks' abhi ki aadat ke liye hai. 'Yesterday' ke saath past form chahiye."
+   }
+  },
+  "36": {
+   "why": "Pichhli job chhodna past mein khatam ho chuka hai, isliye sawaal mein 'did', phir simple form: 'leave'.",
+   "wrong": {
+    "A": "'do' abhi ki aadaton ke baare mein poochhta hai. Pichhli job chhodna past ki baat hai.",
+    "B": "'does' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'You' ke saath, past mein, 'did' lagao."
+   }
+  },
+  "37": {
+   "why": "'Last year' past hai. 'Lead' ka apna past form hai, 'led' (yeh 'red' jaisa bola jaata hai).",
+   "wrong": {
+    "B": "'leaded' mein '-ed' lagaya, par 'lead' ka apna past form hai: 'led'.",
+    "C": "'lead' abhi ke liye hai. 'Last year' ke saath past form chahiye: 'led'."
+   }
+  },
+  "38": {
+   "why": "'In May' ek khatam ho chuka time hai, isliye jawaab past simple mein: I finished, 'have' ke bina.",
+   "wrong": {
+    "A": "'have finished' 'in May' jaise khatam ho chuke time ke saath nahin aata.",
+    "C": "'finish' abhi ya aadaton ke liye hai. Sawaal past ke baare mein hai."
+   }
+  },
+  "39": {
+   "why": "Sawaal 'Did' se shuru hota hai, jo pehle se past dikhata hai, isliye verb simple rehta hai: 'tell'.",
+   "wrong": {
+    "A": "'Did' past ke sawaal ke liye sahi hai. Dikkat 'interviewer' ke baad wale verb mein hai.",
+    "B": "'interviewer' theek hai: hum isi ke baare mein poochh rahe hain. 'Told' ko dekho.",
+    "D": "'same' theek hai: 'the same day' batata hai kab. Verb dekho."
+   }
+  },
+  "40": {
+   "why": "'In 2023' khatam ho chuka time hai, isliye 'land' mein '-ed' lagta hai: 'landed'.",
+   "wrong": {
+    "A": "'land' abhi ke liye ya 'did' ke baad aata hai. '2023' ke saath past form chahiye.",
+    "B": "'lands' abhi ya aadat ke liye hai. 'In 2023' past hai."
+   }
+  },
+  "41": {
+   "why": "'Last month' past hai, isliye 'plant' mein '-ed' lagta hai: 'planted', bilkul 'watched' ki tarah.",
+   "wrong": {
+    "B": "'plant' abhi ke liye ya 'did' ke baad aata hai. 'Watched' dikhata hai ki kahani past ki hai.",
+    "C": "'plants' abhi ki aadat ke liye hai. 'Last month' past hai."
+   }
+  },
+  "42": {
+   "why": "'Yesterday' past ka khatam ho chuka time hai, isliye 'rain' mein '-ed' lagta hai: it rained.",
+   "wrong": {
+    "A": "'Yesterday' theek hai: yahi past ka clue hai. Verb dekho.",
+    "C": "'heavily' theek hai: yeh batata hai kaise. It ke baad wala word dekho.",
+    "D": "'hours' theek hai: six ek se zyaada hai. Verb dekho."
+   }
+  },
+  "43": {
+   "why": "Kahani past mein hai ('saw'). 'Think' ka apna past form hai: 'thought'.",
+   "wrong": {
+    "A": "'thinked' mein '-ed' lagaya, par 'think' ka apna past form hai: 'thought'.",
+    "B": "'thinks' abhi ke liye hai. 'Saw' dikhata hai ki kahani past ki hai."
+   }
+  },
+  "44": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: 'find'.",
+   "wrong": {
+    "B": "'found' past do baar dikhata hai. 'Didn't' ke baad 'find' lagao.",
+    "C": "'finding' 'didn't' ke baad nahin aa sakta. Simple form lagao: 'find'."
+   }
+  },
+  "45": {
+   "why": "'Yesterday' past hai. 'Study' ke end mein consonant + 'y' hai, isliye '-ed' se pehle 'y' ki jagah 'i': 'studied'.",
+   "wrong": {
+    "A": "'studyed' mein 'y' waisa hi reh gaya. Consonant ke baad 'y' ko 'i' karo: 'studied'.",
+    "B": "'study' abhi ya aadaton ke liye hai. 'Yesterday' ke saath past form chahiye.",
+    "C": "'did studied' past do baar dikhata hai. Ek past word kaafi hai: 'studied'."
+   }
+  },
+  "46": {
+   "why": "Past ke sawaal mein the rocket se pehle 'did' chahiye, aur phir simple form: 'go'.",
+   "wrong": {
+    "A": "Hindi mein sawaal mein bhi seedha order rehta hai, par English mein the rocket se pehle 'did' chahiye.",
+    "C": "'did ... went' past do baar dikhata hai. 'Did' ke baad 'go' lagao."
+   }
+  },
+  "47": {
+   "why": "'Did' pehle se past dikhata hai, isliye verb simple rehta hai: When did she fly?",
+   "wrong": {
+    "A": "'When' theek hai: yeh time poochhta hai. Naam ke baad wala verb dekho.",
+    "B": "'did' past ke sawaal ke liye sahi hai. Dikkat 'Kalpana Chawla' ke baad wale word mein hai.",
+    "D": "'first' theek hai: 'the first time' sahi hai. 'Flew' ko dekho."
+   }
+  },
+  "48": {
+   "why": "'In 2011' khatam ho chuka time hai. 'Win' ka apna past form hai: 'won'.",
+   "wrong": {
+    "B": "'win' abhi ke liye ya 'did' ke baad aata hai. '2011' past hai.",
+    "C": "'wins' abhi ki aadat ya fact ke liye hai. '2011' ke saath 'won'."
+   }
+  },
+  "49": {
+   "why": "'Raised' 'raise' ka past form hai (raise + d), isliye yeh pehle ho chuki baat batata hai.",
+   "wrong": {
+    "A": "'raises' present hai: umpire abhi ya aam taur par kya karta hai.",
+    "C": "'is raising' ka matlab hai woh abhi yeh kar raha hai."
+   }
+  },
+  "50": {
+   "why": "'Last night' past hai. 'Take' ka apna past form hai: 'took'.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last night' past dikhata hai. Verb dekho.",
+    "C": "'wickets' theek hai: four ek se zyaada hai. 'Bowler' ke baad wala word dekho.",
+    "D": "'overs' theek hai: two ek se zyaada hai. Verb dekho."
+   }
+  },
+  "51": {
+   "why": "'Yesterday' past hai. 'Hit' past mein bhi same rehta hai: 'hit' today, 'hit' yesterday.",
+   "wrong": {
+    "A": "'hits' abhi ki aadat ke liye hai. 'Yesterday' ke saath past form chahiye.",
+    "B": "'hitted' mein '-ed' lagaya, par 'hit' past mein badalta nahin: 'hit'."
+   }
+  },
+  "52": {
+   "why": "'Yesterday' past hai, isliye sawaal 'Did' se shuru hota hai, phir simple form: 'bowl'.",
+   "wrong": {
+    "A": "'Do' abhi ke liye 'I', 'you', 'we', 'they' ke saath aata hai. 'Harpreet' aur 'yesterday' ke saath 'Did'.",
+    "B": "'Does' abhi ki aadaton ke baare mein poochhta hai. 'Yesterday' ke saath 'Did'."
+   }
+  },
+  "53": {
+   "why": "Past mein 'not' ke liye 'didn't' lagta hai, aur uske baad verb simple rehta hai: 'didn't win'.",
+   "wrong": {
+    "A": "'won' past do baar dikhata hai. 'Didn't' ke baad 'win' lagao.",
+    "B": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'win'.",
+    "C": "'doesn't' abhi ke liye hai, aur 'won' past hai. Past ka 'not' hai 'didn't win'."
+   }
+  },
+  "54": {
+   "why": "Jab 'who' hi kaam karne wala ho, to 'did' ki zaroorat nahin: Who scored the most runs?",
+   "wrong": {
+    "A": "'did scored' past do baar dikhata hai, aur run banane wale ke baare mein 'who'-sawaal mein 'did' nahin lagta.",
+    "B": "'score' simple form hai, abhi ke liye. Kal ke match ke liye 'scored' chahiye."
+   }
+  },
+  "55": {
+   "why": "Hindi mein 'do saal pehle' kehte hain, par English mein time ke baad 'ago' aata hai: 'two years ago'.",
+   "wrong": {
+    "B": "'cousin' theek hai: yahi khelne wala hai. Shuru ke time words dekho.",
+    "C": "'played' sahi past form hai. Pehla word dekho.",
+    "D": "'team' theek hai: yeh batata hai woh kiske liye khela. Pehla word dekho."
+   }
+  },
+  "56": {
+   "why": "'Had to go back' past dikhata hai. 'Leave' ka apna past form hai: 'left'.",
+   "wrong": {
+    "A": "'leaved' mein '-ed' lagaya, par 'leave' ka apna past form hai: 'left'.",
+    "C": "'leaves' abhi ki aadat ke liye hai. 'Had to go back' past hai."
+   }
+  },
+  "57": {
+   "why": "'Last Friday' past hai. 'Dance' 'e' par khatam hota hai, isliye sirf '-d' lagta hai: 'danced'.",
+   "wrong": {
+    "A": "'dance' abhi ke liye ya 'did' ke baad aata hai. 'Last Friday' ke saath past form chahiye.",
+    "B": "'dances' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'We' aur 'last Friday' ke saath 'danced' bolo."
+   }
+  },
+  "58": {
+   "why": "'Yesterday' past hai. 'Study' ke end mein consonant + 'y' hai, isliye yeh 'studied' ban jaata hai.",
+   "wrong": {
+    "A": "'Ayesha' theek hai: yahi padhne wali hai. Verb dekho.",
+    "C": "'hours' theek hai: six ek se zyaada hai. 'Ayesha' ke baad wala word dekho.",
+    "D": "'exam' theek hai: yeh batata hai woh kis cheez ki taiyaari kar rahi thi. Verb dekho."
+   }
+  },
+  "59": {
+   "why": "Past mein 'not' ke liye 'didn't' lagta hai, aur didn't ke baad verb simple rehta hai: 'didn't sell'.",
+   "wrong": {
+    "B": "'sold' past do baar dikhata hai. 'Didn't' ke baad 'sell' lagao.",
+    "C": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'sell'."
+   }
+  },
+  "60": {
+   "why": "'Yesterday' past hai. 'Stop' jaise chhote words mein '-ed' se pehle aakhri letter double hota hai: 'stopped'.",
+   "wrong": {
+    "A": "'stoped' mein 'p' double nahin hua. 'Stop' aur 'plan' jaise chhote words mein yeh double hota hai: 'stopped'.",
+    "B": "'stop' abhi ke liye ya 'did' ke baad aata hai. 'Yesterday' ke saath 'stopped'."
+   }
+  },
+  "61": {
+   "why": "Past ka sawaal banane ke liye 'Kiran' se pehle 'Did' lagao aur simple form: Did Kiran pass?",
+   "wrong": {
+    "A": "Hindi mein sawaal mein bhi seedha order rehta hai, par English mein 'Kiran' se pehle 'Did' aata hai.",
+    "B": "'Does' abhi ke liye hai, aur 'passed' past hai. Dono saath nahin aa sakte.",
+    "C": "'passed' past do baar dikhata hai. 'Did' ke baad 'pass' lagao."
+   }
+  },
+  "62": {
+   "why": "'Two days ago' khatam ho chuka time hai, isliye past simple: 'met', 'have' ke bina.",
+   "wrong": {
+    "A": "'have met' past ko abhi se jodta hai, isliye 'two days ago' ke saath nahin aata.",
+    "C": "'meet' abhi ke liye ya 'did' ke baad aata hai. 'Ago' ke saath past form chahiye."
+   }
+  },
+  "63": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye verb simple rehta hai: 'didn't go'.",
+   "wrong": {
+    "A": "'roommate' theek hai: yeh batata hai kaun. Didn't ke baad wala word dekho.",
+    "C": "'home' theek hai: 'go home' mein 'to' nahin lagta. Verb dekho.",
+    "D": "'exams' theek hai: yeh wajah batata hai. Didn't ke baad wala word dekho."
+   }
+  },
+  "64": {
+   "why": "'Yesterday' khatam ho chuka time hai, isliye 'start' mein '-ed' lagta hai: 'started'.",
+   "wrong": {
+    "B": "'start' abhi ke liye ya 'did' ke baad aata hai. 'Yesterday' ke saath past form chahiye.",
+    "C": "'starts' abhi ke timetable ya aadat ke liye hai. 'Yesterday' past hai."
+   }
+  },
+  "65": {
+   "why": "'Last Monday' past hai. 'Send' ka apna past form hai: 'sent'.",
+   "wrong": {
+    "B": "'send' abhi ke liye ya 'did' ke baad aata hai. 'Last Monday' ke saath 'sent'.",
+    "C": "'sended' mein '-ed' lagaya, par 'send' ka apna past form hai: 'sent'."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' past ka khatam ho chuka time hai, isliye 'reach' mein '-ed' lagta hai: I reached.",
+   "wrong": {
+    "A": "'reach' abhi ya aadaton ke liye hai. 'Yesterday' ke saath past form chahiye.",
+    "B": "'reaches' abhi ke liye 'he', 'she', 'it' ke saath aata hai, aur 'yesterday' ke saath past form chahiye."
+   }
+  },
+  "67": {
+   "why": "'Went to spam' past dikhata hai. Past ka 'not' hai 'didn't', phir simple form: 'didn't see'.",
+   "wrong": {
+    "A": "'saw' past do baar dikhata hai. 'Didn't' ke baad 'see' lagao.",
+    "C": "'don't' abhi ke liye hai, aur 'saw' past hai. Dono saath nahin aa sakte."
+   }
+  },
+  "68": {
+   "why": "'Last year's party' past ki baat hai, isliye sawaal mein 'did', phir simple form: 'spend'.",
+   "wrong": {
+    "A": "'does' abhi ya aadaton ke baare mein poochhta hai. Pichhle saal ki party ke liye 'did'.",
+    "B": "'was' ke saath '-ing' wala word chahiye (was spending). 'Spend' ke saath 'did' se poochho."
+   }
+  },
+  "69": {
+   "why": "'Plan' ek chhota word hai jiske end mein ek vowel + 'n' hai, isliye '-ed' se pehle 'n' double hota hai: 'planned'.",
+   "wrong": {
+    "A": "'team' theek hai: yahi planning karne wali hai. Verb dekho.",
+    "C": "'launch' theek hai: yeh batata hai unhone kya plan kiya. Verb dekho.",
+    "D": "'weeks' theek hai: three ek se zyaada hai. 'Team' ke baad wala word dekho."
+   }
+  },
+  "70": {
+   "why": "'In 2022' khatam ho chuka time hai, isliye past simple: 'joined', 'has' ke bina.",
+   "wrong": {
+    "B": "'has joined' past ko abhi se jodta hai, isliye '2022' jaise khatam ho chuke saal ke saath nahin aata.",
+    "C": "'joins' abhi ya kisi plan ke liye hai. '2022' past hai."
+   }
+  },
+  "71": {
+   "why": "Abhi se peeche ginne ke liye English mein time ke baad 'ago' aata hai: 'two months ago'.",
+   "wrong": {
+    "A": "Hindi mein 'do mahine pehle' kehte hain, par English mein 'two months ago' bolte hain, 'before two months' nahin.",
+    "B": "'since' ke saath shuru hone ka point chahiye (since March), aur yeh 'has' ya 'have' ke saath aata hai, 'got' ke saath nahin."
+   }
+  },
+  "72": {
+   "why": "'Last Sunday' past hai. 'See' ka apna past form hai: 'saw'.",
+   "wrong": {
+    "B": "'see' abhi ke liye ya 'did' ke baad aata hai. 'Last Sunday' ke saath 'saw'.",
+    "C": "'seen' 'has', 'have' ya 'had' ke baad aata hai. Akele mein past 'saw' hai."
+   }
+  },
+  "73": {
+   "why": "'Sang' dikhata hai ki kahani past ki hai. 'Clap' jaise chhote words mein aakhri letter double hota hai: 'clapped'.",
+   "wrong": {
+    "A": "'clap' abhi ke liye ya 'did' ke baad aata hai. 'Sang' dikhata hai ki yeh past hai.",
+    "B": "'claps' abhi ke liye hai. Kahani, 'sang' ke saath, past mein hai."
+   }
+  },
+  "74": {
+   "why": "'Last night' past ka khatam ho chuka time hai, isliye 'watch' mein '-ed' lagta hai: 'watched'.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last night' past ka clue hai. Verb dekho.",
+    "C": "'episodes' theek hai: three ek se zyaada hai. 'Sister' ke baad wala word dekho.",
+    "D": "'show' theek hai: yeh batata hai usne kya dekha. Verb dekho."
+   }
+  },
+  "75": {
+   "why": "'Yesterday' past hai. 'Sing' ka apna past form hai: 'sang'.",
+   "wrong": {
+    "B": "'singed' mein '-ed' lagaya, par 'sing' ka apna past form hai: 'sang'.",
+    "C": "'sings' abhi ki aadat ke liye hai. 'Yesterday' ke saath 'sang'."
+   }
+  },
+  "76": {
+   "why": "'Last night' past hai, isliye sawaal 'Did' se shuru hota hai, phir simple form: 'enjoy'.",
+   "wrong": {
+    "A": "'Do' abhi ki aadaton ke baare mein poochhta hai. 'Last night' ke saath 'Did'.",
+    "B": "'Are' ke saath '-ing' wala word aata hai aur iska matlab hai abhi. 'Last night' ke saath 'Did'."
+   }
+  },
+  "77": {
+   "why": "Past mein 'not' ke liye 'didn't' lagta hai, aur didn't ke baad verb simple rehta hai: 'didn't release'.",
+   "wrong": {
+    "B": "'released' past do baar dikhata hai. 'Didn't' ke baad 'release' lagao.",
+    "C": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'release'."
+   }
+  },
+  "78": {
+   "why": "Past ke sawaal mein 'you' se pehle 'did' aata hai, aur verb simple rehta hai: 'watch'.",
+   "wrong": {
+    "A": "Hindi mein sawaal mein bhi seedha order rehta hai, par English mein 'you' se pehle 'did' aata hai.",
+    "C": "'did ... watched' past do baar dikhata hai. 'Did' ke baad 'watch' lagao."
+   }
+  },
+  "79": {
+   "why": "'In 2019' khatam ho chuka time hai, isliye sirf past simple: the director won, 'has' ke bina.",
+   "wrong": {
+    "A": "'director' theek hai: yeh batata hai kisne jeeta. Iske baad wala word dekho.",
+    "C": "'award' theek hai: yeh batata hai kya jeeta. 2019 ke aas-paas ke words dekho.",
+    "D": "'film' theek hai: 'this film' sahi hai. 'Won' se pehle ke words dekho."
+   }
+  },
+  "80": {
+   "why": "'Last month' past hai. 'Take' ka apna past form hai: 'took'.",
+   "wrong": {
+    "B": "'taked' mein '-ed' lagaya, par 'take' ka apna past form hai: 'took'.",
+    "C": "'take' abhi ke liye ya 'did' ke baad aata hai. 'Last month' ke saath 'took'."
+   }
+  },
+  "81": {
+   "why": "'Last winter' past hai. 'Stay' ke end mein vowel + 'y' hai, isliye 'y' wahi rehta hai aur '-ed' lagta hai: 'stayed'.",
+   "wrong": {
+    "A": "'stays' abhi ki aadat ke liye hai. 'Last winter' ke saath 'stayed'.",
+    "C": "'staied' mein 'y' ko 'i' kar diya, par vowel ('a', 'e', 'o') ke baad 'y' wahi rehta hai: 'stayed'."
+   }
+  },
+  "82": {
+   "why": "'Yesterday' past hai. 'Leave' ka apna past form hai: 'left'.",
+   "wrong": {
+    "A": "'leaved' mein '-ed' lagaya, par 'leave' ka apna past form hai: 'left'.",
+    "B": "'leaves' abhi ke timetable ke liye hai. 'Yesterday' ke saath past form chahiye."
+   }
+  },
+  "83": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: 'didn't catch'.",
+   "wrong": {
+    "A": "'caught' past do baar dikhata hai. 'Didn't' ke baad 'catch' lagao.",
+    "C": "'catched' English mein hota hi nahin, aur 'didn't' ke baad simple form chahiye: 'catch'."
+   }
+  },
+  "84": {
+   "why": "'Last year' past hai, isliye sawaal mein 'did', phir simple form: 'travel'.",
+   "wrong": {
+    "A": "'do' abhi ki aadaton ke baare mein poochhta hai. 'Last year' ke saath 'did'.",
+    "B": "'have' ke baad 'travelled' chahiye aur yeh 'last year' ke saath nahin aata. 'Did' lagao."
+   }
+  },
+  "85": {
+   "why": "'Fly' ka apna past form hai, 'flew': My parents flew to Goa.",
+   "wrong": {
+    "A": "'parents' theek hai: yahi safar karne wale hain. Verb dekho.",
+    "C": "'Goa' theek hai: yeh batata hai kahan. Verb dekho.",
+    "D": "'anniversary' theek hai: yeh wajah batata hai. 'Parents' ke baad wala word dekho."
+   }
+  },
+  "86": {
+   "why": "'Two days ago' khatam ho chuka time hai, isliye past simple lagta hai, aur 'ago' time ke baad aata hai.",
+   "wrong": {
+    "A": "'have reached' past ko abhi se jodta hai, isliye 'two days ago' ke saath nahin aata.",
+    "B": "'reach' abhi ya aadaton ke liye hai. 'Two days ago' ke saath 'reached'.",
+    "C": "Hindi mein 'do din pehle' kehte hain, par English mein 'two days ago' bolte hain, 'before two days' nahin."
+   }
+  },
+  "87": {
+   "why": "'Last summer' khatam ho chuka time hai, aur 'Did' past ke baare mein poochhta hai: Did you go?",
+   "wrong": {
+    "B": "'Do you go ... every summer' abhi ki aadat ke baare mein poochhta hai.",
+    "C": "'Are you going this summer' aage ke plan ke baare mein poochhta hai."
+   }
+  },
+  "88": {
+   "why": "'Yesterday' past hai. 'Spend' ka apna past form hai: 'spent'.",
+   "wrong": {
+    "B": "'spend' abhi ke liye ya 'did' ke baad aata hai. 'Yesterday' ke saath 'spent'.",
+    "C": "'spended' mein '-ed' lagaya, par 'spend' ka apna past form hai: 'spent'."
+   }
+  },
+  "89": {
+   "why": "'Last night' past hai. 'Pay' ka apna past form hai: 'paid'.",
+   "wrong": {
+    "A": "'payed' regular lagta hai, par 'pay' ka past 'paid' hai, 'i' ke saath.",
+    "B": "'pays' abhi ki aadat ke liye hai. 'Last night' ke saath 'paid'."
+   }
+  },
+  "90": {
+   "why": "'Last week' past hai. 'Save' 'e' par khatam hota hai, isliye sirf '-d' lagta hai: 'saved'.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last week' time ka clue hai. Verb dekho.",
+    "C": "'rupees' theek hai: 500 ek se zyaada hai. 'Neha' ke baad wala word dekho.",
+    "D": "'money' theek hai: 'pocket money' batata hai paise kahan se aaye. Verb dekho."
+   }
+  },
+  "91": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad verb simple rehta hai: 'accept'.",
+   "wrong": {
+    "A": "'accepted' past do baar dikhata hai. 'Didn't' ke baad 'accept' lagao.",
+    "C": "'accepting' 'didn't' ke baad nahin aa sakta. Simple form lagao: 'accept'."
+   }
+  },
+  "92": {
+   "why": "'Last week' past hai, isliye sawaal mein 'did', phir simple form: 'pay'.",
+   "wrong": {
+    "A": "'do' abhi ya aadaton ke baare mein poochhta hai. 'Last week' ke saath 'did'.",
+    "B": "'does' abhi ke liye 'he', 'she', 'it' ke saath aata hai. 'You' aur 'last week' ke saath 'did' lagao."
+   }
+  },
+  "93": {
+   "why": "'Last month' khatam ho chuka time hai. 'Buy' ka apna past form hai, 'bought', aur 'has' ki zaroorat nahin.",
+   "wrong": {
+    "B": "'buyed' mein '-ed' lagaya, par 'buy' ka apna past form hai: 'bought'.",
+    "C": "'has bought' past ko abhi se jodta hai, isliye 'last month' ke saath nahin aata."
+   }
+  },
+  "94": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye verb simple rehta hai: 'didn't reduce'.",
+   "wrong": {
+    "A": "'bargained' sahi past form hai. 'Didn't' ke baad wala word dekho.",
+    "B": "'seller' theek hai: yahi woh insaan hai. Didn't ke baad wala word dekho.",
+    "D": "'price' theek hai: yeh batata hai kya kam nahin hua. Isse pehle wala word dekho."
+   }
+  },
+  "95": {
+   "why": "Short answer mein main verb nahin, 'did' dohraya jaata hai: Yes, I did.",
+   "wrong": {
+    "A": "'Yes, I got' mein yeh nahin bataya ki kya mila. Short answer mein 'did' lagta hai.",
+    "C": "'did got' past do baar dikhata hai. Short answer 'did' par hi ruk jaata hai."
+   }
+  },
+  "96": {
+   "why": "'Yesterday' past hai. 'Run' ka apna past form hai: 'ran'.",
+   "wrong": {
+    "B": "'runs' abhi ki aadat ke liye hai. 'Yesterday' ke saath 'ran'.",
+    "C": "'run' simple form hai, abhi ke liye ya 'did' ke baad. 'Yesterday' ke saath 'ran'."
+   }
+  },
+  "97": {
+   "why": "'Last night' past hai. 'Sleep' ka apna past form hai: 'slept'.",
+   "wrong": {
+    "A": "'sleeped' mein '-ed' lagaya, par 'sleep' ka apna past form hai: 'slept'.",
+    "B": "'sleep' abhi ke liye ya 'did' ke baad aata hai. 'Last night' ke saath 'slept'."
+   }
+  },
+  "98": {
+   "why": "'Yesterday' past ka khatam ho chuka time hai, isliye 'walk' mein '-ed' lagta hai: Dad walked.",
+   "wrong": {
+    "B": "'walks' abhi ki roz ki aadat ke liye hai. 'Yesterday' ke saath past form chahiye.",
+    "C": "'walk' abhi ke liye 'I', 'you', 'we', 'they' ke saath aata hai. 'Yesterday' ke saath 'walked'."
+   }
+  },
+  "99": {
+   "why": "'Hurt' past mein bhi same rehta hai: Harpreet hurt her ankle last week.",
+   "wrong": {
+    "A": "'Harpreet' theek hai: yahi woh insaan hai. Verb dekho.",
+    "C": "'ankle' theek hai: yeh batata hai kya chot lagi. 'Harpreet' ke baad wala word dekho.",
+    "D": "'practice' theek hai: yeh batata hai kab. Verb dekho."
+   }
+  },
+  "100": {
+   "why": "Past ka 'not' hai 'didn't', aur didn't ke baad verb simple rehta hai: 'didn't sleep'.",
+   "wrong": {
+    "A": "'slept' past do baar dikhata hai. 'Didn't' ke baad 'sleep' lagao.",
+    "B": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'sleep'."
+   }
+  },
+  "101": {
+   "why": "'Did' pehle se past dikhata hai, isliye verb simple rehta hai: Did you go?",
+   "wrong": {
+    "A": "'Did' khatam ho chuki class ke sawaal ke liye sahi hai. Verb dekho.",
+    "C": "'yoga' theek hai: yeh batata hai kaunsi class. 'You' ke baad wala word dekho.",
+    "D": "'morning' theek hai: 'this morning' time batata hai. 'You' ke baad wala word dekho."
+   }
+  },
+  "102": {
+   "why": "'Last month' khatam ho chuka time hai. 'Give' ka apna past form hai, isliye 'give up' ban jaata hai 'gave up'.",
+   "wrong": {
+    "B": "'gived' mein '-ed' lagaya, par 'give' ka apna past form hai: 'gave'.",
+    "C": "'has given up' past ko abhi se jodta hai, isliye 'last month' ke saath nahin aata."
+   }
+  },
+  "103": {
+   "why": "Past ke liye 'doesn't' ki jagah 'didn't' aata hai, aur verb simple rehta hai: 'didn't eat'.",
+   "wrong": {
+    "A": "'ate' past do baar dikhata hai. 'Didn't' ke baad 'eat' lagao.",
+    "B": "'doesn't' abhi bhi present hai. Ise 'didn't' karo, aur 'eat' waisa hi rakho."
+   }
+  },
+  "104": {
+   "why": "'Last July' past ka khatam ho chuka time hai, isliye 'rain' mein '-ed' lagta hai: it rained.",
+   "wrong": {
+    "B": "'rains' us baat ke liye hai jo aam taur par hoti hai. 'Last July' ke saath past form chahiye.",
+    "C": "'rain' abhi ke liye ya 'did' ke baad aata hai. 'Last July' ke saath 'rained'."
+   }
+  },
+  "105": {
+   "why": "'Last week' past hai. 'Sell' ka apna past form hai: 'sold'.",
+   "wrong": {
+    "A": "'selled' mein '-ed' lagaya, par 'sell' ka apna past form hai: 'sold'.",
+    "C": "'sells' abhi ki aadat ke liye hai. 'Last week' ke saath 'sold'."
+   }
+  },
+  "106": {
+   "why": "'Yesterday' past hai. 'Eat' ka apna past form hai: 'ate'.",
+   "wrong": {
+    "A": "'Yesterday' theek hai: yahi past ka clue hai. Verb dekho.",
+    "B": "'cows' theek hai: ek se zyaada gaay. Iske baad wala word dekho.",
+    "D": "'grass' theek hai: yahi unhone khaayi. Verb dekho."
+   }
+  },
+  "107": {
+   "why": "'Last month' past hai. 'Carry' ke end mein consonant + 'y' hai, isliye '-ed' se pehle 'y' ki jagah 'i': 'carried'.",
+   "wrong": {
+    "A": "'carryed' mein 'y' waisa hi reh gaya. Consonant ke baad 'y' ko 'i' karo: 'carried'.",
+    "C": "'carries' abhi ke liye 'he', 'she', 'it' ke saath aata hai, aur farmers kai log hain."
+   }
+  },
+  "108": {
+   "why": "'Last year's monsoon' past hai, isliye sawaal 'Did' se shuru hota hai, phir simple form: 'fix'.",
+   "wrong": {
+    "A": "'Does' abhi ki aadaton ke baare mein poochhta hai. Pichhle saal ke monsoon ke liye 'Did'.",
+    "B": "'Has' ke baad 'fixed' chahiye aur yeh 'last year' ke saath nahin aata. 'Did' lagao."
+   }
+  },
+  "109": {
+   "why": "'Break' ka apna past form hai, 'broke', isliye 'break down' ban jaata hai 'broke down'.",
+   "wrong": {
+    "A": "'breaked' mein '-ed' lagaya, par 'break' ka apna past form hai: 'broke'.",
+    "B": "'broken' se pehle 'has' ya 'had' chahiye. Akele mein past 'broke' hai."
+   }
+  },
+  "110": {
+   "why": "'Last year' past hai. Past ka 'not' hai 'didn't', phir simple form: 'didn't bring'.",
+   "wrong": {
+    "A": "'brought' past do baar dikhata hai. 'Didn't' ke baad 'bring' lagao.",
+    "B": "'not' verb se pehle akela kaam nahin karta. 'Didn't' lagao, phir 'bring'.",
+    "C": "'don't' abhi ke liye 'I', 'you', 'we', 'they' ke saath aata hai. Past ke liye 'didn't' lagao."
+   }
+  },
+  "111": {
+   "why": "Abhi se peeche ginne ke liye English mein time ke baad 'ago' aata hai: 'two weeks ago'.",
+   "wrong": {
+    "B": "Hindi mein 'do hafte pehle' kehte hain, par English mein 'two weeks ago' bolte hain, 'before two weeks' nahin.",
+    "C": "'since' ke saath shuru hone ka point chahiye (since March), aur yeh 'has' ya 'have' ke saath aata hai."
+   }
+  }
+ }
+}

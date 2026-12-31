@@ -1,0 +1,852 @@
+{
+ "title": "Direct आणि Indirect Speech",
+ "lesson": {
+  "1": "Direct speech मध्ये एखाद्याचे अगदी तेच शब्द quotation marks मध्ये लिहितात: Riya said, 'I am tired.' Indirect (reported) speech मध्ये आपण त्यांचं बोलणं आपल्या sentence मध्ये सांगतो, quotation marks शिवाय: Riya said that she was tired.",
+  "2": "'said', 'told' किंवा 'asked' वापरून एखाद्याचं बोलणं सांगताना verb साधारणपणे एक step मागे past मध्ये जातं: 'am' आणि 'is' चं 'was' होतं, 'are' चं 'were', 'like' चं 'liked', 'will' चं 'would', 'can' चं 'could'. 'Bought' आणि 'have bought' चं 'had bought' होतं. Says बरोबर काहीच मागे जात नाही: She 'says' she is busy.",
+  "3": "said that किंवा told me that नंतर he, she, they आणि एक step मागे गेलेलं verb (was, were, liked, would, could, had bought): Arjun said that he would come the next day.",
+  "4": "व्यक्तीचे आणि वेळेचे शब्द report करणाऱ्याच्या हिशोबाने बदला: 'I' चं 'he' किंवा 'she' होतं, 'my' चं 'his' किंवा 'her', 'you' चं 'I' होऊ शकतं. 'Now' चं 'then' होतं, 'today' चं 'that day', 'tomorrow' चं 'the next day', 'yesterday' चं 'the day before', 'last month' चं 'the previous month'.",
+  "5": "प्रश्न सांगण्यासाठी 'asked' वापरा. हो/नाही प्रश्नासाठी 'if' किंवा 'whether' लावा, नाहीतर प्रश्नाचा शब्द ('where', 'what', 'why') तसाच ठेवा. मग साधा order, 'do', 'does' किंवा 'did' शिवाय: She 'asked' me where I lived. आज्ञा किंवा विनंती सांगण्यासाठी 'told' किंवा asked, मग व्यक्ती, मग 'to' किंवा 'not to': He told us to wait.",
+  "6": "asked me नंतर if, whether, where किंवा what, मग साध्या order मध्ये व्यक्ती आणि verb (I was, he lived, they had eaten): Mother asked me where I was going.",
+  "7": "told किंवा asked, मग व्यक्ती (me, us, him), मग to किंवा not to आणि साधं verb (open, wait, talk): The teacher told us not to talk.",
+  "8": "रिया म्हणाली की ती दमली आहे.",
+  "9": "अर्जुन म्हणाला की तो दुसऱ्या दिवशी येईल.",
+  "10": "आईने मला विचारलं की मी जेवलो की नाही.",
+  "11": "रिक्षावाल्या काकांनी आम्हाला विचारलं की आम्हाला कुठे जायचं आहे.",
+  "12": "टीचरनी आम्हाला आमची पुस्तकं उघडायला सांगितलं.",
+  "13": "'Tell' नंतर व्यक्ती लागते; 'say' नंतर नाही. 'She told me that...' किंवा 'She said that...' म्हणा, 'She told that...' किंवा 'She said me...' नाही.",
+  "14": "Report मध्ये प्रश्नाचा order ठेवू नका. 'He asked where I was going' म्हणा, 'He asked where was I going' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "'Said' past मध्ये आहे आणि 'now' चं 'then' झालं, म्हणून 'am' मागे जाऊन 'was' होतं: he was hungry then.",
+   "wrong": {
+    "A": "'is' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'Am' चं 'was' होतं.",
+    "C": "'were' you, we, they साठी आहे. He एक व्यक्ती आहे, म्हणून 'am' चं 'was' होतं.",
+    "D": "'has' हे am चं रूप नाही. Am मागे नेण्यासाठी 'was' वापरा."
+   }
+  },
+  "2": {
+   "why": "Blank नंतर लगेच एक व्यक्ती (me) आहे, आणि 'tell' हाच शब्द व्यक्तीला घेतो: 'told me'.",
+   "wrong": {
+    "A": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' that म्हणा, किंवा 'told' me that.",
+    "B": "'talked' मध्ये व्यक्तीच्या आधी 'to' किंवा with लागतं ('talked to me'), आणि ते बातमी report करत नाही.",
+    "D": "'spoke' मध्ये व्यक्तीच्या आधी 'to' लागतं ('spoke to me'). तिचं बोलणं सांगायला 'told' me वापरा."
+   }
+  },
+  "3": {
+   "why": "Meera स्वतःबद्दल बोलते आहे, म्हणून 'I' चं 'she' होतं, आणि 'said' मुळे 'like' मागे जाऊन 'liked' होतं.",
+   "wrong": {
+    "A": "'I' म्हणजे report करणाऱ्याला mangoes आवडतात. Meera स्वतःबद्दल बोलत होती: she.",
+    "B": "'told' नंतर व्यक्ती लागते ('told me'). व्यक्ती नसेल तर 'said' वापरा.",
+    "D": "'was liking' आवड-नावड यासाठी वापरत नाहीत. Like मागे जाऊन liked होतं."
+   }
+  },
+  "4": {
+   "why": "आज्ञा 'told', मग व्यक्ती (us), मग to आणि साधं रूप वापरून report करतात: 'to open'.",
+   "wrong": {
+    "A": "'to' शिवाय 'open' 'told' us नंतर येऊ शकत नाही. आज्ञेला 'to' लागतं: 'told us to open'.",
+    "B": "'opening' 'told' us नंतर बसत नाही. आज्ञेला 'to' आणि साधं रूप लागतं.",
+    "C": "'opened' हे past form आहे. 'told' us नंतर आज्ञेला 'to' आणि साधं रूप लागतं."
+   }
+  },
+  "5": {
+   "why": "'Will' मागे जाऊन 'would' होतं, 'I' चं 'he' होतं, आणि 'tomorrow' चं 'the next day' होतं. 'would' नंतर come येतं.",
+   "wrong": {
+    "A": "'told' नंतर व्यक्ती लागते ('told me'). व्यक्ती नसेल तर 'said' वापरा.",
+    "B": "'I' म्हणजे report करणारा येणार आहे. Arjun स्वतःबद्दल बोलत होता: he.",
+    "C": "'would' नंतर verb साधं राहतं: 'would come', 'would came' नाही."
+   }
+  },
+  "6": {
+   "why": "'Told' नंतर लगेच व्यक्ती लागते. इथे कोणी व्यक्ती नाही, म्हणून 'said' वापरा: Rahul said that...",
+   "wrong": {
+    "A": "'Rahul' ठीक आहे: तोच बोलणारा आहे. त्याच्या नंतरचा reporting word बघा.",
+    "C": "'was' बरोबर आहे: is going मागे जाऊन 'was going' झालं. Rahul नंतरचा word तपासा.",
+    "D": "'going' was बरोबर ठीक आहे. Reporting word बघा: त्याच्या नंतर व्यक्ती लागते."
+   }
+  },
+  "7": {
+   "why": "हो/नाही प्रश्न 'if' वापरून report करतात, मग साधा order: 'if I had eaten'. 'Have eaten' मागे जाऊन 'had eaten' होतं.",
+   "wrong": {
+    "B": "'have I eaten' प्रश्नाचा order आणि present ठेवतं. 'if' लावा, मग 'I had eaten'.",
+    "C": "'if had I' प्रश्नाचा order ठेवतं. 'if' नंतर आधी व्यक्ती येते: 'if I had'.",
+    "D": "'said me' चालत नाही: said नंतर व्यक्ती येत नाही, आणि प्रश्नासाठी asked लागतं."
+   }
+  },
+  "8": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो आणि 'do', 'does', 'did' निघून जातात: 'where he lived', 'where did he live' नाही.",
+   "wrong": {
+    "A": "'did he live' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'where he lived'.",
+    "C": "'does he live' प्रश्न आणि present दोन्ही ठेवतं. 'where he lived' वापरा.",
+    "D": "'he did live' असं वाटतं जणू तो ठासून सांगतोय. फक्त live मागे न्या: he lived."
+   }
+  },
+  "9": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'can' मागे जाऊन 'could' होतं.",
+   "wrong": {
+    "A": "'can' present मध्ये राहतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'could' वापरा.",
+    "B": "'will' भविष्याबद्दल बोलतं, क्षमतेबद्दल नाही. 'Can' मागे जाऊन 'could' होतं.",
+    "C": "'may' परवानगी किंवा शक्यतेबद्दल बोलतं, क्षमतेबद्दल नाही. 'Can' मागे जाऊन 'could' होतं."
+   }
+  },
+  "10": {
+   "why": "'don't' वाली आज्ञा 'not to' आणि साधं रूप वापरून report करतात: told us not to talk.",
+   "wrong": {
+    "A": "'not talk' मध्ये to नाही. 'told' us नंतर म्हणा 'not to talk'.",
+    "B": "'don't talk' हे teacher चे अगदी तेच शब्द आहेत. Report मध्ये 'not to talk' वापरा.",
+    "D": "'to' नंतर साधं रूप (talk) येतं, -ing form नाही. not आधी लावा: 'not to talk'."
+   }
+  },
+  "11": {
+   "why": "प्रश्न 'asked' वापरून report करतात, मग if, मग साधा order: 'if she was coming'.",
+   "wrong": {
+    "A": "'was she coming' प्रश्नाचा order ठेवतं. 'if' लावा आणि म्हणा 'she was coming'.",
+    "B": "'said Riya' चालत नाही: said नंतर व्यक्ती येत नाही, आणि प्रश्नासाठी asked लागतं.",
+    "D": "'that' statements साठी आहे. हो/नाही प्रश्नाला 'if' लागतं, मग 'she was coming'."
+   }
+  },
+  "12": {
+   "why": "Meera तिच्या स्वतःच्या शब्दांत 'I' आणि 'my' म्हणते, आणि 'had finished' हे 'have finished' वरून येतं.",
+   "wrong": {
+    "A": "'She' म्हणजे Meera दुसऱ्या मुलीबद्दल बोलते आहे. स्वतःच्या शब्दांत Meera 'I' म्हणते.",
+    "C": "'finish' सवयीबद्दल बोलतं. 'Had finished' हे 'have finished' वरून येतं, म्हणजे काम झालेलं.",
+    "D": "'will finish' भविष्य आहे, पण 'had finished' सांगतं की काम आधीच झालं होतं."
+   }
+  },
+  "13": {
+   "why": "'Poochha' म्हणजे 'asked', आणि 'kahan' म्हणजे where. where नंतर साधा order ठेवा: 'where I was going'.",
+   "wrong": {
+    "A": "'was I going' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'where I was going'.",
+    "B": "'told' प्रश्न report करत नाही. 'Poochha' म्हणजे 'asked'.",
+    "C": "'that' प्रश्नाच्या शब्दाआधी येत नाही. फक्त म्हणा 'asked' me where."
+   }
+  },
+  "14": {
+   "why": "हा हो/नाही प्रश्न report होतोय, म्हणून 'that' नाही, 'if' किंवा 'whether' लागतं: asked us if we 'had done' it.",
+   "wrong": {
+    "A": "'asked' प्रश्नासाठी बरोबर आहे. us नंतरचा word बघा.",
+    "C": "'had' बरोबर आहे: 'have done' मागे जाऊन 'had done' झालं. us नंतरचा word तपासा.",
+    "D": "'done' 'had' नंतर ठीक आहे. 'asked' us नंतरचा जोडणारा word बघा."
+   }
+  },
+  "15": {
+   "why": "आधीच past असलेली गोष्ट आणखी मागे जाते: bought चं 'had bought' होतं, आणि last month चं the previous month होतं.",
+   "wrong": {
+    "B": "'has bought' past report किंवा संपलेल्या वेळेबरोबर चालत नाही. 'had bought' वापरा.",
+    "C": "'I' म्हणजे report करणाऱ्याने bike घेतली. Ravi स्वतःबद्दल बोलत होता: he.",
+    "D": "'had' नंतर third form येतं: 'had bought', 'had buy' नाही."
+   }
+  },
+  "16": {
+   "why": "'Said' past मध्ये आहे आणि 'now' चं 'then' झालं, म्हणून 'is' मागे जाऊन 'was' होतं: the dal was ready.",
+   "wrong": {
+    "A": "'is' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'was' वापरा.",
+    "B": "'were' एकापेक्षा जास्तसाठी आहे. डाळ एक गोष्ट आहे, म्हणून 'is' चं 'was' होतं."
+   }
+  },
+  "17": {
+   "why": "Blank नंतर लगेच एक व्यक्ती (us) आहे, आणि 'tell' हाच शब्द व्यक्तीला घेतो: 'told us'.",
+   "wrong": {
+    "A": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' that वापरा, किंवा 'told' us that.",
+    "C": "'talked' मध्ये व्यक्तीच्या आधी 'to' किंवा with लागतं, आणि ते बातमी report करत नाही."
+   }
+  },
+  "18": {
+   "why": "सूचना 'told', मग व्यक्ती (me), मग to आणि साधं रूप वापरून report करतात: 'to switch off'.",
+   "wrong": {
+    "B": "'to' शिवाय 'switch off' 'told' me नंतर येऊ शकत नाही. 'to' लावा: told me to switch off.",
+    "C": "'switching off' 'told' me नंतर बसत नाही. सूचनेला 'to' आणि साधं रूप लागतं."
+   }
+  },
+  "19": {
+   "why": "Priya स्वतःबद्दल बोलते, म्हणून 'I' चं 'she' होतं, आणि 'am making' मागे जाऊन 'was making' होतं.",
+   "wrong": {
+    "B": "'I' म्हणजे report करणारा स्वयंपाक करत होता. Priya स्वतःबद्दल बोलत होती: she.",
+    "C": "'told' नंतर व्यक्ती लागते ('told me'). व्यक्ती नसेल तर 'said' वापरा.",
+    "D": "'were' you, we, they साठी आहे. She एक व्यक्ती आहे, म्हणून 'am' चं 'was' होतं."
+   }
+  },
+  "20": {
+   "why": "'to' नंतर verb नेहमी साध्या रूपात राहतं, वेळ कोणतीही असो: 'told me to add'.",
+   "wrong": {
+    "A": "'Amma' ठीक आहे: सूचना त्यांनी दिली. 'to' नंतरचं verb बघा.",
+    "B": "'told' बरोबर आहे: त्याच्या नंतर व्यक्ती (me) आहे. 'to' नंतरचा word तपासा.",
+    "D": "'kheer' ठीक आहे: तीच dish बनत होती. 'to' नंतरचा word बघा."
+   }
+  },
+  "21": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो आणि 'do' निघून जातं: 'what we wanted'. Want मागे जाऊन wanted होतं.",
+   "wrong": {
+    "A": "'did we want' प्रश्नाचा order ठेवतं. Report मध्ये 'did' काढा: 'what we wanted'.",
+    "B": "'do we want' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'what we wanted'.",
+    "C": "'that' प्रश्नाच्या शब्दाआधी येत नाही. फक्त म्हणा 'asked' us what."
+   }
+  },
+  "22": {
+   "why": "'don't' वाली सूचना 'not to' वापरून report करतात: told us not to open the pressure cooker.",
+   "wrong": {
+    "A": "'told' बरोबर आहे: त्याच्या नंतर व्यक्ती (us) आहे. us नंतरचा word बघा.",
+    "C": "'open' साध्या रूपात ठीक आहे. अडचण त्याच्या आधीच्या word मध्ये आहे.",
+    "D": "'early' ठीक आहे: ते कधी ते सांगतं. 'told' us नंतर लगेचचा word तपासा."
+   }
+  },
+  "23": {
+   "why": "'said' नंतर 'have cut' एक step मागे जाऊन 'had cut' होतं. Meera म्हणजे she, म्हणून report मध्ये she 'had cut'.",
+   "wrong": {
+    "A": "'have' she बरोबर येत नाही, आणि 'said' त्याला मागे नेतं. 'Have cut' चं 'had cut' होतं.",
+    "C": "'was' इथे cut च्या आधी येऊ शकत नाही. 'Have cut' एक step मागे जाऊन 'had cut' होतं."
+   }
+  },
+  "24": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'can' मागे जाऊन 'could' होतं.",
+   "wrong": {
+    "B": "'can' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'could' वापरा.",
+    "C": "'will' भविष्याबद्दल बोलतं, क्षमतेबद्दल नाही. 'Can' मागे जाऊन 'could' होतं."
+   }
+  },
+  "25": {
+   "why": "Blank नंतर कोणी व्यक्ती नाही, फक्त that आहे, म्हणून 'said' वापरतात: Imran said that the app was free.",
+   "wrong": {
+    "A": "'told' नंतर व्यक्ती लागते ('told me that'). इथे कोणी नाही, म्हणून 'said' वापरा.",
+    "B": "'spoke' 'that' बरोबर एखाद्याचं बोलणं report करत नाही. 'said' that वापरा."
+   }
+  },
+  "26": {
+   "why": "'Said' past आहे आणि 'now' चं 'then' झालं, म्हणून 'am' मागे जाऊन 'was' होतं: she was on a video call.",
+   "wrong": {
+    "A": "'is' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'was' वापरा.",
+    "B": "'am' फक्त I बरोबर येतं. Report मध्ये Riya म्हणजे she, आणि 'am' चं 'was' होतं."
+   }
+  },
+  "27": {
+   "why": "'Asked' past आहे आणि 'that evening' त्या वेळेपासून मागे बघतं, म्हणून 'can' मागे जाऊन 'could' होतं: 'if I could send'.",
+   "wrong": {
+    "A": "'Meera' ठीक आहे: विचारणारी तीच आहे. 'if' नंतरची verbs बघा.",
+    "B": "'asked' 'if' वाल्या हो/नाही प्रश्नासाठी बरोबर आहे. I नंतरचा word तपासा.",
+    "D": "'evening' ठीक आहे: 'that evening' ही report मधली वेळ आहे. I नंतरचा word बघा."
+   }
+  },
+  "28": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, 'do' किंवा 'did' नाही: 'where I kept'. प्रश्नासाठी 'asked' वापरतात.",
+   "wrong": {
+    "B": "'did I keep' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'where I kept'.",
+    "C": "'do I keep' हा प्रश्नाचा order आहे. Report मध्ये 'do' काढा: 'where I kept'.",
+    "D": "'said me' चालत नाही: said नंतर व्यक्ती येत नाही, आणि प्रश्नासाठी asked लागतं."
+   }
+  },
+  "29": {
+   "why": "'don't' वाली सूचना 'not to' आणि साधं रूप वापरून report करतात: told us not to share.",
+   "wrong": {
+    "B": "'don't' हे trainer चे अगदी तेच शब्द आहेत. Report मध्ये 'not to' वापरा.",
+    "C": "'no' इथे action ला नकारार्थी बनवू शकत नाही. 'told' us नंतर म्हणा 'not to share'."
+   }
+  },
+  "30": {
+   "why": "'Says' present मध्ये आहे, म्हणून काहीच मागे जात नाही. 'Right now' साठीही present लागतं: is.",
+   "wrong": {
+    "A": "'was' past मध्ये नेतं, पण 'says' present आहे आणि 'right now' म्हणजे आत्ता. 'is' तसंच ठेवा.",
+    "C": "'were' एकापेक्षा जास्तसाठी आहे, आणि past पण आहे. Your order एक गोष्ट आहे: is."
+   }
+  },
+  "31": {
+   "why": "'Said' past आहे आणि 'the next day' त्या वेळेपासून मागे बघतं, म्हणून 'will' मागे जाऊन 'would' होतं: he would update.",
+   "wrong": {
+    "A": "'said' बरोबर आहे: त्याच्या नंतर कोणी व्यक्ती नाही. update च्या आधीचा word बघा.",
+    "C": "'software' ठीक आहे: तेच तो update करणार होता. he नंतरचा word तपासा.",
+    "D": "'next' ठीक आहे: report मध्ये tomorrow चं 'the next day' होतं. he नंतरचा word बघा."
+   }
+  },
+  "32": {
+   "why": "Blank नंतर लगेच एक व्यक्ती (me) आहे, म्हणून 'told' वापरतात: told me that I was selected.",
+   "wrong": {
+    "B": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' that म्हणा, किंवा 'told' me that.",
+    "C": "'asked' प्रश्न report करतं, पण ही बातमी आहे. एखाद्याला बातमी सांगायला 'told' वापरा."
+   }
+  },
+  "33": {
+   "why": "'Said' past आहे आणि 'this year' चं 'that year' झालं, म्हणून 'are' मागे जाऊन 'were' होतं: they were hiring.",
+   "wrong": {
+    "A": "'are' present तसंच ठेवतं, पण 'said' आणि 'that year' मुळे report past मध्ये जातो. 'were' वापरा.",
+    "B": "'was' एका व्यक्ती किंवा गोष्टीसाठी आहे. They म्हणजे एकापेक्षा जास्त, म्हणून 'were' वापरा."
+   }
+  },
+  "34": {
+   "why": "विनंती 'asked', मग व्यक्ती (me), मग to आणि साधं रूप वापरून report करतात: 'to wait'.",
+   "wrong": {
+    "A": "'to' शिवाय 'wait' 'asked' me नंतर येऊ शकत नाही. 'to' लावा: 'asked me to wait'.",
+    "C": "'waiting' 'asked' me नंतर बसत नाही. विनंतीला 'to' आणि साधं रूप लागतं."
+   }
+  },
+  "35": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, 'do' किंवा 'did' नाही: 'why I wanted'. Want मागे जाऊन wanted होतं.",
+   "wrong": {
+    "B": "'did I want' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'why I wanted'.",
+    "C": "'do I want' अजूनही प्रश्नाचा order आहे. Report मध्ये 'do' काढा: 'why I wanted'.",
+    "D": "'told me why' म्हणजे त्यांनी मला कारण सांगितलं. प्रश्नासाठी 'asked' लागतं."
+   }
+  },
+  "36": {
+   "why": "Report मध्ये Kavya म्हणजे she, म्हणून 'my' चं 'her' होतं: she would send her résumé.",
+   "wrong": {
+    "B": "'my' म्हणजे report करणाऱ्याचा résumé. Kavya तिच्या स्वतःच्या résumé बद्दल बोलत होती: her.",
+    "C": "'his' पुरुष किंवा मुलासाठी आहे. Kavya मुलगी आहे, म्हणून her वापरा."
+   }
+  },
+  "37": {
+   "why": "'Said' नंतर लगेच व्यक्ती येत नाही. me बरोबर 'told' वापरा: Sneha told me that...",
+   "wrong": {
+    "A": "'Sneha' ठीक आहे: बोलणारी तीच आहे. तिच्या नंतरचा word बघा.",
+    "C": "'interview' ठीक आहे: त्याबद्दलच ती बोलली. me च्या आधीचा word तपासा.",
+    "D": "'ten' ठीक आहे: ते वेळ सांगतं. me च्या आधीचा reporting word बघा."
+   }
+  },
+  "38": {
+   "why": "'said' नंतर आधीच past असलेली गोष्ट एक step आणखी मागे जाते: worked चं had worked होतं.",
+   "wrong": {
+    "A": "'has worked' past report मध्ये बसत नाही. Past मधलं काम मागे जाऊन 'had worked' होतं.",
+    "C": "'have worked' he बरोबर येत नाही, आणि 'said' त्याला मागे नेतं. 'had worked' वापरा."
+   }
+  },
+  "39": {
+   "why": "सूचना 'told', मग व्यक्ती, मग to वापरून report करतात: 'told me to bring'. Your चं 'my' होतं.",
+   "wrong": {
+    "A": "'bring your' मध्ये to नाही, आणि your चं 'my' व्हायला हवं, कारण report मी करतोय.",
+    "B": "'said me' चालत नाही: said नंतर व्यक्ती येत नाही. 'told' me to वापरा.",
+    "C": "'that bring' सूचनेसाठी चालत नाही. 'to' वापरा: 'told me to bring'."
+   }
+  },
+  "40": {
+   "why": "Blank नंतर कोणी व्यक्ती नाही, फक्त that आहे, म्हणून 'said' वापरतात. नेहमी खरी असणारी गोष्ट present मध्ये राहू शकते.",
+   "wrong": {
+    "A": "'told' नंतर व्यक्ती लागते ('told us that'). इथे कोणी नाही, म्हणून 'said' वापरा.",
+    "B": "'talked' 'that' बरोबर एखाद्याचं बोलणं report करत नाही. 'said' that वापरा."
+   }
+  },
+  "41": {
+   "why": "'Said' past आहे आणि 'now' चं 'then' झालं, म्हणून 'is working' मागे जाऊन 'was working' होतं.",
+   "wrong": {
+    "B": "'is' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'was' वापरा.",
+    "C": "'were' एकापेक्षा जास्तसाठी आहे. Experiment एक गोष्ट आहे, म्हणून 'was' वापरा."
+   }
+  },
+  "42": {
+   "why": "'don't' वाली सूचना 'not to' आणि साधं रूप वापरून report करतात: told us not to touch.",
+   "wrong": {
+    "A": "'don't touch' हे अगदी तेच शब्द आहेत. Report मध्ये 'not to touch' वापरा.",
+    "C": "'not touching' 'told' us नंतर बसत नाही. not to आणि साधं रूप वापरा."
+   }
+  },
+  "43": {
+   "why": "हा हो/नाही प्रश्न report होतोय, म्हणून they 'had seen' च्या आधी 'whether' (किंवा if) लागतं.",
+   "wrong": {
+    "A": "'that' statements report करण्यासाठी आहे. हो/नाही प्रश्नाला 'whether' किंवा if लागतं.",
+    "B": "'what' एखाद्या गोष्टीबद्दल विचारेल, पण या प्रश्नाचं उत्तर हो किंवा नाही आहे. 'whether' वापरा."
+   }
+  },
+  "44": {
+   "why": "'Said' past आहे आणि 'the next morning' त्या वेळेपासून मागे बघतं, म्हणून 'will' चं 'would' होतं, मग साधं रूप: 'launch'.",
+   "wrong": {
+    "B": "'will' आत्तापासून पुढे बघतं, पण 'the next morning' सांगतं की हा past चा report आहे. 'would' वापरा.",
+    "C": "'told' नंतर व्यक्ती लागते ('told us'). व्यक्ती नसेल तर 'said' वापरा.",
+    "D": "'would' नंतर verb साधं राहतं: 'would launch', 'would launched' नाही."
+   }
+  },
+  "45": {
+   "why": "'Had seen' तो बोलला त्याच्या आधीची वेळ दाखवतं, म्हणून 'yesterday' चं 'the day before' होतं.",
+   "wrong": {
+    "B": "'the next day' 'tomorrow' वरून येतं, पण Imran 'yesterday' म्हणाला होता.",
+    "C": "'tomorrow' भविष्य आहे, पण 'had seen' past बद्दल आहे. 'Yesterday' चं 'the day before' होतं."
+   }
+  },
+  "46": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, 'do' नाही: asked where the stars go in the day.",
+   "wrong": {
+    "A": "'Tenzin' ठीक आहे: विचारणारा तोच आहे. प्रश्नाच्या भागात बघा.",
+    "B": "'asked' प्रश्नासाठी बरोबर आहे. where नंतरचा word तपासा.",
+    "D": "'stars' ठीक आहे: एकापेक्षा जास्त तारे. where नंतर लगेचचा word बघा."
+   }
+  },
+  "47": {
+   "why": "'Said' past आहे, म्हणून we 'have found' एक step मागे जातं: they 'had found' water on the Moon.",
+   "wrong": {
+    "A": "'has' he, she, it साठी आहे, आणि ते present मध्ये राहतं. 'said' नंतर 'had found' वापरा.",
+    "C": "'had' नंतर third form येतं: 'had found', 'had find' नाही."
+   }
+  },
+  "48": {
+   "why": "Blank नंतर लगेच एक व्यक्ती (us) आहे, म्हणून 'told' वापरतात: told us that the match would start.",
+   "wrong": {
+    "A": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' that वापरा, किंवा 'told' us that.",
+    "B": "'spoke' मध्ये व्यक्तीच्या आधी 'to' लागतं, आणि ते 'that' बरोबर बोलणं report करत नाही. 'told' us वापरा."
+   }
+  },
+  "49": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'am' मागे जाऊन 'was' होतं: he was tired.",
+   "wrong": {
+    "A": "'is' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'was' वापरा.",
+    "B": "'were' you, we, they साठी आहे. Bowler एक व्यक्ती आहे, म्हणून 'am' चं 'was' होतं."
+   }
+  },
+  "50": {
+   "why": "सूचना 'told', मग लोक (the fielders), मग to आणि साधं रूप वापरून report करतात: 'to move'.",
+   "wrong": {
+    "A": "'to' शिवाय 'move' 'told' the fielders नंतर येऊ शकत नाही. 'to' लावा: 'to move'.",
+    "C": "'moving' 'told' the fielders नंतर बसत नाही. 'to' आणि साधं रूप वापरा."
+   }
+  },
+  "51": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, 'did' नाही. Bowled मागे जाऊन 'had bowled' होतं: 'why he had bowled'.",
+   "wrong": {
+    "A": "'did he bowl' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'why he had bowled'.",
+    "B": "'he did bowl' ठासून सांगितल्यासारखं वाटतं. did काढा आणि मागे न्या: he 'had bowled'.",
+    "C": "'that' प्रश्नाच्या शब्दाआधी येत नाही. फक्त म्हणा 'asked' the captain why."
+   }
+  },
+  "52": {
+   "why": "'don't' वाली सूचना 'not to' वापरून report करतात: told the bowlers not to bowl short balls.",
+   "wrong": {
+    "A": "'captain' ठीक आहे: सूचना त्याने दिली. bowlers नंतरचा word बघा.",
+    "B": "'told' बरोबर आहे: त्याच्या नंतर लोक (the bowlers) आहेत. bowlers नंतरचा word तपासा.",
+    "D": "'short' ठीक आहे: ते कोणते balls ते सांगतं. bowlers नंतरचा word बघा."
+   }
+  },
+  "53": {
+   "why": "'Told' नंतर व्यक्ती लागते. इथे कोणी व्यक्ती नाही, म्हणून 'said' वापरा: The selector said that...",
+   "wrong": {
+    "A": "'selector' ठीक आहे: बोलणारा तोच आहे. Reporting word बघा.",
+    "C": "'would' बरोबर आहे: past report नंतर will मागे जातं. 'that' च्या आधीचा word तपासा.",
+    "D": "'next' ठीक आहे: ते कोणती match ते सांगतं. Reporting word बघा."
+   }
+  },
+  "54": {
+   "why": "'Says' present मध्ये आहे, म्हणून काहीच मागे जात नाही, आणि 'today' अजूनही 'today' आहे: the pitch is dry.",
+   "wrong": {
+    "B": "'was' past मध्ये नेतं, पण 'says' present आहे आणि 'today' म्हणजे आत्ता. 'is' तसंच ठेवा.",
+    "C": "'were' एकापेक्षा जास्तसाठी आहे आणि past आहे. Pitch एक गोष्ट आहे: 'is'."
+   }
+  },
+  "55": {
+   "why": "प्रश्न 'asked' वापरून report करतात, मग if, मग साधा order: if she was ready to bat.",
+   "wrong": {
+    "B": "'was she ready' प्रश्नाचा order ठेवतं. 'if' लावा आणि म्हणा 'she was ready'.",
+    "C": "'said Meera' चालत नाही: said नंतर व्यक्ती येत नाही, आणि प्रश्नासाठी asked लागतं.",
+    "D": "'that' statements साठी आहे. हो/नाही प्रश्नाला 'if' लागतं, मग 'she was ready'."
+   }
+  },
+  "56": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'have' मागे जाऊन 'had' होतं: she had an exam.",
+   "wrong": {
+    "A": "'has' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'had' वापरा.",
+    "B": "'have' I, you, we, they बरोबर येतं, आणि ते present आहे. Report मध्ये 'had' वापरा."
+   }
+  },
+  "57": {
+   "why": "Blank नंतर कोणी व्यक्ती नाही, फक्त that आहे, म्हणून 'said' वापरतात: Our professor said that...",
+   "wrong": {
+    "B": "'told' नंतर व्यक्ती लागते ('told us that'). इथे कोणी नाही, म्हणून 'said' वापरा.",
+    "C": "'asked' प्रश्न report करतं, पण ही बातमी आहे. व्यक्ती नसताना बातमीसाठी 'said' वापरा."
+   }
+  },
+  "58": {
+   "why": "'Said' नंतर लगेच व्यक्ती येत नाही. us बरोबर 'told' वापरा: Our professor told us that...",
+   "wrong": {
+    "A": "'professor' ठीक आहे: बातमी त्यांनी दिली. त्यांच्या नंतरचा reporting word बघा.",
+    "C": "'exam' ठीक आहे: त्याबद्दलच ते बोलले. us च्या आधीचा word तपासा.",
+    "D": "'postponed' ठीक आहे: म्हणजे exam पुढे ढकलली. us च्या आधीचा word बघा."
+   }
+  },
+  "59": {
+   "why": "हो/नाही प्रश्न 'if' आणि साधा order वापरून report करतात. Did finish मागे जाऊन 'had finished' होतं.",
+   "wrong": {
+    "A": "'did I finish' प्रश्नाचा order ठेवतं. 'if' लावा, मग 'I had finished'.",
+    "B": "'if had I' प्रश्नाचा order ठेवतं. 'if' नंतर आधी व्यक्ती येते: 'if I had'.",
+    "C": "'that' statements साठी आहे. हो/नाही प्रश्नाला 'if' लागतं."
+   }
+  },
+  "60": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, आधी जागा आणि मग was: 'where the canteen was'.",
+   "wrong": {
+    "A": "'was the canteen' प्रश्नाचा order ठेवतं. Report मध्ये the canteen आधी ठेवा.",
+    "C": "'is the canteen' हा प्रश्नाचा order आहे. Report मध्ये म्हणा 'where the canteen was'."
+   }
+  },
+  "61": {
+   "why": "'Said' past आहे आणि 'the next day' त्या वेळेपासून मागे बघतं, म्हणून 'can't' मागे जाऊन 'couldn't' होतं.",
+   "wrong": {
+    "A": "'Ravi' ठीक आहे: बोलणारा तोच आहे. he नंतरचं verb बघा.",
+    "B": "'said' बरोबर आहे: त्याच्या नंतर कोणी व्यक्ती नाही. he नंतरचा word तपासा.",
+    "D": "'fest' ठीक आहे: तिथेच तो जाऊ शकला नाही. he नंतरचा word बघा."
+   }
+  },
+  "62": {
+   "why": "'please' वाली विनंती 'asked', मग व्यक्ती, मग to वापरून report करतात. Fatima च्या me चं 'her' होतं, आणि 'your' चं 'my'.",
+   "wrong": {
+    "A": "'said me' चालत नाही: said नंतर व्यक्ती येत नाही. विनंतीसाठी 'asked' me to वापरा.",
+    "B": "Report मध्ये 'please' निघून जातं, आणि विनंतीला 'to' लागतं: 'asked me to lend'.",
+    "C": "'lend me' म्हणजे स्वतःलाच उधार देणं. Notes Fatima ला हवे होते, म्हणून म्हणा lend her."
+   }
+  },
+  "63": {
+   "why": "'Told' नंतर व्यक्ती (me) आहे, lost मागे जाऊन 'had lost' होतं, आणि 'yesterday' चं 'the day before' झालं.",
+   "wrong": {
+    "A": "'has lost' past report मध्ये किंवा the day before सारख्या संपलेल्या वेळेबरोबर बसत नाही. 'had lost' वापरा.",
+    "C": "'told' नंतर व्यक्ती लागते ('told me'). व्यक्ती नसेल तर 'said' वापरा.",
+    "D": "'had' नंतर third form येतं: 'had lost', 'had lose' नाही."
+   }
+  },
+  "64": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'is' मागे जाऊन 'was' होतं: the meeting was at 3.",
+   "wrong": {
+    "B": "'is' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'was' वापरा.",
+    "C": "'were' एकापेक्षा जास्तसाठी आहे. Meeting एक गोष्ट आहे, म्हणून 'is' चं 'was' होतं."
+   }
+  },
+  "65": {
+   "why": "Blank नंतर लगेच एक व्यक्ती (her boss) आहे, म्हणून 'told' वापरतात: told her boss that...",
+   "wrong": {
+    "A": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' to her boss म्हणा, किंवा 'told' her boss.",
+    "B": "'asked' प्रश्न आणि विनंतीसाठी आहे, 'that' बरोबर बातमी सांगायला नाही. 'told' वापरा."
+   }
+  },
+  "66": {
+   "why": "'to' नंतर verb साध्या रूपात राहतं: asked us to send the report.",
+   "wrong": {
+    "A": "'leader' ठीक आहे: विनंती team leader ने केली. 'to' नंतरचा word बघा.",
+    "B": "'asked' 'to' वाल्या विनंतीसाठी बरोबर आहे. 'to' नंतरचा word तपासा.",
+    "D": "'Friday' ठीक आहे: ते deadline सांगतं. 'to' नंतरचं verb बघा."
+   }
+  },
+  "67": {
+   "why": "'Says' present मध्ये आहे, म्हणून काहीच मागे जात नाही. 'Tomorrow' अजूनही भविष्यात आहे: 'will be'.",
+   "wrong": {
+    "A": "'would' हे 'said' वाल्या past report साठी आहे. 'says' बरोबर 'will' तसंच ठेवा.",
+    "C": "'was' past आहे, पण 'tomorrow' भविष्यात आहे. 'says' बरोबर 'will' be ठेवा."
+   }
+  },
+  "68": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, व्यक्ती 'would' च्या आधी: 'when I would finish'. 'Will' मागे जाऊन would होतं.",
+   "wrong": {
+    "B": "'would I finish' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'when I would finish'.",
+    "C": "'will I finish' प्रश्नाचा order आणि present ठेवतं. म्हणा 'when I would finish'.",
+    "D": "'told me when' म्हणजे boss ने मला तारीख सांगितली. प्रश्नासाठी 'asked' लागतं."
+   }
+  },
+  "69": {
+   "why": "'Or not' सांगतं की हा हो/नाही प्रश्न आहे, म्हणून 'that' नाही, 'whether' लागतं: asked me whether I had sent it.",
+   "wrong": {
+    "A": "'Priya' ठीक आहे: विचारणारी तीच आहे. me नंतरचा word बघा.",
+    "B": "'asked' बरोबर आहे: 'or not' प्रश्न दाखवतं. me नंतरचा word तपासा.",
+    "D": "'invoice' ठीक आहे: त्याबद्दलच तिने विचारलं. me नंतरचा word बघा."
+   }
+  },
+  "70": {
+   "why": "'Said' past आहे, म्हणून 'haven't received' मागे जाऊन 'hadn't received' होतं.",
+   "wrong": {
+    "A": "'hasn't' he, she, it साठी आहे, आणि ते present मध्ये राहतं. 'said' नंतर 'hadn't' वापरा.",
+    "B": "'didn't received' मध्ये past दोनदा आलं. इथे 'haven't received' मागे जाऊन 'hadn't received' होतं."
+   }
+  },
+  "71": {
+   "why": "'don't' वाली सूचना 'told', मग लोक, मग 'not to' वापरून report करतात: told the team not to leave.",
+   "wrong": {
+    "A": "'don't leave' हे त्यांचे अगदी तेच शब्द आहेत. Report मध्ये 'not to leave' वापरा.",
+    "C": "'said the team' चालत नाही: said नंतर व्यक्ती येत नाही. 'told' the team वापरा.",
+    "D": "'to' नंतर साधं रूप (leave) येतं, -ing form नाही. not आधी लावा: 'not to leave'."
+   }
+  },
+  "72": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'am' मागे जाऊन 'was' होतं: he was nervous.",
+   "wrong": {
+    "A": "'is' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'was' वापरा.",
+    "C": "'am' फक्त I बरोबर येतं. Report मध्ये actor म्हणजे he, आणि 'am' चं 'was' होतं."
+   }
+  },
+  "73": {
+   "why": "Blank नंतर कोणी व्यक्ती नाही, फक्त that आहे, म्हणून 'said' वापरतात: Ananya said that the film was too long.",
+   "wrong": {
+    "B": "'told' नंतर व्यक्ती लागते ('told me that'). इथे कोणी नाही, म्हणून 'said' वापरा.",
+    "C": "'talked' 'that' बरोबर एखाद्याचं बोलणं report करत नाही. 'said' that वापरा."
+   }
+  },
+  "74": {
+   "why": "सूचना 'told', मग लोक (the actors), मग to आणि साधं रूप वापरून report करतात: 'to practise'.",
+   "wrong": {
+    "A": "'to' शिवाय 'practise' 'told' the actors नंतर येऊ शकत नाही. 'to' लावा: 'to practise'.",
+    "B": "'practising' 'told' the actors नंतर बसत नाही. 'to' आणि साधं रूप वापरा."
+   }
+  },
+  "75": {
+   "why": "हा हो/नाही प्रश्न report होतोय, म्हणून I 'had watched' च्या आधी 'whether' (किंवा if) लागतं.",
+   "wrong": {
+    "B": "'that' statements report करण्यासाठी आहे. हो/नाही प्रश्नाला 'whether' किंवा if लागतं.",
+    "C": "'which' मला एक निवडायला सांगेल, पण या प्रश्नाचं उत्तर हो किंवा नाही आहे. 'whether' वापरा."
+   }
+  },
+  "76": {
+   "why": "'Will' चं 'would' होतं, I आणि 'my' चं 'she' आणि her होतं, आणि 'tonight' चं 'that night' होतं.",
+   "wrong": {
+    "A": "'I' आणि 'my' म्हणजे report करणारा गाणार आहे. Singer स्वतःबद्दल बोलत होती.",
+    "B": "'told' नंतर व्यक्ती लागते ('told us'). व्यक्ती नसेल तर 'said' वापरा.",
+    "C": "'would' नंतर verb साधं राहतं: 'would sing', 'would sang' नाही."
+   }
+  },
+  "77": {
+   "why": "'Told' past आहे आणि 'that evening' त्या वेळेपासून मागे बघतं, म्हणून 'can't' मागे जाऊन 'couldn't' होतं.",
+   "wrong": {
+    "A": "'Sana' ठीक आहे: बोलणारी तीच आहे. she नंतरचा word बघा.",
+    "B": "'told' बरोबर आहे: त्याच्या नंतर व्यक्ती (me) आहे. she नंतरचा word तपासा.",
+    "D": "'evening' ठीक आहे: 'that evening' ही report मधली वेळ आहे. she नंतरचा word बघा."
+   }
+  },
+  "78": {
+   "why": "स्वतःच्या शब्दांत Kiran 'I' म्हणते, आणि report मधलं 'had seen' हे 'have seen' वरून येतं.",
+   "wrong": {
+    "B": "'She' म्हणजे Kiran दुसऱ्या कोणाबद्दल बोलते आहे. स्वतःच्या शब्दांत ती 'I' म्हणते.",
+    "C": "'had see' मध्ये 'had' नंतर साधं रूप आहे. तिचे खरे शब्द होते 'I have seen'.",
+    "D": "'will see' भविष्य आहे, पण 'had seen' सांगतं की हे आधीच घडलं होतं."
+   }
+  },
+  "79": {
+   "why": "'if' बरोबर 'asked' हो/नाही प्रश्न report करतं: show boring होता की नाही हे Imran ला जाणून घ्यायचं होतं.",
+   "wrong": {
+    "A": "'said that' statement report करतं: Imran ने त्याचं मत सांगितलं, त्याने विचारलं नाही.",
+    "C": "'told us to' सूचना report करतं: आम्ही काहीतरी करावं असं Imran ला वाटत होतं."
+   }
+  },
+  "80": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून 'is' मागे जाऊन 'was' होतं: my ticket was not valid.",
+   "wrong": {
+    "B": "'is' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. 'was' वापरा.",
+    "C": "'were' एकापेक्षा जास्तसाठी आहे. My ticket एक गोष्ट आहे, म्हणून 'is' चं 'was' होतं."
+   }
+  },
+  "81": {
+   "why": "Blank नंतर लगेच एक व्यक्ती (us) आहे, म्हणून 'told' वापरतात: told us that breakfast was free.",
+   "wrong": {
+    "A": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' that वापरा, किंवा 'told' us that.",
+    "C": "'spoke' मध्ये व्यक्तीच्या आधी 'to' लागतं, आणि ते 'that' बरोबर बोलणं report करत नाही. 'told' us वापरा."
+   }
+  },
+  "82": {
+   "why": "विनंती 'asked', मग लोक (us), मग to आणि साधं रूप वापरून report करतात: 'to wear'.",
+   "wrong": {
+    "A": "'to' शिवाय 'wear' 'asked' us नंतर येऊ शकत नाही. 'to' लावा: 'asked us to wear'.",
+    "B": "'wearing' 'asked' us नंतर बसत नाही. विनंतीला 'to' आणि साधं रूप लागतं."
+   }
+  },
+  "83": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, आधी जागा आणि मग was: how far the station was.",
+   "wrong": {
+    "A": "'was the station' प्रश्नाचा order ठेवतं. Report मध्ये the station आधी ठेवा.",
+    "B": "'is the station' हा प्रश्नाचा order आहे. Report मध्ये म्हणा 'how far the station was'."
+   }
+  },
+  "84": {
+   "why": "'Will' मागे जाऊन 'would' होतं, मग साधं रूप leave, आणि 'tomorrow' चं 'the next day' होतं.",
+   "wrong": {
+    "A": "'will' आत्तापासून पुढे बघतं, पण 'the next day' सांगतं की हा past चा report आहे. 'would' वापरा.",
+    "C": "'told' नंतर व्यक्ती लागते ('told us'). व्यक्ती नसेल तर 'said' वापरा.",
+    "D": "'would' नंतर verb साधं राहतं: 'would leave', 'would left' नाही."
+   }
+  },
+  "85": {
+   "why": "'not to' नंतर verb साध्या रूपात राहतं: told us not to touch.",
+   "wrong": {
+    "A": "'guide' ठीक आहे: सूचना त्याने दिली. 'to' नंतरचं verb बघा.",
+    "B": "'told' बरोबर आहे: त्याच्या नंतर व्यक्ती (us) आहे. 'to' नंतरचा word तपासा.",
+    "C": "'not to' हे 'don't' वाल्या सूचनेसाठी बरोबर आहे. त्याच्या नंतरचा word बघा."
+   }
+  },
+  "86": {
+   "why": "Report केलेल्या हो/नाही प्रश्नात 'whether' किंवा if, मग साधा order: whether he had any liquids.",
+   "wrong": {
+    "A": "'had he' प्रश्नाचा order ठेवतं. 'whether' ने सुरू करा, मग 'he had'.",
+    "C": "'did he have' हा प्रश्नाचा order आहे. Report मध्ये म्हणा 'whether he had'."
+   }
+  },
+  "87": {
+   "why": "Report मधलं 'was running' त्याच्या स्वतःच्या शब्दांतल्या 'is running' वरून येतं, आणि 'told' me चं 'said' to me होतं.",
+   "wrong": {
+    "B": "'will be running' भविष्य आहे. Report मधलं 'was running' हे 'is running' वरून येतं.",
+    "C": "'asked' आणि question mark म्हणजे त्याने विचारलं. Report सांगतो he 'told' me, म्हणजे एक statement."
+   }
+  },
+  "88": {
+   "why": "'Said' past आहे आणि 'today' चं 'that day' झालं, म्हणून ends मागे जाऊन ended होतं.",
+   "wrong": {
+    "A": "'ends' present तसंच ठेवतं, पण 'said' आणि 'that day' मुळे report past मध्ये जातो. ended वापरा.",
+    "C": "'ending' च्या आधी was लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "89": {
+   "why": "Blank नंतर कोणी व्यक्ती नाही, फक्त that आहे, म्हणून 'said' वापरतात: My sister said that...",
+   "wrong": {
+    "B": "'told' नंतर व्यक्ती लागते ('told me that'). इथे कोणी नाही, म्हणून 'said' वापरा.",
+    "C": "'talked' 'that' बरोबर एखाद्याचं बोलणं report करत नाही. 'said' that वापरा."
+   }
+  },
+  "90": {
+   "why": "'don't' वाली सूचना 'not to' आणि साधं रूप वापरून report करतात: told me not to waste.",
+   "wrong": {
+    "A": "'don't waste' हे Papa चे अगदी तेच शब्द आहेत. Report मध्ये 'not to waste' वापरा.",
+    "B": "'not wasting' 'told' me नंतर बसत नाही. not to आणि साधं रूप वापरा."
+   }
+  },
+  "91": {
+   "why": "Report केलेल्या प्रश्नात 'does' निघून जातं आणि साधा order असतो: how much that bag cost. This चं that होतं.",
+   "wrong": {
+    "B": "'did that bag cost' प्रश्नाचा order ठेवतं. Report मध्ये 'did' काढा: how much that bag cost.",
+    "C": "'does that bag cost' अजूनही प्रश्नच आहे. does काढा आणि मागे न्या: that bag cost.",
+    "D": "'that' प्रश्नाच्या शब्दाआधी येत नाही. फक्त म्हणा 'asked' the seller how much."
+   }
+  },
+  "92": {
+   "why": "'Said' past आहे आणि 'that afternoon' त्या वेळेपासून मागे बघतं, म्हणून 'is' मागे जाऊन 'was' होतं: 'was not working'.",
+   "wrong": {
+    "A": "'cashier' ठीक आहे: बातमी तिने दिली. ATM नंतरचा word बघा.",
+    "B": "'said' बरोबर आहे: त्याच्या नंतर कोणी व्यक्ती नाही. ATM नंतरचा word तपासा.",
+    "D": "'afternoon' ठीक आहे: 'that afternoon' ही report मधली वेळ आहे. ATM नंतरचा word बघा."
+   }
+  },
+  "93": {
+   "why": "'The day before' ही past report मधली संपलेली वेळ आहे, म्हणून 'has lost' मागे जाऊन 'had lost' होतं.",
+   "wrong": {
+    "A": "'Imran' ठीक आहे: बोलणारा तोच आहे. he नंतरचा word बघा.",
+    "B": "'told' बरोबर आहे: त्याच्या नंतर व्यक्ती (me) आहे. he नंतरचा word तपासा.",
+    "D": "'wallet' ठीक आहे: तेच त्याने हरवलं. he नंतरचा word बघा."
+   }
+  },
+  "94": {
+   "why": "'Says' present मध्ये आहे आणि 'these days' म्हणजे सध्या, म्हणून काहीच मागे जात नाही: onions are cheaper.",
+   "wrong": {
+    "B": "'were' past मध्ये नेतं, पण 'says' present आहे आणि 'these days' म्हणजे आत्ता.",
+    "C": "'was' एका गोष्टीसाठी आहे आणि past आहे. Onions एकापेक्षा जास्त आहेत, आणि गोष्ट आत्ताची आहे: are."
+   }
+  },
+  "95": {
+   "why": "Raju मला your म्हणाला, म्हणून माझ्या report मध्ये त्याचं 'my' होतं: he would return my money.",
+   "wrong": {
+    "A": "'your' म्हणजे मी आत्ता ज्याच्याशी बोलतोय त्याचे पैसे. पैसे माझे होते.",
+    "B": "'his' म्हणजे Raju चे स्वतःचे पैसे. तो माझे पैसे परत करणार होता: my money."
+   }
+  },
+  "96": {
+   "why": "माझ्या report मध्ये you चं 'I' होतं, आणि verb मागे जातं. I बरोबर 'was' येतं: I was fine then.",
+   "wrong": {
+    "A": "'were' you, we, they बरोबर येतं. Report मध्ये व्यक्ती I आहे, म्हणून 'was' वापरा.",
+    "C": "'am' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'was' वापरा."
+   }
+  },
+  "97": {
+   "why": "Blank नंतर कोणी व्यक्ती नाही, फक्त that आहे, म्हणून 'said' वापरतात: My trainer said that...",
+   "wrong": {
+    "A": "'told' नंतर व्यक्ती लागते ('told me that'). इथे कोणी नाही, म्हणून 'said' वापरा.",
+    "C": "'spoke' 'that' बरोबर एखाद्याचं बोलणं report करत नाही. 'said' that वापरा."
+   }
+  },
+  "98": {
+   "why": "सल्ला किंवा सूचना 'told', मग व्यक्ती (me), मग to आणि साधं रूप वापरून report करतात: 'to drink'.",
+   "wrong": {
+    "B": "'to' शिवाय 'drink' 'told' me नंतर येऊ शकत नाही. 'to' लावा: 'told me to drink'.",
+    "C": "'drinking' 'told' me नंतर बसत नाही. अशा सल्ल्याला 'to' आणि साधं रूप लागतं."
+   }
+  },
+  "99": {
+   "why": "हो/नाही प्रश्न 'if' आणि साधा order वापरून report करतात, do शिवाय: if I had a fever.",
+   "wrong": {
+    "A": "'do I have' प्रश्नाचा order ठेवतं. 'if' लावा, मग 'I had'.",
+    "B": "'if did I' प्रश्नाचा order ठेवतं. did काढा: if I had a fever.",
+    "C": "'told me if' प्रश्न report करत नाही. 'asked' वापरा."
+   }
+  },
+  "100": {
+   "why": "'Said' past आहे आणि 'the following week' त्या वेळेपासून मागे बघतं, म्हणून 'will' मागे जाऊन 'would' होतं.",
+   "wrong": {
+    "A": "'trainer' ठीक आहे: सल्ला त्याने दिला. I नंतरचा word बघा.",
+    "B": "'said' बरोबर आहे: त्याच्या नंतर कोणी व्यक्ती नाही. I नंतरचा word तपासा.",
+    "D": "'week' ठीक आहे: next week चं the following week होतं. I नंतरचा word बघा."
+   }
+  },
+  "101": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, 'did' नाही: asked me how I hurt (किंवा 'had' hurt) my knee.",
+   "wrong": {
+    "A": "'doctor' ठीक आहे: विचारणारी तीच आहे. how नंतरचा word बघा.",
+    "B": "'asked' प्रश्नासाठी बरोबर आहे. how नंतरचा word तपासा.",
+    "D": "'knee' ठीक आहे: तिथेच लागलं होतं. how नंतर लगेचचा word बघा."
+   }
+  },
+  "102": {
+   "why": "'Said' past आहे आणि 'now' चं 'then' झालं, म्हणून 'can't' मागे जाऊन 'couldn't' होतं.",
+   "wrong": {
+    "A": "'can't' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'couldn't' वापरा.",
+    "B": "'didn't climb' म्हणजे ते चढले नाहीत. आजोबा क्षमतेबद्दल बोलत होते: 'couldn't'."
+   }
+  },
+  "103": {
+   "why": "'please' वाली विनंती 'asked', मग व्यक्ती, मग to वापरून report करतात: asked her son to go.",
+   "wrong": {
+    "B": "Report मध्ये 'please' निघून जातं, आणि विनंतीला 'to' लागतं: asked her son to go.",
+    "C": "'said her son' चालत नाही: said नंतर व्यक्ती येत नाही. 'asked' किंवा 'told' वापरा.",
+    "D": "'going' 'asked' her son नंतर बसत नाही. 'to' आणि साधं रूप वापरा: 'to go'."
+   }
+  },
+  "104": {
+   "why": "'Said' past आहे आणि 'now' चं 'then' झालं, म्हणून 'are' मागे जाऊन 'were' होतं: his cows were hungry.",
+   "wrong": {
+    "A": "'are' present तसंच ठेवतं, पण 'said' आणि then मुळे report past मध्ये जातो. 'were' वापरा.",
+    "B": "'was' एका प्राण्यासाठी किंवा गोष्टीसाठी आहे. Cows एकापेक्षा जास्त आहेत, म्हणून 'were' वापरा."
+   }
+  },
+  "105": {
+   "why": "Blank नंतर लगेच लोक (the villagers) आहेत, म्हणून 'told' वापरतात: told the villagers that...",
+   "wrong": {
+    "B": "'said' नंतर लगेच व्यक्ती येत नाही. 'said' that वापरा, किंवा 'told' the villagers that.",
+    "C": "'spoke' मध्ये लोकांच्या आधी 'to' लागतं, आणि ते 'that' बरोबर बोलणं report करत नाही. 'told' वापरा."
+   }
+  },
+  "106": {
+   "why": "सूचना 'told', मग व्यक्ती (me), मग to आणि साधं रूप वापरून report करतात: 'to feed'.",
+   "wrong": {
+    "A": "'to' शिवाय 'feed' 'told' me नंतर येऊ शकत नाही. 'to' लावा: 'told me to feed'.",
+    "C": "'feeding' 'told' me नंतर बसत नाही. सूचनेला 'to' आणि साधं रूप लागतं."
+   }
+  },
+  "107": {
+   "why": "'Said' past आहे आणि 'tomorrow' चं 'the next day' झालं, म्हणून 'will' मागे जाऊन 'would' होतं.",
+   "wrong": {
+    "A": "'will' आत्तापासून पुढे बघतं, पण 'the next day' सांगतं की हा past चा report आहे. 'would' वापरा.",
+    "B": "'can' क्षमतेसाठी आहे, आणि ते present मध्ये राहतं. शेतकरी will म्हणाला होता, म्हणून 'would' वापरा."
+   }
+  },
+  "108": {
+   "why": "Report केलेल्या प्रश्नात साधा order असतो, 'do' नाही: how many acres 'he' farmed. You चं he होतं.",
+   "wrong": {
+    "A": "'did he farm' प्रश्नाचा order ठेवतं. Report मध्ये म्हणा 'how many acres he farmed'.",
+    "C": "'you' म्हणजे मी आत्ता ज्याच्याशी बोलतोय ती व्यक्ती. Officer ने Ramu बद्दल विचारलं: he.",
+    "D": "'said Ramu' चालत नाही: said नंतर व्यक्ती येत नाही, आणि प्रश्नासाठी asked लागतं."
+   }
+  },
+  "109": {
+   "why": "'Asked' past आहे आणि 'that day' मागे बघतं, म्हणून 'is' मागे जाऊन 'was' होतं: if his buffalo was better.",
+   "wrong": {
+    "A": "'Ramesh' ठीक आहे: विचारणारा तोच आहे. buffalo नंतरचा word बघा.",
+    "B": "'asked' 'if' वाल्या हो/नाही प्रश्नासाठी बरोबर आहे. buffalo नंतरचा word तपासा.",
+    "D": "'day' ठीक आहे: 'that day' ही report मधली वेळ आहे. buffalo नंतरचा word बघा."
+   }
+  },
+  "110": {
+   "why": "आधीच past असलेली गोष्ट आणखी मागे जाते: sold चं 'had' sold होतं, आणि last week चं the week before होतं.",
+   "wrong": {
+    "B": "'has sold' past report मध्ये किंवा संपलेल्या वेळेबरोबर बसत नाही. 'had' sold वापरा.",
+    "C": "'had' नंतर third form येतं: 'had' sold, had sell नाही."
+   }
+  },
+  "111": {
+   "why": "'Told' us to आणि verb सूचना report करतात: आम्ही विहीर साफ करावी असं सरपंचांना वाटत होतं.",
+   "wrong": {
+    "A": "'said that' statement report करतं: सरपंचांनी विहिरीबद्दल बातमी दिली.",
+    "C": "'asked if' हो/नाही प्रश्न report करतं: सरपंचांना जाणून घ्यायचं होतं."
+   }
+  }
+ }
+}

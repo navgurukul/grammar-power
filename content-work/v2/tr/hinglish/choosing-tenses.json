@@ -1,0 +1,737 @@
+{
+ "title": "Kaunsa tense lagayein? Sab ek saath",
+ "lesson": {
+  "1": "Tense chunne ke liye do baatein poochho: baat kab ki hai (past, abhi ya future), aur kaam kis tarah ka hai (aadat, chal raha kaam, ya poora ho chuka kaam)? Clue words aksar dono ka jawaab de dete hain. Future ke liye ('tomorrow', 'next week') 'will' ya 'going to' lagao: I will call you tomorrow.",
+  "2": "Abhi: aadat aur facts ke liye, 'every day', 'usually' ya 'always' ke saath, simple form lagao (I walk, she walks). Jo kaam abhi chal raha hai, 'now', 'at the moment' ya 'Look!' ke saath, uske liye 'am / is / are' aur '-ing' form (she is walking). 'Know', 'like', 'want' aur 'need' states hain, isliye inmein '-ing' nahin lagta: 'I know', 'I am knowing' nahin.",
+  "3": "Past: 'yesterday', 'ago', 'last week' ya 'in 2020' ke saath samay khatam ho chuka hai, isliye past form lagao (I went). Jo kaam chal raha tha jab kuch aur hua, uske liye 'was / were' aur '-ing' form: I was cooking when the bell rang.",
+  "4": "Jo past abhi tak juda hai, uske liye 'have / has' aur third form ('have finished') lagao, 'since', 'for', 'so far', 'already', 'just' ya 'ever' ke saath. 'Yesterday' ya 'ago' ke saath ise kabhi mat lagao. Do past kaamon mein jo pehle hua, uske liye 'had' aur third form: When we arrived, the film had started.",
+  "5": "yesterday / ago / last week ke saath went, saw, played jaisa past form: I saw that film two days ago.",
+  "6": "since / for / so far / ever ke saath have / has aur lived, seen, finished jaisa third form: She has lived in Pune since 2019.",
+  "7": "by the time / when / before ke saath had aur left, started, eaten jaisa third form: By the time we reached, the train had left.",
+  "8": "Main aam taur par college paidal jaata hoon, par aaj auto le raha hoon.",
+  "9": "Main TV dekh raha tha jab light chali gayi.",
+  "10": "Hum 2018 se is flat mein reh rahe hain.",
+  "11": "Jab hum station pahunche, train pehle hi ja chuki thi.",
+  "12": "Mera cousin agle hafte Kolkata se humse milne aayega.",
+  "13": "'Yesterday', 'ago' aur 'last year' khatam ho chuke samay hain. 'I have met him yesterday' mat bolo. 'I met him yesterday' bolo.",
+  "14": "Aadaton ke liye, aur 'know', 'like', 'want' ke saath '-ing' mat lagao. 'I go to the gym daily' bolo, 'I am going daily' nahin, aur 'I know him' bolo, 'I am knowing him' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'Every morning' aadat batata hai, isliye simple form lagta hai, aur ek insaan ke liye '-s': 'makes'.",
+   "wrong": {
+    "A": "'is making' ka matlab hai woh abhi bana rahi hai. 'Every morning' aadat hai.",
+    "C": "'make' 'I', 'you', 'we', 'they' ke liye hai. Grandmother 'she' hai, isliye '-s' lagao."
+   }
+  },
+  "2": {
+   "why": "'Look!' batata hai ki abhi ho raha hai, isliye 'is' aur '-ing' form lagta hai: 'is boiling'.",
+   "wrong": {
+    "A": "'boils' aadat ya fact ke liye hai. 'Look!' ka matlab hai isi pal ho raha hai.",
+    "B": "'boiling' akela action word nahin ban sakta. Iske pehle 'is' chahiye."
+   }
+  },
+  "3": {
+   "why": "'Yesterday' khatam ho chuka samay hai, aur 'made' past form hai, isliye yeh sentence past ke baare mein hai.",
+   "wrong": {
+    "B": "'makes ... on Eid' har saal hone wali aadat hai, ek khatam hua samay nahin.",
+    "C": "'is making ... now' isi pal ho raha hai, past mein nahin."
+   }
+  },
+  "4": {
+   "why": "'Since it opened' past ko abhi se jodta hai, isliye 'have' aur third form: 'have eaten'.",
+   "wrong": {
+    "A": "'ate' khatam hue samay ke liye hai, jaise 'last week'. 'Since' ke saath 'have' chahiye: 'have eaten'.",
+    "B": "'are eating' ka matlab abhi. 'Since it opened' ke saath 'have eaten' chahiye.",
+    "C": "'eat' aadat ke liye hai, par 'since' ke saath 'have' aur third form chahiye: 'have eaten'."
+   }
+  },
+  "5": {
+   "why": "'While I was chopping' past mein hai, isliye phone ke kaam ko bhi past form chahiye: 'rang'.",
+   "wrong": {
+    "A": "'was' theek hai: 'was chopping' past mein chal raha kaam dikhata hai. Aakhri word dekho.",
+    "B": "'chopping' 'was' ke baad theek hai. 'phone' ke baad wala action word dekho.",
+    "C": "'phone' theek hai: ringing usi ne ki. Uske baad wala action word dekho."
+   }
+  },
+  "6": {
+   "why": "Mehmaan tab aaye jab woh beech mein khaana bana rahi thi, isliye 'was' aur '-ing' form: 'was cooking'.",
+   "wrong": {
+    "B": "'is cooking' abhi ke liye hai. 'Arrived' batata hai ki yeh past ki baat hai.",
+    "C": "'has cooked' ka matlab kaam poora aur abhi se juda. Woh to abhi beech mein thi."
+   }
+  },
+  "7": {
+   "why": "Hum past mein pahunche, aur bikna usse pehle hua, isliye 'had' aur third form: 'had sold'.",
+   "wrong": {
+    "A": "'have sold' past ko abhi se jodta hai. Yahan dono kaam past mein hain, isliye 'had'.",
+    "C": "'sell' abhi ki aadat ke liye hai. Yeh kahani past mein hui, hamare pahunchne se pehle.",
+    "D": "'are selling' ka matlab abhi, par yeh kahani past mein hui."
+   }
+  },
+  "8": {
+   "why": "'Last week' khatam ho chuka samay hai, isliye past form: 'bought'. 'Have bought' iske saath nahin lagta.",
+   "wrong": {
+    "A": "'have bought' 'last week' ke saath nahin lagta. Khatam hue samay ke liye past form: 'bought'.",
+    "B": "'am buying' ka matlab abhi, par 'last week' past mein hai.",
+    "D": "'buy' abhi ki aadat ke liye hai. 'Last week' ke saath past form chahiye: 'bought'."
+   }
+  },
+  "9": {
+   "why": "'Right now' batata hai ki kaam isi pal chal raha hai, isliye 'is' aur '-ing' form: 'is installing'.",
+   "wrong": {
+    "B": "'installs' aadat ke liye hai. 'Right now' ka matlab isi pal ho raha hai.",
+    "C": "'installed' past form hai, par 'right now' isi pal ki baat hai."
+   }
+  },
+  "10": {
+   "why": "'In 2010' khatam ho chuka samay hai, isliye past form: 'opened'.",
+   "wrong": {
+    "A": "'has opened' 'in 2010' ke saath nahin lagta. Khatam hue saal ke liye past form: 'opened'.",
+    "B": "'opens' abhi ki aadat ke liye hai, par '2010' past mein hai.",
+    "D": "'is opening' abhi ya plan ke liye hai, par '2010' beet chuka hai."
+   }
+  },
+  "11": {
+   "why": "'Know' dimaag ki ek state hai, koi kaam nahin, isliye 'now' ke saath bhi '-ing' nahin lagta: 'I know'.",
+   "wrong": {
+    "A": "'know' ek state hai, chalta hua kaam nahin, isliye 'am knowing' nahin bolte.",
+    "C": "'knowing' akela action word nahin ban sakta. 'I' ke saath bas 'know' bolo."
+   }
+  },
+  "12": {
+   "why": "'Two days ago' khatam ho chuka samay hai, isliye 'have' hatao aur past form lagao: I updated.",
+   "wrong": {
+    "B": "'updated' past form ke roop mein theek hai. Dikkat uske pehle wale word mein hai.",
+    "C": "'phone' theek hai: tumne usi ko update kiya. Action ki shuruaat dekho.",
+    "D": "'days' theek hai: 'two days ago' khatam hua samay hai. Action words dekho."
+   }
+  },
+  "13": {
+   "why": "'Was' past mein chal raha kaam dikhata hai, isliye uske baad verb mein '-ing' chahiye: 'was installing'.",
+   "wrong": {
+    "A": "'was' theek hai: yeh past mein chal raha kaam dikhata hai. Agla word dekho.",
+    "C": "'laptop' theek hai: wahi band hua. 'was' ke baad wala word dekho.",
+    "D": "'shut' yahan sahi past form hai: shut down. 'was' ke baad wala word dekho."
+   }
+  },
+  "14": {
+   "why": "'Since she was twelve' past ko abhi se jodta hai, isliye 'has' aur third form: 'has loved'.",
+   "wrong": {
+    "A": "'loves' sirf abhi ki baat karta hai. 'Since' ke saath 'has' chahiye: 'has loved'.",
+    "B": "'love' ek feeling hai, isliye '-ing' nahin, aur 'since' ke saath 'has' chahiye: 'has loved'."
+   }
+  },
+  "15": {
+   "why": "Update app kholne se pehle ho gaya tha, dono past mein, isliye 'had' aur third form: 'had updated'.",
+   "wrong": {
+    "B": "'has' past ko abhi se jodta hai, par 'opened' poori kahani ko past mein rakhta hai.",
+    "C": "'was' yahan 'updated itself' ke saath nahin lagta. Pehle wale kaam ke liye 'had' lagao."
+   }
+  },
+  "16": {
+   "why": "'Next month' future mein hai, isliye 'will' aur simple form: 'will launch'.",
+   "wrong": {
+    "A": "'launched' past form hai, par 'next month' abhi aaya nahin.",
+    "B": "'has launched' past aur abhi ki baat karta hai, 'next month' ki nahin.",
+    "C": "'will' ke baad verb mein '-s' nahin lagta: 'will launch'."
+   }
+  },
+  "17": {
+   "why": "'Tomorrow' future mein hai, isliye 'will' aur simple form: 'will send'.",
+   "wrong": {
+    "A": "'sent' past form hai, par 'tomorrow' abhi aaya nahin.",
+    "B": "'have sent' past aur abhi ki baat hai, 'tomorrow' ki nahin."
+   }
+  },
+  "18": {
+   "why": "'At the moment' batata hai ki abhi kuch chal raha hai, isliye 'am' aur '-ing' form: 'am working'.",
+   "wrong": {
+    "A": "'worked' past form hai, par 'at the moment' abhi ki baat hai.",
+    "C": "'working' akela action word nahin ban sakta. 'I' ke saath iske pehle 'am' chahiye."
+   }
+  },
+  "19": {
+   "why": "'Have worked' past ko abhi se jodta hai, isliye yeh 'so far' ke saath jaata hai, khatam hue samay ke saath nahin.",
+   "wrong": {
+    "A": "'last year' khatam ho chuka samay hai. Iske saath 'I worked' bolo, 'I have worked' nahin.",
+    "C": "'in 2021' khatam ho chuka samay hai, isliye 'worked' chahiye, 'have worked' nahin."
+   }
+  },
+  "20": {
+   "why": "'For three years now' past ko abhi se jodta hai, isliye 'have' aur third form: 'have worked'.",
+   "wrong": {
+    "A": "'work' se pata nahin chalta kitne samay se. 'For three years now' ke saath 'have worked' lagao.",
+    "B": "'am working' isi pal ke liye hai. Abhi tak kitne samay se, uske liye 'have worked'.",
+    "C": "'worked' ka matlab kaam khatam. 'Now' batata hai ki abhi bhi chal raha hai."
+   }
+  },
+  "21": {
+   "why": "Padhna interview shuru hone se pehle hua, dono past mein, isliye 'have' nahin, 'had': I had read.",
+   "wrong": {
+    "A": "'started' theek hai: interview ke liye past form hai. Doosra kaam dekho.",
+    "C": "'read' third form ke roop mein theek hai. Dikkat uske pehle wale word mein hai.",
+    "D": "'company' theek hai: tumne uske baare mein padha. 'read' ke pehle wala word dekho."
+   }
+  },
+  "22": {
+   "why": "'Called' kahani ko past mein rakhta hai, isliye waiting ke saath 'am' nahin, 'was' chahiye: I was waiting.",
+   "wrong": {
+    "A": "'called' sahi past form hai. Doosra kaam dekho.",
+    "B": "'me' theek hai: batata hai kisko call kiya. 'waiting' ke pehle wala word dekho.",
+    "D": "'outside' theek hai: batata hai kahan. waiting ke pehle wala word dekho."
+   }
+  },
+  "23": {
+   "why": "Discussion mere pahunchne se pehle shuru ho gaya, dono past mein, isliye 'had' aur third form: 'had started'.",
+   "wrong": {
+    "A": "'has started' past ko abhi se jodta hai. Yahan dono kaam past mein hain, isliye 'had'.",
+    "B": "'starts' aadat ya timetable ke liye hai, past ki kahani ke liye nahin.",
+    "C": "'was' 'start' ke saath nahin lagta. Pehle wale kaam ke liye 'had started' lagao."
+   }
+  },
+  "24": {
+   "why": "'Two years ago' khatam ho chuka samay hai, isliye past form: 'joined'.",
+   "wrong": {
+    "B": "'have joined' 'ago' ke saath nahin lagta. Khatam hue samay ke liye past form: 'joined'.",
+    "C": "'am joining' abhi ya plan ke liye hai, par 'ago' past ki taraf ishaara karta hai.",
+    "D": "'join' abhi ki aadat ke liye hai. 'Two years ago' ke saath past form: 'joined'."
+   }
+  },
+  "25": {
+   "why": "Yeh ek fact hai jo hamesha sach hai, isliye simple form aur '-s': 'boils'.",
+   "wrong": {
+    "A": "'is boiling' ka matlab isi pal. Hamesha sach rehne wale fact ke liye 'boils'.",
+    "B": "'boiled' past form hai. Fact har baar sach hota hai, isliye 'boils'."
+   }
+  },
+  "26": {
+   "why": "'Look outside!' batata hai ki abhi ho raha hai, isliye 'is' aur '-ing' form: 'is raining'.",
+   "wrong": {
+    "B": "'rains' aadat ya fact ke liye hai. 'Look outside!' ka matlab abhi.",
+    "C": "'rained' past form hai, par 'Look outside!' isi pal ki baat hai."
+   }
+  },
+  "27": {
+   "why": "'In July 2023' khatam ho chuka samay hai, isliye past form: 'launched'.",
+   "wrong": {
+    "B": "'has launched' 'July 2023' ke saath nahin lagta. Khatam hue samay ke liye 'launched'.",
+    "C": "'launches' abhi ki aadat ke liye hai, par 'July 2023' past mein hai."
+   }
+  },
+  "28": {
+   "why": "'Ten years' samay ki lambai hai, isliye 'since' nahin, 'for' chahiye: 'for ten years'.",
+   "wrong": {
+    "A": "'have' sahi hai: study past mein shuru hui aur abhi bhi chal rahi hai. Time word dekho.",
+    "B": "'studied' 'have' ke baad sahi third form hai. 'ten years' ke pehle wala word dekho.",
+    "C": "'plant' theek hai: woh usi ko study karte hain. Time word dekho."
+   }
+  },
+  "29": {
+   "why": "Experiment chal raha tha jab light gayi, dono past mein, isliye 'were' aur '-ing' form.",
+   "wrong": {
+    "A": "'are doing' abhi ke liye hai, par 'went out' batata hai ki yeh past ki baat hai.",
+    "B": "'doing' akela action word nahin ban sakta. Iske pehle 'were' chahiye.",
+    "C": "'have done' ka matlab kaam poora, par 'while' batata hai ki kaam abhi chal raha tha."
+   }
+  },
+  "30": {
+   "why": "'Has' aur third form, 'since 2015' ke saath, past mein shuru hokar abhi tak chalta hai.",
+   "wrong": {
+    "A": "'studied ... in 2015' ek khatam hue saal ki baat hai, abhi ki nahin.",
+    "C": "'had studied ... before 2015' ek past samay se bhi pehle ki baat hai."
+   }
+  },
+  "31": {
+   "why": "Rang students ke pahunchne se pehle badal gaya, dono past mein, isliye 'had' aur third form: 'had changed'.",
+   "wrong": {
+    "A": "'has changed' abhi se jodta hai, par 'reached' poori kahani ko past mein rakhta hai.",
+    "B": "'changes' abhi ki aadat ya fact ke liye hai, past ki kahani ke liye nahin.",
+    "C": "'is changing' ka matlab abhi. Yeh kahani past mein hui."
+   }
+  },
+  "32": {
+   "why": "Yeh hamesha sach rehne wala fact hai, aur 'need' ek state hai, isliye simple form: 'need'.",
+   "wrong": {
+    "A": "'need' ek state hai, chalta hua kaam nahin, isliye '-ing' nahin lagta.",
+    "B": "'-s' ek cheez ke liye hai. Plants ek se zyada hain, isliye 'need' bolo.",
+    "D": "'need' mein '-ing' nahin lagta, aur plants ek se zyada hain, isliye 'is' nahin."
+   }
+  },
+  "33": {
+   "why": "'Every evening' aadat batata hai, isliye simple form, aur ek insaan ke liye '-s': 'practises'.",
+   "wrong": {
+    "B": "'is practising' ka matlab abhi. 'Every evening' aadat hai.",
+    "C": "'practise' 'I', 'you', 'we', 'they' ke liye hai. Harpreet ek insaan hai, isliye '-s' lagao."
+   }
+  },
+  "34": {
+   "why": "'Listen!' batata hai ki abhi ho raha hai, isliye 'is' aur '-ing' form: 'is cheering'.",
+   "wrong": {
+    "A": "'cheers' aadat ke liye hai. 'Listen!' ka matlab isi pal ho raha hai.",
+    "C": "'cheered' past form hai, par 'Listen!' abhi ki baat hai."
+   }
+  },
+  "35": {
+   "why": "'In 2011' khatam ho chuka samay hai, isliye past form: 'won'.",
+   "wrong": {
+    "A": "'has won' 'in 2011' ke saath nahin lagta. Khatam hue saal ke liye past form: 'won'.",
+    "B": "'wins' abhi ki aadat ke liye hai, par '2011' past mein hai."
+   }
+  },
+  "36": {
+   "why": "'Last season' khatam ho chuka samay hai, isliye 'has' hatao aur past form lagao: our captain scored.",
+   "wrong": {
+    "A": "'captain' theek hai: scoring usi ne ki. Action words dekho.",
+    "C": "'scored' sahi past form hai. Dikkat uske pehle wale word mein hai.",
+    "D": "'centuries' theek hai: sau-sau run wale ek se zyada score. 'scored' ke pehle wala word dekho."
+   }
+  },
+  "37": {
+   "why": "'has' ke baad third form lagao: 'has played'. 'Since 2021' tab se abhi tak chalta hai.",
+   "wrong": {
+    "A": "'Kabir' theek hai: wahi player hai. 'has' ke baad wala word dekho.",
+    "B": "'has' sahi hai: since 2021 past ko abhi se jodta hai. Agla word dekho.",
+    "D": "'since' '2021' jaise shuru hone ke point ke saath sahi hai. 'has' ke baad wala word dekho."
+   }
+  },
+  "38": {
+   "why": "'Will play' aur 'next Sunday' dono future ki taraf ishaara karte hain.",
+   "wrong": {
+    "B": "'played ... last Sunday' us match ki baat hai jo ho chuka.",
+    "C": "'have played ... twice' abhi tak ke match ginta hai, future ka match nahin."
+   }
+  },
+  "39": {
+   "why": "Over mere TV on karne se pehle khatam ho gaya, dono past mein, isliye 'had' aur third form: 'had finished'.",
+   "wrong": {
+    "A": "'has already finished' abhi se jodta hai, par 'switched on' kahani ko past mein rakhta hai.",
+    "B": "'finishes' abhi ki aadat ke liye hai. Yeh kahani past mein hai.",
+    "C": "'is finishing' abhi ke liye hai, par kahani past mein hui."
+   }
+  },
+  "40": {
+   "why": "Bowling chal rahi thi jab use chot lagi, dono past mein, isliye 'was' aur '-ing' form: 'was bowling'.",
+   "wrong": {
+    "A": "'is bowling' abhi ke liye hai, par 'hurt' batata hai ki kahani past mein hai.",
+    "B": "'bowling' akela action word nahin ban sakta. Iske pehle 'was' chahiye.",
+    "C": "'has bowled' ka matlab kaam poora, par 'while' batata hai ki kaam chal raha tha."
+   }
+  },
+  "41": {
+   "why": "'Tonight' baad mein hai, aur 'I think' abhi liya faisla dikhata hai, isliye 'will' aur simple form: 'will go'.",
+   "wrong": {
+    "A": "'went' past form hai, par 'tonight' abhi aaya nahin.",
+    "B": "'have gone' past se abhi tak ki baat hai, 'tonight' ki nahin."
+   }
+  },
+  "42": {
+   "why": "'Are' aur '-ing' form isi pal chal raha kaam dikhata hai: 'are studying'.",
+   "wrong": {
+    "B": "'study ... on Sundays' aadat hai, jo baar-baar hoti hai.",
+    "C": "'studied ... yesterday' past ke khatam hue samay ki baat hai."
+   }
+  },
+  "43": {
+   "why": "'Two weeks ago' khatam ho chuka samay hai, isliye past form: 'wrote'.",
+   "wrong": {
+    "A": "'have written' 'ago' ke saath nahin lagta. Khatam hue samay ke liye past form: 'wrote'.",
+    "C": "'write' abhi ki aadat ke liye hai. 'Two weeks ago' ke saath past form: 'wrote'."
+   }
+  },
+  "44": {
+   "why": "Khaana mere pahunchne se pehle ho gaya, dono past mein, isliye 'had': my friends had already eaten.",
+   "wrong": {
+    "A": "'reached' baad wale kaam ke liye sahi past form hai. Doosra kaam dekho.",
+    "B": "'canteen' theek hai: batata hai kahan. 'already' ke pehle wala word dekho.",
+    "D": "'eaten' sahi third form hai. Dikkat 'already' ke pehle wale word mein hai."
+   }
+  },
+  "45": {
+   "why": "'Ever ... been' abhi tak kabhi bhi ke baare mein poochhta hai, isliye 'Have' aur third form: Have you ever been?",
+   "wrong": {
+    "B": "'Did' ke saath simple form aata hai (Did you go?). 'Been' ke pehle 'have' chahiye.",
+    "C": "'Are' 'been' ke saath nahin lagta. Abhi tak kabhi bhi poochhne ke liye 'Have' lagao."
+   }
+  },
+  "46": {
+   "why": "Alarm tab baja jab main beech mein notes le raha tha, isliye 'was' aur '-ing' form: 'was taking'.",
+   "wrong": {
+    "A": "'am taking' abhi ke liye hai, par 'rang' batata hai ki yeh past ki baat hai.",
+    "C": "'take' abhi ki aadat ke liye hai. Alarm past mein baja, lecture ke dauraan."
+   }
+  },
+  "47": {
+   "why": "'Since 2023' past mein shuru hokar abhi tak chalta hai, isliye 'have' aur third form: 'have studied'.",
+   "wrong": {
+    "A": "Hindi 'padh raha hoon' 'am studying' jaisa lagta hai, par 'since' ke saath 'have studied' chahiye.",
+    "B": "'study' aadat ke liye hai. 'Since' ke saath 'have studied' lagao.",
+    "C": "'studied' ka matlab khatam. 'Since' batata hai ki abhi tak chal raha hai."
+   }
+  },
+  "48": {
+   "why": "Lakshmi ne exam khatam hone se pehle answers check kar liye, dono past mein, isliye 'had' aur third form.",
+   "wrong": {
+    "A": "'has checked' abhi se jodta hai, par 'ended' poori kahani ko past mein rakhta hai.",
+    "B": "'checks' abhi ki aadat ke liye hai, past ki kahani ke liye nahin.",
+    "C": "'is checking' ka matlab abhi, par exam past mein khatam hua."
+   }
+  },
+  "49": {
+   "why": "'Right now' batata hai ki isi pal kuch chal raha hai, isliye 'am' aur '-ing' form: 'am attending'.",
+   "wrong": {
+    "A": "'attend' aadat ke liye hai. 'Right now' ke saath 'am attending' chahiye.",
+    "C": "'attended' past form hai, par 'right now' isi pal ki baat hai."
+   }
+  },
+  "50": {
+   "why": "'An hour ago' khatam ho chuka samay hai, isliye past form: 'sent'.",
+   "wrong": {
+    "A": "'has sent' 'ago' ke saath nahin lagta. Khatam hue samay ke liye past form: 'sent'.",
+    "B": "'sends' abhi ki aadat ke liye hai. 'An hour ago' ke saath past form: 'sent'."
+   }
+  },
+  "51": {
+   "why": "'After lunch' aaj thodi der baad hai, isliye 'will' aur simple form: 'will finish'.",
+   "wrong": {
+    "B": "'finished' past form hai, par 'after lunch' abhi aaya nahin.",
+    "C": "'have finished' past se abhi tak ki baat hai, aaj baad ki nahin."
+   }
+  },
+  "52": {
+   "why": "'Yesterday' khatam ho chuka samay hai, isliye 'has' hatao: the meeting ended. 'Missed' pehle se sahi hai.",
+   "wrong": {
+    "A": "'meeting' theek hai: wahi khatam hui. Action words dekho.",
+    "C": "'ended' sahi past form hai. Dikkat uske pehle wale word mein hai.",
+    "D": "'missed' theek hai: yesterday ke liye past form hai. Pehla action dekho."
+   }
+  },
+  "53": {
+   "why": "'Since Monday' past ko abhi se jodta hai, isliye 'has' aur third form: 'has known'.",
+   "wrong": {
+    "A": "'knows' sirf abhi ki baat karta hai. 'Since' ke saath 'has' chahiye: 'has known'.",
+    "B": "'know' mein '-ing' nahin lagta, aur 'since' ke saath 'has' chahiye: 'has known'.",
+    "C": "'knew' khatam hue samay ke liye hai. 'Since' batata hai ki abhi tak chal raha hai."
+   }
+  },
+  "54": {
+   "why": "'While' aur 'went off' past mein chal raha kaam dikhate hain, isliye 'were' aur '-ing' form: 'were giving'.",
+   "wrong": {
+    "B": "'are giving' abhi ke liye hai, par 'went off' batata hai ki yeh past ki baat hai.",
+    "C": "'have given' ka matlab kaam poora, par 'while' batata hai ki kaam abhi chal raha tha."
+   }
+  },
+  "55": {
+   "why": "'Just' batata hai ki kaam abhi-abhi khatam hua aur abhi kaam ka hai, isliye 'have' aur third form: 'have just finished'.",
+   "wrong": {
+    "A": "'finish' aadat ke liye hai. Abhi-abhi hue kaam ke liye 'have just finished' lagao.",
+    "B": "'am finishing' ka matlab kaam abhi chal raha hai, aur 'yesterday' iske saath nahin lagta."
+   }
+  },
+  "56": {
+   "why": "Meena ke das saal mere join karne se pehle ke hain, dono past mein, isliye 'had' aur third form: 'had worked'.",
+   "wrong": {
+    "A": "'has' abhi se jodta hai, par 'joined' kahani ko past mein rakhta hai. 'had' lagao.",
+    "B": "'works' abhi ki baat hai. Kahani tab ki hai jab maine join kiya, past mein.",
+    "C": "'is working' abhi ke liye hai, mere join karne se pehle ke samay ke liye nahin."
+   }
+  },
+  "57": {
+   "why": "'Last Saturday' khatam ho chuka samay hai, isliye past form: 'watched'.",
+   "wrong": {
+    "B": "'have watched' 'last Saturday' ke saath nahin lagta. Khatam hue samay ke liye 'watched'.",
+    "C": "'watch' abhi ki aadat ke liye hai. 'Last Saturday' ke saath past form: 'watched'."
+   }
+  },
+  "58": {
+   "why": "'Turn up the volume!' abhi ki baat dikhata hai, isliye 'is' aur '-ing' form chahiye: 'is playing'.",
+   "wrong": {
+    "A": "'Turn' theek hai: yeh kisi se kuch karne ko kehta hai. Song ka action dekho.",
+    "B": "'song' theek hai: wahi baj raha hai. 'is' ke baad wala word dekho.",
+    "C": "'is' ek song ke liye abhi sahi hai. Agle word mein '-ing' chahiye."
+   }
+  },
+  "59": {
+   "why": "'Love' ek feeling hai, ek state, isliye '-ing' nahin lagta. My sister 'she' hai, isliye: 'loves'.",
+   "wrong": {
+    "A": "'love' ek feeling hai, chalta hua kaam nahin, isliye 'is loving' nahin bolte.",
+    "B": "'loving' akela action word nahin ban sakta. 'loves' bolo."
+   }
+  },
+  "60": {
+   "why": "'Were watching' past mein hai, isliye power ke kaam ko bhi past form chahiye: 'went off'.",
+   "wrong": {
+    "A": "'were' theek hai: 'were watching' past mein chal raha kaam dikhata hai. Aakhri action dekho.",
+    "B": "'watching' 'were' ke baad theek hai. 'power' ke baad wala action word dekho.",
+    "C": "'power' theek hai: wahi gayi. Uske baad wala action word dekho."
+   }
+  },
+  "61": {
+   "why": "'So far' past se abhi tak ginta hai, isliye 'has' aur third form: 'has acted'.",
+   "wrong": {
+    "A": "'acted' khatam hue samay ke liye hai. 'So far' ke saath 'has acted' chahiye.",
+    "C": "'acts' abhi ki aadat ke liye hai. 'So far' ke saath 'has acted' chahiye.",
+    "D": "'is acting' abhi ke liye hai. Abhi tak ginne ke liye 'has acted' lagao."
+   }
+  },
+  "62": {
+   "why": "'Next year' future mein hai, isliye 'will' aur simple form: 'will shoot'.",
+   "wrong": {
+    "A": "'shot' past form hai, par 'next year' abhi aaya nahin.",
+    "B": "'has shot' past se abhi tak ki baat hai, 'next year' ki nahin."
+   }
+  },
+  "63": {
+   "why": "'When I was in Class 10' khatam ho chuka samay hai, isliye past form: 'watched'.",
+   "wrong": {
+    "B": "'have watched' 'when I was in Class 10' jaise khatam hue samay ke saath nahin lagta.",
+    "C": "'am watching' abhi ke liye hai, par 'Class 10' beet chuki hai.",
+    "D": "'watch' abhi ki aadat ke liye hai. Khatam hue samay ke liye 'watched'."
+   }
+  },
+  "64": {
+   "why": "'Had' aur third form do past kaamon mein se pehle wala dikhata hai: gaana pehle khatam hua, phir hum pahunche.",
+   "wrong": {
+    "A": "'when' ke saath 'ended' ka matlab hai ki gaana hamare pahunchte hi ya thodi der baad khatam hua.",
+    "C": "'was ending' ka matlab hai ki hamare pahunchne par gaana aakhri hisse mein tha, khatam nahin hua tha."
+   }
+  },
+  "65": {
+   "why": "'Look!' batata hai ki abhi ho raha hai, isliye 'is' aur '-ing' form: 'is coming'.",
+   "wrong": {
+    "A": "'comes' aadat ya timetable ke liye hai. 'Look!' ka matlab abhi.",
+    "B": "'came' past form hai, par 'Look!' isi pal ki baat hai."
+   }
+  },
+  "66": {
+   "why": "'Last December' khatam ho chuka samay hai, isliye past form: 'went'.",
+   "wrong": {
+    "B": "'have gone' 'last December' ke saath nahin lagta. Khatam hue samay ke liye 'went'.",
+    "C": "'go' abhi ki aadat ke liye hai. 'Last December' ke saath past form: 'went'."
+   }
+  },
+  "67": {
+   "why": "'Tomorrow' future mein hai, isliye 'will' aur simple form: 'will be'.",
+   "wrong": {
+    "A": "'was' past form hai, par 'tomorrow' abhi aaya nahin.",
+    "C": "'has been' past se abhi tak ki baat hai, 'tomorrow' ki nahin."
+   }
+  },
+  "68": {
+   "why": "'have' ke baad third form lagao: Have you ever been to the Golden Temple?",
+   "wrong": {
+    "A": "'Have' sahi hai: 'ever' abhi tak kabhi bhi ke baare mein poochhta hai. Agla action word dekho.",
+    "B": "'ever' theek hai: iska matlab zindagi mein kabhi bhi. Uske baad wala action word dekho.",
+    "D": "'Temple' theek hai: yeh jagah ke naam ka hissa hai. Action word dekho."
+   }
+  },
+  "69": {
+   "why": "Train hamare dinner ke beech mein ruki, dono past mein, isliye 'were' aur '-ing' form.",
+   "wrong": {
+    "A": "'are having' abhi ke liye hai, par 'stopped' batata hai ki kahani past mein hai.",
+    "B": "'have had' ka matlab khatam, par train rukte waqt dinner chal raha tha.",
+    "C": "'having' akela action word nahin ban sakta. Iske pehle 'were' chahiye."
+   }
+  },
+  "70": {
+   "why": "'Since Friday' past mein shuru hokar abhi tak chalta hai, isliye 'have been'.",
+   "wrong": {
+    "A": "'are' sirf abhi ki baat hai. 'Since' ke saath 'have been' lagao.",
+    "B": "'were' ka matlab khatam. 'Since' batata hai ki woh abhi bhi wahan hain.",
+    "C": "'will be' future ke liye hai, par 'since' peeche Friday ki taraf ishaara karta hai."
+   }
+  },
+  "71": {
+   "why": "'Was sleeping' lamba kaam hai, aur 'when' uske beech hua chhota kaam laata hai.",
+   "wrong": {
+    "B": "'since' ke saath 'have' ya 'has' chahiye, jaise 'has slept since morning'.",
+    "C": "'for' samay ki lambai ke saath aata hai, jaise 'for two hours', kisi ghatna ke saath nahin."
+   }
+  },
+  "72": {
+   "why": "'Before this trip' past ka samay hai, aur na dekhna usse bhi pehle tha, isliye 'had' aur third form.",
+   "wrong": {
+    "A": "'has never seen' abhi se jodta hai, par kahani is trip se pehle ki hai.",
+    "C": "'never sees' abhi ki aadat ki baat hai, trip se pehle ke samay ki nahin.",
+    "D": "'is never seeing' abhi ke liye hai, aur yahan 'see' mein '-ing' nahin lagta. Kahani past mein hai."
+   }
+  },
+  "73": {
+   "why": "'Yesterday' khatam ho chuka samay hai, isliye past form: 'spent'.",
+   "wrong": {
+    "A": "'have spent' 'yesterday' ke saath nahin lagta. Khatam hue samay ke liye 'spent'.",
+    "C": "'spend' abhi ki aadat ke liye hai. 'Yesterday' ke saath past form: 'spent'."
+   }
+  },
+  "74": {
+   "why": "'Always' aadat batata hai, isliye simple form, aur ek insaan ke liye '-s': 'pays'.",
+   "wrong": {
+    "A": "'is paying' ka matlab abhi. 'Always' aadat dikhata hai.",
+    "B": "'pay' 'I', 'you', 'we', 'they' ke liye hai. My father 'he' hai, isliye '-s' lagao."
+   }
+  },
+  "75": {
+   "why": "'Right now' batata hai ki isi pal kuch chal raha hai, isliye 'am' aur '-ing' form: 'am checking'.",
+   "wrong": {
+    "B": "'check' aadat ke liye hai. 'Right now' ke saath 'am checking' chahiye.",
+    "C": "'checked' past form hai, par 'right now' isi pal ki baat hai."
+   }
+  },
+  "76": {
+   "why": "'will' ke baad verb ka simple form lagao: 'will pay'.",
+   "wrong": {
+    "A": "'will' sahi hai: 'next month' future mein hai. Uske baad wala word dekho.",
+    "C": "'last' theek hai: iska matlab aakhri EMI. Action word dekho.",
+    "D": "'EMI' theek hai: wahi to bharni hai. 'will' ke baad wala word dekho."
+   }
+  },
+  "77": {
+   "why": "'have' ke baad third form lagao: 'have saved'. 'So far' abhi tak ginta hai.",
+   "wrong": {
+    "A": "'have' sahi hai: 'so far' abhi tak ginta hai. Agla word dekho.",
+    "C": "'rupees' theek hai: yahi bachaya hua paisa hai. 'have' ke baad wala word dekho.",
+    "D": "'far' theek hai: 'so far' ka matlab abhi tak. 'have' ke baad wala word dekho."
+   }
+  },
+  "78": {
+   "why": "'While' past mein chal raha kaam dikhata hai jab bill bhara gaya, isliye 'was' aur '-ing' form.",
+   "wrong": {
+    "B": "'am bargaining' abhi ke liye hai, par 'paid' batata hai ki kahani past mein hai.",
+    "C": "'have bargained' ka matlab kaam poora, par 'while' batata hai ki kaam abhi chal raha tha."
+   }
+  },
+  "79": {
+   "why": "'Have' aur third form past ke kaam ko abhi se jodta hai: bachaya hua paisa abhi kaam ka hai.",
+   "wrong": {
+    "A": "'saved ... last year' khatam hue samay ki baat hai, abhi se juda nahin.",
+    "B": "'had saved ... before the wedding' ek past samay se bhi pehle ki baat hai."
+   }
+  },
+  "80": {
+   "why": "Sale mere app kholne se pehle khatam ho gayi, dono past mein, isliye 'had' aur third form: 'had ended'.",
+   "wrong": {
+    "A": "'has ended' abhi se jodta hai, par 'opened' kahani ko past mein rakhta hai.",
+    "B": "'ends' aadat ya timetable ke liye hai, past ki kahani ke liye nahin.",
+    "C": "'is ending' abhi ke liye hai, par kahani past mein hui."
+   }
+  },
+  "81": {
+   "why": "'Every morning' aadat batata hai, isliye simple form, aur ek insaan ke liye '-es': 'does'.",
+   "wrong": {
+    "B": "'is doing' ka matlab abhi. 'Every morning' aadat hai.",
+    "C": "'do' 'I', 'you', 'we', 'they' ke liye hai. Grandpa 'he' hai, isliye 'does' bolo."
+   }
+  },
+  "82": {
+   "why": "'Now' batata hai ki isi pal kuch chal raha hai, isliye 'am' aur '-ing' form: 'am running'.",
+   "wrong": {
+    "A": "'run' aadat ke liye hai. 'I can't talk now' batata hai ki isi pal ho raha hai.",
+    "B": "'ran' past form hai, par 'now' isi pal ki baat hai."
+   }
+  },
+  "83": {
+   "why": "'Last Sunday' khatam ho chuka samay hai, isliye past form: 'ran'.",
+   "wrong": {
+    "A": "'has run' 'last Sunday' ke saath nahin lagta. Khatam hue samay ke liye 'ran'.",
+    "B": "'runs' abhi ki aadat ke liye hai. 'Last Sunday' ke saath past form: 'ran'."
+   }
+  },
+  "84": {
+   "why": "'Did' pehle se past dikhata hai, isliye action word simple rehta hai: Did you sleep well?",
+   "wrong": {
+    "A": "'Did' sahi hai: 'last night' past mein hai. Agla action word dekho.",
+    "C": "'well' theek hai: batata hai kaisi neend aayi. Action word dekho.",
+    "D": "'night' theek hai: 'last night' khatam hua samay hai. Action word dekho."
+   }
+  },
+  "85": {
+   "why": "'For six months now' past ko abhi se jodta hai, isliye 'has' aur third form: 'hasn't eaten'.",
+   "wrong": {
+    "A": "'doesn't eat' se pata nahin chalta kitne samay se. 'For six months now' ke saath 'hasn't eaten'.",
+    "B": "'didn't eat' ka matlab baat khatam. 'Now' batata hai ki abhi bhi sach hai.",
+    "C": "'isn't eating' isi pal ke liye hai. Abhi tak kitne samay se, uske liye 'hasn't eaten'."
+   }
+  },
+  "86": {
+   "why": "Ankle mein chot lagna khelte-khelte beech mein hua chhota, achaanak kaam tha, isliye past form: 'hurt'.",
+   "wrong": {
+    "B": "'was hurting' lambe chal rahe kaam ke liye hai. Achaanak lagi chot ke liye 'hurt'.",
+    "C": "'hurts' abhi ke 'he', 'she', 'it' ke liye hai, par 'was playing' kahani ko past mein rakhta hai."
+   }
+  },
+  "87": {
+   "why": "'Have you ever' aur third form zindagi mein abhi tak kabhi bhi ke baare mein poochhta hai.",
+   "wrong": {
+    "B": "'Did ... last year' sirf ek khatam hue saal ke baare mein poochhta hai.",
+    "C": "'Are you running' abhi ya plan ke baare mein poochhta hai, poori zindagi ke baare mein nahin."
+   }
+  },
+  "88": {
+   "why": "'Since morning' past se abhi tak chalta hai, isliye 'has' aur third form: 'has had'.",
+   "wrong": {
+    "A": "'is having' 'since' ke saath beemari ke liye nahin lagta. 'Since' ke saath 'has had' chahiye.",
+    "B": "'has a headache' sirf abhi ki baat hai. 'Since' ke saath 'has had' chahiye.",
+    "C": "'had' ka matlab khatam. 'Since' batata hai ki abhi tak chal raha hai."
+   }
+  },
+  "89": {
+   "why": "'Every year' aadat batata hai, aur farmers ek se zyada hain, isliye bina '-s' ka simple form: 'plant'.",
+   "wrong": {
+    "A": "'-s' ek insaan ya cheez ke liye hai. Farmers ek se zyada hain, isliye 'plant' bolo.",
+    "B": "'are planting' ka matlab abhi. 'Every year' aadat dikhata hai."
+   }
+  },
+  "90": {
+   "why": "'Look!' batata hai ki abhi ho raha hai, isliye 'are' aur '-ing' form: 'are eating'.",
+   "wrong": {
+    "A": "'eat' aadat ke liye hai. 'Look!' ka matlab isi pal ho raha hai.",
+    "C": "'ate' past form hai, par 'Look!' abhi ki baat hai."
+   }
+  },
+  "91": {
+   "why": "'Last year' khatam ho chuka samay hai, isliye past form: 'came'.",
+   "wrong": {
+    "A": "'has come' 'last year' ke saath nahin lagta. Khatam hue samay ke liye 'came'.",
+    "C": "'comes' abhi ki aadat ke liye hai. 'Last year' ke saath past form: 'came'."
+   }
+  },
+  "92": {
+   "why": "'Last Diwali' khatam ho chuka samay hai, isliye 'have' hatao aur past form lagao: My uncle sold.",
+   "wrong": {
+    "A": "'uncle' theek hai: becha unhone hi. Action words dekho.",
+    "C": "'sold' 'last Diwali' ke liye sahi past form hai. Uske pehle wala word dekho.",
+    "D": "'tractor' theek hai: unhone wahi becha. Action ki shuruaat dekho."
+   }
+  },
+  "93": {
+   "why": "'For three generations' past se abhi tak chalta hai, isliye 'has' aur third form: 'has owned'.",
+   "wrong": {
+    "B": "'owns' se pata nahin chalta kitne samay se. Abhi tak ke samay ke liye 'has owned'.",
+    "C": "'own' ek state hai, isliye '-ing' nahin lagta, aur abhi tak ke samay ke liye 'has owned' chahiye."
+   }
+  },
+  "94": {
+   "why": "'Were' past mein chal raha kaam dikhata hai, isliye uske baad verb mein '-ing' chahiye: 'were harvesting'.",
+   "wrong": {
+    "A": "'farmers' theek hai: harvesting unhone ki. 'were' ke baad wala word dekho.",
+    "B": "'were' past mein farmers ke liye sahi hai. Agla word dekho.",
+    "D": "'rain' theek hai: wahi shuru hui. 'were' ke baad wala word dekho."
+   }
+  },
+  "95": {
+   "why": "Bachhda vet ke aane se pehle khada ho gaya, dono past mein, isliye 'had' aur third form: 'had stood'.",
+   "wrong": {
+    "A": "'has stood' abhi se jodta hai, par 'arrived' kahani ko past mein rakhta hai.",
+    "B": "'stands' abhi ki aadat ke liye hai, past ki kahani ke liye nahin.",
+    "C": "'is standing' abhi ke liye hai, par vet past mein aaye."
+   }
+  },
+  "96": {
+   "why": "'Had' aur third form pehle wala kaam dikhata hai: beej bona khatam hua, phir baarish aayi.",
+   "wrong": {
+    "B": "'were sowing' ka matlab hai ki baarish aayi tab hum beech mein beej bo rahe the.",
+    "C": "'when' ke saath 'sowed' ka matlab hai ki humne baarish aane ke baad beej boye."
+   }
+  }
+ }
+}

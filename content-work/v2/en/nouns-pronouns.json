@@ -1,0 +1,2041 @@
+{
+ "id": "nouns-pronouns",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "A noun is a word that names a person, place, thing or idea: 'Riya', 'Delhi', 'book', 'happiness'. The name of one particular person, place, day, month, festival or language starts with a capital letter: 'Riya', 'Pune', 'Monday', 'March', 'Diwali', 'Hindi'."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "A pronoun is a short word we use so we don't repeat a noun: Arjun plays cricket. He plays every day. Use 'he' for a man or boy, 'she' for a woman or girl, 'it' for a thing or animal, and 'they' for more than one. Hindi uses 'woh' for all of them, but English chooses."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "The person doing the action, before the verb, is 'I', 'he', 'she', 'we' or 'they'. The person who gets the action, after the verb or after words like 'to', 'with' and 'for', is 'me', 'him', 'her', 'us' or 'them': She called me. Come with us. ('You' and 'it' stay the same.)"
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "I / he / she / we / they + called + me / him / her / us / them → We called her last night."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To say whose, put 'my', 'your', 'his', 'her', 'its', 'our' or 'their' before a noun: 'my phone', 'their house'. When no noun comes after, use 'mine', 'yours', 'his', 'hers', 'ours' or 'theirs': The phone is mine. These words never take an apostrophe."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "my / your / his / her / its / our / their + phone, bag, book → Her bag is red."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "mine / yours / his / hers / ours / theirs (nothing after) → The red bag is hers."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Arjun is my brother. He plays cricket with me."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "My sister lives in Kolkata. She works in a bank."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "This pen is not yours. It is hers."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Riya called us, and we met her at the metro station."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't use 'me' for the person doing the action. Say 'Riya and I went to the market', not 'Me and Riya went'. After 'to' or 'with', say 'me': 'He gave sweets to Riya and me.' Test it alone: 'I went', 'to me'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Its' (no apostrophe) means 'of it': The dog wagged its tail. 'It's' means 'it is': It's raining."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? My friend Riya lives in delhi.",
+   "options": [
+    "friend",
+    "delhi",
+    "lives"
+   ],
+   "answer": "B",
+   "why": "'Delhi' is the name of one particular city, so it starts with a capital letter, just like 'Riya'.",
+   "wrong": {
+    "A": "'friend' is an ordinary word, not a name, so it keeps a small letter.",
+    "C": "'lives' is an action word, not a name. Look for the name of a place."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun is tall. ___ plays basketball.",
+   "options": [
+    "He",
+    "Him",
+    "His"
+   ],
+   "answer": "A",
+   "why": "The blank is the person doing the action ('plays'), and Arjun is a boy, so we use 'He'.",
+   "wrong": {
+    "B": "'Him' is for the person who gets an action (I saw him). Here Arjun does the action.",
+    "C": "'His' says whose and needs a noun after it ('his ball'). Here we need the doer."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Please give ___ the book. I want to read it.",
+   "options": [
+    "I",
+    "me",
+    "my",
+    "mine"
+   ],
+   "answer": "B",
+   "why": "The blank comes right after the verb 'give' and is the person who gets the book, so we use 'me'.",
+   "wrong": {
+    "A": "'I' is only for the doer, before a verb (I read). After 'give', say 'me'.",
+    "C": "'my' needs a noun after it ('my book'). Here the blank is the person who gets the book.",
+    "D": "'mine' means 'my thing' (The book is mine). After 'give', we need the person: 'me'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya lost ___ phone in the metro.",
+   "options": [
+    "she",
+    "hers",
+    "her",
+    "herself"
+   ],
+   "answer": "C",
+   "why": "A noun ('phone') comes right after the blank, so we use 'her' to say whose phone it is.",
+   "wrong": {
+    "A": "'she' does an action, as in 'she lost'. Before the noun 'phone', use 'her'.",
+    "B": "'hers' stands alone with no noun after it (The phone is hers). Here phone comes next.",
+    "D": "'herself' is for doing something to your own self (she hurt herself). Before 'phone', use 'her'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "This bag is not mine. It is ___.",
+   "options": [
+    "you",
+    "your",
+    "yours"
+   ],
+   "answer": "C",
+   "why": "No noun comes after the blank, just like 'mine', so we use the word that stands alone: 'yours'.",
+   "wrong": {
+    "A": "'you' is the person, not the owner's thing. 'It is yours' means it belongs to you.",
+    "B": "'your' needs a noun after it ('your bag'). With nothing after it, say 'yours'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "We are going to the market. Do you want to come with ___?",
+   "options": [
+    "us",
+    "we",
+    "our",
+    "ours"
+   ],
+   "answer": "A",
+   "why": "After 'with', we use the word for the people who get the action, so we say come with 'us'.",
+   "wrong": {
+    "B": "'we' does the action, before a verb (we are going). After 'with', say 'us'.",
+    "C": "'our' needs a noun after it ('our car'). After 'with', we need 'us'.",
+    "D": "'ours' means 'our thing' (The car is ours). After 'with', say 'us'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The dog is wagging ___ tail.",
+   "options": [
+    "it's",
+    "its",
+    "it",
+    "itself"
+   ],
+   "answer": "B",
+   "why": "The tail belongs to the dog and a noun ('tail') follows, so we use 'its', with no apostrophe.",
+   "wrong": {
+    "A": "'it's' is short for 'it is'. 'It is tail' makes no sense, so use 'its'.",
+    "C": "'it' is the dog itself. To say whose tail, use 'its'.",
+    "D": "'itself' is for doing something to your own self (it hurt itself). Before 'tail', use 'its'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Me and Arjun went to the match.",
+    "Arjun and me went to the match.",
+    "Arjun and I went to the match.",
+    "Arjun and my went to the match."
+   ],
+   "answer": "C",
+   "why": "Arjun and the speaker do the action ('went'), so we use 'I', and we put the other person first.",
+   "wrong": {
+    "A": "'Me' can't do the action. Use 'I', and put the other person first.",
+    "B": "'me' is for the person who gets an action. Test it alone: 'me went' sounds odd.",
+    "D": "'my' needs a noun after it ('my friend'). Here we need the doer: 'I'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'yeh kitaab hamari hai'?",
+   "options": [
+    "This book is us.",
+    "This book is our.",
+    "This book is ours.",
+    "This book is we."
+   ],
+   "answer": "C",
+   "why": "'Hamari' has no noun after it here, so English uses 'ours', the word that stands alone.",
+   "wrong": {
+    "A": "'us' is the people who get an action ('call us'). For whose book, use 'ours'.",
+    "B": "'our' needs a noun after it ('our book'). At the end, say 'ours'.",
+    "D": "'we' does an action (we read). To say whose, use 'ours'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Their house is bigger than our.",
+    "Their house is bigger than ours.",
+    "Theirs house is bigger than ours.",
+    "There house is bigger than ours."
+   ],
+   "answer": "B",
+   "why": "'Their' comes before the noun 'house'. At the end, with no noun after it, 'ours' means 'our house'.",
+   "wrong": {
+    "A": "'our' needs a noun after it. At the end of the sentence, say 'ours'.",
+    "C": "'Theirs' stands alone. Before the noun 'house', use 'Their'.",
+    "D": "'There' means at that place. For whose house, spell it 'Their'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Those sweets are her, not mine.",
+   "options": [
+    "Those",
+    "sweets",
+    "her",
+    "mine"
+   ],
+   "answer": "C",
+   "why": "Nothing comes after 'her', so we need the word that stands alone, like 'mine': Those sweets are hers.",
+   "wrong": {
+    "A": "'Those' is fine: it points to the sweets over there. Look at the word after 'are'.",
+    "B": "'sweets' is fine: it is what we are talking about. Look at the word after 'are'.",
+    "D": "'mine' is fine: it stands alone with no noun after it. Check the word before it."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The teacher gave the prize to Riya and I.",
+   "options": [
+    "teacher",
+    "gave",
+    "Riya",
+    "I"
+   ],
+   "answer": "D",
+   "why": "After 'to', we use the word for the person who gets something: 'to Riya and me'. Test it: 'to me'.",
+   "wrong": {
+    "A": "'teacher' is fine: the teacher does the action. Look at the words after 'to'.",
+    "B": "'gave' is fine: it is the past form of 'give'. Look at the end of the sentence.",
+    "C": "'Riya' is fine. Take her away and test: 'gave the prize to I' sounds odd."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'usne mujhe apni cycle di' (he = Arjun)?",
+   "options": [
+    "He gave me his bicycle.",
+    "He gave I his bicycle.",
+    "Him gave me his bicycle.",
+    "He gave me him bicycle."
+   ],
+   "answer": "A",
+   "why": "'He' does the action, 'me' is the person who gets the bicycle, and 'his' comes before the noun 'bicycle'.",
+   "wrong": {
+    "B": "'I' is only for the doer. After 'gave', the person who gets it is 'me'.",
+    "C": "'Him' can't do the action. Before 'gave', use 'He'.",
+    "D": "'him' is for the person who gets an action. Before 'bicycle', use 'his'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Arjun has a new bat. Is this bat ___ or yours?",
+   "options": [
+    "he",
+    "him",
+    "he's",
+    "his"
+   ],
+   "answer": "D",
+   "why": "Nothing comes after the blank, like 'yours'. For Arjun, the word that stands alone is 'his'.",
+   "wrong": {
+    "A": "'he' does an action (he plays). To say whose bat, use 'his'.",
+    "B": "'him' gets an action (give it to him). To say whose bat, use 'his'.",
+    "C": "'he's' is short for 'he is'. 'Is this bat he is' makes no sense."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Arjun's sister and him are coming to our house for chai.",
+   "options": [
+    "sister",
+    "him",
+    "our",
+    "chai"
+   ],
+   "answer": "B",
+   "why": "Arjun's sister and he are doing the action ('are coming'), so we need 'he', not 'him'.",
+   "wrong": {
+    "A": "'sister' is fine: Arjun's sister is one of the people coming. Look at the word after 'and'.",
+    "C": "'our' is fine: it comes before the noun 'house'. Check the word after 'and'.",
+    "D": "'chai' is fine: it says why they are coming. Look at the word after 'and'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "My mother is cooking dal. ___ adds the salt at the end.",
+   "options": [
+    "She",
+    "He",
+    "Her"
+   ],
+   "answer": "A",
+   "why": "My mother is a woman, and she does the action ('adds'), so we use 'She'.",
+   "wrong": {
+    "B": "'He' is for a man or boy. Hindi 'woh' fits both, but English says 'she' for a woman.",
+    "C": "'Her' is for whose ('her dal') or for getting an action ('help her'). Here she does the action."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Imran made hot chai for ___ this morning.",
+   "options": [
+    "us",
+    "we",
+    "our"
+   ],
+   "answer": "A",
+   "why": "After 'for', we use the word for the people who get something, so Imran made chai for 'us'.",
+   "wrong": {
+    "B": "'we' does the action, before a verb (we drank it). After 'for', say 'us'.",
+    "C": "'our' needs a noun after it ('our guests'). After 'for', we need 'us'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "This steel tiffin is not mine. Is it ___?",
+   "options": [
+    "your",
+    "yours",
+    "you"
+   ],
+   "answer": "B",
+   "why": "Nothing comes after the blank, just like 'mine', so we use the word that stands alone: 'yours'.",
+   "wrong": {
+    "A": "'your' needs a noun after it ('your tiffin'). At the end, say 'yours'.",
+    "C": "'you' is the person, not the owner's thing. To ask whose, use 'yours'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Aarav and me cooked rajma for our parents.",
+   "options": [
+    "Aarav",
+    "me",
+    "cooked",
+    "our"
+   ],
+   "answer": "B",
+   "why": "Aarav and the speaker do the action ('cooked'), so we need 'I', not 'me': Aarav and I cooked.",
+   "wrong": {
+    "A": "'Aarav' is fine: he is one of the cooks. Look at the word after 'and'.",
+    "C": "'cooked' is fine: it is the past form of 'cook'. Check the word before it.",
+    "D": "'our' is fine: it comes before the noun 'parents'. Look at the people doing the cooking."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The pressure cooker is old, but ___ whistle still works.",
+   "options": [
+    "its",
+    "it's",
+    "it"
+   ],
+   "answer": "A",
+   "why": "The whistle belongs to the cooker and a noun follows, so we use 'its', with no apostrophe.",
+   "wrong": {
+    "B": "'it's' is short for 'it is'. 'It is whistle' makes no sense here.",
+    "C": "'it' is the cooker itself. To say whose whistle, use 'its'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word needs a capital letter? My aunt runs a dosa stall in chennai.",
+   "options": [
+    "aunt",
+    "dosa",
+    "chennai"
+   ],
+   "answer": "C",
+   "why": "'Chennai' is the name of one particular city, so it needs a capital 'C'. 'Aunt', 'dosa' and 'stall' are ordinary words.",
+   "wrong": {
+    "A": "'aunt' is an ordinary word here, not her name, so it keeps a small letter.",
+    "B": "'dosa' is a kind of food, an ordinary thing, so it keeps a small letter."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Grandma gave the first laddoo to my cousin and ___.",
+   "options": [
+    "I",
+    "me",
+    "mine"
+   ],
+   "answer": "B",
+   "why": "After 'to', we use the word for the person who gets something. Test it alone: to me, not to I.",
+   "wrong": {
+    "A": "'I' is only for the doer. Drop 'my cousin and' and test: 'gave it to I' sounds odd.",
+    "C": "'mine' means 'my thing' (The laddoo is mine). After 'to', we need the person: 'me'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? The new restaurant near our college is famous for it's biryani.",
+   "options": [
+    "new",
+    "our",
+    "famous",
+    "it's"
+   ],
+   "answer": "D",
+   "why": "The biryani belongs to the restaurant, so we need 'its', with no apostrophe. It's means 'it is'.",
+   "wrong": {
+    "A": "'new' is fine: it describes the restaurant. Look at the word before 'biryani'.",
+    "B": "'our' is fine: it comes before the noun 'college'. Look at the word before 'biryani'.",
+    "C": "'famous' is fine: it says what people think of it. Check the word before 'biryani'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My sister fixed my laptop, and I thanked ___.",
+   "options": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "answer": "A",
+   "why": "The blank gets the thanks, right after the verb 'thanked', so we use 'her', not 'she'.",
+   "wrong": {
+    "B": "'she' does an action, before a verb (she fixed it). After 'thanked', say 'her'.",
+    "C": "'hers' means 'her thing' (The laptop is hers). After 'thanked', we need 'her'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? The new phone comes out on friday.",
+   "options": [
+    "phone",
+    "friday",
+    "new"
+   ],
+   "answer": "B",
+   "why": "'Friday' is the name of a particular day, and day names always start with a capital: 'Friday'.",
+   "wrong": {
+    "A": "'phone' is an ordinary thing, not a name, so it keeps a small letter.",
+    "C": "'new' only describes the phone. It is not a name, so no capital."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Rahul and Joseph are coding a game. ___ want to finish it by Sunday.",
+   "options": [
+    "He",
+    "They",
+    "Them"
+   ],
+   "answer": "B",
+   "why": "Rahul and Joseph are two people, and they do the action ('want'), so we use 'They'.",
+   "wrong": {
+    "A": "'He' is for one man or boy. Rahul and Joseph are two people, so use 'They'.",
+    "C": "'Them' is for people who get an action ('call them'). Here they do the action."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meera sent I the link to the online coding class.",
+   "options": [
+    "Meera",
+    "sent",
+    "I",
+    "link"
+   ],
+   "answer": "C",
+   "why": "The speaker gets the link, right after the verb 'sent', so we need 'me': Meera sent me the link.",
+   "wrong": {
+    "A": "'Meera' is fine: she does the sending. Look at the word after 'sent'.",
+    "B": "'sent' is fine: it is the past form of 'send'. Check the word after it.",
+    "D": "'link' is fine: it is what Meera sent. Look at the person who gets it."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "This charger belongs to the twins. It's ___.",
+   "options": [
+    "theirs",
+    "their",
+    "them"
+   ],
+   "answer": "A",
+   "why": "Nothing comes after the blank, so we use 'theirs', which stands alone and means 'their charger'.",
+   "wrong": {
+    "B": "'their' needs a noun after it ('their charger'). At the end, say 'theirs'.",
+    "C": "'them' means the twins themselves, not their thing. To say whose, use 'theirs'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My phone is old, but it's battery lasts all day.",
+    "My phone is old, but its battery lasts all day.",
+    "My phone is old, but it battery lasts all day."
+   ],
+   "answer": "B",
+   "why": "The battery belongs to the phone, so before the noun 'battery' we use 'its', with no apostrophe.",
+   "wrong": {
+    "A": "'it's' means 'it is'. 'It is battery lasts' makes no sense, so use 'its'.",
+    "C": "'it' is the phone itself. To show whose battery, use 'its'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Priya and Fatima showed Ananya and I their new AI app.",
+   "options": [
+    "Priya",
+    "I",
+    "their",
+    "app"
+   ],
+   "answer": "B",
+   "why": "Ananya and the speaker get shown the app, after the verb 'showed', so we need 'me': Ananya and me.",
+   "wrong": {
+    "A": "'Priya' is fine: she is one of the people showing the app. Look after 'showed'.",
+    "C": "'their' is fine: the app belongs to Priya and Fatima. Look at the people after 'showed'.",
+    "D": "'app' is fine: it is what they showed. Look at the people after 'showed'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "My laptop broke, so my friend Anjali let me use ___.",
+   "options": [
+    "hers",
+    "she",
+    "her"
+   ],
+   "answer": "A",
+   "why": "No noun comes after the blank, so we need the word that stands alone: 'hers', meaning 'her laptop'.",
+   "wrong": {
+    "B": "'she' does an action, before a verb (she said yes). After 'use', she can't fit.",
+    "C": "'her' alone means the friend herself. To mean 'her laptop' with no noun after, say 'hers'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR manager asked ___ about my last job.",
+   "options": [
+    "I",
+    "me",
+    "my"
+   ],
+   "answer": "B",
+   "why": "The blank gets the question, right after the verb 'asked', so we use 'me', not 'I'.",
+   "wrong": {
+    "A": "'I' is only for the doer, before a verb (I answered). After 'asked', say 'me'.",
+    "C": "'my' needs a noun after it ('my job'). Here we need the person: 'me'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? I studied english at a college in Lucknow.",
+   "options": [
+    "english",
+    "college",
+    "studied"
+   ],
+   "answer": "A",
+   "why": "'English' is the name of a language, and language names start with a capital: 'English'.",
+   "wrong": {
+    "B": "'college' is an ordinary word here, not the college's name, so no capital.",
+    "C": "'studied' is an action word, not a name. Look for the name of a language."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Ms Rao will interview you. Please give ___ your résumé.",
+   "options": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "answer": "A",
+   "why": "Ms Rao gets the résumé, right after the verb 'give', so we use 'her', not 'she'.",
+   "wrong": {
+    "B": "'she' does the action, before a verb (she will ask). After 'give', say 'her'.",
+    "C": "'hers' means 'her thing'. Here we need the person who gets the résumé: 'her'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our team leader trusted we with the biggest client.",
+   "options": [
+    "leader",
+    "trusted",
+    "we",
+    "client"
+   ],
+   "answer": "C",
+   "why": "We get the trust, right after the verb 'trusted', so we need 'us': 'trusted us'.",
+   "wrong": {
+    "A": "'leader' is fine: the leader does the trusting. Look at the word after 'trusted'.",
+    "B": "'trusted' is fine: it is the past form of 'trust'. Check the word after it.",
+    "D": "'client' is fine: it says what they were trusted with. Look at the word after 'trusted'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Anil and Sunita got the job. ___ offer letters came today.",
+   "options": [
+    "They",
+    "Their",
+    "Them"
+   ],
+   "answer": "B",
+   "why": "A noun ('offer letters') comes after the blank, so we use 'Their' to say whose letters.",
+   "wrong": {
+    "A": "'They' does an action (they joined). Before the noun 'letters', use 'Their'.",
+    "C": "'Them' gets an action ('call them'). Before the noun 'letters', use 'Their'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "My sister has her HR round today. ___ is very calm about it.",
+   "options": [
+    "She",
+    "He",
+    "Her"
+   ],
+   "answer": "A",
+   "why": "My sister is a woman, and she is the subject ('is calm'), so we use 'She'.",
+   "wrong": {
+    "B": "'He' is for a man or boy. Hindi 'woh' fits both, but English says 'she' for a woman.",
+    "C": "'Her' is for whose ('her round') or for getting an action. Here she is the one who is calm."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The manager liked our answers more than their.",
+    "The manager liked our answers more than theirs.",
+    "The manager liked ours answers more than theirs."
+   ],
+   "answer": "B",
+   "why": "'Our' comes before the noun 'answers'. At the end, with no noun after it, we use 'theirs'.",
+   "wrong": {
+    "A": "'their' needs a noun after it. At the end of the sentence, say 'theirs'.",
+    "C": "'ours' stands alone. Before the noun 'answers', use 'our'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? Me and my friend Simran prepared for the HR round together.",
+   "options": [
+    "Me",
+    "friend",
+    "prepared",
+    "together"
+   ],
+   "answer": "A",
+   "why": "The speaker helps do the action ('prepared'), so use 'I', with the friend first: My friend Simran and I.",
+   "wrong": {
+    "B": "'friend' is fine: it says who Simran is. Look at the first word.",
+    "C": "'prepared' is fine: it is the past form of 'prepare'. Check the first word.",
+    "D": "'together' is fine: it says they prepared as a pair. Look at the first word."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Moon goes around the Earth. ___ takes about 27 days.",
+   "options": [
+    "It",
+    "She",
+    "They"
+   ],
+   "answer": "A",
+   "why": "The Moon is one thing, not a person, and it does the action ('takes'), so we use 'It'.",
+   "wrong": {
+    "B": "'She' is for a woman or girl. For a thing like the Moon, use 'it'.",
+    "C": "'They' is for more than one. The Moon is one thing, so use 'it'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Our science teacher showed ___ a model of the heart.",
+   "options": [
+    "we",
+    "us",
+    "our"
+   ],
+   "answer": "B",
+   "why": "The blank gets the showing, right after the verb 'showed', so we use 'us', not 'we'.",
+   "wrong": {
+    "A": "'we' does the action, before a verb (we watched). After 'showed', say 'us'.",
+    "C": "'our' needs a noun after it ('our class'). Here we need the people: 'us'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? The rocket took off from sriharikota this morning.",
+   "options": [
+    "rocket",
+    "sriharikota",
+    "morning"
+   ],
+   "answer": "B",
+   "why": "'Sriharikota' is the name of one particular place, so it starts with a capital 'S'.",
+   "wrong": {
+    "A": "'rocket' is an ordinary thing, not a name, so it keeps a small letter.",
+    "C": "'morning' is an ordinary time word, not a name, so no capital."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "A plant makes ___ own food from sunlight.",
+   "options": [
+    "its",
+    "it's",
+    "their"
+   ],
+   "answer": "A",
+   "why": "The food belongs to the plant, one thing, so before the noun we use 'its', with no apostrophe.",
+   "wrong": {
+    "B": "'it's' is short for 'it is'. 'It is own food' makes no sense here.",
+    "C": "'their' is for more than one. A plant is one thing, so use 'its'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The scientists tested the new medicine, and then them shared the results.",
+   "options": [
+    "scientists",
+    "medicine",
+    "them",
+    "results"
+   ],
+   "answer": "C",
+   "why": "The scientists do the action ('shared'), so we need 'they', not 'them': and then they shared.",
+   "wrong": {
+    "A": "'scientists' is fine: they did the testing. Look at the word before 'shared'.",
+    "B": "'medicine' is fine: it is what they tested. Check the word before 'shared'.",
+    "D": "'results' is fine: it is what they shared. Look at who did the sharing."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Our physics teacher, Mr Iyer, explained the experiment, and we listened to ___.",
+   "options": [
+    "he",
+    "him",
+    "his"
+   ],
+   "answer": "B",
+   "why": "After 'to', we use the word for the person who gets the action, so we listened to 'him'.",
+   "wrong": {
+    "A": "'he' does an action, before a verb (he explained). After 'to', say 'him'.",
+    "C": "'his' needs a noun after it ('his voice'). After 'to', we need 'him'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The bees left there hive and flew to the mango tree.",
+    "The bees left them hive and flew to the mango tree.",
+    "The bees left their hive and flew to the mango tree."
+   ],
+   "answer": "C",
+   "why": "The hive belongs to the bees, more than one, so before the noun 'hive' we use 'their'.",
+   "wrong": {
+    "A": "'there' means at that place. To say whose hive, spell it 'their'.",
+    "B": "'them' is for getting an action ('watch them'). Before the noun 'hive', use 'their'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? Water boils at 100 degrees, and its also a good cleaner.",
+   "options": [
+    "Water",
+    "boils",
+    "its",
+    "cleaner"
+   ],
+   "answer": "C",
+   "why": "Here we mean 'it is also a good cleaner', so we need 'it's', with an apostrophe. 'Its' means 'of it'.",
+   "wrong": {
+    "A": "'Water' is fine: it is what we are talking about. Look at the word after 'and'.",
+    "B": "'boils' is fine: water is one thing, so boils has '-s'. Check the word after 'and'.",
+    "D": "'cleaner' is fine: it says what water is. Look at the word before 'also'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain hit a six, and the crowd cheered for ___.",
+   "options": [
+    "him",
+    "he",
+    "his"
+   ],
+   "answer": "A",
+   "why": "After 'for', we use the word for the person who gets the action, so the crowd cheered for 'him'.",
+   "wrong": {
+    "B": "'he' does an action, before a verb (he hit a six). After 'for', say 'him'.",
+    "C": "'his' needs a noun after it ('his bat'). After 'for', we need 'him'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? The final is on sunday at the big stadium.",
+   "options": [
+    "final",
+    "stadium",
+    "sunday"
+   ],
+   "answer": "C",
+   "why": "'Sunday' is the name of a day, and day names always start with a capital: 'Sunday'.",
+   "wrong": {
+    "A": "'final' is an ordinary word for the last match, not a name, so no capital.",
+    "B": "'stadium' is an ordinary word here, not its name, so it keeps a small letter."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "These pads are not mine. Are they ___, Rohan?",
+   "options": [
+    "your",
+    "yours",
+    "you"
+   ],
+   "answer": "B",
+   "why": "Nothing comes after the blank, just like 'mine', so we use 'yours', which stands alone.",
+   "wrong": {
+    "A": "'your' needs a noun after it ('your pads'). At the end, say 'yours'.",
+    "C": "'you' is the person, not the owner's pads. To ask whose, use 'yours'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? My brother bowls well, but she can't bat.",
+   "options": [
+    "brother",
+    "bowls",
+    "she",
+    "bat"
+   ],
+   "answer": "C",
+   "why": "My brother is a boy, so English says 'he'. Hindi 'woh' fits both, but English chooses: he can't bat.",
+   "wrong": {
+    "A": "'brother' is fine: he is the person we talk about. Look at the word after 'but'.",
+    "B": "'bowls' is fine: one person, so bowls has '-s'. Check the word after 'but'.",
+    "D": "'bat' is fine: it is what he can't do. Look at the word after 'but'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The ball lost ___ shine after twenty overs.",
+   "options": [
+    "it",
+    "it's",
+    "its"
+   ],
+   "answer": "C",
+   "why": "The shine belongs to the ball and a noun follows, so we use 'its', with no apostrophe.",
+   "wrong": {
+    "A": "'it' is the ball itself. To say whose shine, use 'its'.",
+    "B": "'it's' is short for 'it is'. 'It is shine' makes no sense here."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Coach Fatima watched ___ in the nets and gave us tips.",
+   "options": [
+    "us",
+    "our",
+    "we"
+   ],
+   "answer": "A",
+   "why": "The blank gets the watching, right after the verb 'watched', so we use 'us', not 'we'.",
+   "wrong": {
+    "B": "'our' needs a noun after it ('our batting'). Here we need the people: 'us'.",
+    "C": "'we' does the action, before a verb (we practised). After 'watched', say 'us'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Kiran and I opened the batting in the gully match.",
+    "Kiran and me opened the batting in the gully match.",
+    "Me and Kiran opened the batting in the gully match.",
+    "Kiran and my opened the batting in the gully match."
+   ],
+   "answer": "A",
+   "why": "Kiran and the speaker do the action ('opened'), so we use 'I', with the other person first.",
+   "wrong": {
+    "B": "'me' can't do the action. Test it alone: 'me opened' sounds odd, so say I.",
+    "C": "'Me' can't do the action, and we usually put the other person first: Kiran and I.",
+    "D": "'my' needs a noun after it ('my bat'). Here we need the doer: 'I'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? The umpire gave the ball back to the bowler and told he to wait.",
+   "options": [
+    "umpire",
+    "ball",
+    "bowler",
+    "he"
+   ],
+   "answer": "D",
+   "why": "The bowler gets the telling, right after the verb 'told', so we need 'him': told him to wait.",
+   "wrong": {
+    "A": "'umpire' is fine: the umpire does the action. Look at the word after 'told'.",
+    "B": "'ball' is fine: it is what the umpire gave back. Check the word after 'told'.",
+    "C": "'bowler' is fine: he gets the ball. Look at the word after 'told'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Priya lives in the hostel. ___ room is on the second floor.",
+   "options": [
+    "She",
+    "Her",
+    "Hers"
+   ],
+   "answer": "B",
+   "why": "A noun ('room') comes after the blank, so we use 'Her' to say whose room.",
+   "wrong": {
+    "A": "'She' does an action (she lives). Before the noun 'room', use 'Her'.",
+    "C": "'Hers' stands alone, with no noun after it. Before 'room', use 'Her'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Our professor gave ___ a surprise test today.",
+   "options": [
+    "we",
+    "our",
+    "us"
+   ],
+   "answer": "C",
+   "why": "The blank gets the test, right after the verb 'gave', so we use 'us', not 'we'.",
+   "wrong": {
+    "A": "'we' does the action, before a verb (we wrote it). After 'gave', say 'us'.",
+    "B": "'our' needs a noun after it ('our class'). Here we need the people: 'us'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? Our college fest is in february.",
+   "options": [
+    "february",
+    "college",
+    "fest"
+   ],
+   "answer": "A",
+   "why": "'February' is the name of a month, and month names always start with a capital.",
+   "wrong": {
+    "B": "'college' is an ordinary word here, not a name, so no capital.",
+    "C": "'fest' is an ordinary word, not a name, so it keeps a small letter."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Tenzin lent me him notes before the exam.",
+   "options": [
+    "lent",
+    "me",
+    "him",
+    "exam"
+   ],
+   "answer": "C",
+   "why": "The notes belong to Tenzin and a noun follows, so we need 'his': 'his notes'.",
+   "wrong": {
+    "A": "'lent' is fine: it is the past form of 'lend'. Look at the word before 'notes'.",
+    "B": "'me' is fine: the speaker got the notes. Check the word before 'notes'.",
+    "D": "'exam' is fine: it says when. Look at the word before 'notes'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "My roommates are from Assam. I often eat dinner with ___.",
+   "options": [
+    "them",
+    "they",
+    "their"
+   ],
+   "answer": "A",
+   "why": "After 'with', we use the word for the people who get the action, so we say with 'them'.",
+   "wrong": {
+    "B": "'they' does the action, before a verb (they cook). After 'with', say 'them'.",
+    "C": "'their' needs a noun after it ('their friends'). After 'with', we need 'them'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Is this calculator ___? I found it in the canteen.",
+   "options": [
+    "your",
+    "yours",
+    "you're"
+   ],
+   "answer": "B",
+   "why": "Nothing comes after the blank, so we use 'yours', which stands alone and means 'your calculator'.",
+   "wrong": {
+    "A": "'your' needs a noun after it ('your calculator'). At the end, say 'yours'.",
+    "C": "'you're' is short for 'you are'. 'Is this you are' makes no sense."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The project was ours, but the idea was theirs.",
+    "The project was our, but the idea was theirs.",
+    "The project was ours, but the idea was their.",
+    "The project was our's, but the idea was theirs."
+   ],
+   "answer": "A",
+   "why": "No noun comes after either word, so we use the words that stand alone: 'ours' and 'theirs'.",
+   "wrong": {
+    "B": "'our' needs a noun after it ('our project'). At the end, say 'ours'.",
+    "C": "'their' needs a noun after it. At the end of the sentence, say 'theirs'.",
+    "D": "'our's' has an apostrophe, but 'ours', 'yours' and 'theirs' never take one."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? Sneha and Kabir finished their project early, so the professor praised they.",
+   "options": [
+    "their",
+    "project",
+    "professor",
+    "they"
+   ],
+   "answer": "D",
+   "why": "Sneha and Kabir get the praise, right after the verb 'praised', so we need 'them': 'praised them'.",
+   "wrong": {
+    "A": "'their' is fine: it comes before the noun 'project'. Look at the last word.",
+    "B": "'project' is fine: it is what they finished. Check the last word.",
+    "C": "'professor' is fine: the professor does the praising. Look at the word after 'praised'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Mr Khan is our manager. ___ sends the report every Monday.",
+   "options": [
+    "Him",
+    "His",
+    "He"
+   ],
+   "answer": "C",
+   "why": "Mr Khan is a man, and he does the action ('sends'), so we use 'He'.",
+   "wrong": {
+    "A": "'Him' is for the person who gets an action ('call him'). Here he sends the report.",
+    "B": "'His' needs a noun after it ('his report'). Here we need the doer: 'He'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The new interns are nervous. Please help ___ with the software.",
+   "options": [
+    "them",
+    "they",
+    "their"
+   ],
+   "answer": "A",
+   "why": "The interns get the help, right after the verb 'help', so we use 'them', not 'they'.",
+   "wrong": {
+    "B": "'they' does an action, before a verb (they are nervous). After 'help', say 'them'.",
+    "C": "'their' needs a noun after it ('their laptops'). Here we need the people: 'them'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? My office is closed for holi this week.",
+   "options": [
+    "office",
+    "holi",
+    "week"
+   ],
+   "answer": "B",
+   "why": "'Holi' is the name of a festival, so it starts with a capital 'H'.",
+   "wrong": {
+    "A": "'office' is an ordinary place, not a name, so it keeps a small letter.",
+    "C": "'week' is an ordinary time word, not a name, so no capital."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our team leader, Mrs Menon, said he would approve our leave.",
+   "options": [
+    "leader",
+    "Mrs",
+    "he",
+    "leave"
+   ],
+   "answer": "C",
+   "why": "Mrs Menon is a woman, so English says 'she'. Hindi 'woh' fits both, but English chooses: she would approve.",
+   "wrong": {
+    "A": "'leader' is fine: it says what Mrs Menon is. Look at the word after 'said'.",
+    "B": "'Mrs' is fine: it is the title for a married woman. Check the word after 'said'.",
+    "D": "'leave' is fine: it is what she will approve. Look at the word after 'said'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "My desk is near the window. ___ is near the door, Aisha.",
+   "options": [
+    "Your",
+    "Yours",
+    "You"
+   ],
+   "answer": "B",
+   "why": "No noun comes after the blank, so we use 'Yours', which stands alone and means 'your desk'.",
+   "wrong": {
+    "A": "'Your' needs a noun after it ('your desk'). Alone, say 'Yours'.",
+    "C": "'You' is the person, not the desk. To mean 'your' desk, say 'Yours'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "My colleagues and ___ finished the presentation at midnight.",
+   "options": [
+    "me",
+    "my",
+    "I"
+   ],
+   "answer": "C",
+   "why": "My colleagues and the speaker do the action ('finished'), so we use 'I', not 'me'.",
+   "wrong": {
+    "A": "'me' can't do the action. Test it alone: 'me finished' sounds odd, so say I.",
+    "B": "'my' needs a noun after it ('my team'). Here we need the doer: 'I'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Their team finished early, but ours is still working.",
+    "Their team finished early, but our is still working.",
+    "Theirs team finished early, but ours is still working.",
+    "There team finished early, but ours is still working."
+   ],
+   "answer": "A",
+   "why": "'Their' comes before the noun 'team'. 'Ours' stands alone and means 'our team'.",
+   "wrong": {
+    "B": "'our' needs a noun after it. With nothing after it, before 'is', say 'ours'.",
+    "C": "'Theirs' stands alone. Before the noun 'team', use 'Their'.",
+    "D": "'There' means at that place. For whose team, spell it 'Their'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? The new interns are smart, and the manager trusts they with big tasks.",
+   "options": [
+    "interns",
+    "manager",
+    "trusts",
+    "they"
+   ],
+   "answer": "D",
+   "why": "The interns get the trust, right after the verb 'trusts', so we need 'them': 'trusts them'.",
+   "wrong": {
+    "A": "'interns' is fine: they are the people we talk about. Look at the word after 'trusts'.",
+    "B": "'manager' is fine: the manager does the trusting. Check the word after 'trusts'.",
+    "C": "'trusts' is fine: the manager is one person, so trusts has '-s'. Look at the next word."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? We watched a tamil film at the cinema.",
+   "options": [
+    "film",
+    "cinema",
+    "tamil"
+   ],
+   "answer": "C",
+   "why": "'Tamil' is the name of a language, and language names start with a capital: a Tamil film.",
+   "wrong": {
+    "A": "'film' is an ordinary thing, not a name, so it keeps a small letter.",
+    "B": "'cinema' is an ordinary place here, not its name, so no capital."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The singer, Meena, waved at the crowd, and they cheered for ___.",
+   "options": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "answer": "A",
+   "why": "After 'for', we use the word for the person who gets the action, so they cheered for 'her'.",
+   "wrong": {
+    "B": "'she' does an action, before a verb (she sang). After 'for', say 'her'.",
+    "C": "'hers' means 'her thing'. After 'for', we need the person: 'her'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "These movie tickets are for my brother and me. They are ___.",
+   "options": [
+    "us",
+    "ours",
+    "our"
+   ],
+   "answer": "B",
+   "why": "Nothing comes after the blank, so we use 'ours', which stands alone and means 'our tickets'.",
+   "wrong": {
+    "A": "'us' is the people, not the tickets. To say whose, use 'ours'.",
+    "C": "'our' needs a noun after it ('our tickets'). At the end, say 'ours'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? My friends and I watched the new film, and us loved the music.",
+   "options": [
+    "friends",
+    "watched",
+    "us",
+    "music"
+   ],
+   "answer": "C",
+   "why": "My friends and I do the action ('loved'), so we need 'we', not 'us': and we loved the music.",
+   "wrong": {
+    "A": "'friends' is fine: they watched the film too. Look at the word before 'loved'.",
+    "B": "'watched' is fine: it is the past form of 'watch'. Check the word before 'loved'.",
+    "D": "'music' is fine: it is what they loved. Look at the word before 'loved'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Diya and Sameer made a short film. I watched ___ film on YouTube.",
+   "options": [
+    "they're",
+    "there",
+    "their"
+   ],
+   "answer": "C",
+   "why": "A noun ('film') comes after the blank, so we use 'their' to say whose film it is.",
+   "wrong": {
+    "A": "'they're' is short for 'they are'. 'They are film' makes no sense.",
+    "B": "'there' means at that place. For whose film, spell it 'their'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The heroine lost her ring in the film, and the hero found ___.",
+   "options": [
+    "it",
+    "its",
+    "it's"
+   ],
+   "answer": "A",
+   "why": "The ring is one thing, and it gets the action, right after 'found', so we use 'it'.",
+   "wrong": {
+    "B": "'its' needs a noun after it ('its box'). After 'found', we need 'it'.",
+    "C": "'it's' is short for 'it is'. 'Found it is' makes no sense."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The director thanked Asha and I after the show.",
+    "The director thanked Asha and me after the show.",
+    "The director thanked Asha and my after the show."
+   ],
+   "answer": "B",
+   "why": "Asha and the speaker get the thanks, right after the verb 'thanked', so we use 'me'. Test it alone: 'thanked me'.",
+   "wrong": {
+    "A": "'I' is only for the doer. Drop 'Asha and' and test: 'thanked I' sounds odd.",
+    "C": "'my' needs a noun after it ('my friend'). Here we need the person: 'me'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The music director wrote five new songs, and fans sing it everywhere.",
+   "options": [
+    "director",
+    "wrote",
+    "songs",
+    "it"
+   ],
+   "answer": "D",
+   "why": "Five songs are more than one, so we need 'them': fans sing them everywhere. It is for one thing.",
+   "wrong": {
+    "A": "'director' is fine: the director wrote the songs. Look at the word after 'sing'.",
+    "B": "'wrote' is fine: it is the past form of 'write'. Check the word after 'sing'.",
+    "C": "'songs' is fine: five songs, so more than one. Look at the word that points back to 'them'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "I lost ___ ticket at the station.",
+   "options": [
+    "me",
+    "mine",
+    "my"
+   ],
+   "answer": "C",
+   "why": "A noun ('ticket') comes after the blank, so we use 'my' to say whose ticket.",
+   "wrong": {
+    "A": "'me' is the person who gets an action ('help me'). Before 'ticket', use 'my'.",
+    "B": "'mine' stands alone, with no noun after it. Before 'ticket', use 'my'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? Next month we are going to goa by train.",
+   "options": [
+    "month",
+    "goa",
+    "train"
+   ],
+   "answer": "B",
+   "why": "'Goa' is the name of one particular place, so it starts with a capital 'G'.",
+   "wrong": {
+    "A": "'month' is an ordinary time word, not a name, so no capital.",
+    "C": "'train' is an ordinary thing, not a name, so it keeps a small letter."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "My grandparents live in Shillong. We visit ___ every winter.",
+   "options": [
+    "them",
+    "their",
+    "they"
+   ],
+   "answer": "A",
+   "why": "My grandparents get the visit, right after the verb 'visit', so we use 'them', not 'they'.",
+   "wrong": {
+    "B": "'their' needs a noun after it ('their house'). Here we need the people: 'them'.",
+    "C": "'they' does the action, before a verb (they live). After 'visit', say 'them'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? The ticket checker asked we for our tickets.",
+   "options": [
+    "checker",
+    "asked",
+    "we",
+    "our"
+   ],
+   "answer": "C",
+   "why": "We get the question, right after the verb 'asked', so we need 'us': 'asked us'.",
+   "wrong": {
+    "A": "'checker' is fine: the ticket checker does the asking. Look at the word after 'asked'.",
+    "B": "'asked' is fine: it is the past form of 'ask'. Check the word after it.",
+    "D": "'our' is fine: it comes before the noun 'tickets'. Look at the word after 'asked'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "My sister and I have two bags. The red one is mine, and the blue one is ___.",
+   "options": [
+    "she",
+    "hers",
+    "her"
+   ],
+   "answer": "B",
+   "why": "No noun comes after the blank, just like 'mine', so we use 'hers', meaning 'her bag'.",
+   "wrong": {
+    "A": "'she' does an action, before a verb (she packed it). It can't show whose.",
+    "C": "'her' needs a noun after it ('her bag'). At the end, say 'hers'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The train is late. ___ will reach Varanasi at noon now.",
+   "options": [
+    "It's",
+    "Its",
+    "It"
+   ],
+   "answer": "C",
+   "why": "The train is one thing, and it does the action ('will reach'), so we use 'It'.",
+   "wrong": {
+    "A": "'It's' means 'it is'. 'It is will reach' makes no sense.",
+    "B": "'Its' shows whose and needs a noun after it ('its engine'). Here we need 'It'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My parents loved Ooty, and they want to go back.",
+    "My parents loved Ooty, and he wants to go back.",
+    "My parents loved Ooty, and them want to go back."
+   ],
+   "answer": "A",
+   "why": "My parents are two people, and they do the action ('want'), so we use 'they'.",
+   "wrong": {
+    "B": "'he' is for one man. My parents are two people, so the word is 'they'.",
+    "C": "'them' can't do the action. Before 'want', my parents need 'they'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? The pilgrims left there bags at the hotel and walked to the temple.",
+   "options": [
+    "pilgrims",
+    "there",
+    "hotel",
+    "temple"
+   ],
+   "answer": "B",
+   "why": "The bags belong to the pilgrims, so we need 'their' before the noun 'bags'. 'There' means at that place.",
+   "wrong": {
+    "A": "'pilgrims' is fine: they are the travellers. Look at the word before 'bags'.",
+    "C": "'hotel' is fine: it says where they left the bags. Check the word before 'bags'.",
+    "D": "'temple' is fine: it says where they walked. Look at the word before 'bags'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My father pays the bills on his phone. ___ uses UPI for everything.",
+   "options": [
+    "Him",
+    "He",
+    "His"
+   ],
+   "answer": "B",
+   "why": "My father does the action ('uses'), so we use 'He', the word for the doer.",
+   "wrong": {
+    "A": "'Him' is for the person who gets an action ('pay him'). Here he does the action.",
+    "C": "'His' needs a noun after it ('his phone'). Here we need the doer: 'He'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My little brother saves coins in ___ piggy bank.",
+   "options": [
+    "him",
+    "he",
+    "his"
+   ],
+   "answer": "C",
+   "why": "A noun ('piggy bank') comes after the blank, so we use 'his' to say whose it is.",
+   "wrong": {
+    "A": "'him' is for the person who gets an action. Before 'piggy bank', use 'his'.",
+    "B": "'he' does an action, before a verb. Before 'piggy bank', use 'his'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? We buy new clothes at the market before eid.",
+   "options": [
+    "clothes",
+    "market",
+    "eid"
+   ],
+   "answer": "C",
+   "why": "'Eid' is the name of a festival, so it starts with a capital 'E'.",
+   "wrong": {
+    "A": "'clothes' is an ordinary word, not a name, so it keeps a small letter.",
+    "B": "'market' is an ordinary place here, not its name, so no capital."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Rani paid the vegetable seller, and he thanked she with a smile.",
+   "options": [
+    "paid",
+    "seller",
+    "thanked",
+    "she"
+   ],
+   "answer": "D",
+   "why": "Rani gets the thanks, right after the verb 'thanked', so we need 'her': 'thanked her'.",
+   "wrong": {
+    "A": "'paid' is fine: it is the past form of 'pay'. Look at the word after 'thanked'.",
+    "B": "'seller' is fine: the seller does the thanking. Check the word after 'thanked'.",
+    "C": "'thanked' is fine: it is the past form of 'thank'. Look at the next word."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "The online shop sent me a shirt in the wrong size, so I returned ___.",
+   "options": [
+    "it",
+    "its",
+    "it's"
+   ],
+   "answer": "A",
+   "why": "The shirt is one thing, and it gets the action, right after 'returned', so we use 'it'.",
+   "wrong": {
+    "B": "'its' needs a noun after it ('its price'). After 'returned', we need 'it'.",
+    "C": "'it's' is short for 'it is'. 'Returned it is' makes no sense."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "My cousins opened a sweet shop. ___ shop is near the bus stand.",
+   "options": [
+    "There",
+    "Their",
+    "They"
+   ],
+   "answer": "B",
+   "why": "A noun ('shop') comes after the blank, so we use 'Their' to say whose shop it is.",
+   "wrong": {
+    "A": "'There' means at that place. For whose shop, spell it 'Their'.",
+    "C": "'They' does an action (they sell sweets). Before the noun 'shop', use 'Their'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This wallet is mine, not yours.",
+    "This wallet is mine, not your's.",
+    "This wallet is my, not yours.",
+    "This wallet is mine, not your."
+   ],
+   "answer": "A",
+   "why": "No noun comes after either word, so we use 'mine' and 'yours', with no apostrophe.",
+   "wrong": {
+    "B": "'your's' has an apostrophe, but 'yours', 'ours' and 'theirs' never take one.",
+    "C": "'my' needs a noun after it ('my wallet'). Alone, say 'mine'.",
+    "D": "'your' needs a noun after it ('your wallet'). Alone, say 'yours'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our neighbours sold they old car and bought a scooter.",
+   "options": [
+    "neighbours",
+    "they",
+    "car",
+    "scooter"
+   ],
+   "answer": "B",
+   "why": "The words 'old car' come after it, so we need 'their' to say whose car: their old car.",
+   "wrong": {
+    "A": "'neighbours' is fine: they did the selling. Look at the word before 'old car'.",
+    "C": "'car' is fine: it is what they sold. Check the word before 'old'.",
+    "D": "'scooter' is fine: it is what they bought. Look at the word before 'old'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Kavya goes to yoga class every morning. ___ loves it.",
+   "options": [
+    "Her",
+    "Hers",
+    "She"
+   ],
+   "answer": "C",
+   "why": "Kavya does the action ('loves'), so we use 'She', the word for the doer.",
+   "wrong": {
+    "A": "'Her' is for whose ('her mat') or for getting an action. Here she does the action.",
+    "B": "'Hers' means 'her thing'. Here we need the person doing the action: 'She'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor checked ___ blood pressure.",
+   "options": [
+    "my",
+    "me",
+    "I"
+   ],
+   "answer": "A",
+   "why": "A noun ('blood pressure') comes after the blank, so we use 'my' to say whose it is.",
+   "wrong": {
+    "B": "'me' is the person who gets an action ('check me'). Before 'blood pressure', use 'my'.",
+    "C": "'I' does an action, before a verb. Before 'blood pressure', use 'my'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? My uncle runs by the lake in bengaluru every morning.",
+   "options": [
+    "bengaluru",
+    "uncle",
+    "lake"
+   ],
+   "answer": "A",
+   "why": "'Bengaluru' is the name of one particular city, so it starts with a capital 'B'.",
+   "wrong": {
+    "B": "'uncle' is an ordinary word here, not his name, so it keeps a small letter.",
+    "C": "'lake' is an ordinary place here, not its name, so no capital."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? My gym trainer is strict, but him plans are very good.",
+   "options": [
+    "trainer",
+    "strict",
+    "him",
+    "plans"
+   ],
+   "answer": "C",
+   "why": "A noun ('plans') comes after it, so we need 'his' to say whose plans: 'his plans'.",
+   "wrong": {
+    "A": "'trainer' is fine: it says who is strict. Look at the word before 'plans'.",
+    "B": "'strict' is fine: it describes the trainer. Check the word before 'plans'.",
+    "D": "'plans' is fine: they belong to the trainer. Look at the word before it."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "My grandparents do yoga, and it keeps ___ fit.",
+   "options": [
+    "their",
+    "them",
+    "they"
+   ],
+   "answer": "B",
+   "why": "My grandparents get the action, right after the verb 'keeps', so we use 'them', not 'they'.",
+   "wrong": {
+    "A": "'their' needs a noun after it ('their health'). Here we need the people: 'them'.",
+    "C": "'they' does an action, before a verb (they do yoga). After 'keeps', say 'them'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Is this water bottle ___? You left it at the gym.",
+   "options": [
+    "your",
+    "you",
+    "yours"
+   ],
+   "answer": "C",
+   "why": "Nothing comes after the blank, so we use 'yours', which stands alone and means 'your bottle'.",
+   "wrong": {
+    "A": "'your' needs a noun after it ('your bottle'). At the end, say 'yours'.",
+    "B": "'you' is the person, not the bottle. To ask whose, use 'yours'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Sleep is important, and it's free.",
+    "Sleep is important, and its free.",
+    "Sleep is important, and it free."
+   ],
+   "answer": "A",
+   "why": "Here we mean 'it is free', so we need 'it's', with an apostrophe for the missing letter.",
+   "wrong": {
+    "B": "'its' means 'of it' and needs a noun after it. Here we mean 'it is': 'it's'.",
+    "C": "'it free' has no verb. We need 'it is', or 'it's' for short."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? The doctor told my brother and I to drink more water.",
+   "options": [
+    "doctor",
+    "told",
+    "brother",
+    "I"
+   ],
+   "answer": "D",
+   "why": "My brother and the speaker get the telling, right after 'told', so we need 'me': 'my brother and me'.",
+   "wrong": {
+    "A": "'doctor' is fine: the doctor does the telling. Look at the word after 'and'.",
+    "B": "'told' is fine: it is the past form of 'tell'. Check the word after 'and'.",
+    "C": "'brother' is fine. Drop 'my brother and' and test: 'told I' sounds odd."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My grandfather has two cows. He feeds ___ every morning.",
+   "options": [
+    "they",
+    "them",
+    "their"
+   ],
+   "answer": "B",
+   "why": "The cows get the food, right after the verb 'feeds', so we use 'them', not 'they'.",
+   "wrong": {
+    "A": "'they' does an action, before a verb (they eat grass). After 'feeds', say 'them'.",
+    "C": "'their' needs a noun after it ('their food'). Here we need 'them'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word needs a capital letter? The farmers sell their wheat in the mandi in april.",
+   "options": [
+    "farmers",
+    "mandi",
+    "april",
+    "wheat"
+   ],
+   "answer": "C",
+   "why": "'April' is the name of a month, and month names always start with a capital.",
+   "wrong": {
+    "A": "'farmers' is an ordinary word, not a name, so it keeps a small letter.",
+    "B": "'mandi' is an ordinary word for a market here, not its name, so no capital.",
+    "D": "'wheat' is a crop, an ordinary thing, so it keeps a small letter."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The panchayat head is my aunt. Everyone in the village respects ___.",
+   "options": [
+    "she",
+    "hers",
+    "her"
+   ],
+   "answer": "C",
+   "why": "My aunt gets the respect, right after the verb 'respects', so we use 'her', not 'she'.",
+   "wrong": {
+    "A": "'she' does an action, before a verb (she helps). After 'respects', say 'her'.",
+    "B": "'hers' means 'her thing'. Here we need the person: 'her'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? My aunt milks the buffalo, and then he takes the milk to the dairy.",
+   "options": [
+    "aunt",
+    "buffalo",
+    "he",
+    "dairy"
+   ],
+   "answer": "C",
+   "why": "My aunt is a woman, so English says 'she'. Hindi 'woh' fits both, but English chooses: 'she takes'.",
+   "wrong": {
+    "A": "'aunt' is fine: she is the one who milks. Look at the word after 'then'.",
+    "B": "'buffalo' is fine: it is the animal she milks. Check the word after 'then'.",
+    "D": "'dairy' is fine: it is where the milk goes. Look at the word after 'then'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Lakshmi plants tomatoes, and her brother waters ___.",
+   "options": [
+    "them",
+    "they",
+    "its"
+   ],
+   "answer": "A",
+   "why": "The tomatoes are more than one, and they get the water, right after 'waters', so we use 'them'.",
+   "wrong": {
+    "B": "'they' does an action, before a verb (they grow). After 'waters', say 'them'.",
+    "C": "'its' shows whose and needs a noun after it. Here we need the plants: 'them'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "These goats belong to my uncle. They are ___.",
+   "options": [
+    "him",
+    "his",
+    "he"
+   ],
+   "answer": "B",
+   "why": "Nothing comes after the blank, and 'his' stays the same when it stands alone: the goats are his.",
+   "wrong": {
+    "A": "'him' is the person, not his goats. To say whose, use 'his'.",
+    "C": "'he' does an action (he sells milk). To say whose, use 'his'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word needs a capital letter? Every year in january, our village in Tamil Nadu celebrates Pongal.",
+   "options": [
+    "year",
+    "january",
+    "village"
+   ],
+   "answer": "B",
+   "why": "'January' is the name of a month, so it needs a capital 'J', just like the names 'Tamil Nadu' and 'Pongal'.",
+   "wrong": {
+    "A": "'year' is an ordinary time word, not a name, so no capital.",
+    "C": "'village' is an ordinary word here, not its name, so it keeps a small letter."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? The hens are noisy, but its eggs are fresh every day.",
+   "options": [
+    "hens",
+    "noisy",
+    "its",
+    "eggs"
+   ],
+   "answer": "C",
+   "why": "The hens are more than one, so the eggs are 'their' eggs. 'Its' is only for one thing.",
+   "wrong": {
+    "A": "'hens' is fine: they lay the eggs. Look at the word before 'eggs'.",
+    "B": "'noisy' is fine: it describes the hens. Check the word before 'eggs'.",
+    "D": "'eggs' is fine: many eggs, so more than one. Look at the word before it."
+   }
+  }
+ ]
+}

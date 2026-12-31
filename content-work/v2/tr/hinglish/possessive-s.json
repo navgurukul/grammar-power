@@ -1,0 +1,718 @@
+{
+ "title": "Riya's Bag: 's aur of (kiska hai)",
+ "lesson": {
+  "1": "Koi cheez kiski hai, yeh batane 'ke' liye owner ke saath 's lagao, phir cheez 'ka' naam: 'Riya's phone' matlab Riya ka phone. Hindi mein yahi kaam ka, 'ki', ke karte hain: mere dost ka ghar = my friend's house.",
+  "2": "Riya, my brother, the teacher jaise owner ke baad 's, phir cheez (phone, bike, bag): This is my brother's bike.",
+  "3": "Jab owner ek se zyada hon aur word pehle se '-s' par khatam ho ('parents', 'students', 'girls'), to 's' ke baad sirf apostrophe lagao: my parents' house, the students' hostel. Jo words bina '-s' ke hi ek se zyada batate hain ('children', 'men', 'women', 'people'), unmein 's lagta hai: the children's park, the women's team.",
+  "4": "parents', students', girls' mein sirf ' lagta hai, aur children's, women's, people's mein 's; uske baad cheez (room, hostel, team): The girls' hostel is near the canteen.",
+  "5": "Kisi cheez ya jagah ke hisse ke liye aam taur par 'of' lagate hain: the top of the hill, the back of the bus, the end of the film. Logon ke liye 's natural lagta hai: 'my uncle's house' bolo, 'the house of my uncle' nahin.",
+  "6": "the top, the back, the end ke baad of, phir cheez ya jagah (the page, the bus, the road): We sat at the back of the bus.",
+  "7": "'s 'is' ka short form bhi hota hai. Agar uske turant baad noun aaye (Riya's bag), to woh batata hai kiska. Agar noun na aaye (Riya's here, Riya's coming), to matlab 'is'. Owner poochhne ke liye 'Whose' lagao: Whose phone is this? 'Who's' ka matlab 'who is' hai.",
+  "8": "Meera ki mummy Maths padhati hain.",
+  "9": "Mere mummy-papa ka kamra upar hai.",
+  "10": "Bachchon ki kitaabein sabse upar wali shelf par hain.",
+  "11": "Yeh bag kiska hai? Yeh Imran ka hai.",
+  "12": "Humne gali ke aakhir mein intezaar kiya.",
+  "13": "'s mat chhodo. Hindi mein 'ka' beech mein aata hai, isliye 'my friend house' bol dena aasaan hai. 'my friend's house' bolo.",
+  "14": "Ek se zyada batane ke liye apostrophe mat lagao. 'two apples' bolo, 'two apple's' nahin. Apostrophe batata hai kiska, kitne nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "Recipe meri mother ki hai, isliye owner ke saath 's lagta hai: 'my mother's recipe'.",
+   "wrong": {
+    "A": "'my mother recipe' mein 's chhoot gaya. English mein 's hi 'ka' ya 'ki' ka kaam karta hai: 'my mother's'.",
+    "C": "'mothers' bina apostrophe ke matlab ek se zyada mothers. Kiska hai, yeh batane ke liye 's lagao."
+   }
+  },
+  "2": {
+   "why": "Wife Ravi ki hai, isliye owner ke saath 's lagta hai: 'Ravi's' wife makes the best biryani.",
+   "wrong": {
+    "A": "'wife' theek hai: wahi khana banati hain. Uske pehle wala word dekho.",
+    "B": "'best' theek hai: unki biryani baaki sab se achhi hai. Pehla word dekho.",
+    "C": "'building' theek hai: yeh batata hai kahan. Dekho wife kiski hai."
+   }
+  },
+  "3": {
+   "why": "Hum 'spoon' ke owner ke baare mein pooch rahe hain, isliye noun spoon se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "A": "'Who's' matlab 'who is'. 'Who is spoon is this' ka koi matlab nahin banta.",
+    "C": "'Who' kisi insaan ke baare mein poochta hai. Spoon kiska hai, yeh poochne ke liye 'Whose' lagao."
+   }
+  },
+  "4": {
+   "why": "'Grandparents' do log hain aur word pehle se '-s' par khatam hai, isliye 's' ke baad sirf apostrophe lagta hai.",
+   "wrong": {
+    "A": "'grandparent's' ek grandparent ke liye hai. Yahan do hain, isliye apostrophe 's' ke baad aayega.",
+    "B": "'grandparents' bina apostrophe ke sirf ek se zyada batata hai. Room kiska hai, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "5": {
+   "why": "'Children' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'the children's lunch'.",
+   "wrong": {
+    "A": "'childrens'' mein ek faltu 's' hai. 'Children' pehle se hi ek se zyada hai: 'children's'.",
+    "C": "'childrens' koi word nahin hai. 'Children' pehle se hi ek se zyada hai, isliye kiska batane ke liye 's lagao."
+   }
+  },
+  "6": {
+   "why": "Bottom pan ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: 'the bottom of the pan'.",
+   "wrong": {
+    "A": "'from' batata hai koi cheez kahan se aayi. Cheez ke hisse ke liye 'of' lagao: 'the bottom of'.",
+    "B": "Akele 'in the pan' chalta hai, par 'the bottom' ke baad 'of' chahiye."
+   }
+  },
+  "7": {
+   "why": "Yahan 'samosas' ka matlab bas ek se zyada 'samosa' hai, isliye bina apostrophe ke '-s' lagta hai: 'samosas'.",
+   "wrong": {
+    "A": "'Lakshmi's' theek hai: stall Lakshmi ka hai. Woh word dhoondo jo sirf ek se zyada batata hai.",
+    "B": "'stall' theek hai: yahi Lakshmi ka hai. Dekho stall kya bechta hai.",
+    "D": "'station' theek hai: yeh batata hai kahan. 'and' se pehle wala word dekho."
+   }
+  },
+  "8": {
+   "why": "Jab koi insaan kisi cheez ka owner ho, to English mein 's lagta hai: 'my aunt's kitchen'. 'Of' zyaadatar cheezon ke hisson ke liye hai.",
+   "wrong": {
+    "A": "'the kitchen of my aunt' samajh aata hai, par logon ke liye English mein 'my aunt's kitchen' bolte hain.",
+    "C": "'my aunt kitchen' mein 's chhoot gaya. Hindi ke 'ki' ki tarah owner ke saath 's lagao."
+   }
+  },
+  "9": {
+   "why": "Charger meri sister ka hai, isliye owner ke saath 's lagta hai: 'my sister's charger'.",
+   "wrong": {
+    "A": "'my sister charger' mein 's chhoot gaya. Charger kiska hai, yeh batane ke liye 's lagao: 'sister's'.",
+    "B": "'sisters' bina apostrophe ke sirf ek se zyada sisters batata hai. Kiska hai, yeh batane ke liye 's lagao."
+   }
+  },
+  "10": {
+   "why": "Hum 'phone' ka owner jaanna chahte hain, isliye noun phone se pehle 'Whose' se poochte hain.",
+   "wrong": {
+    "B": "'Who's' matlab 'who is'. 'Who is phone is ringing' ka koi matlab nahin banta.",
+    "C": "'Who' kisi insaan ke baare mein poochta hai. Phone kiska hai, yeh poochne ke liye 'Whose' lagao."
+   }
+  },
+  "11": {
+   "why": "Number uske brother ka hai, isliye owner ke saath 's lagta hai: 'his brother's number'.",
+   "wrong": {
+    "A": "'Imran' theek hai: usi ne bheja. Dekho number kiska hai.",
+    "B": "'his' theek hai: yeh batata hai ki brother Imran ka hai. Agla word dekho.",
+    "D": "'number' theek hai: yahi Imran ne bheja. Uske pehle wala word dekho."
+   }
+  },
+  "12": {
+   "why": "Common room chaalis ladkiyon ka hai, aur 'girls' pehle se '-s' par khatam hai, isliye sirf apostrophe lagta hai: girls'.",
+   "wrong": {
+    "A": "'girl's' ek ladki ke liye hai. Yeh room chaalis ladkiyon ka hai, isliye apostrophe 's' ke baad aayega.",
+    "C": "'girls' bina apostrophe ke sirf ek se zyada batata hai. Room kiska hai, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "13": {
+   "why": "'People' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'people's reviews'.",
+   "wrong": {
+    "A": "'peoples'' mein ek faltu 's' hai. 'People' pehle se hi ek se zyada hai: 'people's'.",
+    "B": "'peoples' bina apostrophe ke kiska nahin bata sakta. 'People' ke saath 's lagta hai: 'people's reviews'."
+   }
+  },
+  "14": {
+   "why": "'Tenzin's' ke baad koi noun nahin hai, aur 'online now' uske baare mein batata hai, isliye 's 'is' ka short hai: Tenzin is online.",
+   "wrong": {
+    "B": "'s tabhi kiska batata hai jab uske baad noun aaye, jaise 'Tenzin's phone'. Yahan koi noun nahin hai.",
+    "C": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "15": {
+   "why": "'Women' pehle se hi ek se zyada hai, bina '-s' ke, isliye 's lagta hai: 'the women's coding team'.",
+   "wrong": {
+    "B": "'coding' theek hai: yeh batata hai kaisi team. Uske pehle wala word dekho.",
+    "C": "'hackathon' theek hai: yahi team ne jeeta. Dekho team kiski hai.",
+    "D": "'college' theek hai: yeh batata hai kahan. 'The' ke turant baad wala word dekho."
+   }
+  },
+  "16": {
+   "why": "'Two brothers' ek se zyada hain aur '-s' par khatam hai, isliye 's' ke baad sirf apostrophe lagta hai: brothers'.",
+   "wrong": {
+    "A": "'brother's' ek brother ke liye hai. Do brothers ke saath apostrophe 's' ke baad aata hai.",
+    "C": "'brothers' bina apostrophe ke sirf ek se zyada batata hai. Phones kiske hain, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "17": {
+   "why": "Naam mere father ka hai, isliye owner ke saath 's lagta hai: 'my father's name'.",
+   "wrong": {
+    "A": "'my father name' mein 's chhoot gaya. Naam kiska hai, yeh batane ke liye 's lagao: 'father's'.",
+    "B": "'fathers' bina apostrophe ke matlab ek se zyada fathers. Kiska hai, yeh batane ke liye 's lagao."
+   }
+  },
+  "18": {
+   "why": "Hum pooch rahe hain ki 'interview' kiska hai, isliye noun interview se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "B": "'Who' kisi insaan ke baare mein poochta hai. Noun 'interview' se pehle owner poochne ke liye 'Whose' lagao.",
+    "C": "'Who's' matlab 'who is'. 'Who is interview is next' ka koi matlab nahin banta."
+   }
+  },
+  "19": {
+   "why": "Shop mere uncle ki hai, isliye 's lagta hai: 'my uncle's shop'. Hindi mein yahi kaam ki karta hai.",
+   "wrong": {
+    "A": "'worked' theek hai: yeh work ka past form hai. Dekho shop kiski thi.",
+    "C": "'shop' theek hai: yahi jagah hai. Uske pehle wala word dekho.",
+    "D": "'years' theek hai: two years, yaani ek se zyada, bina apostrophe ke. Dekho shop kiski thi."
+   }
+  },
+  "20": {
+   "why": "Advice mere manager ki hai, isliye 's owner par lagta hai: 'my manager's advice'.",
+   "wrong": {
+    "A": "'managers' bina apostrophe ke matlab ek se zyada managers. Advice kiski hai, yeh batane ke liye 'manager's' likho.",
+    "C": "'s owner par lagta hai, cheez par nahin: 'manager's advice', 'manager advice's' nahin."
+   }
+  },
+  "21": {
+   "why": "'Meera's' ke turant baad koi noun nahin hai, aur 'ready' uske baare mein batata hai, isliye 's 'is' ka short hai: Meera is ready.",
+   "wrong": {
+    "A": "'s tabhi kiska batata hai jab uske baad noun aaye, jaise Meera's resume. Yahan 'ready' aata hai.",
+    "B": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "22": {
+   "why": "End interview ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: 'the end of the interview'.",
+   "wrong": {
+    "B": "'from' batata hai kuch kahan se shuru hua ya aaya. 'the end' ke baad 'of' lagao.",
+    "C": "Akele 'in the interview' chalta hai, par 'the end' ke baad 'of' chahiye."
+   }
+  },
+  "23": {
+   "why": "Room saare 'candidates' ka hai, aur 'candidates' '-s' par khatam hai, isliye sirf apostrophe lagta hai: candidates'.",
+   "wrong": {
+    "A": "'candidate's' ek candidate ke liye hai. Room saare candidates use karte hain, isliye 's' ke baad ' lagao.",
+    "C": "'candidates' bina apostrophe ke sirf ek se zyada batata hai. Room kiska hai, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "24": {
+   "why": "'Every' ka matlab ek-ek 'candidate', isliye apostrophe 's' se pehle aata hai: 'every candidate's documents'.",
+   "wrong": {
+    "A": "'company's' theek hai: HR team ek company ki hai. 'every' ke baad wala word dekho.",
+    "B": "'team' theek hai: yeh batata hai check kaun karta hai. 'every' ke baad wala word dekho.",
+    "D": "'documents' theek hai: ek candidate ke kai papers hote hain. Uske pehle wala word dekho."
+   }
+  },
+  "25": {
+   "why": "Drawing Aditi ki hai, isliye uske naam ke saath 's lagta hai: 'Aditi's drawing'.",
+   "wrong": {
+    "A": "'Aditi drawing' mein 's chhoot gaya. Drawing kiski hai, yeh batane ke liye 's lagao: 'Aditi's'.",
+    "B": "'Aditis' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Aditi's'."
+   }
+  },
+  "26": {
+   "why": "Project meri sister ka hai, isliye owner ke saath 's lagta hai: 'my sister's project'.",
+   "wrong": {
+    "A": "'project' theek hai: yahi jeeta. Dekho project kiska hai.",
+    "B": "'solar' theek hai: yeh batata hai kaisi energy. Pehle do words dekho.",
+    "C": "'prize' theek hai: yahi project ne jeeta. Dekho project kiska hai."
+   }
+  },
+  "27": {
+   "why": "Middle chest ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: 'the middle of the chest'.",
+   "wrong": {
+    "B": "'from' batata hai kuch kahan se aaya. 'the middle' ke baad 'of' lagao.",
+    "C": "'on' surface ke liye hai (on the table). 'the middle' ke baad 'of' chahiye."
+   }
+  },
+  "28": {
+   "why": "Coats paanch 'scientists' ke hain, aur 'scientists' '-s' par khatam hai, isliye sirf apostrophe lagta hai: scientists'.",
+   "wrong": {
+    "A": "'scientist's' ek scientist ke liye hai. Coats paanch scientists ke hain, isliye 's' ke baad ' lagao.",
+    "C": "'scientists' bina apostrophe ke sirf ek se zyada batata hai. Coats kiske hain, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "29": {
+   "why": "'Children' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'children's experiments'.",
+   "wrong": {
+    "A": "'childrens'' mein ek faltu 's' hai. 'Children' pehle se hi ek se zyada hai: 'children's'.",
+    "B": "'childrens' koi word nahin hai. 'Children' pehle se hi ek se zyada hai, isliye kiska batane ke liye 's lagao."
+   }
+  },
+  "30": {
+   "why": "'Kavya's in the science lab' mein 'Kavya's' ke baad koi noun nahin, isliye 's 'is' ka short hai: Kavya is in the lab.",
+   "wrong": {
+    "B": "Yahan turant baad noun ('microscope') hai, isliye 's batata hai kiska: microscope Kavya ka hai.",
+    "C": "Yahan turant baad noun ('notes') hai, isliye 's batata hai kiska: notes Kavya ke hain."
+   }
+  },
+  "31": {
+   "why": "Yahan 'planets' ka matlab bas ek se zyada 'planet' hai, isliye bina apostrophe ke '-s' lagta hai: the planets around the Sun.",
+   "wrong": {
+    "A": "'ISRO's' theek hai: scientists ISRO ke liye kaam karte hain. Woh word dhoondo jo sirf ek se zyada batata hai.",
+    "B": "'scientists' theek hai: ek se zyada scientist, bina apostrophe ke. Aakhri hissa dekho.",
+    "C": "'Moon's' theek hai: surface Moon ka hai. 'around' se pehle wala word dekho."
+   }
+  },
+  "32": {
+   "why": "Jab koi insaan kisi cheez ka owner ho, to English mein 's lagta hai: 'my teacher's microscope'. 'Of' zyaadatar cheezon ke hisson ke liye hai.",
+   "wrong": {
+    "A": "'the microscope of my teacher' samajh aata hai, par logon ke liye English mein 'my teacher's microscope' bolte hain.",
+    "C": "'my teacher microscope' mein 's chhoot gaya. Hindi ke 'ka' ki tarah owner ke saath 's lagao."
+   }
+  },
+  "33": {
+   "why": "Bat Kabir ka hai, isliye uske naam ke saath 's lagta hai: 'Kabir's new bat'.",
+   "wrong": {
+    "A": "'Kabir new bat' mein 's chhoot gaya. Bat kiska hai, yeh batane ke liye 's lagao: 'Kabir's'.",
+    "B": "'Kabirs' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Kabir's'."
+   }
+  },
+  "34": {
+   "why": "Hum 'helmet' ke owner ke baare mein pooch rahe hain, isliye noun helmet se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "B": "'Who' kisi insaan ke baare mein poochta hai. Helmet kiska hai, yeh poochne ke liye 'Whose' lagao.",
+    "C": "'Who's' matlab 'who is'. 'Who is helmet is this' ka koi matlab nahin banta."
+   }
+  },
+  "35": {
+   "why": "Wife captain ki hai, isliye owner ke saath 's lagta hai: 'our captain's wife'.",
+   "wrong": {
+    "B": "'wife' theek hai: unhone hi match dekha. Uske pehle wala word dekho.",
+    "C": "'match' theek hai: yahi unhone dekha. Dekho wife kiski hai.",
+    "D": "'stands' theek hai: yeh batata hai woh kahan baithi thi. wife se pehle wala word dekho."
+   }
+  },
+  "36": {
+   "why": "'Women' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'the women's team'.",
+   "wrong": {
+    "A": "'womens' koi word nahin hai. 'Women' pehle se hi ek se zyada hai, isliye 's lagao: 'women's'.",
+    "C": "'womens'' mein ek faltu 's' hai, 'women' ko iski zaroorat nahin. 'women's' bolo."
+   }
+  },
+  "37": {
+   "why": "'Both openers' matlab ek se zyada, aur '-s' par khatam, isliye sirf apostrophe lagta hai: the openers' families.",
+   "wrong": {
+    "A": "'opener's' ek opener ke liye hai. Yahan dono openers ki families hain, isliye 's' ke baad ' lagao.",
+    "B": "'openers' bina apostrophe ke sirf ek se zyada batata hai. Families kiski hain, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "38": {
+   "why": "Far end ground ka ek hissa hai, aur jagah ke hisse ke liye 'of' lagta hai: 'the far end of the ground'.",
+   "wrong": {
+    "B": "'from' batata hai kuch kahan se aaya. 'the far end' ke baad 'of' lagao.",
+    "C": "'in' kisi jagah ke andar ke liye hai. 'the far end' ke baad 'of' chahiye."
+   }
+  },
+  "39": {
+   "why": "'Both teams' matlab ek se zyada, aur '-s' par khatam, isliye apostrophe 's' ke baad aata hai: both teams' captains.",
+   "wrong": {
+    "A": "'umpire's' theek hai: decision ek umpire ka hai. 'both' ke baad wala word dekho.",
+    "B": "'decision' theek hai: isi se woh naraaz hue. 'both' ke baad wala word dekho.",
+    "D": "'captains' theek hai: do teams, do captains, bina apostrophe ke. Uske pehle wala word dekho."
+   }
+  },
+  "40": {
+   "why": "'Next' batata hai ki kuch jaldi hone wala hai, isliye 's 'is' ka short hai: Rahul is batting next.",
+   "wrong": {
+    "A": "'Rahul's batting' ka matlab uski batting ka style bhi ho sakta hai, par 'next' batata hai ki matlab Rahul is batting hai.",
+    "C": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "41": {
+   "why": "Room Ananya ka hai, isliye uske naam ke saath 's lagta hai: 'Ananya's room'.",
+   "wrong": {
+    "A": "'Ananya room' mein 's chhoot gaya. Room kiska hai, yeh batane ke liye 's lagao: 'Ananya's'.",
+    "B": "'Ananyas' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Ananya's'."
+   }
+  },
+  "42": {
+   "why": "Brother mere roommate ka hai, isliye owner ke saath 's lagta hai: 'my roommate's brother'.",
+   "wrong": {
+    "A": "'brother' theek hai: wahi padhta hai. Uske pehle wala word dekho.",
+    "B": "'same' theek hai: yeh batata hai ki dono ka college ek hai. Pehle do words dekho.",
+    "C": "'college' theek hai: yeh batata hai kahan. Dekho brother kiska hai."
+   }
+  },
+  "43": {
+   "why": "Hum 'notes' ke owner ke baare mein pooch rahe hain, isliye noun notes se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "B": "'Who's' matlab 'who is'. 'Who is notes are these' ka koi matlab nahin banta.",
+    "C": "'Who' kisi insaan ke baare mein poochta hai. Notes kiske hain, yeh poochne ke liye 'Whose' lagao."
+   }
+  },
+  "44": {
+   "why": "Hostel saare 'boys' ka hai, aur boys '-s' par khatam hai, isliye sirf apostrophe lagta hai: the boys' hostel.",
+   "wrong": {
+    "A": "'boy's' ek ladke ke liye hai. Wahan saare ladke rehte hain, isliye apostrophe 's' ke baad aayega.",
+    "C": "'boys' bina apostrophe ke sirf ek se zyada batata hai. Hostel kiska hai, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "45": {
+   "why": "'Men' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'the men's hockey team'.",
+   "wrong": {
+    "A": "'mens' koi word nahin hai. 'Men' pehle se hi ek se zyada hai, isliye 's lagao: 'men's'.",
+    "B": "'mens'' mein ek faltu 's' hai, 'men' ko iski zaroorat nahin. 'men's' bolo."
+   }
+  },
+  "46": {
+   "why": "Back canteen ka ek hissa hai, aur canteen ek jagah hai, isliye 'of' lagta hai: 'the back of the canteen'.",
+   "wrong": {
+    "B": "'the canteen's back' ajeeb lagta hai. Jagah ke hisse ke liye English mein 'of' lagta hai.",
+    "C": "'the back the canteen' mein 'of' nahin hai. 'the back of the canteen' bolo."
+   }
+  },
+  "47": {
+   "why": "Yahan 'books' ka matlab bas ek se zyada 'book' hai, isliye bina apostrophe ke '-s' lagta hai: 'free books'.",
+   "wrong": {
+    "A": "'college' theek hai: wahi de raha hai. Woh word dhoondo jo sirf ek se zyada batata hai.",
+    "C": "'students' theek hai: ek se zyada student, bina apostrophe ke. free ke baad wala word dekho.",
+    "D": "'families' theek hai: ek se zyada family, bina apostrophe ke. free ke baad wala word dekho."
+   }
+  },
+  "48": {
+   "why": "Anniversary dono 'parents' ki hai, ek se zyada aur '-s' par khatam, isliye sirf apostrophe lagta hai: parents'.",
+   "wrong": {
+    "A": "'parent's' ek parent ke liye hai, par anniversary dono ki hai, isliye 's' ke baad ' lagao.",
+    "C": "'parents' bina apostrophe ke sirf ek se zyada batata hai. Kiski hai, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "49": {
+   "why": "Email address Mr Shah ka hai, isliye unke naam ke saath 's lagta hai: 'Mr Shah's email address'.",
+   "wrong": {
+    "A": "'Mr Shah email address' mein 's chhoot gaya. Address kiska hai, yeh batane ke liye 's lagao: 'Mr Shah's'.",
+    "B": "'Shahs' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Mr Shah's'."
+   }
+  },
+  "50": {
+   "why": "Car mere manager ki hai, isliye owner ke saath 's lagta hai: 'my manager's car'.",
+   "wrong": {
+    "A": "'car' theek hai: wahi park hui hai. Uske pehle wala word dekho.",
+    "B": "'parked' theek hai: yeh batata hai car kahan khadi hai. Dekho car kiski hai.",
+    "C": "'office' theek hai: yeh batata hai kahan. Dekho car kiski hai."
+   }
+  },
+  "51": {
+   "why": "Hum 'laptop' ka owner jaanna chahte hain, isliye noun laptop se pehle 'Whose' se poochte hain.",
+   "wrong": {
+    "B": "'Who' kisi insaan ke baare mein poochta hai. Laptop kiska hai, yeh poochne ke liye 'Whose' lagao.",
+    "C": "'Who's' matlab 'who is'. 'Who is laptop' ka koi matlab nahin banta."
+   }
+  },
+  "52": {
+   "why": "'All the workers' matlab ek se zyada, aur '-s' par khatam, isliye sirf apostrophe lagta hai: the workers' families.",
+   "wrong": {
+    "A": "'worker's' ek worker ke liye hai. Yahan saare workers ki families hain, isliye 's' ke baad ' lagao.",
+    "C": "'workers' bina apostrophe ke sirf ek se zyada batata hai. Families kiski hain, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "53": {
+   "why": "'Joseph's' ke turant baad koi noun nahin hai, aur 'on leave' uske baare mein batata hai, isliye 's 'is' ka short hai: Joseph is on leave.",
+   "wrong": {
+    "A": "'s tabhi kiska batata hai jab uske baad noun aaye, jaise 'Joseph's desk'. Yahan koi noun nahin hai.",
+    "B": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "54": {
+   "why": "Bottom page ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: 'the bottom of the page'.",
+   "wrong": {
+    "B": "Akele 'on the page' chalta hai, par 'the bottom' ke baad 'of' chahiye.",
+    "C": "'from' batata hai kuch kahan se aaya. 'the bottom' ke baad 'of' lagao."
+   }
+  },
+  "55": {
+   "why": "'All the employees' matlab ek se zyada, isliye apostrophe 's' ke baad aata hai: all the employees' salaries.",
+   "wrong": {
+    "A": "'All' theek hai: yeh batata hai ki employees bahut hain. 'the' ke baad wala word dekho.",
+    "C": "'salaries' theek hai: bahut log, bahut salaries, bina apostrophe ke. Uske pehle wala word dekho.",
+    "D": "'month' theek hai: yeh batata hai kab. 'the' ke baad wala word dekho."
+   }
+  },
+  "56": {
+   "why": "Jab koi insaan kisi cheez ka owner ho, to English mein 's lagta hai: 'my colleague's desk'. 'Of' zyaadatar cheezon ke hisson ke liye hai.",
+   "wrong": {
+    "A": "'the desk of my colleague' samajh aata hai, par logon ke liye English mein 'my colleague's desk' bolte hain.",
+    "C": "'my colleague desk' mein 's chhoot gaya. Hindi ke 'ki' ya 'ka' ki tarah owner ke saath 's lagao."
+   }
+  },
+  "57": {
+   "why": "Ghar Rohan ka hai, isliye uske naam ke saath 's lagta hai: 'Rohan's house'.",
+   "wrong": {
+    "A": "'Rohan house' mein 's chhoot gaya. Ghar kiska hai, yeh batane ke liye 's lagao: 'Rohan's'.",
+    "B": "'Rohans' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Rohan's'."
+   }
+  },
+  "58": {
+   "why": "Sister hero ki hai, isliye owner ke saath 's lagta hai: 'the hero's sister'.",
+   "wrong": {
+    "A": "'film' theek hai: yeh batata hai yeh sab kahan hota hai. Dekho sister kiski hai.",
+    "C": "'sister' theek hai: wahi doctor hai. Uske pehle wala word dekho.",
+    "D": "'doctor' theek hai: yeh uska kaam hai. Dekho sister kiski hai."
+   }
+  },
+  "59": {
+   "why": "Hum 'ticket' ke owner ke baare mein pooch rahe hain, isliye noun ticket se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "B": "'Who's' matlab 'who is'. 'Who is ticket is this' ka koi matlab nahin banta.",
+    "C": "'Who' kisi insaan ke baare mein poochta hai. Ticket kiska hai, yeh poochne ke liye 'Whose' lagao."
+   }
+  },
+  "60": {
+   "why": "'People' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'the people's choice award'.",
+   "wrong": {
+    "A": "'peoples'' mein ek faltu 's' hai. 'People' pehle se hi ek se zyada hai: 'people's'.",
+    "C": "'peoples' bina apostrophe ke kiska nahin bata sakta. 'People' ke saath 's lagta hai: 'people's'."
+   }
+  },
+  "61": {
+   "why": "Band teen cousins ka hai, aur cousins '-s' par khatam hai, isliye sirf apostrophe lagta hai: my cousins' band.",
+   "wrong": {
+    "A": "'cousin's' ek cousin ke liye hai. Band teen cousins ka hai, isliye apostrophe 's' ke baad aayega.",
+    "B": "'cousins' bina apostrophe ke sirf ek se zyada batata hai. Band kiska hai, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "62": {
+   "why": "Middle movie ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: 'the middle of the movie'.",
+   "wrong": {
+    "B": "'in' to the middle se pehle aa chuka hai. 'the middle' ke baad 'of' chahiye.",
+    "C": "'from' batata hai kuch kahan se aaya. 'the middle' ke baad 'of' lagao."
+   }
+  },
+  "63": {
+   "why": "Yahan hours ka matlab bas ek se zyada hour hai, isliye bina apostrophe ke '-s' lagta hai: for hours.",
+   "wrong": {
+    "A": "'actor's' theek hai: fans actor ke hain. Aakhri word dekho.",
+    "B": "'fans' theek hai: ek se zyada fan, bina apostrophe ke. Aakhri word dekho.",
+    "C": "'theatre' theek hai: yeh batata hai woh kahan ruke. Aakhri word dekho."
+   }
+  },
+  "64": {
+   "why": "directors' mein apostrophe 's' ke baad hai, jo batata hai ki film ek se zyada directors ki hai.",
+   "wrong": {
+    "A": "'director's' mein apostrophe 's' se pehle hai, matlab sirf ek director.",
+    "C": "'directors' bina apostrophe ke sirf ek se zyada batata hai. Yeh nahin batata ki film kiski hai."
+   }
+  },
+  "65": {
+   "why": "Ghar meri aunt ka hai, isliye owner ke saath 's lagta hai: 'my aunt's house'.",
+   "wrong": {
+    "A": "'my aunt house' mein 's chhoot gaya. English mein 's hi 'ka' ya 'ki' ka kaam karta hai: 'aunt's'.",
+    "B": "'aunts' bina apostrophe ke sirf ek se zyada aunts batata hai. Kiska hai, yeh batane ke liye 's lagao."
+   }
+  },
+  "66": {
+   "why": "Ticket uske friend ka hai, isliye owner ke saath 's lagta hai: 'her friend's ticket'.",
+   "wrong": {
+    "A": "'Fatima' theek hai: wahi bhool gayi. Dekho ticket kiska hai.",
+    "B": "'her' theek hai: yeh batata hai ki friend Fatima ki hai. Agla word dekho.",
+    "D": "'hotel' theek hai: yeh batata hai kahan. Dekho ticket kiska hai."
+   }
+  },
+  "67": {
+   "why": "Hum 'suitcase' ke owner ke baare mein pooch rahe hain, isliye noun suitcase se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "B": "'Who' kisi insaan ke baare mein poochta hai. Suitcase kiska hai, yeh poochne ke liye 'Whose' lagao.",
+    "C": "'Who's' matlab 'who is'. 'Who is suitcase is this' ka koi matlab nahin banta."
+   }
+  },
+  "68": {
+   "why": "Two passengers matlab ek se zyada, aur '-s' par khatam, isliye sirf apostrophe lagta hai: the two passengers' names.",
+   "wrong": {
+    "A": "'passenger's' ek passenger ke liye hai. Yahan do passengers hain, isliye 's' ke baad ' lagao.",
+    "C": "'passengers' bina apostrophe ke sirf ek se zyada batata hai. Naam kiske hain, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "69": {
+   "why": "Top hill ka ek hissa hai, aur cheezon aur jagahon ke hisse ke liye 'of' lagta hai: 'the top of the hill'.",
+   "wrong": {
+    "A": "'from the hill' batata hai tum kahan se aaye. Uske sabse upar wale hisse ke liye the top of the hill bolo.",
+    "B": "'the top the hill' mein 'of' nahin hai. the top of the hill bolo."
+   }
+  },
+  "70": {
+   "why": "'Waiting at the gate' batata hai ki guide abhi kya kar raha hai, isliye 's 'is' ka short hai: our guide is waiting.",
+   "wrong": {
+    "B": "'s tabhi kiska batata hai jab uske baad noun aaye, jaise our guide's map. Yahan waiting aata hai.",
+    "C": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "71": {
+   "why": "'Children' pehle se hi ek se zyada hai, bina '-s' ke, isliye 's lagta hai: 'the children's seats'.",
+   "wrong": {
+    "A": "'seats' theek hai: ek se zyada seat, bina apostrophe ke. Uske pehle wala word dekho.",
+    "B": "'bus' theek hai: yeh batata hai seats kahan hain. Dekho seats kiski hain.",
+    "C": "'driver' theek hai: yeh batata hai seats kahan hain. Dekho seats kiski hain."
+   }
+  },
+  "72": {
+   "why": "Yahan photos ka matlab bas ek se zyada photo hai, isliye bina apostrophe ke '-s' lagta hai: photos.",
+   "wrong": {
+    "B": "'sunset' theek hai: isi ki photos li gayi. took ke baad wala word dekho.",
+    "C": "'top' theek hai: 'the top of the hill' us hisse ko bolne ka natural tareeka hai. took ke baad dekho.",
+    "D": "'hill' theek hai: yeh jagah batata hai. took ke baad wala word dekho."
+   }
+  },
+  "73": {
+   "why": "Ice cream mere brother ki hai, isliye owner ke saath 's lagta hai: 'my brother's ice cream'.",
+   "wrong": {
+    "A": "'my brother ice cream' mein 's chhoot gaya. Ice cream kiski hai, yeh batane ke liye 's lagao: 'brother's'.",
+    "C": "'brothers' bina apostrophe ke sirf ek se zyada brothers batata hai. Kiski hai, yeh batane ke liye 's lagao."
+   }
+  },
+  "74": {
+   "why": "Yahan covers ka matlab bas ek se zyada cover hai, isliye bina apostrophe ke '-s' lagta hai: mobile covers.",
+   "wrong": {
+    "A": "'shop' theek hai: wahi bechti hai. Woh word dhoondo jo sirf ek se zyada batata hai.",
+    "C": "'low' theek hai: yeh prices ke baare mein batata hai. Dekho shop kya bechti hai.",
+    "D": "'prices' theek hai: ek se zyada price, bina apostrophe ke. Dekho shop kya bechti hai."
+   }
+  },
+  "75": {
+   "why": "Yahan matlab hai 'Who is paying for the chai?', isliye 'Who's' lagta hai, jo 'who is' ka short hai.",
+   "wrong": {
+    "A": "'Whose' owner ke baare mein poochta hai aur uske baad noun chahiye (whose money). Yahan matlab who is hai.",
+    "B": "'Who paying' mein is nahin hai. Humein who is chahiye, ya short mein 'who's'."
+   }
+  },
+  "76": {
+   "why": "'Men' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'men's clothes'.",
+   "wrong": {
+    "B": "'mens'' mein ek faltu 's' hai. 'Men' pehle se hi ek se zyada hai: 'men's'.",
+    "C": "'mans' koi word nahin hai. Ek se zyada man ko men kehte hain, phir 's lagao: 'men's'."
+   }
+  },
+  "77": {
+   "why": "Two sisters matlab ek se zyada, aur '-s' par khatam, isliye sirf apostrophe lagta hai: my two sisters' pocket money.",
+   "wrong": {
+    "A": "'sister's' ek sister ke liye hai. Do sisters ke saath apostrophe 's' ke baad aata hai.",
+    "C": "'sisters' bina apostrophe ke sirf ek se zyada batata hai. Paise kiske hain, yeh batane ke liye 's' ke baad ' lagao."
+   }
+  },
+  "78": {
+   "why": "price's ke baad koi noun nahin hai, aur 'too high' price ke baare mein batata hai, isliye 's 'is' ka short hai: the price is too high.",
+   "wrong": {
+    "A": "'s tabhi kiska batata hai jab uske baad noun aaye. Yahan 'too high' aata hai, isliye matlab is hai.",
+    "B": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "79": {
+   "why": "Son shopkeeper ka hai, isliye 's owner par lagta hai, son par nahin: 'the shopkeeper's son'.",
+   "wrong": {
+    "B": "'shopkeepers' bina apostrophe ke matlab ek se zyada shopkeepers. Son kiska hai, yeh batane ke liye shopkeeper's likho.",
+    "C": "'s owner par lagta hai, us insaan ya cheez par nahin jo uski hai: 'the shopkeeper's son'."
+   }
+  },
+  "80": {
+   "why": "Top bill ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: 'the top of the bill'.",
+   "wrong": {
+    "A": "'price' theek hai: yahi likhna hai. top ke baad wala word dekho.",
+    "B": "'top' theek hai: yeh bill ka hissa batata hai. Uske baad wala word dekho.",
+    "D": "'bill' theek hai: yahi cheez hai. 'the bill' se pehle wala word dekho."
+   }
+  },
+  "81": {
+   "why": "Mat Priya ki hai, isliye uske naam ke saath 's lagta hai: 'Priya's yoga mat'.",
+   "wrong": {
+    "A": "'Priya yoga mat' mein 's chhoot gaya. Mat kiski hai, yeh batane ke liye 's lagao: 'Priya's'.",
+    "C": "'Priyas' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Priya's'."
+   }
+  },
+  "82": {
+   "why": "Clinic mere doctor ka hai, isliye owner ke saath 's lagta hai: 'my doctor's clinic'.",
+   "wrong": {
+    "A": "'clinic' theek hai: yahi jagah khulti hai. Uske pehle wala word dekho.",
+    "B": "'opens' theek hai: clinic ek jagah hai, isliye opens mein -s hai. Dekho clinic kiska hai.",
+    "C": "'morning' theek hai: yeh batata hai kab. Dekho clinic kiska hai."
+   }
+  },
+  "83": {
+   "why": "Yahan matlab hai 'Who is coming?', isliye 'Who's' lagta hai, jo 'who is' ka short hai.",
+   "wrong": {
+    "A": "'Whose' owner ke baare mein poochta hai aur uske baad noun chahiye (whose shoes). Yahan matlab who is hai.",
+    "B": "'Whos' mein apostrophe nahin hai. Who is ka short form 'who's' hota hai."
+   }
+  },
+  "84": {
+   "why": "'Children' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'the children's ward'.",
+   "wrong": {
+    "B": "'childrens'' mein ek faltu 's' hai. 'Children' pehle se hi ek se zyada hai: 'children's'.",
+    "C": "'childrens' koi word nahin hai. 'Children' pehle se hi ek se zyada hai, isliye kiska batane ke liye 's lagao."
+   }
+  },
+  "85": {
+   "why": "'Feeling better today' batata hai ki Dadi abhi kaisi hain, isliye 's 'is' ka short hai: Dadi is feeling better.",
+   "wrong": {
+    "A": "'s tabhi kiska batata hai jab uske baad noun aaye, jaise Dadi's medicine. Yahan feeling aata hai.",
+    "C": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "86": {
+   "why": "Back neck ka ek hissa hai, aur cheezon ke hisse ke liye 'of' lagta hai: the back of your neck.",
+   "wrong": {
+    "A": "'on' to the back se pehle aa chuka hai. 'the back' ke baad 'of' chahiye.",
+    "B": "'from' batata hai kuch kahan se aaya. 'the back' ke baad 'of' lagao."
+   }
+  },
+  "87": {
+   "why": "Twenty 'runners' matlab ek se zyada, aur '-s' par khatam, isliye apostrophe 's' ke baad aata hai: runners'.",
+   "wrong": {
+    "A": "'twenty' theek hai: yeh batata hai ki runners bahut hain. Uske baad wala word dekho.",
+    "C": "'shoes' theek hai: ek se zyada shoe, bina apostrophe ke. Uske pehle wala word dekho.",
+    "D": "'rain' theek hai: yeh batata hai kyun. twenty ke baad wala word dekho."
+   }
+  },
+  "88": {
+   "why": "Advice mere trainer ki hai, isliye 's owner par lagta hai: 'my trainer's advice'.",
+   "wrong": {
+    "B": "'trainers' bina apostrophe ke matlab ek se zyada trainers. Advice kiski hai, yeh batane ke liye trainer's likho.",
+    "C": "'s owner par lagta hai, cheez par nahin: trainer's advice, trainer advice's nahin."
+   }
+  },
+  "89": {
+   "why": "Cows Gopal ki hain, isliye uske naam ke saath 's lagta hai: 'Gopal's cows'.",
+   "wrong": {
+    "A": "'Gopal cows' mein 's chhoot gaya. Cows kiski hain, yeh batane ke liye 's lagao: 'Gopal's'.",
+    "C": "'Gopals' mein apostrophe nahin hai, isliye yeh kiska nahin bata sakta. 's lagao: 'Gopal's'."
+   }
+  },
+  "90": {
+   "why": "Farm mere grandfather ka hai, isliye 's lagta hai: my grandfather's farm. Hindi mein yahi kaam ka karta hai.",
+   "wrong": {
+    "A": "'farm' theek hai: yahi jagah hai. Uske pehle wala word dekho.",
+    "B": "'next' theek hai: 'next to' batata hai farm kahan hai. Dekho farm kiska hai.",
+    "C": "'river' theek hai: yeh batata hai kahan. Dekho farm kiska hai."
+   }
+  },
+  "91": {
+   "why": "Hum 'tractor' ke owner ke baare mein pooch rahe hain, isliye noun tractor se pehle 'Whose' lagta hai.",
+   "wrong": {
+    "A": "'Who's' matlab 'who is'. 'Who is tractor is this' ka koi matlab nahin banta.",
+    "B": "'Who' kisi insaan ke baare mein poochta hai. Tractor kiska hai, yeh poochne ke liye 'Whose' lagao."
+   }
+  },
+  "92": {
+   "why": "'Women' pehle se hi ek se zyada hai, bina '-s' ke, isliye kiska batane ke liye 's lagta hai: 'the women's group'.",
+   "wrong": {
+    "B": "'womens'' mein ek faltu 's' hai. 'Women' pehle se hi ek se zyada hai: 'women's'.",
+    "C": "'womens' koi word nahin hai. 'Women' pehle se hi ek se zyada hai, isliye 's lagao: 'women's'."
+   }
+  },
+  "93": {
+   "why": "Cows ka matlab bas ek se zyada cow hai, isliye apostrophe nahin, aur end village ka hissa hai, isliye 'of' lagta hai.",
+   "wrong": {
+    "A": "'cow's' batata hai kiska. Yahan matlab sirf ek se zyada cow hai: cows.",
+    "C": "'from the village' koi hissa nahin batata. Village ke aakhri hisse ke liye the end of bolo."
+   }
+  },
+  "94": {
+   "why": "Lakshmi's ke turant baad koi noun nahin hai, aur 'at the mandi' batata hai woh kahan hai, isliye 's ka matlab is hai.",
+   "wrong": {
+    "A": "'s tabhi kiska batata hai jab uske baad noun aaye, jaise Lakshmi's stall. Yahan 'at the mandi' aata hai.",
+    "B": "Apostrophe kabhi kisi word ko ek se zyada nahin banata. Yahan 's 'is' ka short hai."
+   }
+  },
+  "95": {
+   "why": "Yahan trees ka matlab bas ek se zyada tree hai, isliye bina apostrophe ke '-s' lagta hai: mango trees.",
+   "wrong": {
+    "A": "'panchayat' theek hai: usi ne kaam kiya. Woh word dhoondo jo sirf ek se zyada batata hai.",
+    "B": "'school's' theek hai: roof school ki hai. near se pehle wala word dekho.",
+    "D": "'gate' theek hai: yeh batata hai kahan. near se pehle wala word dekho."
+   }
+  },
+  "96": {
+   "why": "Jab koi insaan kisi cheez ka owner ho, to English mein 's lagta hai: my uncle's field. Of zyaadatar cheezon ke hisson ke liye hai.",
+   "wrong": {
+    "B": "'the field of my uncle' samajh aata hai, par logon ke liye English mein my uncle's field bolte hain.",
+    "C": "'my uncle field' mein 's chhoot gaya. Hindi ke 'ka' ki tarah owner ke saath 's lagao."
+   }
+  }
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "title": "Future: will aur going to",
+ "lesson": {
+  "1": "Bolte waqt jo turant decide karte ho, waada (promise) karte ho, madad offer karte ho ya kisi se kuch karne ko kehte ho, uske liye 'will' lagao. The phone is ringing. I'll get it. I promise I will call you.",
+  "2": "Future ke baare mein jo sochte ho ya andaaza lagate ho, uske liye bhi 'will': I think India will win. 'Will' ke baad verb ka simple form aata hai ('go', 'call', 'help'), bina 'to' aur bina '-s'. 'Will' sabke liye same rehta hai: I will, she will, they will.",
+  "3": "I, she, we, they ke saath will ya won't, phir go, call, help jaisa simple verb: I'll call you after the exam.",
+  "4": "'Not' kehne ke liye 'won't' ('will not') lagao: I won't be late. Sawaal poochhne ke liye 'will' pehle rakho: Will you help me? Short forms bahut chalte hain: 'I'll', 'she'll', 'we'll'.",
+  "5": "Jo plan bolne se pehle hi ban chuka hai, aur jo cheez hone wali dikh rahi hai, uske liye 'am', 'is' ya 'are going to' lagao. We are going to visit Goa in December; we have booked the tickets. Look at those clouds! It's going to rain.",
+  "6": "I ke saath am, she ke saath is, they ke saath are, phir going to aur buy, visit, study jaisa simple verb: My sister is going to study medicine.",
+  "7": "Phone baj raha hai. Main utha leta hoon.",
+  "8": "Hum December mein Goa jaane wale hain. Humne tickets book kar li hain.",
+  "9": "Un kaale baadalon ko dekho! Baarish hone wali hai.",
+  "10": "Main waada karta hoon ki exam ki taiyaari mein tumhari madad karunga.",
+  "11": "Will ke baad sirf verb ka simple form aata hai. 'She will come' bolo, 'She will comes' ya 'She will to come' nahin.",
+  "12": "Going 'to' se pehle 'am', 'is' ya 'are' mat chhodo, aur to bhi mat chhodo. 'They are going to play' bolo, 'They going to play' ya 'They are going play' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'Will' ke baad verb simple form mein rehta hai, bina '-s', 'she' ke saath bhi: 'will come'.",
+   "wrong": {
+    "A": "'comes' mein '-s' hai, par 'will' ke baad verb par kabhi '-s' nahin lagta, 'she' ke saath bhi nahin.",
+    "C": "'coming' 'will' ke turant baad nahin aata. Will ke baad simple form lagao: 'come'.",
+    "D": "'came' past form hai. 'Tomorrow' future hai, isliye 'will' ke baad 'come' lagao."
+   }
+  },
+  "2": {
+   "why": "'Going' ke baad hamesha 'to' aur phir verb ka simple form chahiye: 'going to buy'.",
+   "wrong": {
+    "B": "'buy' se pehle yahan 'to' chahiye. 'Going to' ek fixed group hai: 'going to buy'.",
+    "C": "'going buying' English nahin hai. 'Going' ke baad 'to' aur simple verb lagao: 'to buy'.",
+    "D": "'bought' past form hai. 'Next year' future hai, isliye 'going to buy' bolo."
+   }
+  },
+  "3": {
+   "why": "Riya ek insaan ('she') hai, isliye 'going to' se pehle 'is' lagta hai: Riya is going to study.",
+   "wrong": {
+    "A": "'are' 'you', 'we' aur 'they' ke liye hai. Riya ek insaan hai, isliye 'is' lagao.",
+    "B": "'am' sirf 'I' ke saath aata hai. Riya 'she' hai, isliye 'is' lagao.",
+    "D": "'will' 'going to' se pehle nahin aata. Pehle se bane plan ke liye 'is going to' chahiye."
+   }
+  },
+  "4": {
+   "why": "Kaale baadal abhi dikh rahe hain, isliye andaaza 'is going to' se lagate hain: It is going to rain.",
+   "wrong": {
+    "B": "'will to' do forms ko mila deta hai. 'Will' ke baad 'to' nahin aata: 'will rain'.",
+    "C": "'going to' se pehle 'is' chahiye. 'It' ke saath bolo: 'it is going to rain'.",
+    "D": "'is go to' mein '-ing' nahin hai. Fixed form hai 'is going to'."
+   }
+  },
+  "5": {
+   "why": "Bell bajte hi tum abhi decide karte ho, isliye 'will' aur simple verb lagta hai: I will open.",
+   "wrong": {
+    "B": "'am go to' mein '-ing' nahin hai ('am going to'). Aur abhi liya gaya jaldi ka faisla will leta hai.",
+    "C": "'shall' ke baad kabhi 'to' nahin aata. Abhi liye gaye faisle ke liye 'will' lagao.",
+    "D": "'going' akela yahan verb nahin ban sakta. Abhi liya gaya jaldi ka faisla will leta hai."
+   }
+  },
+  "6": {
+   "why": "'I promise' waada dikhata hai, aur waade mein will lagta hai. Will not ka short form won't hai: I won't tell.",
+   "wrong": {
+    "A": "'willn't' koi English word nahin hai. Will not ka short form won't hai.",
+    "C": "'don't' 'going to' ke saath nahin aata. 'I'm not going to' bol sakte ho, par waade mein won't lagta hai.",
+    "D": "'am not' tell jaise simple verb se pehle nahin aata. Waade ke liye won't tell."
+   }
+  },
+  "7": {
+   "why": "'Please' dikhata hai ki hum kisi se kuch karne ko keh rahe hain. Pehle 'Will', phir you, phir simple verb: Will you help?",
+   "wrong": {
+    "A": "'Are' help jaise simple verb ke saath nahin aata. Kisi se madad maangne ke liye 'Will' lagao.",
+    "B": "'Is' 'he', 'she' ya 'it' ke saath aata hai, 'you' ke saath nahin. Madad maangne ke liye 'Will' lagao."
+   }
+  },
+  "8": {
+   "why": "'Tomorrow' future hai. 'Will' ke baad verb ka simple form, bina '-s' aur bina 'to': 'will go'.",
+   "wrong": {
+    "A": "'will goes' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta.",
+    "C": "'will to go' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai.",
+    "D": "'wills' nahin bolte. Will kabhi nahin badalta, insaan koi bhi ho."
+   }
+  },
+  "9": {
+   "why": "'They' ke saath 'are', phir 'going to' aur simple verb: They are going to play.",
+   "wrong": {
+    "A": "'is' 'he', 'she' aur 'it' ke liye hai. 'They' ke saath 'are' lagao.",
+    "B": "Isme 'are' chhoot gaya hai. 'Going to' se pehle hamesha 'am', 'is' ya are chahiye.",
+    "D": "'going play' mein 'to' nahin hai. Bolo 'going to play'."
+   }
+  },
+  "10": {
+   "why": "'Will' ke baad verb simple form mein rehta hai: 'will call', 'will calling' nahin.",
+   "wrong": {
+    "A": "'I' theek hai: yahi insaan call karega. 'Will' ke baad wala word dekho.",
+    "C": "'you' theek hai: yahi insaan call paayega. 'Will' ke baad wala word check karo.",
+    "D": "'after' theek hai: 'after the exam' batata hai kab. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "11": {
+   "why": "My parents do log ('they') hain, isliye 'going to' ke saath 'are' chahiye: My parents are going to visit.",
+   "wrong": {
+    "A": "'My' theek hai: yeh batata hai kiske parents. 'Going' se pehle wala word dekho.",
+    "C": "'going' sahi hai: 'am', 'is' ya 'are going to' plan dikhata hai. Isse pehle wala word check karo.",
+    "D": "'visit' theek hai: 'going to' ke baad simple verb aata hai. 'is' ko dekho."
+   }
+  },
+  "12": {
+   "why": "Will not ke baad verb seedha aata hai, bina 'to': She 'will not' come.",
+   "wrong": {
+    "A": "'will' future ke liye sahi hai. Dikkat not aur come ke beech wale extra word mein hai.",
+    "B": "'not' theek hai: 'will not' ka matlab hai woh nahin aayegi. Not ke baad wala word dekho.",
+    "C": "'come' sahi hai: 'will not' ke baad simple verb aata hai. Isse pehle wala word check karo."
+   }
+  },
+  "13": {
+   "why": "'Karunga' future ki baat hai, aur yahan 'kal' ka matlab tomorrow hai, isliye 'will' aur simple verb: 'will call'.",
+   "wrong": {
+    "A": "'am call' saath nahin aate. Jo kaam kal karoge uske liye bolo 'will call'.",
+    "B": "'called' past hai, par kal abhi aaya nahin. 'Will call' lagao.",
+    "C": "Yahan akela 'call' aadat ki baat karta hai, kal ki nahin. 'Will' lagao: 'will call'."
+   }
+  },
+  "14": {
+   "why": "'Next month' ke saath 'going to' bolne se pehle bane plan ko dikhata hai: We're going to visit Goa.",
+   "wrong": {
+    "A": "'Maybe ... someday' bas future ka andaaza hai, pakka plan nahin.",
+    "B": "'Wait, I'll get' abhi turant ki gayi offer hai, pehle bana plan nahin."
+   }
+  },
+  "15": {
+   "why": "Will wale sawaal mein pehle 'will', phir insaan, phir simple verb: Will you come?",
+   "wrong": {
+    "B": "'Will you coming' mein '-ing' form hai. 'Will you' ke baad simple verb lagao: 'come'.",
+    "C": "'going come' mein 'to' nahin hai. 'Going' ke baad verb se pehle hamesha 'to' chahiye: 'going to come'.",
+    "D": "'Do' aur 'will' saath nahin aate. Sawaal akele Will se shuru hota hai."
+   }
+  },
+  "16": {
+   "why": "Yeh abhi ki gayi offer hai, aur 'will' ke baad verb simple rehta hai: I will make.",
+   "wrong": {
+    "B": "'will makes' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta.",
+    "C": "'will making' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'make'."
+   }
+  },
+  "17": {
+   "why": "My mother ek insaan ('she') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to make'.",
+   "wrong": {
+    "C": "'am' sirf 'I' ke saath aata hai. My mother 'she' hai, isliye 'is' lagao.",
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. My mother 'she' hai, isliye 'is' lagao."
+   }
+  },
+  "18": {
+   "why": "'Will' ke baad verb simple form mein rehta hai, bina '-s' aur bina 'to': 'will get'.",
+   "wrong": {
+    "A": "'will gets' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta, ek cheez ke liye bhi nahin.",
+    "B": "'will to get' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai."
+   }
+  },
+  "19": {
+   "why": "'Tonight' future mein hai. 'Will' ke baad verb ka simple form lagao: 'will cook'.",
+   "wrong": {
+    "A": "'will cooking' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'cook'.",
+    "B": "'will to cook' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai.",
+    "C": "'cooked' past form hai. Tonight abhi aani hai, isliye bolo 'will cook'."
+   }
+  },
+  "20": {
+   "why": "Usne paneer pehle hi khareed liya, isliye yeh pehle se bana plan hai: Rahul is going to make.",
+   "wrong": {
+    "B": "'going to' se pehle 'is' chahiye. Rahul 'he' hai, isliye bolo 'is going to'.",
+    "C": "'is go to' mein '-ing' nahin hai. Fixed form hai 'is going to'."
+   }
+  },
+  "21": {
+   "why": "Tum mirchi na daalne ka faisla karte ho, isliye 'will not' lagta hai, jiska short form hai won't: I won't add.",
+   "wrong": {
+    "B": "'willn't' koi English word nahin hai. Will not ka short form won't hai.",
+    "C": "'don't' aur 'will' saath nahin aate. Will ke saath not kehna ho to 'won't' lagao."
+   }
+  },
+  "22": {
+   "why": "Priya aur Meena do log ('they') hain, isliye 'going to' ke saath 'are' chahiye: Priya and Meena are going to open.",
+   "wrong": {
+    "A": "'Priya' theek hai: woh un do logon mein se ek hai. 'Going' se pehle wala word dekho.",
+    "C": "'open' theek hai: 'going to' ke baad simple verb aata hai. 'Going' se pehle wala word check karo.",
+    "D": "'month' theek hai: 'next month' batata hai kab. 'Going' se pehle wala word dekho."
+   }
+  },
+  "23": {
+   "why": "'I'll chop ... for you' bolte waqt hi offer ki gayi madad hai, aur offer mein 'will' lagta hai.",
+   "wrong": {
+    "C": "'chopped ... yesterday' past ke ek khatam ho chuke time ki baat hai.",
+    "B": "'chop ... every morning' roz ki aadat ki baat hai, offer nahin."
+   }
+  },
+  "24": {
+   "why": "Yeh abhi ki gayi offer hai, aur 'will' ke baad verb simple rehta hai: 'will show'.",
+   "wrong": {
+    "C": "'showed' past form hai. 'Will' ke baad simple verb lagao: 'show'.",
+    "B": "'will shows' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta."
+   }
+  },
+  "25": {
+   "why": "My brother ek insaan ('he') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to buy'.",
+   "wrong": {
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. My brother 'he' hai, isliye 'is' lagao.",
+    "C": "'will' 'going to' se pehle nahin aata. Plan ke liye 'is going to' chahiye."
+   }
+  },
+  "26": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': The new app 'will' help.",
+   "wrong": {
+    "A": "'app' theek hai: yahi cheez madad karegi. 'Will' ke baad wala word dekho.",
+    "C": "'farmers' theek hai: inhi logon ki madad hogi. 'Will' ke baad wala word check karo.",
+    "D": "'prices' theek hai: yahi woh check karte hain. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "27": {
+   "why": "Will wale sawaal mein pehle 'will', phir the robot, phir simple verb: Will the robot answer?",
+   "wrong": {
+    "C": "'Does' aur 'will' saath nahin aate. Sawaal akele Will se shuru hota hai.",
+    "D": "'to answer' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai.",
+    "B": "'answers' mein '-s' hai, par 'will' ke baad verb par kabhi '-s' nahin lagta."
+   }
+  },
+  "28": {
+   "why": "'I promise' waada dikhata hai, aur not wale waade mein won't lagta hai: I won't share.",
+   "wrong": {
+    "B": "'am not' share jaise simple verb se pehle nahin aata. Waade mein won't lagta hai.",
+    "C": "'don't' 'going to' ke saath nahin aata. Waade ke liye bolo 'won't share'."
+   }
+  },
+  "29": {
+   "why": "Unhone parts pehle hi khareed liye, isliye yeh plan hai. Do log ('they') ke saath 'are': 'are going to build'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Ananya aur Tenzin do hain, isliye 'are' lagao.",
+    "B": "'going to' se pehle 'are' chahiye. Do logon ke saath bolo 'are going to'."
+   }
+  },
+  "30": {
+   "why": "Going to ke baad verb ka simple form aata hai, bina '-s': It is 'going to' die.",
+   "wrong": {
+    "A": "'battery' theek hai: yahi cheez 2% par hai. Aakhri verb dekho.",
+    "B": "'is' 'it', yaani phone ke liye sahi hai. Dikkat 'going to' ke baad wale verb mein hai.",
+    "C": "'going' sahi hai: 'is going to' batata hai kya hone wala hai. 'To' ke baad wala word check karo."
+   }
+  },
+  "31": {
+   "why": "'Look' aur '1%' abhi dikh rahi cheez batate hain, isliye andaaza 'is going to' se: 'is going to switch off'.",
+   "wrong": {
+    "A": "'I think ... one day' door ke future ka andaaza hai, abhi dikh rahi cheez nahin.",
+    "B": "'I promise' isse 'will' wala waada banata hai, dikh rahi cheez se andaaza nahin."
+   }
+  },
+  "32": {
+   "why": "'I promise' aur 'tomorrow' ke liye 'will' chahiye, aur will ke baad verb simple rehta hai: 'will reach'.",
+   "wrong": {
+    "A": "'will reaching' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'reach'.",
+    "B": "'reached' past form hai. Tomorrow abhi aana hai, isliye bolo 'will reach'."
+   }
+  },
+  "33": {
+   "why": "Sneha ek insaan ('she') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to wear'.",
+   "wrong": {
+    "B": "'am' sirf 'I' ke saath aata hai. Sneha 'she' hai, isliye 'is' lagao.",
+    "C": "'are' 'you', 'we' aur 'they' ke liye hai. Sneha ek insaan hai, isliye 'is' lagao."
+   }
+  },
+  "34": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': The HR manager 'will' call you.",
+   "wrong": {
+    "A": "'manager' theek hai: yahi insaan call karega. 'Will' ke baad wala word dekho.",
+    "C": "'after' theek hai: yeh batata hai call kab aayega. 'Will' ke baad wala verb check karo.",
+    "D": "'round' theek hai: 'the second round' interview ka ek stage hai. 'Will' ke baad wala word dekho."
+   }
+  },
+  "35": {
+   "why": "'I' ke saath 'am', phir 'going to' aur simple verb: I am going to apply.",
+   "wrong": {
+    "B": "Isme 'am' chhoot gaya hai. 'Going to' se pehle hamesha am, 'is' ya 'are' chahiye.",
+    "C": "'going apply' mein 'to' nahin hai. Bolo 'going to apply'.",
+    "D": "'is' 'he', 'she' aur 'it' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "36": {
+   "why": "Yeh future, yaani next Monday ke baare mein sawaal hai, isliye pehle 'Will', phir you, phir 'be able'.",
+   "wrong": {
+    "C": "'Do' be ke saath nahin aata. Next Monday wale sawaal ke liye 'Will' lagao.",
+    "B": "'Are' aur 'be' saath nahin aate. Future ke baare mein poochhne ke liye 'Will' se shuru karo."
+   }
+  },
+  "37": {
+   "why": "Behen future ka andaaza laga rahi hai aur himmat badha rahi hai, isliye 'will' aur simple verb: 'will do'.",
+   "wrong": {
+    "A": "'are' do jaise simple verb se pehle nahin aata. Bolo 'will do'.",
+    "B": "'going to' se pehle 'are' chahiye (you're 'going to' do). Yahan sirf will fit hota hai."
+   }
+  },
+  "38": {
+   "why": "Joseph aur uska dost do log ('they') hain, isliye 'going to' ke saath 'are' chahiye: 'are going to attend'.",
+   "wrong": {
+    "A": "'Joseph' theek hai: woh un do logon mein se ek hai. 'Going' se pehle wala word dekho.",
+    "B": "'friend' theek hai: ek dost aur Joseph milkar do hote hain. 'Going' se pehle wala word check karo.",
+    "D": "'attend' theek hai: 'going to' ke baad simple verb aata hai. 'is' ko dekho."
+   }
+  },
+  "39": {
+   "why": "Résumé pehle hi print ho chuka hai, isliye visit pehle se bana plan hai: I'm going to visit.",
+   "wrong": {
+    "A": "'Oh, you need a pen? I'll lend' abhi turant decide ki gayi offer hai, plan nahin.",
+    "C": "'Maybe ... one day' door ke future ka andaaza hai, pakka plan nahin."
+   }
+  },
+  "40": {
+   "why": "Yeh future ka andaaza hai, aur 'will' ke baad is apne simple form be mein badal jaata hai: 'will be'.",
+   "wrong": {
+    "A": "'will is' saath nahin aate. 'Will' ke baad is ban jaata hai be: 'will be'.",
+    "B": "'will being' mein '-ing' form hai. 'Will' ke baad simple form lagao: 'be'."
+   }
+  },
+  "41": {
+   "why": "ISRO ek sanstha ('it') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to launch'.",
+   "wrong": {
+    "C": "'am' sirf 'I' ke saath aata hai. ISRO 'it' hai, isliye 'is' lagao.",
+    "B": "'are' 'you', 'we', 'they' ya bahut saari cheezon ke liye hai. ISRO 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "42": {
+   "why": "'Will' ke baad verb simple form mein rehta hai, bina '-s': 'will grow'.",
+   "wrong": {
+    "A": "'will grows' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta, ek plant ke liye bhi nahin.",
+    "C": "'will growing' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'grow'."
+   }
+  },
+  "43": {
+   "why": "The students ek se zyada hain ('they'), isliye 'are going to' aur simple verb: 'are going to test'.",
+   "wrong": {
+    "A": "'is' ek insaan ya cheez ke liye hai. Students bahut saare hain, isliye 'are' lagao.",
+    "B": "'tested' past form hai. 'Going to' ke baad simple verb lagao: 'test'.",
+    "C": "Isme 'are' chhoot gaya hai. 'Going to' se pehle hamesha 'am', 'is' ya are chahiye."
+   }
+  },
+  "44": {
+   "why": "Kaala aasmaan aur tez hawa abhi dikh rahe hain, isliye andaaza 'is going to' se: 'is going to hit'.",
+   "wrong": {
+    "A": "'going to' se pehle 'is' chahiye. A storm 'it' hai, isliye bolo 'is going to'.",
+    "C": "'will to' do forms ko mila deta hai. 'Will' ke baad 'to' nahin aata."
+   }
+  },
+  "45": {
+   "why": "'One day' door ke future ka andaaza hai, isliye 'will' aur simple verb: 'will live'.",
+   "wrong": {
+    "A": "'are' live jaise simple verb se pehle nahin aata. Future ke andaaze ke liye 'will' lagao.",
+    "B": "'will to' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai: 'will live'."
+   }
+  },
+  "46": {
+   "why": "Won't ke baad verb seedha aata hai, bina 'to': The scientists 'won't' stop.",
+   "wrong": {
+    "A": "'scientists' theek hai: yahi log experiment kar rahe hain. 'Won't' ke baad dekho.",
+    "B": "'won't' theek hai: iska matlab hai will not. Iske theek baad wala word check karo.",
+    "D": "'until' theek hai: yeh batata hai woh kab tak lage rahenge. 'Won't' ke baad wala word dekho."
+   }
+  },
+  "47": {
+   "why": "'I think ... one day' door ke future ka andaaza hai, aur aise andaaze mein 'will' lagta hai.",
+   "wrong": {
+    "A": "Tickets book ho chuke hain, isliye yeh 'going to' wala pehle se bana plan hai.",
+    "B": "Usne sab kuch khareed liya hai, isliye project 'going to' wala pehle se bana plan hai."
+   }
+  },
+  "48": {
+   "why": "'On Sunday' future mein hai, aur 'will' ke baad verb simple rehta hai: 'will play'.",
+   "wrong": {
+    "C": "'played' past form hai. Sunday ka final abhi aana hai, isliye bolo 'will play'.",
+    "B": "'will plays' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta."
+   }
+  },
+  "49": {
+   "why": "Aarav ek insaan ('he') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to bowl'.",
+   "wrong": {
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. Aarav 'he' hai, isliye 'is' lagao.",
+    "C": "'am' sirf 'I' ke saath aata hai. Aarav 'he' hai, isliye 'is' lagao."
+   }
+  },
+  "50": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': our team 'will' win.",
+   "wrong": {
+    "A": "'sure' theek hai: 'I am sure' dikhata hai ki tumhe pakka lagta hai. 'Will' ke baad wala word dekho.",
+    "B": "'team' theek hai: yahi jeetegi. 'Will' ke baad wala word check karo.",
+    "D": "'toss' theek hai: team yahi jeetegi. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "51": {
+   "why": "Will wale sawaal mein pehle 'will', phir you, phir simple verb: Will you watch?",
+   "wrong": {
+    "A": "'Will you watching' mein '-ing' form hai. 'Will you' ke baad simple verb lagao: 'watch'.",
+    "B": "'Do' aur 'will' saath nahin aate. Sawaal akele Will se shuru hota hai.",
+    "C": "'Are' watch jaise simple verb ke saath nahin aata. Future ke baare mein poochhne ke liye 'Will' se shuru karo."
+   }
+  },
+  "52": {
+   "why": "'Look!' dikhata hai ki hum abhi hote hue dekh rahe hain, isliye andaaza 'is going to' se: 'is going to catch'.",
+   "wrong": {
+    "B": "'going to' se pehle 'is' chahiye. Fielder 'he' hai, isliye bolo 'is going to'.",
+    "C": "'is go to' mein '-ing' nahin hai. Fixed form hai 'is going to'."
+   }
+  },
+  "53": {
+   "why": "'I promise' waada dikhata hai, aur not wale waade mein won't lagta hai: I won't miss.",
+   "wrong": {
+    "C": "'not will' mein dono words ulte order mein hain. Bolo 'will not', ya 'won't'.",
+    "B": "'willn't' koi English word nahin hai. Will not ka short form won't hai."
+   }
+  },
+  "54": {
+   "why": "Going to ke baad verb ka simple form aata hai, past form nahin: 'are going to announce'.",
+   "wrong": {
+    "A": "'selectors' theek hai: yahi log team chunte hain. 'To' ke baad wala verb dekho.",
+    "B": "'are' sahi hai: selectors ek se zyada hain. 'Going to' ke baad wala verb check karo.",
+    "D": "'Monday' theek hai: yeh batata hai kab. 'Going to' ke baad wala verb dekho."
+   }
+  },
+  "55": {
+   "why": "'OK, we'll play carrom instead' baarish ki wajah se usi waqt decide hua, isliye will lagta hai.",
+   "wrong": {
+    "A": "Ground pichhle hafte book hua tha, isliye yeh 'going to' wala pehle se bana plan hai.",
+    "C": "Usne fees bhar di hai, isliye academy join karna 'going to' wala pehle se bana plan hai."
+   }
+  },
+  "56": {
+   "why": "Yeh kal ke liye madad ki offer hai, isliye 'will' aur simple verb: I will help.",
+   "wrong": {
+    "A": "'am' help jaise simple verb se pehle nahin aata. Offer ke liye 'will' lagao.",
+    "B": "'going' akela yahan verb nahin ban sakta. Offer ke liye 'will help' lagao."
+   }
+  },
+  "57": {
+   "why": "Imran aur Priya do log ('they') hain, isliye 'going to' se pehle 'are' bolte hain: 'are going to sing'.",
+   "wrong": {
+    "C": "'am' sirf 'I' ke saath aata hai. Do logon ke saath 'are' lagao.",
+    "B": "'is' ek insaan ke liye hai. Imran aur Priya do hain, isliye 'are' lagao."
+   }
+  },
+  "58": {
+   "why": "'Next Friday' future mein hai. 'Will' ke baad verb simple rehta hai, bina '-s': 'will come'.",
+   "wrong": {
+    "B": "'will comes' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta.",
+    "C": "'will coming' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'come'."
+   }
+  },
+  "59": {
+   "why": "Plan ke baare mein poochhne ke liye 'you' ke saath 'are' se shuru karo, phir 'going to' aur simple verb: Are you going to stay?",
+   "wrong": {
+    "A": "'Do' 'going to' ke saath nahin aata. Plan ke baare mein poochhne ke liye 'Are' se shuru karo.",
+    "B": "'going stay' mein 'to' nahin hai. Bolo 'going to stay'.",
+    "C": "'Is' 'he', 'she' aur 'it' ke liye hai. 'You' ke saath 'Are' lagao."
+   }
+  },
+  "60": {
+   "why": "Usne ticket pehle hi le liya, isliye ghar jaana pehle se bana plan hai: She is going to go.",
+   "wrong": {
+    "C": "'going to' se pehle 'is' chahiye. Lakshmi 'she' hai, isliye bolo 'is going to'.",
+    "B": "'will to' do forms ko mila deta hai. 'Will' ke baad 'to' nahin aata."
+   }
+  },
+  "61": {
+   "why": "'I promise' waada dikhata hai, aur waade mein 'will' aur simple verb lagta hai: I will bring.",
+   "wrong": {
+    "B": "'am' bring jaise simple verb se pehle nahin aata. Waade mein will lagta hai.",
+    "C": "'going to' se pehle 'am' chahiye ('I' 'am going to'). Waade ke liye 'will' lagao."
+   }
+  },
+  "62": {
+   "why": "Going to ke baad verb ka simple form aata hai, bina '-s': 'isn't going to join'.",
+   "wrong": {
+    "A": "'isn't' sahi hai: Rahul he hai, aur isn't ka matlab is not. To ke baad wala word dekho.",
+    "C": "'exams' theek hai: uske ek se zyada exam hain. 'Going to' ke baad wala verb check karo.",
+    "D": "'start' theek hai: fixed timetable ke liye 'start' chal jaata hai. 'Going to' ke baad wala verb dekho."
+   }
+  },
+  "63": {
+   "why": "'Are you going to apply' us plan ke baare mein poochhta hai jo shayad next week ke liye pehle se bana hai.",
+   "wrong": {
+    "A": "'Will you pass me ...?' kisi se abhi tumhare liye kuch karne ko kehta hai.",
+    "B": "'Will you lend me ..., please?' ek request hai, madad maangna, plan ke baare mein nahin."
+   }
+  },
+  "64": {
+   "why": "'Don't worry' isse waada bana deta hai, aur 'will' ke baad verb simple rehta hai: I will send.",
+   "wrong": {
+    "A": "'will sending' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'send'.",
+    "B": "'will to send' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai."
+   }
+  },
+  "65": {
+   "why": "Mrs. Rao ek insaan ('she') hain, isliye 'going to' se pehle 'is' bolte hain: 'is going to lead'.",
+   "wrong": {
+    "C": "'am' sirf 'I' ke saath aata hai. Mrs. Rao 'she' hain, isliye 'is' lagao.",
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. Mrs. Rao 'she' hain, isliye 'is' lagao."
+   }
+  },
+  "66": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': I 'will' reply.",
+   "wrong": {
+    "A": "'will' baad mein karne wale kaam ke liye sahi hai. Iske baad wala word dekho.",
+    "C": "'email' theek hai: isi ka reply karoge. 'Will' ke baad wala verb check karo.",
+    "D": "'lunch' theek hai: 'after lunch' batata hai kab. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "67": {
+   "why": "'Will' ke saath not kehne ke liye 'won't', phir bina '-s' ka simple verb: 'won't approve'.",
+   "wrong": {
+    "B": "'won't approves' mein '-s' laga hai, par 'won't' ke baad verb par kabhi '-s' nahin lagta.",
+    "C": "'willn't' koi English word nahin hai. Will not ka short form won't hai.",
+    "D": "'don't' aur 'will' saath nahin aate. 'Not' kehne ke liye 'won't' lagao."
+   }
+  },
+  "68": {
+   "why": "'Please' request dikhata hai. Kisi se kuch karwane ke liye pehle 'Will', phir you, phir simple verb.",
+   "wrong": {
+    "A": "'Are' send jaise simple verb ke saath nahin aata. Request ke liye 'Will' se shuru karo.",
+    "C": "'Does' 'he', 'she' aur 'it' ke liye hai, you ke liye nahin. Request ke liye 'Will' se shuru karo."
+   }
+  },
+  "69": {
+   "why": "Usne apne points pehle se taiyaar kiye, isliye yeh pehle se bana plan hai. She ke saath 'is': 'is going to ask'.",
+   "wrong": {
+    "A": "'are' 'you', 'we' aur 'they' ke liye hai. Harpreet ek insaan hai, isliye 'is' lagao.",
+    "B": "'will to' do forms ko mila deta hai. 'Will' ke baad 'to' nahin aata."
+   }
+  },
+  "70": {
+   "why": "Do interns ek se zyada log ('they') hain, isliye 'going to' ke saath 'are' chahiye: 'are going to start'.",
+   "wrong": {
+    "A": "'two' theek hai: yeh batata hai kitne interns. 'Going' se pehle wala word dekho.",
+    "B": "'interns' theek hai: two ke saath plural chahiye. 'Going' se pehle wala word check karo.",
+    "D": "'start' theek hai: 'going to' ke baad simple verb aata hai. 'is' ko dekho."
+   }
+  },
+  "71": {
+   "why": "'Look at this traffic jam' abhi dikh rahi cheez hai, isliye andaaza 'going to' se: We're going to be late.",
+   "wrong": {
+    "A": "'I think ... next year' future ke baare mein ek raay hai, abhi dikh rahi kisi cheez par nahin.",
+    "C": "'Don't worry, I'll finish' colleague se kiya waada hai, andaaza nahin."
+   }
+  },
+  "72": {
+   "why": "Yeh abhi ki gayi offer hai, aur 'will' ke baad verb simple rehta hai: 'will book'.",
+   "wrong": {
+    "B": "'will booking' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'book'.",
+    "C": "'will books' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta."
+   }
+  },
+  "73": {
+   "why": "My cousins ek se zyada log ('they') hain, isliye 'going to' se pehle 'are' bolte hain: 'are going to watch'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. My cousins ek se zyada hain, isliye 'are' lagao.",
+    "B": "'am' sirf 'I' ke saath aata hai. My cousins ke saath 'are' lagao."
+   }
+  },
+  "74": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': The singer 'will' perform.",
+   "wrong": {
+    "A": "'singer' theek hai: yahi insaan gaayega. 'Will' ke baad wala word dekho.",
+    "C": "'new' theek hai: yeh songs ke baare mein batata hai. 'Will' ke baad wala verb check karo.",
+    "D": "'concert' theek hai: yeh batata hai kahan. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "75": {
+   "why": "'On Friday' future mein hai. 'Will' ke baad verb ka simple form lagao: 'will come out'.",
+   "wrong": {
+    "A": "'will coming' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'come'.",
+    "C": "'came' past form hai. Friday abhi aana hai, isliye bolo 'will come'.",
+    "D": "'wills' nahin bolte. Will kabhi nahin badalta, pehle kuch bhi aaye."
+   }
+  },
+  "76": {
+   "why": "Usne hafton tak practice ki hai, isliye gaana pehle se bana plan hai. Meera she hai: 'is going to sing'.",
+   "wrong": {
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. Meera ek insaan hai, isliye 'is' lagao.",
+    "C": "'going to' se pehle 'is' chahiye. Meera ke saath bolo 'is going to'."
+   }
+  },
+  "77": {
+   "why": "Hum andaaza laga rahe hain ki film ke dauraan kya ho sakta hai, isliye 'will' aur simple verb: 'will get'.",
+   "wrong": {
+    "A": "'are' get jaise simple verb se pehle nahin aata. Andaaze ke liye 'will' lagao.",
+    "C": "'will to' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai."
+   }
+  },
+  "78": {
+   "why": "Going to ke baad verb ka simple form aata hai, bina '-s': 'isn't going to release'.",
+   "wrong": {
+    "A": "'director' theek hai: yahi insaan film banata hai. 'To' ke baad wala verb dekho.",
+    "B": "'isn't' sahi hai: director ek insaan hai. 'Going to' ke baad wala verb check karo.",
+    "D": "'Diwali' theek hai: 'before Diwali' batata hai kab. 'Going to' ke baad wala verb dekho."
+   }
+  },
+  "79": {
+   "why": "'I won't tell anyone' future ke liye zubaan deta hai, aur waade mein will ya won't lagta hai.",
+   "wrong": {
+    "A": "Yeh abhi dikh rahi cheez, lights band hone, se andaaza hai. Yeh waada nahin hai.",
+    "B": "Yeh 'going to' wala uska pehle se bana plan hai, waada nahin."
+   }
+  },
+  "80": {
+   "why": "'I think' future ka andaaza dikhata hai, isliye 'will' aur simple verb: 'will reach'.",
+   "wrong": {
+    "A": "'are reach' saath nahin aate. Future ke andaaze ke liye bolo 'will reach'.",
+    "C": "'will to reach' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai."
+   }
+  },
+  "81": {
+   "why": "Tenzin ek insaan ('he') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to visit'.",
+   "wrong": {
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. Tenzin 'he' hai, isliye 'is' lagao.",
+    "C": "'am' sirf 'I' ke saath aata hai. Tenzin 'he' hai, isliye 'is' lagao."
+   }
+  },
+  "82": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': the bus 'will' wait.",
+   "wrong": {
+    "A": "'worry' theek hai: Don't ke baad simple verb aata hai. 'Will' ke baad wala word dekho.",
+    "C": "'for' theek hai: hum wait for someone bolte hain. 'Will' ke baad wala verb check karo.",
+    "D": "'plaza' theek hai: 'toll plaza' batata hai kahan. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "83": {
+   "why": "'We' ke saath 'are', phir 'going to' aur simple verb: We are going to stay.",
+   "wrong": {
+    "A": "'is' 'he', 'she' aur 'it' ke liye hai. 'We' ke saath 'are' lagao.",
+    "B": "'stayed' past form hai. 'Going to' ke baad simple verb lagao: 'stay'.",
+    "C": "'are go to' mein '-ing' nahin hai. Fixed form hai 'are going to'."
+   }
+  },
+  "84": {
+   "why": "Bhaari bag dekhkar tum abhi madad offer karte ho, isliye 'will' lagta hai: I will carry.",
+   "wrong": {
+    "B": "'am' carry jaise simple verb se pehle nahin aata. Offer ke liye 'will' lagao.",
+    "C": "'going to' se pehle 'am' chahiye. Aur abhi ki gayi offer mein will lagta hai."
+   }
+  },
+  "85": {
+   "why": "Flight pehle hi book ho chuki hai, isliye taxi lena pehle se bane plan ka hissa hai: 'is going to take'.",
+   "wrong": {
+    "A": "'will to' do forms ko mila deta hai. 'Will' ke baad 'to' nahin aata.",
+    "C": "'is go to' mein '-ing' nahin hai. Fixed form hai 'is going to'."
+   }
+  },
+  "86": {
+   "why": "Fatima ke parents do log ('they') hain, isliye not wala form aren't hai: 'aren't going to travel'.",
+   "wrong": {
+    "A": "'parents' theek hai: do log safar kar rahe hain. Iske baad wala word dekho.",
+    "C": "'travel' theek hai: 'going to' ke baad simple verb aata hai. 'Going' se pehle wala word check karo.",
+    "D": "'closed' theek hai: yeh batata hai ki road band hai. isn't ko dekho."
+   }
+  },
+  "87": {
+   "why": "'Will you ..., please?' kisi aur se tumhare liye kuch karne ko kehta hai, isliye yeh request hai.",
+   "wrong": {
+    "A": "'I'm going to keep' tumhara apna plan batata hai. Tum kisi se kuch nahin maang rahe.",
+    "B": "'I'll keep' tumhara apna faisla hai. Tum kisi se madad nahin maang rahe."
+   }
+  },
+  "88": {
+   "why": "'I promise' waada dikhata hai, aur waade mein 'will' aur simple verb lagta hai: 'will pay'.",
+   "wrong": {
+    "B": "'will to' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai.",
+    "C": "'am' pay jaise simple verb se pehle nahin aata. Waade mein will lagta hai."
+   }
+  },
+  "89": {
+   "why": "Arjun ek insaan ('he') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to save'.",
+   "wrong": {
+    "C": "'are' 'you', 'we' aur 'they' ke liye hai. Arjun 'he' hai, isliye 'is' lagao.",
+    "B": "'am' sirf 'I' ke saath aata hai. Arjun 'he' hai, isliye 'is' lagao."
+   }
+  },
+  "90": {
+   "why": "'Will' ke baad verb simple form mein rehta hai, bina 'to': 'will go up'.",
+   "wrong": {
+    "A": "'will to go' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai.",
+    "C": "'will going' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'go'."
+   }
+  },
+  "91": {
+   "why": "'Will' ke saath not kehne ke liye 'won't', phir simple verb: I won't buy.",
+   "wrong": {
+    "A": "'won't buying' mein '-ing' form hai. 'Won't' ke baad simple verb lagao: 'buy'.",
+    "B": "'willn't' koi English word nahin hai. Will not ka short form won't hai.",
+    "C": "'not will' mein dono words ulte order mein hain. Bolo 'will not', ya 'won't'."
+   }
+  },
+  "92": {
+   "why": "Yeh future ke baare mein sawaal hai, isliye pehle 'Will', phir the bank, phir simple verb: Will the bank give?",
+   "wrong": {
+    "A": "'Is' give jaise simple verb ke saath nahin aata. Future ke baare mein poochhne ke liye 'Will' lagao.",
+    "B": "'Does' aur 'will' saath nahin aate. Sawaal akele Will se shuru hota hai."
+   }
+  },
+  "93": {
+   "why": "Unhone do saal tak bachat ki, isliye yeh pehle se bana plan hai. They ke saath 'are': 'are going to buy'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. My parents do log hain, isliye 'are' lagao.",
+    "C": "'going to' se pehle 'are' chahiye. 'They' ke saath bolo 'are going to'."
+   }
+  },
+  "94": {
+   "why": "Going to ke baad verb ka simple form aata hai, past form nahin: 'is going to open'.",
+   "wrong": {
+    "A": "'is' sahi hai: Ananya ek insaan hai. To ke baad wala verb dekho.",
+    "B": "'going' sahi hai: 'is going to' uska plan dikhata hai. 'To' ke baad wala verb check karo.",
+    "D": "'salary' theek hai: 'her first salary' woh paisa hai jo woh lagayegi. 'To' ke baad wala verb dekho."
+   }
+  },
+  "95": {
+   "why": "'Look at that long queue' abhi dikh rahi cheez hai, isliye andaaza 'going to' se: We're going to wait.",
+   "wrong": {
+    "A": "'I think ... in a few years' future ke baare mein ek raay hai, abhi dikh rahi cheez par nahin.",
+    "B": "'Here, I'll lend you' abhi ki gayi offer hai, andaaza nahin."
+   }
+  },
+  "96": {
+   "why": "Tum yeh abhi decide karte ho, isliye 'will' aur simple verb: I will drink.",
+   "wrong": {
+    "A": "'am drink' saath nahin aate. Abhi liye gaye faisle ke liye bolo 'will drink'.",
+    "C": "'will to drink' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai."
+   }
+  },
+  "97": {
+   "why": "My father ek insaan ('he') hain, isliye 'going to' se pehle 'is' bolte hain: 'is going to start'.",
+   "wrong": {
+    "A": "'am' sirf 'I' ke saath aata hai. My father 'he' hain, isliye 'is' lagao.",
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. My father 'he' hain, isliye 'is' lagao."
+   }
+  },
+  "98": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': The doctor 'will' check.",
+   "wrong": {
+    "A": "'doctor' theek hai: yahi insaan check karega. 'Will' ke baad wala word dekho.",
+    "C": "'blood' theek hai: 'blood pressure' hi check hoga. 'Will' ke baad wala verb check karo.",
+    "D": "'first' theek hai: yeh order batata hai. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "99": {
+   "why": "Harpreet ek insaan hai, isliye 'is', phir 'going to' aur simple verb: 'is going to run'.",
+   "wrong": {
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. Harpreet ek insaan hai, isliye 'is' lagao.",
+    "C": "'going run' mein 'to' nahin hai. Bolo 'going to run'.",
+    "D": "Isme 'is' chhoot gaya hai. 'Going to' se pehle hamesha 'am', is ya 'are' chahiye."
+   }
+  },
+  "100": {
+   "why": "Yeh batata hai ki thodi der mein injection lagne par kya hoga, isliye 'won't' aur simple verb: 'won't hurt'.",
+   "wrong": {
+    "A": "'isn't' hurt jaise simple verb se pehle nahin aata. 'Won't' lagao.",
+    "C": "'don't' 'I', 'you', 'we' aur 'they' ke liye hai, aur aadaton ki baat karta hai. Yahan 'won't' lagao."
+   }
+  },
+  "101": {
+   "why": "'Look' dikhata hai ki nishaan abhi dikh rahe hain, isliye andaaza 'is going to' se: He is going to faint.",
+   "wrong": {
+    "A": "'going to' se pehle 'is' chahiye. Rohan 'he' hai, isliye bolo 'is going to'.",
+    "B": "'is go to' mein '-ing' nahin hai. Fixed form hai 'is going to'."
+   }
+  },
+  "102": {
+   "why": "'Going to' ke baad verb ka simple form aata hai, '-ing' form nahin: not 'going to eat'.",
+   "wrong": {
+    "A": "'not' theek hai: yeh dikhata hai ki tum yeh nahin karoge. 'To' ke baad wala verb dekho.",
+    "B": "'going' sahi hai: 'am not going to' tumhara plan dikhata hai. 'To' ke baad wala verb check karo.",
+    "D": "'during' theek hai: yeh batata hai kab. 'Going to' ke baad wala verb dekho."
+   }
+  },
+  "103": {
+   "why": "Gym pehle hi join ho chuka hai, isliye roz subah jaana pehle se bana plan hai: I'm going to go.",
+   "wrong": {
+    "A": "'I think I'll go' abhi decide hua hai, kyunki tum thake hue ho.",
+    "B": "'I'll get you some ice' abhi ki gayi offer hai, plan nahin."
+   }
+  },
+  "104": {
+   "why": "Kisaan future ke liye ummeed kar rahe hain, isliye 'will' aur simple verb: 'will come'.",
+   "wrong": {
+    "A": "'is come' saath nahin aate. Future ke liye bolo 'will come'.",
+    "C": "'will comes' mein '-s' laga hai, par 'will' ke baad verb par kabhi '-s' nahin lagta."
+   }
+  },
+  "105": {
+   "why": "Ramesh ek insaan ('he') hai, isliye 'going to' se pehle 'is' bolte hain: 'is going to sell'.",
+   "wrong": {
+    "B": "'are' 'you', 'we' aur 'they' ke liye hai. Ramesh 'he' hai, isliye 'is' lagao.",
+    "C": "'am' sirf 'I' ke saath aata hai. Ramesh 'he' hai, isliye 'is' lagao."
+   }
+  },
+  "106": {
+   "why": "Will ke baad verb simple form mein rehta hai, bina '-s': The panchayat 'will' build.",
+   "wrong": {
+    "A": "'panchayat' theek hai: yahi group banayega. 'Will' ke baad wala word dekho.",
+    "C": "'well' theek hai: yahi woh banayenge. 'Will' ke baad wala verb check karo.",
+    "D": "'school' theek hai: yeh batata hai kahan. 'Will' ke baad wala verb dekho."
+   }
+  },
+  "107": {
+   "why": "Will ke baad verb ka simple form aata hai, bina 'to': We 'will' plant.",
+   "wrong": {
+    "A": "'will planting' mein '-ing' form hai. 'Will' ke baad simple verb lagao: 'plant'.",
+    "B": "'will to plant' mein ek extra 'to' hai. 'Will' ke baad verb seedha aata hai.",
+    "C": "'planted' past form hai. Baarish abhi aayi nahin, isliye bolo 'will plant'."
+   }
+  },
+  "108": {
+   "why": "Yeh Sunday, yaani future ke baare mein sawaal hai, isliye pehle 'Will', phir you, phir simple verb.",
+   "wrong": {
+    "A": "'Is' 'he', 'she' aur 'it' ke liye hai, you ke liye nahin. Sunday ke baare mein poochhne ke liye 'Will' se shuru karo.",
+    "B": "'Does' 'he', 'she' aur 'it' ke liye hai, aur aadaton ki baat karta hai. 'Will' se shuru karo."
+   }
+  },
+  "109": {
+   "why": "Vet ko pehle hi bula liya gaya, isliye visit pehle se bana plan hai. He ke saath 'is': 'is going to check'.",
+   "wrong": {
+    "A": "'are' 'you', 'we' aur 'they' ke liye hai. Vet 'he' hai, isliye 'is' lagao.",
+    "C": "'going to' se pehle 'is' chahiye. 'He' ke saath bolo 'is going to'."
+   }
+  },
+  "110": {
+   "why": "Going to ke baad verb ka simple form aata hai, '-ing' form nahin: 'aren't going to burn'.",
+   "wrong": {
+    "A": "'farmers' theek hai: yahi log plan bana rahe hain. 'To' ke baad wala verb dekho.",
+    "B": "'aren't' sahi hai: farmers bahut saare hain. 'Going to' ke baad wala verb check karo.",
+    "D": "'waste' theek hai: 'crop waste' khet mein bacha hua hissa hai. 'To' ke baad wala verb dekho."
+   }
+  },
+  "111": {
+   "why": "'I promise' future ke liye zubaan deta hai, aur waade mein 'will' lagta hai: I'll repay.",
+   "wrong": {
+    "A": "Usne paise bacha liye hain, isliye yeh pehle se bana plan hai, waada nahin.",
+    "C": "Yeh abhi dikh rahe aasmaan se baarish ka andaaza hai. Yeh waada nahin hai."
+   }
+  }
+ }
+}

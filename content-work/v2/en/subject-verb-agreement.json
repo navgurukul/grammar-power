@@ -1,0 +1,2034 @@
+{
+ "id": "subject-verb-agreement",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "The verb must match the person or thing the sentence is about (the subject). One person or thing takes 'is', 'was', 'has', or a verb with '-s': Riya plays. More than one takes 'are', 'were', 'have', and no '-s': the boys play."
+  },
+  {
+   "n": 2,
+   "type": "pattern",
+   "en": "he / she / it / Riya / my phone + is, was, has, plays → My phone is new."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "we / you / they / the boys / Riya and Arjun + are, were, have, play → Riya and Arjun are good friends."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "First find the real subject. In 'The box of sweets is on the table', the subject is 'box', not 'sweets'. Extra words like 'of the ...', 'in the ...', 'along with' and 'as well as' sit in between, but they don't change the subject."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "Two subjects joined by 'and' are more than one: Riya and Arjun are. With 'either ... or' and 'neither ... nor', look at the subject nearer the verb: Neither Riya nor her brothers are ready."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "Some subjects always take 'is', 'has' or a verb with '-s': 'each', 'every', 'everyone', 'everybody', 'nobody' and 'one of my friends'. So do 'news' and subjects like 'Mathematics' and 'Physics', and an amount of money, time or distance: Ten kilometres is a long walk."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "each student / everyone / one of my friends + is, has, lives → Everyone in my class has a phone."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Riya and Arjun are good friends."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Every student has a library card."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Neither the teacher nor the students were late."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "One of my friends lives in Pune."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "The news about the results is good."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't let the nearest word fool you. Say 'The price of onions is high', not 'The price of onions are high'. The price is one thing."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "'People' and 'children' already mean more than one, even without '-s'. Say 'People are waiting', not 'People is waiting'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya ___ chai every morning.",
+   "options": [
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "answer": "B",
+   "why": "Riya is one person ('she'), and 'every morning' is a habit, so the verb gets '-s': 'drinks'.",
+   "wrong": {
+    "A": "'drink' with no '-s' is for 'I', 'you', 'we', 'they'. Riya is one person.",
+    "C": "'drinking' needs 'is' before it, and it means right now. 'Every morning' is a habit."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The children ___ playing cricket in the park.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has"
+   ],
+   "answer": "A",
+   "why": "'Children' already means more than one child, so the verb is 'are': the children are playing.",
+   "wrong": {
+    "B": "'is' is for one person or thing. 'Children' means many, even without '-s'.",
+    "C": "'was' is for one person or thing. 'Children' are many, so the past would be 'were'.",
+    "D": "'has' is for one person, and it can't go before 'playing' here. Use 'are'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun and his sister ___ in Class 8.",
+   "options": [
+    "is",
+    "was",
+    "are",
+    "has"
+   ],
+   "answer": "C",
+   "why": "Arjun and his sister are two people joined by and, so they take 'are'.",
+   "wrong": {
+    "A": "'is' is for one person. Arjun and his sister are two people.",
+    "B": "'was' is for one person, and it talks about the past. Two people need 'are'.",
+    "D": "'has' means owning something, and it is for one person. Here we need 'are'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Everyone in my family ___ Diwali.",
+   "options": [
+    "love",
+    "loves",
+    "are loving",
+    "have loved"
+   ],
+   "answer": "B",
+   "why": "'Everyone' means each single person, so it works like 'he or she': everyone loves.",
+   "wrong": {
+    "A": "'love' with no '-s' is for 'they'. 'Everyone' works like 'he or she', so add '-s'.",
+    "C": "'are' is for more than one, and 'love' is a feeling, so we don't use '-ing' here.",
+    "D": "'have' is for more than one. 'Everyone' works like 'he or she', so it would be 'has'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "One of my friends live in Delhi.",
+    "One of my friend lives in Delhi.",
+    "One of my friends lives in Delhi.",
+    "One of my friend live in Delhi."
+   ],
+   "answer": "C",
+   "why": "'One of' picks one from a group. The group has '-s' ('friends'), but the verb is for one: 'lives'.",
+   "wrong": {
+    "A": "'live' with no '-s' goes with many. The subject is 'one friend', so say 'lives'.",
+    "B": "After 'one of', the group needs '-s': 'one of my friends'.",
+    "D": "Two slips here: say 'one of my friends', and the verb for one is 'lives'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The box of sweets ___ on the table.",
+   "options": [
+    "are",
+    "were",
+    "have",
+    "is"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'box', which is one thing. 'Of sweets' only says what is inside, so: 'is'.",
+   "wrong": {
+    "A": "'are' matches 'sweets', but 'sweets' is not the subject. The box is one thing.",
+    "B": "'were' is for more than one, and it talks about the past. The box is one thing.",
+    "C": "'have' is for more than one and means owning. To say where the box is, use 'is'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? The price of these mangoes are very high.",
+   "options": [
+    "these",
+    "mangoes",
+    "are",
+    "high"
+   ],
+   "answer": "C",
+   "why": "The real subject is 'price', one thing. 'Of these mangoes' doesn't change that, so 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'these' is fine: mangoes are more than one. Look at the verb after 'mangoes'.",
+    "B": "'mangoes' is fine, but 'it' is not the subject. Look at the verb for 'price'.",
+    "D": "'high' is fine: it describes the price. Check the verb before 'very'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Neither Riya nor her brothers ___ ready.",
+   "options": [
+    "is",
+    "was",
+    "are",
+    "has"
+   ],
+   "answer": "C",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. Her brothers are more than one, so: 'are'.",
+   "wrong": {
+    "A": "'is' matches 'Riya', but the verb follows the nearer subject, 'her brothers'.",
+    "B": "'was' is for one, and it matches 'Riya'. The nearer subject, 'her brothers', needs 'are'.",
+    "D": "'has' can't go before 'ready', and it is for one. Her brothers need 'are'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Either my parents or my uncle ___ coming to the meeting.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have"
+   ],
+   "answer": "A",
+   "why": "With 'either ... or', the verb matches the nearer subject. My uncle is one person, so: 'is coming'.",
+   "wrong": {
+    "B": "'are' matches 'my parents', but the verb follows the nearer subject, 'my uncle'.",
+    "C": "'were' is for more than one, in the past. The nearer subject, 'my uncle', is one.",
+    "D": "'have' can't go before 'coming' here, and it is for more than one. Use 'is'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Each of the players has a new bat.",
+    "Each of the players have a new bat.",
+    "Each of the player has a new bat.",
+    "Each of the player have a new bat."
+   ],
+   "answer": "A",
+   "why": "'Each' means every single one, so the verb is for one: 'has'. The group after 'of the' keeps '-s': 'players'.",
+   "wrong": {
+    "B": "'have' goes with many, but 'each' means one at a time. Say 'has'.",
+    "C": "After 'each of the', the group needs '-s': 'the players'.",
+    "D": "Two slips here: the group needs '-s' ('players'), and 'each' takes 'has'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Mathematics are my favourite subject.",
+   "options": [
+    "Mathematics",
+    "are",
+    "my",
+    "favourite"
+   ],
+   "answer": "B",
+   "why": "'Mathematics' ends in '-s' but it is one subject, so it takes 'is', like 'Physics' and 'Economics'.",
+   "wrong": {
+    "A": "'Mathematics' is fine. It ends in '-s', but it is one subject. Check the verb.",
+    "C": "'my' is fine: it says whose subject. Look at the verb after 'Mathematics'.",
+    "D": "'favourite' is fine: it describes the subject. Look at the verb."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "The news about the exam results ___ surprising.",
+   "options": [
+    "were",
+    "are",
+    "was",
+    "have been"
+   ],
+   "answer": "C",
+   "why": "'News' ends in '-s' but it is one thing with no plural, so it takes 'was'. 'Results' is not the subject.",
+   "wrong": {
+    "A": "'were' matches 'results', but the subject is 'news', which always takes 'is' or 'was'.",
+    "B": "'are' matches 'results', but 'news' is the subject, and it takes 'is' or 'was'.",
+    "D": "'have been' is for more than one. 'News' is one thing, so it would be 'has been'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'हर लड़के के पास एक साइकिल है।'?",
+   "options": [
+    "Every boy have a cycle.",
+    "Every boys has a cycle.",
+    "Every boy are having a cycle.",
+    "Every boy has a cycle."
+   ],
+   "answer": "D",
+   "why": "'Every' looks at each single boy, so the noun has no '-s' and the verb is for one: every boy has.",
+   "wrong": {
+    "A": "'have' is for more than one. Every boy means each one, so say 'has'.",
+    "B": "After 'every', the noun stays single: 'every boy', not 'every boys'.",
+    "C": "'are' is for many, and owning something is not an action going on now. Say 'has'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Ten kilometres ___ a long distance to walk.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have"
+   ],
+   "answer": "B",
+   "why": "Ten kilometres is one amount of distance, so we treat it as one thing and use 'is'.",
+   "wrong": {
+    "A": "'are' looks right for 'kilometres', but one amount of distance takes 'is'.",
+    "C": "'were' is for more than one, and it talks about the past. One distance, now, takes 'is'.",
+    "D": "'have' can't fit here: we are saying what the distance is. Use 'is'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The teacher, along with her students, are going to the museum.",
+   "options": [
+    "teacher",
+    "students",
+    "are",
+    "going"
+   ],
+   "answer": "C",
+   "why": "'Along with her students' is extra. The real subject is 'the teacher', one person, so 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'teacher' is fine: she is the real subject. Look at the verb that goes with her.",
+    "B": "'students' is fine, but it sits in the extra part between the commas. Check the verb.",
+    "D": "'going' is fine after 'is' or 'are'. Look at the word just before it."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The spices for the biryani ___ in the top drawer.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The real subject is 'the spices', more than one thing, so the verb is 'are'.",
+   "wrong": {
+    "B": "'is' matches 'biryani', but 'the spices' are the subject, and they are many.",
+    "C": "'am' goes only with 'I'. The spices are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Riya and her brother ___ rotis for the family every Sunday.",
+   "options": [
+    "make",
+    "makes",
+    "is making"
+   ],
+   "answer": "A",
+   "why": "Riya and her brother are two people joined by and, so the verb has no '-s': 'make'.",
+   "wrong": {
+    "B": "'-s' is for one person. Riya and her brother are two people.",
+    "C": "'is' is for one person, and 'every Sunday' is a habit, not right now."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "This pressure cooker ___ a safety valve on the lid.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "B",
+   "why": "This pressure cooker is one thing ('it'), so we say 'has', not 'have'.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they' or many things. The cooker is one thing.",
+    "C": "'are' is for more than one, and it doesn't mean owning. Use 'has'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The taste of these pickles are too sour for me.",
+   "options": [
+    "taste",
+    "these",
+    "pickles",
+    "are"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'taste', one thing. 'Of these pickles' is extra, so 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'taste' is fine: it is the real subject. Check the verb that goes with it.",
+    "B": "'these' is fine: pickles are more than one. Look at the verb after 'pickles'.",
+    "C": "'pickles' is fine, but it isn't the subject. Look at the verb for 'taste'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Everyone in the cooking class ___ to bring an apron.",
+   "options": [
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'Everyone' means each single person, so it works like 'he or she': everyone has to bring.",
+   "wrong": {
+    "B": "'have' goes with 'they'. 'Everyone' works like 'he or she', so say 'has'.",
+    "C": "'are' is for more than one. 'Everyone' takes 'is' or 'has'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The smell of fresh rotis fills the kitchen. Which word does 'fills' match?",
+   "options": [
+    "rotis",
+    "smell",
+    "kitchen"
+   ],
+   "answer": "B",
+   "why": "'Fills' goes with the smell, one thing, so it has '-s'. 'Of fresh rotis' only says what kind of smell.",
+   "wrong": {
+    "A": "'rotis' sits just before the verb, but it only says whose smell it is.",
+    "C": "'kitchen' is the place that gets filled, not the thing doing the filling."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Dadi, along with my aunts, cook the Diwali lunch.",
+    "Dadi, along with my aunts, are cooking the Diwali lunch.",
+    "Dadi, along with my aunts, have cooked the Diwali lunch.",
+    "Dadi, along with my aunts, cooks the Diwali lunch."
+   ],
+   "answer": "D",
+   "why": "'Along with my aunts' is extra. The real subject is 'Dadi', one person, so the verb gets '-s': 'cooks'.",
+   "wrong": {
+    "A": "'cook' with no '-s' matches 'my aunts', but the real subject is 'Dadi', one person.",
+    "B": "'are' matches 'my aunts', but 'Dadi' is the real subject, and she is one person.",
+    "C": "'have' matches 'my aunts', but Dadi is one person, so it would be 'has' cooked."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Neither the chef nor his helpers ___ Gujarati.",
+   "options": [
+    "speak",
+    "speaks",
+    "is speaking"
+   ],
+   "answer": "A",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. His helpers are more than one, so: 'speak'.",
+   "wrong": {
+    "B": "'speaks' matches 'the chef', but the verb follows the nearer subject, 'his helpers'.",
+    "C": "'is' is for one person. The nearer subject, 'his helpers', is more than one."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "These earphones ___ only 499 rupees online.",
+   "options": [
+    "costs",
+    "cost",
+    "is costing"
+   ],
+   "answer": "B",
+   "why": "These earphones are more than one thing, so 'cost' has no '-s': 'they cost'.",
+   "wrong": {
+    "A": "'-s' is for one thing. 'Earphones' has '-s' and means more than one.",
+    "C": "'is' is for one thing, and a price is not an action going on now."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Ananya ___ a YouTube channel about coding.",
+   "options": [
+    "have",
+    "having",
+    "has"
+   ],
+   "answer": "C",
+   "why": "Ananya is one person ('she'), and the channel is hers, so 'have' becomes 'has'.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they'. Ananya is one person, so use 'has'.",
+    "B": "'having' can't be the verb alone here. For owning something, use 'has'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My laptop and my phone ___ both charging right now.",
+   "options": [
+    "are",
+    "is",
+    "was"
+   ],
+   "answer": "A",
+   "why": "A laptop and a phone joined by and are two things, so the verb is 'are'.",
+   "wrong": {
+    "B": "'is' is for one thing. A laptop and a phone are two things.",
+    "C": "'was' is for one thing in the past. 'Right now' and two things need 'are'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The apps on my phone ___ updated every week.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "The real subject is 'the apps', more than one, so the verb is 'are'. 'On my phone' only says where.",
+   "wrong": {
+    "A": "'is' matches 'phone', but 'the apps' are the subject, and they are many.",
+    "C": "'was' is for one thing in the past. The apps are many, and this happens every week."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? One of my friends write code for an Indian startup.",
+   "options": [
+    "One",
+    "friends",
+    "write",
+    "startup"
+   ],
+   "answer": "C",
+   "why": "'One of my friends' means one person, so the verb gets '-s': 'writes'.",
+   "wrong": {
+    "A": "'One' is fine: it shows we mean a single friend. Look at the verb.",
+    "B": "'friends' is fine: after 'one of my', the group has '-s'. Check the verb.",
+    "D": "'startup' is fine: it says where the friend works. Check the verb."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Every students in our coding club has a laptop.",
+    "Every student in our coding club have a laptop.",
+    "Every student in our coding club are having a laptop.",
+    "Every student in our coding club has a laptop."
+   ],
+   "answer": "D",
+   "why": "'Every' looks at each single student, so the noun has no '-s' and the verb is for one: 'has'.",
+   "wrong": {
+    "A": "After 'every', the noun stays single: 'every student', not 'every students'.",
+    "B": "'have' is for more than one. Every student means each one, so say 'has'.",
+    "C": "'are' is for many, and owning is not an action going on now. Say 'has'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Either the Wi-Fi router or the cables ___ causing the problem.",
+   "options": [
+    "are",
+    "is",
+    "has"
+   ],
+   "answer": "A",
+   "why": "With 'either ... or', the verb matches the nearer subject. The cables are more than one, so: 'are causing'.",
+   "wrong": {
+    "B": "'is' matches 'the router', but the verb follows the nearer subject, 'the cables'.",
+    "C": "'has' can't go before 'causing'. The nearer subject, 'the cables', needs 'are'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? A list of passwords on your laptop are never safe.",
+   "options": [
+    "list",
+    "passwords",
+    "laptop",
+    "are"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'list', one thing. 'Of passwords on your laptop' is extra, so 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'list' is fine: it is the real subject. Check the verb that goes with it.",
+    "B": "'passwords' is fine, but it isn't the subject. Look at the verb for 'list'.",
+    "C": "'laptop' is fine: it says where the passwords are. Check the verb."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "My strengths ___ teamwork and patience.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'My strengths' has '-s' and means more than one, so the verb is 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. Strengths means more than one.",
+    "C": "'am' goes only with 'I'. Strengths are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR manager ___ the interviews on Mondays.",
+   "options": [
+    "take",
+    "taking",
+    "takes"
+   ],
+   "answer": "C",
+   "why": "The HR manager is one person, and this happens every Monday, so the verb gets '-s': 'takes'.",
+   "wrong": {
+    "A": "'take' with no '-s' is for 'I', 'you', 'we', 'they'. The HR manager is one person.",
+    "B": "'taking' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Imran and Priya ___ their interviews tomorrow.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "A",
+   "why": "Imran and Priya are two people joined by and, so we say 'have', not 'has'.",
+   "wrong": {
+    "B": "'has' is for one person. Imran and Priya are two people.",
+    "C": "'having' needs 'are' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Each candidate get ten minutes to speak.",
+    "Each candidate gets ten minutes to speak.",
+    "Each candidates gets ten minutes to speak."
+   ],
+   "answer": "B",
+   "why": "'Each' means one at a time, so the noun has no '-s' and the verb is for one: 'gets'.",
+   "wrong": {
+    "A": "'get' with no '-s' goes with many. Each candidate is one person, so say 'gets'.",
+    "C": "After 'each', the noun stays single: 'each candidate', not 'each candidates'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? The questions in the HR round was not difficult.",
+   "options": [
+    "questions",
+    "HR",
+    "round",
+    "was"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'the questions', more than one. 'In the HR round' is extra, so 'was' becomes 'were'.",
+   "wrong": {
+    "A": "'questions' is fine: it is the real subject. Check the verb that goes with it.",
+    "B": "'HR' is fine: it says which round. Look at the verb for 'questions'.",
+    "C": "'round' is fine, but it isn't the subject. Look at the verb for 'questions'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Nobody in my batch ___ a job offer yet.",
+   "options": [
+    "have",
+    "are",
+    "has"
+   ],
+   "answer": "C",
+   "why": "'Nobody' means not one person, so it works like 'he or she': nobody has.",
+   "wrong": {
+    "A": "'have' is for 'they'. 'Nobody' works like 'he or she', so use 'has'.",
+    "B": "'are' is for more than one, and it doesn't mean owning. Use 'has'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "My experience, as well as my marks, ___ me a strong candidate.",
+   "options": [
+    "makes",
+    "make",
+    "are making"
+   ],
+   "answer": "A",
+   "why": "'As well as my marks' is extra. The real subject is 'my experience', one thing, so: 'makes'.",
+   "wrong": {
+    "B": "'make' matches 'marks', but the real subject is 'my experience', one thing.",
+    "C": "'are' matches 'marks', but 'my experience' is the subject, and it is one thing."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Neither my father nor my brothers works in IT.",
+    "Neither my father nor my brothers work in IT.",
+    "Neither my father nor my brothers is working in IT."
+   ],
+   "answer": "B",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. My brothers are more than one, so: 'work'.",
+   "wrong": {
+    "A": "'works' matches 'my father', but the verb follows the nearer subject, 'my brothers'.",
+    "C": "'is' is for one person, but the nearer subject, 'my brothers', is more than one."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Plants ___ sunlight to make their food.",
+   "options": [
+    "needs",
+    "needing",
+    "need"
+   ],
+   "answer": "C",
+   "why": "Plants are more than one, and this is a fact, so 'need' has no '-s'.",
+   "wrong": {
+    "A": "'-s' is for one thing. Plants are many, so no '-s'.",
+    "B": "'needing' can't be the verb alone. A fact needs the simple verb: 'need'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The human heart ___ four parts, called chambers.",
+   "options": [
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The human heart is one thing ('it'), so 'have' becomes 'has'.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they' or many things. The heart is one.",
+    "C": "'are' is for more than one, and it doesn't mean having parts. Use 'has'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Physics ___ my favourite subject this year.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'Physics' ends in '-s', but it is one subject, so it takes 'is'.",
+   "wrong": {
+    "A": "'are' looks right because of the '-s', but 'Physics' is one subject.",
+    "C": "'am' goes only with 'I'. 'Physics' is one subject, so use 'is'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The planets in our solar system ___ around the Sun.",
+   "options": [
+    "moves",
+    "is moving",
+    "move"
+   ],
+   "answer": "C",
+   "why": "The real subject is 'the planets', more than one, so 'move' has no '-s'. 'In our solar system' is extra.",
+   "wrong": {
+    "A": "'moves' matches 'solar system', but 'the planets' are the subject, and they are many.",
+    "B": "'is' is for one thing. The planets are many, and this is a fact."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Each of the students have a microscope in the lab.",
+   "options": [
+    "Each",
+    "students",
+    "have",
+    "microscope"
+   ],
+   "answer": "C",
+   "why": "'Each' means one student at a time, so the verb is for one: 'has'.",
+   "wrong": {
+    "A": "'Each' is fine: it means every single student. Look at the verb.",
+    "B": "'students' is fine: after 'each of the', the group has '-s'. Check the verb.",
+    "D": "'microscope' is fine: it is what each one has. Check the verb."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The scientists at ISRO are testing a new rocket.",
+    "The scientists at ISRO is testing a new rocket.",
+    "The scientists at ISRO testing a new rocket."
+   ],
+   "answer": "A",
+   "why": "The scientists are more than one, so the verb is 'are': 'are testing'. 'At ISRO' only says where.",
+   "wrong": {
+    "B": "'is' matches 'ISRO', but the real subject is 'the scientists', more than one.",
+    "C": "'testing' needs 'are' before it. Without it, the sentence has no proper verb."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "A bat, like other mammals, ___ milk to its babies.",
+   "options": [
+    "give",
+    "gives",
+    "are giving"
+   ],
+   "answer": "B",
+   "why": "'Like other mammals' is extra. The real subject is 'a bat', one animal, so the verb gets '-s': 'gives'.",
+   "wrong": {
+    "A": "'give' matches 'mammals', but the real subject is 'a bat', one animal.",
+    "C": "'are' matches 'mammals', but a bat is one animal, and this is a fact."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? Neither the Moon nor the planets makes their own light.",
+   "options": [
+    "Moon",
+    "planets",
+    "makes",
+    "light"
+   ],
+   "answer": "C",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. The planets are more than one, so: 'make'.",
+   "wrong": {
+    "A": "'Moon' is fine as a subject. But the verb follows the nearer one, 'planets'.",
+    "B": "'planets' is fine: it is the nearer subject. Check the verb after it.",
+    "D": "'light' is fine: it is what they don't make. Look at the verb."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The players ___ tired after yesterday's long match.",
+   "options": [
+    "were",
+    "was",
+    "has"
+   ],
+   "answer": "A",
+   "why": "The players are more than one, and yesterday is in the past, so the verb is 'were'.",
+   "wrong": {
+    "B": "'was' is for one person. The players are many, so use 'were'.",
+    "C": "'has' can't go before 'tired' here. For many players in the past, say 'were'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain always ___ first in the nets.",
+   "options": [
+    "bat",
+    "bats",
+    "batting"
+   ],
+   "answer": "B",
+   "why": "Our captain is one person, and 'always' shows a habit, so the verb gets '-s': 'bats'.",
+   "wrong": {
+    "A": "'bat' with no '-s' is for 'I', 'you', 'we', 'they'. The captain is one person.",
+    "C": "'batting' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Rahul and Imran ___ the best fielders in our gully team.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "A",
+   "why": "Rahul and Imran are two people joined by and, so the verb is 'are'.",
+   "wrong": {
+    "B": "'is' is for one person. Rahul and Imran are two people.",
+    "C": "'am' goes only with 'I'. Two people need 'are'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Every player in the team have a new jersey.",
+   "options": [
+    "Every",
+    "player",
+    "team",
+    "have"
+   ],
+   "answer": "D",
+   "why": "'Every player' means each single player, so the verb is for one: 'has'.",
+   "wrong": {
+    "A": "'Every' is fine: it means each single player. Look at the verb.",
+    "B": "'player' is fine: after every, the noun stays single. Check the verb.",
+    "C": "'team' is fine: it says which players. Look at the verb after it."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The fans in the stadium ___ shouting for their team.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "The real subject is 'the fans', more than one, so we say 'are' shouting. 'In the stadium' only says where.",
+   "wrong": {
+    "A": "'is' matches 'stadium', but 'the fans' are the subject, and they are many.",
+    "C": "'was' is for one person or thing. The fans are many."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "One of the umpires are from Chennai.",
+    "One of the umpire is from Chennai.",
+    "One of the umpires is from Chennai."
+   ],
+   "answer": "C",
+   "why": "'One of the umpires' means one person, so the verb is 'is'. The group after 'of the' keeps '-s'.",
+   "wrong": {
+    "A": "'are' matches 'umpires', but the subject is 'one of them', so use 'is'.",
+    "B": "After 'one of the', the group needs '-s': 'one of the umpires'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Three hours ___ a long time to bat in this heat.",
+   "options": [
+    "is",
+    "are",
+    "were"
+   ],
+   "answer": "A",
+   "why": "Three hours here is one amount of time, so we treat it as one thing and use 'is'.",
+   "wrong": {
+    "B": "'are' looks right for 'hours', but one amount of time takes 'is'.",
+    "C": "'were' is for more than one, and it talks about the past. One amount of time takes 'is'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? The captain, as well as the bowlers, were happy with the pitch.",
+   "options": [
+    "captain",
+    "bowlers",
+    "were",
+    "pitch"
+   ],
+   "answer": "C",
+   "why": "'As well as the bowlers' is extra. The real subject is 'the captain', one person, so 'were' becomes 'was'.",
+   "wrong": {
+    "A": "'captain' is fine: he is the real subject. Look at the verb for him.",
+    "B": "'bowlers' is fine, but it sits in the extra part between commas. Check the verb.",
+    "D": "'pitch' is fine: it is what they liked. Look at the verb."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "My hostel room ___ a big window and a fan.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "B",
+   "why": "My hostel room is one thing ('it'), so 'have' becomes 'has'.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they' or many things. The room is one.",
+    "C": "'are' is for more than one, and it doesn't mean having. Use 'has'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The samosas in the canteen ___ only ten rupees each.",
+   "options": [
+    "cost",
+    "costs",
+    "is cost"
+   ],
+   "answer": "A",
+   "why": "The real subject is 'the samosas', more than one, so 'cost' has no '-s'.",
+   "wrong": {
+    "B": "'costs' matches 'canteen', but 'the samosas' are the subject, and they are many.",
+    "C": "'is' and 'cost' can't sit together. The samosas need just cost."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Meera and Fatima ___ roommates in the girls' hostel.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "Meera and Fatima are two people joined by and, so the verb is 'are'.",
+   "wrong": {
+    "A": "'is' is for one person. Meera and Fatima are two people.",
+    "C": "'was' is for one person. Two people joined by and need 'are'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Everybody in my class are excited about the fest.",
+   "options": [
+    "Everybody",
+    "my",
+    "class",
+    "are"
+   ],
+   "answer": "D",
+   "why": "'Everybody' means each single person, so it works like 'he or she': 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'Everybody' is fine as the subject. But it works like 'he', so check the verb.",
+    "B": "'my' is fine: it says whose class. Look at the verb after 'class'.",
+    "C": "'class' is fine: it says which people. Look at the verb after it."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Economics ___ a tough paper in the second year.",
+   "options": [
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": "C",
+   "why": "'Economics' ends in '-s', but it is one subject, so it takes 'is'.",
+   "wrong": {
+    "A": "'are' looks right because of the '-s', but 'Economics' is one subject.",
+    "B": "'have' is for more than one and means owning. 'Economics' is one subject: 'is'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The students in the last row are always talking.",
+    "The students in the last row is always talking.",
+    "The students in the last row always talks."
+   ],
+   "answer": "A",
+   "why": "The real subject is 'the students', more than one, so the verb is 'are'. 'In the last row' only says where.",
+   "wrong": {
+    "B": "'is' matches 'row', but 'the students' are the subject, and they are many.",
+    "C": "'talks' has '-s' for one, but the students are many, so it would be 'talk'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Either the principal or the teachers ___ going to give the prizes.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "With 'either ... or', the verb matches the nearer subject. The teachers are more than one, so: 'are going'.",
+   "wrong": {
+    "A": "'is' matches 'the principal', but the verb follows the nearer subject, 'the teachers'.",
+    "C": "'has' can't go before 'going' here. The teachers need 'are'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? The marks of every student in our class is on the notice board.",
+   "options": [
+    "marks",
+    "student",
+    "is",
+    "board"
+   ],
+   "answer": "C",
+   "why": "The real subject is 'the marks', more than one. 'Of every student in our class' is extra, so 'is' becomes 'are'.",
+   "wrong": {
+    "A": "'marks' is fine: it is the real subject. Check the verb that goes with it.",
+    "B": "'student' is fine: after every, the noun stays single. Look at the verb.",
+    "D": "'board' is fine: it says where. Look at the verb before 'on'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our manager ___ every email before lunch.",
+   "options": [
+    "reads",
+    "read",
+    "reading"
+   ],
+   "answer": "A",
+   "why": "Our manager is one person, and this is a daily habit, so the verb gets '-s': 'reads'.",
+   "wrong": {
+    "B": "'read' with no '-s' is for 'I', 'you', 'we', 'they'. The manager is one person.",
+    "C": "'reading' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Lakshmi and Joseph ___ on the night shift this week.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "Lakshmi and Joseph are two people joined by and, so the verb is 'are'.",
+   "wrong": {
+    "A": "'is' is for one person. Lakshmi and Joseph are two people.",
+    "C": "'was' is for one person. Two people joined by and need 'are'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "My salary ___ into my bank account on the first of every month.",
+   "options": [
+    "come",
+    "coming",
+    "comes"
+   ],
+   "answer": "C",
+   "why": "My salary is one thing ('it'), and this happens every month, so 'come' gets '-s': 'comes'.",
+   "wrong": {
+    "A": "'come' with no '-s' is for 'I', 'you', 'we', 'they'. My salary is one thing.",
+    "B": "'coming' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The reports on Joseph's desk ___ ready for the meeting.",
+   "options": [
+    "are",
+    "is",
+    "has"
+   ],
+   "answer": "A",
+   "why": "The real subject is 'the reports', more than one, so the verb is 'are'. 'On Joseph's desk' only says where.",
+   "wrong": {
+    "B": "'is' matches 'desk', but 'the reports' are the subject, and they are many.",
+    "C": "'has' can't go before 'ready'. For many reports, use 'are'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Everyone in the team have a deadline on Friday.",
+    "Everyone in the team has a deadline on Friday.",
+    "Everyone in the team are having a deadline on Friday."
+   ],
+   "answer": "B",
+   "why": "'Everyone' means each single person, so it works like 'he or she': everyone has.",
+   "wrong": {
+    "A": "'have' goes with 'they'. 'Everyone' works like 'he or she', so say 'has'.",
+    "C": "'are' is for more than one. 'Everyone' takes 'is' or 'has'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The leave rules for new staff is on the office website.",
+   "options": [
+    "leave",
+    "rules",
+    "staff",
+    "is"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'the rules', more than one. 'For new staff' is extra, so 'is' becomes 'are'.",
+   "wrong": {
+    "A": "'leave' is fine: it says which rules. Check the verb for 'rules'.",
+    "B": "'rules' is fine: it is the real subject. Check the verb that goes with it.",
+    "C": "'staff' is fine, but it isn't the subject. Look at the verb for 'rules'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Five hundred rupees ___ too much for a lunch in our office canteen.",
+   "options": [
+    "are",
+    "were",
+    "is"
+   ],
+   "answer": "C",
+   "why": "Five hundred rupees is one amount of money, so we treat it as one thing and use 'is'.",
+   "wrong": {
+    "A": "'are' looks right for 'rupees', but one amount of money takes 'is'.",
+    "B": "'were' is for more than one, and it talks about the past. One amount takes 'is'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Either Ravi or his colleagues have the keys.",
+    "Either Ravi or his colleagues has the keys.",
+    "Either Ravi or his colleagues is having the keys."
+   ],
+   "answer": "A",
+   "why": "With 'either ... or', the verb matches the nearer subject. His colleagues are more than one, so: 'have'.",
+   "wrong": {
+    "B": "'has' matches 'Ravi', but the verb follows the nearer subject, 'his colleagues'.",
+    "C": "'is' is for one person, and owning is not an action going on now. Use 'have'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The songs in this film ___ very catchy.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "The real subject is 'the songs', more than one, so the verb is 'are'. 'In this film' only says where.",
+   "wrong": {
+    "A": "'is' matches 'film', but 'the songs' are the subject, and they are many.",
+    "C": "'was' is for one thing. The songs are many."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "My cousin ___ every new Malayalam film on OTT.",
+   "options": [
+    "watch",
+    "watching",
+    "watches"
+   ],
+   "answer": "C",
+   "why": "My cousin is one person, so 'watch' gets '-es': 'watches'.",
+   "wrong": {
+    "A": "'watch' with no '-es' is for 'I', 'you', 'we', 'they'. My cousin is one person.",
+    "B": "'watching' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Shreya and her friends ___ tickets for the concert.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "A",
+   "why": "Shreya and her friends are more than one person, joined by and, so we say 'have'.",
+   "wrong": {
+    "B": "'has' is for one person. Shreya and her friends are many.",
+    "C": "'having' can't be the verb alone. For owning tickets, use 'have'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The story of these two brothers are very moving.",
+   "options": [
+    "story",
+    "two",
+    "brothers",
+    "are"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'story', one thing. 'Of these two brothers' is extra, so 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'story' is fine: it is the real subject. Check the verb that goes with it.",
+    "B": "'two' is fine: there are two brothers. Look at the verb after 'brothers'.",
+    "C": "'brothers' is fine, but it isn't the subject. Look at the verb for 'story'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Each of the actors ___ a big fan following in Tamil Nadu.",
+   "options": [
+    "have",
+    "has",
+    "are having"
+   ],
+   "answer": "B",
+   "why": "'Each' means one actor at a time, so the verb is for one: 'has'.",
+   "wrong": {
+    "A": "'have' goes with many, but 'each' means one at a time. Say 'has'.",
+    "C": "'are' is for many, and having fans is not an action going on now. Use 'has'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Nobody in my family like horror films.",
+    "Nobody in my family are liking horror films.",
+    "Nobody in my family likes horror films."
+   ],
+   "answer": "C",
+   "why": "'Nobody' means not one person, so it works like 'he or she': nobody likes.",
+   "wrong": {
+    "A": "'like' with no '-s' goes with 'they'. 'Nobody' works like 'he or she', so add '-s'.",
+    "B": "'are' is for more than one, and 'like' is a feeling, so no '-ing' here."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Neither the director nor the actors ___ at the film's launch yesterday.",
+   "options": [
+    "were",
+    "was",
+    "is"
+   ],
+   "answer": "A",
+   "why": "With 'neither ... nor', the verb matches the nearer subject, 'the actors'. More than one, in the past: 'were'.",
+   "wrong": {
+    "B": "'was' matches 'the director', but the verb follows the nearer subject, 'the actors'.",
+    "C": "'is' is for one and for now. Yesterday and the actors need 'were'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The hero, together with his three friends, go on a road trip.",
+   "options": [
+    "hero",
+    "friends",
+    "go",
+    "trip"
+   ],
+   "answer": "C",
+   "why": "'Together with his three friends' is extra. The real subject is 'the hero', one person, so 'go' becomes 'goes'.",
+   "wrong": {
+    "A": "'hero' is fine: he is the real subject. Look at the verb for him.",
+    "B": "'friends' is fine, but it sits in the extra part between commas. Check the verb.",
+    "D": "'trip' is fine: it says where they go. Look at the verb."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The Shatabdi ___ at Kanpur for five minutes.",
+   "options": [
+    "stop",
+    "stops",
+    "stopping"
+   ],
+   "answer": "B",
+   "why": "The Shatabdi is one train ('it'), and this is its timetable, so 'stop' gets '-s': 'stops'.",
+   "wrong": {
+    "A": "'stop' with no '-s' is for many trains. The Shatabdi is one train.",
+    "C": "'stopping' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "My bags ___ too heavy for the overhead rack.",
+   "options": [
+    "are",
+    "is",
+    "has"
+   ],
+   "answer": "A",
+   "why": "My bags are more than one thing, so the verb is 'are'.",
+   "wrong": {
+    "B": "'is' is for one thing. 'Bags' has '-s' and means more than one.",
+    "C": "'has' can't go before 'too heavy'. For many bags, use 'are'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Tenzin and his sister ___ from Sikkim.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "Tenzin and his sister are two people joined by and, so the verb is 'are'.",
+   "wrong": {
+    "A": "'is' is for one person. Tenzin and his sister are two people.",
+    "C": "'was' is for one person. Two people joined by and need 'are'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The view from the hotel rooms ___ amazing.",
+   "options": [
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": "C",
+   "why": "The real subject is 'the view', one thing. 'From the hotel rooms' only says where, so: 'is'.",
+   "wrong": {
+    "A": "'are' matches 'rooms', but 'the view' is the subject, and it is one thing.",
+    "B": "'have' can't go before 'amazing', and it is for more than one. Use 'is'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Every bus to Manali leave from the ISBT.",
+   "options": [
+    "Every",
+    "bus",
+    "leave",
+    "ISBT"
+   ],
+   "answer": "C",
+   "why": "'Every bus' means each single bus, so the verb is for one: 'leaves'.",
+   "wrong": {
+    "A": "'Every' is fine: it means each single bus. Look at the verb.",
+    "B": "'bus' is fine: after every, the noun stays single. Check the verb.",
+    "D": "'ISBT' is fine: it says where the buses start. Look at the verb."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The tickets for the Goa trip are booked.",
+    "The tickets for the Goa trip is booked.",
+    "The tickets for the Goa trip has booked."
+   ],
+   "answer": "A",
+   "why": "The real subject is 'the tickets', more than one, so the verb is 'are': 'are booked'.",
+   "wrong": {
+    "B": "'is' matches 'trip', but 'the tickets' are the subject, and they are many.",
+    "C": "'has booked' would mean the tickets did the booking, and 'has' is for one."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "My parents, as well as my uncle, ___ coming to Varanasi with us.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'As well as my uncle' is extra. The real subject is 'my parents', more than one, so: 'are coming'.",
+   "wrong": {
+    "A": "'is' matches 'my uncle', but he is in the extra part. My parents are the subject.",
+    "C": "'has' can't go before 'coming' here. My parents need 'are'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? Neither my brother nor my cousins has a passport.",
+   "options": [
+    "brother",
+    "cousins",
+    "has",
+    "passport"
+   ],
+   "answer": "C",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. My cousins are more than one, so 'has' becomes 'have'.",
+   "wrong": {
+    "A": "'brother' is fine as a subject. But the verb follows the nearer one, 'cousins'.",
+    "B": "'cousins' is fine: it is the nearer subject. Check the verb after it.",
+    "D": "'passport' is fine: it is what they don't have. Look at the verb."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This cotton shirt ___ 600 rupees.",
+   "options": [
+    "costs",
+    "cost",
+    "costing"
+   ],
+   "answer": "A",
+   "why": "This shirt is one thing ('it'), so 'cost' gets '-s': 'costs'.",
+   "wrong": {
+    "B": "'cost' with no '-s' is for many things. This shirt is one thing.",
+    "C": "'costing' can't be the verb alone. A price needs costs."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My parents ___ UPI for most of their payments.",
+   "options": [
+    "uses",
+    "use",
+    "using"
+   ],
+   "answer": "B",
+   "why": "My parents are two people ('they'), so 'use' has no '-s'.",
+   "wrong": {
+    "A": "'-s' is for one person. My parents are two people.",
+    "C": "'using' needs 'are' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Priya ___ a savings account at the post office.",
+   "options": [
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "A",
+   "why": "Priya is one person ('she'), and the account is hers, so 'have' becomes 'has'.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. Priya is one person, so use 'has'.",
+    "C": "'are' is for more than one, and it doesn't mean owning. Use 'has'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "The price of onions ___ gone up again this month.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "B",
+   "why": "The real subject is 'the price', one thing. 'Of onions' is extra, so: 'has gone up'.",
+   "wrong": {
+    "A": "'have' matches 'onions', but 'the price' is the subject, and it is one thing.",
+    "C": "'are' matches 'onions', and 'gone' needs 'has' or 'have' before it here."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Everyone in the queue are waiting for the ATM.",
+   "options": [
+    "Everyone",
+    "queue",
+    "are",
+    "ATM"
+   ],
+   "answer": "C",
+   "why": "'Everyone' means each single person, so it works like 'he or she': 'are' becomes 'is'.",
+   "wrong": {
+    "A": "'Everyone' is fine as the subject. But it works like 'he', so check the verb.",
+    "B": "'queue' is fine: it says which people. Look at the verb after it.",
+    "D": "'ATM' is fine: it is what they are waiting for. Check the verb."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A thousand rupees is a lot for a phone cover.",
+    "A thousand rupees are a lot for a phone cover.",
+    "A thousand rupee is a lot for a phone cover."
+   ],
+   "answer": "A",
+   "why": "A thousand rupees is one amount of money, so we treat it as one thing and use 'is'.",
+   "wrong": {
+    "B": "'are' looks right for 'rupees', but one amount of money takes 'is'.",
+    "C": "After a thousand, the money word needs '-s': 'a thousand rupees'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "One of the shopkeepers in this market ___ only cash.",
+   "options": [
+    "take",
+    "takes",
+    "are taking"
+   ],
+   "answer": "B",
+   "why": "'One of the shopkeepers' means one person, so the verb gets '-s': 'takes'.",
+   "wrong": {
+    "A": "'take' with no '-s' matches 'shopkeepers', but the subject is 'one of them'.",
+    "C": "'are' matches 'shopkeepers', but the subject is one person, so it would be 'is'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Neither the bank nor the shops is open on Sunday.",
+    "Neither the bank nor the shops opens on Sunday.",
+    "Neither the bank nor the shops are open on Sunday."
+   ],
+   "answer": "C",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. The shops are more than one, so: 'are'.",
+   "wrong": {
+    "A": "'is' matches 'the bank', but the verb follows the nearer subject, 'the shops'.",
+    "B": "'opens' has '-s' for one, but the nearer subject, 'the shops', is more than one."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Yoga ___ me sleep better at night.",
+   "options": [
+    "helps",
+    "help",
+    "helping"
+   ],
+   "answer": "A",
+   "why": "Yoga is one thing ('it'), so 'help' gets '-s': 'helps'.",
+   "wrong": {
+    "B": "'help' with no '-s' is for 'I', 'you', 'we', 'they'. Yoga is one thing.",
+    "C": "'helping' needs 'is' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Green vegetables ___ good for your eyes.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "B",
+   "why": "Green vegetables are more than one thing, so the verb is 'are'.",
+   "wrong": {
+    "A": "'is' is for one thing. 'Vegetables' has '-s' and means more than one.",
+    "C": "'am' goes only with 'I'. Vegetables need 'are'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Harpreet and her brother ___ in the park every morning.",
+   "options": [
+    "runs",
+    "running",
+    "run"
+   ],
+   "answer": "C",
+   "why": "Harpreet and her brother are two people joined by and, so 'run' has no '-s'.",
+   "wrong": {
+    "A": "'-s' is for one person. Harpreet and her brother are two people.",
+    "B": "'running' needs 'are' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "The muscles in your legs ___ stronger when you walk every day.",
+   "options": [
+    "get",
+    "gets",
+    "is getting"
+   ],
+   "answer": "A",
+   "why": "The real subject is 'the muscles', more than one, so 'get' has no '-s'. 'In your legs' only says where.",
+   "wrong": {
+    "B": "'gets' has '-s' for one thing, but the muscles are many.",
+    "C": "'is' is for one thing. The muscles are many."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Each of my friends go to the gym after college.",
+   "options": [
+    "Each",
+    "my",
+    "friends",
+    "go"
+   ],
+   "answer": "D",
+   "why": "'Each of my friends' means one friend at a time, so 'go' gets '-es': 'goes'.",
+   "wrong": {
+    "A": "'Each' is fine: it means every single friend. Look at the verb.",
+    "B": "'my' is fine: it says whose friends. Check the verb after 'friends'.",
+    "C": "'friends' is fine: after 'each of my', the group has '-s'. Check the verb."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which of these can go before 'has a smartwatch'?",
+   "options": [
+    "My brothers",
+    "Every runner in the club",
+    "Priya and Imran"
+   ],
+   "answer": "B",
+   "why": "'Every runner' means each single runner, so it works like 'he or she' and takes 'has'.",
+   "wrong": {
+    "A": "'My brothers' are more than one person, so they need 'have'.",
+    "C": "'Priya and Imran' are two people joined by and, so they need 'have'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "The doctor, along with two nurses, ___ the patients every morning.",
+   "options": [
+    "check",
+    "are checking",
+    "checks"
+   ],
+   "answer": "C",
+   "why": "'Along with two nurses' is extra. The real subject is 'the doctor', one person, so 'check' gets '-s'.",
+   "wrong": {
+    "A": "'check' with no '-s' matches 'nurses', but the real subject is 'the doctor'.",
+    "B": "'are' matches 'nurses', but the doctor is one person, and this is a daily habit."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Neither sugar nor oily snacks is good for people with diabetes.",
+   "options": [
+    "sugar",
+    "snacks",
+    "is",
+    "good"
+   ],
+   "answer": "C",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. Oily snacks are more than one, so 'is' becomes 'are'.",
+   "wrong": {
+    "A": "'sugar' is fine as a subject. But the verb follows the nearer one, 'snacks'.",
+    "B": "'snacks' is fine: it is the nearer subject. Check the verb after it.",
+    "D": "'good' is fine: it describes them. Look at the verb before 'good'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My grandfather ___ two cows and a buffalo.",
+   "options": [
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "A",
+   "why": "My grandfather is one person ('he'), so 'have' becomes 'has'.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. My grandfather is one person.",
+    "C": "'are' is for more than one, and it doesn't mean owning. Use 'has'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers in our village ___ rice and sugarcane.",
+   "options": [
+    "grows",
+    "grow",
+    "growing"
+   ],
+   "answer": "B",
+   "why": "The real subject is 'the farmers', more than one, so 'grow' has no '-s'.",
+   "wrong": {
+    "A": "'grows' matches 'village', but 'the farmers' are the subject, and they are many.",
+    "C": "'growing' needs 'are' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Lakshmi and her mother ___ to the mandi on Tuesdays.",
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "answer": "A",
+   "why": "Lakshmi and her mother are two people joined by and, so 'go' has no '-es'.",
+   "wrong": {
+    "B": "'-es' is for one person. Lakshmi and her mother are two people.",
+    "C": "'going' needs 'are' before it. Alone it can't be the verb."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The mangoes from our orchard is very sweet this year.",
+   "options": [
+    "mangoes",
+    "our",
+    "orchard",
+    "is"
+   ],
+   "answer": "D",
+   "why": "The real subject is 'the mangoes', more than one. 'From our orchard' is extra, so 'is' becomes 'are'.",
+   "wrong": {
+    "A": "'mangoes' is fine: it is the real subject. Check the verb that goes with it.",
+    "B": "'our' is fine: it says whose orchard. Look at the verb after 'orchard'.",
+    "C": "'orchard' is fine, but it isn't the subject. Look at the verb for 'mangoes'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Everybody in the village ___ to the fair in October.",
+   "options": [
+    "come",
+    "comes",
+    "are coming"
+   ],
+   "answer": "B",
+   "why": "'Everybody' means each single person, so it works like 'he or she': everybody comes.",
+   "wrong": {
+    "A": "'come' with no '-s' goes with 'they'. 'Everybody' works like 'he or she'.",
+    "C": "'are' is for more than one. 'Everybody' takes 'is', 'has' or a verb with '-s'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Each family in the village have a ration card.",
+    "Each families in the village has a ration card.",
+    "Each family in the village has a ration card."
+   ],
+   "answer": "C",
+   "why": "'Each' means one family at a time, so the noun has no '-s' and the verb is for one: 'has'.",
+   "wrong": {
+    "A": "'have' goes with many, but 'each' means one at a time. Say 'has'.",
+    "B": "After 'each', the noun stays single: 'each family', not 'each families'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Neither the tractor nor the water pumps ___ working today.",
+   "options": [
+    "are",
+    "is",
+    "was"
+   ],
+   "answer": "A",
+   "why": "With 'neither ... nor', the verb matches the nearer subject. The water pumps are more than one, so: 'are'.",
+   "wrong": {
+    "B": "'is' matches 'the tractor', but the verb follows the nearer subject, 'the pumps'.",
+    "C": "'was' is for one thing in the past. Today and the pumps need 'are'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The sarpanch, along with two members, visit every farm.",
+    "The sarpanch, along with two members, visits every farm.",
+    "The sarpanch, along with two members, are visiting every farm."
+   ],
+   "answer": "B",
+   "why": "'Along with two members' is extra. The real subject is 'the sarpanch', one person, so 'visit' gets '-s'.",
+   "wrong": {
+    "A": "'visit' with no '-s' matches 'members', but 'the sarpanch' is the real subject.",
+    "C": "'are' matches 'members', but the sarpanch is one person, so it would be 'is'."
+   }
+  }
+ ]
+}

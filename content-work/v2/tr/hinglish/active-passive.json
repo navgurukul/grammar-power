@@ -1,0 +1,856 @@
+{
+ "title": "Active aur Passive Voice",
+ "lesson": {
+  "1": "Passive tab lagate hain jab kya hua yeh zyada zaroori ho, kisne kiya yeh nahin, ya jab pata hi na ho ki kisne kiya. 'The police caught the thief' mein police pehle aati hai. 'The thief was caught' mein chor pehle aata hai aur pata chalta hai ki uske saath kya hua.",
+  "2": "Passive banane ke liye us cheez se shuru karo jiske saath kaam hua. Phir 'be' ka koi form aur verb ki third form lagao ('made', 'written', 'built', 'cleaned'). Be time dekh ke chuno: abhi aur aadaton ke liye 'is' / 'are', past ke liye 'was' / 'were', future ke liye 'will be'.",
+  "3": "Pehle cheez (tea, these phones, the bridge), phir is / are / was / were, phir grown, made, built jaisi third form: Tea is grown in Assam.",
+  "4": "Baaki times mein sirf 'be' wala hissa badalta hai, third form kabhi nahin: 'is being built' (kaam abhi chal raha hai), 'has been finished' (kaam ab ho chuka hai), 'will be announced' (baad mein). 'Can', 'must' ya 'should' ke baad 'be' lagao: 'must be filled', 'can be used'.",
+  "5": "is being / has been / will be / must be ke baad cleaned, finished, sent jaisi third form: The results will be announced next week.",
+  "6": "Kisne kiya yeh batana ho to 'by' aur us insaan ko jodo: The letter 'was' written 'by' Riya. Karne wala pata na ho ya zaroori na ho to by hata do: My phone was stolen. Sawal ke liye 'is', was, 'has' ya 'will' pehle lagao: Was the match cancelled?",
+  "7": "Sawal mein pehle Was / Were / Is / Are, phir the match, the tickets, phir cancelled, sold, booked: Were the tickets booked online?",
+  "8": "Police ne chor ko pakda. → Chor police dwara pakda gaya.",
+  "9": "Woh nayi metro line bana rahe hain. → Nayi metro line banayi ja rahi hai.",
+  "10": "Arjun ne kaam poora kar liya hai. → Kaam Arjun dwara poora kiya ja chuka hai.",
+  "11": "Yeh form neele pen se hi bharna hai.",
+  "12": "Be ke baad hamesha third form lagao: 'was written', 'was wrote' nahin; 'is made', 'is make' nahin. Aur be ko cheez ke hisaab se milao: 'The windows were cleaned', 'The windows was cleaned' nahin.",
+  "13": "Jab karne wala zaroori na ho to 'by them', 'by people' ya 'by someone' mat jodo. 'English is spoken in many countries' bolo, 'English is spoken by people in many countries' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "Mandir kuch nahin banata; logon ne use banaya. 1850 past hai, isliye 'was built' bolte hain.",
+   "wrong": {
+    "A": "'built' akela mandir ko banane wala bana deta hai. Logon ne banaya, isliye 'was' jodo: 'was built'.",
+    "C": "'has build' do forms mila deta hai. Mandir ne kuch nahin banaya, aur 1850 ke liye 'was built' chahiye.",
+    "D": "'is building' matlab mandir abhi kuch bana raha hai. Logon ne use 1850 mein banaya."
+   }
+  },
+  "2": {
+   "why": "English khud nahin bolti; log use bolte hain. Yeh abhi ki baat hai, isliye 'is' aur third form: 'is spoken'.",
+   "wrong": {
+    "B": "'speaks' English ko bolne wala bana deta hai. Log English bolte hain, isliye 'is spoken'.",
+    "C": "'is speaking' matlab English abhi baat kar rahi hai. Bhasha logon dwara boli jaati hai.",
+    "D": "'spoke' past hai, aur English ko bolne wala bana deta hai. Abhi ke fact ke liye 'is spoken'."
+   }
+  },
+  "3": {
+   "why": "'Cooks' abhi ya aadat ki baat hai, isliye passive mein 'is' aur third form: Dinner is cooked by Riya.",
+   "wrong": {
+    "A": "'was cooked' past mein le jaata hai. 'Riya cooks' abhi ki baat hai, isliye 'is'.",
+    "B": "'is cooking' matlab dinner khud cooking kar raha hai. Third form lagao: 'is cooked'.",
+    "D": "Is ke bina 'Dinner cooked' dinner ko hi cook bana deta hai. 'Cooked' se pehle 'is' lagao."
+   }
+  },
+  "4": {
+   "why": "'The letters' ek se zyada hain, aur 'every morning' aadat hai, isliye 'are delivered'.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Letters ek se zyada hain, isliye 'are'.",
+    "C": "'delivered' akela letters ko deliver karne wala bana deta hai. 'Are' jodo: 'are delivered'.",
+    "D": "'are delivering' matlab letters kuch deliver kar rahe hain. Postman unhe deliver karta hai."
+   }
+  },
+  "5": {
+   "why": "'Caught' past ka poora ho chuka kaam hai, isliye passive mein 'was' aur third form: The thief was caught.",
+   "wrong": {
+    "A": "'is caught' abhi ki baat hai. Police ne use past mein pakda, isliye 'was'.",
+    "B": "'has caught' matlab chor ne kisi ko pakda. Police ne use pakda, isliye 'was caught'.",
+    "C": "'was catching' matlab chor kuch pakad raha tha. Third form lagao: 'was caught'."
+   }
+  },
+  "6": {
+   "why": "'These days' dikhata hai ki kaam abhi bhi chal raha hai, isliye 'being' lagao: 'is being built'.",
+   "wrong": {
+    "B": "'is built' facts aur aadaton ke liye hai, in dinon chal rahe kaam ke liye nahin. 'Being' jodo.",
+    "C": "'has built' matlab flyover ne kuch banaya. Flyover ko workers banate hain.",
+    "D": "'was building' past hai, aur flyover ko banane wala bana deta hai. 'Is being built' bolo."
+   }
+  },
+  "7": {
+   "why": "'The windows' ek se zyada hain, isliye past mein 'be' wala word 'were' hoga: 'were cleaned'.",
+   "wrong": {
+    "A": "'The' theek hai: yeh 'windows' ki taraf ishara karta hai. Windows ke theek baad wala word dekho.",
+    "C": "'cleaned' 'be' ke baad sahi third form hai. Uske pehle wala word check karo.",
+    "D": "'yesterday' theek hai: yeh past dikhata hai. 'Was' ko dekho, kyunki windows ek se zyada hain."
+   }
+  },
+  "8": {
+   "why": "'Has finished' matlab kaam ab ho chuka hai, isliye passive mein 'has' rakho aur 'been' jodo: 'has been finished'.",
+   "wrong": {
+    "A": "'Been' ke bina 'has finished' project ko hi finish karne wala bana deta hai. Been jodo.",
+    "C": "'had been' ise aur peeche past mein le jaata hai. 'Has finished' abhi ki baat hai.",
+    "D": "'is finished' mein 'has' wala matlab, 'ab tak ho chuka', kho jaata hai. Has rakho aur 'been' jodo."
+   }
+  },
+  "9": {
+   "why": "'Next week' future hai, aur results koi announce karta hai, isliye 'will be announced'.",
+   "wrong": {
+    "A": "'will announce' matlab results kuch announce karenge. Unhe announce kiya jaata hai, isliye 'be' jodo.",
+    "B": "'Will' ke baad simple form 'be' lagta hai, 'been' nahin: 'will be announced'.",
+    "D": "'are announcing' results ko announce karne wala bana deta hai. Unhe koi aur announce karta hai."
+   }
+  },
+  "10": {
+   "why": "'Are painting' abhi chal raha hai, isliye passive hai 'is being painted'. 'By them' ki zaroorat nahin.",
+   "wrong": {
+    "A": "'is painted' facts aur aadaton ke liye hai. Painting abhi chal rahi hai, isliye 'being' jodo.",
+    "C": "'was being painted' past mein le jaata hai. 'Are painting' abhi ki baat hai.",
+    "D": "'has been painting' matlab ghar khud paint kar raha hai. 'Being painted' lagao."
+   }
+  },
+  "11": {
+   "why": "Passive sentence mein 'was' ke baad verb ki third form aati hai: 'was watched' by millions.",
+   "wrong": {
+    "A": "'match' theek hai: yahi cheez dekhi gayi. 'Was' ke baad wala verb dekho.",
+    "B": "'was' sahi hai: match ek cheez hai, aur past mein. Uske baad wala verb check karo.",
+    "D": "'millions' theek hai: yeh batata hai kisne dekha. 'Was' ke baad wala verb dekho."
+   }
+  },
+  "12": {
+   "why": "Form kuch nahin bharta; koi use bharta hai. 'Must' ke baad 'be' aur third form lagao: 'must be filled'.",
+   "wrong": {
+    "A": "'must fill' matlab form ko kuch bharna hai. Form ko koi aur bharta hai.",
+    "B": "'Must' ke baad simple form 'be' lagta hai, 'been' nahin: 'must be filled'.",
+    "C": "'must filled' mein 'be' nahin hai. 'Must' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "13": {
+   "why": "'Was cut' past ka ek poora ho chuka kaam hai, isliye active bhi past mein: Meera cut the cake.",
+   "wrong": {
+    "B": "'cuts' aadat ya abhi ke liye hai. 'Was cut' past hai, isliye 'cut'.",
+    "C": "'has cut' matlab ab tak ho chuka. 'Was cut' seedha past hai, isliye 'cut'.",
+    "D": "'was cutting' matlab woh kaatne ke beech mein thi. 'Was cut' ek poora kaam hai."
+   }
+  },
+  "14": {
+   "why": "'Yesterday' past hai, isliye 'was' aur third form 'stolen'. Chor ka pata nahin, isliye 'by' nahin lagta.",
+   "wrong": {
+    "A": "'stole' past form hai. Was ke baad third form lagao: 'stolen'.",
+    "B": "'My phone stolen' mein 'was' nahin hai. 'Stolen' se pehle was lagao.",
+    "C": "'is' abhi ke liye hai. 'Yesterday' past hai, isliye 'was'."
+   }
+  },
+  "15": {
+   "why": "Who ban jaata hai 'by whom', aur sawal mein 'was' poem se pehle aata hai: By whom was this poem written?",
+   "wrong": {
+    "A": "Isme 'by' nahin hai. Poet ne likha, isliye sawal mein 'by whom' chahiye.",
+    "C": "Sawal mein 'was' 'this poem' se pehle aata hai, baad mein nahin.",
+    "D": "'wrote' past form hai. 'Was' ke baad third form lagao: 'written'."
+   }
+  },
+  "16": {
+   "why": "Idlis kuch nahin banati; log unhe banate hain. Yeh bahut saari idlis ka general fact hai, isliye 'are made'.",
+   "wrong": {
+    "A": "'make' kehta hai ki idlis banane ka kaam karti hain. Idlis kuch nahin banati; log unhe banate hain.",
+    "C": "'are making' matlab idlis abhi kuch bana rahi hain. Idlis log banate hain."
+   }
+  },
+  "17": {
+   "why": "'Yesterday morning' past hai, aur vegetables ek se zyada hain, isliye 'were cut'.",
+   "wrong": {
+    "B": "'are cut' abhi ya aadat ke liye hai. 'Yesterday morning' past hai, isliye 'were'.",
+    "C": "'was' ek cheez ke liye hai. Vegetables ek se zyada hain, isliye 'were'."
+   }
+  },
+  "18": {
+   "why": "Chai kuch nahin banati; log use banate hain, aur bahut gharon mein yeh aadat hai, isliye 'is made'.",
+   "wrong": {
+    "A": "'is making' matlab chai kuch bana rahi hai. Chai log banate hain.",
+    "B": "'Tea made' mein 'is' nahin hai. Passive sentence mein third form se pehle 'is' lagao."
+   }
+  },
+  "19": {
+   "why": "Passive sentence mein 'was' ke baad verb ki third form aati hai: 'was cooked' by Imran's uncle.",
+   "wrong": {
+    "B": "'Imran's' theek hai: yeh batata hai kiske uncle. 'Was' ke baad wala verb dekho.",
+    "C": "'uncle' theek hai: 'by' ke baad woh cook hain. 'Was' ke baad wala verb dekho.",
+    "D": "'wedding' theek hai: yeh batata hai biryani kis liye thi. Verb dekho."
+   }
+  },
+  "20": {
+   "why": "'Right now' dikhata hai ki kaam chal raha hai, isliye 'is being' aur third form: 'is being baked'.",
+   "wrong": {
+    "A": "'is baked' facts aur aadaton ke liye hai. 'Right now' ke saath 'being' chahiye: 'is being baked'.",
+    "B": "'has baked' kehta hai pizza ne kuch bake kiya. Pizza ko cook bake karta hai."
+   }
+  },
+  "21": {
+   "why": "Cake ab khatam ho chuka hai, aur kisi ne use khaya, isliye 'has been' aur third form: 'has been eaten'.",
+   "wrong": {
+    "A": "'has eaten' kehta hai cake ne kuch khaya. Been jodo: 'has been eaten'.",
+    "B": "'ate' past form hai. 'Been' ke baad third form lagao: 'eaten'.",
+    "C": "'have' ek se zyada ke liye hai. Cake ek cheez hai, isliye 'has'."
+   }
+  },
+  "22": {
+   "why": "'Makes every summer' abhi ki aadat hai, isliye passive mein 'is' aur third form: 'is made'.",
+   "wrong": {
+    "A": "'was made' past mein le jaata hai. 'Makes every summer' abhi ki aadat hai, isliye 'is'.",
+    "C": "'is making' matlab achaar kuch bana raha hai. Third form lagao: 'is made'.",
+    "D": "Is ke bina sentence mein theek se verb hi nahin hai. 'Made' se pehle 'is' lagao."
+   }
+  },
+  "23": {
+   "why": "Rajma ko koi bhigota hai, isliye 'should' ke baad 'be' aur third form: 'should be soaked'.",
+   "wrong": {
+    "A": "'should soaked' mein 'be' nahin hai. 'Should' ke baad third form se pehle 'be' lagao.",
+    "B": "'soak' simple form hai. 'Should be' ke baad third form lagao: 'soaked'.",
+    "D": "'Should' ke baad simple form 'be' lagta hai, 'been' nahin: 'should be soaked'."
+   }
+  },
+  "24": {
+   "why": "Payments log karte hain, millions ek se zyada hain, aur 'every day' aadat hai, isliye 'are made'.",
+   "wrong": {
+    "A": "'make' kehta hai payments kuch karti hain. Payments log karte hain, isliye 'are made'.",
+    "C": "'is' ek cheez ke liye hai. Millions of payments ek se zyada hain, isliye 'are'."
+   }
+  },
+  "25": {
+   "why": "'Last year' past hai, aur phone ne kuch nahin banaya, isliye 'was' aur third form: 'was made'.",
+   "wrong": {
+    "B": "'is made' abhi ke liye hai. 'Last year' past hai, isliye 'was'.",
+    "C": "'This phone made' kehta hai phone ne kuch banaya. Factory ne use banaya, isliye 'was' jodo."
+   }
+  },
+  "26": {
+   "why": "'Last night' past hai, aur kisi aur ne mere account ke saath yeh kiya, isliye 'was hacked'.",
+   "wrong": {
+    "A": "'My account hacked' kehta hai account ne hacking ki. Kisi ne use hack kiya, isliye 'was' jodo.",
+    "B": "'is hacked' abhi ke liye hai. 'Last night' past hai, isliye 'was'."
+   }
+  },
+  "27": {
+   "why": "'Will be' ke baad verb ki third form aati hai, kyunki update koi install karta hai: 'will be installed'.",
+   "wrong": {
+    "A": "'update' theek hai: yahi cheez install hogi. 'Be' ke baad wala verb dekho.",
+    "B": "'will' sahi hai: 'tonight' future mein hai. 'Be' ke baad wala verb check karo.",
+    "C": "'be' 'will' ke baad sahi hai. Uske baad aane wala verb check karo."
+   }
+  },
+  "28": {
+   "why": "Photos ek se zyada hain, aur ab tak kisi ne unhe delete nahin kiya, isliye 'haven't been deleted'.",
+   "wrong": {
+    "A": "'haven't deleted' kehta hai photos ne kuch delete nahin kiya. Been jodo: 'haven't been deleted'.",
+    "C": "'hasn't' ek cheez ke liye hai. Your photos ek se zyada hain, isliye 'haven't'."
+   }
+  },
+  "29": {
+   "why": "Passive mein jis cheez ke saath kaam hota hai woh pehle aati hai, phir 'is' aur third form: The floor is cleaned.",
+   "wrong": {
+    "B": "Yahan robot, yaani karne wala, pehle aata hai. Yeh active form hai.",
+    "C": "'is cleaning' mein robot abhi kaam kar raha hai. Yeh active hai, passive nahin."
+   }
+  },
+  "30": {
+   "why": "Yeh past passive ka sawal hai, isliye 'was' 'the first computer' se pehle, phir third form: 'made'.",
+   "wrong": {
+    "B": "Sawal mein 'was' 'the first computer' se pehle aata hai, baad mein nahin.",
+    "C": "'make' simple form hai. 'Was' ke baad third form lagao: 'made'.",
+    "D": "'did' passive ke saath nahin chalta. 'Was' aur third form lagao: 'was made'."
+   }
+  },
+  "31": {
+   "why": "OTP koi share karta hai; OTP khud kuch share nahin karta. 'Must not' ke baad 'be' aur third form: 'be shared'.",
+   "wrong": {
+    "A": "'must not share' kehta hai OTP kuch share karta hai. OTP aap share karte ho, isliye 'be' jodo.",
+    "C": "'Must not' ke baad simple form 'be' lagta hai, 'been' nahin: 'must not be shared'.",
+    "D": "'must not shared' mein 'be' nahin hai. 'Must not' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "32": {
+   "why": "Paida hona aapke saath hua, past mein, isliye hamesha 'was born' bolte hain.",
+   "wrong": {
+    "B": "'am born' abhi ke liye hai. Aapka janam past mein hua, isliye 'was born'.",
+    "C": "'I born' mein 'be' wala word nahin hai. Janam aapke saath hua, isliye 'was born'."
+   }
+  },
+  "33": {
+   "why": "Company candidates se kehti hai; candidates nahin kehte. Woh ek se zyada hain, isliye 'are asked'.",
+   "wrong": {
+    "A": "'ask' kehta hai candidates poochh rahe hain. Company unse kehti hai, isliye 'are asked'.",
+    "B": "'are asking' matlab candidates kisi se poochh rahe hain. Yahan koi unse keh raha hai."
+   }
+  },
+  "34": {
+   "why": "'Next Monday' future hai, aur results koi bhejta hai, isliye 'will be' aur third form: sent.",
+   "wrong": {
+    "A": "'will send' kehta hai results kuch bhejenge. Unhe koi bhejta hai, isliye 'be' jodo.",
+    "C": "'will sent' mein 'be' nahin hai. 'Will' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "35": {
+   "why": "Company ne aapko select kiya, isliye 'was' ke baad verb ki third form aati hai: 'was selected'.",
+   "wrong": {
+    "A": "'was' sahi hai: aap ek insaan ho, aur 'last week' past hai. Agla verb dekho.",
+    "C": "'final' theek hai: yeh batata hai kaunsa round. 'Was' ke baad wala verb dekho.",
+    "D": "'week' theek hai: 'last week' past dikhata hai. 'Was' ke baad wala verb check karo."
+   }
+  },
+  "36": {
+   "why": "Group discussions ek se zyada hain, aur company unhe aadatan karwati hai, isliye 'are conducted'.",
+   "wrong": {
+    "B": "'conduct' kehta hai discussions khud conduct karti hain. Company unhe conduct karti hai.",
+    "C": "'is' ek cheez ke liye hai. Group discussions ek se zyada hain, isliye 'are'."
+   }
+  },
+  "37": {
+   "why": "Company ne unhe bulaya, kaam ab ho chuka hai, aur ten people ek se zyada hain, isliye 'have been called'.",
+   "wrong": {
+    "B": "'have called' matlab das logon ne kisi ko phone kiya. Been jodo: 'have been called'.",
+    "C": "'has' ek insaan ke liye hai. Ten people ek se zyada hain, isliye 'have'.",
+    "D": "'call' simple form hai. 'Been' ke baad third form lagao: 'called'."
+   }
+  },
+  "38": {
+   "why": "'Will interview' future hai, isliye passive mein 'will be' aur third form: 'will be interviewed'.",
+   "wrong": {
+    "A": "'will interview' kehta hai interview aap loge. Be jodo: 'will be interviewed'.",
+    "B": "'interview' simple form hai. 'Will be' ke baad third form lagao: 'interviewed'.",
+    "D": "'Will' ke baad simple form 'be' lagta hai, 'been' nahin: 'will be interviewed'."
+   }
+  },
+  "39": {
+   "why": "'My résumé' ek cheez hai, isliye past mein 'be' wala word 'was' hoga: My résumé was checked.",
+   "wrong": {
+    "B": "'checked' 'be' ke baad sahi third form hai. Uske pehle wala word check karo.",
+    "C": "'people' theek hai: unhone check kiya. 'Résumé' ke baad wala 'be' word dekho.",
+    "D": "'sent' theek hai: yeh send ka past hai. 'Résumé' ke baad wala 'be' word dekho."
+   }
+  },
+  "40": {
+   "why": "Launch ISRO ne kiya, aur July 2023 past hai, isliye 'was' aur third form: 'was launched'.",
+   "wrong": {
+    "A": "'Chandrayaan-3 launched' spacecraft ko hi launch karne wala bana deta hai. ISRO ne launch kiya, isliye 'was' jodo.",
+    "C": "'is launched' abhi ya aadat ke liye hai. July 2023 past hai, isliye 'was'."
+   }
+  },
+  "41": {
+   "why": "Oxygen plants banate hain; oxygen kuch nahin banati. Yeh fact hai, aur oxygen ek cheez ('it') hai, isliye 'is produced'.",
+   "wrong": {
+    "A": "'produces' oxygen ko banane wala bana deta hai. Plants oxygen banate hain, isliye 'is produced'.",
+    "B": "'are' ek se zyada cheezon ke liye hai. Oxygen ek cheez ('it') hai, isliye 'is'."
+   }
+  },
+  "42": {
+   "why": "Bell ne telephone bahut pehle banaya, aur telephone pehle aata hai, isliye 'was invented'.",
+   "wrong": {
+    "B": "'The telephone invented' telephone ko hi inventor bana deta hai. 'Was' jodo: 'was invented'.",
+    "C": "'is invented' abhi ke liye hai. Telephone bahut pehle bana, isliye 'was'."
+   }
+  },
+  "43": {
+   "why": "Paani koi ubalta hai, isliye 'is' ke baad verb ki third form aati hai: the water 'is boiled'.",
+   "wrong": {
+    "A": "'lab' theek hai: yeh batata hai kahan. 'Is' ke baad wala verb dekho.",
+    "B": "'water' theek hai: isi ko ubala ja raha hai. 'Is' ke baad wala verb check karo.",
+    "D": "'germs' theek hai: yahi maare jaate hain. 'Is' ke baad wala verb dekho."
+   }
+  },
+  "44": {
+   "why": "'At the moment' dikhata hai ki testing abhi chal rahi hai, isliye 'is being' aur third form: 'is being tested'.",
+   "wrong": {
+    "A": "'is tested' facts aur aadaton ke liye hai. 'At the moment' ke saath 'being' chahiye: 'is being tested'.",
+    "C": "'has tested' kehta hai vaccine ne kuch test kiya. Vaccine ko scientists test karte hain."
+   }
+  },
+  "45": {
+   "why": "'Was done' past ka poora ho chuka kaam hai, isliye active bhi past mein: Class 10 students did it.",
+   "wrong": {
+    "A": "'do' aadat ya abhi ke liye hai. 'Was done' past hai, isliye 'did'.",
+    "B": "'have done' matlab ab tak ho chuka. 'Was done' seedha past hai, isliye 'did'."
+   }
+  },
+  "46": {
+   "why": "Scientists ne frogs dhoondhe, frogs ek se zyada hain, aur yeh ab tak ki baat hai, isliye 'have been found'.",
+   "wrong": {
+    "A": "'has' ek cheez ke liye hai. Many kinds of frogs ek se zyada hain, isliye 'have'.",
+    "B": "'have found' kehta hai frogs ne kuch dhoondha. Scientists ne unhe dhoondha, isliye 'been' jodo.",
+    "C": "'find' simple form hai. 'Been' ke baad third form lagao: 'found'."
+   }
+  },
+  "47": {
+   "why": "Samples ko scientists study karte hain, isliye 'can' ke baad 'be' aur third form: 'can be studied'.",
+   "wrong": {
+    "A": "'can study' kehta hai samples padhai karte hain. Scientists unhe study karte hain, isliye 'be' jodo.",
+    "B": "'Can' ke baad simple form 'be' lagta hai, 'been' nahin: 'can be studied'.",
+    "C": "'can studied' mein 'be' nahin hai. 'Can' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "48": {
+   "why": "'Yesterday' past hai, aur officials ne match cancel kiya, isliye 'was cancelled'.",
+   "wrong": {
+    "B": "'The match cancelled' match ko hi cancel karne wala bana deta hai. Kisi ne use cancel kiya, isliye 'was' jodo.",
+    "C": "'is cancelled' abhi ke liye hai. 'Yesterday' past hai, isliye 'was'."
+   }
+  },
+  "49": {
+   "why": "Log IPL dekhte hain, IPL ek cheez hai, aur 'every year' aadat hai, isliye 'is watched'.",
+   "wrong": {
+    "A": "'watches' IPL ko dekhne wala bana deta hai. Log IPL dekhte hain, isliye 'is watched'.",
+    "B": "'are' ek se zyada cheezon ke liye hai. IPL ek cheez hai, isliye 'is'."
+   }
+  },
+  "50": {
+   "why": "Kisi ne hamare captain ko award diya, aur 'the last game' past hai, isliye 'was named'.",
+   "wrong": {
+    "A": "'Our captain named' kehta hai captain ne kisi ko naam diya. Kisi ne use chuna, isliye 'was' jodo.",
+    "C": "'is named' abhi ke liye hai. 'The last game' past mein hai, isliye 'was'."
+   }
+  },
+  "51": {
+   "why": "'Three wickets' ek se zyada hain, isliye past mein 'be' wala word 'were' hoga: 'were taken'.",
+   "wrong": {
+    "A": "'Three' theek hai: yeh batata hai kitne 'wickets'. Wickets ke baad wala 'be' word dekho.",
+    "B": "'wickets' theek hai: yahi spinner ne liye. Iske baad wala 'be' word dekho.",
+    "D": "'spell' theek hai: yeh batata hai kab. 'Wickets' ke baad wala 'be' word dekho."
+   }
+  },
+  "52": {
+   "why": "'Now' dikhata hai ki kaam abhi bhi chal raha hai, isliye 'is being' aur third form: 'is being built'.",
+   "wrong": {
+    "B": "'is built' facts aur aadaton ke liye hai. Kaam abhi chal raha hai, isliye 'being' jodo.",
+    "C": "'The new stadium built' stadium ko hi banane wala bana deta hai. Stadium workers banate hain."
+   }
+  },
+  "53": {
+   "why": "Yeh future hai, aur trophy koi deta hai, isliye 'will be' aur third form: given.",
+   "wrong": {
+    "A": "'will given' mein 'be' nahin hai. 'Will' ke baad third form se pehle 'be' lagao.",
+    "C": "'give' simple form hai. 'Will be' ke baad third form lagao: 'given'.",
+    "D": "'gave' past form hai. 'Will be' ke baad third form lagao: 'given'."
+   }
+  },
+  "54": {
+   "why": "Officials ne use ban kiya, yeh abhi bhi sach hai, aur captain ek insaan hai, isliye 'has been banned'.",
+   "wrong": {
+    "B": "'has banned' kehta hai captain ne kisi ko ban kiya. Kisi ne use ban kiya, isliye 'been' jodo.",
+    "C": "'have' ek se zyada ke liye hai. Captain ek insaan hai, isliye 'has'.",
+    "D": "'ban' simple form hai. 'Been' ke baad third form lagao: 'banned'."
+   }
+  },
+  "55": {
+   "why": "'Dropped' past ka poora ho chuka kaam hai, isliye passive mein 'was' aur third form: 'was dropped'.",
+   "wrong": {
+    "A": "Was ke bina sentence mein theek se verb hi nahin hai. 'Dropped' se pehle 'was' lagao.",
+    "B": "'is dropped' abhi ke liye hai. Active mein 'dropped' past hai, isliye 'was'.",
+    "D": "'drop' simple form hai. 'Was' ke baad third form lagao: 'dropped'."
+   }
+  },
+  "56": {
+   "why": "'Tomorrow' future hai, aur results college upload karta hai, isliye 'will be uploaded'.",
+   "wrong": {
+    "A": "'will upload' kehta hai results kuch upload karenge. College unhe upload karta hai, isliye 'be' jodo.",
+    "B": "'uploaded' akela past hai aur results ko karne wala bana deta hai. 'Tomorrow' ke liye 'will be uploaded'."
+   }
+  },
+  "57": {
+   "why": "Rooms koi saaf karta hai, rooms ek se zyada hain, aur 'every Saturday' aadat hai, isliye 'are cleaned'.",
+   "wrong": {
+    "A": "'clean' kehta hai rooms khud safai karte hain. Rooms ko koi saaf karta hai, isliye 'are cleaned'.",
+    "C": "'is' ek cheez ke liye hai. Hostel rooms ek se zyada hain, isliye 'are'."
+   }
+  },
+  "58": {
+   "why": "'Last year' past hai, aur kaam student council ne kiya, isliye 'was organised'.",
+   "wrong": {
+    "A": "'The fest organised' fest ko hi organiser bana deta hai. Council ne organise kiya, isliye 'was' jodo.",
+    "C": "'is organised' abhi ya aadat ke liye hai. 'Last year' past hai, isliye 'was'."
+   }
+  },
+  "59": {
+   "why": "Wi-Fi college deta hai, isliye 'is' ke baad verb ki third form aati hai: 'is given'.",
+   "wrong": {
+    "A": "'Free' theek hai: yeh batata hai Wi-Fi ke paise nahin lagte. 'Is' ke baad wala verb dekho.",
+    "B": "'Wi-Fi' theek hai: yahi cheez di jaati hai. 'Is' ke baad wala verb dekho.",
+    "C": "'is' sahi hai: Wi-Fi ek cheez hai, aur yeh abhi ki baat hai. Iske baad wala verb check karo."
+   }
+  },
+  "60": {
+   "why": "Canteen band hai kyunki kaam abhi chal raha hai, isliye 'is being' aur third form: 'is being painted'.",
+   "wrong": {
+    "A": "'is painted' facts aur aadaton ke liye hai. Kaam aaj chal raha hai, isliye 'being' jodo.",
+    "B": "'It painted' canteen ko hi painter bana deta hai. Painters use paint karte hain, isliye 'is being painted'."
+   }
+  },
+  "61": {
+   "why": "Past passive ka sawal poochhne ke liye pehle 'was', phir project, phir third form: 'chosen'.",
+   "wrong": {
+    "A": "'choose' simple form hai. 'Was' ke baad third form lagao: 'chosen'.",
+    "B": "'did' se passive sawal nahin banta. 'Was' aur third form lagao: Was ... chosen?",
+    "D": "'were' ek se zyada ke liye hai. Your project ek cheez hai, isliye 'was'."
+   }
+  },
+  "62": {
+   "why": "Phones students use karte hain; phones kuch use nahin karte. 'Must not' ke baad 'be' aur third form: 'must not be used'.",
+   "wrong": {
+    "B": "'must not use' kehta hai phones kuch use nahin karenge. Students phones use karte hain, isliye 'be' jodo.",
+    "C": "'Must not' ke baad simple form 'be' lagta hai, 'been' nahin: 'must not be used'.",
+    "D": "'must not used' mein 'be' nahin hai. 'Must not' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "63": {
+   "why": "'Have been' ke baad verb ki third form aati hai, past form nahin: 'have been given'.",
+   "wrong": {
+    "A": "'been' 'have' ke baad sahi hai. Uske baad aane wala verb check karo.",
+    "C": "'winners' theek hai: inhe prizes mile. 'Been' ke baad wala verb dekho.",
+    "D": "'quiz' theek hai: yeh batata hai kaunse winners. 'Been' ke baad wala verb dekho."
+   }
+  },
+  "64": {
+   "why": "'Yesterday' past hai, bhejne ka kaam Priya ne kiya, aur emails ek se zyada hain, isliye 'were sent'.",
+   "wrong": {
+    "B": "'all the client emails sent' mein 'be' wala word nahin hai. Priya ne bheje, isliye 'were sent'.",
+    "C": "'was' ek cheez ke liye hai. Saari emails ek se zyada hain, isliye 'were'."
+   }
+  },
+  "65": {
+   "why": "Salaries company deti hai, salaries ek se zyada hain, aur yeh har mahine hota hai, isliye 'are paid'.",
+   "wrong": {
+    "A": "'pay' kehta hai salaries khud payment karti hain. Company unhe deti hai, isliye 'are paid'.",
+    "B": "'is' ek cheez ke liye hai. Salaries ek se zyada hain, isliye 'are'."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' past hai, aur kisi ne meeting aage badha di, isliye 'was postponed'.",
+   "wrong": {
+    "A": "'The meeting postponed' meeting ko hi karne wala bana deta hai. Kisi ne use postpone kiya, isliye 'was' jodo.",
+    "C": "'is postponed' abhi ke liye hai. 'Yesterday' past hai, isliye 'was'."
+   }
+  },
+  "67": {
+   "why": "'Will be' ke baad verb ki third form aati hai, kyunki report koi finish karta hai: 'will be finished'.",
+   "wrong": {
+    "A": "'report' theek hai: yahi cheez finish hogi. 'Be' ke baad wala verb dekho.",
+    "B": "'will' sahi hai: Monday evening future mein hai. 'Be' ke baad wala verb check karo.",
+    "C": "'be' 'will' ke baad sahi hai. Uske baad aane wala verb check karo."
+   }
+  },
+  "68": {
+   "why": "'This week' dikhata hai ki yeh abhi chal raha hai, laptops ek se zyada hain, aur koi unhe deta hai: 'are being given'.",
+   "wrong": {
+    "B": "'are giving' kehta hai laptops kuch de rahe hain. Company unhe deti hai, isliye 'being' jodo.",
+    "C": "'is' ek cheez ke liye hai. New laptops ek se zyada hain, isliye 'are'."
+   }
+  },
+  "69": {
+   "why": "Passive mein 'by' aur karne wale ko hata sakte hain. 'The office was cleaned' sirf batata hai ki kya hua.",
+   "wrong": {
+    "A": "Yahan Ramesh karne wale ke roop mein pehle aata hai, to pata hai kisne saaf kiya.",
+    "C": "'by Ramesh' batata hai kisne saaf kiya. Is sentence mein karne wale ka naam hai."
+   }
+  },
+  "70": {
+   "why": "'Yet' matlab ab tak, aur ab tak kisi ne team ko nahin bataya, isliye 'hasn't been' aur third form: told.",
+   "wrong": {
+    "A": "'hasn't told' kehta hai team ne kisi ko nahin bataya. Been jodo: 'hasn't been told'.",
+    "C": "'tell' simple form hai. 'Been' ke baad third form lagao: 'told'.",
+    "D": "'didn't' been ke saath nahin chalta. 'yet' ke saath 'hasn't been told' bolo."
+   }
+  },
+  "71": {
+   "why": "Leave applications log bhejte hain; applications kuch nahin bhejti. 'Should' ke baad 'be' aur third form: 'be sent'.",
+   "wrong": {
+    "A": "'should send' kehta hai applications kuch bhejti hain. Log unhe bhejte hain, isliye 'be' jodo.",
+    "B": "'Should' ke baad simple form 'be' lagta hai, 'been' nahin: 'should be sent'.",
+    "C": "'should sent' mein 'be' nahin hai. 'Should' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "72": {
+   "why": "Film kuch nahin banati; log use banate hain. 1975 past hai, isliye 'was made'.",
+   "wrong": {
+    "A": "'Sholay made' kehta hai film ne kuch banaya. Film log banate hain, isliye 'was' jodo.",
+    "B": "'is made' abhi ke liye hai. 1975 past hai, isliye 'was'."
+   }
+  },
+  "73": {
+   "why": "Films log dub karte hain, many films ek se zyada hain, aur 'every year' aadat hai, isliye 'are dubbed'.",
+   "wrong": {
+    "B": "'dub' kehta hai films khud dubbing karti hain. Films ko log dub karte hain, isliye 'are dubbed'.",
+    "C": "'is' ek cheez ke liye hai. Many films ek se zyada hain, isliye 'are'."
+   }
+  },
+  "74": {
+   "why": "Logon ne film dekhi, aur pehla hafta past mein hai, isliye 'was' aur third form: 'was seen'.",
+   "wrong": {
+    "A": "'saw' film ko dekhne wala bana deta hai. Logon ne film dekhi, isliye 'was seen'.",
+    "B": "'is seen' abhi ya aadat ke liye hai. Pehla hafta khatam ho chuka, isliye 'was'."
+   }
+  },
+  "75": {
+   "why": "Subject 'the songs' hai, ek se zyada, isliye past mein 'be' wala word 'were' hoga: 'were sung'.",
+   "wrong": {
+    "A": "'songs' theek hai: yahi gaaye gaye. 'Film' ke baad wala 'be' word dekho.",
+    "B": "'film' theek hai: yeh batata hai kiske songs. Iske theek baad wala 'be' word dekho.",
+    "D": "'sung' sing ki sahi third form hai. Iske pehle wala 'be' word check karo."
+   }
+  },
+  "76": {
+   "why": "'At the moment' dikhata hai ki shooting abhi chal rahi hai, isliye 'is being' aur third form: 'is being shot'.",
+   "wrong": {
+    "B": "'is shot' facts aur aadaton ke liye hai. 'At the moment' ke saath 'being' chahiye: 'is being shot'.",
+    "C": "'has shot' kehta hai series ne kuch shoot kiya. Series ko crew shoot karti hai."
+   }
+  },
+  "77": {
+   "why": "'This year' abhi khatam nahin hua, award judges ne diya, aur award ek cheez hai, isliye 'has been given'.",
+   "wrong": {
+    "A": "'has given' kehta hai award ne kuch diya. Been jodo: 'has been given'.",
+    "B": "'have' ek se zyada ke liye hai. Award ek cheez hai, isliye 'has'.",
+    "D": "'gave' past form hai. 'Been' ke baad third form lagao: 'given'."
+   }
+  },
+  "78": {
+   "why": "Passive mein future ka sawal 'Will' se shuru hota hai, phir 'the film', phir 'be' aur third form: 'be shown'.",
+   "wrong": {
+    "A": "'Will the film shown' mein 'be' nahin hai. 'Will' aur 'the film' ke baad 'be' lagao.",
+    "C": "'show' simple form hai. 'Be' ke baad third form lagao: 'shown'.",
+    "D": "'Is' aur 'be' saath nahin aate. Future ke liye 'Will' se shuru karo."
+   }
+  },
+  "79": {
+   "why": "Passive sentence mein 'was' ke baad third form lagti hai, past form nahin: 'was written'.",
+   "wrong": {
+    "B": "'college' theek hai: yeh friends ke baare mein batata hai. 'Was' ke baad wala verb dekho.",
+    "C": "'friends' theek hai: 'by' ke baad yahi writers hain. 'Was' ke baad wala verb dekho.",
+    "D": "'Pune' theek hai: yeh batata hai friends kahan ke hain. 'Was' ke baad wala verb dekho."
+   }
+  },
+  "80": {
+   "why": "'Last week' past hai, tickets kisi ne book kiye, aur tickets ek se zyada hain, isliye 'were booked'.",
+   "wrong": {
+    "A": "'Our tickets booked' tickets ko hi book karne wala bana deta hai. Kisi ne unhe book kiya, isliye 'were' jodo.",
+    "C": "'was' ek cheez ke liye hai. Hamare tickets ek se zyada hain, isliye 'were'."
+   }
+  },
+  "81": {
+   "why": "Log Taj Mahal dekhne aate hain, yeh ek jagah hai, aur 'every day' aadat hai, isliye 'is visited'.",
+   "wrong": {
+    "B": "'visits' Taj Mahal ko hi ghoomne wala bana deta hai. Log use dekhne aate hain, isliye 'is visited'.",
+    "C": "'are' ek se zyada ke liye hai. Taj Mahal ek jagah hai, isliye 'is'."
+   }
+  },
+  "82": {
+   "why": "'Tomorrow' future hai, aur bags security check karti hai, isliye 'will be' aur third form: checked.",
+   "wrong": {
+    "A": "'will check' kehta hai bags kuch check karenge. Security bags check karti hai, isliye 'be' jodo.",
+    "C": "'will checked' mein 'be' nahin hai. 'Will' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "83": {
+   "why": "Subject 'the road' hai, ek cheez, isliye past mein 'be' wala word 'was' hoga: The road was closed.",
+   "wrong": {
+    "A": "'road' theek hai: yahi cheez band hui. 'Manali' ke baad wala 'be' word dekho.",
+    "C": "'closed' 'be' ke baad sahi third form hai. Iske pehle wala word check karo.",
+    "D": "'snow' theek hai: yeh wajah batata hai. 'Manali' ke baad wala 'be' word dekho."
+   }
+  },
+  "84": {
+   "why": "'Right now' dikhata hai ki kaam chal raha hai, isliye 'is being' aur third form: 'is being repaired'.",
+   "wrong": {
+    "A": "'is repaired' facts aur aadaton ke liye hai. 'Right now' ke saath 'being' chahiye: 'is being repaired'.",
+    "B": "'has repaired' kehta hai track ne kuch repair kiya. Track ko workers repair karte hain."
+   }
+  },
+  "85": {
+   "why": "'Built' past hai, isliye passive mein 'was' aur third form. 'By them' ki zaroorat nahin.",
+   "wrong": {
+    "A": "'Was' ke bina 'This fort built' fort ko hi banane wala bana deta hai. Was jodo.",
+    "B": "'is built' abhi ke liye hai. 16th century past hai, isliye 'was'.",
+    "C": "'build' simple form hai. 'Was' ke baad third form lagao: 'built'."
+   }
+  },
+  "86": {
+   "why": "'Yet' ab tak ke baare mein poochhta hai, isliye 'Has' se shuru karo, phir 'your seat', phir 'been' aur third form: 'confirmed'.",
+   "wrong": {
+    "B": "'Has your seat confirmed' seat ko hi confirm karne wala bana deta hai. 'Been' jodo.",
+    "C": "'Have' ek se zyada ke liye hai. Your seat ek cheez hai, isliye 'Has'.",
+    "D": "'Is' aur 'been' saath nahin aate. 'yet' ke saath 'Has' se poochho."
+   }
+  },
+  "87": {
+   "why": "Seat belts log pehente hain, isliye 'must' ke baad 'be' aur wear ki third form: 'be worn'.",
+   "wrong": {
+    "A": "'must wear' kehta hai seat belts kuch pehnenge. Belts log pehente hain, isliye 'be' jodo.",
+    "B": "'must worn' mein 'be' nahin hai. 'Must' ke baad third form se pehle 'be' lagao.",
+    "C": "'wear' simple form hai. 'Must be' ke baad third form lagao: 'worn'."
+   }
+  },
+  "88": {
+   "why": "Sabziyan kisaan laate hain, sabziyan ek se zyada hain, aur yeh roz subah hota hai: 'are brought'.",
+   "wrong": {
+    "B": "'bring' kehta hai sabziyan khud laane ka kaam karti hain. Kisaan unhe laate hain, isliye 'are brought'.",
+    "C": "'is' ek cheez ke liye hai. Fresh vegetables ek se zyada hain, isliye 'are'."
+   }
+  },
+  "89": {
+   "why": "'Reached' dikhata hai ki yeh past hai, aur order maine place kiya, isliye 'was' aur third form: 'was placed'.",
+   "wrong": {
+    "A": "'My order placed' order ko hi karne wala bana deta hai. Maine place kiya, isliye 'was' jodo.",
+    "B": "'is placed' abhi ke liye hai. Yahan Monday past mein hai, isliye 'was'."
+   }
+  },
+  "90": {
+   "why": "Ek family abhi shop chalati hai, aur shop ek jagah hai, isliye 'is' aur 'run' ki third form: 'is run'.",
+   "wrong": {
+    "A": "'runs' shop ko hi kuch chalane wala bana deta hai. Ek family use chalati hai, isliye 'is run'.",
+    "C": "'are' ek se zyada ke liye hai. Yeh shop ek jagah hai, isliye 'is'."
+   }
+  },
+  "91": {
+   "why": "Passive sentence mein 'was' ke baad verb ki third form aati hai: 'was sent'.",
+   "wrong": {
+    "B": "'brother's' theek hai: yeh batata hai kiska account. 'Was' ke baad wala verb dekho.",
+    "C": "'account' theek hai: yeh batata hai paise kahan gaye. 'Was' ke baad wala verb dekho.",
+    "D": "'UPI' theek hai: yeh batata hai paise kaise gaye. 'Was' ke baad wala verb dekho."
+   }
+  },
+  "92": {
+   "why": "'Within five days' future hai, aur refund shop bhejti hai, isliye 'will be sent'.",
+   "wrong": {
+    "B": "'will send' kehta hai refund kuch bhejega. Shop use bhejti hai, isliye 'be' jodo.",
+    "C": "'send' simple form hai. 'Will be' ke baad third form lagao: 'sent'."
+   }
+  },
+  "93": {
+   "why": "Prices shops ne kam kiye, prices ek se zyada hain, aur 'this week' abhi khatam nahin hua, isliye 'have been cut'.",
+   "wrong": {
+    "A": "'has' ek cheez ke liye hai. Prices ek se zyada hain, isliye 'have'.",
+    "B": "'have cut' kehta hai prices ne kuch kaata. Shops ne prices kam kiye, isliye 'been' jodo.",
+    "D": "'cut' ki third form bhi 'cut' hi rehti hai. 'cutted' jaisa koi word nahin hai."
+   }
+  },
+  "94": {
+   "why": "Sikke log use karte hain; sikke kuch use nahin karte. 'Can' ke baad 'be' aur third form: 'can no longer be used'.",
+   "wrong": {
+    "A": "'can no longer use' kehta hai sikka kuch use karta hai. Log sikke use karte hain, isliye 'be' jodo.",
+    "C": "'Can' ke baad simple form 'be' lagta hai, 'been' nahin: 'can be used'.",
+    "D": "'can no longer used' mein 'be' nahin hai. 'Can' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "95": {
+   "why": "'Is paid' abhi ki aadat hai, aur company ek hai, isliye active form hai 'pays'.",
+   "wrong": {
+    "A": "'paid' past hai. 'Is paid' abhi ki aadat ki baat hai, isliye 'pays'.",
+    "B": "'is paying' matlab abhi isi waqt. 'Every month' aadat hai, isliye 'pays'."
+   }
+  },
+  "96": {
+   "why": "Yoga log karte hain; yoga khud kuch nahin karta. Yeh abhi ki sach baat hai, isliye 'is practised'.",
+   "wrong": {
+    "A": "'practises' yoga ko hi practice karne wala bana deta hai. Log yoga karte hain, isliye 'is practised'.",
+    "C": "'are' ek se zyada ke liye hai. Yoga ek cheez hai, isliye 'is'."
+   }
+  },
+  "97": {
+   "why": "'Last night' past hai, aur unhe koi aur le gaya, isliye 'was' aur third form: 'was taken'.",
+   "wrong": {
+    "B": "'took' dadaji ko hi kisi ko le jaane wala bana deta hai. Koi unhe le gaya, isliye 'was taken'.",
+    "C": "'is taken' abhi ya aadat ke liye hai. 'Last night' past hai, isliye 'was'."
+   }
+  },
+  "98": {
+   "why": "'Tomorrow morning' future hai, aur report lab deti hai, isliye 'will be given'.",
+   "wrong": {
+    "A": "'will give' kehta hai report kuch degi. Lab use deti hai, isliye 'be' jodo.",
+    "C": "'will given' mein 'be' nahin hai. 'Will' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "99": {
+   "why": "'Should be' ke baad verb ki third form aati hai, kyunki log inhe khaate hain: 'should be eaten'.",
+   "wrong": {
+    "A": "'Fruits' theek hai: fruits aur vegetables hi khaaye jaate hain. 'Be' ke baad wala verb dekho.",
+    "B": "'vegetables' theek hai: inhe hi khaana chahiye. 'Be' ke baad wala verb dekho.",
+    "C": "'should' theek hai: yeh salah deta hai. 'Should be' ke baad wala verb check karo."
+   }
+  },
+  "100": {
+   "why": "'Right now' dikhata hai ki yeh chal raha hai, aur check-ups ek se zyada hain, isliye 'are being done'.",
+   "wrong": {
+    "A": "'are done' facts aur aadaton ke liye hai. 'Right now' ke saath 'being' chahiye: 'are being done'.",
+    "B": "'are doing' kehta hai check-ups kuch kar rahe hain. Check-ups doctors karte hain."
+   }
+  },
+  "101": {
+   "why": "Doctor ne patient ko ghar bheja, yeh abhi ki baat hai, aur patient ek insaan hai: 'has been sent'.",
+   "wrong": {
+    "B": "'has sent' kehta hai patient ne kuch bheja. Been jodo: 'has been sent'.",
+    "C": "'have' ek se zyada ke liye hai. Patient ek insaan hai, isliye 'has'.",
+    "D": "'send' simple form hai. 'Been' ke baad third form lagao: 'sent'."
+   }
+  },
+  "102": {
+   "why": "'Has checked' matlab ab tak ho chuka, isliye passive mein 'has' rakho aur 'been' jodo: 'has been checked'.",
+   "wrong": {
+    "A": "'has checked' kehta hai X-ray ne kuch check kiya. Been jodo: 'has been checked'.",
+    "B": "'was being checked' past hai, kaam ke beech mein. 'Has checked' ab ho chuka hai.",
+    "C": "'is checked' mein 'has' wala matlab, 'ab tak ho chuka', kho jaata hai. Has rakho aur 'been' jodo."
+   }
+  },
+  "103": {
+   "why": "'Equipment' ka plural nahin hota aur yeh ek cheez (it) jaisa chalta hai, isliye 'be' wala word 'is' hoga: The equipment is cleaned.",
+   "wrong": {
+    "A": "'equipment' theek hai, par iska plural nahin hota. Iske baad wala 'be' word dekho.",
+    "C": "'cleaned' 'be' ke baad sahi third form hai. Iske pehle wala word check karo.",
+    "D": "'class' theek hai: 'every class' aadat dikhata hai. 'Be' wala word dekho."
+   }
+  },
+  "104": {
+   "why": "Cows ka doodh mere uncle nikalte hain, cows ek se zyada hain, aur 'twice a day' aadat hai, isliye 'are milked'.",
+   "wrong": {
+    "B": "'milk' kehta hai cows khud doodh nikalti hain. Uncle unka doodh nikalte hain, isliye 'are milked'.",
+    "C": "'is' ek cheez ke liye hai. Cows ek se zyada hain, isliye 'are'."
+   }
+  },
+  "105": {
+   "why": "1980 past hai, aur khudai gaon walon ne ki, isliye 'was' aur 'dig' ki third form: 'dug'.",
+   "wrong": {
+    "A": "'This well dug' kuen ko hi khodne wala bana deta hai. Gaon walon ne khoda, isliye 'was' jodo.",
+    "B": "'is dug' abhi ke liye hai. 1980 past hai, isliye 'was'."
+   }
+  },
+  "106": {
+   "why": "'Tomorrow' future hai, aur fasal koi le jaata hai, isliye 'will be' aur third form: 'taken'.",
+   "wrong": {
+    "A": "'will take' kehta hai fasal kuch le jaayegi. Kisaan fasal le jaate hain, isliye 'be' jodo.",
+    "C": "'will taken' mein 'be' nahin hai. 'Will' ke baad third form se pehle 'be' lagao."
+   }
+  },
+  "107": {
+   "why": "'Cut' badalta nahin: iska past aur third form dono 'cut' hain. Isliye 'was cut' bolte hain, 'cutted' kabhi nahin.",
+   "wrong": {
+    "A": "'wheat' theek hai: yahi fasal kaati gayi. 'Was' ke baad wala verb dekho.",
+    "B": "'was' sahi hai: wheat ek cheez hai, past mein. Iske baad wala verb check karo.",
+    "D": "'machine' theek hai: isi ne kaata. 'Was' ke baad wala verb dekho."
+   }
+  },
+  "108": {
+   "why": "'This month' dikhata hai ki kaam abhi bhi chal raha hai, isliye 'is being' aur third form: 'is being laid'.",
+   "wrong": {
+    "A": "'is laid' facts aur aadaton ke liye hai. Kaam is mahine chal raha hai, isliye 'being' jodo.",
+    "B": "'has laid' kehta hai pipeline ne kuch bichhaya. Pipeline workers bichhate hain."
+   }
+  },
+  "109": {
+   "why": "Mela gaon lagata hai, yeh ek event hai, aur 'every year' aadat hai, isliye 'is held'.",
+   "wrong": {
+    "B": "'holds' mele ko hi aayojan karne wala bana deta hai. Gaon mela lagata hai, isliye 'is held'.",
+    "C": "'hold' simple form hai. 'Is' ke baad third form lagao: 'held'.",
+    "D": "'are' ek se zyada ke liye hai. Mela ek event hai, isliye 'is'."
+   }
+  },
+  "110": {
+   "why": "'Has repaired' matlab ab tak ho chuka, isliye passive mein 'has' rakho aur 'been' jodo: 'has been repaired'.",
+   "wrong": {
+    "A": "'has repaired' kehta hai building ne kuch repair kiya. Been jodo: 'has been repaired'.",
+    "C": "'was repairing' building ko repair karne wala bana deta hai, past mein. 'Has been repaired' lagao.",
+    "D": "'have' ek se zyada ke liye hai. Building ek cheez hai, isliye 'has'."
+   }
+  },
+  "111": {
+   "why": "Tractors kisaan kiraye par lete hain; tractors kuch nahin lete. 'Can' ke baad 'be' aur third form: 'be hired'.",
+   "wrong": {
+    "A": "'can hire' kehta hai tractors kuch kiraye par lete hain. Kisaan tractors lete hain, isliye 'be' jodo.",
+    "B": "'Can' ke baad simple form 'be' lagta hai, 'been' nahin: 'can be hired'.",
+    "D": "'can hired' mein 'be' nahin hai. 'Can' ke baad third form se pehle 'be' lagao."
+   }
+  }
+ }
+}

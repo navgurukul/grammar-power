@@ -1,0 +1,737 @@
+{
+ "title": "કયો tense વાપરવો? બધું એક સાથે",
+ "lesson": {
+  "1": "Tense પસંદ કરવા બે વાત પૂછો: વાત ક્યારની છે (past, અત્યારે કે future), અને કામ કેવું છે (ટેવ, ચાલુ કામ, કે પૂરું થયેલું કામ)? Clue words મોટે ભાગે બંનેનો જવાબ આપી દે છે. Future માટે ('tomorrow', 'next week') 'will' કે 'going to' વાપરો: I will call you tomorrow.",
+  "2": "અત્યારે: ટેવ અને facts માટે, 'every day', 'usually' કે 'always' સાથે, simple form વાપરો (I walk, she walks). જે કામ અત્યારે ચાલુ છે, 'now', 'at the moment' કે 'Look!' સાથે, એના માટે 'am / is / are' અને '-ing' form (she is walking). 'Know', 'like', 'want' અને 'need' states છે, એટલે એમાં '-ing' ન લાગે: 'I know', 'I am knowing' નહીં.",
+  "3": "Past: 'yesterday', 'ago', 'last week' કે 'in 2020' સાથે સમય પૂરો થઈ ગયો છે, એટલે past form વાપરો (I went). બીજું કંઈ બન્યું ત્યારે જે કામ ચાલુ હતું, એના માટે 'was / were' અને '-ing' form: I was cooking when the bell rang.",
+  "4": "જે past અત્યાર સુધી જોડાયેલો છે, એના માટે 'have / has' અને third form ('have finished') વાપરો, 'since', 'for', 'so far', 'already', 'just' કે 'ever' સાથે. 'Yesterday' કે 'ago' સાથે એ ક્યારેય ન વાપરો. બે past કામમાંથી જે પહેલાં થયું, એના માટે 'had' અને third form: When we arrived, the film had started.",
+  "5": "yesterday / ago / last week સાથે went, saw, played જેવું past form: I saw that film two days ago.",
+  "6": "since / for / so far / ever સાથે have / has અને lived, seen, finished જેવું third form: She has lived in Pune since 2019.",
+  "7": "by the time / when / before સાથે had અને left, started, eaten જેવું third form: By the time we reached, the train had left.",
+  "8": "હું સામાન્ય રીતે કૉલેજ ચાલીને જાઉં છું, પણ આજે રિક્ષા લઉં છું.",
+  "9": "હું TV જોતો હતો ત્યારે લાઇટ જતી રહી.",
+  "10": "અમે 2018 થી આ ફ્લૅટમાં રહીએ છીએ.",
+  "11": "અમે સ્ટેશન પહોંચ્યા ત્યારે ટ્રેન પહેલેથી જ નીકળી ગઈ હતી.",
+  "12": "મારો cousin આવતા અઠવાડિયે કોલકાતાથી અમને મળવા આવશે.",
+  "13": "'Yesterday', 'ago' અને 'last year' પૂરા થઈ ગયેલા સમય છે. 'I have met him yesterday' ન બોલો. 'I met him yesterday' બોલો.",
+  "14": "ટેવ માટે, અને 'know', 'like', 'want' સાથે '-ing' ન વાપરો. 'I go to the gym daily' બોલો, 'I am going daily' નહીં, અને 'I know him' બોલો, 'I am knowing him' નહીં."
+ },
+ "questions": {
+  "1": {
+   "why": "'Every morning' ટેવ બતાવે છે, એટલે simple form, અને એક વ્યક્તિ માટે '-s': 'makes'.",
+   "wrong": {
+    "A": "'is making' એટલે એ અત્યારે બનાવે છે. 'Every morning' ટેવ છે.",
+    "C": "'make' 'I', 'you', 'we', 'they' માટે છે. Grandmother એટલે 'she', એટલે '-s' લગાવો."
+   }
+  },
+  "2": {
+   "why": "'Look!' બતાવે છે કે અત્યારે થઈ રહ્યું છે, એટલે 'is' અને '-ing' form: 'is boiling'.",
+   "wrong": {
+    "A": "'boils' ટેવ કે fact માટે છે. 'Look!' એટલે આ જ પળે થઈ રહ્યું છે.",
+    "B": "'boiling' એકલું action word ન બની શકે. એની પહેલાં 'is' જોઈએ."
+   }
+  },
+  "3": {
+   "why": "'Yesterday' પૂરો થયેલો સમય છે, અને 'made' past form છે, એટલે આ sentence past વિશે છે.",
+   "wrong": {
+    "B": "'makes ... on Eid' દર વર્ષે થતી ટેવ છે, એક પૂરો થયેલો સમય નહીં.",
+    "C": "'is making ... now' આ જ પળે થઈ રહ્યું છે, past માં નહીં."
+   }
+  },
+  "4": {
+   "why": "'Since it opened' past ને અત્યાર સાથે જોડે છે, એટલે 'have' અને third form: 'have eaten'.",
+   "wrong": {
+    "A": "'ate' પૂરા થયેલા સમય માટે છે, જેમ કે 'last week'. 'Since' સાથે 'have' જોઈએ: 'have eaten'.",
+    "B": "'are eating' એટલે અત્યારે. 'Since it opened' સાથે 'have eaten' જોઈએ.",
+    "C": "'eat' ટેવ માટે છે, પણ 'since' સાથે 'have' અને third form જોઈએ: 'have eaten'."
+   }
+  },
+  "5": {
+   "why": "'While I was chopping' past માં છે, એટલે phone ના કામને પણ past form જોઈએ: 'rang'.",
+   "wrong": {
+    "A": "'was' બરાબર છે: 'was chopping' past માં ચાલુ કામ બતાવે છે. છેલ્લો word જુઓ.",
+    "B": "'chopping' 'was' પછી બરાબર છે. 'phone' પછીનો action word જુઓ.",
+    "C": "'phone' બરાબર છે: ringing એણે જ કર્યું. એના પછીનો action word જુઓ."
+   }
+  },
+  "6": {
+   "why": "એ રસોઈ કરતી હતી ત્યાં જ મહેમાન આવ્યા, એટલે 'was' અને '-ing' form: 'was cooking'.",
+   "wrong": {
+    "B": "'is cooking' અત્યાર માટે છે. 'Arrived' કહે છે કે આ past ની વાત છે.",
+    "C": "'has cooked' એટલે કામ પૂરું અને અત્યાર સાથે જોડાયેલું. એ તો હજી વચ્ચે હતી."
+   }
+  },
+  "7": {
+   "why": "અમે past માં પહોંચ્યા, અને વેચાણ એની પહેલાં થયું, એટલે 'had' અને third form: 'had sold'.",
+   "wrong": {
+    "A": "'have sold' past ને અત્યાર સાથે જોડે છે. અહીં બંને કામ past માં છે, એટલે 'had'.",
+    "C": "'sell' અત્યારની ટેવ માટે છે. આ વાત past માં બની, અમે પહોંચ્યા એ પહેલાં.",
+    "D": "'are selling' એટલે અત્યારે, પણ આ વાત past માં બની."
+   }
+  },
+  "8": {
+   "why": "'Last week' પૂરો થયેલો સમય છે, એટલે past form: 'bought'. 'Have bought' એની સાથે ન આવે.",
+   "wrong": {
+    "A": "'have bought' 'last week' સાથે ન આવે. પૂરા થયેલા સમય માટે past form: 'bought'.",
+    "B": "'am buying' એટલે અત્યારે, પણ 'last week' past માં છે.",
+    "D": "'buy' અત્યારની ટેવ માટે છે. 'Last week' સાથે past form જોઈએ: 'bought'."
+   }
+  },
+  "9": {
+   "why": "'Right now' બતાવે છે કે કામ આ જ પળે ચાલુ છે, એટલે 'is' અને '-ing' form: 'is installing'.",
+   "wrong": {
+    "B": "'installs' ટેવ માટે છે. 'Right now' એટલે આ જ પળે થઈ રહ્યું છે.",
+    "C": "'installed' past form છે, પણ 'right now' આ પળની વાત છે."
+   }
+  },
+  "10": {
+   "why": "'In 2010' પૂરો થયેલો સમય છે, એટલે past form: 'opened'.",
+   "wrong": {
+    "A": "'has opened' 'in 2010' સાથે ન આવે. પૂરા થયેલા વર્ષ માટે past form: 'opened'.",
+    "B": "'opens' અત્યારની ટેવ માટે છે, પણ '2010' past માં છે.",
+    "D": "'is opening' અત્યારે કે plan માટે છે, પણ '2010' વીતી ગયું."
+   }
+  },
+  "11": {
+   "why": "'Know' મનની એક state છે, કામ નહીં, એટલે 'now' સાથે પણ '-ing' ન લાગે: 'I know'.",
+   "wrong": {
+    "A": "'know' state છે, ચાલુ કામ નહીં, એટલે 'am knowing' ન બોલાય.",
+    "C": "'knowing' એકલું action word ન બની શકે. 'I' સાથે ફક્ત 'know' બોલો."
+   }
+  },
+  "12": {
+   "why": "'Two days ago' પૂરો થયેલો સમય છે, એટલે 'have' કાઢો અને past form વાપરો: I updated.",
+   "wrong": {
+    "B": "'updated' past form તરીકે બરાબર છે. તકલીફ એની પહેલાંના word માં છે.",
+    "C": "'phone' બરાબર છે: તમે એને જ update કર્યો. Action ની શરૂઆત જુઓ.",
+    "D": "'days' બરાબર છે: 'two days ago' પૂરો થયેલો સમય છે. Action words જુઓ."
+   }
+  },
+  "13": {
+   "why": "'Was' past માં ચાલુ કામ બતાવે છે, એટલે એના પછીના verb ને '-ing' જોઈએ: 'was installing'.",
+   "wrong": {
+    "A": "'was' બરાબર છે: એ past માં ચાલુ કામ બતાવે છે. પછીનો word જુઓ.",
+    "C": "'laptop' બરાબર છે: એ જ બંધ થયું. 'was' પછીનો word જુઓ.",
+    "D": "'shut' અહીં સાચું past form છે: shut down. 'was' પછીનો word જુઓ."
+   }
+  },
+  "14": {
+   "why": "'Since she was twelve' past ને અત્યાર સાથે જોડે છે, એટલે 'has' અને third form: 'has loved'.",
+   "wrong": {
+    "A": "'loves' ફક્ત અત્યારની વાત કરે છે. 'Since' સાથે 'has' જોઈએ: 'has loved'.",
+    "B": "'love' feeling છે, એટલે '-ing' નહીં, અને 'since' સાથે 'has' જોઈએ: 'has loved'."
+   }
+  },
+  "15": {
+   "why": "App ખોલ્યા પહેલાં update થઈ ગયું હતું, બંને past માં, એટલે 'had' અને third form: 'had updated'.",
+   "wrong": {
+    "B": "'has' past ને અત્યાર સાથે જોડે છે, પણ 'opened' આખી વાતને past માં રાખે છે.",
+    "C": "'was' અહીં 'updated itself' સાથે ન આવે. પહેલાંના કામ માટે 'had' વાપરો."
+   }
+  },
+  "16": {
+   "why": "'Next month' future માં છે, એટલે 'will' અને simple form: 'will launch'.",
+   "wrong": {
+    "A": "'launched' past form છે, પણ 'next month' હજી આવ્યો નથી.",
+    "B": "'has launched' past અને અત્યારની વાત કરે છે, 'next month' ની નહીં.",
+    "C": "'will' પછી verb ને '-s' ન લાગે: 'will launch'."
+   }
+  },
+  "17": {
+   "why": "'Tomorrow' future માં છે, એટલે 'will' અને simple form: 'will send'.",
+   "wrong": {
+    "A": "'sent' past form છે, પણ 'tomorrow' હજી આવી નથી.",
+    "B": "'have sent' past અને અત્યારની વાત છે, 'tomorrow' ની નહીં."
+   }
+  },
+  "18": {
+   "why": "'At the moment' બતાવે છે કે અત્યારે કંઈક ચાલુ છે, એટલે 'am' અને '-ing' form: 'am working'.",
+   "wrong": {
+    "A": "'worked' past form છે, પણ 'at the moment' અત્યારની વાત છે.",
+    "C": "'working' એકલું action word ન બની શકે. 'I' સાથે એની પહેલાં 'am' જોઈએ."
+   }
+  },
+  "19": {
+   "why": "'Have worked' past ને અત્યાર સાથે જોડે છે, એટલે એ 'so far' સાથે આવે, પૂરા થયેલા સમય સાથે નહીં.",
+   "wrong": {
+    "A": "'last year' પૂરો થયેલો સમય છે. એની સાથે 'I worked' બોલો, 'I have worked' નહીં.",
+    "C": "'in 2021' પૂરો થયેલો સમય છે, એટલે 'worked' જોઈએ, 'have worked' નહીં."
+   }
+  },
+  "20": {
+   "why": "'For three years now' past ને અત્યાર સાથે જોડે છે, એટલે 'have' અને third form: 'have worked'.",
+   "wrong": {
+    "A": "'work' થી કેટલા સમયથી એ ખબર ન પડે. 'For three years now' સાથે 'have worked' વાપરો.",
+    "B": "'am working' આ પળ માટે છે. અત્યાર સુધી કેટલા સમયથી, એ માટે 'have worked'.",
+    "C": "'worked' એટલે કામ પૂરું. 'Now' બતાવે છે કે હજી ચાલુ છે."
+   }
+  },
+  "21": {
+   "why": "Interview શરૂ થયા પહેલાં વાંચ્યું હતું, બંને past માં, એટલે 'have' નહીં, 'had': I had read.",
+   "wrong": {
+    "A": "'started' બરાબર છે: interview માટે past form છે. બીજું કામ જુઓ.",
+    "C": "'read' third form તરીકે બરાબર છે. તકલીફ એની પહેલાંના word માં છે.",
+    "D": "'company' બરાબર છે: તમે એના વિશે વાંચ્યું. 'read' પહેલાંનો word જુઓ."
+   }
+  },
+  "22": {
+   "why": "'Called' વાતને past માં રાખે છે, એટલે waiting સાથે 'am' નહીં, 'was' જોઈએ: I was waiting.",
+   "wrong": {
+    "A": "'called' સાચું past form છે. બીજું કામ જુઓ.",
+    "B": "'me' બરાબર છે: કોને call કર્યો એ કહે છે. 'waiting' પહેલાંનો word જુઓ.",
+    "D": "'outside' બરાબર છે: ક્યાં એ કહે છે. waiting પહેલાંનો word જુઓ."
+   }
+  },
+  "23": {
+   "why": "હું પહોંચ્યો એ પહેલાં discussion શરૂ થઈ ગયું, બંને past માં, એટલે 'had' અને third form: 'had started'.",
+   "wrong": {
+    "A": "'has started' past ને અત્યાર સાથે જોડે છે. અહીં બંને કામ past માં છે, એટલે 'had'.",
+    "B": "'starts' ટેવ કે timetable માટે છે, past ની વાત માટે નહીં.",
+    "C": "'was' 'start' સાથે ન આવે. પહેલાંના કામ માટે 'had started' વાપરો."
+   }
+  },
+  "24": {
+   "why": "'Two years ago' પૂરો થયેલો સમય છે, એટલે past form: 'joined'.",
+   "wrong": {
+    "B": "'have joined' 'ago' સાથે ન આવે. પૂરા થયેલા સમય માટે past form: 'joined'.",
+    "C": "'am joining' અત્યારે કે plan માટે છે, પણ 'ago' past તરફ ઇશારો કરે છે.",
+    "D": "'join' અત્યારની ટેવ માટે છે. 'Two years ago' સાથે past form: 'joined'."
+   }
+  },
+  "25": {
+   "why": "આ હંમેશાં સાચું રહેતું fact છે, એટલે simple form અને '-s': 'boils'.",
+   "wrong": {
+    "A": "'is boiling' એટલે આ જ પળે. હંમેશાં સાચા fact માટે 'boils'.",
+    "B": "'boiled' past form છે. Fact દર વખતે સાચું હોય, એટલે 'boils'."
+   }
+  },
+  "26": {
+   "why": "'Look outside!' બતાવે છે કે અત્યારે થઈ રહ્યું છે, એટલે 'is' અને '-ing' form: 'is raining'.",
+   "wrong": {
+    "B": "'rains' ટેવ કે fact માટે છે. 'Look outside!' એટલે અત્યારે.",
+    "C": "'rained' past form છે, પણ 'Look outside!' આ પળની વાત છે."
+   }
+  },
+  "27": {
+   "why": "'In July 2023' પૂરો થયેલો સમય છે, એટલે past form: 'launched'.",
+   "wrong": {
+    "B": "'has launched' 'July 2023' સાથે ન આવે. પૂરા થયેલા સમય માટે 'launched'.",
+    "C": "'launches' અત્યારની ટેવ માટે છે, પણ 'July 2023' past માં છે."
+   }
+  },
+  "28": {
+   "why": "'Ten years' સમયની લંબાઈ છે, એટલે 'since' નહીં, 'for' જોઈએ: 'for ten years'.",
+   "wrong": {
+    "A": "'have' સાચું છે: study past માં શરૂ થયો અને હજી ચાલુ છે. Time word જુઓ.",
+    "B": "'studied' 'have' પછી સાચું third form છે. 'ten years' પહેલાંનો word જુઓ.",
+    "C": "'plant' બરાબર છે: એ લોકો એનો જ study કરે છે. Time word જુઓ."
+   }
+  },
+  "29": {
+   "why": "લાઇટ ગઈ ત્યારે experiment ચાલુ હતો, બંને past માં, એટલે 'were' અને '-ing' form.",
+   "wrong": {
+    "A": "'are doing' અત્યાર માટે છે, પણ 'went out' કહે છે કે આ past ની વાત છે.",
+    "B": "'doing' એકલું action word ન બની શકે. એની પહેલાં 'were' જોઈએ.",
+    "C": "'have done' એટલે કામ પૂરું, પણ 'while' બતાવે છે કે કામ હજી ચાલુ હતું."
+   }
+  },
+  "30": {
+   "why": "'Has' અને third form, 'since 2015' સાથે, past માં શરૂ થઈને અત્યાર સુધી ચાલે છે.",
+   "wrong": {
+    "A": "'studied ... in 2015' એક પૂરા થયેલા વર્ષની વાત છે, અત્યારની નહીં.",
+    "C": "'had studied ... before 2015' એક past સમયથી પણ પહેલાંની વાત છે."
+   }
+  },
+  "31": {
+   "why": "Students પહોંચ્યા એ પહેલાં રંગ બદલાઈ ગયો, બંને past માં, એટલે 'had' અને third form: 'had changed'.",
+   "wrong": {
+    "A": "'has changed' અત્યાર સાથે જોડે છે, પણ 'reached' આખી વાતને past માં રાખે છે.",
+    "B": "'changes' અત્યારની ટેવ કે fact માટે છે, past ની વાત માટે નહીં.",
+    "C": "'is changing' એટલે અત્યારે. આ વાત past માં બની."
+   }
+  },
+  "32": {
+   "why": "આ હંમેશાં સાચું રહેતું fact છે, અને 'need' state છે, એટલે simple form: 'need'.",
+   "wrong": {
+    "A": "'need' state છે, ચાલુ કામ નહીં, એટલે એને '-ing' ન લાગે.",
+    "B": "'-s' એક વસ્તુ માટે છે. Plants એકથી વધારે છે, એટલે 'need' બોલો.",
+    "D": "'need' ને '-ing' ન લાગે, અને plants એકથી વધારે છે, એટલે 'is' નહીં."
+   }
+  },
+  "33": {
+   "why": "'Every evening' ટેવ બતાવે છે, એટલે simple form, અને એક વ્યક્તિ માટે '-s': 'practises'.",
+   "wrong": {
+    "B": "'is practising' એટલે અત્યારે. 'Every evening' ટેવ છે.",
+    "C": "'practise' 'I', 'you', 'we', 'they' માટે છે. Harpreet એક વ્યક્તિ છે, એટલે '-s' લગાવો."
+   }
+  },
+  "34": {
+   "why": "'Listen!' બતાવે છે કે અત્યારે થઈ રહ્યું છે, એટલે 'is' અને '-ing' form: 'is cheering'.",
+   "wrong": {
+    "A": "'cheers' ટેવ માટે છે. 'Listen!' એટલે આ જ પળે થઈ રહ્યું છે.",
+    "C": "'cheered' past form છે, પણ 'Listen!' અત્યારની વાત છે."
+   }
+  },
+  "35": {
+   "why": "'In 2011' પૂરો થયેલો સમય છે, એટલે past form: 'won'.",
+   "wrong": {
+    "A": "'has won' 'in 2011' સાથે ન આવે. પૂરા થયેલા વર્ષ માટે past form: 'won'.",
+    "B": "'wins' અત્યારની ટેવ માટે છે, પણ '2011' past માં છે."
+   }
+  },
+  "36": {
+   "why": "'Last season' પૂરો થયેલો સમય છે, એટલે 'has' કાઢો અને past form વાપરો: our captain scored.",
+   "wrong": {
+    "A": "'captain' બરાબર છે: scoring એણે જ કર્યું. Action words જુઓ.",
+    "C": "'scored' સાચું past form છે. તકલીફ એની પહેલાંના word માં છે.",
+    "D": "'centuries' બરાબર છે: સો-સો runs ના એકથી વધારે score. 'scored' પહેલાંનો word જુઓ."
+   }
+  },
+  "37": {
+   "why": "'has' પછી third form વાપરો: 'has played'. 'Since 2021' ત્યારથી અત્યાર સુધી ચાલે છે.",
+   "wrong": {
+    "A": "'Kabir' બરાબર છે: એ જ player છે. 'has' પછીનો word જુઓ.",
+    "B": "'has' સાચું છે: since 2021 past ને અત્યાર સાથે જોડે છે. પછીનો word જુઓ.",
+    "D": "'since' '2021' જેવા શરૂઆતના point સાથે સાચું છે. 'has' પછીનો word જુઓ."
+   }
+  },
+  "38": {
+   "why": "'Will play' અને 'next Sunday' બંને future તરફ ઇશારો કરે છે.",
+   "wrong": {
+    "B": "'played ... last Sunday' પૂરી થઈ ગયેલી match ની વાત છે.",
+    "C": "'have played ... twice' અત્યાર સુધીની matches ગણે છે, future ની match નહીં."
+   }
+  },
+  "39": {
+   "why": "મેં TV ચાલુ કર્યું એ પહેલાં over પૂરી થઈ ગઈ, બંને past માં, એટલે 'had' અને third form: 'had finished'.",
+   "wrong": {
+    "A": "'has already finished' અત્યાર સાથે જોડે છે, પણ 'switched on' વાતને past માં રાખે છે.",
+    "B": "'finishes' અત્યારની ટેવ માટે છે. આ વાત past ની છે.",
+    "C": "'is finishing' અત્યાર માટે છે, પણ વાત past માં બની."
+   }
+  },
+  "40": {
+   "why": "એને વાગ્યું ત્યારે bowling ચાલુ હતી, બંને past માં, એટલે 'was' અને '-ing' form: 'was bowling'.",
+   "wrong": {
+    "A": "'is bowling' અત્યાર માટે છે, પણ 'hurt' બતાવે છે કે વાત past ની છે.",
+    "B": "'bowling' એકલું action word ન બની શકે. એની પહેલાં 'was' જોઈએ.",
+    "C": "'has bowled' એટલે કામ પૂરું, પણ 'while' બતાવે છે કે કામ ચાલુ હતું."
+   }
+  },
+  "41": {
+   "why": "'Tonight' પછી છે, અને 'I think' અત્યારે લીધેલો નિર્ણય બતાવે છે, એટલે 'will' અને simple form: 'will go'.",
+   "wrong": {
+    "A": "'went' past form છે, પણ 'tonight' હજી આવી નથી.",
+    "B": "'have gone' past થી અત્યાર સુધીની વાત છે, 'tonight' ની નહીં."
+   }
+  },
+  "42": {
+   "why": "'Are' અને '-ing' form આ જ પળે ચાલુ કામ બતાવે છે: 'are studying'.",
+   "wrong": {
+    "B": "'study ... on Sundays' ટેવ છે, જે વારંવાર થાય છે.",
+    "C": "'studied ... yesterday' past ના પૂરા થયેલા સમયની વાત છે."
+   }
+  },
+  "43": {
+   "why": "'Two weeks ago' પૂરો થયેલો સમય છે, એટલે past form: 'wrote'.",
+   "wrong": {
+    "A": "'have written' 'ago' સાથે ન આવે. પૂરા થયેલા સમય માટે past form: 'wrote'.",
+    "C": "'write' અત્યારની ટેવ માટે છે. 'Two weeks ago' સાથે past form: 'wrote'."
+   }
+  },
+  "44": {
+   "why": "હું પહોંચ્યો એ પહેલાં જમવાનું પતી ગયું, બંને past માં, એટલે 'had': my friends had already eaten.",
+   "wrong": {
+    "A": "'reached' પછીના કામ માટે સાચું past form છે. બીજું કામ જુઓ.",
+    "B": "'canteen' બરાબર છે: ક્યાં એ કહે છે. 'already' પહેલાંનો word જુઓ.",
+    "D": "'eaten' સાચું third form છે. તકલીફ 'already' પહેલાંના word માં છે."
+   }
+  },
+  "45": {
+   "why": "'Ever ... been' અત્યાર સુધી ક્યારેય વિશે પૂછે છે, એટલે 'Have' અને third form: Have you ever been?",
+   "wrong": {
+    "B": "'Did' સાથે simple form આવે (Did you go?). 'Been' પહેલાં 'have' જોઈએ.",
+    "C": "'Are' 'been' સાથે ન આવે. અત્યાર સુધી ક્યારેય પૂછવા 'Have' વાપરો."
+   }
+  },
+  "46": {
+   "why": "હું notes લેતો હતો ત્યાં જ alarm વાગ્યો, એટલે 'was' અને '-ing' form: 'was taking'.",
+   "wrong": {
+    "A": "'am taking' અત્યાર માટે છે, પણ 'rang' બતાવે છે કે આ past ની વાત છે.",
+    "C": "'take' અત્યારની ટેવ માટે છે. Alarm past માં વાગ્યો, lecture દરમિયાન."
+   }
+  },
+  "47": {
+   "why": "'Since 2023' past માં શરૂ થઈને અત્યાર સુધી ચાલે છે, એટલે 'have' અને third form: 'have studied'.",
+   "wrong": {
+    "A": "હિન્દીનું 'padh raha hoon' (ભણું છું) 'am studying' જેવું લાગે, પણ 'since' સાથે 'have studied' જોઈએ.",
+    "B": "'study' ટેવ માટે છે. 'Since' સાથે 'have studied' વાપરો.",
+    "C": "'studied' એટલે પૂરું. 'Since' બતાવે છે કે અત્યાર સુધી ચાલુ છે."
+   }
+  },
+  "48": {
+   "why": "Exam પૂરી થઈ એ પહેલાં Lakshmi એ answers તપાસી લીધા, બંને past માં, એટલે 'had' અને third form.",
+   "wrong": {
+    "A": "'has checked' અત્યાર સાથે જોડે છે, પણ 'ended' આખી વાતને past માં રાખે છે.",
+    "B": "'checks' અત્યારની ટેવ માટે છે, past ની વાત માટે નહીં.",
+    "C": "'is checking' એટલે અત્યારે, પણ exam past માં પૂરી થઈ."
+   }
+  },
+  "49": {
+   "why": "'Right now' બતાવે છે કે આ જ પળે કંઈક ચાલુ છે, એટલે 'am' અને '-ing' form: 'am attending'.",
+   "wrong": {
+    "A": "'attend' ટેવ માટે છે. 'Right now' સાથે 'am attending' જોઈએ.",
+    "C": "'attended' past form છે, પણ 'right now' આ પળની વાત છે."
+   }
+  },
+  "50": {
+   "why": "'An hour ago' પૂરો થયેલો સમય છે, એટલે past form: 'sent'.",
+   "wrong": {
+    "A": "'has sent' 'ago' સાથે ન આવે. પૂરા થયેલા સમય માટે past form: 'sent'.",
+    "B": "'sends' અત્યારની ટેવ માટે છે. 'An hour ago' સાથે past form: 'sent'."
+   }
+  },
+  "51": {
+   "why": "'After lunch' એટલે આજે થોડી વાર પછી, એટલે 'will' અને simple form: 'will finish'.",
+   "wrong": {
+    "B": "'finished' past form છે, પણ 'after lunch' હજી આવ્યું નથી.",
+    "C": "'have finished' past થી અત્યાર સુધીની વાત છે, આજે પછીની નહીં."
+   }
+  },
+  "52": {
+   "why": "'Yesterday' પૂરો થયેલો સમય છે, એટલે 'has' કાઢો: the meeting ended. 'Missed' પહેલેથી સાચું છે.",
+   "wrong": {
+    "A": "'meeting' બરાબર છે: એ જ પૂરી થઈ. Action words જુઓ.",
+    "C": "'ended' સાચું past form છે. તકલીફ એની પહેલાંના word માં છે.",
+    "D": "'missed' બરાબર છે: yesterday માટે past form છે. પહેલું action જુઓ."
+   }
+  },
+  "53": {
+   "why": "'Since Monday' past ને અત્યાર સાથે જોડે છે, એટલે 'has' અને third form: 'has known'.",
+   "wrong": {
+    "A": "'knows' ફક્ત અત્યારની વાત કરે છે. 'Since' સાથે 'has' જોઈએ: 'has known'.",
+    "B": "'know' ને '-ing' ન લાગે, અને 'since' સાથે 'has' જોઈએ: 'has known'.",
+    "C": "'knew' પૂરા થયેલા સમય માટે છે. 'Since' બતાવે છે કે અત્યાર સુધી ચાલુ છે."
+   }
+  },
+  "54": {
+   "why": "'While' અને 'went off' past માં ચાલુ કામ બતાવે છે, એટલે 'were' અને '-ing' form: 'were giving'.",
+   "wrong": {
+    "B": "'are giving' અત્યાર માટે છે, પણ 'went off' બતાવે છે કે આ past ની વાત છે.",
+    "C": "'have given' એટલે કામ પૂરું, પણ 'while' બતાવે છે કે કામ હજી ચાલુ હતું."
+   }
+  },
+  "55": {
+   "why": "'Just' બતાવે છે કે કામ હમણાં જ પૂરું થયું અને અત્યારે કામનું છે, એટલે 'have' અને third form: 'have just finished'.",
+   "wrong": {
+    "A": "'finish' ટેવ માટે છે. હમણાં જ થયેલા કામ માટે 'have just finished' વાપરો.",
+    "B": "'am finishing' એટલે કામ હજી ચાલુ છે, અને 'yesterday' એની સાથે ન આવે."
+   }
+  },
+  "56": {
+   "why": "Meena નાં દસ વર્ષ મેં join કર્યું એ પહેલાંનાં છે, બંને past માં, એટલે 'had' અને third form: 'had worked'.",
+   "wrong": {
+    "A": "'has' અત્યાર સાથે જોડે છે, પણ 'joined' વાતને past માં રાખે છે. 'had' વાપરો.",
+    "B": "'works' અત્યારની વાત છે. વાત મેં join કર્યું ત્યારની છે, past ની.",
+    "C": "'is working' અત્યાર માટે છે, મેં join કર્યું એ પહેલાંના સમય માટે નહીં."
+   }
+  },
+  "57": {
+   "why": "'Last Saturday' પૂરો થયેલો સમય છે, એટલે past form: 'watched'.",
+   "wrong": {
+    "B": "'have watched' 'last Saturday' સાથે ન આવે. પૂરા થયેલા સમય માટે 'watched'.",
+    "C": "'watch' અત્યારની ટેવ માટે છે. 'Last Saturday' સાથે past form: 'watched'."
+   }
+  },
+  "58": {
+   "why": "'Turn up the volume!' અત્યારની વાત બતાવે છે, એટલે 'is' અને '-ing' form જોઈએ: 'is playing'.",
+   "wrong": {
+    "A": "'Turn' બરાબર છે: એ કોઈને કંઈક કરવાનું કહે છે. Song નું action જુઓ.",
+    "B": "'song' બરાબર છે: એ જ વાગે છે. 'is' પછીનો word જુઓ.",
+    "C": "'is' એક song માટે અત્યારે સાચું છે. પછીના word ને '-ing' જોઈએ."
+   }
+  },
+  "59": {
+   "why": "'Love' feeling છે, એક state, એટલે '-ing' ન લાગે. My sister એટલે 'she', એટલે: 'loves'.",
+   "wrong": {
+    "A": "'love' feeling છે, ચાલુ કામ નહીં, એટલે 'is loving' ન બોલાય.",
+    "B": "'loving' એકલું action word ન બની શકે. 'loves' બોલો."
+   }
+  },
+  "60": {
+   "why": "'Were watching' past માં છે, એટલે power ના કામને પણ past form જોઈએ: 'went off'.",
+   "wrong": {
+    "A": "'were' બરાબર છે: 'were watching' past માં ચાલુ કામ બતાવે છે. છેલ્લું action જુઓ.",
+    "B": "'watching' 'were' પછી બરાબર છે. 'power' પછીનો action word જુઓ.",
+    "C": "'power' બરાબર છે: એ જ ગઈ. એના પછીનો action word જુઓ."
+   }
+  },
+  "61": {
+   "why": "'So far' past થી અત્યાર સુધી ગણે છે, એટલે 'has' અને third form: 'has acted'.",
+   "wrong": {
+    "A": "'acted' પૂરા થયેલા સમય માટે છે. 'So far' સાથે 'has acted' જોઈએ.",
+    "C": "'acts' અત્યારની ટેવ માટે છે. 'So far' સાથે 'has acted' જોઈએ.",
+    "D": "'is acting' અત્યાર માટે છે. અત્યાર સુધી ગણવા 'has acted' વાપરો."
+   }
+  },
+  "62": {
+   "why": "'Next year' future માં છે, એટલે 'will' અને simple form: 'will shoot'.",
+   "wrong": {
+    "A": "'shot' past form છે, પણ 'next year' હજી આવ્યું નથી.",
+    "B": "'has shot' past થી અત્યાર સુધીની વાત છે, 'next year' ની નહીં."
+   }
+  },
+  "63": {
+   "why": "'When I was in Class 10' પૂરો થયેલો સમય છે, એટલે past form: 'watched'.",
+   "wrong": {
+    "B": "'have watched' 'when I was in Class 10' જેવા પૂરા થયેલા સમય સાથે ન આવે.",
+    "C": "'am watching' અત્યાર માટે છે, પણ 'Class 10' પૂરું થઈ ગયું.",
+    "D": "'watch' અત્યારની ટેવ માટે છે. પૂરા થયેલા સમય માટે 'watched'."
+   }
+  },
+  "64": {
+   "why": "'Had' અને third form બે past કામમાંથી પહેલાંનું બતાવે છે: ગીત પહેલાં પૂરું થયું, પછી અમે પહોંચ્યા.",
+   "wrong": {
+    "A": "'when' સાથે 'ended' એટલે અમે પહોંચ્યા ત્યારે જ કે થોડી વાર પછી ગીત પૂરું થયું.",
+    "C": "'was ending' એટલે અમે પહોંચ્યા ત્યારે ગીત છેલ્લા ભાગમાં હતું, પૂરું નહોતું થયું."
+   }
+  },
+  "65": {
+   "why": "'Look!' બતાવે છે કે અત્યારે થઈ રહ્યું છે, એટલે 'is' અને '-ing' form: 'is coming'.",
+   "wrong": {
+    "A": "'comes' ટેવ કે timetable માટે છે. 'Look!' એટલે અત્યારે.",
+    "B": "'came' past form છે, પણ 'Look!' આ પળની વાત છે."
+   }
+  },
+  "66": {
+   "why": "'Last December' પૂરો થયેલો સમય છે, એટલે past form: 'went'.",
+   "wrong": {
+    "B": "'have gone' 'last December' સાથે ન આવે. પૂરા થયેલા સમય માટે 'went'.",
+    "C": "'go' અત્યારની ટેવ માટે છે. 'Last December' સાથે past form: 'went'."
+   }
+  },
+  "67": {
+   "why": "'Tomorrow' future માં છે, એટલે 'will' અને simple form: 'will be'.",
+   "wrong": {
+    "A": "'was' past form છે, પણ 'tomorrow' હજી આવી નથી.",
+    "C": "'has been' past થી અત્યાર સુધીની વાત છે, 'tomorrow' ની નહીં."
+   }
+  },
+  "68": {
+   "why": "'have' પછી third form વાપરો: Have you ever been to the Golden Temple?",
+   "wrong": {
+    "A": "'Have' સાચું છે: 'ever' અત્યાર સુધી ક્યારેય વિશે પૂછે છે. પછીનો action word જુઓ.",
+    "B": "'ever' બરાબર છે: એટલે જિંદગીમાં ક્યારેય પણ. એના પછીનો action word જુઓ.",
+    "D": "'Temple' બરાબર છે: એ જગ્યાના નામનો ભાગ છે. Action word જુઓ."
+   }
+  },
+  "69": {
+   "why": "અમારું dinner ચાલુ હતું ત્યાં જ ટ્રેન ઊભી રહી, બંને past માં, એટલે 'were' અને '-ing' form.",
+   "wrong": {
+    "A": "'are having' અત્યાર માટે છે, પણ 'stopped' બતાવે છે કે વાત past ની છે.",
+    "B": "'have had' એટલે પૂરું, પણ ટ્રેન ઊભી રહી ત્યારે dinner ચાલુ હતું.",
+    "C": "'having' એકલું action word ન બની શકે. એની પહેલાં 'were' જોઈએ."
+   }
+  },
+  "70": {
+   "why": "'Since Friday' past માં શરૂ થઈને અત્યાર સુધી ચાલે છે, એટલે 'have been'.",
+   "wrong": {
+    "A": "'are' ફક્ત અત્યારની વાત છે. 'Since' સાથે 'have been' વાપરો.",
+    "B": "'were' એટલે પૂરું. 'Since' બતાવે છે કે એ લોકો હજી ત્યાં છે.",
+    "C": "'will be' future માટે છે, પણ 'since' પાછળ Friday તરફ ઇશારો કરે છે."
+   }
+  },
+  "71": {
+   "why": "'Was sleeping' લાંબું કામ છે, અને 'when' એની વચ્ચે થયેલું નાનું કામ લાવે છે.",
+   "wrong": {
+    "B": "'since' સાથે 'have' કે 'has' જોઈએ, જેમ કે 'has slept since morning'.",
+    "C": "'for' સમયની લંબાઈ સાથે આવે, જેમ કે 'for two hours', કોઈ ઘટના સાથે નહીં."
+   }
+  },
+  "72": {
+   "why": "'Before this trip' past નો સમય છે, અને ન જોવું એનાથી પણ પહેલાં હતું, એટલે 'had' અને third form.",
+   "wrong": {
+    "A": "'has never seen' અત્યાર સાથે જોડે છે, પણ વાત આ trip પહેલાંની છે.",
+    "C": "'never sees' અત્યારની ટેવની વાત છે, trip પહેલાંના સમયની નહીં.",
+    "D": "'is never seeing' અત્યાર માટે છે, અને અહીં 'see' ને '-ing' ન લાગે. વાત past ની છે."
+   }
+  },
+  "73": {
+   "why": "'Yesterday' પૂરો થયેલો સમય છે, એટલે past form: 'spent'.",
+   "wrong": {
+    "A": "'have spent' 'yesterday' સાથે ન આવે. પૂરા થયેલા સમય માટે 'spent'.",
+    "C": "'spend' અત્યારની ટેવ માટે છે. 'Yesterday' સાથે past form: 'spent'."
+   }
+  },
+  "74": {
+   "why": "'Always' ટેવ બતાવે છે, એટલે simple form, અને એક વ્યક્તિ માટે '-s': 'pays'.",
+   "wrong": {
+    "A": "'is paying' એટલે અત્યારે. 'Always' ટેવ બતાવે છે.",
+    "B": "'pay' 'I', 'you', 'we', 'they' માટે છે. My father એટલે 'he', એટલે '-s' લગાવો."
+   }
+  },
+  "75": {
+   "why": "'Right now' બતાવે છે કે આ જ પળે કંઈક ચાલુ છે, એટલે 'am' અને '-ing' form: 'am checking'.",
+   "wrong": {
+    "B": "'check' ટેવ માટે છે. 'Right now' સાથે 'am checking' જોઈએ.",
+    "C": "'checked' past form છે, પણ 'right now' આ પળની વાત છે."
+   }
+  },
+  "76": {
+   "why": "'will' પછી verb નું simple form વાપરો: 'will pay'.",
+   "wrong": {
+    "A": "'will' સાચું છે: 'next month' future માં છે. એના પછીનો word જુઓ.",
+    "C": "'last' બરાબર છે: એટલે છેલ્લો EMI. Action word જુઓ.",
+    "D": "'EMI' બરાબર છે: એ જ તો ભરવાનો છે. 'will' પછીનો word જુઓ."
+   }
+  },
+  "77": {
+   "why": "'have' પછી third form વાપરો: 'have saved'. 'So far' અત્યાર સુધી ગણે છે.",
+   "wrong": {
+    "A": "'have' સાચું છે: 'so far' અત્યાર સુધી ગણે છે. પછીનો word જુઓ.",
+    "C": "'rupees' બરાબર છે: આ જ બચાવેલા પૈસા છે. 'have' પછીનો word જુઓ.",
+    "D": "'far' બરાબર છે: 'so far' એટલે અત્યાર સુધી. 'have' પછીનો word જુઓ."
+   }
+  },
+  "78": {
+   "why": "'While' bill ભરાયું ત્યારે past માં ચાલુ કામ બતાવે છે, એટલે 'was' અને '-ing' form.",
+   "wrong": {
+    "B": "'am bargaining' અત્યાર માટે છે, પણ 'paid' બતાવે છે કે વાત past ની છે.",
+    "C": "'have bargained' એટલે કામ પૂરું, પણ 'while' બતાવે છે કે કામ હજી ચાલુ હતું."
+   }
+  },
+  "79": {
+   "why": "'Have' અને third form past ના કામને અત્યાર સાથે જોડે છે: બચાવેલા પૈસા અત્યારે કામના છે.",
+   "wrong": {
+    "A": "'saved ... last year' પૂરા થયેલા સમયની વાત છે, અત્યાર સાથે જોડાયેલી નહીં.",
+    "B": "'had saved ... before the wedding' એક past સમયથી પણ પહેલાંની વાત છે."
+   }
+  },
+  "80": {
+   "why": "મેં app ખોલી એ પહેલાં sale પૂરો થઈ ગયો, બંને past માં, એટલે 'had' અને third form: 'had ended'.",
+   "wrong": {
+    "A": "'has ended' અત્યાર સાથે જોડે છે, પણ 'opened' વાતને past માં રાખે છે.",
+    "B": "'ends' ટેવ કે timetable માટે છે, past ની વાત માટે નહીં.",
+    "C": "'is ending' અત્યાર માટે છે, પણ વાત past માં બની."
+   }
+  },
+  "81": {
+   "why": "'Every morning' ટેવ બતાવે છે, એટલે simple form, અને એક વ્યક્તિ માટે '-es': 'does'.",
+   "wrong": {
+    "B": "'is doing' એટલે અત્યારે. 'Every morning' ટેવ છે.",
+    "C": "'do' 'I', 'you', 'we', 'they' માટે છે. Grandpa એટલે 'he', એટલે 'does' બોલો."
+   }
+  },
+  "82": {
+   "why": "'Now' બતાવે છે કે આ જ પળે કંઈક ચાલુ છે, એટલે 'am' અને '-ing' form: 'am running'.",
+   "wrong": {
+    "A": "'run' ટેવ માટે છે. 'I can't talk now' બતાવે છે કે આ જ પળે થઈ રહ્યું છે.",
+    "B": "'ran' past form છે, પણ 'now' આ પળની વાત છે."
+   }
+  },
+  "83": {
+   "why": "'Last Sunday' પૂરો થયેલો સમય છે, એટલે past form: 'ran'.",
+   "wrong": {
+    "A": "'has run' 'last Sunday' સાથે ન આવે. પૂરા થયેલા સમય માટે 'ran'.",
+    "B": "'runs' અત્યારની ટેવ માટે છે. 'Last Sunday' સાથે past form: 'ran'."
+   }
+  },
+  "84": {
+   "why": "'Did' પહેલેથી past બતાવે છે, એટલે action word simple રહે: Did you sleep well?",
+   "wrong": {
+    "A": "'Did' સાચું છે: 'last night' past માં છે. પછીનો action word જુઓ.",
+    "C": "'well' બરાબર છે: ઊંઘ કેવી આવી એ કહે છે. Action word જુઓ.",
+    "D": "'night' બરાબર છે: 'last night' પૂરો થયેલો સમય છે. Action word જુઓ."
+   }
+  },
+  "85": {
+   "why": "'For six months now' past ને અત્યાર સાથે જોડે છે, એટલે 'has' અને third form: 'hasn't eaten'.",
+   "wrong": {
+    "A": "'doesn't eat' થી કેટલા સમયથી એ ખબર ન પડે. 'For six months now' સાથે 'hasn't eaten'.",
+    "B": "'didn't eat' એટલે વાત પૂરી. 'Now' બતાવે છે કે હજી સાચું છે.",
+    "C": "'isn't eating' આ પળ માટે છે. અત્યાર સુધી કેટલા સમયથી, એ માટે 'hasn't eaten'."
+   }
+  },
+  "86": {
+   "why": "રમતાં રમતાં વચ્ચે ankle માં વાગવું નાનું, અચાનક થયેલું કામ હતું, એટલે past form: 'hurt'.",
+   "wrong": {
+    "B": "'was hurting' લાંબા ચાલુ કામ માટે છે. અચાનક વાગેલી ઈજા માટે 'hurt'.",
+    "C": "'hurts' અત્યારના 'he', 'she', 'it' માટે છે, પણ 'was playing' વાતને past માં રાખે છે."
+   }
+  },
+  "87": {
+   "why": "'Have you ever' અને third form જિંદગીમાં અત્યાર સુધી ક્યારેય વિશે પૂછે છે.",
+   "wrong": {
+    "B": "'Did ... last year' ફક્ત એક પૂરા થયેલા વર્ષ વિશે પૂછે છે.",
+    "C": "'Are you running' અત્યારે કે plan વિશે પૂછે છે, આખી જિંદગી વિશે નહીં."
+   }
+  },
+  "88": {
+   "why": "'Since morning' past થી અત્યાર સુધી ચાલે છે, એટલે 'has' અને third form: 'has had'.",
+   "wrong": {
+    "A": "'is having' 'since' સાથે બીમારી માટે ન વપરાય. 'Since' સાથે 'has had' જોઈએ.",
+    "B": "'has a headache' ફક્ત અત્યારની વાત છે. 'Since' સાથે 'has had' જોઈએ.",
+    "C": "'had' એટલે પૂરું. 'Since' બતાવે છે કે અત્યાર સુધી ચાલુ છે."
+   }
+  },
+  "89": {
+   "why": "'Every year' ટેવ બતાવે છે, અને farmers એકથી વધારે છે, એટલે '-s' વગરનું simple form: 'plant'.",
+   "wrong": {
+    "A": "'-s' એક વ્યક્તિ કે વસ્તુ માટે છે. Farmers એકથી વધારે છે, એટલે 'plant' બોલો.",
+    "B": "'are planting' એટલે અત્યારે. 'Every year' ટેવ બતાવે છે."
+   }
+  },
+  "90": {
+   "why": "'Look!' બતાવે છે કે અત્યારે થઈ રહ્યું છે, એટલે 'are' અને '-ing' form: 'are eating'.",
+   "wrong": {
+    "A": "'eat' ટેવ માટે છે. 'Look!' એટલે આ જ પળે થઈ રહ્યું છે.",
+    "C": "'ate' past form છે, પણ 'Look!' અત્યારની વાત છે."
+   }
+  },
+  "91": {
+   "why": "'Last year' પૂરો થયેલો સમય છે, એટલે past form: 'came'.",
+   "wrong": {
+    "A": "'has come' 'last year' સાથે ન આવે. પૂરા થયેલા સમય માટે 'came'.",
+    "C": "'comes' અત્યારની ટેવ માટે છે. 'Last year' સાથે past form: 'came'."
+   }
+  },
+  "92": {
+   "why": "'Last Diwali' પૂરો થયેલો સમય છે, એટલે 'have' કાઢો અને past form વાપરો: My uncle sold.",
+   "wrong": {
+    "A": "'uncle' બરાબર છે: વેચ્યું એમણે જ. Action words જુઓ.",
+    "C": "'sold' 'last Diwali' માટે સાચું past form છે. એની પહેલાંનો word જુઓ.",
+    "D": "'tractor' બરાબર છે: એમણે એ જ વેચ્યું. Action ની શરૂઆત જુઓ."
+   }
+  },
+  "93": {
+   "why": "'For three generations' past થી અત્યાર સુધી ચાલે છે, એટલે 'has' અને third form: 'has owned'.",
+   "wrong": {
+    "B": "'owns' થી કેટલા સમયથી એ ખબર ન પડે. અત્યાર સુધીના સમય માટે 'has owned'.",
+    "C": "'own' state છે, એટલે '-ing' ન લાગે, અને અત્યાર સુધીના સમય માટે 'has owned' જોઈએ."
+   }
+  },
+  "94": {
+   "why": "'Were' past માં ચાલુ કામ બતાવે છે, એટલે એના પછીના verb ને '-ing' જોઈએ: 'were harvesting'.",
+   "wrong": {
+    "A": "'farmers' બરાબર છે: harvesting એમણે કર્યું. 'were' પછીનો word જુઓ.",
+    "B": "'were' past માં farmers માટે સાચું છે. પછીનો word જુઓ.",
+    "D": "'rain' બરાબર છે: એ જ શરૂ થયો. 'were' પછીનો word જુઓ."
+   }
+  },
+  "95": {
+   "why": "Vet આવ્યા એ પહેલાં વાછરડું ઊભું થઈ ગયું, બંને past માં, એટલે 'had' અને third form: 'had stood'.",
+   "wrong": {
+    "A": "'has stood' અત્યાર સાથે જોડે છે, પણ 'arrived' વાતને past માં રાખે છે.",
+    "B": "'stands' અત્યારની ટેવ માટે છે, past ની વાત માટે નહીં.",
+    "C": "'is standing' અત્યાર માટે છે, પણ vet past માં આવ્યા."
+   }
+  },
+  "96": {
+   "why": "'Had' અને third form પહેલાંનું કામ બતાવે છે: બી વાવવાનું પૂરું થયું, પછી વરસાદ આવ્યો.",
+   "wrong": {
+    "B": "'were sowing' એટલે વરસાદ આવ્યો ત્યારે અમે વાવણીની વચ્ચે હતા.",
+    "C": "'when' સાથે 'sowed' એટલે વરસાદ આવ્યા પછી અમે વાવણી કરી."
+   }
+  }
+ }
+}

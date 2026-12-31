@@ -1,0 +1,831 @@
+{
+ "title": "Conjunctions: jodne wale shabd",
+ "lesson": {
+  "1": "Joining words do ideas ko ek sentence mein jodte hain. 'And' ek aur baat jodta hai. 'But' ulti ya unexpected baat batata hai. 'Or' choice deta hai; order ke baad warning deta hai: Hurry, or you'll miss the bus. Riya was tired, but she finished her homework.",
+  "2": "'Because' aur 'so' ek hi baat do taraf se batate hain. 'Because' wajah se pehle aata hai: We stayed home because it rained. 'So' result se pehle aata hai: It rained, so we stayed home. Ek sentence mein in mein se sirf ek lagao.",
+  "3": "'Although' surprise dikhata hai: doosri baat waisi nahin jaisi pehli ke baad expect karte. 'Although' akela hi poora kaam karta hai, isliye usi sentence mein 'but' mat lagao: Although it was raining, we played cricket.",
+  "4": "'Unless' ka matlab hai 'if not' (agar nahin). 'Unless' ke baad 'not' mat lagao, aur future ki baat present form se karo: Unless you hurry, you will miss the bus. 'Because of' noun se pehle aata hai ('because' of the rain); because apne verb wali poori baat se pehle (because it rained).",
+  "5": "Pehle wajah, phir so, phir result; ya pehle result, phir because, phir wajah: It rained, so we stayed at home.",
+  "6": "both ... and (dono), either ... or (dono mein se ek), neither ... nor (na yeh, na woh): You can take either the metro or an auto.",
+  "7": "Main thaka hua tha, lekin maine apna homework poora kiya.",
+  "8": "Arjun ghar par raha kyunki woh beemar tha.",
+  "9": "Halaanki baarish ho rahi thi, phir bhi humne cricket khela.",
+  "10": "Agar tum jaldi nahin karoge, to tumhari train chhoot jaayegi.",
+  "11": "Na mera bhai biryani bana sakta hai, na mere papa.",
+  "12": "Hindi mein hum 'haalaanki ... lekin' aur 'kyunki ... isliye' bolte hain, par English mein sirf ek joining word lagta hai. 'Although it was late, we went out' bolo, 'Although it was late, but we went out' nahin. 'Because' aur 'so' ke saath bhi yahi.",
+  "13": "'Unless' ka matlab pehle se 'if not' hai, isliye 'Unless you don't hurry' mat bolo. Bolo 'Unless you hurry, you will miss the train.'"
+ },
+ "questions": {
+  "1": {
+   "why": "Dono baatein ek doosre ke ulat hain, isliye 'but' unhe jodta hai: old, but it works well.",
+   "wrong": {
+    "B": "'so' se lagega ki purana hone ki wajah se phone achha chalta hai. Ek doosre ki wajah nahin hai.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan phone ke baare mein dono baatein sach hain.",
+    "D": "'because' se lagega ki achha chalne ki wajah se phone purana hai. Iska koi matlab nahin banta."
+   }
+  },
+  "2": {
+   "why": "Do samose khaana bhookh ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Bhookh lagne par khaana to expected hai, surprise nahin.",
+    "B": "'because' se samose bhookh ki wajah ban jaate. Woh to result hain.",
+    "D": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "3": {
+   "why": "Tez baarish ghar par rukne ki wajah hai, isliye 'because' wajah laata hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Tez baarish mein ghar rukna to expected hai, surprise nahin.",
+    "C": "'so' se baarish ghar rukne ka result ban jaati. Baarish to wajah hai.",
+    "D": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "4": {
+   "why": "'Hurry up' jaise order ke baad 'or' ka matlab hai 'if you don't': jaldi nahin ki to bus chhoot jaayegi.",
+   "wrong": {
+    "A": "'and' se lagega ki jaldi karne se bus chhootegi. Yeh to ulta hai.",
+    "B": "'if' ek shart shuru karta hai, par phir sentence ka matlab nahin banta. Humein 'if you don't hurry' chahiye, jo 'or' hai.",
+    "D": "'but' ulti baat batata hai, warning nahin deta. 'Agar nahin kiya' ke liye 'or' lagao."
+   }
+  },
+  "5": {
+   "why": "'Although' akela hi dono baaton ko jod deta hai, isliye uske baad 'but' ya 'so' nahin lagate.",
+   "wrong": {
+    "A": "'Although' aur 'but' ek hi kaam karte hain. Hindi mein dono lagte hain, par English mein sirf ek.",
+    "B": "'so' result batata hai, aur 'although' pehle hi baatein jod chuka hai. 'so' hata do.",
+    "C": "'late it was' mein words ka order ulta-pulta hai. English mein it was late bolte hain."
+   }
+  },
+  "6": {
+   "why": "Ameer aadmi ka chhote ghar mein rehna surprise hai, isliye 'Although' unexpected baat laata hai.",
+   "wrong": {
+    "A": "'Because' se uska paisa chhote ghar ki wajah ban jaata. Yeh baat banti nahin.",
+    "B": "'Unless' ka matlab 'if not' hai, yeh shart lagata hai. Yahan uske baare mein ek fact hai.",
+    "C": "'So' result laata hai aur sentence aise shuru nahin kar sakta. Surprise ke liye 'Although' lagao."
+   }
+  },
+  "7": {
+   "why": "'Unless' ka matlab 'if not': agar mehnat se nahin padhoge, to pass nahin hoge.",
+   "wrong": {
+    "A": "'if you study hard' se lagega ki padhai pass hone se rokti hai. Humein 'if not' chahiye: 'unless'.",
+    "B": "'because' se padhai fail hone ki wajah ban jaati. Iska koi matlab nahin.",
+    "C": "'although' ka matlab hoga padhne par bhi fail ho gaye. Yahan shart hai: 'unless'."
+   }
+  },
+  "8": {
+   "why": "'Unless' ka matlab pehle se 'if not' hai, isliye 'don't' nahin lagate, aur uske theek baad 'will' bhi nahin.",
+   "wrong": {
+    "A": "'Unless you don't' mein 'not' do baar aa gaya. 'Unless' mein 'not' pehle se hai.",
+    "C": "'Unless' ke baad 'will' mat lagao. Future ki baat present form se karo: 'unless you hurry'."
+   }
+  },
+  "9": {
+   "why": "'I was ill' apne verb wali poori baat hai, isliye 'because' chahiye, 'because of' nahin.",
+   "wrong": {
+    "A": "'couldn't' theek hai: yeh can't ka past hai. 'I was ill' se pehle wale words dekho.",
+    "B": "'party' theek hai: wahin main nahin ja paaya. 'because of' ko dekho.",
+    "D": "'ill' theek hai: yeh batata hai main kaisa tha. 'because' ke theek baad wala word dekho."
+   }
+  },
+  "10": {
+   "why": "Ghar jaana dukaan band hone ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "B": "'because' se ghar jaana dukaan band hone ki wajah ban jaata. Woh to result hai.",
+    "C": "'although' surprise dikhata hai. Dukaan band ho to ghar jaana expected hai.",
+    "D": "'unless' ka matlab 'if not' hai aur shart lagata hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "11": {
+   "why": "'Phir bhi' surprise dikhata hai: beemar tha, phir bhi gaya. English mein 'although' yeh surprise dikhata hai.",
+   "wrong": {
+    "B": "'Because' se beemari school jaane ki wajah ban jaati. 'Phir bhi' surprise batata hai.",
+    "C": "'Unless' ka matlab 'if not', yaani shart. Hindi sentence asli mein hui baat batata hai.",
+    "D": "'so' se school jaana beemari ka result ban jaata. 'Phir bhi' surprise dikhata hai."
+   }
+  },
+  "12": {
+   "why": "'Her illness' ek noun hai, iska apna verb nahin, isliye yeh 'because of' ke baad aata hai.",
+   "wrong": {
+    "A": "'because' ko verb wali poori baat chahiye (because she was ill).",
+    "B": "'although' surprise dikhata hai aur poori baat maangta hai. Yahan beemari wajah hai.",
+    "D": "'so' result laata hai, par beemari to wajah hai. Noun se pehle 'because of' lagao."
+   }
+  },
+  "13": {
+   "why": "'Both' ke saath 'and' aata hai, aur do logon ke saath bina -s wala verb: like.",
+   "wrong": {
+    "A": "-s wala 'likes' ek person ke liye hai. Riya aur Arjun do hain, isliye like.",
+    "B": "'or' 'either' ke saath aata hai. 'both' ke baad 'and' lagao.",
+    "D": "'as well' ko ek aur 'as' chahiye ('as well as'), aur yeh 'both' ke saath nahin aata. 'both ... and' lagao."
+   }
+  },
+  "14": {
+   "why": "'Either' ke saath 'or' aata hai, dono mein se ek chunne ke liye: the metro or an auto.",
+   "wrong": {
+    "B": "'nor' 'neither' ke saath aata hai aur 'not' batata hai. 'either' ke baad 'or' lagao.",
+    "C": "'and' 'both' ke saath aata hai. 'Either' choice deta hai, isliye 'or' chahiye.",
+    "D": "'but' ulti baat batata hai, 'either' ke saath nahin aata. 'or' lagao."
+   }
+  },
+  "15": {
+   "why": "'Despite' ke baad 'he was tired' jaisi poori baat nahin aa sakti. 'Although he was tired' ya 'Despite being tired' bolo.",
+   "wrong": {
+    "B": "'tired' theek hai: yeh batata hai woh kaisa feel kar raha tha. Pehla word dekho.",
+    "C": "'kept' theek hai: 'kept working' matlab woh ruka nahin. Pehla word dekho.",
+    "D": "kept ke baad 'working' theek hai. Shuru wala joining word dekho."
+   }
+  },
+  "16": {
+   "why": "Paani daalna namkeen dal ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "B": "'because' se paani namak ki wajah ban jaata. Paani to baad mein daala, theek karne ke liye.",
+    "C": "'but' ulti baat batata hai. Namkeen dal mein paani daalna to expected hai, surprise nahin."
+   }
+  },
+  "17": {
+   "why": "'Not both' batata hai ki do dishes mein se ek chunni hai, isliye 'or' choice deta hai.",
+   "wrong": {
+    "A": "'and' matlab dono banayenge. Sentence 'not both' kehta hai, isliye choice chahiye.",
+    "C": "'so' result laata hai. Upma poha ka result nahin; woh doosri choice hai."
+   }
+  },
+  "18": {
+   "why": "Dono kaam hue, har ek ne ek kiya, isliye 'and' doosri baat jodta hai.",
+   "wrong": {
+    "A": "'because' wajah batata hai. Behen ki sabzi Arjun ke chawal banane ki wajah nahin hai.",
+    "B": "'or' do cheezon mein choice deta hai. Yahan dono kaam sach mein hue."
+   }
+  },
+  "19": {
+   "why": "'Although' pehle se ulti baat dikha raha hai, isliye sentence mein 'but' bhi nahin aa sakta. Ek hi joining word lagao.",
+   "wrong": {
+    "A": "'kheer' theek hai: wahi bahut meethi thi. Joining words dekho.",
+    "B": "'sweet' theek hai: yeh kheer ke baare mein batata hai. Joining words dekho.",
+    "D": "'asked' theek hai: yeh sabne kiya. Comma ke baad wala word dekho."
+   }
+  },
+  "20": {
+   "why": "'Unless' ka matlab 'if not': doodh nahin chalaoge to woh pan mein chipak jaayega.",
+   "wrong": {
+    "B": "'If you stir' se lagega ki chalane se doodh chipakta hai. Chalane se to rukta hai, isliye 'if not' chahiye: 'unless'.",
+    "C": "'Because' se chalana chipakne ki wajah ban jaata. Chalane se to chipakna rukta hai."
+   }
+  },
+  "21": {
+   "why": "'The tawa was too hot' apne verb wali poori baat hai, isliye yeh sirf 'because' ke baad aati hai, aur kuch nahin.",
+   "wrong": {
+    "A": "'Because' aur 'so' ek sentence mein saath nahin aate. Inmein se ek hi lagao.",
+    "C": "'because of' noun se pehle aata hai ('because' of the heat). 'the tawa was' se pehle because lagao."
+   }
+  },
+  "22": {
+   "why": "'Neither' ke saath hamesha 'nor' aata hai: neither my brother nor my father.",
+   "wrong": {
+    "A": "'or' 'either' ke saath aata hai (either ... or). 'neither' ke baad 'nor' lagao.",
+    "C": "'and' 'both' ke saath aata hai (both ... and). 'neither' ke baad 'nor' lagao."
+   }
+  },
+  "23": {
+   "why": "'Unless' ka matlab pehle se 'if not' hai, isliye 'if you don't take it out' ban jaata hai 'unless you take it out'.",
+   "wrong": {
+    "A": "'unless you don't' mein 'not' do baar hai. 'Unless' mein 'not' pehle se hai.",
+    "B": "'if you take it out' matlab nikaalne se cake jalega. Isme 'not' gaayab hai.",
+    "C": "'because' se nikaalna jalne ki wajah ban jaata. Yeh matlab ka ulta hai."
+   }
+  },
+  "24": {
+   "why": "Charger lagana low battery ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Low battery par phone charge karna expected hai, surprise nahin.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan ek baat se doosri hui."
+   }
+  },
+  "25": {
+   "why": "Saste phone mein shaandaar camera achha surprise hai, isliye 'but' dono baaton ko jodta hai.",
+   "wrong": {
+    "A": "'so' se shaandaar camera kam daam ka result ban jaata. Yeh baat banti nahin.",
+    "B": "'because' se camera phone saste hone ki wajah ban jaata. Iska koi matlab nahin."
+   }
+  },
+  "26": {
+   "why": "Login ke do tareekon mein se ek chunte hain, isliye 'or' choice deta hai.",
+   "wrong": {
+    "B": "'so' result laata hai. Phone number email ka result nahin; woh doosri choice hai.",
+    "C": "'but' ulti baat batata hai. Yahan bas login ke do barabar tareeke diye hain."
+   }
+  },
+  "27": {
+   "why": "'Unless' ka matlab pehle se 'if not' hai, isliye 'don't' extra hai: unless you update the app.",
+   "wrong": {
+    "B": "'update' theek hai: yahi karna hai. Usse pehle wala word dekho.",
+    "C": "will ke baad 'stop' theek hai. 'Unless' ke baad wala 'not' word dekho.",
+    "D": "stop ke baad 'working' theek hai. 'Unless' ke baad wala 'not' word dekho."
+   }
+  },
+  "28": {
+   "why": "Kamzor signal call atakne ki wajah hai, isliye 'because' wajah laata hai.",
+   "wrong": {
+    "B": "'so' se kamzor signal call atakne ka result ban jaata. Woh to wajah hai.",
+    "C": "'although' surprise dikhata hai. Kamzor signal aur atki call saath hi chalte hain, koi surprise nahin."
+   }
+  },
+  "29": {
+   "why": "'A power cut' ek noun hai, verb wali poori baat nahin, isliye 'because of' lagate hain.",
+   "wrong": {
+    "A": "'because' ko verb wali poori baat chahiye (because there was a power cut).",
+    "C": "'so' result laata hai aur uske baad poori baat chahiye. Power cut to wajah hai."
+   }
+  },
+  "30": {
+   "why": "'Both' ke saath 'and' aata hai, aur do cheezon ke saath bina -s wala verb: need.",
+   "wrong": {
+    "A": "'needs' ek cheez ke liye hai. Laptop aur tablet do hain, isliye need.",
+    "B": "'or' 'either' ke saath aata hai. 'both' ke baad 'and' lagao.",
+    "C": "'Either' ke saath 'or' aata hai, 'and' nahin. Dono saath ho to 'both ... and' lagao."
+   }
+  },
+  "31": {
+   "why": "'Although' batata hai ki doosri baat unexpected hai: chhota robot bhaari box uthaye, yeh surprise hai.",
+   "wrong": {
+    "A": "'so' result dikhata hai. Chhote robot ka table ke neeche aa jaana expected hai.",
+    "B": "'because' chhote hone ki wajah batata hai. Isme kuch surprising nahin hota."
+   }
+  },
+  "32": {
+   "why": "Nervous hona aur poori taiyaari hona ulti dishaon mein jaate hain, isliye 'but' inhe jodta hai.",
+   "wrong": {
+    "B": "'so' se taiyaari nervous hone ka result ban jaati. Yeh baat banti nahin.",
+    "C": "'because' se taiyaari ghabraahat ki wajah ban jaati. Dono baatein ek doosre ke ulat hain."
+   }
+  },
+  "33": {
+   "why": "Dono baatein sach hain aur dono achhe points hain, isliye 'and' doosri baat jodta hai.",
+   "wrong": {
+    "B": "'but' ulti baat batata hai. Experience degree ke khilaaf nahin, usme jud jaata hai.",
+    "C": "'or' do cheezon mein choice deta hai. Ravi ke paas dono hain, ek nahin."
+   }
+  },
+  "34": {
+   "why": "Instruction ke baad 'or' warning deta hai: jaldi nahin pahunche to slot chhoot sakta hai.",
+   "wrong": {
+    "A": "'and' se lagega ki jaldi pahunchne se slot chhootega. Yeh to ulta hai.",
+    "C": "'so' se slot chhootna jaldi pahunchne ka result ban jaata. Yeh warning hai, isliye 'or'."
+   }
+  },
+  "35": {
+   "why": "'My train was late' apne verb wali poori baat hai, isliye yeh 'because' ke baad aati hai, 'because of' ke baad nahin.",
+   "wrong": {
+    "A": "'missed' theek hai: yeh past form hai. 'my train' se pehle wale words dekho.",
+    "B": "'round' theek hai: HR round interview ka ek stage hai. 'because of' ko dekho.",
+    "D": "'late' theek hai: yeh batata hai train ke saath kya hua. 'because' ke baad wala word dekho."
+   }
+  },
+  "36": {
+   "why": "Bina experience ke chance milna surprise hai, isliye 'Although' unexpected baat laata hai.",
+   "wrong": {
+    "A": "'Because' se experience na hona chance ki wajah ban jaata. Yeh to ulta hai.",
+    "B": "'Unless' ka matlab 'if not' hai aur shart lagata hai. Yeh past ka ek fact hai."
+   }
+  },
+  "37": {
+   "why": "'Because' wajah deta hai, aur itna kaafi hai. Usi sentence mein 'so' nahin lagate.",
+   "wrong": {
+    "A": "'Because' aur 'so' ek sentence mein saath nahin aate. Yahan 'because' kaafi hai.",
+    "C": "'because of' noun se pehle aata hai ('because' of my love of numbers). 'I love numbers' ke liye because chahiye."
+   }
+  },
+  "38": {
+   "why": "'Unless' ka matlab 'if not': final round clear nahin kiya to offer nahin milega.",
+   "wrong": {
+    "A": "'if you clear' se lagega ki round clear karne se offer rukta hai. Humein 'if not' chahiye: 'unless'.",
+    "C": "'because' se round clear karna offer na milne ki wajah ban jaata. Iska koi matlab nahin."
+   }
+  },
+  "39": {
+   "why": "'Either' ke saath 'or' aata hai, do mein se ek choice dene ke liye: either on Monday or on Tuesday.",
+   "wrong": {
+    "A": "'nor' 'neither' ke saath aata hai. 'either' ke baad 'or' lagao.",
+    "B": "'neither' ke saath 'nor' aata hai, 'or' nahin. Aur 'neither' ka matlab hoga tum join hi nahin kar sakte.",
+    "C": "'both' ke saath 'and' aata hai, aur matlab hoga do din join karna. 'either ... or' lagao."
+   }
+  },
+  "40": {
+   "why": "Paudhon ko dono cheezein chahiye, isliye 'and' dhoop ke saath paani jodta hai.",
+   "wrong": {
+    "B": "'or' se lagega ki paudhon ko do mein se ek hi chahiye. Unhe dono chahiye.",
+    "C": "'but' ulti baat batata hai. Paani dhoop ke khilaaf nahin; woh ek aur zaroorat hai."
+   }
+  },
+  "41": {
+   "why": "Launch tal jaana toofani aasmaan ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Kharab mausam mein launch taalna expected hai, surprise nahin.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan ek baat ki wajah se doosri hui."
+   }
+  },
+  "42": {
+   "why": "Body ko thanda karna paseene ki wajah hai, isliye 'because' wajah laata hai.",
+   "wrong": {
+    "A": "'so' se thanda hone ki zaroorat paseene ka result ban jaati. Woh to wajah hai.",
+    "C": "'but' ulti baat batata hai. Paseena aur thanda hona saath chalte hain."
+   }
+  },
+  "43": {
+   "why": "'Although' pehle se dono baatein jodta hai aur surprise dikhata hai, isliye extra 'so' hatana hoga.",
+   "wrong": {
+    "A": "'Moon' theek hai: wahi chamakta dikhta hai. Joining words dekho.",
+    "B": "'bright' theek hai: yeh Moon ke baare mein batata hai. Comma ke baad wala word dekho.",
+    "D": "'own' theek hai: 'of its own' matlab woh khud roshni nahin banata. Joining words dekho."
+   }
+  },
+  "44": {
+   "why": "'Unless' ka matlab 'if not': paani nahin mila to beej nahin ugenge.",
+   "wrong": {
+    "B": "'if they get water' se lagega ki paani ugne se rokta hai. Humein 'if not' chahiye: 'unless'.",
+    "C": "'because' se paani beej na ugne ki wajah ban jaata. Paani to ugne mein madad karta hai."
+   }
+  },
+  "45": {
+   "why": "'Strong winds' ek noun hai, iska apna verb nahin, isliye 'because of' lagate hain.",
+   "wrong": {
+    "A": "'because' ko verb wali poori baat chahiye (because the winds were strong).",
+    "B": "'although' surprise dikhata hai aur poori baat maangta hai. Yahan hawa wajah hai."
+   }
+  },
+  "46": {
+   "why": "'Neither' ke saath 'nor' aata hai aur isme pehle se 'not' hai, isliye baaki sentence positive rehta hai: has a moon.",
+   "wrong": {
+    "A": "'or' 'either' ke saath aata hai. 'neither' ke baad 'nor' lagao.",
+    "B": "'Both' ke saath 'and' aata hai, aur matlab hoga dono ke moon hain. 'Dono mein se koi nahin' ke liye 'neither ... nor'.",
+    "C": "'doesn't' doosra 'not' jod deta hai. 'Neither' mein 'not' pehle se hai."
+   }
+  },
+  "47": {
+   "why": "'Because' wajah laata hai: paani aur hawa se reaction batata hai ki iron mein jung kyun lagta hai.",
+   "wrong": {
+    "A": "'but' strong aur jung lagne ke beech ulti baat dikhata hai. Wajah nahin batata.",
+    "B": "Instruction ke baad 'or' warning deta hai, wajah nahin."
+   }
+  },
+  "48": {
+   "why": "Match rokna baarish ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "B": "'but' ulti baat batata hai. Baarish mein khel rokna expected hai, surprise nahin.",
+    "C": "'because' se match rokna baarish ki wajah ban jaata. Baat ulti hai."
+   }
+  },
+  "49": {
+   "why": "'Still' batata hai ki achhi bowling ke baad result expected nahin tha, isliye 'but' lagate hain.",
+   "wrong": {
+    "A": "'so' se haarna achhi bowling ka result ban jaata. Yeh baat banti nahin.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "50": {
+   "why": "Pehle sirf ek hi kaam ho sakta hai, isliye 'or' do mein se choice deta hai.",
+   "wrong": {
+    "B": "'and' matlab dono pehle karna. Pehle sirf ek ho sakta hai, isliye 'or'.",
+    "C": "'so' result laata hai. Bowling batting ka result nahin; woh doosri choice hai."
+   }
+  },
+  "51": {
+   "why": "'Unless' ke baad future ki baat present form se karte hain: 'unless it rains', 'unless it will rain' nahin.",
+   "wrong": {
+    "A": "'Unless' theek hai: matlab 'agar baarish nahin hui'. 'it' ke baad wala word dekho.",
+    "C": "can ke baad 'finish' theek hai. 'it' ke theek baad wala word dekho.",
+    "D": "'match' theek hai: Test match hi khatam karna hai. 'Unless' ke baad dekho."
+   }
+  },
+  "52": {
+   "why": "Sookhi, dhool wali pitch spin bowling ki madad karti hai, yahi wajah hai, aur 'Because' wajah laata hai.",
+   "wrong": {
+    "B": "'Although' surprise dikhata hai. Sookhi pitch par spinners ka achha karna expected hai.",
+    "C": "'Unless' ka matlab 'if not' hai aur shart lagata hai. Yeh match ka ek fact hai."
+   }
+  },
+  "53": {
+   "why": "'Although' akela hi dono baatein jodta hai, isliye 'the fans' se pehle kuch aur nahin chahiye.",
+   "wrong": {
+    "A": "'Although' aur 'but' ek hi kaam karte hain. English mein inmein se ek hi lagao.",
+    "B": "'so' result batata hai, aur 'although' pehle hi baatein jod chuka hai. 'so' hata do."
+   }
+  },
+  "54": {
+   "why": "'Either' ke saath 'or' aata hai: dono mein se ek last over daalega.",
+   "wrong": {
+    "B": "'nor' 'neither' ke saath aata hai. 'either' ke baad 'or' lagao.",
+    "C": "'and' 'both' ke saath aata hai. Ek over ek hi bowler daalta hai, isliye 'either ... or'."
+   }
+  },
+  "55": {
+   "why": "'Both ... and' do logon ko jodta hai, isliye verb ek se zyada ke liye: practise, bina -s.",
+   "wrong": {
+    "A": "-s wala 'practises' ek person ke liye hai. Harpreet aur Joseph do hain.",
+    "C": "'is' ek person ke liye hai, aur 'every morning' aadat hai. Do logon ke liye practise."
+   }
+  },
+  "56": {
+   "why": "Neend aana raat bhar padhne ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "B": "'because' se neend raat bhar padhne ki wajah ban jaati. Woh to result hai.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "57": {
+   "why": "Sasta hona achhi baat hai aur kam tasty hona buri, isliye 'but' ulti baat dikhata hai.",
+   "wrong": {
+    "A": "'or' do cheezon mein choice deta hai. Khaane ke baare mein dono baatein sach hain.",
+    "C": "'so' se swaad daam ka result ban jaata. Sentence ulti baat dikhata hai."
+   }
+  },
+  "58": {
+   "why": "Bus kharab hona lecture chhootne ki wajah hai, isliye 'because' lagate hain.",
+   "wrong": {
+    "A": "'so' se bus kharab hona lecture chhootne ka result ban jaata. Woh to wajah thi.",
+    "B": "'but' ulti baat batata hai. Kharab bus aur chhoota lecture saath hi chalte hain."
+   }
+  },
+  "59": {
+   "why": "'Both' ke saath 'and' aata hai: both Aarav and Fatima. 'Or' 'either' ke saath aata hai.",
+   "wrong": {
+    "A": "'Aarav' theek hai: woh do logon mein se ek hai. Naamon ko jodne wala word dekho.",
+    "C": "'are' theek hai: do logon ke saath are aata hai. Naamon ke beech wala word dekho.",
+    "D": "'team' theek hai: yeh batata hai woh kahan khelte hain. Naamon ke beech wala word dekho."
+   }
+  },
+  "60": {
+   "why": "Door wali library mein roz shaam jaana surprise hai, isliye 'Although' yeh baat laata hai.",
+   "wrong": {
+    "A": "'Because' se doori jaane ki wajah ban jaati. Doori se to jaana mushkil hota hai, aasaan nahin.",
+    "C": "'Unless' ka matlab 'if not' hai aur shart lagata hai. Yeh Imran ke baare mein ek fact hai."
+   }
+  },
+  "61": {
+   "why": "'Unless' ke baad future ke liye present form, aur extra 'not' nahin: 'unless you submit'.",
+   "wrong": {
+    "A": "'Unless' ke baad 'will' mat lagao. 'unless you submit' bolo, 'unless you will submit' nahin.",
+    "B": "'Unless you don't' mein 'not' do baar hai. 'Unless' ka matlab pehle se 'if not' hai."
+   }
+  },
+  "62": {
+   "why": "'The Wi-Fi in the hostel was slow' verb wali poori baat hai aur yahi wajah hai, isliye 'Because' se shuru karo.",
+   "wrong": {
+    "B": "'Because of' noun se pehle aata hai (because of the slow Wi-Fi). Yahan poori baat aa rahi hai.",
+    "C": "'So' result laata hai, wajah ko aise shuru nahin kar sakta. Wajah ke liye 'Because' lagao."
+   }
+  },
+  "63": {
+   "why": "Order ke baad 'or' ka matlab hai 'if you don't': jaldi nahin ki to talk chhoot jaayegi.",
+   "wrong": {
+    "A": "'and' yahan matlab hai jaldi karne se talk chhootegi. Yeh to ulta hai.",
+    "C": "'so' se talk chhootna jaldi karne ka result ban jaata. Is matlab ke liye 'or' chahiye."
+   }
+  },
+  "64": {
+   "why": "Metro chhootna late meeting ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Lambi meeting ke baad train chhootna expected hai.",
+    "B": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "65": {
+   "why": "'Both' ke saath 'and' aata hai: manager ko dono files chahiye.",
+   "wrong": {
+    "B": "'or' 'either' ke saath aata hai aur choice deta hai. 'Both' ko 'and' chahiye.",
+    "C": "'nor' 'neither' ke saath aata hai aur 'not' batata hai. 'Both' ko 'and' chahiye."
+   }
+  },
+  "66": {
+   "why": "Aadhi raat tak kaam karne se slides ban jaani chahiye thi, isliye 'still not ready' ulti baat hai: 'but'.",
+   "wrong": {
+    "A": "'so' se adhoori slides mehnat ka result ban jaati. Yeh baat banti nahin.",
+    "C": "'or' do cheezon mein choice deta hai. Dono baatein sach hain."
+   }
+  },
+  "67": {
+   "why": "'Because' pehle se dono baatein jodta hai, isliye extra 'so' hatana hoga. English mein ek hi lagao.",
+   "wrong": {
+    "A": "'server' theek hai: wahi down tha. Joining words dekho.",
+    "B": "'down' theek hai: matlab kaam nahin kar raha tha. Comma ke baad wala word dekho.",
+    "D": "'emails' theek hai: yahi koi bhej nahin paaya. Joining words dekho."
+   }
+  },
+  "68": {
+   "why": "'The Diwali party' ek noun hai, iska apna verb nahin, isliye yeh 'because of' ke baad aata hai.",
+   "wrong": {
+    "A": "'because' ko verb wali poori baat chahiye (because there is a Diwali party).",
+    "C": "'although' surprise dikhata hai aur poori baat maangta hai. Party to wajah hai."
+   }
+  },
+  "69": {
+   "why": "Naye hote hue bhi meeting achhe se chalaana surprise hai, isliye 'although' dono baaton par fit hota hai.",
+   "wrong": {
+    "A": "'Because' se naya hona achhe se lead karne ki wajah ban jaata. Naye ho to aksar mushkil hota hai.",
+    "B": "'so' se achhe se lead karna naye hone ka result ban jaata. Yeh baat banti nahin."
+   }
+  },
+  "70": {
+   "why": "'Unless' ka matlab 'if not': laptop phir se crash nahin hua to main aaj file bhej dunga.",
+   "wrong": {
+    "A": "'if my laptop crashes' se lagega ki crash hone par main bhejunga. Humein 'if not' chahiye: 'unless'.",
+    "C": "'because' se crash file bhejne ki wajah ban jaata. Iska koi matlab nahin."
+   }
+  },
+  "71": {
+   "why": "'The traffic' ek noun hai, isliye 'because of' ke baad aata hai, aur baatein jodne ke liye kuch aur nahin chahiye.",
+   "wrong": {
+    "A": "'the traffic was heavy' verb wali poori baat hai, isliye 'because' chahiye, 'because of' nahin.",
+    "B": "Akele 'because' ko verb wali poori baat chahiye. the traffic jaise noun se pehle of jodo.",
+    "C": "'so' extra hai: 'because of' pehle se wajah ko result se jodta hai."
+   }
+  },
+  "72": {
+   "why": "Bahut lambi film mein log jaldi uth jaate, par koi nahin utha; yeh ulti baat hai: 'but'.",
+   "wrong": {
+    "A": "'so' se rukna film lambi hone ka result ban jaata. Yeh baat banti nahin.",
+    "C": "'because' se kisi ka na jaana film lambi hone ki wajah ban jaata. Iska koi matlab nahin."
+   }
+  },
+  "73": {
+   "why": "'Only time for one' matlab do films mein se ek chunni hai, isliye 'or' lagate hain.",
+   "wrong": {
+    "A": "'and' matlab dono films dekhna. Time sirf ek ka hai.",
+    "C": "'so' result laata hai. Marathi film Tamil film ka result nahin; woh doosri choice hai."
+   }
+  },
+  "74": {
+   "why": "Agle hafte ka concert roz practice ki wajah hai, isliye 'because' wajah laata hai.",
+   "wrong": {
+    "A": "'so' se concert practice ka result ban jaata. Concert to wajah hai.",
+    "B": "'but' ulti baat batata hai. Concert se pehle practice karna expected hai, surprise nahin."
+   }
+  },
+  "75": {
+   "why": "'Neither' ke saath 'nor' aata hai: neither the story nor the songs. 'Or' 'either' ke saath aata hai.",
+   "wrong": {
+    "A": "'story' theek hai: yeh ek cheez hai jo achhi nahin thi. Uske baad wala word dekho.",
+    "C": "'songs' theek hai: yeh doosri cheez hai. Dono ko jodne wala word dekho.",
+    "D": "'good' theek hai: yeh batata hai woh kya nahin the. story aur songs ke beech wala word dekho."
+   }
+  },
+  "76": {
+   "why": "Boring trailer aur badi hit film match nahin karte, isliye 'Although' surprise wali baat laata hai.",
+   "wrong": {
+    "B": "'Because' se boring trailer hit hone ki wajah ban jaata. Yeh baat banti nahin.",
+    "C": "'Unless' ka matlab 'if not' hai aur shart lagata hai. Yeh film ke baare mein ek fact hai."
+   }
+  },
+  "77": {
+   "why": "Bhara hua theatre wajah hai aur late show book karna result, isliye 'so' inhe jodta hai.",
+   "wrong": {
+    "A": "'Because' aur 'so' ek sentence mein saath nahin aate. Inmein se ek hi lagao.",
+    "C": "'because' se hamari booking theatre bharne ki wajah ban jaati. Baat ulti hai."
+   }
+  },
+  "78": {
+   "why": "Instruction ke baad 'or' ka matlab hai 'if you don't': abhi book nahin kiya to best seats chali jaayengi.",
+   "wrong": {
+    "A": "'and' yahan matlab hoga abhi book karne se best seats gaayab hongi. Yeh to ulta hai.",
+    "C": "'so' se seats jaana booking ka result ban jaata. Matlab warning ka hai: 'or'."
+   }
+  },
+  "79": {
+   "why": "'Its songs' ek noun hai, iska apna verb nahin, isliye yeh 'because of' ke baad aata hai.",
+   "wrong": {
+    "A": "Akele 'because' ko verb wali poori baat chahiye (because its songs were catchy).",
+    "B": "'because of' ke baad verb wali poori baat nahin aati. 'its songs were' se pehle 'because' lagao.",
+    "D": "'so' se catchy gaane logon ke dekhne ka result ban jaate. Gaane to wajah the."
+   }
+  },
+  "80": {
+   "why": "Do ghante intezaar late train ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "B": "'but' ulti baat batata hai. Late train ka intezaar expected hai, surprise nahin.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui."
+   }
+  },
+  "81": {
+   "why": "Wahan jaane ke do tareeke hain aur ek chunna hai, isliye 'or' choice deta hai.",
+   "wrong": {
+    "A": "'and' matlab bus aur train dono saath lena. Hum ek tareeka chunte hain.",
+    "C": "'but' ulti baat batata hai. Yahan bas travel ke do barabar tareeke diye hain."
+   }
+  },
+  "82": {
+   "why": "Ladakh ki thandi raatein jacket pack karne ki wajah hain, isliye 'because' wajah laata hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Thandi raaton ke liye jacket pack karna expected hai.",
+    "C": "'so' se thand jacket pack karne ka result ban jaati. Thand to wajah hai."
+   }
+  },
+  "83": {
+   "why": "'The road was closed' verb wali poori baat hai, isliye sirf 'because' lagate hain, bina 'of'.",
+   "wrong": {
+    "B": "'closed' theek hai: yeh batata hai sadak ke saath kya hua. Shuru ke words dekho.",
+    "C": "'bus' theek hai: usi ne lamba raasta liya. 'Because' ke baad wala word dekho.",
+    "D": "'longer' theek hai: naye raaste ko roz wale se compare karta hai. 'Because' ke baad dekho."
+   }
+  },
+  "84": {
+   "why": "Saste hotel ke bahut saaf hone ki ummeed kam hoti hai, isliye 'Although' surprise laata hai.",
+   "wrong": {
+    "A": "'Because' se kam daam kamron ke saaf hone ki wajah ban jaata. Yeh baat banti nahin.",
+    "C": "'Unless' ka matlab 'if not' hai aur shart lagata hai. Yeh hotel ke baare mein ek fact hai."
+   }
+  },
+  "85": {
+   "why": "'Both' ke saath 'and' aata hai, aur group mein ek se zyada log hain, isliye verb are hai.",
+   "wrong": {
+    "A": "'or' 'either' ke saath aata hai. 'both' ke baad 'and' lagao.",
+    "B": "'is' ek person ke liye hai. Mere parents aur grandmother ek se zyada hain, isliye are."
+   }
+  },
+  "86": {
+   "why": "'Unless' ka matlab 'if not': valid ID nahin hai to train mein nahin chadh sakte.",
+   "wrong": {
+    "A": "'If you carry an ID' se lagega ki ID chadhne se rokti hai. Humein 'if not' chahiye: 'unless'.",
+    "B": "'Because' se ID na chadh paane ki wajah ban jaati. ID se to chadh paate ho."
+   }
+  },
+  "87": {
+   "why": "'Wear a cap' order ke baad 'or' warning deta hai ki na pehni to kya hoga: you will get sunburnt.",
+   "wrong": {
+    "A": "Yahan 'or' do drinks mein choice deta hai. Iska matlab 'if not' nahin.",
+    "B": "Yahan 'or' do jagahon mein choice deta hai. Iska matlab 'if not' nahin."
+   }
+  },
+  "88": {
+   "why": "Paise bachana naye joote chahne ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Pasand ki cheez ke liye bachana expected hai, surprise nahin.",
+    "C": "'or' do cheezon mein choice deta hai. Yahan ek baat se doosri hui."
+   }
+  },
+  "89": {
+   "why": "'As you like' batata hai ki pay karne ke do tareekon mein se ek chunna hai, isliye 'or' choice deta hai.",
+   "wrong": {
+    "B": "'and' matlab ek saath dono tareekon se pay karna. Tum ek chunte ho.",
+    "C": "'so' result laata hai. Cash UPI ka result nahin; woh doosri choice hai."
+   }
+  },
+  "90": {
+   "why": "Dress pasand aana achhi baat hai aur zyada daam problem, isliye 'but' ulti baat dikhata hai.",
+   "wrong": {
+    "A": "'so' se zyada daam mere pasand karne ka result ban jaata. Yeh baat banti nahin.",
+    "B": "'because' se daam mere pasand karne ki wajah ban jaata. Iska koi matlab nahin."
+   }
+  },
+  "91": {
+   "why": "'Unless' ke baad future ke liye present form lagate hain: 'unless you compare', 'unless you will compare' nahin.",
+   "wrong": {
+    "B": "'compare' theek hai: yahi karna chahiye. Usse pehle wala word dekho.",
+    "C": "'online' theek hai: yeh batata hai daam kahan compare karne hain. you ke baad wala word dekho.",
+    "D": "'much' theek hai: 'too much' matlab zaroorat se zyada. 'Unless you' ke theek baad dekho."
+   }
+  },
+  "92": {
+   "why": "'The poor harvest' ek noun hai, iska apna verb nahin, isliye yeh 'because of' ke baad aata hai.",
+   "wrong": {
+    "A": "'because' ko verb wali poori baat chahiye (because the harvest was poor).",
+    "C": "'so' result laata hai, aur kharab fasal to wajah hai. 'because of' lagao."
+   }
+  },
+  "93": {
+   "why": "Badi sale ka matlab aksar khareedna hota hai, isliye 'Although' surprise dikhata hai, aur use 'but' nahin chahiye.",
+   "wrong": {
+    "A": "'Although' aur 'but' ek hi kaam karte hain. English mein inmein se ek hi lagao.",
+    "C": "'Because' se sale kuch na khareedne ki wajah ban jaati. Yeh baat banti nahin."
+   }
+  },
+  "94": {
+   "why": "'Neither ... nor' matlab na yeh, na woh, aur isme pehle se 'not' hai: neither cash nor a card.",
+   "wrong": {
+    "A": "'or' 'either' ke saath aata hai. 'neither' ke baad 'nor' lagao.",
+    "B": "'don't' aur 'neither' dono 'not' kehte hain, to 'not' do baar ho gaya. don't hata do.",
+    "C": "'either' ke saath 'or' aata hai, aur 'nor' 'neither' ke saath. Yahan 'not' kehna hai, isliye 'neither ... nor'."
+   }
+  },
+  "95": {
+   "why": "'But' ek achhi baat (cheap) ko ek buri baat (weak battery) se jodta hai, isliye isme ulti baat hai.",
+   "wrong": {
+    "A": "'so' result dikhata hai: sasta tha isliye khareeda. Yahan kuch ulta nahin.",
+    "B": "'because' batata hai ki sasta kyun tha. Yahan kuch ulta nahin."
+   }
+  },
+  "96": {
+   "why": "Jaldi sona thakaan ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "B": "'because' se sona thakaan ki wajah ban jaata. Woh to result hai.",
+    "C": "'but' ulti baat batata hai. Thakne par jaldi sona expected hai."
+   }
+  },
+  "97": {
+   "why": "Doctor ne do salaah di, isliye 'and' doosri wali jodta hai.",
+   "wrong": {
+    "A": "'but' ulti baat batata hai. Walk karna paani peene ke khilaaf nahin; yeh aur salaah hai.",
+    "C": "'so' result laata hai. Roz walk karna paani peene ka result nahin hai."
+   }
+  },
+  "98": {
+   "why": "Fit rehna chahna daudne ki wajah hai, isliye 'because' wajah laata hai.",
+   "wrong": {
+    "A": "'so' se fit rehne ki chahat daudne ka result ban jaati. Woh to wajah hai.",
+    "B": "'or' do cheezon mein choice deta hai. Yahan ek baat doosri ki wajah batati hai."
+   }
+  },
+  "99": {
+   "why": "'Both' ke saath 'and' aata hai: both yoga and walking. 'Or' 'either' ke saath aata hai.",
+   "wrong": {
+    "A": "'yoga' theek hai: yeh pehli activity hai. Dono ko jodne wala word dekho.",
+    "C": "'walking' theek hai: yeh doosri activity hai. Usse pehle wala word dekho.",
+    "D": "'good' theek hai: yeh batata hai woh back ke liye kaise hain. Joining word dekho."
+   }
+  },
+  "100": {
+   "why": "'Unless' ka matlab 'if not': theek se aaram nahin kiya to theek nahin hoge.",
+   "wrong": {
+    "A": "'because' se aaram theek na hone ki wajah ban jaata. Aaram se to theek hote ho.",
+    "C": "'or' choice deta hai, jo yahan fit nahin hota. Humein 'if not' chahiye: 'unless'."
+   }
+  },
+  "101": {
+   "why": "'The heat wave' ek noun hai, iska apna verb nahin, isliye yeh 'because of' ke baad aata hai.",
+   "wrong": {
+    "B": "'because' ko verb wali poori baat chahiye (because there was a heat wave).",
+    "C": "'although' surprise dikhata hai aur poori baat maangta hai. Garmi to wajah hai."
+   }
+  },
+  "102": {
+   "why": "Sirf chaar ghante sona wajah hai, verb wali poori baat, isliye yeh akele 'because' ke baad aati hai.",
+   "wrong": {
+    "A": "'Because' aur 'so' ek sentence mein saath nahin aate. Inmein se ek hi lagao.",
+    "B": "'because of' noun se pehle aata hai ('because' of poor sleep). 'she slept' se pehle because lagao.",
+    "C": "'so' se kam neend chakkar aane ka result ban jaati. Woh to wajah thi."
+   }
+  },
+  "103": {
+   "why": "Bhaari lunch ke thodi der baad bhookh lagna unexpected hai, aur 'Although' yeh surprise dikhata hai.",
+   "wrong": {
+    "A": "'so' result dikhata hai: bhaari lunch ke baad dinner chhodna expected hai, surprise nahin.",
+    "C": "'because' bhaari lunch ki wajah batata hai. Kuch surprising nahin hota."
+   }
+  },
+  "104": {
+   "why": "Der se bona late monsoon ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'or' do cheezon mein choice deta hai. Yahan dono baatein sach mein hui.",
+    "C": "'but' ulti baat batata hai. Der se baarish aur der se buaai saath hi chalte hain."
+   }
+  },
+  "105": {
+   "why": "Gaon mein dono jagah hain, isliye 'and' doosri jodta hai.",
+   "wrong": {
+    "B": "'or' se lagega ki gaon mein do mein se ek hi hai. Dono hain.",
+    "C": "'but' ulti baat batata hai. Health centre school ke khilaaf nahin; yeh ek aur jagah hai."
+   }
+  },
+  "106": {
+   "why": "Khilaana gaayon ke bhookhe hone ka result hai, isliye 'so' wajah aur result ko jodta hai.",
+   "wrong": {
+    "A": "'because' se Kishan ka khilaana gaayon ki bhookh ki wajah ban jaata. Woh to result hai.",
+    "B": "'but' ulti baat batata hai. Bhookhi gaayon ko khilaana expected hai."
+   }
+  },
+  "107": {
+   "why": "'Although' pehle se dono baatein jodta hai aur ulti baat dikhata hai, isliye 'but' extra hai. Ek hi lagao.",
+   "wrong": {
+    "A": "'harvest' theek hai: is saal yahi achhi thi. Joining words dekho.",
+    "B": "'good' theek hai: yeh fasal ke baare mein batata hai. Comma ke baad wala word dekho.",
+    "D": "'low' theek hai: yeh daam ke baare mein batata hai. Comma ke baad wala word dekho."
+   }
+  },
+  "108": {
+   "why": "'Unless' ka matlab 'if not': is hafte baarish nahin hui to fasal sookh jaayegi.",
+   "wrong": {
+    "B": "'if it rains' se lagega ki baarish fasal sukhaati hai. Humein 'if not' chahiye: 'unless'.",
+    "C": "'so' result laata hai aur shart se pehle fit nahin hota. Humein 'if not' chahiye: 'unless'."
+   }
+  },
+  "109": {
+   "why": "'The village fair' ek noun hai, iska apna verb nahin, isliye yeh 'because of' ke baad aata hai.",
+   "wrong": {
+    "A": "'because' ko verb wali poori baat chahiye (because the fair was on).",
+    "B": "'so' result laata hai. Mela to wajah hai, aur noun hai: 'because of'."
+   }
+  },
+  "110": {
+   "why": "'Either ... or' do choices deta hai: gehun abhi becho, ya rakh lo aur baad mein becho.",
+   "wrong": {
+    "A": "'nor' 'neither' ke saath aata hai. 'either' ke baad 'or' lagao.",
+    "C": "'neither' ke saath 'nor' aata hai aur matlab 'not' hai. Do choices ke liye 'either ... or'."
+   }
+  },
+  "111": {
+   "why": "'Neither ... nor' matlab na yeh, na woh, isliye Ramu ke paas dono mein se kuch nahin hai.",
+   "wrong": {
+    "A": "'either ... or' matlab Ramu ke paas do mein se ek hai. Sawaal kehta hai uske paas kuch nahin.",
+    "B": "'both ... and' matlab Ramu ke paas dono hain. Sawaal kehta hai uske paas kuch nahin."
+   }
+  }
+ }
+}

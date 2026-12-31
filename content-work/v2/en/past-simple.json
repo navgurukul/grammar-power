@@ -1,0 +1,2036 @@
+{
+ "id": "past-simple",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use the past simple for an action that started and finished in the past, often with a time word like 'yesterday', 'last week', 'in 2020' or 'two days ago'. Arjun played cricket yesterday."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Most verbs add '-ed' to make the past form: 'play' becomes 'played', 'watch' becomes 'watched'. If the verb ends in 'e', add only '-d': 'like' becomes 'liked'. 'Study' becomes 'studied' ('y' changes to 'i'), and short words like 'stop' double the last letter: 'stopped'."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "Many common verbs have their own past form, which you have to learn: 'go' becomes 'went', 'eat' becomes 'ate', 'see' becomes 'saw', 'buy' becomes 'bought'. The past form is the same for everyone: I went, she went, they went."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "I / she / we / they + played, went, ate (the same for everyone) + yesterday, last week, two days ago → We went to Jaipur last Diwali."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To say 'not', put 'didn't' before the simple form of the verb. To ask, start with 'Did'. 'Did' and 'didn't' already show the past, so the verb after them stays simple: She didn't go. Did you eat?"
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "didn't / Did + go, eat, come (simple form) → Did you watch the match last night?"
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Arjun played cricket yesterday."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "We went to Jaipur last Diwali."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Did you eat breakfast? No, I didn't eat breakfast."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Meera bought a new phone two weeks ago."
+  },
+  {
+   "n": 11,
+   "type": "tip",
+   "en": "Show the past only once. Say 'Did she go?', not 'Did she went?', and 'He didn't come', not 'He didn't came'."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "With a finished time like 'yesterday' or 'last year', don't use 'has' or 'have': say 'I saw him yesterday', not 'I have seen him yesterday'. And say 'two days ago', not 'before two days'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun ___ cricket yesterday.",
+   "options": [
+    "play",
+    "plays",
+    "played",
+    "playing"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is a finished time in the past, so 'play' takes '-ed': 'played'.",
+   "wrong": {
+    "A": "'play' is for now or after 'did'. 'Yesterday' needs the past form.",
+    "B": "'plays' is for a habit now (he plays every day). 'Yesterday' is past.",
+    "D": "'playing' needs 'was' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "We ___ to Jaipur last year.",
+   "options": [
+    "went",
+    "go",
+    "goes",
+    "gone"
+   ],
+   "answer": "A",
+   "why": "'Last year' is a finished time, so we need the past form. 'Go' has its own past form: 'went'.",
+   "wrong": {
+    "B": "'go' is for now or habits. 'Last year' is in the past, so say 'went'.",
+    "C": "'goes' is for 'he', 'she', 'it' now. With 'we' and 'last year', say 'went'.",
+    "D": "'gone' goes after 'have' or 'has' (we have gone). It can't stand alone here."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "She ___ a letter to her grandmother last week.",
+   "options": [
+    "write",
+    "wrote",
+    "written",
+    "writes"
+   ],
+   "answer": "B",
+   "why": "'Last week' is a finished time, so we use the past form. 'Write' has its own past form: 'wrote'.",
+   "wrong": {
+    "A": "'write' is the simple form, for now or after 'did'. 'Last week' needs 'wrote'.",
+    "C": "'written' goes after 'has', 'have' or 'had'. Alone, the past is 'wrote'.",
+    "D": "'writes' is for a habit now. 'Last week' is in the past."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I ___ my keys two days ago.",
+   "options": [
+    "losed",
+    "lose",
+    "lost"
+   ],
+   "answer": "C",
+   "why": "'Two days ago' shows the past. 'Lose' doesn't take '-ed'; its past form is 'lost'.",
+   "wrong": {
+    "A": "'losed' adds '-ed', but 'lose' has its own past form: 'lost'.",
+    "B": "'lose' is for now or habits. 'Two days ago' needs the past form."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Did you ___ the match last night?",
+   "options": [
+    "watched",
+    "watch",
+    "watching",
+    "watches"
+   ],
+   "answer": "B",
+   "why": "'Did' already shows the past, so the action word after it stays simple: Did you watch?",
+   "wrong": {
+    "A": "'watched' shows the past twice. 'Did' already does that, so use 'watch'.",
+    "C": "'watching' can't come after 'did'. After 'did', use the simple form: 'watch'.",
+    "D": "'watches' has '-s', but after 'did' the action word has no ending at all."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Riya didn't ___ to the party.",
+   "options": [
+    "come",
+    "came",
+    "comes",
+    "coming"
+   ],
+   "answer": "A",
+   "why": "'Didn't' already shows the past, so the action word after it stays simple: 'didn't come'.",
+   "wrong": {
+    "B": "'came' shows the past twice. 'Didn't' already does that, so use 'come'.",
+    "C": "'comes' has '-s', but after 'didn't' the action word has no ending.",
+    "D": "'coming' can't 'come' after 'didn't'. Use the simple form: 'come'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "When ___ you reach the station yesterday?",
+   "options": [
+    "do",
+    "did",
+    "does",
+    "have"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is in the past, so the question uses 'did', then the simple form: 'did you reach'.",
+   "wrong": {
+    "A": "'do' asks about now or habits. 'Yesterday' needs 'did'.",
+    "C": "'does' is for 'he', 'she', 'it' now. With 'you' and 'yesterday', use 'did'.",
+    "D": "'have' needs 'reached' after it and doesn't go with 'yesterday'. Use 'did'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She buyed a new dress.",
+    "She boughted a new dress.",
+    "She bought a new dress."
+   ],
+   "answer": "C",
+   "why": "'Buy' doesn't take '-ed'. It has its own past form, 'bought', so she bought a new dress.",
+   "wrong": {
+    "A": "'buyed' adds '-ed', but 'buy' has its own past form: 'bought'.",
+    "B": "'boughted' marks the past twice. 'Bought' is already past, so no '-ed'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did he went to school?",
+    "Did he go to school?",
+    "Does he went to school?",
+    "Did he goes to school?"
+   ],
+   "answer": "B",
+   "why": "'Did' starts the past question, and after 'did' the action word stays simple: 'go'.",
+   "wrong": {
+    "A": "'went' shows the past twice. After 'did', use the simple form: 'go'.",
+    "C": "'Does' is for now, and 'went' is past. They can't go together.",
+    "D": "'goes' has '-s', but after 'did' the action word has no ending."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Yesterday I meet my old friend at the metro station.",
+   "options": [
+    "Yesterday",
+    "meet",
+    "old",
+    "station"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is a finished time, so 'meet' must take its past form: 'met'.",
+   "wrong": {
+    "A": "'Yesterday' is fine: it is the clue that this is past. Look at the action word.",
+    "C": "'old' is fine: it describes the friend. Check the action word after 'I'.",
+    "D": "'station' is fine: it says where. Look at the action word after 'I'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? They didn't saw the film.",
+   "options": [
+    "They",
+    "saw",
+    "the",
+    "film"
+   ],
+   "answer": "B",
+   "why": "'Didn't' already shows the past, so the action word after it stays simple: 'didn't see'.",
+   "wrong": {
+    "A": "'They' is fine: they are the people. Look at the word after didn't.",
+    "C": "'the' is fine before 'film'. Check the action word after 'didn't'.",
+    "D": "'film' is fine: it tells us what. Look at the word after didn't."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? My father teached me to ride a cycle.",
+   "options": [
+    "My",
+    "father",
+    "teached",
+    "ride"
+   ],
+   "answer": "C",
+   "why": "'Teach' doesn't take '-ed'. Its past form is 'taught': My father taught me.",
+   "wrong": {
+    "A": "'My' is fine: it says whose father. Look at the action word.",
+    "B": "'father' is fine: he is the person who taught. Check the action word after him.",
+    "D": "'ride' is fine: after 'to', the simple form is right. Look at 'teached'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'मैंने कल चाय नहीं पी'?",
+   "options": [
+    "I don't drink tea yesterday.",
+    "I didn't drink tea yesterday.",
+    "I didn't drank tea yesterday.",
+    "I not drank tea yesterday."
+   ],
+   "answer": "B",
+   "why": "'Kal ... nahin pi' is about 'yesterday', so 'not' needs 'didn't', then the simple form: 'didn't drink'.",
+   "wrong": {
+    "A": "'don't' is for now or habits. 'Yesterday' needs 'didn't'.",
+    "C": "'drank' shows the past twice. After 'didn't', use 'drink'.",
+    "D": "'not' can't work alone before the action word. Use 'didn't', then 'drink'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the past simple form of 'She sings a song.'",
+   "options": [
+    "She sang a song.",
+    "She sung a song.",
+    "She singed a song.",
+    "She has sing a song."
+   ],
+   "answer": "A",
+   "why": "'Sing' has its own past form, 'sang'. The form 'sung' goes only after 'has', 'have' or 'had'.",
+   "wrong": {
+    "B": "'sung' needs 'has', 'have' or 'had' before it (she has sung). Alone, the past is 'sang'.",
+    "C": "'singed' adds '-ed', but 'sing' has its own past form: 'sang'.",
+    "D": "After 'has' we need 'sung' (has sung), and that is not the past simple. Use one word: 'sang'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have finished it last night.",
+    "I finish it last night.",
+    "I had finish it last night.",
+    "I finished it last night."
+   ],
+   "answer": "D",
+   "why": "'Last night' is a finished time, so we use the past simple: 'finished', with no 'have'.",
+   "wrong": {
+    "A": "'have finished' links the past to now, so it can't go with a finished time like 'last night'.",
+    "B": "'finish' is for now or habits. 'Last night' needs the '-ed' form.",
+    "C": "'had finish' mixes two forms, and we don't need 'had' here. Just say 'finished'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Amma ___ dal and rice for lunch yesterday.",
+   "options": [
+    "cook",
+    "cooks",
+    "cooked"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is a finished time, so 'cook' takes '-ed': 'cooked'.",
+   "wrong": {
+    "A": "'cook' is for now or after 'did'. 'Yesterday' needs the past form.",
+    "B": "'cooks' is for a habit now (she cooks every day). 'Yesterday' is past."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "We ___ chai with ginger last night.",
+   "options": [
+    "drank",
+    "drinked",
+    "drink"
+   ],
+   "answer": "A",
+   "why": "'Last night' is past. 'Drink' doesn't take '-ed'; its past form is 'drank'.",
+   "wrong": {
+    "B": "'drinked' adds '-ed', but 'drink' has its own past form: 'drank'.",
+    "C": "'drink' is for now or habits. 'Last night' needs 'drank'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Fatima ___ the onions before she made the biryani.",
+   "options": [
+    "fry",
+    "fryed",
+    "fried"
+   ],
+   "answer": "C",
+   "why": "'Made' shows the story is past. 'Fry' ends in a consonant + 'y', so 'y' changes to 'i': 'fried'.",
+   "wrong": {
+    "A": "'fry' is for 'I', 'you', 'we', 'they' now. 'Made' shows the story is in the past.",
+    "B": "'fryed' keeps the 'y'. After a consonant, change 'y' to 'i' before '-ed': 'fried'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Dadi maked gajar halwa for everyone last Diwali.",
+   "options": [
+    "Dadi",
+    "maked",
+    "halwa",
+    "last"
+   ],
+   "answer": "B",
+   "why": "'Last Diwali' is past. 'Make' doesn't take '-ed'; its past form is 'made'.",
+   "wrong": {
+    "A": "'Dadi' is fine: she is the person who cooked. Look at the action word.",
+    "C": "'halwa' is fine: it is what she cooked. Check the word after Dadi.",
+    "D": "'last' is fine: 'last Diwali' shows the past. Look at the action word."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ you add salt to the sambar before you served it?",
+   "options": [
+    "Do",
+    "Does",
+    "Did"
+   ],
+   "answer": "C",
+   "why": "'Before you served it' is in the past, so the question starts with 'Did', then the simple form: 'add'.",
+   "wrong": {
+    "A": "'Do' asks about now or habits. 'Served' shows this is past, so use 'Did'.",
+    "B": "'Does' is for 'he', 'she', 'it' now. With 'you', in the past, use 'Did'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I didn't liked the paneer at that dhaba.",
+    "I don't liked the paneer at that dhaba.",
+    "I not liked the paneer at that dhaba.",
+    "I didn't like the paneer at that dhaba."
+   ],
+   "answer": "D",
+   "why": "In the past, 'not' is 'didn't', and after 'didn't' the action word stays simple: 'didn't like'.",
+   "wrong": {
+    "A": "'liked' shows the past twice. After 'didn't', use 'like'.",
+    "B": "'don't' is for now, and 'liked' is past. They can't go together.",
+    "C": "'not' can't work alone before the action word. Use 'didn't', then 'like'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence talks about a finished time in the past?",
+   "options": [
+    "Meera baked a cake last Sunday.",
+    "Meera has baked a cake.",
+    "Meera bakes a cake every Sunday."
+   ],
+   "answer": "A",
+   "why": "'Last Sunday' names a finished time, and 'baked' is the past form, so this is the past simple.",
+   "wrong": {
+    "B": "'has baked' links the past to now and gives no finished time.",
+    "C": "'bakes' with 'every Sunday' is a habit in her life now."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? The pressure cooker whistle three times, so I turned off the gas.",
+   "options": [
+    "whistle",
+    "times",
+    "turned",
+    "gas"
+   ],
+   "answer": "A",
+   "why": "The story is in the past ('turned'), so 'whistle' also needs '-d': the cooker whistled.",
+   "wrong": {
+    "B": "'times' is fine: three times, more than one. Look at the first action word.",
+    "C": "'turned' is fine: it is past, like the story. Check the first action word.",
+    "D": "'gas' is fine: it says what I turned off. Look at the word after 'cooker'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Priya ___ a new app on her phone last night.",
+   "options": [
+    "downloaded",
+    "downloads",
+    "download"
+   ],
+   "answer": "A",
+   "why": "'Last night' is a finished time, so 'download' takes '-ed': 'downloaded'.",
+   "wrong": {
+    "B": "'downloads' is for a habit now. 'Last night' is in the past.",
+    "C": "'download' is for now or after 'did'. 'Last night' needs the '-ed' form."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I ___ my phone on the floor, and the screen broke.",
+   "options": [
+    "drop",
+    "droped",
+    "dropped"
+   ],
+   "answer": "C",
+   "why": "'Broke' shows this is past. Short words like 'drop' double the last letter before '-ed': 'dropped'.",
+   "wrong": {
+    "A": "'drop' is for now or after 'did'. 'Broke' shows this is in the past.",
+    "B": "'droped' forgets to double the 'p'. Short words like 'drop' and 'stop' double it: 'dropped'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Yesterday Kabir send me the project file on WhatsApp.",
+   "options": [
+    "Yesterday",
+    "send",
+    "file",
+    "WhatsApp"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is past. 'Send' doesn't take '-ed'; its past form is 'sent'.",
+   "wrong": {
+    "A": "'Yesterday' is fine: it is the clue for the past. Look at the action word.",
+    "C": "'file' is fine: it is what Kabir shared. Check the word after 'Kabir'.",
+    "D": "'WhatsApp' is fine: it says how. Look at the action word after 'Kabir'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The AI tool ___ a poem for my sister's birthday last week.",
+   "options": [
+    "writes",
+    "writed",
+    "wrote"
+   ],
+   "answer": "C",
+   "why": "'Last week' is past. 'Write' has its own past form: 'wrote'.",
+   "wrong": {
+    "A": "'writes' is for a habit now. 'Last week' needs the past form.",
+    "B": "'writed' adds '-ed', but 'write' has its own past form: 'wrote'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "My laptop didn't ___ after the update last night.",
+   "options": [
+    "start",
+    "started",
+    "starts"
+   ],
+   "answer": "A",
+   "why": "'Didn't' already shows the past, so the action word after it stays simple: 'start'.",
+   "wrong": {
+    "B": "'started' shows the past twice. After 'didn't', use 'start'.",
+    "C": "'starts' has '-s', but after 'didn't' the action word has no ending."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did you paid the electricity bill on UPI?",
+    "Do you paid the electricity bill on UPI?",
+    "Did you payed the electricity bill on UPI?",
+    "Did you pay the electricity bill on UPI?"
+   ],
+   "answer": "D",
+   "why": "A past question starts with 'Did', and after 'Did' the action word stays simple: Did you pay?",
+   "wrong": {
+    "A": "'paid' shows the past twice. 'Did' already does that, so use 'pay'.",
+    "B": "'Do' is for now, and 'paid' is past. They can't go together.",
+    "C": "'payed' has two problems: after 'Did', use 'pay', and the past of 'pay' is 'paid' anyway."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which is the past simple of 'Riya forgets her password'?",
+   "options": [
+    "Riya forgetted her password.",
+    "Riya forgot her password.",
+    "Riya forgotten her password."
+   ],
+   "answer": "B",
+   "why": "'Forget' has its own past form, 'forgot'. The form 'forgotten' goes only after 'has', 'have' or 'had'.",
+   "wrong": {
+    "A": "'forgetted' adds '-ed', but 'forget' has its own past form: 'forgot'.",
+    "C": "'forgotten' needs 'has' or 'had' before it. Alone, the past is 'forgot'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Ananya has fixed the Wi-Fi router two hours ago.",
+   "options": [
+    "has",
+    "fixed",
+    "router",
+    "hours"
+   ],
+   "answer": "A",
+   "why": "'Two hours ago' is a finished time, so we use the past simple alone: Ananya fixed, with no 'has'.",
+   "wrong": {
+    "B": "'fixed' is the right past form. The problem is the word before it.",
+    "C": "'router' is fine: it says what she fixed. Look at the word after 'Ananya'.",
+    "D": "'hours' is fine: 'two hours ago' is the time clue. Look at the word after 'Ananya'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ my B.Com from a college in Indore in 2023.",
+   "options": [
+    "completes",
+    "complete",
+    "completed"
+   ],
+   "answer": "C",
+   "why": "'In 2023' is a finished time, so 'complete' takes '-d': 'completed'.",
+   "wrong": {
+    "A": "'completes' is for 'he', 'she', 'it' now. With 'I' and '2023', say 'completed'.",
+    "B": "'complete' is for now or after 'did'. 'In 2023' is in the past."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Last year, Joseph ___ as an intern at a bank in Kochi.",
+   "options": [
+    "worked",
+    "works",
+    "working"
+   ],
+   "answer": "A",
+   "why": "'Last year' is a finished time, so 'work' takes '-ed': 'worked'.",
+   "wrong": {
+    "B": "'works' is for his job now. 'Last year' is in the past.",
+    "C": "'working' needs 'was' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word is wrong? Last month I give my first interview at an IT company.",
+   "options": [
+    "Last",
+    "give",
+    "first",
+    "company"
+   ],
+   "answer": "B",
+   "why": "'Last month' is past. 'Give' has its own past form: 'gave'.",
+   "wrong": {
+    "A": "'Last' is fine: 'last month' is the time clue. Look at the action word.",
+    "C": "'first' is fine: it says which interview. Check the word after 'I'.",
+    "D": "'company' is fine: it says where. Look at the action word after 'I'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Yesterday the HR manager ___ me about my strengths.",
+   "options": [
+    "asked",
+    "ask",
+    "asks"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is a finished time in the past, so 'ask' takes '-ed': 'asked'.",
+   "wrong": {
+    "B": "'ask' is for now or after 'did'. 'Yesterday' needs 'asked'.",
+    "C": "'asks' is for a habit now. 'Yesterday' needs the past form."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Why ___ you leave your last job?",
+   "options": [
+    "do",
+    "does",
+    "did"
+   ],
+   "answer": "C",
+   "why": "Leaving your last job is finished and in the past, so the question uses 'did', then the simple form: 'leave'.",
+   "wrong": {
+    "A": "'do' asks about habits now. Leaving your last job is in the past.",
+    "B": "'does' is for 'he', 'she', 'it' now. With 'you', in the past, use 'did'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Last year, I led a team of five in my college project.",
+    "Last year, I leaded a team of five in my college project.",
+    "Last year, I lead a team of five in my college project."
+   ],
+   "answer": "A",
+   "why": "'Last year' is past. 'Lead' has its own past form, 'led' (it sounds like 'red').",
+   "wrong": {
+    "B": "'leaded' adds '-ed', but 'lead' has its own past form: 'led'.",
+    "C": "'lead' is the form for now. 'Last year' needs the past form: 'led'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which answer fits the question 'When did you finish your course?'",
+   "options": [
+    "I have finished it in May.",
+    "I finished it in May.",
+    "I finish it in May."
+   ],
+   "answer": "B",
+   "why": "'In May' names a finished time, so the answer uses the past simple: I finished, with no 'have'.",
+   "wrong": {
+    "A": "'have finished' can't go with a finished time like 'in May'.",
+    "C": "'finish' is for now or habits. The question asks about the past."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? Did the interviewer told you the result on the same day?",
+   "options": [
+    "Did",
+    "interviewer",
+    "told",
+    "same"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Did', which already shows the past, so the action word stays simple: 'tell'.",
+   "wrong": {
+    "A": "'Did' is right for a past question. The problem is the action word after the 'interviewer'.",
+    "B": "'interviewer' is fine: it is the person we ask about. Look at 'told'.",
+    "D": "'same' is fine: 'the same day' says when. Look at the action word."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "In 2023, Chandrayaan-3 ___ on the Moon.",
+   "options": [
+    "land",
+    "lands",
+    "landed"
+   ],
+   "answer": "C",
+   "why": "'In 2023' is a finished time, so 'land' takes '-ed': 'landed'.",
+   "wrong": {
+    "A": "'land' is for now or after 'did'. '2023' needs the past form.",
+    "B": "'lands' is for now or a habit. 'In 2023' is in the past."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Our class ___ a seed in a pot and watched it grow last month.",
+   "options": [
+    "planted",
+    "plant",
+    "plants"
+   ],
+   "answer": "A",
+   "why": "'Last month' is past, so 'plant' takes '-ed': 'planted', just like 'watched'.",
+   "wrong": {
+    "B": "'plant' is for now or after 'did'. 'Watched' shows the story is in the past.",
+    "C": "'plants' is for a habit now. 'Last month' is in the past."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? Yesterday it rain heavily in Mumbai for six hours.",
+   "options": [
+    "Yesterday",
+    "rain",
+    "heavily",
+    "hours"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is a finished time in the past, so 'rain' takes '-ed': it rained.",
+   "wrong": {
+    "A": "'Yesterday' is fine: it is the clue for the past. Look at the action word.",
+    "C": "'heavily' is fine: it says how. Check the word after it.",
+    "D": "'hours' is fine: six is more than one. Look at the action word."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Isaac Newton ___ about gravity after he saw an apple fall.",
+   "options": [
+    "thinked",
+    "thinks",
+    "thought"
+   ],
+   "answer": "C",
+   "why": "The story is in the past ('saw'). 'Think' has its own past form: 'thought'.",
+   "wrong": {
+    "A": "'thinked' adds '-ed', but 'think' has its own past form: 'thought'.",
+    "B": "'thinks' is for now. 'Saw' shows the story is in the past."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The scientists didn't ___ any water on that planet.",
+   "options": [
+    "find",
+    "found",
+    "finding"
+   ],
+   "answer": "A",
+   "why": "'Didn't' already shows the past, so the action word after it stays simple: 'find'.",
+   "wrong": {
+    "B": "'found' shows the past twice. After 'didn't', use 'find'.",
+    "C": "'finding' can't come after 'didn't'. Use the simple form: 'find'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Yesterday the students studyed leaves under a microscope.",
+    "Yesterday the students study leaves under a microscope.",
+    "Yesterday the students did studied leaves under a microscope.",
+    "Yesterday the students studied leaves under a microscope."
+   ],
+   "answer": "D",
+   "why": "'Yesterday' is past. 'Study' ends in a consonant + 'y', so 'y' changes to 'i' before '-ed': 'studied'.",
+   "wrong": {
+    "A": "'studyed' keeps the 'y'. After a consonant, change 'y' to 'i': 'studied'.",
+    "B": "'study' is for now or habits. 'Yesterday' needs the past form.",
+    "C": "'did studied' shows the past twice. One past word is enough: 'studied'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which question fits this answer: 'The rocket went up at 9 a.m.'?",
+   "options": [
+    "When the rocket went up?",
+    "When did the rocket go up?",
+    "When did the rocket went up?"
+   ],
+   "answer": "B",
+   "why": "A past question needs 'did' before the rocket, and then the simple form: 'go'.",
+   "wrong": {
+    "A": "Hindi questions keep the normal order, but English needs 'did' before the rocket.",
+    "C": "'did ... went' shows the past twice. After 'did', use 'go'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? When did Kalpana Chawla flew into space for the first time?",
+   "options": [
+    "When",
+    "did",
+    "flew",
+    "first"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so the action word stays simple: When did she fly?",
+   "wrong": {
+    "A": "'When' is fine: it asks about the time. Look at the action word after her name.",
+    "B": "'did' is right for a past question. The problem is the word after 'Kalpana Chawla'.",
+    "D": "'first' is fine: 'the first time' is correct. Look at 'flew'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "India ___ the World Cup in 2011.",
+   "options": [
+    "won",
+    "win",
+    "wins"
+   ],
+   "answer": "A",
+   "why": "'In 2011' is a finished time. 'Win' has its own past form: 'won'.",
+   "wrong": {
+    "B": "'win' is for now or after 'did'. '2011' is in the past.",
+    "C": "'wins' is for a habit or fact now. '2011' needs 'won'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which sentence is in the past?",
+   "options": [
+    "The umpire raises his finger.",
+    "The umpire raised his finger.",
+    "The umpire is raising his finger."
+   ],
+   "answer": "B",
+   "why": "'Raised' is the past form of 'raise' (raise + d), so it tells about something that already happened.",
+   "wrong": {
+    "A": "'raises' is the present: what the umpire does now or usually.",
+    "C": "'is raising' means he is doing it right now."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? Last night the bowler take four wickets in two overs.",
+   "options": [
+    "Last",
+    "take",
+    "wickets",
+    "overs"
+   ],
+   "answer": "B",
+   "why": "'Last night' is past. 'Take' has its own past form: 'took'.",
+   "wrong": {
+    "A": "'Last' is fine: 'last night' shows the past. Look at the action word.",
+    "C": "'wickets' is fine: four is more than one. Check the word after 'bowler'.",
+    "D": "'overs' is fine: two is more than one. Look at the action word."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Yesterday, the young batter ___ the ball over the boundary.",
+   "options": [
+    "hits",
+    "hitted",
+    "hit"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is past. 'Hit' stays the same in the past: 'hit' today, 'hit' yesterday.",
+   "wrong": {
+    "A": "'hits' is for a habit now. 'Yesterday' needs the past form.",
+    "B": "'hitted' adds '-ed', but 'hit' doesn't change in the past: 'hit'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ Harpreet bowl well in the nets yesterday?",
+   "options": [
+    "Do",
+    "Does",
+    "Did"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is past, so the question starts with 'Did', then the simple form: 'bowl'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they' now. 'Harpreet' and 'yesterday' need 'Did'.",
+    "B": "'Does' asks about habits now. 'Yesterday' needs 'Did'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our team didn't won the final.",
+    "Our team not won the final.",
+    "Our team doesn't won the final.",
+    "Our team didn't win the final."
+   ],
+   "answer": "D",
+   "why": "In the past, 'not' is 'didn't', and the action word after it stays simple: 'didn't win'.",
+   "wrong": {
+    "A": "'won' shows the past twice. After 'didn't', use 'win'.",
+    "B": "'not' can't work alone before the action word. Use 'didn't', then 'win'.",
+    "C": "'doesn't' is for now, and 'won' is past. The past 'not' is 'didn't win'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Who ___ the most runs in yesterday's match?",
+   "options": [
+    "did scored",
+    "score",
+    "scored"
+   ],
+   "answer": "C",
+   "why": "When 'who' is the person doing the action, we don't need 'did': Who scored the most runs?",
+   "wrong": {
+    "A": "'did scored' shows the past twice, and a 'who'-question about the scorer needs no 'did'.",
+    "B": "'score' is the simple form, for now. Yesterday's match needs 'scored'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Before two years, my cousin played for the district team.",
+   "options": [
+    "Before",
+    "cousin",
+    "played",
+    "team"
+   ],
+   "answer": "A",
+   "why": "Hindi says 'do saal pehle', but English counts back with 'ago' after the time: 'two years ago'.",
+   "wrong": {
+    "B": "'cousin' is fine: he is the person playing. Look at the time words at the start.",
+    "C": "'played' is the right past form. Check the first word.",
+    "D": "'team' is fine: it says who he played for. Look at the first word."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Rahul ___ his notes in the hostel and had to go back for them.",
+   "options": [
+    "leaved",
+    "left",
+    "leaves"
+   ],
+   "answer": "B",
+   "why": "'Had to go back' shows the past. 'Leave' has its own past form: 'left'.",
+   "wrong": {
+    "A": "'leaved' adds '-ed', but 'leave' has its own past form: 'left'.",
+    "C": "'leaves' is for a habit now. 'Had to go back' is in the past."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We ___ till midnight at the college fest last Friday.",
+   "options": [
+    "dance",
+    "dances",
+    "danced"
+   ],
+   "answer": "C",
+   "why": "'Last Friday' is past. 'Dance' ends in 'e', so we add only '-d': 'danced'.",
+   "wrong": {
+    "A": "'dance' is for now or after 'did'. 'Last Friday' needs the past form.",
+    "B": "'dances' is for 'he', 'she', 'it' now. With 'we' and 'last Friday', say 'danced'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? Ayesha study for six hours before her exam yesterday.",
+   "options": [
+    "Ayesha",
+    "study",
+    "hours",
+    "exam"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is past. 'Study' ends in a consonant + 'y', so it becomes 'studied'.",
+   "wrong": {
+    "A": "'Ayesha' is fine: she is the person studying. Look at the action word.",
+    "C": "'hours' is fine: six is more than one. Check the word after 'Ayesha'.",
+    "D": "'exam' is fine: it says what she prepared for. Look at the action word."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "The canteen ___ samosas yesterday because the cook was on leave.",
+   "options": [
+    "didn't sell",
+    "didn't sold",
+    "not sold"
+   ],
+   "answer": "A",
+   "why": "In the past, 'not' is 'didn't', and the action word after it stays simple: 'didn't sell'.",
+   "wrong": {
+    "B": "'sold' shows the past twice. After 'didn't', use 'sell'.",
+    "C": "'not' can't work alone before the action word. Use 'didn't', then 'sell'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The professor stoped the class early yesterday.",
+    "The professor stop the class early yesterday.",
+    "The professor stopped the class early yesterday."
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is past. Short words like 'stop' double the last letter before '-ed': 'stopped'.",
+   "wrong": {
+    "A": "'stoped' forgets to double the 'p'. Short words like 'stop' and 'plan' double it: 'stopped'.",
+    "B": "'stop' is for now or after 'did'. 'Yesterday' needs 'stopped'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Make it a question: 'Kiran passed the exam.'",
+   "options": [
+    "Kiran passed the exam?",
+    "Does Kiran passed the exam?",
+    "Did Kiran passed the exam?",
+    "Did Kiran pass the exam?"
+   ],
+   "answer": "D",
+   "why": "For a past question, put 'Did' before 'Kiran' and use the simple form: Did Kiran pass?",
+   "wrong": {
+    "A": "Hindi keeps the normal order in questions, but English puts 'Did' before 'Kiran'.",
+    "B": "'Does' is for now, and 'passed' is past. They can't go together.",
+    "C": "'passed' shows the past twice. After 'Did', use 'pass'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "I ___ Imran at the library two days ago.",
+   "options": [
+    "have met",
+    "met",
+    "meet"
+   ],
+   "answer": "B",
+   "why": "'Two days ago' is a finished time, so we use the past simple: 'met', with no 'have'.",
+   "wrong": {
+    "A": "'have met' links the past to now, so it can't go with 'two days ago'.",
+    "C": "'meet' is for now or after 'did'. 'Ago' needs the past form."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? My roommate didn't went home for Holi because of exams.",
+   "options": [
+    "roommate",
+    "went",
+    "home",
+    "exams"
+   ],
+   "answer": "B",
+   "why": "'Didn't' already shows the past, so the action word stays simple: 'didn't go'.",
+   "wrong": {
+    "A": "'roommate' is fine: it says who. Look at the word after didn't.",
+    "C": "'home' is fine: we say 'go home' with no 'to'. Look at the action word.",
+    "D": "'exams' is fine: it gives the reason. Check the word after didn't."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our manager ___ the meeting at 10 a.m. yesterday.",
+   "options": [
+    "started",
+    "start",
+    "starts"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is a finished time, so 'start' takes '-ed': 'started'.",
+   "wrong": {
+    "B": "'start' is for now or after 'did'. 'Yesterday' needs the past form.",
+    "C": "'starts' is for a timetable or habit now. 'Yesterday' is past."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Lakshmi ___ the report to the client last Monday.",
+   "options": [
+    "sent",
+    "send",
+    "sended"
+   ],
+   "answer": "A",
+   "why": "'Last Monday' is past. 'Send' has its own past form: 'sent'.",
+   "wrong": {
+    "B": "'send' is for now or after 'did'. 'Last Monday' needs 'sent'.",
+    "C": "'sended' adds '-ed', but 'send' has its own past form: 'sent'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Yesterday I reach the office at nine.",
+    "Yesterday I reaches the office at nine.",
+    "Yesterday I reached the office at nine."
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is a finished time in the past, so 'reach' takes '-ed': I reached.",
+   "wrong": {
+    "A": "'reach' is for now or habits. 'Yesterday' needs the past form.",
+    "B": "'reaches' is for 'he', 'she', 'it' now, and 'yesterday' needs the past form."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Sorry, I ___ your email because it went to spam.",
+   "options": [
+    "didn't saw",
+    "didn't see",
+    "don't saw"
+   ],
+   "answer": "B",
+   "why": "'Went to spam' shows the past. The past 'not' is 'didn't', then the simple form: 'didn't see'.",
+   "wrong": {
+    "A": "'saw' shows the past twice. After 'didn't', use 'see'.",
+    "C": "'don't' is for now, and 'saw' is past. They can't go together."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "How much ___ the company spend on last year's office party?",
+   "options": [
+    "does",
+    "was",
+    "did"
+   ],
+   "answer": "C",
+   "why": "'Last year's party' is past, so the question uses 'did', then the simple form: 'spend'.",
+   "wrong": {
+    "A": "'does' asks about now or habits. 'Last year's party' needs 'did'.",
+    "B": "'was' needs an '-ing' word (was spending). With 'spend', ask with 'did'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The team planed the product launch for three weeks.",
+   "options": [
+    "team",
+    "planed",
+    "launch",
+    "weeks"
+   ],
+   "answer": "B",
+   "why": "'Plan' is a short word ending in one vowel + 'n', so 'n' doubles before '-ed': 'planned'.",
+   "wrong": {
+    "A": "'team' is fine: it is who did the planning. Look at the action word.",
+    "C": "'launch' is fine: it says what they planned. Check the action word.",
+    "D": "'weeks' is fine: three is more than one. Look at the word after 'team'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Riya joined the company in 2022.",
+    "Riya has joined the company in 2022.",
+    "Riya joins the company in 2022."
+   ],
+   "answer": "A",
+   "why": "'In 2022' is a finished time, so we use the past simple: 'joined', with no 'has'.",
+   "wrong": {
+    "B": "'has joined' links the past to now, so it can't go with a finished year like '2022'.",
+    "C": "'joins' is for now or a plan. '2022' is in the past."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which time words fit? 'I got this job ___.'",
+   "options": [
+    "before two months",
+    "since two months",
+    "two months ago"
+   ],
+   "answer": "C",
+   "why": "To count back from now, English puts 'ago' after the length of time: 'two months ago'.",
+   "wrong": {
+    "A": "Hindi says 'do mahine pehle', but English says 'two months ago', not 'before two months'.",
+    "B": "'since' needs a starting point (since March) and goes with 'has' or 'have', not 'got'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We ___ the new Marathi film at the theatre last Sunday.",
+   "options": [
+    "saw",
+    "see",
+    "seen"
+   ],
+   "answer": "A",
+   "why": "'Last Sunday' is past. 'See' has its own past form: 'saw'.",
+   "wrong": {
+    "B": "'see' is for now or after 'did'. 'Last Sunday' needs 'saw'.",
+    "C": "'seen' goes after 'has', 'have' or 'had'. Alone, the past is 'saw'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The whole hall ___ when the hero sang the last song.",
+   "options": [
+    "clap",
+    "claps",
+    "clapped"
+   ],
+   "answer": "C",
+   "why": "'Sang' shows the story is past. Short words like 'clap' double the last letter: 'clapped'.",
+   "wrong": {
+    "A": "'clap' is for now or after 'did'. 'Sang' shows this is in the past.",
+    "B": "'claps' is for now. The story, with 'sang', is in the past."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? Last night my sister watch three episodes of a Korean show.",
+   "options": [
+    "Last",
+    "watch",
+    "episodes",
+    "show"
+   ],
+   "answer": "B",
+   "why": "'Last night' is a finished time in the past, so 'watch' takes '-ed': 'watched'.",
+   "wrong": {
+    "A": "'Last' is fine: 'last night' is the clue for the past. Look at the action word.",
+    "C": "'episodes' is fine: three is more than one. Check the word after 'sister'.",
+    "D": "'show' is fine: it says what she watched. Look at the action word."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The singer ___ the song in just one take yesterday.",
+   "options": [
+    "sang",
+    "singed",
+    "sings"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is past. 'Sing' has its own past form: 'sang'.",
+   "wrong": {
+    "B": "'singed' adds '-ed', but 'sing' has its own past form: 'sang'.",
+    "C": "'sings' is for a habit now. 'Yesterday' needs 'sang'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "___ you enjoy the concert last night?",
+   "options": [
+    "Do",
+    "Are",
+    "Did"
+   ],
+   "answer": "C",
+   "why": "'Last night' is past, so the question starts with 'Did', then the simple form: 'enjoy'.",
+   "wrong": {
+    "A": "'Do' asks about habits now. 'Last night' needs 'Did'.",
+    "B": "'Are' needs an '-ing' word and means now. 'Last night' needs 'Did'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The film didn't release on Friday.",
+    "The film didn't released on Friday.",
+    "The film not released on Friday."
+   ],
+   "answer": "A",
+   "why": "In the past, 'not' is 'didn't', and the action word after it stays simple: 'didn't release'.",
+   "wrong": {
+    "B": "'released' shows the past twice. After 'didn't', use 'release'.",
+    "C": "'not' can't work alone before the action word. Use 'didn't', then 'release'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which question fits this answer: 'I watched it on an OTT app.'?",
+   "options": [
+    "Where you watched it?",
+    "Where did you watch it?",
+    "Where did you watched it?"
+   ],
+   "answer": "B",
+   "why": "A past question puts 'did' before 'you', and the action word stays simple: 'watch'.",
+   "wrong": {
+    "A": "Hindi keeps the normal order in questions, but English puts 'did' before 'you'.",
+    "C": "'did ... watched' shows the past twice. After 'did', use 'watch'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The director has won a national award for this film in 2019.",
+   "options": [
+    "director",
+    "has",
+    "award",
+    "film"
+   ],
+   "answer": "B",
+   "why": "'In 2019' is a finished time, so we use the past simple alone: the director won, with no 'has'.",
+   "wrong": {
+    "A": "'director' is fine: it says who won. Look at the word after it.",
+    "C": "'award' is fine: it says what was won. Look at the words near 2019.",
+    "D": "'film' is fine: 'this film' is correct. Look at the words before 'won'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We ___ the night train from Delhi to Jammu last month.",
+   "options": [
+    "took",
+    "taked",
+    "take"
+   ],
+   "answer": "A",
+   "why": "'Last month' is past. 'Take' has its own past form: 'took'.",
+   "wrong": {
+    "B": "'taked' adds '-ed', but 'take' has its own past form: 'took'.",
+    "C": "'take' is for now or after 'did'. 'Last month' needs 'took'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Last winter, Tenzin ___ in a small hotel in Gangtok.",
+   "options": [
+    "stays",
+    "stayed",
+    "staied"
+   ],
+   "answer": "B",
+   "why": "'Last winter' is past. 'Stay' ends in a vowel + 'y', so the 'y' stays and we add '-ed': 'stayed'.",
+   "wrong": {
+    "A": "'stays' is for a habit now. 'Last winter' needs 'stayed'.",
+    "C": "'staied' changes 'y' to 'i', but after a vowel ('a', 'e', 'o') the 'y' stays: 'stayed'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our bus leaved Pune at 6 a.m. yesterday.",
+    "Our bus leaves Pune at 6 a.m. yesterday.",
+    "Our bus left Pune at 6 a.m. yesterday."
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is past. 'Leave' has its own past form: 'left'.",
+   "wrong": {
+    "A": "'leaved' adds '-ed', but 'leave' has its own past form: 'left'.",
+    "B": "'leaves' is for a timetable now. 'Yesterday' needs the past form."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "We didn't ___ the 5 o'clock ferry, so we waited for the next one.",
+   "options": [
+    "caught",
+    "catch",
+    "catched"
+   ],
+   "answer": "B",
+   "why": "'Didn't' already shows the past, so the action word after it stays simple: 'didn't catch'.",
+   "wrong": {
+    "A": "'caught' shows the past twice. After 'didn't', use 'catch'.",
+    "C": "'catched' is not an English form, and after 'didn't' we need the simple form: 'catch'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "How ___ you travel to Varanasi last year?",
+   "options": [
+    "do",
+    "have",
+    "did"
+   ],
+   "answer": "C",
+   "why": "'Last year' is past, so the question uses 'did', then the simple form: 'travel'.",
+   "wrong": {
+    "A": "'do' asks about habits now. 'Last year' needs 'did'.",
+    "B": "'have' needs 'travelled' after it and can't go with 'last year'. Use 'did'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? My parents flyed to Goa for their anniversary.",
+   "options": [
+    "parents",
+    "flyed",
+    "Goa",
+    "anniversary"
+   ],
+   "answer": "B",
+   "why": "'Fly' has its own past form, 'flew': My parents flew to Goa.",
+   "wrong": {
+    "A": "'parents' is fine: they are the people who travelled. Look at the action word.",
+    "C": "'Goa' is fine: it says where. Check the action word.",
+    "D": "'anniversary' is fine: it gives the reason. Look at the word after 'parents'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We have reached Manali late at night two days ago.",
+    "We reach Manali late at night two days ago.",
+    "We reached Manali late at night before two days.",
+    "We reached Manali late at night two days ago."
+   ],
+   "answer": "D",
+   "why": "'Two days ago' is a finished time, so we use the past simple, and 'ago' comes after the time.",
+   "wrong": {
+    "A": "'have reached' links the past to now, so it can't go with 'two days ago'.",
+    "B": "'reach' is for now or habits. 'Two days ago' needs 'reached'.",
+    "C": "Hindi says 'do din pehle', but English says 'two days ago', not 'before two days'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which question is about a finished trip?",
+   "options": [
+    "Did you go to Shimla last summer?",
+    "Do you go to Shimla every summer?",
+    "Are you going to Shimla this summer?"
+   ],
+   "answer": "A",
+   "why": "'Last summer' is a finished time, and 'Did' asks about the past: Did you go?",
+   "wrong": {
+    "B": "'Do you go ... every summer' asks about a habit now.",
+    "C": "'Are you going this summer' asks about a plan for the future."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I ___ 200 rupees on vegetables at the market yesterday.",
+   "options": [
+    "spent",
+    "spend",
+    "spended"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is past. 'Spend' has its own past form: 'spent'.",
+   "wrong": {
+    "B": "'spend' is for now or after 'did'. 'Yesterday' needs 'spent'.",
+    "C": "'spended' adds '-ed', but 'spend' has its own past form: 'spent'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Last night, Arjun ___ for the auto with UPI.",
+   "options": [
+    "payed",
+    "pays",
+    "paid"
+   ],
+   "answer": "C",
+   "why": "'Last night' is past. 'Pay' has its own past form: 'paid'.",
+   "wrong": {
+    "A": "'payed' looks regular, but the past of 'pay' is 'paid', spelt with 'i'.",
+    "B": "'pays' is for a habit now. 'Last night' needs 'paid'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? Last week Neha save 500 rupees from her pocket money.",
+   "options": [
+    "Last",
+    "save",
+    "rupees",
+    "money"
+   ],
+   "answer": "B",
+   "why": "'Last week' is past. 'Save' ends in 'e', so we add only '-d': 'saved'.",
+   "wrong": {
+    "A": "'Last' is fine: 'last week' is the time clue. Look at the action word.",
+    "C": "'rupees' is fine: 500 is more than one. Check the word after 'Neha'.",
+    "D": "'money' is fine: 'pocket money' says where it came from. Look at the action word."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "The shopkeeper didn't ___ my torn 100-rupee note.",
+   "options": [
+    "accepted",
+    "accept",
+    "accepting"
+   ],
+   "answer": "B",
+   "why": "'Didn't' already shows the past, so the action word after it stays simple: 'accept'.",
+   "wrong": {
+    "A": "'accepted' shows the past twice. After 'didn't', use 'accept'.",
+    "C": "'accepting' can't come after 'didn't'. Use the simple form: 'accept'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "How much ___ you pay for these shoes last week?",
+   "options": [
+    "do",
+    "does",
+    "did"
+   ],
+   "answer": "C",
+   "why": "'Last week' is past, so the question uses 'did', then the simple form: 'pay'.",
+   "wrong": {
+    "A": "'do' asks about now or habits. 'Last week' needs 'did'.",
+    "B": "'does' is for 'he', 'she', 'it' now. With 'you' and 'last week', use 'did'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My brother bought a second-hand bike last month.",
+    "My brother buyed a second-hand bike last month.",
+    "My brother has bought a second-hand bike last month."
+   ],
+   "answer": "A",
+   "why": "'Last month' is a finished time. 'Buy' has its own past form, 'bought', and we need no 'has'.",
+   "wrong": {
+    "B": "'buyed' adds '-ed', but 'buy' has its own past form: 'bought'.",
+    "C": "'has bought' links the past to now, so it can't go with 'last month'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Mohan bargained hard, but the seller didn't reduced the price.",
+   "options": [
+    "bargained",
+    "seller",
+    "reduced",
+    "price"
+   ],
+   "answer": "C",
+   "why": "'Didn't' already shows the past, so the action word stays simple: 'didn't reduce'.",
+   "wrong": {
+    "A": "'bargained' is the right past form. Look at the word after 'didn't'.",
+    "B": "'seller' is fine: he is the person. Check the word after didn't.",
+    "D": "'price' is fine: it says what didn't come down. Look at the word before it."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "What is the right short answer to 'Did you get your refund?'",
+   "options": [
+    "Yes, I got.",
+    "Yes, I did.",
+    "Yes, I did got."
+   ],
+   "answer": "B",
+   "why": "A short answer repeats 'did', not the main action word: Yes, I did.",
+   "wrong": {
+    "A": "'Yes, I got' leaves out what you got. A short answer uses 'did'.",
+    "C": "'did got' shows the past twice. The short answer stops at 'did'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Meera ___ five kilometres in the park yesterday.",
+   "options": [
+    "ran",
+    "runs",
+    "run"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is past. 'Run' has its own past form: 'ran'.",
+   "wrong": {
+    "B": "'runs' is for a habit now. 'Yesterday' needs 'ran'.",
+    "C": "'run' is the simple form, used for now or after 'did'. 'Yesterday' needs 'ran'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I ___ eight hours last night and woke up fresh.",
+   "options": [
+    "sleeped",
+    "sleep",
+    "slept"
+   ],
+   "answer": "C",
+   "why": "'Last night' is past. 'Sleep' has its own past form: 'slept'.",
+   "wrong": {
+    "A": "'sleeped' adds '-ed', but 'sleep' has its own past form: 'slept'.",
+    "B": "'sleep' is for now or after 'did'. 'Last night' needs 'slept'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Dad walked for an hour after dinner yesterday.",
+    "Dad walks for an hour after dinner yesterday.",
+    "Dad walk for an hour after dinner yesterday."
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is a finished time in the past, so 'walk' takes '-ed': Dad walked.",
+   "wrong": {
+    "B": "'walks' is for a daily habit now. 'Yesterday' needs the past form.",
+    "C": "'walk' is for 'I', 'you', 'we', 'they' now. 'Yesterday' needs 'walked'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Harpreet hurted her ankle during basketball practice last week.",
+   "options": [
+    "Harpreet",
+    "hurted",
+    "ankle",
+    "practice"
+   ],
+   "answer": "B",
+   "why": "'Hurt' stays the same in the past: Harpreet hurt her ankle last week.",
+   "wrong": {
+    "A": "'Harpreet' is fine: she is the person. Look at the action word.",
+    "C": "'ankle' is fine: it says what got hurt. Check the word after 'Harpreet'.",
+    "D": "'practice' is fine: it says when. Look at the action word."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I ___ well last night, so I felt tired all day.",
+   "options": [
+    "didn't slept",
+    "not slept",
+    "didn't sleep"
+   ],
+   "answer": "C",
+   "why": "The past 'not' is 'didn't', and the action word after it stays simple: 'didn't sleep'.",
+   "wrong": {
+    "A": "'slept' shows the past twice. After 'didn't', use 'sleep'.",
+    "B": "'not' can't work alone before the action word. Use 'didn't', then 'sleep'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Did you went to yoga class this morning?",
+   "options": [
+    "Did",
+    "went",
+    "yoga",
+    "morning"
+   ],
+   "answer": "B",
+   "why": "'Did' already shows the past, so the action word stays simple: Did you go?",
+   "wrong": {
+    "A": "'Did' is right for a question about a finished class. Look at the action word.",
+    "C": "'yoga' is fine: it says which class. Check the word after 'you'.",
+    "D": "'morning' is fine: 'this morning' gives the time. Look at the word after 'you'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Last month, Ravi ___ smoking.",
+   "options": [
+    "gave up",
+    "gived up",
+    "has given up"
+   ],
+   "answer": "A",
+   "why": "'Last month' is a finished time. 'Give' has its own past form, so 'give up' becomes 'gave up'.",
+   "wrong": {
+    "B": "'gived' adds '-ed', but 'give' has its own past form: 'gave'.",
+    "C": "'has given up' links the past to now, so it can't go with 'last month'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Change to the past: 'She doesn't eat junk food.'",
+   "options": [
+    "She didn't ate junk food.",
+    "She doesn't ate junk food.",
+    "She didn't eat junk food."
+   ],
+   "answer": "C",
+   "why": "For the past, 'doesn't' becomes 'didn't', and the action word stays simple: 'didn't eat'.",
+   "wrong": {
+    "A": "'ate' shows the past twice. After 'didn't', use 'eat'.",
+    "B": "'doesn't' is still the present. Change it to 'didn't', and keep 'eat'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "It ___ a lot in our village last July.",
+   "options": [
+    "rained",
+    "rains",
+    "rain"
+   ],
+   "answer": "A",
+   "why": "'Last July' is a finished time in the past, so 'rain' takes '-ed': it rained.",
+   "wrong": {
+    "B": "'rains' is for what usually happens. 'Last July' needs the past form.",
+    "C": "'rain' is for now or after 'did'. 'Last July' needs 'rained'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My uncle ___ his wheat at the mandi last week.",
+   "options": [
+    "selled",
+    "sold",
+    "sells"
+   ],
+   "answer": "B",
+   "why": "'Last week' is past. 'Sell' has its own past form: 'sold'.",
+   "wrong": {
+    "A": "'selled' adds '-ed', but 'sell' has its own past form: 'sold'.",
+    "C": "'sells' is for a habit now. 'Last week' needs 'sold'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? Yesterday the cows eat all the grass near the pond.",
+   "options": [
+    "Yesterday",
+    "cows",
+    "eat",
+    "grass"
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is past. 'Eat' has its own past form: 'ate'.",
+   "wrong": {
+    "A": "'Yesterday' is fine: it is the clue for the past. Look at the action word.",
+    "B": "'cows' is fine: more than one cow. Check the word after it.",
+    "D": "'grass' is fine: it is what they ate. Look at the action word."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Last month, the farmers ___ the paddy to the mandi on tractors.",
+   "options": [
+    "carryed",
+    "carried",
+    "carries"
+   ],
+   "answer": "B",
+   "why": "'Last month' is past. 'Carry' ends in a consonant + 'y', so 'y' changes to 'i' before '-ed': 'carried'.",
+   "wrong": {
+    "A": "'carryed' keeps the 'y'. After a consonant, change 'y' to 'i': 'carried'.",
+    "C": "'carries' is for 'he', 'she', 'it' now, and the farmers are many."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "___ the panchayat fix the road before last year's monsoon?",
+   "options": [
+    "Does",
+    "Has",
+    "Did"
+   ],
+   "answer": "C",
+   "why": "'Last year's monsoon' is past, so the question starts with 'Did', then the simple form: 'fix'.",
+   "wrong": {
+    "A": "'Does' asks about habits now. 'Last year's monsoon' needs 'Did'.",
+    "B": "'Has' needs 'fixed' after it and can't go with 'last year'. Use 'Did'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our tractor breaked down in the middle of the field.",
+    "Our tractor broken down in the middle of the field.",
+    "Our tractor broke down in the middle of the field."
+   ],
+   "answer": "C",
+   "why": "'Break' has its own past form, 'broke', so 'break down' becomes 'broke down'.",
+   "wrong": {
+    "A": "'breaked' adds '-ed', but 'break' has its own past form: 'broke'.",
+    "B": "'broken' needs 'has' or 'had' before it. Alone, the past is 'broke'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ramesh didn't brought his cattle to the fair last year.",
+    "Ramesh not bring his cattle to the fair last year.",
+    "Ramesh don't bring his cattle to the fair last year.",
+    "Ramesh didn't bring his cattle to the fair last year."
+   ],
+   "answer": "D",
+   "why": "'Last year' is past. The past 'not' is 'didn't', then the simple form: 'didn't bring'.",
+   "wrong": {
+    "A": "'brought' shows the past twice. After 'didn't', use 'bring'.",
+    "B": "'not' can't work alone before the action word. Use 'didn't', then 'bring'.",
+    "C": "'don't' is for 'I', 'you', 'we', 'they' now. For the past, use 'didn't'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence has the right time words?",
+   "options": [
+    "We harvested the sugarcane two weeks ago.",
+    "We harvested the sugarcane before two weeks.",
+    "We harvested the sugarcane since two weeks."
+   ],
+   "answer": "A",
+   "why": "To count back from now, English puts 'ago' after the length of time: 'two weeks ago'.",
+   "wrong": {
+    "B": "Hindi says 'do hafte pehle', but English says 'two weeks ago', not 'before two weeks'.",
+    "C": "'since' needs a starting point (since March), and it goes with 'has' or 'have'."
+   }
+  }
+ ]
+}

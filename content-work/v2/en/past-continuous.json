@@ -1,0 +1,2041 @@
+{
+ "id": "past-continuous",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use the past continuous for something that was going on at a certain time in the past: it had started and was not finished yet. At 9 last night, I was watching TV means: at 9, I was in the middle of watching."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Say 'was' or 'were', then the action word with '-ing'. Use 'was' with 'I', 'he', 'she', 'it' or one person (Riya was cooking). Use 'were' with 'you', 'we', 'they' or more than one (The boys were playing). Use 'were' with 'you' even for one person. For 'not', say 'wasn't' or 'weren't'. To ask, put 'was' or 'were' first: Were you sleeping?"
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "I / he / she / it / Riya + was + cooking, reading, sleeping → At 8 last night, Riya was cooking dinner."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "you / we / they / the boys + were + playing, waiting, studying → We were studying at 10 last night."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "Often a long action is cut by a short one. Use 'was' or 'were' with the '-ing' form for the long action, and the past form ('rang', 'came', 'went') for the short one. Put 'when' before the short action: I was cooking when the phone rang."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "Use 'while' before a long action, especially to join two long actions going on at the same time: While Riya was reading, Arjun was singing. 'During' goes before a thing, not a full action: 'during the match'."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "was / were + cooking, walking + when + rang, came, started → We were walking home when it started to rain."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "At 8 p.m. yesterday, we were watching the match."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Arjun was sleeping when his mother called."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "While Riya was making chai, her brother was cleaning the room."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Were you studying when the lights went off?"
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Hindi 'padh rahe the' has 'the', so don't drop 'was' or 'were', and don't drop the '-ing'. Say 'We were studying', not 'We studying' or 'We were study'. And use 'were' with 'you': 'You were sleeping', not 'You was sleeping'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Words for states like 'know', 'like', 'want', 'need' and 'have' (own) don't take '-ing'. Say 'I knew the answer', not 'I was knowing the answer'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "At 9 p.m. yesterday, I ___ TV.",
+   "options": [
+    "was watching",
+    "were watching",
+    "am watching",
+    "watching"
+   ],
+   "answer": "A",
+   "why": "'At 9 p.m. yesterday' is a moment in the past, and 'I' goes with 'was': I was watching.",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they'. With 'I', use 'was': 'was watching'.",
+    "C": "'am watching' means right now. 'Yesterday' puts this in the past, so use 'was'.",
+    "D": "'watching' can't stand alone after I. It needs 'was' before it: 'was watching'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "They ___ cricket when it started to rain.",
+   "options": [
+    "was playing",
+    "were playing",
+    "are playing",
+    "play"
+   ],
+   "answer": "B",
+   "why": "The game was going on when the rain started, and 'they' goes with 'were': they were playing.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. They are more than one, so use 'were'.",
+    "C": "'are playing' means right now. 'Started' tells us this was in the past.",
+    "D": "'play' is for habits now. The game was going on at a past moment: 'were playing'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "She was ___ a letter when I came in.",
+   "options": [
+    "write",
+    "wrote",
+    "writing",
+    "written"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was writing'.",
+   "wrong": {
+    "A": "'write' is the simple form. After 'was', use the '-ing' form: 'writing'.",
+    "B": "'wrote' is already past. 'Was' shows the past, so use the '-ing' form: 'writing'.",
+    "D": "'written' goes after 'has' or 'had' ('had written'). After 'was', use 'writing'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I was cooking ___ the phone rang.",
+   "options": [
+    "while",
+    "when",
+    "during"
+   ],
+   "answer": "B",
+   "why": "The phone rang at one short moment and cut the cooking, so we put 'when' before it.",
+   "wrong": {
+    "A": "'while' goes with a longer action that goes on (while I was cooking). The ringing is short.",
+    "C": "'during' goes before a thing, like 'during dinner', not before 'the phone rang'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ Riya was reading, her brother was playing video games.",
+   "options": [
+    "During",
+    "While",
+    "Meanwhile"
+   ],
+   "answer": "B",
+   "why": "Two long actions were going on at the same time, so we join them with 'while'.",
+   "wrong": {
+    "A": "'During' goes before a thing, like 'during the holidays', not before 'Riya was reading'.",
+    "C": "'Meanwhile' starts a new sentence after a full stop. It can't join two parts like this."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "You ___ sleeping when I called you.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'You' always goes with 'were' in the past, even for one person: you were sleeping.",
+   "wrong": {
+    "B": "'was' is for 'I', 'he', 'she', 'it'. With 'you', even one person, use 'were'.",
+    "C": "'is' is for 'he', 'she', 'it', and it talks about now. With 'you' in the past, use 'were'.",
+    "D": "'are' talks about now. 'I called' puts this in the past: 'were'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "What ___ you doing at 7 o'clock last night?",
+   "options": [
+    "was",
+    "did",
+    "were",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Last night' is past, and the question asks what was going on, so 'were' comes before 'you'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. With 'you', use 'were'.",
+    "B": "'did' goes with the simple form (What did you do?). With 'doing', use 'were'.",
+    "D": "'are' asks about now. 'Last night' is in the past, so use 'were'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We was going to the market.",
+    "We were going to the market.",
+    "We were go to the market.",
+    "We going to the market."
+   ],
+   "answer": "B",
+   "why": "'We' is more than one person, so it takes 'were', and the action word gets '-ing': 'were going'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'.",
+    "C": "'were go' is missing '-ing'. After 'were', say 'going'.",
+    "D": "'We going' is missing 'were'. Hindi 'ja rahe the' has 'the'; English needs 'were'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The students was writing when the bell rang.",
+    "The students were write when the bell rang.",
+    "The students writing when the bell rang.",
+    "The students were writing when the bell rang."
+   ],
+   "answer": "D",
+   "why": "The students are more than one, so we use 'were', then the '-ing' form: 'were writing'.",
+   "wrong": {
+    "A": "'was' is for one person. The students are many, so use 'were'.",
+    "B": "'were write' is missing '-ing'. After 'were', say 'writing'.",
+    "C": "'The students writing' has no 'were'. The '-ing' form needs 'were' before it."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Arjun were sleeping when the guests arrived.",
+   "options": [
+    "Arjun",
+    "were",
+    "sleeping",
+    "arrived"
+   ],
+   "answer": "B",
+   "why": "Arjun is one person ('he'), so we say 'was', not 'were': Arjun was sleeping.",
+   "wrong": {
+    "A": "'Arjun' is fine: he is the one sleeping. Look at the word after his name.",
+    "C": "'sleeping' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'arrived' is fine: the guests came at one short moment. Look at 'were'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? I was walk to school when I saw an accident.",
+   "options": [
+    "I",
+    "was",
+    "walk",
+    "saw"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was walking'.",
+   "wrong": {
+    "A": "'I' is fine: it is the person walking. Look at the action word after 'was'.",
+    "B": "'was' is right with 'I'. The problem is the word after it.",
+    "D": "'saw' is fine: seeing happened at one short moment. Check 'walk'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The lights went off while we were study.",
+   "options": [
+    "lights",
+    "went",
+    "were",
+    "study"
+   ],
+   "answer": "D",
+   "why": "After 'were', the action word needs '-ing' to show it was going on: 'were studying'.",
+   "wrong": {
+    "A": "'lights' is fine: they are what went off. Look at the end of the sentence.",
+    "B": "'went' is fine: the lights went off at one short moment. Check 'study'.",
+    "C": "'were' is right with 'we'. The problem is the word after it."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'जब मैं बाज़ार जा रहा था, तब बारिश शुरू हो गई'?",
+   "options": [
+    "When I went to the market, it was raining.",
+    "It started raining while I was going to the market.",
+    "I was going to the market while it is raining.",
+    "It was start raining when I go to the market."
+   ],
+   "answer": "B",
+   "why": "'Ja raha tha' was going on, so we say 'was going'; 'shuru ho gayi' is a short action, so we say 'started'.",
+   "wrong": {
+    "A": "This means it was already raining when you went. In the Hindi, the rain starts during the walk.",
+    "C": "'is raining' talks about now. The whole story is in the past.",
+    "D": "'was start' can't sit together, and 'go' is about now. Say started and 'was going'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'कल शाम 6 बजे हम पढ़ रहे थे'?",
+   "options": [
+    "We are studying at 6 p.m. yesterday.",
+    "We studied at 6 p.m. yesterday.",
+    "We were studying at 6 p.m. yesterday.",
+    "We have been studying at 6 p.m. yesterday."
+   ],
+   "answer": "C",
+   "why": "'Padh rahe the' means it was going on at that past moment, so we use 'were studying'.",
+   "wrong": {
+    "A": "'are studying' means right now. 'Yesterday' needs the past: 'were studying'.",
+    "B": "'studied' only says it happened. 'Padh rahe the' means it was going on at 6.",
+    "D": "'have been studying' reaches up to now. 'Yesterday' is a finished time."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "While I was having dinner, the doorbell rang.",
+    "While I had dinner, the doorbell was ring.",
+    "When I was having dinner, the doorbell ringing.",
+    "While I am having dinner, the doorbell rang."
+   ],
+   "answer": "A",
+   "why": "Dinner was the long action, so 'was having'; the bell was short, so 'rang', the past form.",
+   "wrong": {
+    "B": "'was ring' can't sit together. The short action takes the past form: 'rang'.",
+    "C": "'the doorbell ringing' has no working action word. The short action needs 'rang'.",
+    "D": "'am having' means now, but 'rang' is past. Keep both in the past: 'was having'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "At 7 last night, Amma ___ dal for the whole family.",
+   "options": [
+    "was cooking",
+    "were cooking",
+    "is cooking"
+   ],
+   "answer": "A",
+   "why": "'At 7 last night' is a moment in the past, and Amma is one person, so we say 'was cooking'.",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they'. Amma is one person, so use 'was'.",
+    "C": "'is cooking' means right now. 'Last night' puts this in the past."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "My brothers ___ chopping onions when I entered the kitchen.",
+   "options": [
+    "was",
+    "were",
+    "are"
+   ],
+   "answer": "B",
+   "why": "My brothers are more than one, and this was going on in the past, so we say 'were chopping'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. My brothers are more than one: 'were'.",
+    "C": "'are' talks about now. 'I entered' puts the story in the past."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Priya was ___ rotis when the gas cylinder ran out.",
+   "options": [
+    "made",
+    "make",
+    "making"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was making'.",
+   "wrong": {
+    "A": "'made' is already past. 'Was' shows the past, so use the '-ing' form: 'making'.",
+    "B": "'make' is the simple form. After 'was', use the '-ing' form: 'making'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The pressure cooker was whistle when Imran came home.",
+   "options": [
+    "cooker",
+    "was",
+    "whistle",
+    "came"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was whistling'.",
+   "wrong": {
+    "A": "'cooker' is fine: it is the thing whistling. Look at the action word.",
+    "B": "'was' is right for one thing, the cooker. Check the word after it.",
+    "D": "'came' is fine: Imran arrived at one short moment. Look at 'whistle'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "We were making laddoos ___ the lights went off.",
+   "options": [
+    "when",
+    "while",
+    "during"
+   ],
+   "answer": "A",
+   "why": "The lights went off at one short moment and cut the laddoo making, so we put 'when' before it.",
+   "wrong": {
+    "B": "'while' goes before the long action (while we were making). Going off is short.",
+    "C": "'during' goes before a thing, like 'during Diwali', not before 'the lights went off'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Papa were frying pakoras while it was raining.",
+    "Papa was fry pakoras while it was raining.",
+    "Papa frying pakoras while it was raining.",
+    "Papa was frying pakoras while it was raining."
+   ],
+   "answer": "D",
+   "why": "Papa is one person, so we use 'was', and the '-ing' form shows it was going on: 'was frying'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. Papa is one person, so use 'was'.",
+    "B": "'was fry' is missing '-ing'. After 'was', say 'frying'.",
+    "C": "'Papa frying' has no 'was'. The '-ing' form needs 'was' before it."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence means the cooking was still going on when the guests arrived?",
+   "options": [
+    "Meera cooked biryani when the guests arrived.",
+    "Meera was cooking biryani when the guests arrived.",
+    "Meera had cooked biryani when the guests arrived."
+   ],
+   "answer": "B",
+   "why": "'Was cooking' shows an action in the middle of happening, so the biryani was not ready yet.",
+   "wrong": {
+    "A": "'cooked ... when the guests arrived' means she started cooking after they came.",
+    "C": "'had cooked' means the cooking was already finished before they came."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Ravi ___ the taste of the new masala, so he asked for more.",
+   "options": [
+    "liked",
+    "was liking",
+    "were liking"
+   ],
+   "answer": "A",
+   "why": "'Like' is a feeling, not an action going on, so we don't use '-ing'. We use the past form: 'liked'.",
+   "wrong": {
+    "B": "'like' is a feeling, not an action in progress, so we don't say 'was liking'.",
+    "C": "'were' is for 'you', 'we', 'they', and 'like' doesn't take '-ing' anyway. Say 'liked'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My phone ___ updating when the battery died.",
+   "options": [
+    "was",
+    "were",
+    "is"
+   ],
+   "answer": "A",
+   "why": "The update was going on when the battery died, and my phone is one thing, so we say 'was updating'.",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they' or more than one. My phone is one thing.",
+    "C": "'is' talks about now. 'Died' puts the story in the past."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "At 10 last night, Ananya and Kabir ___ an app for their project.",
+   "options": [
+    "were building",
+    "was building",
+    "are building"
+   ],
+   "answer": "A",
+   "why": "'At 10 last night' is a past moment, and Ananya and Kabir are two people, so we say 'were building'.",
+   "wrong": {
+    "B": "'was' is for one person. Ananya and Kabir are two, so use 'were'.",
+    "C": "'are building' means right now. 'Last night' needs the past."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Tenzin were watching a coding video when his mother called.",
+   "options": [
+    "Tenzin",
+    "were",
+    "watching",
+    "called"
+   ],
+   "answer": "B",
+   "why": "Tenzin is one person ('he'), so we say 'was', not 'were': Tenzin was watching.",
+   "wrong": {
+    "A": "'Tenzin' is fine: he is the one watching. Look at the word after his name.",
+    "C": "'watching' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'called' is fine: the call came at one short moment. Look at 'were'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ the AI tool was writing the summary, Fatima was making the slides.",
+   "options": [
+    "During",
+    "Meanwhile",
+    "While"
+   ],
+   "answer": "C",
+   "why": "Two long actions were going on at the same time, so we join them with 'while'.",
+   "wrong": {
+    "A": "'During' goes before a thing, like 'during the class', not before 'the AI tool was writing'.",
+    "B": "'Meanwhile' starts a new sentence. It can't join two parts the way 'while' does."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ you using the laptop when it suddenly shut down?",
+   "options": [
+    "Was",
+    "Were",
+    "Did"
+   ],
+   "answer": "B",
+   "why": "The question asks what was going on at a past moment, and 'you' always takes 'were': Were you using?",
+   "wrong": {
+    "A": "'Was' is for 'I', 'he', 'she', 'it'. With 'you', use 'Were'.",
+    "C": "'Did' goes with the simple form (Did you use?). With 'using', ask with 'Were'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The robot weren't moving when we tested it.",
+    "The robot wasn't move when we tested it.",
+    "The robot not moving when we tested it.",
+    "The robot wasn't moving when we tested it."
+   ],
+   "answer": "D",
+   "why": "The robot is one thing, so 'not' is 'wasn't', and the action word takes '-ing': 'wasn't moving'.",
+   "wrong": {
+    "A": "'weren't' is for 'you', 'we', 'they'. The robot is one thing: 'wasn't'.",
+    "B": "'wasn't move' is missing '-ing'. After 'wasn't', say 'moving'.",
+    "C": "'not moving' needs 'wasn't' before it. 'Not' can't work alone here."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? While I was download the game, the Wi-Fi stopped working.",
+   "options": [
+    "While",
+    "was",
+    "download",
+    "stopped"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was downloading'.",
+   "wrong": {
+    "A": "'While' is fine: it starts the long action. Look at the action word after 'was'.",
+    "B": "'was' is right with 'I'. The problem is the word after it.",
+    "D": "'stopped' is fine: the Wi-Fi stopped at one short moment. Check 'download'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence shows a long action cut by a short one?",
+   "options": [
+    "I was charging my phone when the power went off.",
+    "I charged my phone, and then the power went off.",
+    "I was charging my phone while my sister was sleeping."
+   ],
+   "answer": "A",
+   "why": "'Was charging' is the long action, and 'went off' is the short one that cut it.",
+   "wrong": {
+    "B": "'charged ... and then' shows two actions one after the other, not one cutting the other.",
+    "C": "This shows two long actions going on at the same time. Neither one cuts the other."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ for my turn when the HR manager called my name.",
+   "options": [
+    "were waiting",
+    "was waiting",
+    "am waiting"
+   ],
+   "answer": "B",
+   "why": "The waiting was going on when your name was called, and 'I' goes with 'was': 'was waiting'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. With 'I', use 'was'.",
+    "C": "'am waiting' means right now. 'Called' puts this in the past."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "When I arrived, the other candidates were ___ their résumés.",
+   "options": [
+    "check",
+    "checked",
+    "checking"
+   ],
+   "answer": "C",
+   "why": "After 'were', the action word takes '-ing' to show it was going on: 'were checking'.",
+   "wrong": {
+    "A": "'check' is the simple form. After 'were', use 'checking'.",
+    "B": "'checked' is already past. 'Were' shows the past, so use 'checking'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "What ___ you doing before you joined this company?",
+   "options": [
+    "were",
+    "was",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The question is about a time in the past, and 'you' takes 'were': What were you doing?",
+   "wrong": {
+    "B": "'was' is for 'I', 'he', 'she', 'it'. With 'you', use 'were'.",
+    "C": "'are' asks about now. 'Before you joined' is in the past."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? During I was speaking, one panel member was taking notes.",
+   "options": [
+    "During",
+    "speaking",
+    "member",
+    "taking"
+   ],
+   "answer": "A",
+   "why": "Before a full action like 'I was speaking', we use 'while'. 'During' goes before a thing: 'during the interview'.",
+   "wrong": {
+    "B": "'speaking' is fine: 'was speaking' shows the long action. Look at the first word.",
+    "C": "'member' is fine: one panel member takes 'was'. Check the first word.",
+    "D": "'taking' is fine: 'was taking' shows what was going on. Look at the first word."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She were answering a tough question when the lights went off.",
+    "She was answering a tough question when the lights went off.",
+    "She was answer a tough question when the lights went off.",
+    "She answering a tough question when the lights went off."
+   ],
+   "answer": "B",
+   "why": "She is one person, so the long action is 'was answering', and the short one is 'went off'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. She is one person: 'was'.",
+    "C": "'was answer' is missing '-ing'. After 'was', say 'answering'.",
+    "D": "'She answering' is missing 'was'. The '-ing' form needs 'was' before it."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "We ___ a group discussion when the fire alarm rang.",
+   "options": [
+    "were have",
+    "was having",
+    "were having"
+   ],
+   "answer": "C",
+   "why": "'We' is more than one, and the discussion was going on when the alarm rang, so we say 'were having'.",
+   "wrong": {
+    "A": "'were have' is missing '-ing'. After 'were', use 'having'.",
+    "B": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "I ___ the answer, but I was too nervous to say it.",
+   "options": [
+    "was knowing",
+    "knew",
+    "were knowing"
+   ],
+   "answer": "B",
+   "why": "'Know' is about what is in your mind, a state, not an action going on, so we use the past form: 'knew'.",
+   "wrong": {
+    "A": "'know' is a state, not an action in progress, so we don't say 'was knowing'.",
+    "C": "'were' is for 'you', 'we', 'they', and 'know' doesn't take '-ing' anyway. Say 'knew'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The interviewer was reading my résumé while I waiting.",
+    "The interviewer reading my résumé while I was waiting.",
+    "The interviewer were reading my résumé while I was waiting.",
+    "The interviewer was reading my résumé while I was waiting."
+   ],
+   "answer": "D",
+   "why": "Two actions were going on together, so both use 'was' with the '-ing' form: 'was reading', 'was waiting'.",
+   "wrong": {
+    "A": "'I waiting' is missing 'was'. Each long action needs 'was' or 'were'.",
+    "B": "'The interviewer reading' is missing 'was' before the '-ing' form.",
+    "C": "'were' is for more than one. The interviewer is one person: 'was'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "At 6 a.m. yesterday, the scientists at ISRO ___ the rocket closely.",
+   "options": [
+    "were watching",
+    "was watching",
+    "are watching"
+   ],
+   "answer": "A",
+   "why": "'At 6 a.m. yesterday' is a past moment, and the scientists are many, so we say 'were watching'.",
+   "wrong": {
+    "B": "'was' is for one person. The scientists are many, so use 'were'.",
+    "C": "'are watching' means right now. 'Yesterday' needs the past."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "It ___ heavily when the weather balloon went up.",
+   "options": [
+    "is raining",
+    "was raining",
+    "were raining"
+   ],
+   "answer": "B",
+   "why": "The rain was going on when the balloon went up, and 'it' takes 'was': it was raining.",
+   "wrong": {
+    "A": "'is raining' means right now. 'Went up' puts this in the past.",
+    "C": "'were' is for 'you', 'we', 'they'. 'It' takes 'was'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Lakshmi was ___ leaves under the microscope when the bell rang.",
+   "options": [
+    "studying",
+    "study",
+    "studied"
+   ],
+   "answer": "A",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was studying'.",
+   "wrong": {
+    "B": "'study' is the simple form. After 'was', use 'studying'.",
+    "C": "'studied' is already past. 'Was' shows the past, so use 'studying'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? While Joseph was mixing the chemicals, the teacher were watching him.",
+   "options": [
+    "While",
+    "mixing",
+    "were",
+    "watching"
+   ],
+   "answer": "C",
+   "why": "The teacher is one person, so we say 'was', not 'were': the teacher was watching.",
+   "wrong": {
+    "A": "'While' is fine: it joins two long actions. Look at the second half.",
+    "B": "'mixing' is fine: 'was mixing' shows what Joseph was doing. Look at the teacher's part.",
+    "D": "'watching' is fine: the '-ing' form is right. Check the word before it."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "During the eclipse, the sky ___ darker and darker.",
+   "options": [
+    "getting",
+    "were getting",
+    "was getting"
+   ],
+   "answer": "C",
+   "why": "The sky is one thing, and it was slowly changing, so we say 'was getting': the '-ing' form shows it going on.",
+   "wrong": {
+    "A": "'getting' alone can't be the action word. It needs 'was' before it: 'was getting'.",
+    "B": "'were' is for more than one. The sky is one thing: 'was'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Was the plants growing well before the hot weather came?",
+    "Were the plants growing well before the hot weather came?",
+    "Were the plants grow well before the hot weather came?"
+   ],
+   "answer": "B",
+   "why": "The plants are more than one, so the question starts with 'Were', then the '-ing' form: 'growing'.",
+   "wrong": {
+    "A": "'Was' is for one thing. The plants are many: 'Were'.",
+    "C": "'grow' is missing '-ing'. After 'Were the plants', say 'growing'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "When the comet appeared, everyone in the village ___ about it.",
+   "options": [
+    "was talking",
+    "were talking",
+    "talking"
+   ],
+   "answer": "A",
+   "why": "'Everyone' means each single person, so it works like 'he' or 'she' and takes 'was': 'was talking'.",
+   "wrong": {
+    "B": "'were' is for more than one, but 'everyone' works like one person: 'was'.",
+    "C": "'talking' alone can't be the action word. It needs 'was' before it."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? While we was looking at the stars, a shooting star flashed across the sky.",
+   "options": [
+    "While",
+    "was",
+    "looking",
+    "flashed"
+   ],
+   "answer": "B",
+   "why": "'We' is more than one, so we say 'were', not 'was': while we were looking.",
+   "wrong": {
+    "A": "'While' is fine: it starts the long action. Look at the word after 'we'.",
+    "C": "'looking' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'flashed' is fine: the shooting star was a short action. Look at 'was'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Rohan ___ in the nets when the coach called him.",
+   "options": [
+    "were batting",
+    "was batting",
+    "is batting"
+   ],
+   "answer": "B",
+   "why": "Rohan was in the middle of batting when the coach called, and he is one person: 'was batting'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. Rohan is one person: 'was'.",
+    "C": "'is batting' means right now. 'Called' puts this in the past."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The fans were ___ loudly when the last ball was bowled.",
+   "options": [
+    "shouting",
+    "shout",
+    "shouted"
+   ],
+   "answer": "A",
+   "why": "After 'were', the action word takes '-ing' to show it was going on: 'were shouting'.",
+   "wrong": {
+    "B": "'shout' is the simple form. After 'were', use 'shouting'.",
+    "C": "'shouted' is already past. 'Were' shows the past, so use 'shouting'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "We ___ gully cricket when the ball broke Sharma uncle's window.",
+   "options": [
+    "are playing",
+    "was playing",
+    "were playing"
+   ],
+   "answer": "C",
+   "why": "'We' is more than one, and the game was going on when the window broke, so we say 'were playing'.",
+   "wrong": {
+    "A": "'are playing' means right now. 'Broke' puts this in the past.",
+    "B": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The bowler was run in to bowl when it started to rain.",
+   "options": [
+    "bowler",
+    "was",
+    "run",
+    "started"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was running'.",
+   "wrong": {
+    "A": "'bowler' is fine: he is the one running in. Look at the action word.",
+    "B": "'was' is right for one bowler. Check the word after it.",
+    "D": "'started' is fine: the rain began at one moment. Look at 'run'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ the openers were batting, the other players were sitting in the dressing room.",
+   "options": [
+    "While",
+    "During",
+    "Meanwhile"
+   ],
+   "answer": "A",
+   "why": "Two long actions were going on at the same time, so we join them with 'while'.",
+   "wrong": {
+    "B": "'During' goes before a thing, like 'during the match', not before 'the openers were batting'.",
+    "C": "'Meanwhile' starts a new sentence. It can't join two parts the way 'while' does."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The umpire weren't looking when the ball hit the pad.",
+    "The umpire wasn't look when the ball hit the pad.",
+    "The umpire not looking when the ball hit the pad.",
+    "The umpire wasn't looking when the ball hit the pad."
+   ],
+   "answer": "D",
+   "why": "The umpire is one person, so 'not' is 'wasn't', followed by the '-ing' form: 'wasn't looking'.",
+   "wrong": {
+    "A": "'weren't' is for 'you', 'we', 'they'. The umpire is one person: 'wasn't'.",
+    "B": "'wasn't look' is missing '-ing'. After 'wasn't', say 'looking'.",
+    "C": "'not looking' needs 'wasn't' before it. 'Not' can't work alone here."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "The batter was running for a second run when the fielder ___ the stumps.",
+   "options": [
+    "was hitting",
+    "hit",
+    "hitting"
+   ],
+   "answer": "B",
+   "why": "Hitting the stumps happened in one short moment and cut the run, so it takes the past form: 'hit'.",
+   "wrong": {
+    "A": "'was hitting' shows a long action. Hitting the stumps is quick, so use 'hit'.",
+    "C": "'hitting' alone can't be the action word. The short action needs 'hit'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which sentence means the rain began in the middle of the match?",
+   "options": [
+    "It rained when the match started.",
+    "It started raining while the match was going on.",
+    "The match started after it rained."
+   ],
+   "answer": "B",
+   "why": "'Was going on' shows the match was already in progress, and 'started raining' is the short action in the middle.",
+   "wrong": {
+    "A": "'rained when the match started' means the rain came right at the start.",
+    "C": "'started after it rained' means the rain came first, before the match."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "At midnight last night, the boys in Room 12 ___ for their Physics exam.",
+   "options": [
+    "were studying",
+    "was studying",
+    "are studying"
+   ],
+   "answer": "A",
+   "why": "'At midnight last night' is a past moment, and the boys are more than one, so we say 'were studying'.",
+   "wrong": {
+    "B": "'was' is for one person. The boys are many, so use 'were'.",
+    "C": "'are studying' means right now. 'Last night' needs the past."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Sana ___ her lunch in the canteen when her friends came in.",
+   "options": [
+    "eating",
+    "was eating",
+    "were eating"
+   ],
+   "answer": "B",
+   "why": "Sana was in the middle of eating when her friends came, and she is one person: 'was eating'.",
+   "wrong": {
+    "A": "'eating' alone can't be the action word. It needs 'was' before it: 'was eating'.",
+    "C": "'were' is for 'you', 'we', 'they'. Sana is one person: 'was'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? The professor was explain the topic when my phone rang.",
+   "options": [
+    "professor",
+    "was",
+    "explain",
+    "rang"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was explaining'.",
+   "wrong": {
+    "A": "'professor' is fine: this is the person explaining. Look at the action word.",
+    "B": "'was' is right for one professor. Check the word after it.",
+    "D": "'rang' is fine: the phone rang at one short moment. Look at 'explain'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Harpreet ___ attention when the teacher asked her a question.",
+   "options": [
+    "wasn't paying",
+    "weren't paying",
+    "didn't paying"
+   ],
+   "answer": "A",
+   "why": "Harpreet is one person, so 'not' is 'wasn't', followed by the '-ing' form: 'wasn't paying'.",
+   "wrong": {
+    "B": "'weren't' is for 'you', 'we', 'they'. Harpreet is one person: 'wasn't'.",
+    "C": "'didn't' goes with the simple form ('didn't pay'), never with 'paying'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We were decorating the hall for the fest when it was start raining.",
+    "We decorating the hall for the fest when it started raining.",
+    "We was decorating the hall for the fest when it started raining.",
+    "We were decorating the hall for the fest when it started raining."
+   ],
+   "answer": "D",
+   "why": "Decorating was the long action ('were decorating'), and the rain came at one moment: 'started', the past form.",
+   "wrong": {
+    "A": "'was start' can't sit together. The short action needs the past form: 'started'.",
+    "B": "'We decorating' is missing 'were'. The '-ing' form needs 'were' before it.",
+    "C": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Joseph hurt his leg while he ___ for the college race.",
+   "options": [
+    "were practising",
+    "practising",
+    "was practising"
+   ],
+   "answer": "C",
+   "why": "'While' goes with the long action, and Joseph is one person, so we say 'was practising'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. Joseph is one person: 'was'.",
+    "B": "'practising' alone can't be the action word. It needs 'was' before it."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "What ___ Aarav doing when the fire alarm went off?",
+   "options": [
+    "was",
+    "were",
+    "did"
+   ],
+   "answer": "A",
+   "why": "The question asks what Aarav was in the middle of doing, and he is one person: What was he doing?",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they'. Aarav is one person: 'was'.",
+    "C": "'did' goes with the simple form (What did he do?). With 'doing', ask with 'was'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Ravi: 'Why didn't you answer my call?' Which reply fits best?",
+   "options": [
+    "Sorry, I attend a lecture.",
+    "Sorry, I was attending a lecture.",
+    "Sorry, I were attending a lecture."
+   ],
+   "answer": "B",
+   "why": "The call came at a past moment while the lecture was going on, so we use 'was attending'.",
+   "wrong": {
+    "A": "'attend' is for habits now. The call came at a past moment.",
+    "C": "'were' is for 'you', 'we', 'they'. With 'I', use 'was': 'was attending'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Rahul ___ an email to the client when the internet went down.",
+   "options": [
+    "was writing",
+    "were writing",
+    "is writing"
+   ],
+   "answer": "A",
+   "why": "Rahul was in the middle of writing when the internet went down, and he is one person: 'was writing'.",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they'. Rahul is one person: 'was'.",
+    "C": "'is writing' means right now. 'Went down' puts this in the past."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "At 3 p.m. yesterday, Divya and I ___ in the conference room.",
+   "options": [
+    "were sitting",
+    "was sitting",
+    "sitting"
+   ],
+   "answer": "A",
+   "why": "Divya and I are two people ('we'), and this was going on at 3 p.m. yesterday, so we say 'were sitting'.",
+   "wrong": {
+    "B": "'was' is for one person. Divya and I are two, so use 'were'.",
+    "C": "'sitting' alone can't be the action word. It needs 'were' before it."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The printer was ___ the reports when the paper got stuck.",
+   "options": [
+    "printed",
+    "print",
+    "printing"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was printing'.",
+   "wrong": {
+    "A": "'printed' is already past. 'Was' shows the past, so use 'printing'.",
+    "B": "'print' is the simple form. After 'was', use 'printing'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? You was talking on mute during the whole meeting!",
+   "options": [
+    "You",
+    "was",
+    "talking",
+    "during"
+   ],
+   "answer": "B",
+   "why": "'You' always takes 'were' in the past, even for one person: you were talking.",
+   "wrong": {
+    "A": "'You' is fine: it is the person talking. Look at the word after it.",
+    "C": "'talking' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'during' is fine here: it goes before a thing, the meeting. Look at 'was'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The boss came in ___ we were discussing the new project.",
+   "options": [
+    "while",
+    "during",
+    "meanwhile"
+   ],
+   "answer": "A",
+   "why": "'We were discussing' is a long action with a person and a verb, so we put 'while' before it.",
+   "wrong": {
+    "B": "'during' goes before a thing, like 'during the meeting', not before 'we were discussing'.",
+    "C": "'meanwhile' starts a new sentence. It can't join two parts the way 'while' does."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Were Aarav working late when you left the office?",
+    "Was Aarav work late when you left the office?",
+    "Did Aarav working late when you left the office?",
+    "Was Aarav working late when you left the office?"
+   ],
+   "answer": "D",
+   "why": "Aarav is one person, so the question starts with 'Was', then the '-ing' form: Was Aarav working?",
+   "wrong": {
+    "A": "'Were' is for 'you', 'we', 'they'. Aarav is one person: 'Was'.",
+    "B": "'work' is missing '-ing'. After 'Was Aarav', say 'working'.",
+    "C": "'Did' goes with the simple form (Did he work?), not with 'working'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "I ___ a quieter desk, so I asked my manager to move me.",
+   "options": [
+    "was needing",
+    "needed",
+    "were needing"
+   ],
+   "answer": "B",
+   "why": "'Need' is a state, not an action going on, so we don't use '-ing'. We use the past form: 'needed'.",
+   "wrong": {
+    "A": "'need' is a state, not an action in progress, so we don't say 'was needing'.",
+    "C": "'were' is for 'you', 'we', 'they', and 'need' doesn't take '-ing' anyway. Say 'needed'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence shows two actions going on at the same time?",
+   "options": [
+    "Priya typed the report, and then Imran checked the figures.",
+    "Priya was typing the report when Imran called her.",
+    "Priya was typing the report while Imran was checking the figures."
+   ],
+   "answer": "C",
+   "why": "Both parts use 'was' with the '-ing' form, and 'while' joins them, so they were happening together.",
+   "wrong": {
+    "A": "'typed ... and then' shows one action after the other, not at the same time.",
+    "B": "'called' is a short action that cut her typing. It was not going on at the same time."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We ___ a horror film when the lights suddenly went off.",
+   "options": [
+    "was watching",
+    "are watching",
+    "were watching"
+   ],
+   "answer": "C",
+   "why": "'We' is more than one, and the film was playing when the lights went off, so we say 'were watching'.",
+   "wrong": {
+    "A": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'.",
+    "B": "'are watching' means right now. 'Went off' puts this in the past."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Ananya was ___ an old film song when I called her.",
+   "options": [
+    "sing",
+    "singing",
+    "sang"
+   ],
+   "answer": "B",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was singing'.",
+   "wrong": {
+    "A": "'sing' is the simple form. After 'was', use 'singing'.",
+    "C": "'sang' is already past. 'Was' shows the past, so use 'singing'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "At 9 last night, my sister ___ a new web series on her phone.",
+   "options": [
+    "was watching",
+    "were watching",
+    "watching"
+   ],
+   "answer": "A",
+   "why": "'At 9 last night' is a past moment, and my sister is one person, so we say 'was watching'.",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they'. My sister is one person: 'was'.",
+    "C": "'watching' alone can't be the action word. It needs 'was' before it."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The actors was rehearsing their lines when the director arrived.",
+   "options": [
+    "actors",
+    "was",
+    "rehearsing",
+    "arrived"
+   ],
+   "answer": "B",
+   "why": "The actors are more than one, so we say 'were', not 'was': the actors were rehearsing.",
+   "wrong": {
+    "A": "'actors' is fine: they are the ones rehearsing. Look at the word after it.",
+    "C": "'rehearsing' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'arrived' is fine: the director came at one short moment. Look at 'was'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My phone rang ___ the movie, and everyone looked at me.",
+   "options": [
+    "while",
+    "during",
+    "when"
+   ],
+   "answer": "B",
+   "why": "'The movie' is a thing, not a full action with a verb, so we use 'during': during the movie.",
+   "wrong": {
+    "A": "'while' needs a full action after it, like 'while the movie was playing'.",
+    "C": "'when' needs a full action after it, like 'when the movie started'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ishaan weren't enjoying the film, so he left halfway.",
+    "Ishaan wasn't enjoy the film, so he left halfway.",
+    "Ishaan not enjoying the film, so he left halfway.",
+    "Ishaan wasn't enjoying the film, so he left halfway."
+   ],
+   "answer": "D",
+   "why": "Ishaan is one person, so 'not' is 'wasn't', followed by the '-ing' form: 'wasn't enjoying'.",
+   "wrong": {
+    "A": "'weren't' is for 'you', 'we', 'they'. Ishaan is one person: 'wasn't'.",
+    "B": "'wasn't enjoy' is missing '-ing'. After 'wasn't', say 'enjoying'.",
+    "C": "'not enjoying' needs 'wasn't' before it. 'Not' can't work alone here."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "The heroine was crying in the rain when the hero ___ with an umbrella.",
+   "options": [
+    "arrived",
+    "was arriving",
+    "arriving"
+   ],
+   "answer": "A",
+   "why": "The hero's arrival was a short action that came in the middle of her crying, so use the past form: 'arrived'.",
+   "wrong": {
+    "B": "'was arriving' shows a long action. Arriving here is one moment, so use 'arrived'.",
+    "C": "'arriving' alone can't be the action word. The short action needs 'arrived'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I wasn't understanding the ending, so I watched it again.",
+    "I weren't understand the ending, so I watched it again.",
+    "I didn't understand the ending, so I watched it again."
+   ],
+   "answer": "C",
+   "why": "'Understand' is about the mind, a state, not an action going on, so we say 'didn't understand'.",
+   "wrong": {
+    "A": "'understand' is a state of the mind, so we don't say 'wasn't understanding'.",
+    "B": "'weren't understand' mixes two forms, and 'weren't' is not for I. Say 'didn't understand'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We ___ through the Western Ghats when the train stopped in a tunnel.",
+   "options": [
+    "were travelling",
+    "was travelling",
+    "are travelling"
+   ],
+   "answer": "A",
+   "why": "'We' is more than one, and the journey was going on when the train stopped, so we say 'were travelling'.",
+   "wrong": {
+    "B": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'.",
+    "C": "'are travelling' means right now. 'Stopped' puts this in the past."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Tenzin was ___ his bag when the taxi arrived.",
+   "options": [
+    "packed",
+    "pack",
+    "packing"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was packing'.",
+   "wrong": {
+    "A": "'packed' is already past. 'Was' shows the past, so use 'packing'.",
+    "B": "'pack' is the simple form. After 'was', use 'packing'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "At 5 a.m. yesterday, Meera ___ for the bus to Shimla.",
+   "options": [
+    "is waiting",
+    "was waiting",
+    "were waiting"
+   ],
+   "answer": "B",
+   "why": "'At 5 a.m. yesterday' is a past moment, and Meera is one person, so we say 'was waiting'.",
+   "wrong": {
+    "A": "'is waiting' means right now. 'Yesterday' needs the past.",
+    "C": "'were' is for 'you', 'we', 'they'. Meera is one person: 'was'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? It were snowing heavily when we reached Manali.",
+   "options": [
+    "It",
+    "were",
+    "snowing",
+    "reached"
+   ],
+   "answer": "B",
+   "why": "For weather we use 'it', which works like one thing, so 'it' takes 'was', not 'were': it was snowing.",
+   "wrong": {
+    "A": "'It' is fine: it talks about the weather. Look at the word after it.",
+    "C": "'snowing' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'reached' is fine: we arrived at one moment. Look at 'were'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "What ___ your parents doing when you called them from Goa?",
+   "options": [
+    "did",
+    "was",
+    "were"
+   ],
+   "answer": "C",
+   "why": "Your parents are two people, and the question asks what was going on, so we use 'were': What were they doing?",
+   "wrong": {
+    "A": "'did' goes with the simple form (What did they do?). With 'doing', use 'were'.",
+    "B": "'was' is for one person. Your parents are two: 'were'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "While we were climb to the temple, it started to rain.",
+    "While we climbing to the temple, it started to rain.",
+    "While we were climbing to the temple, it was start to rain.",
+    "While we were climbing to the temple, it started to rain."
+   ],
+   "answer": "D",
+   "why": "The climb was the long action ('were climbing'), and the rain began at one moment: 'started'.",
+   "wrong": {
+    "A": "'were climb' is missing '-ing'. After 'were', say 'climbing'.",
+    "B": "'we climbing' is missing 'were'. The '-ing' form needs 'were' before it.",
+    "C": "'was start' can't sit together. The short action needs the past form: 'started'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "The guide was telling us about the fort when suddenly a monkey ___ my sunglasses.",
+   "options": [
+    "grabbed",
+    "was grabbing",
+    "grab"
+   ],
+   "answer": "A",
+   "why": "The monkey's grab was one quick action that cut the guide's story, so use the past form: 'grabbed'.",
+   "wrong": {
+    "B": "'was grabbing' shows a long action. A grab is quick, so use 'grabbed'.",
+    "C": "'grab' is the simple form, for now. The story is in the past: 'grabbed'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which question asks what was going on at a past moment?",
+   "options": [
+    "What did you do in Jaipur?",
+    "What were you doing in Jaipur at 8 last night?",
+    "What do you do in Jaipur?"
+   ],
+   "answer": "B",
+   "why": "'Were you doing' with 'at 8 last night' asks what was in progress at that past moment.",
+   "wrong": {
+    "A": "'What did you do' asks about finished actions, not what was going on at one moment.",
+    "C": "'What do you do' asks about a habit or job now."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Riya ___ for vegetables at the market when she lost her purse.",
+   "options": [
+    "was shopping",
+    "were shopping",
+    "is shopping"
+   ],
+   "answer": "A",
+   "why": "Riya was in the middle of shopping when she lost her purse, and she is one person: 'was shopping'.",
+   "wrong": {
+    "B": "'were' is for 'you', 'we', 'they'. Riya is one person: 'was'.",
+    "C": "'is shopping' means right now. 'Lost' puts this in the past."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My parents were ___ about the monthly budget when I came home.",
+   "options": [
+    "talk",
+    "talking",
+    "talked"
+   ],
+   "answer": "B",
+   "why": "After 'were', the action word takes '-ing' to show it was going on: 'were talking'.",
+   "wrong": {
+    "A": "'talk' is the simple form. After 'were', use 'talking'.",
+    "C": "'talked' is already past. 'Were' shows the past, so use 'talking'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "At 11 last night, we ___ prices on a shopping app.",
+   "options": [
+    "comparing",
+    "was comparing",
+    "were comparing"
+   ],
+   "answer": "C",
+   "why": "'At 11 last night' is a past moment, and 'we' is more than one, so we say 'were comparing'.",
+   "wrong": {
+    "A": "'comparing' alone can't be the action word. It needs 'were' before it.",
+    "B": "'was' is for 'I', 'he', 'she', 'it'. With 'we', use 'were'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The shopkeeper was count the money when the UPI payment came through.",
+   "options": [
+    "shopkeeper",
+    "was",
+    "count",
+    "came"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was counting'.",
+   "wrong": {
+    "A": "'shopkeeper' is fine: he is the one counting. Look at the action word.",
+    "B": "'was' is right for one shopkeeper. Check the word after it.",
+    "D": "'came' is fine: the payment came at one short moment. Look at 'count'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "___ you bargaining with the shopkeeper when I saw you at the market?",
+   "options": [
+    "Were",
+    "Was",
+    "Did"
+   ],
+   "answer": "A",
+   "why": "'You' always takes 'were' in the past, and bargaining has '-ing', so the question starts with 'Were'.",
+   "wrong": {
+    "B": "'Was' is for 'I', 'he', 'she', 'it'. With 'you', use 'Were'.",
+    "C": "'Did' goes with the simple form (Did you bargain?), not with 'bargaining'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The children wasn't listening when the shopkeeper told the price.",
+    "The children weren't listen when the shopkeeper told the price.",
+    "The children didn't listening when the shopkeeper told the price.",
+    "The children weren't listening when the shopkeeper told the price."
+   ],
+   "answer": "D",
+   "why": "The children are more than one, so 'not' is 'weren't', followed by the '-ing' form: 'weren't listening'.",
+   "wrong": {
+    "A": "'wasn't' is for one person. The children are many: 'weren't'.",
+    "B": "'weren't listen' is missing '-ing'. After 'weren't', say 'listening'.",
+    "C": "'didn't' goes with the simple form ('didn't listen'), never with 'listening'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "I ___ enough money for the ticket, so I borrowed some from Ravi.",
+   "options": [
+    "didn't have",
+    "wasn't having",
+    "weren't having"
+   ],
+   "answer": "A",
+   "why": "'Have' here means owning something, a state, not an action going on, so we say 'didn't have'.",
+   "wrong": {
+    "B": "'have' for owning things is a state, so we don't say 'wasn't having'.",
+    "C": "'weren't' is for 'you', 'we', 'they', and 'owning' doesn't take '-ing'. Say 'didn't have'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence means Priya was in the middle of paying when the app crashed?",
+   "options": [
+    "Priya paid after the app crashed.",
+    "Priya was paying when the app crashed.",
+    "Priya paid, and then the app crashed."
+   ],
+   "answer": "B",
+   "why": "'Was paying' shows she was in the middle of it, and 'crashed' is the short action that cut it.",
+   "wrong": {
+    "A": "'paid after the app crashed' means the crash came first and the payment later.",
+    "C": "'paid, and then' means the payment was finished before the crash."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Arjun ___ on the treadmill when he felt a pain in his knee.",
+   "options": [
+    "is running",
+    "was running",
+    "were running"
+   ],
+   "answer": "B",
+   "why": "Arjun was in the middle of running when the pain came, and he is one person: 'was running'.",
+   "wrong": {
+    "A": "'is running' means right now. 'Felt' puts this in the past.",
+    "C": "'were' is for 'you', 'we', 'they'. Arjun is one person: 'was'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "At 6 yesterday morning, my grandparents ___ yoga in the park.",
+   "options": [
+    "were doing",
+    "was doing",
+    "doing"
+   ],
+   "answer": "A",
+   "why": "'At 6 yesterday morning' is a past moment, and my grandparents are two people, so we say 'were doing'.",
+   "wrong": {
+    "B": "'was' is for one person. My grandparents are two: 'were'.",
+    "C": "'doing' alone can't be the action word. It needs 'were' before it."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Fatima was ___ when the doctor came into the room.",
+   "options": [
+    "sleep",
+    "slept",
+    "sleeping"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was sleeping'.",
+   "wrong": {
+    "A": "'sleep' is the simple form. After 'was', use 'sleeping'.",
+    "B": "'slept' is already past. 'Was' shows the past, so use 'sleeping'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The patients was waiting outside the clinic when it opened.",
+   "options": [
+    "patients",
+    "was",
+    "waiting",
+    "opened"
+   ],
+   "answer": "B",
+   "why": "The patients are more than one, so we say 'were', not 'was': the patients were waiting.",
+   "wrong": {
+    "A": "'patients' is fine: they are the ones waiting. Look at the word after it.",
+    "C": "'waiting' is fine: the '-ing' form shows it was going on. Check the word before it.",
+    "D": "'opened' is fine: the clinic opened at one moment. Look at 'was'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I ___ well, so I stayed home from the gym.",
+   "options": [
+    "wasn't feeling",
+    "weren't feeling",
+    "wasn't feel"
+   ],
+   "answer": "A",
+   "why": "With 'I', 'not' is 'wasn't', and the '-ing' form shows how you were at that time: 'wasn't feeling'.",
+   "wrong": {
+    "B": "'weren't' is for 'you', 'we', 'they'. With 'I', use 'wasn't'.",
+    "C": "'wasn't feel' is missing '-ing'. After 'wasn't', say 'feeling'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "While Joseph lifting weights, his friend was counting the reps.",
+    "While Joseph was lifting weights, his friend were counting the reps.",
+    "During Joseph was lifting weights, his friend was counting the reps.",
+    "While Joseph was lifting weights, his friend was counting the reps."
+   ],
+   "answer": "D",
+   "why": "Two long actions happened together, so 'while' joins them, and each one-person part uses 'was' with '-ing'.",
+   "wrong": {
+    "A": "'Joseph lifting' is missing 'was'. The '-ing' form needs 'was' before it.",
+    "B": "'were' is for more than one. His friend is one person: 'was'.",
+    "C": "'During' goes before a thing, like 'during the workout'. Before a full action, use 'while'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which sentence means Rohit hurt himself in the middle of his workout?",
+   "options": [
+    "Rohit was working out when he hurt his back.",
+    "Rohit hurt his back after he finished his workout.",
+    "Rohit hurt his back, and then he worked out."
+   ],
+   "answer": "A",
+   "why": "'Was working out' shows the workout was going on, and 'hurt' is the short action in the middle of it.",
+   "wrong": {
+    "B": "'after he finished' means the workout was over before he got hurt.",
+    "C": "'and then he worked out' means he got hurt first, then exercised."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? While I was swim in the pool, my coach was timing me.",
+   "options": [
+    "While",
+    "was",
+    "swim",
+    "timing"
+   ],
+   "answer": "C",
+   "why": "After 'was', the action word needs '-ing' to show it was going on: 'was swimming', with a double 'm'.",
+   "wrong": {
+    "A": "'While' is fine: it joins two long actions. Look at the action word after 'was'.",
+    "B": "'was' is right with 'I'. Check the word after it.",
+    "D": "'timing' is fine: 'was timing' shows the coach's long action. Look at 'swim'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers ___ rice when the monsoon rain began.",
+   "options": [
+    "were planting",
+    "was planting",
+    "are planting"
+   ],
+   "answer": "A",
+   "why": "The planting was going on when the rain began, and the farmers are many, so we say 'were planting'.",
+   "wrong": {
+    "B": "'was' is for one person. The farmers are many: 'were'.",
+    "C": "'are planting' means right now. 'Began' puts this in the past."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Dadaji was ___ the cows when the tractor arrived.",
+   "options": [
+    "milk",
+    "milking",
+    "milked"
+   ],
+   "answer": "B",
+   "why": "After 'was', the action word takes '-ing' to show it was going on: 'was milking'.",
+   "wrong": {
+    "A": "'milk' is the simple form. After 'was', use 'milking'.",
+    "C": "'milked' is already past. 'Was' shows the past, so use 'milking'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "At sunrise yesterday, Lakshmi ___ water from the well.",
+   "options": [
+    "were carrying",
+    "carrying",
+    "was carrying"
+   ],
+   "answer": "C",
+   "why": "'At sunrise yesterday' is a past moment, and Lakshmi is one person, so we say 'was carrying'.",
+   "wrong": {
+    "A": "'were' is for 'you', 'we', 'they'. Lakshmi is one person: 'was'.",
+    "B": "'carrying' alone can't be the action word. It needs 'was' before it."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The children were play near the pond when the buffalo walked in.",
+   "options": [
+    "children",
+    "were",
+    "play",
+    "walked"
+   ],
+   "answer": "C",
+   "why": "After 'were', the action word needs '-ing' to show it was going on: 'were playing'.",
+   "wrong": {
+    "A": "'children' is fine: they are the ones playing. Look at the action word.",
+    "B": "'were' is right for the children, more than one. Check the word after it.",
+    "D": "'walked' is fine: the buffalo came in at one moment. Look at 'play'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "What ___ the panchayat members discussing when you reached the meeting?",
+   "options": [
+    "was",
+    "were",
+    "did"
+   ],
+   "answer": "B",
+   "why": "The panchayat members are more than one, and the question asks what was going on: were they discussing?",
+   "wrong": {
+    "A": "'was' is for one person. The members are many: 'were'.",
+    "C": "'did' goes with the simple form (What did they discuss?), not with 'discussing'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "It were raining all night, and the farmers were sleeping peacefully.",
+    "It was raining all night, and the farmers was sleeping peacefully.",
+    "It was rain all night, and the farmers were sleeping peacefully.",
+    "It was raining all night, and the farmers were sleeping peacefully."
+   ],
+   "answer": "D",
+   "why": "'It' takes 'was' and the farmers take 'were', and both long actions use the '-ing' form: 'was raining', 'were sleeping'.",
+   "wrong": {
+    "A": "'It were' doesn't fit. It is one thing, so use 'was'.",
+    "B": "'the farmers was' doesn't fit. The farmers are many: 'were'.",
+    "C": "'was rain' is missing '-ing'. After 'was', say 'raining'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Ramesh was ploughing the field when the tractor's wheel suddenly ___ off.",
+   "options": [
+    "was coming",
+    "came",
+    "coming"
+   ],
+   "answer": "B",
+   "why": "The wheel came off in one short moment and cut the ploughing, so use the past form: 'came'.",
+   "wrong": {
+    "A": "'was coming' shows a long action. A wheel coming off is sudden: 'came'.",
+    "C": "'coming' alone can't be the action word. The short action needs 'came'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? During we were walking to the fair, it began to rain.",
+   "options": [
+    "During",
+    "were",
+    "walking",
+    "began"
+   ],
+   "answer": "A",
+   "why": "Before a full action like 'we were walking', use 'while'. 'During' goes before a thing: 'during the fair'.",
+   "wrong": {
+    "B": "'were' is right with 'we'. Look at the first word.",
+    "C": "'walking' is fine: 'were walking' is the long action. Look at the first word.",
+    "D": "'began' is fine: the rain started at one moment. Look at the first word."
+   }
+  }
+ ]
+}

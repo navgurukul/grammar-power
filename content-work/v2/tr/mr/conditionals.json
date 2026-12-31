@@ -1,0 +1,851 @@
+{
+ "title": "If वाक्यं (Conditionals)",
+ "lesson": {
+  "1": "एक गोष्ट दुसऱ्या गोष्टीवर अवलंबून असते, हे सांगायला 'if' वापरतात. जे नेहमी खरं असतं (facts, science, rules), तिथे दोन्ही भागांत present येतो: If you heat ice, it melts. 'if' चा भाग नंतरही येऊ शकतो: Ice melts if you heat it.",
+  "2": "जी गोष्ट पुढे खरंच घडू शकते, तिथे 'if' नंतर present, आणि दुसऱ्या भागात 'will': If it rains tomorrow, we 'will' stay at home. future चा अर्थ असला तरी 'if' नंतर will वापरू नका.",
+  "3": "if नंतर present (it rains, you study, she calls), दुसऱ्या भागात will (we will stay, you will pass, I will answer): If you study every day, you will pass.",
+  "4": "जी गोष्ट आत्ता फक्त कल्पना आहे किंवा घडण्याची शक्यता कमी आहे, तिथे 'if' नंतर past form ('had', 'knew', 'lived'), आणि दुसऱ्या भागात 'would': If I had a car, I would drive to Goa (पण माझ्याकडे car नाही). सगळ्यांसाठी 'were' वापरा: If I were you, I would rest.",
+  "5": "if नंतर had, knew, were असं past form, दुसऱ्या भागात would buy, would tell, would go: If I knew her number, I would call her.",
+  "6": "भूतकाळात जी गोष्ट घडलीच नाही, तिथे 'if' नंतर 'had' आणि third form ('studied', 'left', 'gone'), आणि दुसऱ्या भागात 'would have' आणि third form: If Arjun had studied, he would have passed (त्याने अभ्यास केला नाही, आणि तो fail झाला).",
+  "7": "if नंतर had studied, had left; दुसऱ्या भागात would have passed, would have caught: If we had left earlier, we would have caught the train.",
+  "8": "बर्फ गरम केला, तर तो वितळतो.",
+  "9": "उद्या पाऊस पडला, तर आम्ही घरीच राहू.",
+  "10": "माझ्याकडे गाडी असती, तर मी गाडी चालवत गोव्याला गेलो असतो.",
+  "11": "अर्जुनने अभ्यास केला असता, तर तो परीक्षेत पास झाला असता.",
+  "12": "ट्रेन उशिरा आली, तर मी तुला फोन करीन.",
+  "13": "आपण 'जर मी जाईन' असं बोलतो, म्हणून 'If I will go' म्हणणं सोपं वाटतं. English मध्ये 'if' नंतर 'will' येत नाही: 'If I go, I will tell you' म्हणा, 'If I will go' नाही.",
+  "14": "'if' च्या भागात 'would' कधीच वापरू नका. 'If I had known, I would have come' म्हणा, 'If I would have known' नाही. सल्ला देताना 'If I were you, I would...' म्हणा."
+ },
+ "questions": {
+  "1": {
+   "why": "हे science मधलं नेहमी खरं असणारं fact आहे, म्हणून दोन्ही भागांत present: you heat, it boils.",
+   "wrong": {
+    "A": "'boiled' हे past form आहे. नेहमी खरं असणारं fact present मध्येच राहतं: 'boils'.",
+    "C": "'would boil' काल्पनिक गोष्टींसाठी असतं. पाणी खरंच दर वेळी 100°C ला उकळतं.",
+    "D": "'will boiled' चालत नाही: 'will' नंतर simple form येतं. fact साठी फक्त 'boils' म्हणा."
+   }
+  },
+  "2": {
+   "why": "'Tomorrow' पुढे खरंच घडू शकणारी गोष्ट दाखवतो, म्हणून 'if it rains' नंतर दुसऱ्या भागात 'will': we will stay.",
+   "wrong": {
+    "A": "'staying' आधी 'are' किंवा 'will be' लागतं. एकटं ते verb होऊ शकत नाही.",
+    "B": "'stayed' हे past form आहे, पण 'tomorrow' पुढचा आहे. 'will stay' म्हणा.",
+    "D": "'would have stayed' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे. उद्याचा पाऊस अजून खरी शक्यता आहे."
+   }
+  },
+  "3": {
+   "why": "दुसऱ्या भागात 'will pass' आहे, म्हणजे ही पुढची खरी शक्यता आहे. 'if' नंतर present, आणि Riya म्हणजे 'she': 'studies'.",
+   "wrong": {
+    "A": "'study' ला '-s' नाही, पण Riya एक मुलगी ('she') आहे. 'if' नंतर 'studies' म्हणा.",
+    "C": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If Riya studies' म्हणा.",
+    "D": "'studied' 'would' बरोबर येतं (If she studied, she would pass). इथे दुसऱ्या भागात 'will' आहे."
+   }
+  },
+  "4": {
+   "why": "ही पुढची खरी शक्यता आहे: 'if' नंतर present ('I see'), आणि दुसऱ्या भागात 'will' ('I will tell').",
+   "wrong": {
+    "B": "'If I will see' मध्ये 'if' नंतर 'will' आहे. आपण 'जर दिसला तर सांगेन' म्हणतो, पण English मध्ये 'If I see'.",
+    "C": "'saw' 'would' बरोबर येतं, 'will' बरोबर नाही. खऱ्या शक्यतेसाठी 'If I see ... I will tell' म्हणा.",
+    "D": "'would' नंतर verb simple राहतं ('tell'), 'told' नाही. आणि 'If I see' बरोबर 'will' येतं."
+   }
+  },
+  "5": {
+   "why": "'I would buy' काल्पनिक गोष्ट दाखवतं, म्हणून 'if' च्या भागात past form: 'If I had'.",
+   "wrong": {
+    "A": "'have' 'will' बरोबर येतं (If I have money, I will buy). 'would' बरोबर 'had' वापरा.",
+    "C": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'would' आहे, म्हणून 'had' म्हणा.",
+    "D": "'would' 'if' च्या भागात कधीच येत नाही. 'would' दुसऱ्या भागासाठी ठेवा: I would buy."
+   }
+  },
+  "6": {
+   "why": "'If I were you' मध्ये आपण स्वतःला दुसरा समजून सल्ला देतो, म्हणून दुसऱ्या भागात 'would': I would go.",
+   "wrong": {
+    "A": "'will go' खऱ्या plans साठी असतं. 'If I were you' काल्पनिक आहे, म्हणून 'would' वापरा.",
+    "B": "'went' हे past form आहे. 'If I were you' नंतर सल्ल्याच्या भागात 'would go' लागतं.",
+    "C": "इथे एकटं 'go' सल्ला देत नाही. 'If I were you' नंतर I would go म्हणा."
+   }
+  },
+  "7": {
+   "why": "English मध्ये 'if' नंतर 'will' येत नाही, पुढच्या गोष्टीसाठीही नाही. 'If you come early' म्हणा.",
+   "wrong": {
+    "B": "'come' बरोबर आहे: 'if' नंतर present येतो. अडचण त्याच्या आधीच्या जास्तीच्या word मध्ये आहे.",
+    "C": "'can' दुसऱ्या भागात बरोबर आहे: we can leave. 'you' नंतरचा word बघा.",
+    "D": "'leave' 'can' नंतर बरोबर आहे. 'if' चा भाग बघा: 'you' नंतर काय येतं?"
+   }
+  },
+  "8": {
+   "why": "'Had left' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून दुसऱ्या भागात 'would have' आणि third form: 'would have caught'.",
+   "wrong": {
+    "A": "'would catch' आत्ताच्या कल्पनेसाठी आहे. उशिरा निघणं भूतकाळात झालं, म्हणून 'would have caught' म्हणा.",
+    "C": "'will catch' पुढच्या खऱ्या शक्यतेसाठी आहे. ही train तर आधीच सुटली आहे.",
+    "D": "'had caught' 'if' च्या भागात येतं. दुसऱ्या भागात 'would have caught' लागतं."
+   }
+  },
+  "9": {
+   "why": "'Pankh hote' ही कल्पना आहे: आत्ता मला पंख नाहीत. म्हणून 'if' नंतर past form ('had'), आणि 'would': 'would fly'.",
+   "wrong": {
+    "A": "'If I have wings, I will fly' खरी शक्यता असल्यासारखं वाटतं. माणसाला पंख नसतात, म्हणून ही कल्पना आहे.",
+    "B": "'had' आणि 'will' एकत्र येत नाहीत. 'if' च्या भागात 'had' असेल तर दुसऱ्या भागात 'would' वापरा.",
+    "D": "'would' 'if' च्या भागात कधीच येत नाही. 'If I had wings' म्हणा."
+   }
+  },
+  "10": {
+   "why": "लाल आणि पांढरा मिसळला की नेहमी pink होतो, हे fact आहे, म्हणून दोन्ही भागांत present: you mix, you get.",
+   "wrong": {
+    "B": "'got' हे past form आहे. हे नेहमी खरं आहे, म्हणून present मध्येच रहा: 'get'.",
+    "C": "'would get' काल्पनिक गोष्टींसाठी असतं. हे रंग मिसळले की खरंच दर वेळी pink होतो.",
+    "D": "'had got' त्याहूनही आधीच्या भूतकाळाबद्दल बोलतं. नेहमी खऱ्या fact साठी 'get' वापरतात."
+   }
+  },
+  "11": {
+   "why": "तिने विचारलं नाही, आणि ते भूतकाळात झालं, म्हणून 'if' नंतर 'had asked' आणि दुसऱ्या भागात 'would have helped'.",
+   "wrong": {
+    "A": "'had asked' भूतकाळाबद्दल आहे, पण 'will help' पुढच्याबद्दल. 'would have helped' वापरा.",
+    "C": "'has asked' भूतकाळातल्या न घडलेल्या गोष्टीला जमत नाही. 'had asked' वापरा.",
+    "D": "'would' 'if' च्या भागात कधीच येत नाही. 'If she had asked me' म्हणा."
+   }
+  },
+  "12": {
+   "why": "'Would have' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे, आणि त्यानंतर third form येतं: 'would have reached'.",
+   "wrong": {
+    "A": "'had' बरोबर आहे: भूतकाळासाठी 'had taken' बरोबर आहे. 'would have' नंतरचा word बघा.",
+    "B": "'taken' हे 'had' नंतरचं बरोबर third form आहे. 'would have' नंतरचा word तपासा.",
+    "C": "'would' दुसऱ्या भागात बरोबर आहे. 'would have' नंतरचं verb बघा."
+   }
+  },
+  "13": {
+   "why": "'I will complain' पुढची खरी शक्यता दाखवतं. 'if' नंतर पुढच्या गोष्टीसाठीही present येतो: If the metro is late.",
+   "wrong": {
+    "B": "'was' 'would' बरोबर येतं (If it was late, I would...). इथे दुसऱ्या भागात 'will' आहे.",
+    "C": "'if' नंतर 'will' येत नाही. आपण 'metro उशिरा येईल' म्हणतो, पण English मध्ये 'is'.",
+    "D": "'would' 'if' च्या भागात येत नाही. 'will complain' बरोबर present वापरा: 'is'."
+   }
+  },
+  "14": {
+   "why": "दोन्ही गोष्टी भूतकाळातल्या आहेत (didn't know, didn't raise), म्हणून 'if' नंतर 'had known' आणि मग 'would have raised'.",
+   "wrong": {
+    "A": "'knows' बरोबर would वापरलं तर खरी शक्यता आणि कल्पना मिसळतात. आणि हे भूतकाळात घडलं.",
+    "C": "'If Riya knows ... she will raise' पुढच्या खऱ्या शक्यतेबद्दल आहे. ही गोष्ट भूतकाळातली आहे.",
+    "D": "'had known' बरोबर आहे, पण 'will raise' पुढच्याबद्दल आहे. 'would have raised' वापरा."
+   }
+  },
+  "15": {
+   "why": "'I don't have a bike' आत्ता खरं आहे, म्हणून उलटं कल्पना करा: 'if' नंतर past form ('had'), आणि 'would': 'wouldn't walk'.",
+   "wrong": {
+    "A": "'If I have a bike, I won't walk' खरी शक्यता असल्यासारखं वाटतं. तुमच्याकडे bike नाही, म्हणून ही कल्पना आहे.",
+    "B": "'would' 'if' च्या भागात कधीच येत नाही. 'If I had a bike' म्हणा.",
+    "C": "'had' बरोबर दुसऱ्या भागात 'would' लागतं, 'won't' नाही. I 'wouldn't walk' म्हणा."
+   }
+  },
+  "16": {
+   "why": "गरम चहात बर्फ नेहमी वितळतो, हे fact आहे, म्हणून दोन्ही भागांत present: you put, it 'melts'.",
+   "wrong": {
+    "A": "'melted' हे past form आहे. हे दर वेळी होतं, म्हणून present मध्येच रहा: 'melts'.",
+    "B": "'would melt' काल्पनिक गोष्टींसाठी असतं. गरम चहात बर्फ खरंच दर वेळी वितळतो.",
+    "D": "'melting' आधी is लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "17": {
+   "why": "'If you add' ही लवकर घडू शकणारी खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': the dal 'will be' too spicy.",
+   "wrong": {
+    "A": "'was' हे past form आहे. तुम्ही अजून मिरची घातली नाही, म्हणून 'will be' म्हणा.",
+    "B": "'being' इथे एकटं verb होऊ शकत नाही. पुढे काय होईल ते सांगायला 'will be' म्हणा."
+   }
+  },
+  "18": {
+   "why": "'I will make' पुढची खरी शक्यता दाखवतं. 'if' नंतर present, आणि milk म्हणजे 'it': 'goes'.",
+   "wrong": {
+    "A": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If the milk goes sour' म्हणा.",
+    "B": "'went' 'would' बरोबर येतं (If it went sour, I would...). इथे दुसऱ्या भागात 'will' आहे."
+   }
+  },
+  "19": {
+   "why": "'I would start' दाखवतं की ही कल्पना आहे: माझ्याकडे मोठं kitchen नाही. म्हणून 'if' च्या भागात past form: 'had'.",
+   "wrong": {
+    "A": "'have' 'will' बरोबर येतं (If I have..., I will start). 'would' बरोबर 'had' वापरा.",
+    "B": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'would' आहे, म्हणून 'had' म्हणा."
+   }
+  },
+  "20": {
+   "why": "English मध्ये 'if' नंतर 'will' येत नाही, tonight किंवा tomorrow साठीही नाही. 'If you soak the rajma tonight' म्हणा.",
+   "wrong": {
+    "B": "'soak' बरोबर आहे: 'if' नंतर present येतो. त्याच्या लगेच आधीचा word बघा.",
+    "C": "'can' दुसऱ्या भागात बरोबर आहे: you can cook. 'if' चा भाग बघा.",
+    "D": "'cook' 'can' नंतर बरोबर आहे. 'you' च्या लगेच नंतरचा word तपासा."
+   }
+  },
+  "21": {
+   "why": "पोळ्या आधीच बनल्या आहेत, म्हणून ही भूतकाळातली न घडलेली गोष्ट आहे: 'had added', मग 'would have tasted'.",
+   "wrong": {
+    "A": "एकटं 'added' आत्ताच्या कल्पनेसाठी आहे. आधीच बनलेल्या जेवणासाठी 'had added' म्हणा.",
+    "B": "'will taste' पुढच्याबद्दल आहे, पण पोळ्या आधीच बनल्या आहेत. 'would have tasted' वापरा.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If I had added' म्हणा."
+   }
+  },
+  "22": {
+   "why": "'If we hadn't been' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून दुसऱ्या भागात 'would have heard'.",
+   "wrong": {
+    "A": "'would hear' आत्ताच्या कल्पनेसाठी आहे. terrace वर असणं भूतकाळात होतं, म्हणून 'would have heard' म्हणा.",
+    "B": "'will hear' पुढच्या खऱ्या शक्यतेसाठी आहे. हे तर आधीच घडून गेलं.",
+    "D": "'had heard' 'if' च्या भागात येतं. दुसऱ्या भागात 'would have heard' लागतं."
+   }
+  },
+  "23": {
+   "why": "past form won बरोबर 'would' काल्पनिक किंवा कमी शक्यतेचं future दाखवतं: Meena ला खरंच जिंकायची अपेक्षा नाही.",
+   "wrong": {
+    "A": "'If I win ... I will open' खरी शक्यता दाखवतं. Meena ला वाटतं ती जिंकू शकते.",
+    "B": "'When I win' दाखवतं की Meena ला खात्री आहे ती जिंकणार, शंका नाही."
+   }
+  },
+  "24": {
+   "why": "phone नेहमी असाच चालतो, हे fact आहे, म्हणून दोन्ही भागांत present: you press, it turns off.",
+   "wrong": {
+    "A": "'turned' हे past form आहे. हे दर वेळी होतं, म्हणून present मध्येच रहा: 'turns'.",
+    "B": "'would turn' काल्पनिक गोष्टींसाठी असतं. button दाबलं की phone खरंच बंद होतो."
+   }
+  },
+  "25": {
+   "why": "English मध्ये 'if' नंतर 'will' येत नाही, पुढच्या गोष्टीसाठीही नाही. 'If your apps crash again' म्हणा.",
+   "wrong": {
+    "B": "'crash' बरोबर आहे: apps एकापेक्षा जास्त आहेत, म्हणून '-s' नाही. त्याच्या आधीचा word बघा.",
+    "C": "'again' बरोबर आहे: हे आधीही झालं होतं हे सांगतं. 'if' चा भाग बघा.",
+    "D": "'restart' बरोबर आहे: ते काय करायचं ते सांगतं. 'apps' नंतरचा word तपासा."
+   }
+  },
+  "26": {
+   "why": "'If you share' हा पुढचा खरा धोका आहे, म्हणून दुसऱ्या भागात 'will': you will lose your money.",
+   "wrong": {
+    "A": "'lost' हे past form आहे. ही पुढच्यासाठी warning आहे, म्हणून 'will lose' म्हणा.",
+    "C": "'would have lost' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे. ही पुढच्यासाठी warning आहे."
+   }
+  },
+  "27": {
+   "why": "'I would build' दाखवतं की ही कल्पना आहे: मला आत्ता coding येत नाही. म्हणून 'if' च्या भागात past form: 'knew'.",
+   "wrong": {
+    "A": "'know' 'will' बरोबर येतं. दुसऱ्या भागात 'would' असेल तर past form वापरा: 'knew'.",
+    "B": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'would' आहे, म्हणून 'knew' म्हणा."
+   }
+  },
+  "28": {
+   "why": "'Would it get angry' न घडणाऱ्या गोष्टीची कल्पना करतं: robots ना feelings नसतात. म्हणून 'if' च्या भागात 'had'.",
+   "wrong": {
+    "B": "'has' खऱ्या शक्यतेसाठी, 'will' बरोबर असतं. robots ना feelings नसतात, म्हणून 'had' ने कल्पना करा.",
+    "C": "'if' नंतर 'will' येत नाही. न घडणाऱ्या गोष्टीची कल्पना करायला 'had' म्हणा."
+   }
+  },
+  "29": {
+   "why": "ही पुढची खरी शक्यता आहे: 'if' नंतर present ('don't update'), आणि दुसऱ्या भागात 'won't'.",
+   "wrong": {
+    "A": "'won't' म्हणजे 'will' not, आणि 'if' नंतर 'will' येत नाही. 'If you don't update' म्हणा.",
+    "B": "'didn't update' 'would' बरोबर येतं, 'won't' बरोबर नाही. खऱ्या शक्यतेसाठी 'don't update' म्हणा.",
+    "C": "'didn't work' भूतकाळ आहे, पण हे पुढे काय होईल त्याबद्दल आहे. 'won't work' म्हणा."
+   }
+  },
+  "30": {
+   "why": "'Had saved' आणि 'yesterday' भूतकाळातली न घडलेली गोष्ट दाखवतात, म्हणून दुसऱ्या भागात 'wouldn't have lost'.",
+   "wrong": {
+    "A": "'wouldn't lose' आत्ताच्या कल्पनेसाठी आहे. file काल गेली, म्हणून 'wouldn't have lost' म्हणा.",
+    "B": "'won't lose' पुढच्याबद्दल आहे. project तर कालच गेला.",
+    "C": "'hadn't lost' 'if' च्या भागात येतं. दुसऱ्या भागात 'would have' लागतं: 'wouldn't have lost'."
+   }
+  },
+  "31": {
+   "why": "'had' नंतर verb चं third form येतं: 'had checked'. त्याने check केलं नाही, आणि पैसे गेले.",
+   "wrong": {
+    "A": "'had' भूतकाळातल्या न घडलेल्या गोष्टीसाठी बरोबर आहे. त्यानंतरचं verb बघा.",
+    "C": "'wouldn't' दुसऱ्या भागात बरोबर आहे: 'wouldn't have lost'. 'if' चा भाग बघा.",
+    "D": "'lost' हे 'have' नंतरचं बरोबर third form आहे. 'had' नंतरचं verb तपासा."
+   }
+  },
+  "32": {
+   "why": "'If they offer' ही पुढची खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': I will accept.",
+   "wrong": {
+    "A": "'accepted' हे past form आहे. offer अजून आली नाही, म्हणून 'will accept' म्हणा.",
+    "C": "'accepting' आधी 'am' किंवा 'will be' लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "33": {
+   "why": "'I will answer' पुढची खरी शक्यता दाखवतं. 'if' नंतर present, आणि interviewer एक व्यक्ती आहे: 'asks'.",
+   "wrong": {
+    "A": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If the interviewer asks' म्हणा.",
+    "B": "'asked' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'asks' म्हणा."
+   }
+  },
+  "34": {
+   "why": "'If I were you' मध्ये स्वतःला दुसरा समजून सल्ला देतात, म्हणून दुसऱ्या भागात 'would': I would shorten.",
+   "wrong": {
+    "B": "'will shorten' खऱ्या plans साठी असतं. 'If I were you' काल्पनिक आहे, म्हणून 'would' वापरा.",
+    "C": "'shortened' हे past form आहे. 'If I were you' नंतर सल्ल्याच्या भागात 'would shorten' लागतं."
+   }
+  },
+  "35": {
+   "why": "'will' नंतर verb simple राहतं, '-s' लागत नाही, she साठीही नाही: 'will pass'.",
+   "wrong": {
+    "A": "'prepares' बरोबर आहे: 'if' नंतर present, आणि Kavya म्हणजे 'she'. शेवटी बघा.",
+    "B": "'will' दुसऱ्या भागात बरोबर आहे. त्याच्या लगेच नंतरचं verb बघा.",
+    "D": "'round' बरोबर आहे: ते HR round चं नाव आहे. 'will' नंतरचा word तपासा."
+   }
+  },
+  "36": {
+   "why": "'Had left' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून दुसऱ्या भागात 'would have': 'wouldn't have missed'.",
+   "wrong": {
+    "A": "'wouldn't miss' आत्ताच्या कल्पनेसाठी आहे. उशिरा निघणं भूतकाळात झालं, म्हणून 'wouldn't have missed' म्हणा.",
+    "B": "'won't miss' पुढच्याबद्दल आहे. interview तर संपून गेला."
+   }
+  },
+  "37": {
+   "why": "'if' नंतर present ('offer') आणि 'will' ('will join') पुढची खरी, घडू शकणारी शक्यता दाखवतात.",
+   "wrong": {
+    "B": "'offered ... would join' अशी कल्पना करतं जी Rohan ला कमी शक्य वाटते.",
+    "C": "'had offered ... would have joined' भूतकाळातल्या कधीच न आलेल्या offer बद्दल आहे."
+   }
+  },
+  "38": {
+   "why": "तुमच्याकडे नसलेल्या job ची कल्पना करताय: 'if' नंतर 'were' (प्रत्येकासाठी), आणि दुसऱ्या भागात 'would'.",
+   "wrong": {
+    "A": "'am' खऱ्या गोष्टीसाठी असतं. 'would' बरोबर 'were' ने कल्पना करा.",
+    "B": "'would' 'if' च्या भागात कधीच येत नाही. 'If I were the manager' म्हणा.",
+    "C": "'were' कल्पना करतं, पण 'will hire' खरा plan आहे. 'would hire' वापरा."
+   }
+  },
+  "39": {
+   "why": "'Hadn't practised' आणि 'yesterday' भूतकाळातली न घडलेली गोष्ट दाखवतात, म्हणून 'wouldn't have' आणि third form: 'felt'.",
+   "wrong": {
+    "A": "'wouldn't feel' आत्ताच्या कल्पनेसाठी आहे. 'Yesterday' भूतकाळ आहे, म्हणून 'wouldn't have felt' म्हणा.",
+    "B": "'won't feel' पुढच्याबद्दल आहे, पण 'yesterday' भूतकाळ आहे.",
+    "C": "'didn't feel' भूतकाळातलं खरं fact सांगतं. 'If ... hadn't' नंतर 'wouldn't have felt' वापरा."
+   }
+  },
+  "40": {
+   "why": "हे science चं fact आहे, म्हणून दोन्ही भागांत present: they don't get, they turn.",
+   "wrong": {
+    "A": "'turned' हे past form आहे. हे नेहमी खरं असणारं fact आहे, म्हणून 'turn' म्हणा.",
+    "C": "'would turn' काल्पनिक गोष्टींसाठी असतं. sunlight मिळाला नाही तर झाडं खरंच पिवळी पडतात."
+   }
+  },
+  "41": {
+   "why": "'It freezes' हे fact आहे, म्हणून 'if' च्या भागातही present: If you cool water.",
+   "wrong": {
+    "A": "'cooled' हे past form आहे. नेहमी खरं असणारं fact present मध्येच राहतं: 'cool'.",
+    "C": "'if' नंतर 'will' येत नाही, आणि fact साठी present वापरतात: 'cool'."
+   }
+  },
+  "42": {
+   "why": "'Tonight' आणि 'if the sky stays clear' पुढची खरी शक्यता दाखवतात, म्हणून दुसऱ्या भागात 'will': 'will see'.",
+   "wrong": {
+    "A": "'saw' हे past form आहे. 'Tonight' पुढे आहे, म्हणून 'will see' म्हणा.",
+    "B": "'would have seen' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे. आजची रात्र अजून यायची आहे."
+   }
+  },
+  "43": {
+   "why": "'Would be' एक काल्पनिक जग दाखवतं, कारण Earth ला Moon आहे. म्हणून 'if' च्या भागात past form: 'had'.",
+   "wrong": {
+    "B": "'has' खऱ्या शक्यतेसाठी असतं. Earth ला Moon आहे, म्हणून 'had' ने कल्पना करा.",
+    "C": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'would' आहे, म्हणून 'had' म्हणा."
+   }
+  },
+  "44": {
+   "why": "हे मिसळलं की नेहमी bubbles होतात, हे fact आहे. 'if' नंतर कधीच 'will' वापरू नका: 'If you mix'.",
+   "wrong": {
+    "B": "'mix' 'you' नंतर बरोबर आहे. त्याच्या लगेच आधीचा word बघा.",
+    "C": "'makes' बरोबर आहे: mix म्हणजे 'it', आणि हे fact आहे. 'if' चा भाग बघा.",
+    "D": "'bubbles' बरोबर आहे: mix तेच बनवतं. 'you' नंतरचा word बघा."
+   }
+  },
+  "45": {
+   "why": "माणसांना gills नसतात, म्हणून ही कल्पना आहे: 'if' नंतर past form 'had', आणि दुसऱ्या भागात 'would'.",
+   "wrong": {
+    "A": "'have' खऱ्या गोष्टीसाठी, 'will' बरोबर असतं. माणसांना gills नसतात, म्हणून 'had' ने कल्पना करा.",
+    "B": "'had' कल्पना करतं, म्हणून 'will breathe' जुळत नाही. 'would breathe' वापरा.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If people had gills' म्हणा."
+   }
+  },
+  "46": {
+   "why": "'Would not have failed' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून 'if' च्या भागात 'had' आणि third form: 'had tested'.",
+   "wrong": {
+    "A": "एकटं 'tested' आत्ताच्या कल्पनेसाठी आहे. launch भूतकाळात झालं, म्हणून 'had tested' म्हणा.",
+    "B": "'would' 'if' च्या भागात कधीच येत नाही. 'had tested' म्हणा.",
+    "C": "'have tested' आत्ताबद्दल आहे. भूतकाळातल्या न घडलेल्या गोष्टीसाठी 'had tested' वापरा."
+   }
+  },
+  "47": {
+   "why": "दोन्ही भागांत present ('heat, expands') fact दाखवतो: हे प्रत्येक वेळी होतं.",
+   "wrong": {
+    "A": "'heated ... would expand' एका परिस्थितीची कल्पना करतं. ते दर वेळचं fact सांगत नाही.",
+    "C": "'had heated ... would have expanded' भूतकाळातल्या एका न घडलेल्या क्षणाबद्दल बोलतं."
+   }
+  },
+  "48": {
+   "why": "'Tonight' पुढची खरी शक्यता दाखवतो, म्हणून 'if it rains' नंतर दुसऱ्या भागात 'will': 'will start'.",
+   "wrong": {
+    "A": "'started' हे past form आहे. 'Tonight' पुढे आहे, म्हणून 'will start' म्हणा.",
+    "B": "'starting' आधी 'is' किंवा 'will be' लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "49": {
+   "why": "'if' नंतर पुढच्या गोष्टीसाठी present येतो, आणि it ला '-s' लागतो: If it rains tomorrow.",
+   "wrong": {
+    "B": "'tomorrow' बरोबर आहे: ते future दाखवतं. त्याच्या लगेच आधीचं verb बघा.",
+    "C": "'match' बरोबर आहे. 'if' च्या भागातलं verb बघा.",
+    "D": "'cancelled' बरोबर आहे: 'will be' cancelled म्हणजे पुढे काय होईल. 'if' चा भाग बघा."
+   }
+  },
+  "50": {
+   "why": "हा cricket चा नेहमी खरा असणारा rule आहे, म्हणून दोन्ही भागांत present: crosses, 'gets'.",
+   "wrong": {
+    "B": "'got' हे past form आहे. cricket चा हा rule नेहमी खरा आहे, म्हणून 'gets' म्हणा.",
+    "C": "'would get' काल्पनिक गोष्टींसाठी असतं. six हा खेळाचा खरा rule आहे."
+   }
+  },
+  "51": {
+   "why": "'would have' नंतर verb चं third form येतं: 'would have given'.",
+   "wrong": {
+    "A": "'umpire' बरोबर आहे: वाक्यातली व्यक्ती तोच आहे. शेवटचं verb बघा.",
+    "B": "'seen' हे 'had' नंतरचं बरोबर third form आहे. दुसरा भाग बघा.",
+    "C": "'would' दुसऱ्या भागात बरोबर आहे: 'would have'. 'have' नंतरचा word तपासा."
+   }
+  },
+  "52": {
+   "why": "'I would bowl' काल्पनिक बदल दाखवतं: मी इतका उंच नाही. if नंतर प्रत्येकासाठी were येतं.",
+   "wrong": {
+    "B": "'am' खऱ्या गोष्टीसाठी असतं. 'would' बरोबर 'were' ने कल्पना करा.",
+    "C": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'would' आहे, म्हणून 'were' म्हणा."
+   }
+  },
+  "53": {
+   "why": "ही पुढची खरी शक्यता आहे: 'if' नंतर present ('we lose'), आणि दुसऱ्या भागात 'will'.",
+   "wrong": {
+    "A": "'If we will lose' मध्ये 'if' नंतर 'will' आहे. English मध्ये 'If we lose' म्हणतात.",
+    "C": "'lost' 'would' बरोबर येतं, 'will' बरोबर नाही. खऱ्या शक्यतेसाठी 'If we lose' म्हणा."
+   }
+  },
+  "54": {
+   "why": "'Had held' आणि 'last Sunday' भूतकाळातली न घडलेली गोष्ट दाखवतात, म्हणून दुसऱ्या भागात 'would have won'.",
+   "wrong": {
+    "A": "'would win' आत्ताच्या कल्पनेसाठी आहे. 'Last Sunday' भूतकाळ आहे, म्हणून 'would have won' म्हणा.",
+    "B": "'will win' पुढच्याबद्दल आहे. final तर मागच्या Sunday ला होती.",
+    "C": "'had won' 'if' च्या भागात येतं. दुसऱ्या भागात 'would have won' लागतं."
+   }
+  },
+  "55": {
+   "why": "दोन्ही गोष्टी भूतकाळातल्या आहेत, म्हणून 'if' नंतर 'had reviewed' आणि दुसऱ्या भागात 'wouldn't have lost'.",
+   "wrong": {
+    "A": "'reviewed ... wouldn't lose' आत्ताची कल्पना करतं. match तर संपून गेली.",
+    "B": "'reviews ... won't lose' पुढच्या match बद्दल आहे. ही match तर हरलो आहोत."
+   }
+  },
+  "56": {
+   "why": "'If you miss the bus' ही खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': you will be late.",
+   "wrong": {
+    "A": "'were' काल्पनिक गोष्टींबरोबर येतं (If I were you). bus चुकणं खरी शक्यता आहे, म्हणून 'will be' म्हणा.",
+    "C": "'would have been' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे. हे पुढे घडू शकणाऱ्या गोष्टीबद्दल आहे."
+   }
+  },
+  "57": {
+   "why": "'She will get' पुढची खरी शक्यता दाखवतं. 'if' नंतर present, आणि Ananya म्हणजे 'she': 'asks'.",
+   "wrong": {
+    "A": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If Ananya asks' म्हणा.",
+    "B": "'asked' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'asks' म्हणा."
+   }
+  },
+  "58": {
+   "why": "हा college चा नेहमीचा rule आहे, दर वेळी खरा, म्हणून दोन्ही भागांत present: miss, 'informs'.",
+   "wrong": {
+    "B": "'informed' हे past form आहे. हा college चा नेहमीचा rule आहे, म्हणून present मध्येच रहा.",
+    "C": "'would inform' काल्पनिक गोष्टींसाठी असतं. हा rule खरंच दर वेळी लागू होतो."
+   }
+  },
+  "59": {
+   "why": "'I wouldn't travel' दाखवतं की ही कल्पना आहे: मी hostel मध्ये राहत नाही. म्हणून 'if' च्या भागात past form: 'lived'.",
+   "wrong": {
+    "A": "'live' 'will' बरोबर येतं. दुसऱ्या भागात 'wouldn't' असेल तर past form वापरा: 'lived'.",
+    "C": "'if' नंतर 'will' येत नाही. 'wouldn't' बरोबर 'lived' म्हणा."
+   }
+  },
+  "60": {
+   "why": "English मध्ये 'if' नंतर 'will' येत नाही, tonight साठीही नाही. 'If you finish your project tonight' म्हणा.",
+   "wrong": {
+    "B": "'finish' 'you' नंतर बरोबर आहे. त्याच्या लगेच आधीचा word बघा.",
+    "C": "'can' दुसऱ्या भागात बरोबर आहे: you can go. 'if' चा भाग बघा.",
+    "D": "'fest' बरोबर आहे: तुम्ही कुठे जाऊ शकता ते सांगतं. 'you' नंतरचा word बघा."
+   }
+  },
+  "61": {
+   "why": "'if' नंतर present ('finish') आणि दुसऱ्या भागात 'will' ('will go') खरा, होऊ शकणारा plan दाखवतात.",
+   "wrong": {
+    "B": "'finished ... would go' कमी शक्यतेची कल्पना करतं. बोलणाऱ्याला काम संपेल असं वाटत नाही.",
+    "C": "'had finished ... would have gone' मागच्या weekend बद्दल आहे, भूतकाळातली न घडलेली गोष्ट."
+   }
+  },
+  "62": {
+   "why": "Meera ने भूतकाळात खरंच मदत केली, म्हणून उलटं कल्पना करा: 'if' नंतर 'hadn't helped', दुसऱ्या भागात 'would have failed'.",
+   "wrong": {
+    "A": "'didn't help' आत्ताच्या कल्पनेसाठी आहे. भूतकाळातल्या न घडलेल्या गोष्टीसाठी 'hadn't helped' म्हणा.",
+    "B": "'will fail' पुढच्याबद्दल आहे. exam तर होऊन गेली, म्हणून 'would have failed' म्हणा.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If Meera hadn't helped me' म्हणा."
+   }
+  },
+  "63": {
+   "why": "'If the college cancelled' मध्ये काल्पनिक परिस्थिती past form ने सांगितली आहे, म्हणून प्रश्न 'would' ने विचारतात.",
+   "wrong": {
+    "A": "'will' खऱ्या शक्यतेबरोबर येतं ('if' it cancels). इथे 'cancelled' काल्पनिक आहे, म्हणून 'would' वापरा.",
+    "B": "'did' भूतकाळाबद्दल विचारतं. या काल्पनिक प्रश्नाला 'would' लागतं: What would you do?"
+   }
+  },
+  "64": {
+   "why": "'If the client calls' ही खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': I will tell you.",
+   "wrong": {
+    "B": "'told' हे past form आहे. call अजून आला नाही, म्हणून 'will tell' म्हणा.",
+    "C": "'telling' आधी 'am' किंवा 'will be' लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "65": {
+   "why": "'Will be happy' पुढची खरी शक्यता दाखवतं. 'if' नंतर present येतो: 'If you send'.",
+   "wrong": {
+    "A": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If you send' म्हणा.",
+    "C": "'sent' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'send' म्हणा."
+   }
+  },
+  "66": {
+   "why": "हा company चा ठरलेला rule आहे, दर वेळी खरा, म्हणून दोन्ही भागांत present: works, 'gives'.",
+   "wrong": {
+    "A": "'gave' हे past form आहे. हा rule दर वेळी खरा आहे, म्हणून present मध्येच रहा.",
+    "B": "'would give' काल्पनिक गोष्टींसाठी असतं. हा company चा खरा, ठरलेला rule आहे."
+   }
+  },
+  "67": {
+   "why": "'I would let' काल्पनिक परिस्थिती दाखवतं: मी boss नाही. if नंतर प्रत्येकासाठी were येतं.",
+   "wrong": {
+    "B": "'am' खऱ्या गोष्टीसाठी असतं. 'would' बरोबर 'were' ने कल्पना करा.",
+    "C": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'would' आहे, म्हणून 'were' म्हणा."
+   }
+  },
+  "68": {
+   "why": "'had' नंतर verb चं third form येतं. know चं third form known आहे: 'had known'.",
+   "wrong": {
+    "A": "'had' भूतकाळातल्या न घडलेल्या गोष्टीसाठी बरोबर आहे. त्यानंतरचं verb बघा.",
+    "C": "'would' दुसऱ्या भागात बरोबर आहे: 'would have come'. 'if' चा भाग बघा.",
+    "D": "'come' बरोबर आहे: come चं third form पण come च आहे. 'if' चा भाग बघा."
+   }
+  },
+  "69": {
+   "why": "'if' चा भाग नंतरही येऊ शकतो. तरी त्यात present येतो ('everyone helps'), आणि दुसऱ्या भागात 'will'.",
+   "wrong": {
+    "A": "'if' चा भाग नंतर आला तरी 'if' नंतर 'will' येत नाही. 'if everyone helps' म्हणा.",
+    "B": "'would finish' हे 'helps' शी जुळत नाही. खऱ्या शक्यतेसाठी 'will finish' म्हणा.",
+    "C": "'helped' 'would' बरोबर येतं. 'will finish' बरोबर 'helps' म्हणा."
+   }
+  },
+  "70": {
+   "why": "'Had checked' आणि 'last week' भूतकाळातली न घडलेली गोष्ट दाखवतात, म्हणून दुसऱ्या भागात 'wouldn't have sent'.",
+   "wrong": {
+    "A": "'wouldn't send' आत्ताच्या कल्पनेसाठी आहे. 'Last week' भूतकाळ आहे, म्हणून 'wouldn't have sent' म्हणा.",
+    "B": "'won't send' पुढच्याबद्दल आहे. bill तर मागच्या आठवड्यात गेलं.",
+    "C": "'hadn't sent' 'if' च्या भागात येतं. दुसऱ्या भागात 'wouldn't have sent' लागतं."
+   }
+  },
+  "71": {
+   "why": "'I'm not the team leader' आत्ता खरं आहे, म्हणून उलटं कल्पना करा: 'if' नंतर 'were', दुसऱ्या भागात 'would'.",
+   "wrong": {
+    "A": "'If I am ... I will' असं वाटतं की तुम्ही लवकरच leader होऊ शकता. इथे ती फक्त कल्पना आहे.",
+    "C": "'had been ... would have changed' भूतकाळाबद्दल आहे. हे वाक्य आत्ताबद्दल आहे."
+   }
+  },
+  "72": {
+   "why": "'If the tickets are cheap' ही Saturday साठी खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': 'will watch'.",
+   "wrong": {
+    "A": "'watched' हे past form आहे. Saturday अजून यायचा आहे, म्हणून 'will watch' म्हणा.",
+    "B": "'would have watched' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे. हा Saturday चा plan आहे."
+   }
+  },
+  "73": {
+   "why": "'Will get' पुढची खरी शक्यता दाखवतं. 'if' नंतर present, आणि song म्हणजे 'it': 'becomes'.",
+   "wrong": {
+    "B": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If the song becomes' म्हणा.",
+    "C": "'became' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'becomes' म्हणा."
+   }
+  },
+  "74": {
+   "why": "'I would make' दाखवतं की ही कल्पना आहे: माझ्याकडे चांगला camera नाही. म्हणून if च्या भागात had.",
+   "wrong": {
+    "A": "'have' 'will' बरोबर येतं. दुसऱ्या भागात 'would' असेल तर past form वापरा: 'had'.",
+    "C": "'if' नंतर 'will' येत नाही. 'would' बरोबर 'had' म्हणा."
+   }
+  },
+  "75": {
+   "why": "'If I were you' हा काल्पनिक सल्ला आहे, म्हणून दुसऱ्या भागात 'would' लागतं, 'will' नाही: I would watch.",
+   "wrong": {
+    "A": "'were' हे 'If I were you' मध्ये बरोबर आहे. वाक्याचा दुसरा भाग बघा.",
+    "C": "'watch' त्याच्या simple form मध्ये बरोबर आहे. त्याच्या लगेच आधीचा word तपासा.",
+    "D": "'cinema' बरोबर आहे: कुठे ते सांगतं. 'I were you, I' नंतरचा word बघा."
+   }
+  },
+  "76": {
+   "why": "'Had chosen' आणि 'last year' भूतकाळातली न घडलेली गोष्ट दाखवतात, म्हणून दुसऱ्या भागात 'would have been'.",
+   "wrong": {
+    "A": "'would be' आत्ताच्या कल्पनेसाठी आहे. 'Last year' भूतकाळ आहे, म्हणून 'would have been' म्हणा.",
+    "B": "'will be' पुढच्याबद्दल आहे, पण film मागच्या वर्षी येऊन गेली."
+   }
+  },
+  "77": {
+   "why": "film आत्ता लांब आहे, म्हणून आपण ती वेगळी असल्याची कल्पना करतो: 'if' नंतर 'were', आणि दुसऱ्या भागात 'would'.",
+   "wrong": {
+    "A": "'is' खऱ्या गोष्टीसाठी असतं. 'would' बरोबर 'were' ने कल्पना करा.",
+    "B": "'were' कल्पना करतं, म्हणून 'will watch' जुळत नाही. 'would watch' वापरा.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If the film were shorter' म्हणा."
+   }
+  },
+  "78": {
+   "why": "'Had got ... would have gone' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल बोलतं: ticket मिळालं नाही, म्हणून concert पण नाही.",
+   "wrong": {
+    "A": "'get ... will go' पुढच्या खऱ्या शक्यतेबद्दल आहे. concert अजून झाली नाही.",
+    "B": "'got ... would go' आत्ताच्या किंवा पुढच्या शक्यतेची कल्पना करतं. concert संपली असं ते सांगत नाही."
+   }
+  },
+  "79": {
+   "why": "'If we hadn't left' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून दुसऱ्या भागात 'would have seen'.",
+   "wrong": {
+    "A": "'would see' आत्ताच्या कल्पनेसाठी आहे. निघणं भूतकाळात झालं, म्हणून 'would have seen' म्हणा.",
+    "B": "'will see' पुढच्याबद्दल आहे. film तर संपून गेली.",
+    "C": "'had seen' 'if' च्या भागात येतं. दुसऱ्या भागात 'would have seen' लागतं."
+   }
+  },
+  "80": {
+   "why": "'If we book today' ही खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': we will get a lower price.",
+   "wrong": {
+    "A": "'got' हे past form आहे. आज booking करणं अजून plan आहे, म्हणून 'will get' म्हणा.",
+    "C": "'getting' आधी 'are' किंवा 'will be' लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "81": {
+   "why": "'We will miss' पुढची खरी शक्यता दाखवतं. 'if' नंतर present, आणि train म्हणजे 'it': 'runs'.",
+   "wrong": {
+    "B": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If the train runs late' म्हणा.",
+    "C": "'ran' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'runs' म्हणा."
+   }
+  },
+  "82": {
+   "why": "हे निसर्गाचं fact आहे, दर वेळी खरं, म्हणून दोन्ही भागांत present: you go, the air gets.",
+   "wrong": {
+    "B": "'got' हे past form आहे. हे नेहमी खरं आहे, म्हणून present मध्येच रहा: 'gets'.",
+    "C": "'would get' काल्पनिक गोष्टींसाठी असतं. डोंगरावर वर हवा खरंच विरळ होते."
+   }
+  },
+  "83": {
+   "why": "'had' नंतर verb चं third form येतं. take चं third form taken आहे: 'had taken'.",
+   "wrong": {
+    "A": "'had' भूतकाळातल्या न घडलेल्या गोष्टीसाठी बरोबर आहे. त्यानंतरचं verb बघा.",
+    "C": "'would' दुसऱ्या भागात बरोबर आहे: 'would have reached'. 'if' चा भाग बघा.",
+    "D": "'reached' हे 'have' नंतरचं बरोबर third form आहे. 'had' नंतरचं verb तपासा."
+   }
+  },
+  "84": {
+   "why": "'We would visit' दाखवतं की ही कल्पना आहे: आमच्याकडे पुरेशा सुट्ट्या नाहीत. म्हणून 'if' च्या भागात 'had'.",
+   "wrong": {
+    "A": "'have' 'will' बरोबर येतं. दुसऱ्या भागात 'would' असेल तर past form वापरा: 'had'.",
+    "B": "'if' नंतर 'will' येत नाही. 'would' बरोबर 'had' म्हणा."
+   }
+  },
+  "85": {
+   "why": "आपण आधीच रस्ता चुकलो आहोत, म्हणून ही भूतकाळातली न घडलेली गोष्ट आहे: 'had checked', मग 'wouldn't have got lost'.",
+   "wrong": {
+    "A": "एकटं 'checked' आत्ताच्या कल्पनेसाठी आहे. रस्ता चुकणं भूतकाळात झालं, म्हणून 'had checked' म्हणा.",
+    "B": "'won't get' पुढच्याबद्दल आहे, पण आपण आधीच रस्ता चुकलो. 'wouldn't have got lost' म्हणा.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If we had checked' म्हणा."
+   }
+  },
+  "86": {
+   "why": "'If we had woken up' ही भूतकाळातली न घडलेली गोष्ट आहे, म्हणून दुसऱ्या भागात 'would have seen'.",
+   "wrong": {
+    "A": "'would see' आत्ताच्या कल्पनेसाठी आहे. उशिरा उठणं भूतकाळात झालं, म्हणून 'would have seen' म्हणा.",
+    "B": "'will see' पुढच्याबद्दल आहे. आजची सकाळ तर संपून गेली.",
+    "C": "'saw' खरंच काय झालं ते सांगतं. 'if we had woken up' बरोबर 'would have seen' वापरा."
+   }
+  },
+  "87": {
+   "why": "सल्ल्यासाठी स्वतःला मित्र समजून कल्पना करा: 'If I were you', मग दुसऱ्या भागात 'would': I would carry.",
+   "wrong": {
+    "A": "'If I am you' खरं असू शकत नाही. सल्ल्यासाठी कल्पना करा: If I were you, I would.",
+    "B": "'If I were you' काल्पनिक आहे, म्हणून सल्ल्याच्या भागात 'would' लागतं, 'will' नाही.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If I were you' म्हणा."
+   }
+  },
+  "88": {
+   "why": "'If you save' हा पुढचा खरा plan आहे, म्हणून दुसऱ्या भागात 'will': you will have.",
+   "wrong": {
+    "A": "'had' हे past form आहे. रोज बचत करणं पुढचा plan आहे, म्हणून 'will have' म्हणा.",
+    "C": "'would have had' भूतकाळातल्या न घडलेल्या गोष्टीसाठी आहे. हे येणाऱ्या वर्षाबद्दल आहे."
+   }
+  },
+  "89": {
+   "why": "'I will buy' खरी शक्यता दाखवतं. 'if' नंतर present, आणि shopkeeper एक व्यक्ती आहे: 'lowers'.",
+   "wrong": {
+    "A": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If the shopkeeper lowers' म्हणा.",
+    "C": "'lowered' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'lowers' म्हणा."
+   }
+  },
+  "90": {
+   "why": "'I would buy' काल्पनिक, कमी शक्यतेची परिस्थिती दाखवतं, म्हणून 'if' च्या भागात past form: 'won'.",
+   "wrong": {
+    "A": "'win' 'will' बरोबर येतं. दुसऱ्या भागात 'would' असेल तर past form वापरा: 'won'.",
+    "B": "'if' नंतर 'will' येत नाही. 'would' बरोबर 'won' म्हणा."
+   }
+  },
+  "91": {
+   "why": "भूतकाळातल्या न घडलेल्या गोष्टीसाठी 'if' च्या भागात प्रत्येकासाठी 'had' येतं: If we had booked.",
+   "wrong": {
+    "B": "'booked' हे बरोबर third form आहे. त्याच्या लगेच आधीचा word बघा.",
+    "C": "'would' दुसऱ्या भागात बरोबर आहे: 'would have paid'. 'if' चा भाग बघा.",
+    "D": "'paid' हे 'have' नंतरचं बरोबर third form आहे. 'if' चा भाग बघा."
+   }
+  },
+  "92": {
+   "why": "'I wouldn't spend' आत्ताच्या गोष्टी वेगळ्या असल्याची कल्पना करतं, कारण shopping सोपं आहे. म्हणून 'if' नंतर 'weren't' वापरा.",
+   "wrong": {
+    "B": "'isn't' खऱ्या गोष्टीसाठी असतं. 'wouldn't' बरोबर 'weren't' ने कल्पना करा.",
+    "C": "'if' नंतर 'will' येत नाही. दुसऱ्या भागात 'wouldn't' आहे, म्हणून 'weren't' म्हणा."
+   }
+  },
+  "93": {
+   "why": "ही खरी offer आहे: 'if' नंतर present ('you pay'), आणि दुसऱ्या भागात 'will' ('you will get').",
+   "wrong": {
+    "A": "'If you will pay' मध्ये 'if' नंतर 'will' आहे. English मध्ये 'If you pay now' म्हणतात.",
+    "B": "'paid' 'would' बरोबर येतं, 'will' बरोबर नाही. खऱ्या offer साठी 'If you pay' म्हणा.",
+    "C": "'got' भूतकाळ आहे, पण discount पैसे भरल्यानंतर मिळेल. 'will get' म्हणा."
+   }
+  },
+  "94": {
+   "why": "'If I hadn't bargained' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून दुसऱ्या भागात 'would have paid'.",
+   "wrong": {
+    "A": "'would pay' आत्ताच्या कल्पनेसाठी आहे. घासाघीस होऊन गेली, म्हणून 'would have paid' म्हणा.",
+    "B": "'will pay' पुढच्याबद्दल आहे. shopping तर होऊन गेलं.",
+    "C": "'had paid' 'if' च्या भागात येतं. दुसऱ्या भागात 'would have paid' लागतं."
+   }
+  },
+  "95": {
+   "why": "दोन्ही गोष्टी भूतकाळातल्या आहेत, म्हणून 'if' नंतर 'had checked' आणि दुसऱ्या भागात 'wouldn't have failed'.",
+   "wrong": {
+    "A": "'checked ... wouldn't fail' आत्ताची कल्पना करतं. payment तर आधीच fail झालं.",
+    "C": "'check ... won't fail' पुढच्या payment बद्दल आहे. हे तर आधीच fail झालं."
+   }
+  },
+  "96": {
+   "why": "हे आरोग्याचं साधं fact आहे, म्हणून दोन्ही भागांत present: you don't drink, you feel.",
+   "wrong": {
+    "A": "'felt' हे past form आहे. हे आरोग्याचं fact आहे, दर वेळी खरं, म्हणून 'feel' म्हणा.",
+    "B": "'would feel' काल्पनिक गोष्टींसाठी असतं. कमी पाणी प्यायलं तर माणसं खरंच थकतात."
+   }
+  },
+  "97": {
+   "why": "'In a month' पुढचा खरा परिणाम दाखवतो, म्हणून दुसऱ्या भागात 'will': you will become fitter.",
+   "wrong": {
+    "B": "'became' हे past form आहे. 'In a month' पुढे आहे, म्हणून 'will become' म्हणा.",
+    "C": "'becoming' आधी 'will be' किंवा are लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "98": {
+   "why": "'I will take' पुढची खरी शक्यता दाखवतं. 'if' नंतर present, आणि doctor एक व्यक्ती आहे: 'advises'.",
+   "wrong": {
+    "A": "पुढच्या गोष्टीसाठीही 'if' नंतर 'will' वापरत नाहीत. 'If the doctor advises' म्हणा.",
+    "C": "'advised' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'advises' म्हणा."
+   }
+  },
+  "99": {
+   "why": "'I would sleep better' एका बदलाची कल्पना करतं: आत्ता मी खूप sugar खातो. म्हणून 'if' च्या भागात past form: 'ate'.",
+   "wrong": {
+    "A": "'eat' 'will' बरोबर येतं. दुसऱ्या भागात 'would' असेल तर past form वापरा: 'ate'.",
+    "B": "'if' नंतर 'will' येत नाही. 'would' बरोबर 'ate' म्हणा."
+   }
+  },
+  "100": {
+   "why": "'would' नंतर verb त्याच्या simple form मध्ये राहतं: 'would join'.",
+   "wrong": {
+    "A": "'had' बरोबर आहे: ते आत्ताची वेगळी परिस्थिती कल्पतं. दुसरा भाग बघा.",
+    "B": "'energy' बरोबर आहे: मला काय जास्त हवं ते सांगतं. 'would' नंतरचं verb तपासा.",
+    "C": "'would' हे 'If I had' बरोबर बरोबर आहे. त्याच्या लगेच नंतरचं verb बघा."
+   }
+  },
+  "101": {
+   "why": "Ravi ला आधीच चक्कर आली, म्हणून ही भूतकाळातली न घडलेली गोष्ट आहे: 'had slept', मग 'wouldn't have felt'.",
+   "wrong": {
+    "A": "एकटं 'slept' आत्ताच्या कल्पनेसाठी आहे. चक्कर येणं भूतकाळात झालं, म्हणून 'had slept' म्हणा.",
+    "B": "'won't feel' पुढच्याबद्दल आहे, पण चक्कर तर आधीच आली.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If Ravi had slept well' म्हणा."
+   }
+  },
+  "102": {
+   "why": "दोन्ही गोष्टी आत्ता खऱ्या आहेत, म्हणून उलटं कल्पना करा: 'if' नंतर past form exercised, आणि दुसऱ्या भागात 'wouldn't'.",
+   "wrong": {
+    "B": "'had exercised ... would have got' भूतकाळातल्या एका वेळेबद्दल आहे. हे वाक्य तुमच्या आत्ताच्या आयुष्याबद्दल आहे.",
+    "C": "'If I exercise ... I won't' हा पुढचा plan आहे, आत्ताच्या परिस्थितीचं चित्र नाही."
+   }
+  },
+  "103": {
+   "why": "'Would have run' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल आहे, म्हणून 'if' च्या भागात 'had' लागतं: 'hadn't hurt'.",
+   "wrong": {
+    "A": "'didn't hurt' आत्ताच्या कल्पनेसाठी आहे. race संपली आहे, म्हणून 'hadn't hurt' म्हणा.",
+    "B": "'would' 'if' च्या भागात कधीच येत नाही. 'If Harpreet hadn't hurt' म्हणा.",
+    "C": "'hasn't hurt' आत्ताबद्दल आहे. भूतकाळातल्या न घडलेल्या गोष्टीसाठी 'hadn't hurt' वापरा."
+   }
+  },
+  "104": {
+   "why": "'If the monsoon comes on time' ही खरी शक्यता आहे, म्हणून दुसऱ्या भागात 'will': 'will plant'.",
+   "wrong": {
+    "A": "'planted' हे past form आहे. June अजून यायचा आहे, म्हणून 'will plant' म्हणा.",
+    "C": "'planting' आधी 'will be' किंवा are लागतं. एकटं ते verb होऊ शकत नाही."
+   }
+  },
+  "105": {
+   "why": "हे प्रत्येक शेतकऱ्याला माहीत असलेलं fact आहे, म्हणून दोन्ही भागांत present: cows eat, they give.",
+   "wrong": {
+    "A": "'gave' हे past form आहे. हे नेहमी खरं आहे, म्हणून present मध्येच रहा: 'give'.",
+    "B": "'would give' काल्पनिक गोष्टींसाठी असतं. चांगल्या चाऱ्याने खरंच जास्त दूध मिळतं."
+   }
+  },
+  "106": {
+   "why": "'The wheat will dry out' पुढची खरी शक्यता दाखवतं. 'if' नंतर present येतो: If it doesn't rain.",
+   "wrong": {
+    "B": "'won't' म्हणजे 'will' not, आणि 'if' नंतर 'will' येत नाही. 'If it doesn't rain' म्हणा.",
+    "C": "'didn't rain' 'would' बरोबर येतं. इथे दुसऱ्या भागात 'will' आहे, म्हणून 'doesn't rain' म्हणा."
+   }
+  },
+  "107": {
+   "why": "'We would finish' दाखवतं की ही कल्पना आहे: आमच्याकडे tractor नाही. म्हणून 'if' च्या भागात 'had'.",
+   "wrong": {
+    "A": "'have' 'will' बरोबर येतं. दुसऱ्या भागात 'would' असेल तर past form वापरा: 'had'.",
+    "C": "'if' नंतर 'will' येत नाही. 'would' बरोबर 'had' म्हणा."
+   }
+  },
+  "108": {
+   "why": "'won't' नंतर verb simple राहतं: 'won't have' to walk.",
+   "wrong": {
+    "A": "'builds' बरोबर आहे: 'if' नंतर present, आणि panchayat म्हणजे 'it'. दुसरा भाग बघा.",
+    "B": "'well' बरोबर आहे: panchayat तेच बांधते. दुसरा भाग बघा.",
+    "C": "'won't' दुसऱ्या भागात बरोबर आहे. त्याच्या लगेच नंतरचं verb तपासा."
+   }
+  },
+  "109": {
+   "why": "mandi आत्ता लांब आहे, म्हणून आपण ती वेगळी असल्याची कल्पना करतो: 'if' नंतर 'were', आणि दुसऱ्या भागात 'would'.",
+   "wrong": {
+    "A": "'is' खऱ्या गोष्टीसाठी असतं. 'would' बरोबर 'were' ने कल्पना करा.",
+    "B": "'were' कल्पना करतं, म्हणून 'will sell' जुळत नाही. 'would sell' वापरा.",
+    "C": "'would' 'if' च्या भागात कधीच येत नाही. 'If the mandi were closer' म्हणा."
+   }
+  },
+  "110": {
+   "why": "'Had used' आणि 'last summer' भूतकाळातली न घडलेली गोष्ट दाखवतात, म्हणून दुसऱ्या भागात 'wouldn't have wasted'.",
+   "wrong": {
+    "A": "'wouldn't waste' आत्ताच्या कल्पनेसाठी आहे. 'Last summer' भूतकाळ आहे, म्हणून 'wouldn't have wasted' म्हणा.",
+    "B": "'won't waste' पुढच्याबद्दल आहे, पण 'last summer' संपून गेला.",
+    "D": "'hadn't wasted' 'if' च्या भागात येतं. दुसऱ्या भागात 'wouldn't have wasted' लागतं."
+   }
+  },
+  "111": {
+   "why": "'Had rained ... would have grown' भूतकाळातल्या न घडलेल्या गोष्टीबद्दल बोलतं: पाऊस आलाच नाही.",
+   "wrong": {
+    "B": "'rains ... will grow' पुढच्या खऱ्या शक्यतेबद्दल आहे, भूतकाळाबद्दल नाही.",
+    "C": "'rained ... would grow' आत्ताच्या किंवा पुढच्या शक्यतेची कल्पना करतं. काय घडलं ते सांगत नाही."
+   }
+  }
+ }
+}

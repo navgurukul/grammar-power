@@ -1,0 +1,2039 @@
+{
+ "id": "future-continuous-perfect",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'will be' and the '-ing' form ('cooking', 'sleeping') for something that will be going on at a certain time later. 'At 8 tonight, I will be cooking' means: at 8, I'll be in the middle of cooking."
+  },
+  {
+   "n": 2,
+   "type": "pattern",
+   "en": "I / you / she / they + will be + cooking, waiting, travelling → At 8 tomorrow, I will be travelling."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "Use 'will have' and the third form ('finished', 'eaten', 'gone'), the one that goes after 'have', for something that will be done before a certain time later. 'By 2030, she will have become a doctor' means: before 2030 comes, it will already be done."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "I / he / we / they + will have + finished, reached, saved (+ by Friday) → By 2030, she will have become a doctor."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "'Will' never changes, so after it say 'be' and 'have', never 'is', 'are' or 'has'. To say not, use 'won't': I won't be working on Sunday. I won't have finished by then. To ask, put 'will' first: Will you be using the laptop tonight?"
+  },
+  {
+   "n": 6,
+   "type": "example",
+   "en": "This time next week, we will be enjoying the beach in Goa."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Don't call at 11 p.m. Arjun will be sleeping."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "By the time you reach, Riya will have made the chai."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "By next March, my father will have worked in this bank for 25 years."
+  },
+  {
+   "n": 10,
+   "type": "tip",
+   "en": "Look for clue words. 'At this time tomorrow' or 'at 8 p.m. tomorrow' usually means 'will be' with an '-ing' word. 'By tomorrow' or 'by the time' usually means 'will have' with the third form."
+  },
+  {
+   "n": 11,
+   "type": "tip",
+   "en": "Say 'She will have left', not 'She will has left'. Say 'They will be waiting', not 'They will being waiting' or 'They will be wait'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "At 10 a.m. tomorrow, I ___ my exam.",
+   "options": [
+    "will be writing",
+    "will writing",
+    "will be write",
+    "am write"
+   ],
+   "answer": "A",
+   "why": "At 10 a.m. tomorrow you will be in the middle of the exam, so use 'will be' with the '-ing' form: 'will be writing'.",
+   "wrong": {
+    "B": "'will writing' is missing 'be'. Say 'will be', then the '-ing' form.",
+    "C": "'will be write' needs the '-ing' form after 'be': 'will be writing'.",
+    "D": "'am write' can't go together, and it doesn't point to tomorrow."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "By next June, Riya ___ her degree.",
+   "options": [
+    "will completed",
+    "will have complete",
+    "will have completed",
+    "will has completed"
+   ],
+   "answer": "C",
+   "why": "'By next June' means the degree will be done before June, so use 'will have' with the third form: 'will have completed'.",
+   "wrong": {
+    "A": "'will completed' is missing 'have'. Done before a future time needs 'will have completed'.",
+    "B": "After 'will have', use the third form: 'completed', not 'complete'.",
+    "D": "After 'will', it is always 'have', never 'has', even with Riya."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "This time next week, we ___ in Goa.",
+   "options": [
+    "will relaxing",
+    "will be relaxing",
+    "will have relax",
+    "are relax"
+   ],
+   "answer": "B",
+   "why": "'This time next week' points to a moment when the relaxing will be going on: 'will be relaxing'.",
+   "wrong": {
+    "A": "'will relaxing' is missing 'be'. Say 'will be', then the '-ing' form.",
+    "C": "'will have' needs the third form, and here we mean something going on, not finished.",
+    "D": "'are relax' can't go together, and it doesn't point to next week."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "By the time you arrive, the film ___.",
+   "options": [
+    "will have started",
+    "will has started",
+    "will have start",
+    "will be start"
+   ],
+   "answer": "A",
+   "why": "'By the time you arrive' means the film will start before you come, so use 'will have started'.",
+   "wrong": {
+    "B": "After 'will', it is always 'have', never 'has', even with the film.",
+    "C": "After 'will have', use the third form: 'started', not 'start'.",
+    "D": "'will be' needs the '-ing' form, and here the start happens before you arrive."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Don't call me at 9 p.m. I ___ dinner then.",
+   "options": [
+    "will having",
+    "will have having",
+    "will be have",
+    "will be having"
+   ],
+   "answer": "D",
+   "why": "At 9 p.m. you will be in the middle of dinner, so use 'will be' with the '-ing' form: 'will be having'.",
+   "wrong": {
+    "A": "'will having' is missing 'be'. Say 'will be having'.",
+    "B": "'will have' needs the third form, not '-ing'. For something going on, say 'will be having'.",
+    "C": "After 'will be', use the '-ing' form: 'having', not 'have'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "She will have ___ the report by Monday.",
+   "options": [
+    "finish",
+    "finished",
+    "finishing",
+    "finishes"
+   ],
+   "answer": "B",
+   "why": "'By Monday' means done before then, and after 'will have' we use the third form: 'finished'.",
+   "wrong": {
+    "A": "After 'will have', the verb needs its third form: 'finished', not 'finish'.",
+    "C": "'finishing' goes after 'will be', for something going on. After 'will have', use 'finished'.",
+    "D": "'finishes' has '-s', but after 'will have' the verb is in its third form: 'finished'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Arjun will be ___ to Chennai at this time tomorrow.",
+   "options": [
+    "fly",
+    "flies",
+    "flying",
+    "flew"
+   ],
+   "answer": "C",
+   "why": "'At this time tomorrow' shows the flight will be going on, and after 'will be' we use the '-ing' form: 'flying'.",
+   "wrong": {
+    "A": "After 'will be', the verb needs '-ing': 'flying', not 'fly'.",
+    "B": "'flies' has '-s', but after 'will be' we need the '-ing' form: 'flying'.",
+    "D": "'flew' is the past form. After 'will be', use 'flying'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By 2030, I will have save enough money.",
+    "By 2030, I will have saved enough money.",
+    "By 2030, I will saving enough money.",
+    "By 2030, I will has saved enough money."
+   ],
+   "answer": "B",
+   "why": "'By 2030' means the saving will be done before then: 'will have' with the third form, 'saved'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'saved', not 'save'.",
+    "C": "'will saving' is missing a word, and here we mean done before 2030. Say 'will have saved'.",
+    "D": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "At 6 p.m. tomorrow, they will be play cricket.",
+    "At 6 p.m. tomorrow, they will playing cricket.",
+    "At 6 p.m. tomorrow, they will be playing cricket.",
+    "At 6 p.m. tomorrow, they will have play cricket."
+   ],
+   "answer": "C",
+   "why": "'At 6 p.m. tomorrow' shows a game going on at that time: 'will be' with the '-ing' form, 'playing'.",
+   "wrong": {
+    "A": "After 'will be', use the '-ing' form: 'playing', not 'play'.",
+    "B": "'will playing' is missing 'be'. Say 'will be playing'.",
+    "D": "'will have' needs the third form, and here the game is going on at 6, not finished."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? By tomorrow evening, I will have finish the book.",
+   "options": [
+    "By",
+    "will",
+    "have",
+    "finish"
+   ],
+   "answer": "D",
+   "why": "'By tomorrow evening' means done before then, and after 'will have' we use the third form: 'will have finished'.",
+   "wrong": {
+    "A": "'By' is fine: 'by tomorrow evening' means before that time. Look at the last verb.",
+    "B": "'will' is right for the future. Check the verb after 'will have'.",
+    "C": "'have' is right after 'will'. The problem is the verb that comes next."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? This time next month, she will being working in Mumbai.",
+   "options": [
+    "This",
+    "will",
+    "being",
+    "working"
+   ],
+   "answer": "C",
+   "why": "For something going on at a future time, say 'will be' with the '-ing' form: 'will be working', not 'will being'.",
+   "wrong": {
+    "A": "'This' is fine: 'this time next month' points to a future moment. Look after 'will'.",
+    "B": "'will' is right for the future. Check the word right after it.",
+    "D": "'working' is right: the '-ing' form shows the work going on. Look at the word before it."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? We will has reached Delhi by 8 p.m.",
+   "options": [
+    "will",
+    "has",
+    "reached",
+    "by"
+   ],
+   "answer": "B",
+   "why": "After 'will', it is always 'have', never 'has': We will have reached Delhi by 8 p.m.",
+   "wrong": {
+    "A": "'will' is right for the future. Look at the word right after it.",
+    "C": "'reached' is the right third form after 'have'. Check the word before it.",
+    "D": "'by' is fine: 'by 8 p.m.' means before 8 p.m. Look at the word after 'will'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'कल इस समय मैं ट्रेन में सफ़र कर रहा होऊँगा'?",
+   "options": [
+    "At this time tomorrow, I am travel by train.",
+    "At this time tomorrow, I will be travelling by train.",
+    "At this time tomorrow, I will have travelled by train.",
+    "At this time tomorrow, I travelled by train."
+   ],
+   "answer": "B",
+   "why": "'Kar raha hounga' means something going on at a future time, so say 'will be' with the '-ing' form: 'will be travelling'.",
+   "wrong": {
+    "A": "'am travel' can't go together, and it doesn't talk about tomorrow.",
+    "C": "'will have travelled' means the trip will be over. 'Kar raha' means it is still going on.",
+    "D": "'travelled' is the past, but 'kal is samay' here means this time tomorrow."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'जब तक तुम आओगे, मैं खाना बना चुकी होऊँगी'?",
+   "options": [
+    "By the time you come, I will have cooked the food.",
+    "By the time you come, I will be cooking the food.",
+    "By the time you come, I cooked the food.",
+    "By the time you will come, I have cooked the food."
+   ],
+   "answer": "A",
+   "why": "'Bana chuki houngi' means finished before a future time, so say 'will have' with the third form: 'will have cooked'.",
+   "wrong": {
+    "B": "'will be cooking' means still in the middle of cooking. 'Chuki' means already done.",
+    "C": "'cooked' is the past, but you haven't come yet. Say 'will have cooked'.",
+    "D": "After 'by the time', say 'come', not 'will come'. And 'have cooked' needs 'will' before it."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which sentence talks about an action that will be complete before a future time?",
+   "options": [
+    "I will be studying at 8 p.m.",
+    "I will have studied two chapters by 8 p.m.",
+    "I am studying two chapters now."
+   ],
+   "answer": "B",
+   "why": "'Will have studied ... by 8 p.m.' shows the two chapters will be finished before 8 p.m.",
+   "wrong": {
+    "A": "'will be studying at 8 p.m.' means you'll be in the middle of studying then, not finished.",
+    "C": "'am studying ... now' talks about right now, not about a future time."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "At 7 p.m. tomorrow, Amma ___ for the Diwali guests.",
+   "options": [
+    "will be cooking",
+    "will cooking",
+    "will be cook"
+   ],
+   "answer": "A",
+   "why": "'At 7 p.m. tomorrow' points to a time when the cooking will be going on: 'will be cooking'.",
+   "wrong": {
+    "B": "'will cooking' is missing 'be'. Say 'will be', then the '-ing' form.",
+    "C": "'will be cook' needs the '-ing' form after 'be': 'will be cooking'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "By the time the guests arrive, we ___ all the samosas.",
+   "options": [
+    "will have fried",
+    "will has fried",
+    "will have fry"
+   ],
+   "answer": "A",
+   "why": "'By the time the guests arrive' means done before they come: 'will have' with the third form, 'fried'.",
+   "wrong": {
+    "C": "After 'will have', use the third form: 'fried', not 'fry'.",
+    "B": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Don't call Ravi at noon. He will be cook lunch at the dhaba.",
+    "Don't call Ravi at noon. He will cooking lunch at the dhaba.",
+    "Don't call Ravi at noon. He will be cooking lunch at the dhaba."
+   ],
+   "answer": "C",
+   "why": "At noon Ravi will be in the middle of cooking, so use 'will be' with the '-ing' form: 'will be cooking'.",
+   "wrong": {
+    "A": "'will be cook' needs the '-ing' form after 'be': 'will be cooking'.",
+    "B": "'will cooking' is missing 'be'. Say 'will be cooking'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By 9 a.m., the bakery will has sold all its bread.",
+    "By 9 a.m., the bakery will have sell all its bread.",
+    "By 9 a.m., the bakery will sold all its bread.",
+    "By 9 a.m., the bakery will have sold all its bread."
+   ],
+   "answer": "D",
+   "why": "'By 9 a.m.' means done before then, so use 'will have' with the third form: 'will have sold'.",
+   "wrong": {
+    "A": "After 'will', it is always 'have', never 'has', even with the bakery.",
+    "B": "After 'will have', use the third form: 'sold', not 'sell'.",
+    "C": "'will sold' is missing 'have'. Done before a future time needs 'will have sold'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "This time next Sunday, Fatima ___ biryani at her cousin's wedding.",
+   "options": [
+    "will be serving",
+    "will have serve",
+    "will being serving"
+   ],
+   "answer": "A",
+   "why": "'This time next Sunday' points to a moment when the serving will be going on: 'will be serving'.",
+   "wrong": {
+    "B": "'will have serve' needs the third form, and here the serving is still going on.",
+    "C": "'will being' is not used. Say 'will be', then the '-ing' form: 'will be serving'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "I ___ the curry by 7 p.m., sorry. I'm still cutting the vegetables.",
+   "options": [
+    "won't finishing",
+    "won't have finished",
+    "won't have finish"
+   ],
+   "answer": "B",
+   "why": "'By 7 p.m.' with not means it won't be done before then: 'won't have' with the third form, 'finished'.",
+   "wrong": {
+    "A": "'won't finishing' is missing a word. Say 'won't have finished'.",
+    "C": "After 'won't have', use the third form: 'finished', not 'finish'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the end of this month, Meera will have wrote fifty recipes for her food blog.",
+   "options": [
+    "By",
+    "will",
+    "wrote",
+    "recipes"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'write' is 'written': 'will have written'.",
+   "wrong": {
+    "A": "'By' is fine: 'by the end of this month' gives the time limit. Look at the verb after 'have'.",
+    "B": "'will' is right for the future. Check the verb after 'will have'.",
+    "D": "'recipes' is fine: fifty is more than one. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence means the rotis will be ready before 8 p.m.?",
+   "options": [
+    "At 8 p.m., Dad will be making the rotis.",
+    "By 8 p.m., Dad will have made the rotis.",
+    "Dad made the rotis at 8 p.m."
+   ],
+   "answer": "B",
+   "why": "'By 8 p.m.' with 'will have made' means the rotis will be finished before 8 p.m. comes.",
+   "wrong": {
+    "A": "'will be making' means at 8 p.m. he'll still be in the middle of making them.",
+    "C": "'made ... at 8 p.m.' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "At 10 p.m. tonight, the app ___ a big update, so don't open it.",
+   "options": [
+    "will be downloading",
+    "will downloading",
+    "will be download"
+   ],
+   "answer": "A",
+   "why": "'At 10 p.m. tonight' points to a time when the update will be going on: 'will be downloading'.",
+   "wrong": {
+    "C": "'will be download' needs the '-ing' form after 'be': 'will be downloading'.",
+    "B": "'will downloading' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "By next year, this company ___ a robot that cleans floors.",
+   "options": [
+    "will have built",
+    "will have build",
+    "will has built"
+   ],
+   "answer": "A",
+   "why": "'By next year' means done before then, so use 'will have' with the third form: 'will have built'.",
+   "wrong": {
+    "B": "After 'will have', use the third form. The third form of 'build' is 'built'.",
+    "C": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Tomorrow at noon, Tenzin will being coding for the hackathon.",
+   "options": [
+    "Tomorrow",
+    "noon",
+    "being",
+    "coding"
+   ],
+   "answer": "C",
+   "why": "For something going on at a future time, say 'will be' with the '-ing' form: 'will be coding', not 'will being'.",
+   "wrong": {
+    "A": "'Tomorrow' is fine: it says when. Look at the word right after 'will'.",
+    "B": "'noon' is fine: 'at noon' gives the time. Check the word after 'will'.",
+    "D": "'coding' is right: the '-ing' form shows it going on. Look at the word before it."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By Friday, our team will have fix all the bugs in the app.",
+    "By Friday, our team will fixed all the bugs in the app.",
+    "By Friday, our team will has fixed all the bugs in the app.",
+    "By Friday, our team will have fixed all the bugs in the app."
+   ],
+   "answer": "D",
+   "why": "'By Friday' means done before then, so use 'will have' with the third form: 'will have fixed'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'fixed', not 'fix'.",
+    "B": "'will fixed' is missing 'have'. Done before a future time needs 'will have fixed'.",
+    "C": "After 'will', it is always 'have', never 'has', even with our team."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ you be using the laptop tonight? I need it for my online class.",
+   "options": [
+    "Are",
+    "Do",
+    "Will"
+   ],
+   "answer": "C",
+   "why": "To ask what someone will be doing later, start with 'Will', then you, then 'be' and the '-ing' form: Will you be using?",
+   "wrong": {
+    "A": "'Are' and 'be' can't sit together. Start the question with 'Will'.",
+    "B": "'Do' can't go with 'be using'. Start the question with 'Will'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The update is huge. By the time you wake up, your phone ___ it.",
+   "options": [
+    "will have install",
+    "will have installed",
+    "will be install"
+   ],
+   "answer": "B",
+   "why": "'By the time you wake up' means done before then: 'will have' with the third form, 'installed'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'installed', not 'install'.",
+    "C": "'will be install' needs the '-ing' form, and here the job is done before you wake."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? By March, Priya will have took three online courses in coding.",
+   "options": [
+    "By",
+    "will",
+    "took",
+    "coding"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'take' is 'taken': 'will have taken'.",
+   "wrong": {
+    "A": "'By' is fine: 'by March' means before March. Look at the verb after 'have'.",
+    "B": "'will' is right for the future. Check the verb after 'will have'.",
+    "D": "'coding' is fine: it says what the courses are about. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence means the work will be going on at that time?",
+   "options": [
+    "By 6 p.m., Imran will have uploaded the video.",
+    "At 6 p.m., Imran will be uploading the video.",
+    "Imran uploaded the video at 6 p.m."
+   ],
+   "answer": "B",
+   "why": "'At 6 p.m.' with 'will be uploading' means at 6 he'll be in the middle of uploading.",
+   "wrong": {
+    "A": "'will have uploaded' means the upload will be finished before 6 p.m.",
+    "C": "'uploaded ... at 6 p.m.' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "This time tomorrow, I ___ in front of the HR panel.",
+   "options": [
+    "will be sitting",
+    "will be sit",
+    "will sitting"
+   ],
+   "answer": "A",
+   "why": "'This time tomorrow' points to a moment when you'll be in the middle of the interview: 'will be sitting'.",
+   "wrong": {
+    "B": "'will be sit' needs the '-ing' form after 'be': 'will be sitting'.",
+    "C": "'will sitting' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "By the end of this week, Ananya ___ to ten companies.",
+   "options": [
+    "will have applied",
+    "will have apply",
+    "will applied"
+   ],
+   "answer": "A",
+   "why": "'By the end of this week' means done before then: 'will have' with the third form, 'applied'.",
+   "wrong": {
+    "B": "After 'will have', use the third form: 'applied', not 'apply'.",
+    "C": "'will applied' is missing 'have'. Done before a future time needs 'will have applied'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word is wrong? Don't call me at 11 a.m. tomorrow. I will be give my interview then.",
+   "options": [
+    "call",
+    "will",
+    "give",
+    "then"
+   ],
+   "answer": "C",
+   "why": "At 11 a.m. the interview will be going on, so after 'will be' use the '-ing' form: 'will be giving'.",
+   "wrong": {
+    "A": "'call' is fine: after Don't, use the simple verb. Look at the verb after 'will be'.",
+    "B": "'will' is right for tomorrow. Check the verb after 'will be'.",
+    "D": "'then' is fine: it means at 11 a.m. Look at the verb after 'will be'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By next June, I will have finishing my MBA.",
+    "By next June, I will have finished my MBA.",
+    "By next June, I will finished my MBA.",
+    "By next June, I will be finish my MBA."
+   ],
+   "answer": "B",
+   "why": "'By next June' means done before then, so use 'will have' with the third form: 'will have finished'.",
+   "wrong": {
+    "A": "'finishing' goes after 'will be'. After 'will have', use the third form: 'finished'.",
+    "C": "'will finished' is missing 'have'. Say 'will have finished'.",
+    "D": "'will be finish' needs '-ing' after 'be', and here the MBA is done before June."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "By next April, Joseph ___ at this bank for five years.",
+   "options": [
+    "will have worked",
+    "will be work",
+    "will has worked"
+   ],
+   "answer": "A",
+   "why": "'By next April ... for five years' counts the time up to a future point: 'will have worked'.",
+   "wrong": {
+    "B": "'will be work' needs the '-ing' form after 'be'. Here, use 'will have worked'.",
+    "C": "After 'will', it is always 'have', never 'has', even with Joseph."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Relax, you're early. The panel ___ interviewing anyone before 10 a.m.",
+   "options": [
+    "won't",
+    "won't be",
+    "isn't be"
+   ],
+   "answer": "B",
+   "why": "This says what will not be going on before 10 a.m., so use 'won't be' with the '-ing' form: 'won't be interviewing'.",
+   "wrong": {
+    "A": "'won't interviewing' is missing 'be'. Say 'won't be interviewing'.",
+    "C": "'isn't be' can't go together. For a future time, use 'won't be'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the time you get the offer letter, I will have spoke to the HR manager.",
+   "options": [
+    "time",
+    "get",
+    "spoke",
+    "manager"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'speak' is 'spoken': 'will have spoken'.",
+   "wrong": {
+    "A": "'time' is fine: 'by the time' means before that moment. Look at the verb after 'have'.",
+    "B": "'get' is fine: after 'by the time you', the simple verb is right. Check the verb after 'have'.",
+    "D": "'manager' is fine: it says who you'll speak to. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which question asks if something will be done before a future time?",
+   "options": [
+    "Will you be wearing a tie at the interview?",
+    "Are you preparing your answers now?",
+    "Will you have prepared your answers by Monday?"
+   ],
+   "answer": "C",
+   "why": "'Will you have prepared ... by Monday?' asks if the work will be finished before Monday comes.",
+   "wrong": {
+    "A": "'Will you be wearing' asks what will be going on during the interview, not what is finished.",
+    "B": "'Are you preparing ... now?' asks about right now, not a future time."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "At 6 a.m. tomorrow, the scientists ___ the rocket before the launch.",
+   "options": [
+    "will be checking",
+    "will checking",
+    "will be check"
+   ],
+   "answer": "A",
+   "why": "'At 6 a.m. tomorrow' points to a time when the checking will be going on: 'will be checking'.",
+   "wrong": {
+    "B": "'will checking' is missing 'be'. Say 'will be', then the '-ing' form.",
+    "C": "'will be check' needs the '-ing' form after 'be': 'will be checking'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "ISRO hopes that by 2035 it ___ its own space station.",
+   "options": [
+    "will have built",
+    "will have build",
+    "will has built"
+   ],
+   "answer": "A",
+   "why": "'By 2035' means done before then, so use 'will have' with the third form: 'will have built'.",
+   "wrong": {
+    "B": "After 'will have', use the third form. The third form of 'build' is 'built'.",
+    "C": "After 'will', it is always 'have', never 'has', even with it."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By evening, the water in the dish will have dried up in the sun.",
+    "By evening, the water in the dish will have dry up in the sun.",
+    "By evening, the water in the dish will has dried up in the sun."
+   ],
+   "answer": "A",
+   "why": "'By evening' means done before then, so use 'will have' with the third form: 'will have dried'.",
+   "wrong": {
+    "B": "After 'will have', use the third form: 'dried', not 'dry'.",
+    "C": "After 'will', it is always 'have', never 'has', even with the water."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This time next week, our class will visiting the planetarium.",
+    "This time next week, our class will be visit the planetarium.",
+    "This time next week, our class will have visit the planetarium.",
+    "This time next week, our class will be visiting the planetarium."
+   ],
+   "answer": "D",
+   "why": "'This time next week' points to a moment when the visit will be going on: 'will be visiting'.",
+   "wrong": {
+    "A": "'will visiting' is missing 'be'. Say 'will be visiting'.",
+    "B": "'will be visit' needs the '-ing' form after 'be': 'will be visiting'.",
+    "C": "'will have visit' needs the third form, and here the visit is going on, not finished."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "We planted the seeds today. By next Monday, they ___.",
+   "options": [
+    "will be sprout",
+    "will have sprouted",
+    "will have sprout"
+   ],
+   "answer": "B",
+   "why": "'By next Monday' means done before then, so use 'will have' with the third form: 'will have sprouted'.",
+   "wrong": {
+    "A": "'will be sprout' needs the '-ing' form after 'be', and here it happens before Monday.",
+    "C": "After 'will have', use the third form: 'sprouted', not 'sprout'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Don't disturb Dr. Rao at 3 p.m. She ___ an experiment in the lab then.",
+   "options": [
+    "will have done",
+    "will doing",
+    "will be doing"
+   ],
+   "answer": "C",
+   "why": "'Don't disturb ... at 3 p.m.' means she'll be in the middle of the experiment then: 'will be doing'.",
+   "wrong": {
+    "A": "'will have done' means finished before 3 p.m. Then she wouldn't be busy at 3.",
+    "B": "'will doing' is missing 'be'. Say 'will be doing'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the time the sun sets, the comet will have went behind the clouds.",
+   "options": [
+    "time",
+    "sets",
+    "went",
+    "clouds"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'go' is 'gone': 'will have gone'.",
+   "wrong": {
+    "A": "'time' is fine: 'by the time' means before that moment. Look at the verb after 'have'.",
+    "B": "'sets' is fine: after 'by the time the sun', use 'sets'. Check the verb after 'have'.",
+    "D": "'clouds' is fine: it says where the comet goes. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence means the eclipse will be over before 7 p.m.?",
+   "options": [
+    "At 7 p.m., people will be watching the eclipse.",
+    "By 7 p.m., the eclipse will have ended.",
+    "The eclipse ended at 7 p.m. yesterday."
+   ],
+   "answer": "B",
+   "why": "'By 7 p.m.' with 'will have ended' means it will be finished before 7 p.m. comes.",
+   "wrong": {
+    "A": "'will be watching' means at 7 p.m. the eclipse will still be going on.",
+    "C": "'ended ... yesterday' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "At 3 p.m. tomorrow, our team ___ in the nets.",
+   "options": [
+    "will be practising",
+    "will practising",
+    "will be practise"
+   ],
+   "answer": "A",
+   "why": "'At 3 p.m. tomorrow' points to a time when practice will be going on: 'will be practising'.",
+   "wrong": {
+    "B": "'will practising' is missing 'be'. Say 'will be', then the '-ing' form.",
+    "C": "'will be practise' needs the '-ing' form after 'be': 'will be practising'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "By the end of this over, Kabir ___ fifty runs.",
+   "options": [
+    "will have scored",
+    "will have score",
+    "will has scored"
+   ],
+   "answer": "A",
+   "why": "'By the end of this over' means done before then: 'will have' with the third form, 'scored'.",
+   "wrong": {
+    "B": "After 'will have', use the third form: 'scored', not 'score'.",
+    "C": "After 'will', it is always 'have', never 'has', even with Kabir."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? This time next week, the players will be fly to Chennai for the IPL.",
+   "options": [
+    "time",
+    "players",
+    "fly",
+    "Chennai"
+   ],
+   "answer": "C",
+   "why": "'This time next week' shows the flight will be going on, so after 'will be' use the '-ing' form: 'flying'.",
+   "wrong": {
+    "A": "'time' is fine: 'this time next week' points to a future moment. Look at the verb.",
+    "B": "'players' is fine: they are the ones flying. Check the verb after 'will be'.",
+    "D": "'Chennai' is fine: it says where. Look at the verb after 'will be'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By lunch, the bowlers will have bowl thirty overs.",
+    "By lunch, the bowlers will have bowled thirty overs.",
+    "By lunch, the bowlers will bowled thirty overs.",
+    "By lunch, the bowlers will has bowled thirty overs."
+   ],
+   "answer": "B",
+   "why": "'By lunch' means done before then, so use 'will have' with the third form: 'will have bowled'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'bowled', not 'bowl'.",
+    "C": "'will bowled' is missing 'have'. Say 'will have bowled'.",
+    "D": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Don't call Dev at 8 tonight. He ___ the India match on TV.",
+   "options": [
+    "will have watched",
+    "will watching",
+    "will be watching"
+   ],
+   "answer": "C",
+   "why": "'Don't call ... at 8' means he'll be in the middle of the match then: 'will be watching'.",
+   "wrong": {
+    "A": "'will have watched' means finished before 8. Then he would be free to talk.",
+    "B": "'will watching' is missing 'be'. Say 'will be watching'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The rain hasn't stopped. By tea time, the teams ___ a single over.",
+   "options": [
+    "won't have played",
+    "won't have play",
+    "willn't have played"
+   ],
+   "answer": "A",
+   "why": "'By tea time' with not means nothing will be done before then: 'won't have played'.",
+   "wrong": {
+    "B": "After 'won't have', use the third form: 'played', not 'play'.",
+    "C": "'willn't' is not an English word. The short form of will not is won't."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the end of the season, Sanjay will have took 25 wickets for his club.",
+   "options": [
+    "end",
+    "season",
+    "took",
+    "wickets"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'take' is 'taken': 'will have taken'.",
+   "wrong": {
+    "A": "'end' is fine: 'by the end of the season' is the time limit. Look at the verb after 'have'.",
+    "B": "'season' is fine: it is the cricket season. Check the verb after 'have'.",
+    "D": "'wickets' is fine: 25 is more than one. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which sentence means the batting will be going on at 4 p.m.?",
+   "options": [
+    "By 4 p.m., Ishaan will have finished his innings.",
+    "Ishaan batted with the captain at 4 p.m.",
+    "At 4 p.m., Ishaan will be batting with the captain."
+   ],
+   "answer": "C",
+   "why": "'At 4 p.m.' with 'will be batting' means at 4 he'll be in the middle of his innings.",
+   "wrong": {
+    "A": "'will have finished his innings' means his batting will be over before 4 p.m.",
+    "B": "'batted ... at 4 p.m.' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "At 9 a.m. on Monday, we ___ our final exam.",
+   "options": [
+    "will be writing",
+    "will be write",
+    "will writing"
+   ],
+   "answer": "A",
+   "why": "'At 9 a.m. on Monday' points to a time when the exam will be going on: 'will be writing'.",
+   "wrong": {
+    "B": "'will be write' needs the '-ing' form after 'be': 'will be writing'.",
+    "C": "'will writing' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "By May, Lakshmi ___ her final-year project.",
+   "options": [
+    "will have finished",
+    "will have finish",
+    "will finished"
+   ],
+   "answer": "A",
+   "why": "'By May' means done before May, so use 'will have' with the third form: 'will have finished'.",
+   "wrong": {
+    "C": "'will finished' is missing 'have'. Say 'will have finished'.",
+    "B": "After 'will have', use the third form: 'finished', not 'finish'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This time next week, the hostel boys will be celebrating the end of exams.",
+    "This time next week, the hostel boys will be celebrate the end of exams.",
+    "This time next week, the hostel boys will celebrating the end of exams."
+   ],
+   "answer": "A",
+   "why": "'This time next week' points to a moment when the party will be going on: 'will be celebrating'.",
+   "wrong": {
+    "B": "'will be celebrate' needs the '-ing' form after 'be': 'will be celebrating'.",
+    "C": "'will celebrating' is missing 'be'. Say 'will be celebrating'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By the time the fest begins, we will have decorate the whole hall.",
+    "By the time the fest will begin, we will have decorated the whole hall.",
+    "By the time the fest begins, we will decorated the whole hall.",
+    "By the time the fest begins, we will have decorated the whole hall."
+   ],
+   "answer": "D",
+   "why": "'By the time the fest begins' means done before it starts: 'will have decorated'. After 'by the time', say 'begins'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'decorated', not 'decorate'.",
+    "B": "After 'by the time', we don't use 'will'. Say 'by the time the fest begins'.",
+    "C": "'will decorated' is missing 'have'. Say 'will have decorated'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "___ Priya have submitted her assignment by tonight?",
+   "options": [
+    "Does",
+    "Will",
+    "Is"
+   ],
+   "answer": "B",
+   "why": "'By tonight' asks if the work will be done before then, so start with 'Will': Will Priya have submitted?",
+   "wrong": {
+    "A": "'Does' can't go with 'have submitted' for the future. Start with 'Will'.",
+    "C": "'Is' can't sit with 'have submitted'. To ask about a future time, start with 'Will'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Don't knock on Rahul's door at midnight. He ___ for his chemistry exam.",
+   "options": [
+    "will be studying",
+    "will have studied",
+    "will studying"
+   ],
+   "answer": "A",
+   "why": "'Don't knock ... at midnight' means he'll be in the middle of studying then: 'will be studying'.",
+   "wrong": {
+    "B": "'will have studied' means finished before midnight. Then knocking wouldn't disturb him.",
+    "C": "'will studying' is missing 'be'. Say 'will be studying'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the end of this year, Aarav will have spend all his scholarship money on books.",
+   "options": [
+    "end",
+    "year",
+    "spend",
+    "books"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'spend' is 'spent': 'will have spent'.",
+   "wrong": {
+    "A": "'end' is fine: 'by the end of this year' is the time limit. Look at the verb after 'have'.",
+    "B": "'year' is fine: it gives the time. Check the verb after 'have'.",
+    "D": "'books' is fine: it says what he spends on. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence means the classes will be over before December?",
+   "options": [
+    "In December, we will be attending classes.",
+    "By December, we will have attended all our classes.",
+    "We attended all our classes last December."
+   ],
+   "answer": "B",
+   "why": "'By December' with 'will have attended' means all the classes will be finished before December.",
+   "wrong": {
+    "A": "'will be attending' means classes will still be going on in December.",
+    "C": "'attended ... last December' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "At 11 a.m. tomorrow, Mr. Iyer ___ a meeting with the client.",
+   "options": [
+    "will be attending",
+    "will attending",
+    "will be attend"
+   ],
+   "answer": "A",
+   "why": "'At 11 a.m. tomorrow' points to a time when the meeting will be going on: 'will be attending'.",
+   "wrong": {
+    "C": "'will be attend' needs the '-ing' form after 'be': 'will be attending'.",
+    "B": "'will attending' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "By Friday evening, I ___ the sales report to the manager.",
+   "options": [
+    "will have sent",
+    "will have send",
+    "will has sent"
+   ],
+   "answer": "A",
+   "why": "'By Friday evening' means done before then: 'will have' with the third form, 'sent'.",
+   "wrong": {
+    "B": "After 'will have', use the third form. The third form of 'send' is 'sent'.",
+    "C": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? Please don't call after 6 p.m. I will be drive home then.",
+   "options": [
+    "call",
+    "after",
+    "drive",
+    "home"
+   ],
+   "answer": "C",
+   "why": "After 6 p.m. the drive will be going on, so after 'will be' use the '-ing' form: 'will be driving'.",
+   "wrong": {
+    "A": "'call' is fine: after don't, use the simple verb. Look at the verb after 'will be'.",
+    "B": "'after' is fine: 'after 6 p.m.' gives the time. Check the verb after 'will be'.",
+    "D": "'home' is fine: it says where. Look at the verb after 'will be'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By next March, Sunita will have work here for ten years.",
+    "By next March, Sunita will worked here for ten years.",
+    "By next March, Sunita will has worked here for ten years.",
+    "By next March, Sunita will have worked here for ten years."
+   ],
+   "answer": "D",
+   "why": "'By next March ... for ten years' counts the time up to a future point: 'will have worked'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'worked', not 'work'.",
+    "B": "'will worked' is missing 'have'. Say 'will have worked'.",
+    "C": "After 'will', it is always 'have', never 'has', even with Sunita."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "I ___ on Saturday, so you can call me at home.",
+   "options": [
+    "won't working",
+    "won't be working",
+    "willn't be working"
+   ],
+   "answer": "B",
+   "why": "This says what will not be going on on Saturday, so use 'won't be' with the '-ing' form: 'won't be working'.",
+   "wrong": {
+    "A": "'won't working' is missing 'be'. Say 'won't be working'.",
+    "C": "'willn't' is not an English word. The short form of will not is won't."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "By the time the boss arrives, we ___ the meeting room.",
+   "options": [
+    "will have cleaned",
+    "will cleaned",
+    "will have clean"
+   ],
+   "answer": "A",
+   "why": "'By the time the boss arrives' means done before the boss comes: 'will have' with the third form, 'cleaned'.",
+   "wrong": {
+    "B": "'will cleaned' is missing 'have'. Say 'will have cleaned'.",
+    "C": "After 'will have', use the third form: 'cleaned', not 'clean'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? By next week, our company will have hire twenty new engineers.",
+   "options": [
+    "next",
+    "company",
+    "hire",
+    "engineers"
+   ],
+   "answer": "C",
+   "why": "'By next week' means done before then, and after 'will have' we use the third form: 'will have hired'.",
+   "wrong": {
+    "A": "'next' is fine: 'by next week' is the time limit. Look at the verb after 'have'.",
+    "B": "'company' is fine: it is the one doing the hiring. Check the verb after 'have'.",
+    "D": "'engineers' is fine: twenty is more than one. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which question asks what someone will be doing at a future time?",
+   "options": [
+    "Will you have finished the slides by noon?",
+    "What will you be doing at 3 p.m. tomorrow?",
+    "What did you do at 3 p.m. yesterday?"
+   ],
+   "answer": "B",
+   "why": "'What will you be doing at 3 p.m. tomorrow?' asks what will be going on at that future moment.",
+   "wrong": {
+    "A": "'Will you have finished ... by noon?' asks if work will be done before noon.",
+    "C": "'What did you do ... yesterday?' asks about a finished time in the past."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "This time tomorrow, we ___ the new Telugu film in the theatre.",
+   "options": [
+    "will be watching",
+    "will watching",
+    "will be watch"
+   ],
+   "answer": "A",
+   "why": "'This time tomorrow' points to a moment when the film will be going on: 'will be watching'.",
+   "wrong": {
+    "B": "'will watching' is missing 'be'. Say 'will be watching'.",
+    "C": "'will be watch' needs the '-ing' form after 'be': 'will be watching'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "By Sunday, the new film ___ 100 crore rupees.",
+   "options": [
+    "will has earned",
+    "will have earned",
+    "will have earn"
+   ],
+   "answer": "B",
+   "why": "'By Sunday' means done before then: 'will have' with the third form, 'earned'.",
+   "wrong": {
+    "A": "After 'will', it is always 'have', never 'has', even with the film.",
+    "C": "After 'will have', use the third form: 'earned', not 'earn'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? At 9 p.m., the band will being playing their new song on stage.",
+   "options": [
+    "band",
+    "being",
+    "playing",
+    "stage"
+   ],
+   "answer": "B",
+   "why": "For something going on at a future time, say 'will be' with the '-ing' form: 'will be playing', not 'will being'.",
+   "wrong": {
+    "A": "'band' is fine: it is the group playing. Look at the word right after 'will'.",
+    "C": "'playing' is right: the '-ing' form shows it going on. Check the word before it.",
+    "D": "'stage' is fine: it says where. Look at the word right after 'will'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By the time we reach, the show will has started.",
+    "By the time we reach, the show will have start.",
+    "By the time we will reach, the show will have started.",
+    "By the time we reach, the show will have started."
+   ],
+   "answer": "D",
+   "why": "'By the time we reach' means the start comes before we arrive: 'will have started'. After 'by the time', say 'reach'.",
+   "wrong": {
+    "A": "After 'will', it is always 'have', never 'has', even with the show.",
+    "B": "After 'will have', use the third form: 'started', not 'start'.",
+    "C": "After 'by the time', we don't use 'will'. Say 'by the time we reach'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Ravi ___ songs for his new album all next week, so he won't come to class.",
+   "options": [
+    "will have recorded",
+    "will be recording",
+    "will recording"
+   ],
+   "answer": "B",
+   "why": "'All next week' shows the recording will be going on through that week: 'will be recording'.",
+   "wrong": {
+    "A": "'will have recorded' means finished before a time. 'All next week' shows it going on.",
+    "C": "'will recording' is missing 'be'. Say 'will be recording'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "By next year, this actor ___ in fifty films.",
+   "options": [
+    "will have act",
+    "will has acted",
+    "will have acted"
+   ],
+   "answer": "C",
+   "why": "'By next year' counts the films done before then: 'will have' with the third form, 'acted'.",
+   "wrong": {
+    "A": "After 'will have', use the third form: 'acted', not 'act'.",
+    "B": "After 'will', it is always 'have', never 'has', even with this actor."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the end of the shoot, the crew will have ate two hundred plates of biryani.",
+   "options": [
+    "end",
+    "shoot",
+    "ate",
+    "plates"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'eat' is 'eaten': 'will have eaten'.",
+   "wrong": {
+    "A": "'end' is fine: 'by the end of the shoot' is the time limit. Look at the verb after 'have'.",
+    "B": "'shoot' is fine: it means the filming. Check the verb after 'have'.",
+    "D": "'plates' is fine: two hundred is more than one. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence means the singing will be going on at 8 p.m.?",
+   "options": [
+    "By 8 p.m., Pooja will have sung all her songs.",
+    "At 8 p.m., Pooja will be singing on stage.",
+    "Pooja sang on stage at 8 p.m. last night."
+   ],
+   "answer": "B",
+   "why": "'At 8 p.m.' with 'will be singing' means at 8 she'll be in the middle of her song.",
+   "wrong": {
+    "A": "'will have sung all her songs' means the singing will be over before 8 p.m.",
+    "C": "'sang ... last night' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "This time next week, we ___ along the beach in Goa.",
+   "options": [
+    "will be walking",
+    "will walking",
+    "will be walk"
+   ],
+   "answer": "A",
+   "why": "'This time next week' points to a moment when the walk will be going on: 'will be walking'.",
+   "wrong": {
+    "C": "'will be walk' needs the '-ing' form after 'be': 'will be walking'.",
+    "B": "'will walking' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "By 8 p.m., the train ___ Mumbai.",
+   "options": [
+    "will have reached",
+    "will have reach",
+    "will has reached"
+   ],
+   "answer": "A",
+   "why": "'By 8 p.m.' means done before then: 'will have' with the third form, 'reached'.",
+   "wrong": {
+    "B": "After 'will have', use the third form: 'reached', not 'reach'.",
+    "C": "After 'will', it is always 'have', never 'has', even with the train."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? Don't wait for us at 6. We will still be climb the hill then.",
+   "options": [
+    "wait",
+    "still",
+    "climb",
+    "hill"
+   ],
+   "answer": "C",
+   "why": "At 6 the climb will still be going on, so after 'will be' use the '-ing' form: 'will still be climbing'.",
+   "wrong": {
+    "A": "'wait' is fine: after Don't, use the simple verb. Look at the verb after 'be'.",
+    "B": "'still' is fine: it shows the climb won't be over. Check the verb after 'be'.",
+    "D": "'hill' is fine: it says what you climb. Look at the verb after 'be'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By the time you wake up, we will have leave for the airport.",
+    "By the time you wake up, we will left for the airport.",
+    "By the time you wake up, we will has left for the airport.",
+    "By the time you wake up, we will have left for the airport."
+   ],
+   "answer": "D",
+   "why": "'By the time you wake up' means done before then: 'will have' with the third form, 'left'.",
+   "wrong": {
+    "A": "After 'will have', use the third form. The third form of 'leave' is 'left'.",
+    "B": "'will left' is missing 'have'. Say 'will have left'.",
+    "C": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "___ you be staying at the same hotel in Ooty next week?",
+   "options": [
+    "Do",
+    "Are",
+    "Will"
+   ],
+   "answer": "C",
+   "why": "To ask what someone will be doing later, start with 'Will', then you, then 'be' and the '-ing' form: Will you be staying?",
+   "wrong": {
+    "A": "'Do' can't go with 'be staying'. Start the question with 'Will'.",
+    "B": "'Are' and 'be' can't sit together. Start the question with 'Will'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Hurry up! By the time we reach the bus stand, the last bus ___.",
+   "options": [
+    "will have left",
+    "will be leave",
+    "will have leave"
+   ],
+   "answer": "A",
+   "why": "'By the time we reach' means the bus goes before we get there: 'will have left'.",
+   "wrong": {
+    "B": "'will be leave' needs the '-ing' form after 'be', and here the bus goes before we arrive.",
+    "C": "After 'will have', use the third form. The third form of 'leave' is 'left'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the end of this trip, we will have drove more than two thousand kilometres.",
+   "options": [
+    "end",
+    "trip",
+    "drove",
+    "kilometres"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'drive' is 'driven': 'will have driven'.",
+   "wrong": {
+    "A": "'end' is fine: 'by the end of this trip' is the time limit. Look at the verb after 'have'.",
+    "B": "'trip' is fine: it is the journey. Check the verb after 'have'.",
+    "D": "'kilometres' is fine: two thousand is more than one. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence means the journey will be over before noon?",
+   "options": [
+    "At noon, Harpreet will be travelling to Amritsar.",
+    "By noon, Harpreet will have reached Amritsar.",
+    "Harpreet travelled to Amritsar last week."
+   ],
+   "answer": "B",
+   "why": "'By noon' with 'will have reached' means Harpreet will already be in Amritsar before noon.",
+   "wrong": {
+    "A": "'will be travelling' means at noon Harpreet will still be on the way.",
+    "C": "'travelled ... last week' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "By December, I ___ enough money for a new phone.",
+   "options": [
+    "will have saved",
+    "will saved",
+    "will have save"
+   ],
+   "answer": "A",
+   "why": "'By December' means done before then: 'will have' with the third form, 'saved'.",
+   "wrong": {
+    "B": "'will saved' is missing 'have'. Say 'will have saved'.",
+    "C": "After 'will have', use the third form: 'saved', not 'save'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "At 10 a.m. tomorrow, the bank ___ the new coins to customers.",
+   "options": [
+    "will be giving",
+    "will giving",
+    "will be give"
+   ],
+   "answer": "A",
+   "why": "'At 10 a.m. tomorrow' points to a time when the giving will be going on: 'will be giving'.",
+   "wrong": {
+    "B": "'will giving' is missing 'be'. Say 'will be', then the '-ing' form.",
+    "C": "'will be give' needs the '-ing' form after 'be': 'will be giving'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By the end of the sale, Meera will have buy three new dresses.",
+    "By the end of the sale, Meera will have bought three new dresses.",
+    "By the end of the sale, Meera will has bought three new dresses."
+   ],
+   "answer": "B",
+   "why": "'By the end of the sale' means done before then: 'will have' with the third form, 'bought'.",
+   "wrong": {
+    "A": "After 'will have', use the third form. The third form of 'buy' is 'bought'.",
+    "C": "After 'will', it is always 'have', never 'has', even with Meera."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This time next month, Imran will paying his first loan EMI.",
+    "This time next month, Imran will be paying his first loan EMI.",
+    "This time next month, Imran will be pay his first loan EMI.",
+    "This time next month, Imran will being paying his first loan EMI."
+   ],
+   "answer": "B",
+   "why": "'This time next month' points to the time he'll be in the middle of paying: 'will be paying'.",
+   "wrong": {
+    "A": "'will paying' is missing 'be'. Say 'will be paying'.",
+    "C": "'will be pay' needs the '-ing' form after 'be': 'will be paying'.",
+    "D": "'will being' is not used. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "By 2030, we ___ our home loan, so we can relax after that.",
+   "options": [
+    "will be repay",
+    "will has repaid",
+    "will have repaid"
+   ],
+   "answer": "C",
+   "why": "'By 2030' means the loan will be paid off before then: 'will have repaid'.",
+   "wrong": {
+    "A": "'will be repay' needs the '-ing' form after 'be', and here it's done before 2030.",
+    "B": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Sorry, I ___ the money back by Friday. Can I pay on Monday?",
+   "options": [
+    "won't paying",
+    "won't have paid",
+    "won't have pay"
+   ],
+   "answer": "B",
+   "why": "'By Friday' with not means it won't be done before Friday: 'won't have paid'.",
+   "wrong": {
+    "A": "'won't paying' is missing a word. Say 'won't have paid'.",
+    "C": "After 'won't have', use the third form. The third form of 'pay' is 'paid'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? By next March, this small shop will have sell more than 500 sarees.",
+   "options": [
+    "March",
+    "shop",
+    "sell",
+    "sarees"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'sell' is 'sold': 'will have sold'.",
+   "wrong": {
+    "A": "'March' is fine: 'by next March' is the time limit. Look at the verb after 'have'.",
+    "B": "'shop' is fine: it is the one selling. Check the verb after 'have'.",
+    "D": "'sarees' is fine: 500 is more than one. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence means the paying will be going on at 5 p.m.?",
+   "options": [
+    "By 5 p.m., I will have paid the shopkeeper by UPI.",
+    "I paid the shopkeeper by UPI at 5 p.m. yesterday.",
+    "At 5 p.m., I will be paying the shopkeeper by UPI."
+   ],
+   "answer": "C",
+   "why": "'At 5 p.m.' with 'will be paying' means at 5 you'll be in the middle of paying.",
+   "wrong": {
+    "A": "'will have paid' means the payment will be done before 5 p.m.",
+    "B": "'paid ... yesterday' talks about a finished time in the past."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "At 6 a.m. tomorrow, Grandpa ___ yoga in the park.",
+   "options": [
+    "will be doing",
+    "will be do",
+    "will doing"
+   ],
+   "answer": "A",
+   "why": "'At 6 a.m. tomorrow' points to a time when the yoga will be going on: 'will be doing'.",
+   "wrong": {
+    "B": "'will be do' needs the '-ing' form after 'be': 'will be doing'.",
+    "C": "'will doing' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "By the end of this month, I ___ five kilos.",
+   "options": [
+    "will have lost",
+    "will lost",
+    "will have lose"
+   ],
+   "answer": "A",
+   "why": "'By the end of this month' means done before then: 'will have' with the third form, 'lost'.",
+   "wrong": {
+    "C": "After 'will have', use the third form. The third form of 'lose' is 'lost'.",
+    "B": "'will lost' is missing 'have'. Say 'will have lost'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? Don't visit at 2 p.m. The doctor will be operate on a patient then.",
+   "options": [
+    "visit",
+    "doctor",
+    "operate",
+    "patient"
+   ],
+   "answer": "C",
+   "why": "At 2 p.m. the operation will be going on, so after 'will be' use the '-ing' form: 'will be operating'.",
+   "wrong": {
+    "A": "'visit' is fine: after Don't, use the simple verb. Look at the verb after 'will be'.",
+    "B": "'doctor' is fine: this person will be busy. Check the verb after 'will be'.",
+    "D": "'patient' is fine: it says who gets the operation. Look at the verb after 'will be'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By race day, Priya will have ran 300 kilometres in practice.",
+    "By race day, Priya will has run 300 kilometres in practice.",
+    "By race day, Priya will be run 300 kilometres in practice.",
+    "By race day, Priya will have run 300 kilometres in practice."
+   ],
+   "answer": "D",
+   "why": "'By race day' counts what will be done before then: 'will have run'. The third form of 'run' is 'run'.",
+   "wrong": {
+    "A": "'ran' is the past form. After 'will have', use the third form: 'run'.",
+    "B": "After 'will', it is always 'have', never 'has', even with Priya.",
+    "C": "'will be run' needs the '-ing' form after 'be', and here we count what is done before race day."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Don't call Tara at 7 a.m. She ___ in the gym then.",
+   "options": [
+    "will have exercised",
+    "will be exercising",
+    "will exercising"
+   ],
+   "answer": "B",
+   "why": "'Don't call ... at 7 a.m.' means she'll be in the middle of her workout then: 'will be exercising'.",
+   "wrong": {
+    "A": "'will have exercised' means finished before 7. Then she would be free to talk.",
+    "C": "'will exercising' is missing 'be'. Say 'will be exercising'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "The doctor says my leg ___ fully by the end of the month.",
+   "options": [
+    "will have healed",
+    "will be heal",
+    "will has healed"
+   ],
+   "answer": "A",
+   "why": "'By the end of the month' means done before then: 'will have' with the third form, 'healed'.",
+   "wrong": {
+    "B": "'will be heal' needs the '-ing' form after 'be', and here the healing is done before then.",
+    "C": "After 'will', it is always 'have', never 'has', even with my leg."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the time you come back from your walk, I will have drank my green tea.",
+   "options": [
+    "time",
+    "walk",
+    "drank",
+    "tea"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'drink' is 'drunk': 'will have drunk'.",
+   "wrong": {
+    "A": "'time' is fine: 'by the time' means before that moment. Look at the verb after 'have'.",
+    "B": "'walk' is fine: it is what you come back from. Check the verb after 'have'.",
+    "D": "'tea' is fine: it is what you drink. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "What does 'By June, I will have worked at this hospital for a year' mean?",
+   "options": [
+    "In June, I will start working at this hospital.",
+    "When June comes, I will have one full year of work here.",
+    "I worked at this hospital for a year, then left in June."
+   ],
+   "answer": "B",
+   "why": "'By June ... for a year' counts the time up to June: when June comes, one year of work is done.",
+   "wrong": {
+    "A": "'will start' means the work begins in June. 'Will have worked for a year' means it began a year before.",
+    "C": "'worked ... then left' talks about the past. The sentence is about June in the future."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "This time tomorrow, the farmers ___ rice in the fields.",
+   "options": [
+    "will be planting",
+    "will planting",
+    "will be plant"
+   ],
+   "answer": "A",
+   "why": "'This time tomorrow' points to a moment when the planting will be going on: 'will be planting'.",
+   "wrong": {
+    "C": "'will be plant' needs the '-ing' form after 'be': 'will be planting'.",
+    "B": "'will planting' is missing 'be'. Say 'will be', then the '-ing' form."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "By October, the farmers ___ all the cotton.",
+   "options": [
+    "will have picked",
+    "will have pick",
+    "will has picked"
+   ],
+   "answer": "A",
+   "why": "'By October' means done before then: 'will have' with the third form, 'picked'.",
+   "wrong": {
+    "B": "After 'will have', use the third form: 'picked', not 'pick'.",
+    "C": "After 'will', it is always 'have', never 'has'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "At noon tomorrow, the panchayat will be meeting in the school hall.",
+    "At noon tomorrow, the panchayat will meeting in the school hall.",
+    "At noon tomorrow, the panchayat will be meet in the school hall."
+   ],
+   "answer": "A",
+   "why": "'At noon tomorrow' points to a time when the meeting will be going on: 'will be meeting'.",
+   "wrong": {
+    "B": "'will meeting' is missing 'be'. Say 'will be meeting'.",
+    "C": "'will be meet' needs the '-ing' form after 'be': 'will be meeting'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "By next summer, the panchayat will have build a new water tank.",
+    "By next summer, the panchayat will has built a new water tank.",
+    "By next summer, the panchayat will built a new water tank.",
+    "By next summer, the panchayat will have built a new water tank."
+   ],
+   "answer": "D",
+   "why": "'By next summer' means done before then: 'will have' with the third form, 'built'.",
+   "wrong": {
+    "A": "After 'will have', use the third form. The third form of 'build' is 'built'.",
+    "B": "After 'will', it is always 'have', never 'has', even with the panchayat.",
+    "C": "'will built' is missing 'have'. Say 'will have built'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The mandi opens at 6. At 7 a.m., Ramesh ___ his onions there.",
+   "options": [
+    "will be selling",
+    "will selling",
+    "will be sell"
+   ],
+   "answer": "A",
+   "why": "'At 7 a.m.' points to a time when the selling will be going on at the mandi: 'will be selling'.",
+   "wrong": {
+    "B": "'will selling' is missing 'be'. Say 'will be selling'.",
+    "C": "'will be sell' needs the '-ing' form after 'be': 'will be selling'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "By the time the monsoon comes, the farmers ___ the old canal.",
+   "options": [
+    "will cleaned",
+    "will have cleaned",
+    "will have clean"
+   ],
+   "answer": "B",
+   "why": "'By the time the monsoon comes' means done before the rain: 'will have' with the third form, 'cleaned'.",
+   "wrong": {
+    "A": "'will cleaned' is missing 'have'. Say 'will have cleaned'.",
+    "C": "After 'will have', use the third form: 'cleaned', not 'clean'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? By the time the rain stops, the river will have rose above the old bridge.",
+   "options": [
+    "time",
+    "stops",
+    "rose",
+    "bridge"
+   ],
+   "answer": "C",
+   "why": "After 'will have', use the third form. The third form of 'rise' is 'risen': 'will have risen'.",
+   "wrong": {
+    "A": "'time' is fine: 'by the time' means before that moment. Look at the verb after 'have'.",
+    "B": "'stops' is fine: after 'by the time the rain', use 'stops'. Check the verb after 'have'.",
+    "D": "'bridge' is fine: it says where the water reaches. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "What does 'By harvest time, we will have worked in the fields for six months' mean?",
+   "options": [
+    "At harvest time, we will start six months of work.",
+    "We worked in the fields for six months last year.",
+    "When harvest time comes, six months of work will be done."
+   ],
+   "answer": "C",
+   "why": "'By harvest time ... for six months' counts the time up to harvest: when it comes, six months of work are done.",
+   "wrong": {
+    "A": "'will start' means the work begins at harvest. 'Will have worked' means it began six months before.",
+    "B": "'worked ... last year' talks about the past. The sentence is about harvest time in the future."
+   }
+  }
+ ]
+}

@@ -1,0 +1,2051 @@
+{
+ "id": "modals",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Words like 'can', 'could', 'may', 'might', 'should' and 'must' add a meaning to the verb. 'Can' says you are able to do something: I can swim. 'Could' is the past of 'can': I could swim at five. 'Can I' or 'May I' asks for permission; 'May I' is more polite."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "'Should' gives advice, it's a good idea: You should rest. 'Must' and 'have to' say something is necessary or a rule: You must wear a helmet. 'May' and 'might' mean 'maybe': It might rain tonight."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "I / you / she / they + can / should / must / might + swim, rest, go → She can speak three languages."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "These words never change: no '-s', even with he or she. The verb after them stays simple ('go', 'eat', 'play'), with no '-s' and no 'to': She can swim, not She cans swim or She can to swim. 'Have to' is different: it changes like 'have': he has to, we had to, I don't have to."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "I / you / we / they + have to, he / she / Riya + has to + wake up, finish, pay → My brother has to wake up at five."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "To say 'not', add 'not': 'can't', 'couldn't', 'shouldn't', 'mustn't', 'might not'. To ask, put the word first: Can you drive? Should I call him? May I come in?"
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Riya can speak three languages."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "You should drink more water."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Students must wear the school uniform."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "It might rain this evening."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I have to catch the 7 o'clock metro."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't put 'to' after 'can', 'should' or 'must', and don't add '-s'. Say 'He can drive', not 'He can to drive' or 'He cans drive'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Mustn't' means it is not allowed. 'Don't have to' means it is not needed, you can choose. 'You mustn't run here' (it's not allowed) is not the same as 'You don't have to run' (there's time, walk if you like)."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya ___ swim very well.",
+   "options": [
+    "can",
+    "cans",
+    "can to",
+    "is can"
+   ],
+   "answer": "A",
+   "why": "'Swim very well' is about what Riya is able to do, so we use 'can'. 'Can' never changes: Riya can swim.",
+   "wrong": {
+    "B": "'cans' adds '-s', but 'can' never takes '-s', even with Riya or he.",
+    "C": "'can to' has an extra 'to'. After 'can', the verb comes straight: 'can swim'.",
+    "D": "'is' isn't needed. 'Can' works alone before the verb: Riya can swim."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "You look tired. You ___ take some rest.",
+   "options": [
+    "should to",
+    "should",
+    "shoulds"
+   ],
+   "answer": "B",
+   "why": "'You look tired' calls for advice, so we use 'should', with the verb straight after it: 'should take'.",
+   "wrong": {
+    "A": "'should to' has an extra 'to'. After 'should', the verb comes straight: 'should take'.",
+    "C": "'shoulds' adds '-s', but 'should' never changes, whoever the person is."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "She can ___ the guitar.",
+   "options": [
+    "plays",
+    "playing",
+    "play",
+    "to play"
+   ],
+   "answer": "C",
+   "why": "After 'can', the verb stays in its simple form, with no '-s' and no 'to': 'can play'.",
+   "wrong": {
+    "A": "'plays' has '-s'. After 'can', the verb never takes '-s', even with she.",
+    "B": "'playing' is the '-ing' form. After 'can', use the simple form: 'play'.",
+    "D": "'to play' adds 'to'. 'Can' is followed by the verb straight away."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "When I was five, I ___ ride a bicycle.",
+   "options": [
+    "can",
+    "could",
+    "may",
+    "must"
+   ],
+   "answer": "B",
+   "why": "'When I was five' is the past, so for ability we use 'could', the past of 'can'.",
+   "wrong": {
+    "A": "'can' is ability now. 'When I was five' is the past, so use 'could'.",
+    "C": "'may' asks for permission or means 'maybe'. Here we talk about what you were able to do.",
+    "D": "'must' means it was necessary. The sentence is about what you were able to do."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "We ___ wear a helmet on a scooter. It's the law.",
+   "options": [
+    "must",
+    "might",
+    "could",
+    "may"
+   ],
+   "answer": "A",
+   "why": "'It's the law' shows a rule we can't skip, so we use 'must': 'must wear'.",
+   "wrong": {
+    "B": "'might' means 'maybe'. A law is not a 'maybe', it's a rule.",
+    "C": "'could' means able to, or possible. A law tells us what is necessary: 'must'.",
+    "D": "'may' means maybe or allowed. A law tells us what is necessary: 'must'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "I ___ finish this project by Friday. My teacher said so.",
+   "options": [
+    "has to",
+    "have to",
+    "having to",
+    "haves to"
+   ],
+   "answer": "B",
+   "why": "'My teacher said so' shows it's necessary. With I, we say 'have to': I have to finish.",
+   "wrong": {
+    "A": "'has to' is for 'he', 'she', 'it'. With I, say 'have to'.",
+    "C": "'having to' can't be the main verb here. With I, say 'have to'.",
+    "D": "'haves' isn't an English word. With I, say 'have to'; with he, 'has to'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Take an umbrella. It ___ rain later.",
+   "options": [
+    "might",
+    "should to",
+    "is might"
+   ],
+   "answer": "A",
+   "why": "We aren't sure it will rain, it's only possible, so we use 'might', then the verb: 'might rain'.",
+   "wrong": {
+    "B": "'should to' has an extra 'to', and 'should' gives advice. Rain is a 'maybe': 'might'.",
+    "C": "'is' isn't needed before 'might'. 'Might' works alone: It might rain."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ I use your phone, please?",
+   "options": [
+    "May",
+    "Am",
+    "Have to"
+   ],
+   "answer": "A",
+   "why": "'Please' shows we are asking for permission, and 'May I' is a polite way to ask.",
+   "wrong": {
+    "B": "'Am I' needs an '-ing' word (Am I using?). To ask permission, say 'May I'.",
+    "C": "'Have to' can't start a question like this. To ask permission, say 'May I' or 'Can I'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She must to finish her homework.",
+    "She must finish her homework.",
+    "She musts finish her homework.",
+    "She must finishes her homework."
+   ],
+   "answer": "B",
+   "why": "After 'must', the verb comes straight in its simple form, with no 'to' and no '-s': 'must finish'.",
+   "wrong": {
+    "A": "'must to' has an extra 'to'. 'Must' is followed by the verb straight away.",
+    "C": "'musts' adds '-s', but 'must' never changes, even with she.",
+    "D": "'finishes' has '-s'. After 'must', the verb stays simple: 'finish'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He have to wake up early.",
+    "He has to wakes up early.",
+    "He has wake up early.",
+    "He has to wake up early."
+   ],
+   "answer": "D",
+   "why": "He is one person, so 'have to' becomes 'has to', and the verb after it stays simple: 'has to wake'.",
+   "wrong": {
+    "A": "'have to' is for 'I', 'you', 'we', 'they'. With he, say 'has to'.",
+    "B": "'wakes' has '-s', but after 'has to' the verb stays simple: 'wake'.",
+    "C": "'has wake' is missing 'to'. For something necessary, say 'has to wake'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? You should to see a doctor.",
+   "options": [
+    "You",
+    "to",
+    "see",
+    "doctor"
+   ],
+   "answer": "B",
+   "why": "'Should' is followed by the verb straight away, so the extra 'to' goes: You should see a doctor.",
+   "wrong": {
+    "A": "'You' is fine: it's the person getting advice. Look at the word after 'should'.",
+    "C": "'see' is the right simple form after 'should'. Look at the word before it.",
+    "D": "'doctor' is fine: it's who to visit. Look at the word after 'should'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Arjun cans speak Tamil.",
+   "options": [
+    "Arjun",
+    "cans",
+    "speak",
+    "Tamil"
+   ],
+   "answer": "B",
+   "why": "'Can' never takes '-s', even with one person like Arjun: Arjun can speak Tamil.",
+   "wrong": {
+    "A": "'Arjun' is fine: he's the person who can speak. Look at the next word.",
+    "C": "'speak' is right: after 'can', the verb stays simple. Check the word before it.",
+    "D": "'Tamil' is fine: it's the language he speaks. Look at the word after Arjun."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? We didn't had to pay for the tickets.",
+   "options": [
+    "We",
+    "had",
+    "pay",
+    "tickets"
+   ],
+   "answer": "B",
+   "why": "'Didn't' already shows the past, so 'have' stays simple after it: We didn't have to pay.",
+   "wrong": {
+    "A": "'We' is fine: it's who didn't pay. Look at the word after 'didn't'.",
+    "C": "'pay' is right: after 'to', the verb stays simple. Check the word between 'didn't' and 'to'.",
+    "D": "'tickets' is fine: it's what we didn't pay for. Look at the word after 'didn't'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'तुम्हें इतनी देर तक टीवी नहीं देखना चाहिए'?",
+   "options": [
+    "You might not watch TV so late.",
+    "You shouldn't watch TV so late.",
+    "You can't to watch TV so late.",
+    "You don't have to watch TV so late."
+   ],
+   "answer": "B",
+   "why": "'Nahin dekhna chahiye' is advice not to do something, so we use 'shouldn't', then the verb: 'shouldn't watch'.",
+   "wrong": {
+    "A": "'might not' means maybe you won't watch. The Hindi gives advice: 'shouldn't'.",
+    "C": "'can't to' has an extra 'to', and 'can't' means not able or not allowed.",
+    "D": "'don't have to' means it's not needed. The Hindi says it's not a good idea."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "The museum is free today. You ___ buy a ticket.",
+   "options": [
+    "mustn't",
+    "has to",
+    "don't have to",
+    "shouldn't"
+   ],
+   "answer": "C",
+   "why": "'Free today' means a ticket isn't needed, so we say 'don't have to': it's not necessary.",
+   "wrong": {
+    "A": "'mustn't' means it's not allowed. Buying a ticket isn't forbidden, just not needed.",
+    "B": "'has to' is for 'he', 'she', 'it', and it means needed. The museum is free.",
+    "D": "'shouldn't' means it's a bad idea. Buying a ticket isn't bad, just not needed."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Ananya ___ make soft rotis without any help.",
+   "options": [
+    "can",
+    "cans",
+    "can to"
+   ],
+   "answer": "A",
+   "why": "This is about what Ananya is able to do, so we use 'can'. 'Can' never takes '-s' or 'to'.",
+   "wrong": {
+    "B": "'cans' adds '-s', but 'can' stays the same with every person.",
+    "C": "'can to' has an extra 'to'. After 'can', the verb comes straight: 'can make'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The pressure cooker is very hot. You ___ touch it.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "must"
+   ],
+   "answer": "B",
+   "why": "'Very hot' means touching it is dangerous, so it's not allowed: 'mustn't touch'.",
+   "wrong": {
+    "A": "'don't have to' means it's not needed, but you may. Here touching is dangerous.",
+    "C": "'must' means you need to touch it. A very hot cooker is dangerous."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Meera can ___ very spicy food, but her sister can't.",
+   "options": [
+    "eats",
+    "eating",
+    "eat"
+   ],
+   "answer": "C",
+   "why": "After 'can', the verb stays in its simple form: 'can eat'. No '-s', even with Meera.",
+   "wrong": {
+    "A": "'eats' has '-s'. After 'can', the verb never takes '-s'.",
+    "B": "'eating' is the '-ing' form. After 'can', use the simple form: 'eat'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The milk smells sour. You ___ use it for chai.",
+   "options": [
+    "should",
+    "don't have to",
+    "shouldn't"
+   ],
+   "answer": "C",
+   "why": "'Smells sour' means the milk has gone bad, so the advice is not to use it: 'shouldn't'.",
+   "wrong": {
+    "A": "'should' advises you to use it. Sour milk in chai is a bad idea.",
+    "B": "'don't have to' only means it isn't needed. Here using it is a bad idea."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? My mother have to cook for twelve guests tonight.",
+   "options": [
+    "mother",
+    "have",
+    "cook",
+    "guests"
+   ],
+   "answer": "B",
+   "why": "My mother is one person (she), so 'have to' becomes 'has to': My mother has to cook.",
+   "wrong": {
+    "A": "'mother' is fine: she is the one cooking. Look at the word after it.",
+    "C": "'cook' is right: after 'to', the verb stays simple. Check the word before 'to'.",
+    "D": "'guests' is fine: twelve guests are more than one. Look at the word after mother."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do I should add more chilli to the dal?",
+    "Should I to add more chilli to the dal?",
+    "Should I adding more chilli to the dal?",
+    "Should I add more chilli to the dal?"
+   ],
+   "answer": "D",
+   "why": "To ask for advice, put 'should' before the person, then the simple verb: Should I add?",
+   "wrong": {
+    "A": "'Do' isn't needed. 'Should' makes the question on its own: Should I add?",
+    "B": "'to' is extra. After 'should', the verb comes straight: Should I add?",
+    "C": "'adding' is the '-ing' form. After 'should', use the simple form: 'add'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence means it is NOT necessary to peel the potatoes?",
+   "options": [
+    "You don't have to peel the potatoes.",
+    "You mustn't peel the potatoes.",
+    "You shouldn't peel the potatoes."
+   ],
+   "answer": "A",
+   "why": "'Don't have to' means it's not needed: you can peel them or not, it's your choice.",
+   "wrong": {
+    "B": "'mustn't' means peeling is not allowed. That's much stronger than 'not needed'.",
+    "C": "'shouldn't' means peeling is a bad idea, not just unnecessary."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? When she was ten, Lakshmi can make perfect dosas on a hot tawa.",
+   "options": [
+    "ten",
+    "can",
+    "make",
+    "hot"
+   ],
+   "answer": "B",
+   "why": "'When she was ten' is the past, so ability needs 'could', the past of 'can': Lakshmi could make.",
+   "wrong": {
+    "A": "'ten' is fine: it's her age back then. 'When she was ten' is the clue for the past.",
+    "C": "'make' is right: after 'can' or 'could', the verb stays simple. Look at the word before it.",
+    "D": "'hot' is fine: it describes the tawa. Look at the word after Lakshmi."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This AI app can ___ English into Tamil in seconds.",
+   "options": [
+    "translates",
+    "translate",
+    "translating"
+   ],
+   "answer": "B",
+   "why": "After 'can', the verb stays in its simple form: 'can translate'. No '-s', even for an app.",
+   "wrong": {
+    "A": "'translates' has '-s'. After 'can', the verb never takes '-s'.",
+    "C": "'translating' is the '-ing' form. After 'can', use the simple form: 'translate'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Never tell anyone your UPI PIN. You ___ share it, even with a friend.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "must"
+   ],
+   "answer": "A",
+   "why": "'Never tell anyone' shows it's not allowed, so we use 'mustn't': 'mustn't share'.",
+   "wrong": {
+    "B": "'don't have to' means it's not needed, but you may. Sharing a PIN is never safe.",
+    "C": "'must' means you need to share it. 'Never tell anyone' says the opposite."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My phone is at 2%. I ___ charge it now.",
+   "options": [
+    "has to",
+    "have to",
+    "haves to"
+   ],
+   "answer": "B",
+   "why": "The phone needs charging now, and with I we say 'have to': I have to charge it.",
+   "wrong": {
+    "A": "'has to' is for 'he', 'she', 'it'. With I, say 'have to'.",
+    "C": "'haves' isn't an English word. With I, use 'have to'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? The website might to crash if too many people log in.",
+   "options": [
+    "website",
+    "might",
+    "to",
+    "crash"
+   ],
+   "answer": "C",
+   "why": "'Might' is followed by the verb straight away, so the extra 'to' goes: The website might crash.",
+   "wrong": {
+    "A": "'website' is fine: it's the thing that may crash. Look at the words after 'might'.",
+    "B": "'might' is right here: a crash is only possible. Check the word after it.",
+    "D": "'crash' is the right simple form after 'might'. Look at the word before it."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ your laptop to check my exam results?",
+   "options": [
+    "May I to use",
+    "May I use",
+    "May I using"
+   ],
+   "answer": "B",
+   "why": "To ask permission politely, say 'May I', then the simple verb straight away: May I use?",
+   "wrong": {
+    "A": "'to' is extra. After 'May I', the verb comes straight: May I use.",
+    "C": "'using' is the '-ing' form. After 'may', use the simple form: 'use'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Kavya doesn't have to pay for this app. It's free.",
+    "Kavya don't have to pay for this app. It's free.",
+    "Kavya doesn't has to pay for this app. It's free.",
+    "Kavya mustn't pay for this app. It's free."
+   ],
+   "answer": "A",
+   "why": "'It's free' means paying isn't needed. Kavya is she, so we say 'doesn't have to pay'.",
+   "wrong": {
+    "B": "'don't' is for 'I', 'you', 'we', 'they'. Kavya is she, so say 'doesn't'.",
+    "C": "After 'doesn't', 'have' stays simple: 'doesn't have to', not 'doesn't has to'.",
+    "D": "'mustn't' means paying is not allowed. Free means it's just not needed."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence means the speaker is not sure?",
+   "options": [
+    "The update might fix the battery problem.",
+    "The update must fix the battery problem.",
+    "The update can't fix the battery problem."
+   ],
+   "answer": "A",
+   "why": "'Might' means 'maybe': the speaker thinks the update could fix it but isn't sure.",
+   "wrong": {
+    "B": "'must fix' sounds certain, like a rule the update has to meet. It isn't a 'maybe'.",
+    "C": "'can't fix' means the speaker is sure it's not possible. That's not unsure."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Last year my old phone can't run this game, but the new one can.",
+   "options": [
+    "old",
+    "can't",
+    "game",
+    "new"
+   ],
+   "answer": "B",
+   "why": "'Last year' is the past, so 'not able' becomes 'couldn't': my old phone couldn't run it.",
+   "wrong": {
+    "A": "'old' is fine: it describes the phone. Look at the word before run.",
+    "C": "'game' is fine: it's what the phone tried to run. Check the word after phone.",
+    "D": "'new' is fine, and 'the new one can' is about now. Check the word after phone."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ speak English, Hindi and Telugu fluently.",
+   "options": [
+    "can to",
+    "cans",
+    "can"
+   ],
+   "answer": "C",
+   "why": "Talking about your skills means ability, so we use 'can', with the verb straight after it: 'can speak'.",
+   "wrong": {
+    "A": "'can to' has an extra 'to'. After 'can', the verb comes straight: 'can speak'.",
+    "B": "'cans' adds '-s', but 'can' never changes. With I, it's just 'can'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Here's a tip: you ___ reach the office ten minutes before your interview.",
+   "options": [
+    "might",
+    "can't",
+    "should"
+   ],
+   "answer": "C",
+   "why": "'Here's a tip' means advice, a good idea, so we use 'should': you should reach early.",
+   "wrong": {
+    "A": "'might' means maybe it will happen. A tip tells you what's a good idea.",
+    "B": "'can't' means you're not able or not allowed. A tip suggests something good to do."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Every candidate ___ bring two copies of their résumé.",
+   "options": [
+    "has to",
+    "have to",
+    "having to"
+   ],
+   "answer": "A",
+   "why": "'Every candidate' means each single person, so 'have to' becomes 'has to': 'has to bring'.",
+   "wrong": {
+    "B": "'have to' is for 'I', 'you', 'we', 'they'. 'Every candidate' works like he or she.",
+    "C": "'having to' can't be the main verb here. Say 'has to bring'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can you to tell us about yourself?",
+    "Do you can tell us about yourself?",
+    "Can you telling us about yourself?",
+    "Can you tell us about yourself?"
+   ],
+   "answer": "D",
+   "why": "In a question, 'can' comes before you, then the simple verb straight away: Can you tell?",
+   "wrong": {
+    "A": "'to' is extra. After 'Can you', the verb comes straight: 'tell'.",
+    "B": "'Do' isn't needed. 'Can' makes the question on its own: Can you tell?",
+    "C": "'telling' is the '-ing' form. After 'can', use the simple form: 'tell'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I'm not sure about the result. I ___ get a call next week.",
+   "options": [
+    "might",
+    "must",
+    "should to"
+   ],
+   "answer": "A",
+   "why": "'I'm not sure' tells us it's only possible, so we use 'might': I might get a call.",
+   "wrong": {
+    "B": "'must' sounds certain or necessary. 'I'm not sure' needs a 'maybe': 'might'.",
+    "C": "'should to' has an extra 'to', and 'should' doesn't show that you're unsure."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? In a group discussion, you must listens to others too.",
+   "options": [
+    "group",
+    "must",
+    "listens",
+    "others"
+   ],
+   "answer": "C",
+   "why": "After 'must', the verb stays simple, with no '-s': you must listen to others.",
+   "wrong": {
+    "A": "'group' is fine: 'group discussion' names the round. Look at the verb after 'must'.",
+    "B": "'must' fits: listening is a rule of a good discussion. Check the verb after it.",
+    "D": "'others' is fine: it means the other people. Look at the verb after 'must'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You mustn't wear a suit. Neat formal clothes are fine.",
+    "You don't has to wear a suit. Neat formal clothes are fine.",
+    "You don't have to wear a suit. Neat formal clothes are fine."
+   ],
+   "answer": "C",
+   "why": "'Neat formal clothes are fine' means a suit isn't needed, so we say 'don't have to': it's your choice.",
+   "wrong": {
+    "A": "'mustn't' means a suit is not allowed. The sentence only says it isn't needed.",
+    "B": "'has' doesn't go with you, and after 'don't' it's always 'have': 'don't have to'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which sentence asks for permission?",
+   "options": [
+    "Should I take a minute to think?",
+    "May I take a minute to think?",
+    "Must I take a minute to think?"
+   ],
+   "answer": "B",
+   "why": "'May I' asks if you are allowed to do something, so it politely asks for permission.",
+   "wrong": {
+    "A": "'Should I' asks for advice: is it a good idea? It doesn't ask permission.",
+    "C": "'Must I' asks if it's necessary, if there's no choice. It doesn't ask permission."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Penguins can swim fast, but they ___ fly.",
+   "options": [
+    "can't",
+    "don't can",
+    "can't to"
+   ],
+   "answer": "A",
+   "why": "'But' shows the opposite of 'can', so 'not able' is 'can't', with the verb straight after: 'can't fly'.",
+   "wrong": {
+    "B": "'don't can' isn't English. 'Can' makes its own 'not': 'can't fly'.",
+    "C": "'can't to' has an extra 'to'. After 'can't', the verb comes straight: 'fly'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "In the lab, you ___ wear safety goggles. It's a rule.",
+   "options": [
+    "might",
+    "can",
+    "must"
+   ],
+   "answer": "C",
+   "why": "'It's a rule' shows it's necessary, so we use 'must': you must wear goggles.",
+   "wrong": {
+    "A": "'might' means 'maybe'. A rule is not a 'maybe'.",
+    "B": "'can' means you are able or allowed. A rule says it's necessary: 'must'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Astronauts on the space station ___ exercise for two hours every day.",
+   "options": [
+    "have to",
+    "has to",
+    "having to"
+   ],
+   "answer": "A",
+   "why": "Astronauts are more than one (they), so we say 'have to': they have to exercise.",
+   "wrong": {
+    "B": "'has to' is for one person or thing. Astronauts are more than one.",
+    "C": "'having to' can't be the main verb here. Say 'have to exercise'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The volcano might erupts again this year.",
+    "The volcano mights erupt again this year.",
+    "The volcano is might erupt again this year.",
+    "The volcano might erupt again this year."
+   ],
+   "answer": "D",
+   "why": "'Might' means it's possible. It never changes, and the verb after it stays simple: 'might erupt'.",
+   "wrong": {
+    "A": "'erupts' has '-s'. After 'might', the verb stays simple: 'erupt'.",
+    "B": "'mights' adds '-s', but 'might' never changes, even for one volcano.",
+    "C": "'is' isn't needed before 'might'. 'Might' works alone: 'might erupt'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ravi has to measures the temperature every hour.",
+   "options": [
+    "has",
+    "measures",
+    "temperature",
+    "hour"
+   ],
+   "answer": "B",
+   "why": "After 'has to', the verb stays simple: Ravi has to measure. The '-s' is already on 'has'.",
+   "wrong": {
+    "A": "'has' is right: Ravi is one person, so 'has to'. Look at the verb after 'to'.",
+    "C": "'temperature' is fine: it's what he measures. Check the verb after 'to'.",
+    "D": "'hour' is fine: 'every hour' says how often. Look at the verb after 'to'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ touch the plant samples, ma'am?",
+   "options": [
+    "Can we",
+    "Do we can",
+    "Are we can"
+   ],
+   "answer": "A",
+   "why": "To ask permission, put 'can' before the person: Can we touch? Can makes the question by itself.",
+   "wrong": {
+    "B": "'Do' isn't needed. 'Can' makes the question on its own: Can we touch?",
+    "C": "'Are' and 'can' can't sit together. Just say 'Can we touch'?"
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence means the scientist is NOT allowed to share the results yet?",
+   "options": [
+    "She doesn't have to share the results yet.",
+    "She might not share the results yet.",
+    "She mustn't share the results yet."
+   ],
+   "answer": "C",
+   "why": "'Mustn't' means it's not allowed: there is a rule against sharing the results yet.",
+   "wrong": {
+    "A": "'doesn't have to' means it isn't needed, but she may share them if she wants.",
+    "B": "'might not' means maybe she won't. It says nothing about being allowed."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? You should not to look directly at the sun during an eclipse.",
+   "options": [
+    "should",
+    "not",
+    "to",
+    "look"
+   ],
+   "answer": "C",
+   "why": "After 'should not', the verb comes straight away, so the extra 'to' goes: 'should not look'.",
+   "wrong": {
+    "A": "'should' fits: it's advice for your safety. Check the word after not.",
+    "B": "'not' is fine: 'should not' is advice against doing it. Look at the next word.",
+    "D": "'look' is the right simple form. Look at the word just before it."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our new fast bowler can ___ at 140 km per hour.",
+   "options": [
+    "bowls",
+    "bowling",
+    "bowl"
+   ],
+   "answer": "C",
+   "why": "After 'can', the verb stays in its simple form, with no '-s': 'can bowl'.",
+   "wrong": {
+    "A": "'bowls' has '-s'. After 'can', the verb never takes '-s', even with he.",
+    "B": "'bowling' is the '-ing' form. After 'can', use the simple form: 'bowl'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "It's raining heavily. The match ___ start late today.",
+   "options": [
+    "might",
+    "mights",
+    "might to"
+   ],
+   "answer": "A",
+   "why": "Rain makes a late start possible, not certain, so we use 'might' with the simple verb: 'might start'.",
+   "wrong": {
+    "B": "'mights' adds '-s', but 'might' never changes.",
+    "C": "'might to' has an extra 'to'. After 'might', the verb comes straight: 'start'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Players ___ wear helmets against fast bowlers. It keeps them safe.",
+   "options": [
+    "shoulds",
+    "should to",
+    "should"
+   ],
+   "answer": "C",
+   "why": "This is advice for safety, a good idea, so we use 'should', with the verb straight after it: 'should wear'.",
+   "wrong": {
+    "A": "'shoulds' adds '-s', but 'should' never changes.",
+    "B": "'should to' has an extra 'to'. After 'should', the verb comes straight: 'should wear'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The captain have to choose the team by tonight.",
+    "The captain has to chooses the team by tonight.",
+    "The captain must to choose the team by tonight.",
+    "The captain has to choose the team by tonight."
+   ],
+   "answer": "D",
+   "why": "The captain is one person, so 'have to' becomes 'has to', and the verb stays simple: 'has to choose'.",
+   "wrong": {
+    "A": "'have to' is for 'I', 'you', 'we', 'they'. The captain is one person: 'has to'.",
+    "B": "'chooses' has '-s', but after 'has to' the verb stays simple: 'choose'.",
+    "C": "'must to' has an extra 'to'. 'Must' is followed by the verb straight away."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "You ___ argue with the umpire like that. It's against the rules.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "might not"
+   ],
+   "answer": "A",
+   "why": "'Against the rules' means it's not allowed, so we use 'mustn't': 'mustn't argue'.",
+   "wrong": {
+    "B": "'don't have to' means it's not needed, but allowed. This is against the rules.",
+    "C": "'might not' means maybe you won't. A rule says what isn't allowed."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Dev can't plays tomorrow because of his knee injury.",
+   "options": [
+    "can't",
+    "plays",
+    "tomorrow",
+    "injury"
+   ],
+   "answer": "B",
+   "why": "After 'can't', the verb stays simple, with no '-s': Dev can't play tomorrow.",
+   "wrong": {
+    "A": "'can't' fits: the injury means he's not able. Check the verb after it.",
+    "C": "'tomorrow' is fine: it says when. Look at the verb after 'can't'.",
+    "D": "'injury' is fine: it's the reason. Look at the verb after 'can't'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "The coach says, 'You don't have to bat today.' What does he mean?",
+   "options": [
+    "Batting today is not allowed.",
+    "Batting today is a bad idea.",
+    "Batting today is not needed; it's your choice."
+   ],
+   "answer": "C",
+   "why": "'Don't have to' means something isn't necessary: the player may bat if he wants, but needn't.",
+   "wrong": {
+    "A": "'Not allowed' would be 'mustn't'. 'Don't have to' only means it isn't needed.",
+    "B": "'A bad idea' would be 'shouldn't'. 'Don't have to' only means it isn't needed."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does we have to wear white clothes for the Test match?",
+    "Do we must wear white clothes for the Test match?",
+    "Do we have to wear white clothes for the Test match?",
+    "Do we has to wear white clothes for the Test match?"
+   ],
+   "answer": "C",
+   "why": "With 'have to', we ask with 'do'. We is more than one, so: Do we have to wear?",
+   "wrong": {
+    "A": "'Does' is for 'he', 'she', 'it'. With we, ask with 'Do'.",
+    "B": "'Do' and 'must' can't go together. Say 'Do we have to', or 'Must we'.",
+    "D": "After 'do', 'have' stays simple: Do we have to, not Do we has to."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Hostel students ___ return by 10 p.m. It's the warden's rule.",
+   "options": [
+    "have to",
+    "has to",
+    "haves to"
+   ],
+   "answer": "A",
+   "why": "'The warden's rule' makes it necessary, and students are more than one, so: 'have to return'.",
+   "wrong": {
+    "B": "'has to' is for one person. Hostel students are more than one.",
+    "C": "'haves' isn't an English word. With they, say 'have to'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "You ___ use your phone during the exam. It's not allowed.",
+   "options": [
+    "mustn't",
+    "should",
+    "don't have to"
+   ],
+   "answer": "A",
+   "why": "'It's not allowed' tells us the rule, so we use 'mustn't': 'mustn't use your phone'.",
+   "wrong": {
+    "B": "'should' advises you to use it. The rule says it's not allowed.",
+    "C": "'don't have to' means it's not needed, but allowed. Here it's not allowed at all."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Last year Harpreet ___ speak only a little English. Now she speaks it well.",
+   "options": [
+    "can",
+    "could",
+    "must"
+   ],
+   "answer": "B",
+   "why": "'Last year' is the past, so for her ability then, we use 'could': she could speak a little.",
+   "wrong": {
+    "A": "'can' is ability now. 'Last year' is the past, so use 'could'.",
+    "C": "'must' means it's necessary. The sentence is about what she was able to do."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Should I to submit the project on paper or online?",
+    "Do I should submit the project on paper or online?",
+    "Should I submits the project on paper or online?",
+    "Should I submit the project on paper or online?"
+   ],
+   "answer": "D",
+   "why": "To ask for advice, put 'should' before I, then the simple verb: Should I submit?",
+   "wrong": {
+    "A": "'to' is extra. After 'Should I', the verb comes straight: 'submit'.",
+    "B": "'Do' isn't needed. 'Should' makes the question on its own: Should I submit?",
+    "C": "'submits' has '-s'. After 'should', the verb stays simple: 'submit'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "The fest pass is free for students, so we ___ pay anything.",
+   "options": [
+    "mustn't",
+    "doesn't have to",
+    "shouldn't",
+    "don't have to"
+   ],
+   "answer": "D",
+   "why": "'Free for students' means paying isn't needed. With we, we say 'don't have to pay'.",
+   "wrong": {
+    "A": "'mustn't' means paying is not allowed. Free just means it isn't needed.",
+    "B": "'doesn't' is for 'he', 'she', 'it'. With we, say 'don't have to'.",
+    "C": "'shouldn't' means paying is a bad idea. Here it's just not needed."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? My roommate cans play the guitar and the flute.",
+   "options": [
+    "roommate",
+    "cans",
+    "play",
+    "flute"
+   ],
+   "answer": "B",
+   "why": "'Can' never takes '-s', even with one person like my roommate: My roommate can play.",
+   "wrong": {
+    "A": "'roommate' is fine: he's the one who can play. Look at the next word.",
+    "C": "'play' is right: after 'can', the verb stays simple. Check the word before it.",
+    "D": "'flute' is fine: it's the second thing he plays. Look at the word after roommate."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence gives advice?",
+   "options": [
+    "You might start revising two weeks before the exam.",
+    "You should start revising two weeks before the exam.",
+    "You can't start revising two weeks before the exam."
+   ],
+   "answer": "B",
+   "why": "'Should' tells someone what's a good idea, so 'You should start revising' gives advice.",
+   "wrong": {
+    "A": "'might' only says maybe you'll start. It doesn't say what's a good idea.",
+    "C": "'can't' means you're not able or not allowed. It gives no advice."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Last semester, Ananya ___ stay in the library till midnight to finish her project.",
+   "options": [
+    "had to",
+    "must",
+    "has to"
+   ],
+   "answer": "A",
+   "why": "'Last semester' is the past, and 'must' has no past form, so we use 'had to': 'had to stay'.",
+   "wrong": {
+    "B": "'must' has no past form. For something necessary in the past, say 'had to'.",
+    "C": "'has to' is about now. 'Last semester' is the past, so say 'had to'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "All staff ___ wear their ID cards inside the office.",
+   "options": [
+    "musts",
+    "must to",
+    "is must",
+    "must"
+   ],
+   "answer": "D",
+   "why": "This is an office rule, so we use 'must', with the verb straight after it: 'must wear'.",
+   "wrong": {
+    "A": "'musts' adds '-s', but 'must' never changes.",
+    "B": "'must to' has an extra 'to'. After 'must', the verb comes straight: 'wear'.",
+    "C": "'is' isn't needed. 'Must' works alone: All staff must wear."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "My manager ___ work late tonight because of the deadline.",
+   "options": [
+    "have to",
+    "has to",
+    "having to"
+   ],
+   "answer": "B",
+   "why": "'Because of the deadline' shows need, and my manager is one person, so: 'has to work'.",
+   "wrong": {
+    "A": "'have to' is for 'I', 'you', 'we', 'they'. My manager is one person: 'has to'.",
+    "C": "'having to' can't be the main verb here. Say 'has to work'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ leave early today, sir? I have a doctor's appointment.",
+   "options": [
+    "May I",
+    "May I to",
+    "Do I may"
+   ],
+   "answer": "A",
+   "why": "To ask permission politely, say 'May I', then the simple verb: May I leave early?",
+   "wrong": {
+    "B": "'to' is extra. After 'May I', the verb comes straight: 'leave'.",
+    "C": "'Do' isn't needed. 'May' makes the question on its own: May I leave?"
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? We doesn't have to come to the office on Saturdays.",
+   "options": [
+    "doesn't",
+    "have",
+    "office",
+    "Saturdays"
+   ],
+   "answer": "A",
+   "why": "With we, the 'not' word is 'don't', so: We don't have to come on Saturdays.",
+   "wrong": {
+    "B": "'have' is right after a 'not' word. Check the word before it.",
+    "C": "'office' is fine: it's where we don't need to come. Look at the 'not' word.",
+    "D": "'Saturdays' is fine: it says which days. Look at the 'not' word after We."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The client ___ join the call late. She is stuck in traffic.",
+   "options": [
+    "mustn't",
+    "might",
+    "should to"
+   ],
+   "answer": "B",
+   "why": "Being stuck in traffic makes a late join possible, so we use 'might': She might join late.",
+   "wrong": {
+    "A": "'mustn't' means it's not allowed. Traffic only makes lateness possible.",
+    "C": "'should to' has an extra 'to', and 'should' gives advice. Traffic only makes lateness possible."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You should replies to the client's email today.",
+    "You should to reply to the client's email today.",
+    "You should reply to the client's email today."
+   ],
+   "answer": "C",
+   "why": "'Should' gives advice, and the verb after it stays simple, with no 'to': 'should reply'.",
+   "wrong": {
+    "A": "'replies' has '-s'. After 'should', the verb stays simple: 'reply'.",
+    "B": "'should to' has an extra 'to'. After 'should', the verb comes straight: 'reply'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Your boss says, 'You mustn't share this report outside the team.' What does she mean?",
+   "options": [
+    "Sharing it outside the team is not needed.",
+    "You may share it if you want.",
+    "Sharing it outside the team is not allowed."
+   ],
+   "answer": "C",
+   "why": "'Mustn't' means something is not allowed: there's a rule against sharing this report.",
+   "wrong": {
+    "A": "'Not needed' would be 'don't have to'. 'Mustn't' is stronger: it's not allowed.",
+    "B": "'You may share it' gives permission. 'Mustn't' says the opposite."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? Yesterday the whole team must stay late to finish the presentation.",
+   "options": [
+    "team",
+    "must",
+    "stay",
+    "presentation"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is the past, and 'must' has no past form, so we say 'had to': the team had to stay.",
+   "wrong": {
+    "A": "'team' is fine: 'the whole team' is one group. Look at the word after it.",
+    "C": "'stay' is right as the simple form. Check the word before it.",
+    "D": "'presentation' is fine: it's what they finished. Look at the word after team."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "My grandmother ___ sing old film songs beautifully.",
+   "options": [
+    "cans",
+    "can to",
+    "is can",
+    "can"
+   ],
+   "answer": "D",
+   "why": "Singing beautifully is about what she is able to do, so we use 'can': she can sing.",
+   "wrong": {
+    "A": "'cans' adds '-s', but 'can' never changes.",
+    "B": "'can to' has an extra 'to'. After 'can', the verb comes straight: 'sing'.",
+    "C": "'is' isn't needed. 'Can' works alone before the verb: 'can sing'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The show starts at 6:30. We ___ leave home by 6.",
+   "options": [
+    "having to",
+    "have to",
+    "has to"
+   ],
+   "answer": "B",
+   "why": "Leaving by 6 is necessary to reach the show, and with we, we say 'have to': 'have to leave'.",
+   "wrong": {
+    "A": "'having to' can't be the main verb here. Say we 'have to' leave.",
+    "C": "'has to' is for 'he', 'she', 'it'. With we, say 'have to'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "You ___ talk on the phone during the movie. It disturbs others.",
+   "options": [
+    "shouldn't to",
+    "should",
+    "shouldn't"
+   ],
+   "answer": "C",
+   "why": "'It disturbs others' shows it's a bad idea, so the advice is 'shouldn't', then the verb: 'shouldn't talk'.",
+   "wrong": {
+    "A": "'shouldn't to' has an extra 'to'. After 'shouldn't', the verb comes straight: 'talk'.",
+    "B": "'should' advises you to talk. 'It disturbs others' says it's a bad idea."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Rahul can dances exactly like the hero in that song.",
+   "options": [
+    "Rahul",
+    "dances",
+    "hero",
+    "song"
+   ],
+   "answer": "B",
+   "why": "After 'can', the verb stays simple, with no '-s': Rahul can dance.",
+   "wrong": {
+    "A": "'Rahul' is fine: he's the dancer. Look at the verb after 'can'.",
+    "C": "'hero' is fine: it's who he dances like. Check the verb after 'can'.",
+    "D": "'song' is fine: it's where the dance is from. Look at the verb after 'can'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The tickets are almost sold out. We ___ not get seats together.",
+   "options": [
+    "might",
+    "must",
+    "should"
+   ],
+   "answer": "A",
+   "why": "'Almost sold out' makes it possible, not certain, so we use 'might not': we might not get seats.",
+   "wrong": {
+    "B": "'must not' means it's not allowed. Nobody forbids us from getting seats.",
+    "C": "'should not' means it's a bad idea. Getting seats together isn't a bad idea."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "As a child, Sana could sing every song on the radio.",
+    "As a child, Sana can sing every song on the radio.",
+    "As a child, Sana could sang every song on the radio.",
+    "As a child, Sana could to sing every song on the radio."
+   ],
+   "answer": "A",
+   "why": "'As a child' is the past, so ability is 'could', and the verb after it stays simple: 'could sing'.",
+   "wrong": {
+    "B": "'can' is ability now. 'As a child' is the past, so use 'could'.",
+    "C": "'sang' is a past form. After 'could', use the simple form: 'sing'.",
+    "D": "'could to' has an extra 'to'. After 'could', the verb comes straight: 'sing'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence means it is necessary?",
+   "options": [
+    "You might show your ticket at the gate.",
+    "You can show your ticket at the gate.",
+    "You have to show your ticket at the gate."
+   ],
+   "answer": "C",
+   "why": "'Have to' means something is necessary: without showing the ticket, you can't go in.",
+   "wrong": {
+    "A": "'might' only means maybe you will. It doesn't say it's necessary.",
+    "B": "'can' means you are able or allowed. It doesn't say it's necessary."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "The director ___ shoot in Kashmir last winter because of the heavy snow.",
+   "options": [
+    "can't",
+    "couldn't",
+    "mustn't"
+   ],
+   "answer": "B",
+   "why": "'Last winter' is the past, so 'not able' becomes 'couldn't': the director couldn't shoot.",
+   "wrong": {
+    "A": "'can't' is about now. 'Last winter' is the past, so use 'couldn't'.",
+    "C": "'mustn't' means not allowed, and it has no past. The snow made shooting impossible."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "You ___ carry your ID card on the train. The TTE checks it.",
+   "options": [
+    "must",
+    "must to",
+    "musts"
+   ],
+   "answer": "A",
+   "why": "The TTE checks the ID, so carrying it is necessary: we use 'must', then the verb: 'must carry'.",
+   "wrong": {
+    "B": "'must to' has an extra 'to'. After 'must', the verb comes straight: 'carry'.",
+    "C": "'musts' adds '-s', but 'must' never changes."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "It's very cold in Manali in December. You ___ pack warm clothes.",
+   "options": [
+    "shouldn't",
+    "should",
+    "mustn't"
+   ],
+   "answer": "B",
+   "why": "'Very cold' makes warm clothes a good idea, so the advice is 'should': 'should pack'.",
+   "wrong": {
+    "A": "'shouldn't' advises against packing them. In the cold, warm clothes are a good idea.",
+    "C": "'mustn't' means packing them is not allowed. Nothing forbids warm clothes."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our bus is late, so we ___ miss the connecting train.",
+   "options": [
+    "might",
+    "must",
+    "can to"
+   ],
+   "answer": "A",
+   "why": "A late bus makes missing the train possible, not certain, so we use 'might': 'might miss'.",
+   "wrong": {
+    "B": "'must' means it's necessary. Nobody needs to miss the train; it's only possible.",
+    "C": "'can to' has an extra 'to', and 'can' is about being able. Missing is only possible."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where we should stay in Munnar?",
+    "Where should we stay in Munnar?",
+    "Where should we to stay in Munnar?",
+    "Where do we should stay in Munnar?"
+   ],
+   "answer": "B",
+   "why": "In a question, 'should' comes before we, then the simple verb: Where should we stay?",
+   "wrong": {
+    "A": "Hindi questions keep the normal order, but English puts 'should' before we.",
+    "C": "'to' is extra. After 'should we', the verb comes straight: 'stay'.",
+    "D": "'do' isn't needed. 'Should' makes the question on its own."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? The hotel says guests must to check out by 11 a.m.",
+   "options": [
+    "hotel",
+    "guests",
+    "to",
+    "check"
+   ],
+   "answer": "C",
+   "why": "'Must' is followed by the verb straight away, so the extra 'to' goes: guests must check out.",
+   "wrong": {
+    "A": "'hotel' is fine: it's who made the rule. Look at the word after 'must'.",
+    "B": "'guests' is fine: they're the people who check out. Look at the word after 'must'.",
+    "D": "'check' is the right simple form. Look at the word before it."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Children under five ___ buy a ticket on Indian trains. They travel free.",
+   "options": [
+    "doesn't have to",
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": "C",
+   "why": "'They travel free' means a ticket isn't needed, and children are more than one: 'don't have to buy'.",
+   "wrong": {
+    "A": "'doesn't' is for 'he', 'she', 'it'. Children are more than one, so say 'don't'.",
+    "B": "'mustn't' means buying is not allowed. Free just means it isn't needed."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence means it was necessary in the past?",
+   "options": [
+    "We must wait at the border for three hours.",
+    "We might wait at the border for three hours.",
+    "We have to wait at the border for three hours.",
+    "We had to wait at the border for three hours."
+   ],
+   "answer": "D",
+   "why": "'Had to' is the past of 'have to' and 'must', so it says something was necessary before.",
+   "wrong": {
+    "A": "'must wait' is about now or later. 'Must' has no past form; use 'had to'.",
+    "B": "'might wait' means 'maybe', now or later. It isn't about the past.",
+    "C": "'have to wait' means necessary now. For the past, use 'had to'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? We had to waited an hour for the ferry to Elephanta.",
+   "options": [
+    "had",
+    "waited",
+    "hour",
+    "ferry"
+   ],
+   "answer": "B",
+   "why": "After 'had to', the verb stays simple: We had to wait. Had already shows the past.",
+   "wrong": {
+    "A": "'had' is right: it shows the waiting was necessary in the past. Check the next verb.",
+    "C": "'hour' is fine: it says how long. Look at the verb after 'to'.",
+    "D": "'ferry' is fine: it's what we waited for. Look at the verb after 'to'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I ___ buy this phone now. I don't have enough money.",
+   "options": [
+    "can't to",
+    "don't can",
+    "can't"
+   ],
+   "answer": "C",
+   "why": "'I don't have enough money' means you're not able, so we use 'can't', then the verb: 'can't buy'.",
+   "wrong": {
+    "A": "'can't to' has an extra 'to'. After 'can't', the verb comes straight: 'buy'.",
+    "B": "'don't can' isn't English. 'Can' makes its own 'not': 'can't'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My brother ___ pay his college fees by Monday.",
+   "options": [
+    "have to",
+    "is have to",
+    "has to"
+   ],
+   "answer": "C",
+   "why": "'By Monday' shows a deadline, and my brother is one person, so: 'has to pay'.",
+   "wrong": {
+    "A": "'have to' is for 'I', 'you', 'we', 'they'. My brother is he: 'has to'.",
+    "B": "'is' isn't needed. Just say 'has to': My brother has to pay."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Prices ___ go up during the festival season, so shop early.",
+   "options": [
+    "must to",
+    "might",
+    "is might"
+   ],
+   "answer": "B",
+   "why": "Prices going up is only possible, so we use 'might', then the verb: Prices might go up.",
+   "wrong": {
+    "A": "'must to' has an extra 'to', and 'must' means necessary. A price rise is a 'maybe'.",
+    "C": "'is' isn't needed before 'might'. 'Might' works alone: 'might go up'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "You ___ click on links in messages that promise free money.",
+   "options": [
+    "shouldn't",
+    "should",
+    "don't have to"
+   ],
+   "answer": "A",
+   "why": "Links that promise free money are often a fraud, so the advice is 'shouldn't': 'shouldn't click'.",
+   "wrong": {
+    "B": "'should' advises you to click. Such links are often a fraud.",
+    "C": "'don't have to' only means it isn't needed. Here clicking is a bad idea."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Customers has to pay 18% GST on this phone.",
+   "options": [
+    "has",
+    "pay",
+    "GST",
+    "phone"
+   ],
+   "answer": "A",
+   "why": "Customers are more than one (they), so 'has to' becomes 'have to': Customers have to pay.",
+   "wrong": {
+    "B": "'pay' is right: after 'to', the verb stays simple. Look at the word before 'to'.",
+    "C": "'GST' is fine: it's the tax they pay. Look at the word after Customers.",
+    "D": "'phone' is fine: it's what they buy. Look at the word after Customers."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Can I paying by UPI here?",
+    "Can I pay by UPI here?",
+    "Can I to pay by UPI here?"
+   ],
+   "answer": "B",
+   "why": "To ask if something is allowed, say 'Can I', then the simple verb: Can I pay?",
+   "wrong": {
+    "A": "'paying' is the '-ing' form. After 'can', use the simple form: 'pay'.",
+    "C": "'to' is extra. After 'Can I', the verb comes straight: 'pay'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence means Arjun was able to save money?",
+   "options": [
+    "Arjun had to save some money last year.",
+    "Arjun might save some money.",
+    "Arjun could save some money last year."
+   ],
+   "answer": "C",
+   "why": "'Could' is the past of 'can', so it says Arjun was able to save money last year.",
+   "wrong": {
+    "A": "'had to' means saving was necessary, not that he was able to.",
+    "B": "'might save' means maybe he will save. It isn't about being able in the past."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "The shop is closing in five minutes. We ___ hurry if we want to buy anything.",
+   "options": [
+    "mustn't",
+    "has to",
+    "might",
+    "have to"
+   ],
+   "answer": "D",
+   "why": "The shop closes soon, so hurrying is necessary. With we, we say 'have to': 'have to hurry'.",
+   "wrong": {
+    "A": "'mustn't' means hurrying is not allowed. Here hurrying is needed.",
+    "B": "'has to' is for 'he', 'she', 'it'. With we, say 'have to'.",
+    "C": "'might' only means 'maybe'. A closing shop makes hurrying necessary."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "You have a fever. You ___ rest at home today.",
+   "options": [
+    "should",
+    "shouldn't",
+    "mustn't"
+   ],
+   "answer": "A",
+   "why": "'You have a fever' calls for advice, a good idea, so we use 'should': 'should rest'.",
+   "wrong": {
+    "B": "'shouldn't' advises against resting. With a fever, rest is a good idea.",
+    "C": "'mustn't' means resting is not allowed. With a fever, rest is a good idea."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "My grandfather ___ walk 5 km every morning, even at 75.",
+   "options": [
+    "cans",
+    "can",
+    "can to"
+   ],
+   "answer": "B",
+   "why": "Walking 5 km is about what he is able to do, so we use 'can': 'can walk'.",
+   "wrong": {
+    "A": "'cans' adds '-s', but 'can' never changes, even with he.",
+    "C": "'can to' has an extra 'to'. After 'can', the verb comes straight: 'walk'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "You ___ eat anything for 12 hours before the blood test.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "might"
+   ],
+   "answer": "A",
+   "why": "Before this test, eating is not allowed, so we use 'mustn't': 'mustn't eat for 12 hours'.",
+   "wrong": {
+    "B": "'don't have to' means eating isn't needed, but allowed. Here it's not allowed.",
+    "C": "'might' means maybe you'll eat. The doctor's rule is about what isn't allowed."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ravi have to take this medicine twice a day.",
+    "Ravi has to takes this medicine twice a day.",
+    "Ravi has to take this medicine twice a day.",
+    "Ravi must to take this medicine twice a day."
+   ],
+   "answer": "C",
+   "why": "Ravi is one person, so 'have to' becomes 'has to', and the verb stays simple: 'has to take'.",
+   "wrong": {
+    "A": "'have to' is for 'I', 'you', 'we', 'they'. Ravi is he: 'has to'.",
+    "B": "'takes' has '-s', but after 'has to' the verb stays simple: 'take'.",
+    "D": "'must to' has an extra 'to'. 'Must' is followed by the verb straight away."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? You should drinks at least eight glasses of water every day.",
+   "options": [
+    "drinks",
+    "eight",
+    "water",
+    "day"
+   ],
+   "answer": "A",
+   "why": "After 'should', the verb stays simple, with no '-s': You should drink.",
+   "wrong": {
+    "B": "'eight' is fine: it says how many glasses. Look at the verb after 'should'.",
+    "C": "'water' is fine: it's what you drink. Look at the verb after 'should'.",
+    "D": "'day' is fine: 'every day' says how often. Look at the verb after 'should'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Before I started yoga, I ___ touch my toes. Now I can.",
+   "options": [
+    "can't",
+    "couldn't",
+    "mustn't"
+   ],
+   "answer": "B",
+   "why": "'Before I started yoga' is the past, so 'not able' becomes 'couldn't': I couldn't touch my toes.",
+   "wrong": {
+    "A": "'can't' is about now. The sentence talks about before yoga, the past.",
+    "C": "'mustn't' means not allowed. The sentence is about not being able."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "The doctor says, 'You might need an X-ray.' What does she mean?",
+   "options": [
+    "You need an X-ray for sure.",
+    "An X-ray is possible, but she isn't sure yet.",
+    "You are not allowed to get an X-ray."
+   ],
+   "answer": "B",
+   "why": "'Might' means 'maybe': the doctor thinks an X-ray is possible but isn't sure yet.",
+   "wrong": {
+    "A": "'For sure' would be 'must' or 'have to'. 'Might' is only a 'maybe'.",
+    "C": "'Not allowed' would be 'mustn't'. 'Might' is only a 'maybe'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He should not lifts heavy weights after the surgery.",
+    "He not should lift heavy weights after the surgery.",
+    "He should not to lift heavy weights after the surgery.",
+    "He should not lift heavy weights after the surgery."
+   ],
+   "answer": "D",
+   "why": "'Not' goes after 'should', and the verb after it stays simple: 'should not lift'.",
+   "wrong": {
+    "A": "'lifts' has '-s'. After 'should not', the verb stays simple: 'lift'.",
+    "B": "'not' goes after 'should', not before it: 'should not lift'.",
+    "C": "'to' is extra. After 'should not', the verb comes straight: 'lift'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "It's cloudy. It ___ rain tonight, so cover the wheat.",
+   "options": [
+    "might",
+    "is might",
+    "must to"
+   ],
+   "answer": "A",
+   "why": "Clouds make rain possible, not certain, so we use 'might', then the verb: It might rain.",
+   "wrong": {
+    "B": "'is' isn't needed before 'might'. 'Might' works alone: It might rain.",
+    "C": "'must to' has an extra 'to', and 'must' means necessary. Rain is a 'maybe'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My uncle ___ drive a tractor. He learned last year.",
+   "options": [
+    "can to",
+    "can",
+    "cans"
+   ],
+   "answer": "B",
+   "why": "'He learned' shows he is able now, so we use 'can', then the verb: 'can drive'.",
+   "wrong": {
+    "A": "'can to' has an extra 'to'. After 'can', the verb comes straight: 'drive'.",
+    "C": "'cans' adds '-s', but 'can' never changes, even with he."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers ___ wait for the monsoon before they plant rice.",
+   "options": [
+    "has to",
+    "having to",
+    "have to"
+   ],
+   "answer": "C",
+   "why": "Farmers are more than one (they), and the rain is necessary, so: 'have to wait'.",
+   "wrong": {
+    "A": "'has to' is for one person. The farmers are more than one.",
+    "B": "'having to' can't be the main verb here. Say they 'have to' wait."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Lakshmi have to milk the cows before sunrise every day.",
+   "options": [
+    "have",
+    "milk",
+    "cows",
+    "sunrise"
+   ],
+   "answer": "A",
+   "why": "Lakshmi is one person (she), so 'have to' becomes 'has to': Lakshmi has to milk the cows.",
+   "wrong": {
+    "B": "'milk' is right: after 'to', the verb stays simple. Look at the word before 'to'.",
+    "C": "'cows' is fine: more than one cow. Look at the word after Lakshmi.",
+    "D": "'sunrise' is fine: it says when. Look at the word after Lakshmi."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Your crops need more water. You ___ use drip irrigation.",
+   "options": [
+    "shoulds",
+    "should",
+    "should to"
+   ],
+   "answer": "B",
+   "why": "This is advice, a good idea for the crops, so we use 'should': 'should use'.",
+   "wrong": {
+    "A": "'shoulds' adds '-s', but 'should' never changes.",
+    "C": "'should to' has an extra 'to'. After 'should', the verb comes straight: 'use'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The mandi might is closed on Sunday.",
+    "The mandi mights be closed on Sunday.",
+    "The mandi might be closed on Sunday."
+   ],
+   "answer": "C",
+   "why": "After 'might', use 'be', not 'is': 'might be closed'. 'Might' itself never changes.",
+   "wrong": {
+    "A": "'is' can't follow 'might'. After 'might', the simple form is 'be'.",
+    "B": "'mights' adds '-s', but 'might' never changes."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "It rained all last week, so the fields got enough water. Which sentence fits?",
+   "options": [
+    "We didn't have to water the fields.",
+    "We mustn't water the fields.",
+    "We don't have to watered the fields."
+   ],
+   "answer": "A",
+   "why": "The rain made watering unneeded last week, so we use the past of 'don't have to': 'didn't have to water'.",
+   "wrong": {
+    "B": "'mustn't' is about now and means not allowed. The rain only made watering unneeded.",
+    "C": "After 'don't', use the simple form, and for the past say 'didn't': 'didn't have to water'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? Last year the farmers can't sell their onions for a good price.",
+   "options": [
+    "farmers",
+    "can't",
+    "sell",
+    "price"
+   ],
+   "answer": "B",
+   "why": "'Last year' is the past, so 'not able' becomes 'couldn't': the farmers couldn't sell.",
+   "wrong": {
+    "A": "'farmers' is fine: they're the sellers. Look at the word before sell.",
+    "C": "'sell' is right as the simple form. Check the word before it.",
+    "D": "'price' is fine: 'a good price' is what they wanted. Look at the word before sell."
+   }
+  }
+ ]
+}

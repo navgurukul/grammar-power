@@ -1,0 +1,2019 @@
+{
+ "id": "articles",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'a' or 'an' to mean 'one' or 'any one': for one thing you can count, when you talk about it for the first time or it isn't a particular one. We also use it for a job: She is a doctor."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Choose 'a' or 'an' by the first sound of the next word, not its first letter. Use 'an' before a vowel sound: 'an apple', 'an egg', 'an hour' (the 'h' is silent), 'an MBA'. Use 'a' before other sounds: 'a book', 'a university' (it starts with 'yoo'), 'a one-rupee coin' (it starts with 'w')."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "a + book / uniform / university (a consonant sound) → My brother studies at a university in Pune."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "an + apple / egg / hour / MBA (a vowel sound) → Arjun waited for an hour at the bus stop."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "Use 'the' when the listener knows which one you mean: something you already talked about, something there is only one of ('the sun', 'the moon', 'the internet', 'the Ganga', 'the Taj Mahal'), and before 'best', 'longest', 'first' and 'last'."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "the + a thing already talked about / moon / best / first → I bought a pen and a notebook. The pen is blue."
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "Don't put 'a', 'an' or 'the' before the names of people, cities, states and most countries: Riya, Mumbai, Kerala, India."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Riya bought a pen and an eraser. The pen is blue."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Arjun's father is an engineer."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "The Taj Mahal is in Agra."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Is there an ATM near the station?"
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Hindi, Marathi and Gujarati have no word like 'a' or 'an', so it's easy to drop it. Say 'She is a doctor', not 'She is doctor'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Listen to the sound, not the letter: 'an hour' (the 'h' is silent), but 'a university' (it starts with a 'yoo' sound)."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya eats ___ apple every morning.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'Apple' starts with a vowel sound, and she eats any one apple, so we say 'an apple'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound (a banana). 'Apple' starts with a vowel sound.",
+    "C": "'the' points to one particular apple. Here it's just any apple, every morning."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Look at ___ moon! It is so bright tonight.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "C",
+   "why": "There is only one moon in our sky, so everyone knows which one: 'the moon'.",
+   "wrong": {
+    "A": "'a moon' means one of many moons. We see only one moon, so use 'the'.",
+    "B": "'an' goes before a vowel sound, and there is only one moon: 'the moon'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun waited for ___ hour at the bus stop.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "A",
+   "why": "The 'h' in 'hour' is silent, so the word starts with a vowel sound ('our'): 'an hour'.",
+   "wrong": {
+    "B": "'a' goes before a consonant sound. The 'h' in 'hour' is silent, so it starts with a vowel sound.",
+    "C": "'the hour' points to one particular hour. Here it just means about sixty minutes."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Is there ___ ATM near here?",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "'ATM' is said 'ay-tee-em', which starts with a vowel sound, and it's any ATM: 'an ATM'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. 'ATM' starts with the vowel sound 'ay'.",
+    "B": "'Is there' asks if one exists at all, so it can't be a particular one."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She is a honest girl.",
+    "She is an honest girl.",
+    "She is honest a girl."
+   ],
+   "answer": "B",
+   "why": "The 'h' in 'honest' is silent, so the word starts with a vowel sound ('on'): 'an honest girl'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound, but the 'h' in 'honest' is silent.",
+    "C": "'a' or 'an' comes before the describing word, not after it: 'an honest girl'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My father is doctor.",
+    "My father is an doctor.",
+    "My father is a doctor."
+   ],
+   "answer": "C",
+   "why": "One job needs 'a' or 'an'. 'Doctor' starts with a consonant sound ('d'), so we say 'a doctor'.",
+   "wrong": {
+    "A": "In Hindi we don't need 'a' here, but English needs 'a' before one job: 'a doctor'.",
+    "B": "'an' goes before a vowel sound. 'Doctor' starts with 'd', a consonant sound."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? My brother is a engineer in Bengaluru.",
+   "options": [
+    "My",
+    "brother",
+    "a",
+    "engineer"
+   ],
+   "answer": "C",
+   "why": "'Engineer' starts with a vowel sound ('e'), so the word before it must be 'an': 'an engineer'.",
+   "wrong": {
+    "A": "'My' is fine: it says whose brother. Look at the word before 'engineer'.",
+    "B": "'brother' is fine: he is the person we talk about. Look at the word before 'engineer'.",
+    "D": "'engineer' is fine. It starts with a vowel sound, so check the word before it."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "I bought a book and a pen. ___ book is about cricket.",
+   "options": [
+    "A",
+    "The",
+    "An"
+   ],
+   "answer": "B",
+   "why": "The book was already mentioned in the first sentence, so now we know which one: 'the book'.",
+   "wrong": {
+    "A": "'A book' would mean some other book. We already talked about this one.",
+    "C": "'An' goes before a vowel sound, and this book was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Riya studies at an university in Delhi.",
+    "Riya studies at a university in Delhi.",
+    "Riya studies at a universities in Delhi."
+   ],
+   "answer": "B",
+   "why": "'University' starts with a 'yoo' sound, which counts as a consonant sound, so we say 'a university'.",
+   "wrong": {
+    "A": "'University' starts with the letter 'u', but the sound is 'yoo', so use 'a'.",
+    "C": "'a' means one, so the word after it can't take '-s': 'a university'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The Ganga is ___ longest river in India.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "C",
+   "why": "'Longest' picks out only one river, the top one, so it needs 'the': 'the longest river'.",
+   "wrong": {
+    "A": "'a longest' doesn't work: only one river can be the longest, so use 'the'.",
+    "B": "'an' goes before a vowel sound, and 'longest' needs 'the'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The Riya is my best friend.",
+   "options": [
+    "The",
+    "Riya",
+    "my",
+    "friend"
+   ],
+   "answer": "A",
+   "why": "'Riya' is a person's name, and we don't put 'a', 'an' or 'the' before names of people.",
+   "wrong": {
+    "B": "'Riya' is fine: it is her name. Look at the word just before it.",
+    "C": "'my' is fine: it says whose friend. Look at the first word.",
+    "D": "'friend' is fine. Check the first word of the sentence."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'मेरे पास एक छाता है'?",
+   "options": [
+    "I have umbrella.",
+    "I have a umbrella.",
+    "I have the umbrellas.",
+    "I have an umbrella."
+   ],
+   "answer": "D",
+   "why": "'Ek chhata' means one umbrella, and 'umbrella' starts with a vowel sound ('u' as in up): 'an umbrella'.",
+   "wrong": {
+    "A": "Hindi doesn't need a word here, but English needs 'an' before one umbrella.",
+    "B": "'a' goes before a consonant sound. 'Umbrella' starts with a vowel sound.",
+    "C": "'the umbrellas' means particular umbrellas, more than one. 'Ek chhata' is just one umbrella."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "There is ___ European tourist in our hotel.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "A",
+   "why": "'European' starts with a 'yoo' sound, which counts as a consonant sound, so we say 'a European'.",
+   "wrong": {
+    "B": "'European' starts with the letter 'e', but the sound is 'yoo', so use 'a'.",
+    "C": "'There is' brings in someone new, so it can't be a particular one: 'a'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? We travelled to the Mumbai last Diwali.",
+   "options": [
+    "travelled",
+    "the",
+    "Mumbai",
+    "last"
+   ],
+   "answer": "B",
+   "why": "'Mumbai' is the name of a city, and we don't put 'the' before city names: 'to Mumbai'.",
+   "wrong": {
+    "A": "'travelled' is fine: last Diwali is in the past. Look at the word before 'Mumbai'.",
+    "C": "'Mumbai' is fine: it is the city's name. Look at the word just before it.",
+    "D": "'last' is fine: last Diwali tells us when. Check the word before 'Mumbai'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "I need ___ one-rupee coin for this machine. Do you have one?",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'One' is said 'wun', so it starts with a 'w' sound, a consonant sound: 'a one-rupee coin'.",
+   "wrong": {
+    "A": "'One' starts with the letter 'o', but it sounds like 'wun', so use 'a'.",
+    "C": "'Do you have one?' shows any coin will do, not a particular one: 'a'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "For this cake, we need ___ egg, two cups of flour and some milk.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'Egg' starts with a vowel sound (e), and the recipe needs any one egg: 'an egg'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. 'Egg' starts with a vowel sound.",
+    "C": "'the egg' points to one particular egg. A recipe just needs any egg."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My aunt is cook at a dhaba.",
+    "My aunt is an cook at a dhaba.",
+    "My aunt is a cook at a dhaba."
+   ],
+   "answer": "C",
+   "why": "'Cook' is her job here, and one job needs 'a' or 'an'. 'Cook' starts with a consonant sound: 'a cook'.",
+   "wrong": {
+    "A": "In Hindi we don't need 'a' before a job, but English does: 'a cook'.",
+    "B": "'an' goes before a vowel sound. 'Cook' starts with a 'k' sound, a consonant sound."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Meera bought a mango and a banana. She ate ___ mango after lunch.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "The mango was already mentioned in the first sentence, so we know which one: 'the mango'.",
+   "wrong": {
+    "B": "'a mango' would mean some other mango. We already know which one, so say 'the'.",
+    "C": "'an' goes before a vowel sound, and this mango was already mentioned: 'the mango'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Imran's uncle runs a biryani shop in the Hyderabad.",
+   "options": [
+    "runs",
+    "a",
+    "shop",
+    "the"
+   ],
+   "answer": "D",
+   "why": "'Hyderabad' is the name of a city, and city names don't take 'the': 'in Hyderabad'.",
+   "wrong": {
+    "A": "'runs' is fine: his uncle is one person. Look at the word before 'Hyderabad'.",
+    "B": "'a' is fine: we hear about this shop for the first time. Look at the word before 'Hyderabad'.",
+    "C": "'shop' is fine. Check the word just before the city's name."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "What ___ amazing smell! Is Dadi making halwa?",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "After 'What' we use 'a' or 'an', and the next word, 'amazing', starts with a vowel sound: 'an'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. The next word, 'amazing', starts with a vowel sound.",
+    "B": "In a surprised 'What ...!' sentence, we use 'a' or 'an', not 'the'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Chef Lakshmi says this is ___ best dosa in Chennai.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Best' picks out only one dosa, the top one, so it needs 'the': 'the best dosa'.",
+   "wrong": {
+    "B": "'a best' doesn't work: only one dosa can be the best, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'best' needs 'the'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Rajma takes a hour in a pressure cooker.",
+    "Rajma takes an hour in an pressure cooker.",
+    "Rajma takes an hour in a pressure cooker.",
+    "Rajma takes hour in a pressure cooker."
+   ],
+   "answer": "C",
+   "why": "The 'h' in 'hour' is silent, so we say 'an hour'. 'Pressure' starts with 'p', a consonant sound: 'a pressure cooker'.",
+   "wrong": {
+    "A": "'a hour' misses the silent 'h'. 'Hour' starts with a vowel sound: 'an hour'.",
+    "B": "'an pressure' doesn't work. 'Pressure' starts with 'p', a consonant sound.",
+    "D": "'Hour' alone doesn't work here. For one hour, English needs 'an': 'an hour'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence talks about one particular chai that both people know?",
+   "options": [
+    "Can I have a cup of chai?",
+    "Chai is popular all over India.",
+    "The chai you made this morning was perfect."
+   ],
+   "answer": "C",
+   "why": "'The chai you made this morning' points to one chai that both people know, so it uses 'the'.",
+   "wrong": {
+    "A": "'a cup of chai' means any cup, not one that both people know.",
+    "B": "This talks about chai in general, everywhere, not one particular cup."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "There is ___ OTP on my phone, but I didn't ask for one.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'OTP' is said 'oh-tee-pee', which starts with a vowel sound, and 'There is' brings in a new thing: 'an OTP'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. 'OTP' starts with the vowel sound 'oh'.",
+    "C": "'There is' brings in something new, so it can't be a particular one we know."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? My cousin Tenzin is a app developer in Bengaluru.",
+   "options": [
+    "cousin",
+    "is",
+    "a",
+    "app"
+   ],
+   "answer": "C",
+   "why": "'App' starts with a vowel sound ('a'), so the word before it must be 'an': 'an app developer'.",
+   "wrong": {
+    "A": "'cousin' is fine: it says who Tenzin is. Look at the word before 'app'.",
+    "B": "'is' is fine for one person. Look at the small word before 'app'.",
+    "D": "'app' is fine. It starts with a vowel sound, so check the word before it."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ internet has changed how we study and shop.",
+   "options": [
+    "A",
+    "An",
+    "The"
+   ],
+   "answer": "C",
+   "why": "There is only one internet that everyone shares, so it needs 'the': 'the internet'.",
+   "wrong": {
+    "A": "'A internet' would mean one of many internets. There is only one.",
+    "B": "'An internet' would mean one of many. There is only one internet, so use 'the'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I bought a SIM card and a USB cable.",
+    "I bought a SIM card and an USB cable.",
+    "I bought an SIM card and a USB cable."
+   ],
+   "answer": "A",
+   "why": "'SIM' starts with an 's' sound and 'USB' with a 'yoo' sound. Both are consonant sounds, so both take 'a'.",
+   "wrong": {
+    "B": "'USB' starts with the letter 'u', but it sounds like 'yoo', so use 'a'.",
+    "C": "'SIM' is said like 'sim', with an 's' sound, a consonant sound: 'a SIM card'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Priya's phone has a camera and a fingerprint lock. ___ camera takes great photos at night.",
+   "options": [
+    "A",
+    "The",
+    "An"
+   ],
+   "answer": "B",
+   "why": "The camera was already mentioned in the first sentence, so we know which one: 'the camera'.",
+   "wrong": {
+    "A": "'A camera' would bring in a new camera. We already talked about this one.",
+    "C": "'An' goes before a vowel sound, and this camera was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Aarav asked an AI tool to explain it in a simple words.",
+   "options": [
+    "an",
+    "AI",
+    "explain",
+    "a"
+   ],
+   "answer": "D",
+   "why": "'a' means one, but 'words' is more than one, so drop it: 'in simple words'.",
+   "wrong": {
+    "A": "'an' is fine: AI starts with the vowel sound 'ay'. Look at the word before 'simple'.",
+    "B": "'AI' is fine: it is the tool he used. Look at the word before 'simple'.",
+    "C": "'explain' is fine after 'to'. Check the small word before 'simple words'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "UPI is one of ___ most popular ways to pay in India.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Most popular' picks out the top ones, so it needs 'the': 'one of the most popular ways'.",
+   "wrong": {
+    "B": "'a most popular' doesn't work. 'Most popular' marks the top ones, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'most popular' needs the."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Joseph is a IT engineer at a big company.",
+    "Joseph is IT engineer at a big company.",
+    "Joseph is an IT engineer at an big company.",
+    "Joseph is an IT engineer at a big company."
+   ],
+   "answer": "D",
+   "why": "'IT' is said 'eye-tee', a vowel sound, so 'an IT engineer'. 'Big' starts with 'b', so 'a big company'.",
+   "wrong": {
+    "A": "'IT' starts with the vowel sound 'eye', so it needs 'an', not 'a'.",
+    "B": "In Hindi we skip it, but English needs 'an' before one job: 'an IT engineer'.",
+    "C": "'an big' doesn't work. 'Big' starts with 'b', a consonant sound: 'a big company'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I have ___ MBA from a college in Indore.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "'MBA' is said 'em-bee-ay', which starts with a vowel sound (e), so we say 'an MBA'.",
+   "wrong": {
+    "A": "'MBA' starts with the letter 'M', but the sound is 'em', a vowel sound: 'an'.",
+    "B": "'the MBA' points to one we already know. You are telling it for the first time."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In five years, I want to be a team leader.",
+    "In five years, I want to be team leader.",
+    "In five years, I want to be an team leader."
+   ],
+   "answer": "A",
+   "why": "A job or role for one person needs 'a' or 'an'. 'Team' starts with 't', a consonant sound: 'a team leader'.",
+   "wrong": {
+    "B": "In Hindi we don't need 'a' before a job, but English does: 'a team leader'.",
+    "C": "'an' goes before a vowel sound. 'Team' starts with 't', a consonant sound."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I got a call and an email from the company. ___ email had the interview date.",
+   "options": [
+    "An",
+    "The",
+    "A"
+   ],
+   "answer": "B",
+   "why": "The email was already mentioned in the first sentence, so we know which one: 'the email'.",
+   "wrong": {
+    "A": "'An email' would bring in a new email. We already talked about this one.",
+    "C": "'A' goes before a consonant sound, and this email was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? My father is a farmer, and my mother is an teacher.",
+   "options": [
+    "father",
+    "a",
+    "farmer",
+    "an"
+   ],
+   "answer": "D",
+   "why": "'Teacher' starts with 't', a consonant sound, so the word before it should be 'a': 'a teacher'.",
+   "wrong": {
+    "A": "'father' is fine: it says who. Look at the word before 'teacher'.",
+    "B": "'a farmer' is fine: farmer starts with f, a consonant sound. Look at the word before 'teacher'.",
+    "C": "'farmer' is fine. Check the small word before 'teacher'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "This is ___ best job offer I have got so far.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Best' means the top one of all your offers, so it needs 'the': 'the best job offer'.",
+   "wrong": {
+    "B": "'a best' doesn't work: only one offer can be the best, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'best' needs 'the'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I have ___ year of experience in sales.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'Year' starts with a 'y' sound, which is a consonant sound, so we say 'a year'.",
+   "wrong": {
+    "A": "'Year' sounds like 'yeer', so it starts with a consonant sound: 'a', not 'an'.",
+    "C": "'the year' points to a particular year. Here it just means one year of time."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? I completed an one-year course in data science in Pune.",
+   "options": [
+    "completed",
+    "an",
+    "course",
+    "Pune"
+   ],
+   "answer": "B",
+   "why": "'One' is said 'wun', which starts with a 'w' sound, a consonant sound: 'a one-year course'.",
+   "wrong": {
+    "A": "'completed' is fine: it's a finished past action. Look at the word before 'one-year'.",
+    "C": "'course' is fine: it says what you finished. Check the word before 'one-year'.",
+    "D": "'Pune' is fine: city names need no article. Look at the word before 'one-year'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I am a hard worker and an quick learner.",
+    "I am hard worker and a quick learner.",
+    "I am an hard worker and a quick learner.",
+    "I am a hard worker and a quick learner."
+   ],
+   "answer": "D",
+   "why": "'Hard' and 'quick' both start with consonant sounds (the 'h' in 'hard' is said aloud), so both take 'a'.",
+   "wrong": {
+    "A": "'Quick' starts with a 'k' sound, a consonant sound, so it's 'a quick learner'.",
+    "B": "English needs 'a' before 'hard worker' too, for one person: 'a hard worker'.",
+    "C": "The 'h' in 'hard' is said aloud, unlike 'hour', so use 'a': 'a hard worker'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ Earth goes around the Sun once a year.",
+   "options": [
+    "A",
+    "The",
+    "An"
+   ],
+   "answer": "B",
+   "why": "There is only one Earth, our planet, so it needs 'the': 'the Earth'.",
+   "wrong": {
+    "A": "'A Earth' would mean one of many Earths. There is only one, so use 'the'.",
+    "C": "'An Earth' would mean one of many Earths. There is only one planet Earth."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "An elephant has ___ very long trunk.",
+   "options": [
+    "an",
+    "the",
+    "a"
+   ],
+   "answer": "C",
+   "why": "The next word, 'very', starts with 'v', a consonant sound, and it's one trunk: 'a very long trunk'.",
+   "wrong": {
+    "A": "'an' goes before a vowel sound. The next word, 'very', starts with 'v'.",
+    "B": "'the' points to a particular trunk we already know. Here we just describe one."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "An owl can see well at night.",
+    "A owl can see well at night.",
+    "Owl can see well at night."
+   ],
+   "answer": "A",
+   "why": "'Owl' starts with a vowel sound ('ow'), so one owl takes 'an': An owl.",
+   "wrong": {
+    "B": "'A' goes before a consonant sound. 'Owl' starts with a vowel sound.",
+    "C": "English needs a word before one owl here: An owl."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Chandrayaan-3 was ___ first mission to land near the Moon's south pole.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "B",
+   "why": "'First' picks out only one mission, the one before all others, so it needs 'the': 'the first'.",
+   "wrong": {
+    "A": "'a first mission' doesn't work: only one mission can be first, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'first' needs 'the'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The Moon is an natural satellite of the Earth.",
+   "options": [
+    "The",
+    "Moon",
+    "an",
+    "natural"
+   ],
+   "answer": "C",
+   "why": "'Natural' starts with 'n', a consonant sound, so the word before it should be 'a': 'a natural satellite'.",
+   "wrong": {
+    "A": "'The' is fine: there is only one Moon. Look at the word before 'natural'.",
+    "B": "'Moon' is fine: it's what we describe. Check the word before 'natural'.",
+    "D": "'natural' is fine. It starts with 'n', so look at the word before it."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Ravi saw ___ unusual insect in the school garden.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "A",
+   "why": "'Unusual' starts with an 'un' sound, a vowel sound, so we say 'an unusual insect'.",
+   "wrong": {
+    "B": "'a' goes before a consonant sound. 'Unusual' starts with 'un', a vowel sound.",
+    "C": "'the' points to one we already know. This insect is new to the story."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ganga starts in the Himalayas.",
+    "The Ganga starts in the Himalayas.",
+    "The Ganga starts in Himalayas."
+   ],
+   "answer": "B",
+   "why": "There is only one river Ganga and one Himalayas mountain range, so both names take 'the'.",
+   "wrong": {
+    "A": "There is only one Ganga, a famous river, so its name needs 'the': 'the Ganga'.",
+    "C": "There is only one Himalayas, a famous mountain range, so it needs 'the'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Our science teacher showed us ___ useful app that tracks satellites.",
+   "options": [
+    "an",
+    "a"
+   ],
+   "answer": "B",
+   "why": "'Useful' starts with a 'yoo' sound, which counts as a consonant sound, so we say 'a useful app'.",
+   "wrong": {
+    "A": "'Useful' starts with the letter 'u', but it sounds like 'yoo', so use 'a'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "What ___ over! The bowler gave away no runs.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "A",
+   "why": "After 'What' we use 'a' or 'an', and 'over' starts with a vowel sound ('o'): What an over!",
+   "wrong": {
+    "B": "'a' goes before a consonant sound. 'Over' starts with a vowel sound.",
+    "C": "In a surprised 'What ...!' sentence, we use 'a' or 'an', not 'the'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? My uncle is a umpire for our local club.",
+   "options": [
+    "uncle",
+    "a",
+    "umpire",
+    "club"
+   ],
+   "answer": "B",
+   "why": "'Umpire' starts with a vowel sound ('um'), so the word before it must be 'an': 'an umpire'.",
+   "wrong": {
+    "A": "'uncle' is fine: he is the person we talk about. Look at the word before 'umpire'.",
+    "C": "'umpire' is fine. It starts with a vowel sound, so check the word before it.",
+    "D": "'club' is fine: it says where he works. Look at the word before 'umpire'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Imran hit a four and a six. ___ six went out of the ground.",
+   "options": [
+    "A",
+    "An",
+    "The"
+   ],
+   "answer": "C",
+   "why": "The six was already mentioned in the first sentence, so we know which one: 'the six'.",
+   "wrong": {
+    "A": "'A six' would mean a new six. We already talked about this one, so use 'the'.",
+    "B": "'An' goes before a vowel sound, and this six was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Kabir scored a century in ___ last match of the season.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Last' here means the final match, only one, so it needs 'the': 'the last match'.",
+   "wrong": {
+    "B": "'a last match' doesn't work: there is only one last match, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'last' needs 'the'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our team needs a all-rounder and a fast bowler.",
+    "Our team needs an all-rounder and a fast bowler.",
+    "Our team needs an all-rounder and an fast bowler."
+   ],
+   "answer": "B",
+   "why": "'All-rounder' starts with a vowel sound, so 'an all-rounder'. 'Fast' starts with 'f', so 'a fast bowler'.",
+   "wrong": {
+    "A": "'All-rounder' starts with a vowel sound, so it needs 'an', not 'a'.",
+    "C": "'Fast' starts with 'f', a consonant sound, so it's 'a fast bowler', not 'an'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Neha is a best batter in our college team.",
+   "options": [
+    "Neha",
+    "a",
+    "best",
+    "team"
+   ],
+   "answer": "B",
+   "why": "'Best' picks out only one batter, so it needs 'the', not 'a': 'the best batter'.",
+   "wrong": {
+    "A": "'Neha' is fine: names don't need an article. Look at the word before 'best'.",
+    "C": "'best' is fine. Check the small word just before it.",
+    "D": "'team' is fine: it says where she plays. Look at the word before 'best'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "India won ___ 2011 World Cup at the Wankhede Stadium in Mumbai.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "There was only one 2011 World Cup, a particular event everyone knows, so it takes 'the'.",
+   "wrong": {
+    "B": "'a 2011 World Cup' sounds like one of many. There was only one, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and this is one particular World Cup: 'the'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Aarav has ticket for the first IPL match.",
+    "Aarav has a ticket for first IPL match.",
+    "Aarav has an ticket for the first IPL match.",
+    "Aarav has a ticket for the first IPL match."
+   ],
+   "answer": "D",
+   "why": "One ticket needs 'a', and 'first' picks out only one match, so it needs 'the': 'the first IPL match'.",
+   "wrong": {
+    "A": "English needs 'a' before one ticket: 'a ticket'. Hindi has no such word.",
+    "B": "'First' picks out only one match, so it needs 'the': 'the first match'.",
+    "C": "'an' goes before a vowel sound. 'Ticket' starts with 't': 'a ticket'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Is there ___ hostel for girls on the campus?",
+   "options": [
+    "an",
+    "the",
+    "a"
+   ],
+   "answer": "C",
+   "why": "The 'h' in 'hostel' is said aloud, so it starts with a consonant sound: 'a hostel'.",
+   "wrong": {
+    "A": "Unlike 'hour', the 'h' in 'hostel' is said aloud, so use 'a', not 'an'.",
+    "B": "'Is there' asks if one exists at all, so it can't be a particular one."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Meera is a student at a college in Pune.",
+    "Meera is an student at a college in Pune.",
+    "Meera is student at a college in Pune."
+   ],
+   "answer": "A",
+   "why": "'Student' starts with 's', a consonant sound, and she is one student: 'a student'.",
+   "wrong": {
+    "B": "'an' goes before a vowel sound. 'Student' starts with 's'.",
+    "C": "In Hindi we skip it, but English needs 'a' before one student: 'a student'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I left my notebook in ___ library. Can you get it for me?",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "B",
+   "why": "Both friends know which library, the one at their college, so it needs 'the': 'the library'.",
+   "wrong": {
+    "A": "'a library' means any library. Your friend must know which one to go to.",
+    "C": "'an' goes before a vowel sound, and here we mean one particular library: 'the'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Rahul is doing an B.Com at a college in Surat.",
+   "options": [
+    "doing",
+    "an",
+    "college",
+    "Surat"
+   ],
+   "answer": "B",
+   "why": "'B.Com' is said 'bee-com', which starts with a consonant sound ('b'), so we say 'a B.Com'.",
+   "wrong": {
+    "A": "'doing' is fine after is. Look at the word before 'B.Com'.",
+    "C": "'college' is fine: we hear about it for the first time. Look at the word before 'B.Com'.",
+    "D": "'Surat' is fine: city names need no article. Check the word before 'B.Com'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Ananya topped the exam. She is ___ smartest student in our class.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Smartest' picks out only one student, the top one, so it needs 'the': 'the smartest student'.",
+   "wrong": {
+    "B": "'a smartest' doesn't work: only one student can be the smartest, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'smartest' needs 'the'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Each student must write ___ 800-word essay for the project.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'800' is said 'eight hundred', which starts with a vowel sound (ay), so we say 'an 800-word essay'.",
+   "wrong": {
+    "A": "Look at the sound, not the number: 'eight' starts with a vowel sound, so use 'an'.",
+    "C": "Each student writes their own essay, not one particular essay we know."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Canteen in our college sells the best samosas in Pune.",
+    "The canteen in our college sells best samosas in Pune.",
+    "The canteen in our college sells the best samosas in Pune.",
+    "The canteen in our college sells the best samosas in the Pune."
+   ],
+   "answer": "C",
+   "why": "'In our college' makes it one particular canteen, 'best' needs 'the', and the city name 'Pune' takes none.",
+   "wrong": {
+    "A": "We mean one particular canteen, the one in our college, so it needs 'the'.",
+    "B": "'Best' picks out the top ones, so it needs 'the': 'the best samosas'.",
+    "D": "'Pune' is a city's name, and city names don't take 'the'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence is about any hostel, not a particular one?",
+   "options": [
+    "Imran is looking for a hostel with a good mess.",
+    "The hostel near the gate is full.",
+    "The hostel warden is very strict."
+   ],
+   "answer": "A",
+   "why": "'a hostel' means any hostel that has a good mess, not one particular hostel we already know.",
+   "wrong": {
+    "B": "'The hostel near the gate' points to one particular hostel.",
+    "C": "'The hostel warden' talks about the warden of one hostel we know."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our company is hiring ___ engineer for the night shift.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'Engineer' starts with a vowel sound ('e'), and it's any one engineer: 'an engineer'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. 'Engineer' starts with a vowel sound.",
+    "C": "'the' points to a particular engineer we know. The company hasn't chosen anyone yet."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? Joseph is an accountant at a office in Kochi.",
+   "options": [
+    "is",
+    "an",
+    "accountant",
+    "a"
+   ],
+   "answer": "D",
+   "why": "'Office' starts with a vowel sound ('o'), so the word before it should be 'an': 'an office'.",
+   "wrong": {
+    "A": "'is' is fine for one person. Look at the word before 'office'.",
+    "B": "'an accountant' is fine: accountant starts with a vowel sound. Look at the word before 'office'.",
+    "C": "'accountant' is fine. Check the small word before 'office'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "We have a meeting with a client today. ___ meeting is at 3 p.m.",
+   "options": [
+    "The",
+    "A",
+    "An"
+   ],
+   "answer": "A",
+   "why": "The meeting was already mentioned in the first sentence, so we know which one: 'the meeting'.",
+   "wrong": {
+    "B": "'A meeting' would bring in a new meeting. We already talked about this one.",
+    "C": "'An' goes before a vowel sound, and this meeting was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please book an meeting room for an hour.",
+    "Please book a meeting room for an hour.",
+    "Please book a meeting room for a hour."
+   ],
+   "answer": "B",
+   "why": "'Meeting' starts with 'm', a consonant sound: 'a meeting room'. The 'h' in 'hour' is silent: 'an hour'.",
+   "wrong": {
+    "A": "'Meeting' starts with 'm', a consonant sound, so it's 'a meeting room'.",
+    "C": "The 'h' in 'hour' is silent, so 'hour' takes 'an': 'an hour'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Anita is ___ most hard-working person in our team.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "C",
+   "why": "'Most hard-working' picks out only one person, the top one, so it needs 'the'.",
+   "wrong": {
+    "A": "'a most hard-working' doesn't work. 'Most' picks out the top one, so use the.",
+    "B": "'an' goes before a vowel sound, and 'most hard-working' needs the."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our team meets in the conference room on an first floor.",
+   "options": [
+    "team",
+    "the",
+    "room",
+    "an"
+   ],
+   "answer": "D",
+   "why": "'First' picks out only one floor, so it needs 'the': 'the first floor'.",
+   "wrong": {
+    "A": "'team' is fine: it says who meets. Look at the word before 'first'.",
+    "B": "'the conference room' is fine: it's one particular room. Look at the word before 'first'.",
+    "C": "'room' is fine. Check the small word before 'first'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ravi works a eight-hour shift at a call centre.",
+    "Ravi works an eight-hour shift at a call centre.",
+    "Ravi works an eight-hour shift at an call centre."
+   ],
+   "answer": "B",
+   "why": "'Eight' starts with a vowel sound (ay), so 'an eight-hour shift'. 'Call' starts with a 'k' sound, so 'a call centre'.",
+   "wrong": {
+    "A": "'Eight' starts with the vowel sound 'ay', so it needs 'an', not 'a'.",
+    "C": "'Call' starts with a 'k' sound, a consonant sound, so it's 'a call centre'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence talks about one particular report that both people know?",
+   "options": [
+    "Can you write a report on our sales?",
+    "Every team writes a report each month.",
+    "Did you send the report I asked for?"
+   ],
+   "answer": "C",
+   "why": "'The report I asked for' points to one particular report that both people know, so it takes 'the'.",
+   "wrong": {
+    "A": "'a report' means any report on sales, a new one, not one we know.",
+    "B": "'a report each month' means any one report, again and again."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Is there ___ English version of this Tamil film?",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "A",
+   "why": "'English' starts with a vowel sound ('i'), and 'Is there' asks about any one version: 'an English version'.",
+   "wrong": {
+    "B": "'a' goes before a consonant sound. 'English' starts with a vowel sound.",
+    "C": "'Is there' asks if one exists at all, so it can't be a particular one."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? My cousin is a actor in Marathi films.",
+   "options": [
+    "cousin",
+    "a",
+    "actor",
+    "films"
+   ],
+   "answer": "B",
+   "why": "'Actor' starts with a vowel sound ('a'), so the word before it must be 'an': 'an actor'.",
+   "wrong": {
+    "A": "'cousin' is fine: it says who. Look at the word before 'actor'.",
+    "C": "'actor' is fine. It starts with a vowel sound, so check the word before it.",
+    "D": "'films' is fine: it says where he acts. Look at the word before 'actor'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We watched a film and a short video. ___ film was three hours long.",
+   "options": [
+    "A",
+    "An",
+    "The"
+   ],
+   "answer": "C",
+   "why": "The film was already mentioned in the first sentence, so we know which one: 'the film'.",
+   "wrong": {
+    "A": "'A film' would bring in a new film. We already talked about this one.",
+    "B": "'An' goes before a vowel sound, and this film was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "I think this is ___ best song in the whole album.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Best' picks out only one song, the top one, so it needs 'the': 'the best song'.",
+   "wrong": {
+    "B": "'a best' doesn't work: only one song can be the best, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'best' needs 'the'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Meera has a OTT subscription and a YouTube channel.",
+    "Meera has an OTT subscription and a YouTube channel.",
+    "Meera has an OTT subscription and an YouTube channel."
+   ],
+   "answer": "B",
+   "why": "'OTT' starts with the vowel sound 'oh', so 'an OTT'. 'YouTube' starts with a 'y' sound, so 'a YouTube'.",
+   "wrong": {
+    "A": "'OTT' is said 'oh-tee-tee', a vowel sound, so it takes 'an'.",
+    "C": "'YouTube' starts with a 'y' sound, a consonant sound, so it's 'a YouTube channel'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our favourite film was shot in the Kerala.",
+   "options": [
+    "favourite",
+    "film",
+    "shot",
+    "the"
+   ],
+   "answer": "D",
+   "why": "'Kerala' is the name of a state, and state names don't take 'the': 'in Kerala'.",
+   "wrong": {
+    "A": "'favourite' is fine: it describes the film. Look at the word before 'Kerala'.",
+    "B": "'film' is fine. Check the word just before the state's name.",
+    "C": "'shot' is fine: was shot means someone filmed it. Look at the word before 'Kerala'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "It was ___ honour to sing at the college concert.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "A",
+   "why": "The 'h' in 'honour' is silent, so it starts with a vowel sound ('on'): 'an honour'.",
+   "wrong": {
+    "B": "'a' goes before a consonant sound, but the 'h' in 'honour' is silent.",
+    "C": "'It was an honour' is the usual way to say you felt proud. 'The honour' doesn't fit here."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Sholay is one of most famous films in India.",
+    "Sholay is one of the most famous films in the India.",
+    "Sholay is one of a most famous films in India.",
+    "Sholay is one of the most famous films in India."
+   ],
+   "answer": "D",
+   "why": "'Most famous' picks out the top films, so it needs 'the'. 'India' is a country's name, so it needs nothing.",
+   "wrong": {
+    "A": "'Most famous' picks out the top films, so it needs 'the'.",
+    "B": "'India' is a country's name, and it takes no article: 'in India'.",
+    "C": "'a most famous' doesn't work. 'Most famous' marks the top ones, so use 'the'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "In Cherrapunji, you need ___ umbrella even in May.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "'Umbrella' starts with a vowel sound ('u' as in up), and any umbrella will do: 'an umbrella'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. 'Umbrella' starts with a vowel sound.",
+    "B": "'the umbrella' means one particular umbrella. You just need any umbrella there."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? We took a toy train to the Shimla.",
+   "options": [
+    "took",
+    "a",
+    "train",
+    "the"
+   ],
+   "answer": "D",
+   "why": "'Shimla' is the name of a city, and city names don't take 'the': 'to Shimla'.",
+   "wrong": {
+    "A": "'took' is fine: it's a finished trip. Look at the word before 'Shimla'.",
+    "B": "'a toy train' is fine: we hear about it for the first time. Look at the word before 'Shimla'.",
+    "C": "'train' is fine. Check the word just before the city's name."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Look! ___ Taj Mahal looks pink at sunrise.",
+   "options": [
+    "A",
+    "The",
+    "An"
+   ],
+   "answer": "B",
+   "why": "There is only one Taj Mahal in the world, so its name takes 'the': 'the Taj Mahal'.",
+   "wrong": {
+    "A": "'A Taj Mahal' would mean one of many. There is only one Taj Mahal.",
+    "C": "'An' goes before a vowel sound, and there is only one Taj Mahal: 'the'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "For long trips, I always book ___ AC sleeper ticket.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "'AC' is said 'ay-see', which starts with a vowel sound, so we say 'an AC sleeper'.",
+   "wrong": {
+    "A": "'AC' starts with the vowel sound 'ay', so it takes 'an', not 'a'.",
+    "B": "'Always' and 'long trips' mean any AC sleeper ticket, not one particular one."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We visited the Red Fort and a museum in Delhi.",
+    "We visited Red Fort and a museum in Delhi.",
+    "We visited the Red Fort and a museum in the Delhi."
+   ],
+   "answer": "A",
+   "why": "There is only one Red Fort, so it takes 'the'. 'Delhi' is a city's name, so it takes nothing.",
+   "wrong": {
+    "B": "There is only one Red Fort, so its name needs 'the': 'the Red Fort'.",
+    "C": "'Delhi' is a city's name, and city names don't take 'the'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Darjeeling is one of ___ coolest places to visit in May.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "B",
+   "why": "'Coolest' picks out the top places, so it needs 'the': 'one of the coolest places'.",
+   "wrong": {
+    "A": "'a coolest' doesn't work. 'Coolest' picks out the top ones, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'coolest' needs 'the'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our bus stopped for half a hour near Lonavala.",
+   "options": [
+    "bus",
+    "stopped",
+    "half",
+    "a"
+   ],
+   "answer": "D",
+   "why": "The 'h' in 'hour' is silent, so 'hour' starts with a vowel sound: 'half an hour'.",
+   "wrong": {
+    "A": "'bus' is fine: it's what stopped. Look at the word before 'hour'.",
+    "B": "'stopped' is fine: it's a finished action. Look at the word before 'hour'.",
+    "C": "'half' is fine: half an hour is thirty minutes. Check the word after it."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The Himalayas are to the north of India.",
+    "Himalayas are to the north of India.",
+    "The Himalayas are to the north of the India."
+   ],
+   "answer": "A",
+   "why": "The Himalayas is one famous mountain range, so it takes 'the'. 'India' is a country's name, so it takes nothing.",
+   "wrong": {
+    "B": "The Himalayas is one famous mountain range, the only one, so it needs 'the'.",
+    "C": "'India' is a country's name, and it doesn't take 'the'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My brother opened ___ account at the post office.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "B",
+   "why": "'Account' starts with a vowel sound ('a'), and it's his first mention: 'an account'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. 'Account' starts with a vowel sound.",
+    "C": "'the account' points to one we already know. This account is new to the story."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This kurta costs an hundred rupees.",
+    "This kurta costs the hundred rupees.",
+    "This kurta costs a hundred rupees."
+   ],
+   "answer": "C",
+   "why": "The 'h' in 'hundred' is said aloud, so it starts with a consonant sound: 'a hundred rupees'.",
+   "wrong": {
+    "A": "The 'h' in 'hundred' is said aloud, unlike 'hour', so use 'a': 'a hundred'.",
+    "B": "'the hundred rupees' points to particular notes we know. A price is just a hundred."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? Lakshmi wants to buy a electric scooter next year.",
+   "options": [
+    "wants",
+    "buy",
+    "a",
+    "scooter"
+   ],
+   "answer": "C",
+   "why": "'Electric' starts with a vowel sound ('e'), so the word before it should be 'an': 'an electric scooter'.",
+   "wrong": {
+    "A": "'wants' is fine: Lakshmi is one person. Look at the word before 'electric'.",
+    "B": "'buy' is fine after 'to'. Look at the word before 'electric'.",
+    "D": "'scooter' is fine. Check the small word before 'electric'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "I bought a shirt and a belt online. ___ shirt was too small, so I returned it.",
+   "options": [
+    "A",
+    "The",
+    "An"
+   ],
+   "answer": "B",
+   "why": "The shirt was already mentioned in the first sentence, so we know which one: 'the shirt'.",
+   "wrong": {
+    "A": "'A shirt' would bring in a new shirt. We already talked about this one.",
+    "C": "'An' goes before a vowel sound, and this shirt was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "For me, UPI is ___ easiest way to pay at our local market.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "C",
+   "why": "'Easiest' picks out only one way, the top one, so it needs 'the': 'the easiest way'.",
+   "wrong": {
+    "A": "'a easiest' doesn't work: only one way can be the easiest, so use 'the'.",
+    "B": "'an easiest' doesn't work: easiest picks out only one way, so use 'the'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? My father has a FD in his bank.",
+   "options": [
+    "father",
+    "has",
+    "a",
+    "bank"
+   ],
+   "answer": "C",
+   "why": "'FD' is said 'ef-dee', which starts with a vowel sound ('e'), so it needs 'an': 'an FD'.",
+   "wrong": {
+    "A": "'father' is fine: he is the person we talk about. Look at the word before 'FD'.",
+    "B": "'has' is fine for one person. Look at the word before 'FD'.",
+    "D": "'bank' is fine: his bank tells us which one. Check the word before 'FD'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The shopkeeper gave me an one-rupee coin and a ten-rupee note.",
+    "The shopkeeper gave me a one-rupee coin and a ten-rupee note.",
+    "The shopkeeper gave me a one-rupee coin and an ten-rupee note."
+   ],
+   "answer": "B",
+   "why": "'One' sounds like 'wun' and 'ten' starts with 't': both are consonant sounds, so both take 'a'.",
+   "wrong": {
+    "A": "'One' starts with the letter 'o', but it sounds like 'wun', so use 'a'.",
+    "C": "'Ten' starts with 't', a consonant sound, so it's 'a ten-rupee note'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Our shop's big sale is on ___ 15th of August.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "C",
+   "why": "'15th' is said 'fifteenth'. Like 'first' or 'last', it picks out one particular day, so it needs 'the'.",
+   "wrong": {
+    "A": "'a 15th' doesn't work: a date is one particular day, so use 'the'.",
+    "B": "'an' goes before a vowel sound, and a date like 'the 15th' needs 'the'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "My doctor says ___ egg a day is good for me.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": "A",
+   "why": "'Egg' starts with a vowel sound (e), and it means any one egg each day: 'an egg a day'.",
+   "wrong": {
+    "B": "'a' goes before a consonant sound. 'Egg' starts with a vowel sound.",
+    "C": "'the egg' points to one particular egg. The doctor means any one egg each day."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My sister is nurse at a hospital in Nagpur.",
+    "My sister is a nurse at a hospital in Nagpur.",
+    "My sister is an nurse at a hospital in Nagpur."
+   ],
+   "answer": "B",
+   "why": "'Nurse' is her job, and one job needs 'a' or 'an'. 'Nurse' starts with 'n', a consonant sound: 'a nurse'.",
+   "wrong": {
+    "A": "In Hindi we skip it, but English needs 'a' before one job: 'a nurse'.",
+    "C": "'an' goes before a vowel sound. 'Nurse' starts with 'n', a consonant sound."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor asked for ___ X-ray of my knee.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "'X-ray' is said 'eks-ray', which starts with a vowel sound ('e'), so we say 'an X-ray'.",
+   "wrong": {
+    "A": "'X' is a consonant letter, but its sound starts with 'e', a vowel sound: 'an X-ray'.",
+    "B": "'the X-ray' means one we already know about. We hear of it for the first time."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Running is a healthy habit, and yoga is an useful one too.",
+   "options": [
+    "Running",
+    "healthy",
+    "an",
+    "useful"
+   ],
+   "answer": "C",
+   "why": "'Useful' starts with a 'yoo' sound, a consonant sound, so the word before it should be 'a': 'a useful one'.",
+   "wrong": {
+    "A": "'Running' is fine as the subject. Look at the word before 'useful'.",
+    "B": "'a healthy habit' is fine: the h in healthy is said aloud. Look at the word before 'useful'.",
+    "D": "'useful' is fine. It starts with a 'yoo' sound, so check the word before it."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Good sleep is ___ best medicine for a tired body.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "B",
+   "why": "'Best' picks out only one medicine, the top one, so it needs 'the': 'the best medicine'.",
+   "wrong": {
+    "A": "'a best' doesn't work: only one thing can be the best, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'best' needs 'the'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I joined a gym and a yoga class. ___ yoga class starts at 6 a.m.",
+   "options": [
+    "A",
+    "An",
+    "The"
+   ],
+   "answer": "C",
+   "why": "The yoga class was already mentioned in the first sentence, so we know which one: 'the yoga class'.",
+   "wrong": {
+    "A": "'A yoga class' would bring in a new class. We already talked about this one.",
+    "B": "'An' goes before a vowel sound, and this class was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Harpreet goes for a run for half an hour every morning.",
+    "Harpreet goes for an run for half an hour every morning.",
+    "Harpreet goes for a run for half a hour every morning."
+   ],
+   "answer": "A",
+   "why": "'Run' starts with 'r', a consonant sound, so 'a run'. The 'h' in 'hour' is silent, so 'half an hour'.",
+   "wrong": {
+    "B": "'Run' starts with 'r', a consonant sound, so it's 'a run'.",
+    "C": "The 'h' in 'hour' is silent, so 'hour' takes 'an': 'half an hour'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which sentence is about one gym that both friends already know?",
+   "options": [
+    "I want to join a gym near my house.",
+    "Let's meet at the gym at 7.",
+    "There is a gym in every mall now."
+   ],
+   "answer": "B",
+   "why": "'the gym' means one particular gym that both friends know, the one they go to.",
+   "wrong": {
+    "A": "'a gym near my house' means any gym near the house, not one already known.",
+    "C": "'a gym in every mall' means any gym, one in each mall."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My uncle bought ___ old tractor for his farm.",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": "C",
+   "why": "The next word, 'old', starts with a vowel sound ('o'), so we say 'an old tractor'.",
+   "wrong": {
+    "A": "'a' goes before a consonant sound. The next word, 'old', starts with a vowel sound.",
+    "B": "'the' points to one we already know. This tractor is new to the story."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? Ramesh is a farmer in a small village near the Nashik.",
+   "options": [
+    "farmer",
+    "small",
+    "village",
+    "the"
+   ],
+   "answer": "D",
+   "why": "'Nashik' is the name of a city, and city names don't take 'the': 'near Nashik'.",
+   "wrong": {
+    "A": "'farmer' is fine: a farmer is his job. Look at the word before 'Nashik'.",
+    "B": "'small' is fine: it describes the village. Look at the word before 'Nashik'.",
+    "C": "'village' is fine. Check the word just before the city's name."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Our village has a school and a temple. ___ school has two hundred students.",
+   "options": [
+    "A",
+    "The",
+    "An"
+   ],
+   "answer": "B",
+   "why": "The school was already mentioned in the first sentence, so we know which one: 'the school'.",
+   "wrong": {
+    "A": "'A school' would bring in a new school. We already talked about this one.",
+    "C": "'An' goes before a vowel sound, and this school was already mentioned: 'the'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Every farmer in our village has a ox or a cow.",
+    "Every farmer in our village has an ox or an cow.",
+    "Every farmer in our village has an ox or a cow."
+   ],
+   "answer": "C",
+   "why": "'Ox' starts with a vowel sound, so 'an ox'. 'Cow' starts with a 'k' sound, a consonant sound, so 'a cow'.",
+   "wrong": {
+    "A": "'Ox' starts with a vowel sound ('o'), so it needs 'an': 'an ox'.",
+    "B": "'Cow' starts with a 'k' sound, a consonant sound, so it's 'a cow'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The village fair is ___ biggest event of the year for us.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": "A",
+   "why": "'Biggest' picks out only one event, the top one, so it needs 'the': 'the biggest event'.",
+   "wrong": {
+    "B": "'a biggest' doesn't work: only one event can be the biggest, so use 'the'.",
+    "C": "'an' goes before a vowel sound, and 'biggest' needs 'the'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Sunita is an only woman on the panchayat in our village.",
+   "options": [
+    "Sunita",
+    "an",
+    "woman",
+    "panchayat"
+   ],
+   "answer": "B",
+   "why": "'Only' here means she is the single woman there, so it needs 'the', not 'an': 'the only woman'.",
+   "wrong": {
+    "A": "'Sunita' is fine: names don't need an article. Look at the word before 'only'.",
+    "C": "'woman' is fine. Check the small word before 'only woman'.",
+    "D": "'the panchayat' is fine: it is the one in our village. Look at the word before 'only'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Farmers near ___ Ganga grow wheat and sugarcane.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "C",
+   "why": "There is only one Ganga, a famous river, so its name takes 'the': 'the Ganga'.",
+   "wrong": {
+    "A": "'a Ganga' would mean one of many Gangas. There is only one river Ganga.",
+    "B": "'an' goes before a vowel sound, and there is only one Ganga: 'the Ganga'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My grandfather sold a old buffalo and bought a young one.",
+    "My grandfather sold an old buffalo and bought an young one.",
+    "My grandfather sold an old buffalo and bought young one.",
+    "My grandfather sold an old buffalo and bought a young one."
+   ],
+   "answer": "D",
+   "why": "Look at the next word: 'old' starts with a vowel sound ('an old'), 'young' with a 'y' sound ('a young').",
+   "wrong": {
+    "A": "'Old' starts with a vowel sound ('o'), so it needs 'an': 'an old buffalo'.",
+    "B": "'Young' starts with a 'y' sound, a consonant sound, so it's 'a young one'.",
+    "C": "'one' here means one buffalo, so it still needs 'a' before it: 'a young one'."
+   }
+  }
+ ]
+}

@@ -1,0 +1,843 @@
+{
+ "title": "Modals: can, should, must",
+ "lesson": {
+  "1": "'can', 'could', 'may', 'might', 'should' aur 'must' jaise words verb mein ek matlab jodte hain. 'Can' ka matlab hai tum kuch kar sakte ho: I 'can' swim. 'Could', can ka past hai: I could swim at five. Permission maangne ke liye 'Can I' ya 'May I' bolte hain; 'May I' zyada polite hai.",
+  "2": "'Should' salah deta hai, yaani aisa karna achha hai: You should rest. 'Must' aur 'have to' batate hain ki kuch zaroori hai ya niyam hai: You must wear a helmet. 'May' aur 'might' ka matlab hai shayad: It might rain tonight.",
+  "3": "I, you, she, they ke baad can, should, must ya might, phir swim, rest, go jaisa simple verb: She can speak three languages.",
+  "4": "Yeh words kabhi nahi badalte: he ya she ke saath bhi '-s' nahi lagta. Inke baad verb simple rehta hai ('go', 'eat', 'play'), na '-s', na 'to': She can swim bolo, She cans swim ya She can to swim nahi. 'Have to' alag hai: yeh 'have' ki tarah badalta hai: he has to, we had to, I don't have to.",
+  "5": "I, you, we, they ke saath have to; he, she, Riya ke saath has to; phir wake up, finish, pay jaisa simple verb: My brother has to wake up at five.",
+  "6": "'Not' bolne ke liye 'not' jodo: 'can't', 'couldn't', 'shouldn't', 'mustn't', 'might not'. Sawaal poochne ke liye yeh word pehle rakho: Can you drive? Should I call him? May I come in?",
+  "7": "Riya teen bhashayein bol sakti hai.",
+  "8": "Tumhe zyada paani peena chahiye.",
+  "9": "Students ko school uniform pehenna hi hoga.",
+  "10": "Aaj shaam baarish ho sakti hai.",
+  "11": "Mujhe 7 baje wali metro pakadni hai.",
+  "12": "'can', 'should' ya 'must' ke baad 'to' mat lagao, aur '-s' bhi mat jodo. 'He can drive' bolo, 'He can to drive' ya 'He cans drive' nahi.",
+  "13": "'Mustn't' ka matlab hai iski permission nahi hai. 'Don't have to' ka matlab hai zaroorat nahi, tumhari marzi. 'You mustn't run here' (yahan bhaagna mana hai) aur 'You don't have to run' (time hai, chaaho to chal ke jao) ek baat nahi hai."
+ },
+ "questions": {
+  "1": {
+   "why": "'Swim very well' batata hai ki Riya kya kar sakti hai, isliye 'can' lagate hain. 'Can' kabhi nahi badalta: Riya can swim.",
+   "wrong": {
+    "B": "'cans' mein '-s' laga hai, par 'can' ko kabhi '-s' nahi lagta, Riya ya he ke saath bhi nahi.",
+    "C": "'can to' mein ek extra 'to' hai. 'Can' ke baad verb seedha aata hai: 'can swim'.",
+    "D": "'is' ki zaroorat nahi. 'Can' verb se pehle akela kaafi hai: Riya can swim."
+   }
+  },
+  "2": {
+   "why": "'You look tired' par salah di ja rahi hai, isliye 'should' lagate hain, aur uske turant baad verb: 'should take'.",
+   "wrong": {
+    "A": "'should to' mein ek extra 'to' hai. 'Should' ke baad verb seedha aata hai: 'should take'.",
+    "C": "'shoulds' mein '-s' laga hai, par 'should' kabhi nahi badalta, person koi bhi ho."
+   }
+  },
+  "3": {
+   "why": "'Can' ke baad verb simple form mein rehta hai, na '-s', na 'to': 'can play'.",
+   "wrong": {
+    "A": "'plays' mein '-s' hai. 'Can' ke baad verb ko kabhi '-s' nahi lagta, she ke saath bhi nahi.",
+    "B": "'playing' '-ing' form hai. 'Can' ke baad simple form lagao: 'play'.",
+    "D": "'to play' mein 'to' juda hai. 'Can' ke baad verb seedha aata hai."
+   }
+  },
+  "4": {
+   "why": "'When I was five' past hai, isliye kar paane ke liye 'could' lagate hain, jo 'can' ka past hai.",
+   "wrong": {
+    "A": "'can' abhi kar paane ke liye hai. 'When I was five' past hai, isliye 'could' lagao.",
+    "C": "'may' permission maangta hai ya shayad batata hai. Yahan baat hai ki tum kya kar paate the.",
+    "D": "'must' ka matlab hai zaroori tha. Yeh sentence batata hai ki tum kya kar paate the."
+   }
+  },
+  "5": {
+   "why": "'It's the law' ek niyam hai jo chhod nahi sakte, isliye 'must' lagate hain: 'must wear'.",
+   "wrong": {
+    "B": "'might' ka matlab hai shayad. Kanoon shayad nahi hota, woh niyam hai.",
+    "C": "'could' ka matlab hai kar paana, ya ho sakta hai. Kanoon batata hai kya zaroori hai: 'must'.",
+    "D": "'may' ka matlab hai shayad ya permission hai. Kanoon batata hai kya zaroori hai: 'must'."
+   }
+  },
+  "6": {
+   "why": "'My teacher said so' batata hai ki yeh zaroori hai. I ke saath 'have to' bolte hain: I have to finish.",
+   "wrong": {
+    "A": "'has to' 'he', 'she', 'it' ke liye hai. I ke saath 'have to' bolo.",
+    "C": "'having to' yahan main verb nahi ban sakta. I ke saath 'have to' bolo.",
+    "D": "'haves' English ka word hi nahi hai. I ke saath 'have to'; he ke saath 'has to'."
+   }
+  },
+  "7": {
+   "why": "Pakka nahi pata ki baarish hogi, bas ho sakti hai, isliye 'might' lagate hain, phir verb: 'might rain'.",
+   "wrong": {
+    "B": "'should to' mein extra 'to' hai, aur 'should' salah deta hai. Baarish sirf shayad hai: 'might'.",
+    "C": "'is' 'might' se pehle nahi chahiye. 'Might' akela kaafi hai: It might rain."
+   }
+  },
+  "8": {
+   "why": "'Please' batata hai ki hum permission maang rahe hain, aur 'May I' poochne ka polite tareeka hai.",
+   "wrong": {
+    "B": "'Am I' ke saath '-ing' word chahiye (Am I using?). Permission ke liye 'May I' bolo.",
+    "C": "'Have to' se aisa sawaal shuru nahi hota. Permission ke liye 'May I' ya 'Can I' bolo."
+   }
+  },
+  "9": {
+   "why": "'Must' ke baad verb seedha simple form mein aata hai, na 'to', na '-s': 'must finish'.",
+   "wrong": {
+    "A": "'must to' mein extra 'to' hai. 'Must' ke baad verb seedha aata hai.",
+    "C": "'musts' mein '-s' laga hai, par 'must' kabhi nahi badalta, she ke saath bhi nahi.",
+    "D": "'finishes' mein '-s' hai. 'Must' ke baad verb simple rehta hai: 'finish'."
+   }
+  },
+  "10": {
+   "why": "He ek insaan hai, isliye 'have to' ban jaata hai 'has to', aur uske baad verb simple rehta hai: 'has to wake'.",
+   "wrong": {
+    "A": "'have to' 'I', 'you', 'we', 'they' ke liye hai. He ke saath 'has to' bolo.",
+    "B": "'wakes' mein '-s' hai, par 'has to' ke baad verb simple rehta hai: 'wake'.",
+    "C": "'has wake' mein 'to' chhoot gaya. Zaroori kaam ke liye 'has to wake' bolo."
+   }
+  },
+  "11": {
+   "why": "'Should' ke baad verb seedha aata hai, isliye extra 'to' hatao: You should see a doctor.",
+   "wrong": {
+    "A": "'You' theek hai: yeh woh insaan hai jise salah mil rahi hai. 'Should' ke baad wala word dekho.",
+    "C": "'see' 'should' ke baad sahi simple form hai. Isse pehle wala word dekho.",
+    "D": "'doctor' theek hai: yeh batata hai kiske paas jaana hai. 'Should' ke baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "'Can' ko kabhi '-s' nahi lagta, Arjun jaise ek insaan ke saath bhi nahi: Arjun can speak Tamil.",
+   "wrong": {
+    "A": "'Arjun' theek hai: woh bol sakta hai. Agla word dekho.",
+    "C": "'speak' sahi hai: 'can' ke baad verb simple rehta hai. Isse pehle wala word check karo.",
+    "D": "'Tamil' theek hai: yeh woh bhasha hai jo woh bolta hai. Arjun ke baad wala word dekho."
+   }
+  },
+  "13": {
+   "why": "'Didn't' pehle se past dikhata hai, isliye uske baad 'have' simple rehta hai: We didn't have to pay.",
+   "wrong": {
+    "A": "'We' theek hai: yeh batata hai kisne pay nahi kiya. 'Didn't' ke baad wala word dekho.",
+    "C": "'pay' sahi hai: 'to' ke baad verb simple rehta hai. 'Didn't' aur 'to' ke beech wala word check karo.",
+    "D": "'tickets' theek hai: inke liye pay nahi karna pada. 'Didn't' ke baad wala word dekho."
+   }
+  },
+  "14": {
+   "why": "'Nahin dekhna chahiye' kuch na karne ki salah hai, isliye 'shouldn't' lagate hain, phir verb: 'shouldn't watch'.",
+   "wrong": {
+    "A": "'might not' ka matlab hai shayad tum nahi dekhoge. Hindi line salah de rahi hai: 'shouldn't'.",
+    "C": "'can't to' mein extra 'to' hai, aur 'can't' ka matlab hai nahi kar sakte ya permission nahi.",
+    "D": "'don't have to' ka matlab hai zaroori nahi. Hindi line kehti hai yeh achha idea nahi hai."
+   }
+  },
+  "15": {
+   "why": "'Free today' ka matlab hai ticket ki zaroorat nahi, isliye 'don't have to' bolte hain: zaroori nahi hai.",
+   "wrong": {
+    "A": "'mustn't' ka matlab hai mana hai. Ticket lena mana nahi, bas zaroori nahi.",
+    "B": "'has to' 'he', 'she', 'it' ke liye hai, aur iska matlab hai zaroori. Museum free hai.",
+    "D": "'shouldn't' ka matlab hai achha idea nahi. Ticket lena bura nahi, bas zaroori nahi."
+   }
+  },
+  "16": {
+   "why": "Yeh batata hai ki Ananya kya kar sakti hai, isliye 'can' lagate hain. 'Can' ko kabhi '-s' ya 'to' nahi lagta.",
+   "wrong": {
+    "B": "'cans' mein '-s' laga hai, par 'can' har person ke saath same rehta hai.",
+    "C": "'can to' mein extra 'to' hai. 'Can' ke baad verb seedha aata hai: 'can make'."
+   }
+  },
+  "17": {
+   "why": "'Very hot' ka matlab hai chhoona khatarnaak hai, isliye iski permission nahi: 'mustn't touch'.",
+   "wrong": {
+    "A": "'don't have to' ka matlab hai zaroorat nahi, par chaaho to kar sakte ho. Yahan chhoona khatarnaak hai.",
+    "C": "'must' ka matlab hai tumhe chhoona hi padega. Bahut garam cooker khatarnaak hai."
+   }
+  },
+  "18": {
+   "why": "'Can' ke baad verb simple form mein rehta hai: 'can eat'. Meera ke saath bhi '-s' nahi.",
+   "wrong": {
+    "A": "'eats' mein '-s' hai. 'Can' ke baad verb ko kabhi '-s' nahi lagta.",
+    "B": "'eating' '-ing' form hai. 'Can' ke baad simple form lagao: 'eat'."
+   }
+  },
+  "19": {
+   "why": "'Smells sour' ka matlab hai doodh kharab ho gaya, isliye salah hai ki use mat karo: 'shouldn't'.",
+   "wrong": {
+    "A": "'should' use karne ki salah deta hai. Chai mein khatta doodh achha idea nahi.",
+    "B": "'don't have to' ka matlab sirf itna hai ki zaroori nahi. Yahan use karna bura idea hai."
+   }
+  },
+  "20": {
+   "why": "My mother ek insaan hai (she), isliye 'have to' ban jaata hai 'has to': My mother has to cook.",
+   "wrong": {
+    "A": "'mother' theek hai: wahi khaana bana rahi hain. Iske baad wala word dekho.",
+    "C": "'cook' sahi hai: 'to' ke baad verb simple rehta hai. To se pehle wala word check karo.",
+    "D": "'guests' theek hai: twelve guests ek se zyada hain. Mother ke baad wala word dekho."
+   }
+  },
+  "21": {
+   "why": "Salah poochne ke liye 'should' ko person se pehle rakho, phir simple verb: Should I add?",
+   "wrong": {
+    "A": "'Do' ki zaroorat nahi. 'Should' akela sawaal bana deta hai: Should I add?",
+    "B": "'to' extra hai. 'Should' ke baad verb seedha aata hai: Should I add?",
+    "C": "'adding' '-ing' form hai. 'Should' ke baad simple form lagao: 'add'."
+   }
+  },
+  "22": {
+   "why": "'Don't have to' ka matlab hai zaroori nahi: chaaho to chheelo, chaaho to nahi, tumhari marzi.",
+   "wrong": {
+    "B": "'mustn't' ka matlab hai chheelna mana hai. Yeh 'not needed' se kaafi zyada strong hai.",
+    "C": "'shouldn't' ka matlab hai chheelna bura idea hai, sirf zaroori nahi aisa nahi."
+   }
+  },
+  "23": {
+   "why": "'When she was ten' past hai, isliye kar paane ke liye 'could' chahiye, jo 'can' ka past hai: Lakshmi could make.",
+   "wrong": {
+    "A": "'ten' theek hai: yeh uski tab ki umar hai. 'When she was ten' past ka clue hai.",
+    "C": "'make' sahi hai: 'can' ya 'could' ke baad verb simple rehta hai. Isse pehle wala word dekho.",
+    "D": "'hot' theek hai: yeh tawa ke baare mein batata hai. Lakshmi ke baad wala word dekho."
+   }
+  },
+  "24": {
+   "why": "'Can' ke baad verb simple form mein rehta hai: 'can translate'. App ke saath bhi '-s' nahi.",
+   "wrong": {
+    "A": "'translates' mein '-s' hai. 'Can' ke baad verb ko kabhi '-s' nahi lagta.",
+    "C": "'translating' '-ing' form hai. 'Can' ke baad simple form lagao: 'translate'."
+   }
+  },
+  "25": {
+   "why": "'Never tell anyone' batata hai ki iski permission nahi, isliye 'mustn't' lagate hain: 'mustn't share'.",
+   "wrong": {
+    "B": "'don't have to' ka matlab hai zaroorat nahi, par chaaho to kar sakte ho. PIN share karna kabhi safe nahi.",
+    "C": "'must' ka matlab hai share karna hi padega. 'Never tell anyone' iska ulta kehta hai."
+   }
+  },
+  "26": {
+   "why": "Phone ko abhi charge karna zaroori hai, aur I ke saath 'have to' bolte hain: I have to charge it.",
+   "wrong": {
+    "A": "'has to' 'he', 'she', 'it' ke liye hai. I ke saath 'have to' bolo.",
+    "C": "'haves' English ka word hi nahi hai. I ke saath 'have to' lagao."
+   }
+  },
+  "27": {
+   "why": "'Might' ke baad verb seedha aata hai, isliye extra 'to' hatao: The website might crash.",
+   "wrong": {
+    "A": "'website' theek hai: yahi crash ho sakti hai. 'Might' ke baad wale words dekho.",
+    "B": "'might' yahan sahi hai: crash sirf ho sakta hai. Iske baad wala word check karo.",
+    "D": "'crash' 'might' ke baad sahi simple form hai. Isse pehle wala word dekho."
+   }
+  },
+  "28": {
+   "why": "Politely permission maangne ke liye 'May I' bolo, phir turant simple verb: May I use?",
+   "wrong": {
+    "A": "'to' extra hai. 'May I' ke baad verb seedha aata hai: May I use.",
+    "C": "'using' '-ing' form hai. 'May' ke baad simple form lagao: 'use'."
+   }
+  },
+  "29": {
+   "why": "'It's free' ka matlab hai pay karna zaroori nahi. Kavya she hai, isliye 'doesn't have to pay' bolte hain.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Kavya she hai, isliye 'doesn't' bolo.",
+    "C": "'Doesn't' ke baad 'have' simple rehta hai: 'doesn't have to', 'doesn't has to' nahi.",
+    "D": "'mustn't' ka matlab hai pay karna mana hai. Free ka matlab hai bas zaroori nahi."
+   }
+  },
+  "30": {
+   "why": "'Might' ka matlab hai shayad: bolne wale ko lagta hai update theek kar sakta hai, par pakka nahi pata.",
+   "wrong": {
+    "B": "'must fix' pakka lagta hai, jaise update ke liye niyam ho. Yeh shayad wali baat nahi.",
+    "C": "'can't fix' ka matlab hai bolne wale ko pakka pata hai ki yeh mumkin nahi. Yeh shak nahi hai."
+   }
+  },
+  "31": {
+   "why": "'Last year' past hai, isliye 'not able' (nahi kar paana) 'couldn't' ban jaata hai: my old phone couldn't run it.",
+   "wrong": {
+    "A": "'old' theek hai: yeh phone ke baare mein batata hai. Run se pehle wala word dekho.",
+    "C": "'game' theek hai: phone yahi chalane ki koshish kar raha tha. Phone ke baad wala word check karo.",
+    "D": "'new' theek hai, aur 'the new one can' abhi ki baat hai. Phone ke baad wala word check karo."
+   }
+  },
+  "32": {
+   "why": "Apni skills ki baat matlab kar paana, isliye 'can' lagate hain, aur uske turant baad verb: 'can speak'.",
+   "wrong": {
+    "A": "'can to' mein extra 'to' hai. 'Can' ke baad verb seedha aata hai: 'can speak'.",
+    "B": "'cans' mein '-s' laga hai, par 'can' kabhi nahi badalta. I ke saath bas 'can'."
+   }
+  },
+  "33": {
+   "why": "'Here's a tip' matlab salah, ek achha idea, isliye 'should' lagate hain: you should reach early.",
+   "wrong": {
+    "A": "'might' ka matlab hai shayad aisa hoga. Tip batati hai ki kya karna achha hai.",
+    "B": "'can't' ka matlab hai tum nahi kar sakte ya permission nahi. Tip kuch achha karne ko kehti hai."
+   }
+  },
+  "34": {
+   "why": "'Every candidate' matlab har ek insaan alag se, isliye 'have to' ban jaata hai 'has to': 'has to bring'.",
+   "wrong": {
+    "B": "'have to' 'I', 'you', 'we', 'they' ke liye hai. 'Every candidate' he ya she ki tarah chalta hai.",
+    "C": "'having to' yahan main verb nahi ban sakta. 'Has to bring' bolo."
+   }
+  },
+  "35": {
+   "why": "Sawaal mein 'can', you se pehle aata hai, phir turant simple verb: Can you tell?",
+   "wrong": {
+    "A": "'to' extra hai. 'Can you' ke baad verb seedha aata hai: 'tell'.",
+    "B": "'Do' ki zaroorat nahi. 'Can' akela sawaal bana deta hai: Can you tell?",
+    "C": "'telling' '-ing' form hai. 'Can' ke baad simple form lagao: 'tell'."
+   }
+  },
+  "36": {
+   "why": "'I'm not sure' batata hai ki yeh bas ho sakta hai, isliye 'might' lagate hain: I might get a call.",
+   "wrong": {
+    "B": "'must' pakka ya zaroori lagta hai. 'I'm not sure' ke liye shayad chahiye: 'might'.",
+    "C": "'should to' mein extra 'to' hai, aur 'should' yeh nahi dikhata ki tumhe pakka nahi pata."
+   }
+  },
+  "37": {
+   "why": "Must ke baad verb simple rehta hai, bina '-s' ke: you 'must' listen to others.",
+   "wrong": {
+    "A": "'group' theek hai: 'group discussion' us round ka naam hai. 'Must' ke baad wala verb dekho.",
+    "B": "'must' fit hai: achhi discussion mein sunna niyam hai. Iske baad wala verb check karo.",
+    "D": "'others' theek hai: iska matlab hai baaki log. 'Must' ke baad wala verb dekho."
+   }
+  },
+  "38": {
+   "why": "'Neat formal clothes are fine' matlab suit zaroori nahi, isliye 'don't have to' bolte hain: tumhari marzi.",
+   "wrong": {
+    "A": "'mustn't' ka matlab hai suit pehenna mana hai. Sentence sirf itna kehta hai ki zaroori nahi.",
+    "B": "'has' you ke saath nahi aata, aur 'don't' ke baad hamesha 'have' aata hai: 'don't have to'."
+   }
+  },
+  "39": {
+   "why": "'May I' poochta hai ki kya tumhe kuch karne ki permission hai, isliye yeh politely permission maangta hai.",
+   "wrong": {
+    "A": "'Should I' salah poochta hai: kya yeh achha idea hai? Yeh permission nahi maangta.",
+    "C": "'Must I' poochta hai ki kya yeh zaroori hai, koi choice nahi. Yeh permission nahi maangta."
+   }
+  },
+  "40": {
+   "why": "'But' 'can' ka ulta dikhata hai, isliye 'not able' ke liye 'can't', aur turant verb: 'can't fly'.",
+   "wrong": {
+    "B": "'don't can' English nahi hai. 'Can' apna 'not' khud banata hai: 'can't fly'.",
+    "C": "'can't to' mein extra 'to' hai. 'Can't' ke baad verb seedha aata hai: 'fly'."
+   }
+  },
+  "41": {
+   "why": "'It's a rule' batata hai ki yeh zaroori hai, isliye 'must' lagate hain: you must wear goggles.",
+   "wrong": {
+    "A": "'might' ka matlab hai shayad. Niyam shayad nahi hota.",
+    "B": "'can' ka matlab hai tum kar sakte ho ya permission hai. Niyam kehta hai zaroori hai: 'must'."
+   }
+  },
+  "42": {
+   "why": "Astronauts ek se zyada hain (they), isliye 'have to' bolte hain: they have to exercise.",
+   "wrong": {
+    "B": "'has to' ek insaan ya cheez ke liye hai. Astronauts ek se zyada hain.",
+    "C": "'having to' yahan main verb nahi ban sakta. 'Have to exercise' bolo."
+   }
+  },
+  "43": {
+   "why": "'Might' ka matlab hai ho sakta hai. Yeh kabhi nahi badalta, aur iske baad verb simple rehta hai: 'might erupt'.",
+   "wrong": {
+    "A": "'erupts' mein '-s' hai. 'Might' ke baad verb simple rehta hai: 'erupt'.",
+    "B": "'mights' mein '-s' laga hai, par 'might' kabhi nahi badalta, ek volcano ke saath bhi nahi.",
+    "C": "'is' 'might' se pehle nahi chahiye. 'Might' akela kaafi hai: 'might erupt'."
+   }
+  },
+  "44": {
+   "why": "Has to ke baad verb simple rehta hai: Ravi 'has to' measure. '-s' pehle se 'has' par laga hai.",
+   "wrong": {
+    "A": "'has' sahi hai: Ravi ek insaan hai, isliye 'has to'. 'To' ke baad wala verb dekho.",
+    "C": "'temperature' theek hai: yahi woh naapta hai. 'To' ke baad wala verb check karo.",
+    "D": "'hour' theek hai: 'every hour' batata hai kitni baar. 'To' ke baad wala verb dekho."
+   }
+  },
+  "45": {
+   "why": "Permission maangne ke liye 'can' ko person se pehle rakho: Can we touch? Can khud sawaal bana deta hai.",
+   "wrong": {
+    "B": "'Do' ki zaroorat nahi. 'Can' akela sawaal bana deta hai: Can we touch?",
+    "C": "'Are' aur 'can' saath nahi aa sakte. Bas 'Can we touch'? bolo."
+   }
+  },
+  "46": {
+   "why": "'Mustn't' ka matlab hai permission nahi: results abhi share karne ke khilaaf niyam hai.",
+   "wrong": {
+    "A": "'doesn't have to' ka matlab hai zaroori nahi, par chaahe to woh share kar sakti hai.",
+    "B": "'might not' ka matlab hai shayad woh nahi karegi. Isme permission ki koi baat nahi."
+   }
+  },
+  "47": {
+   "why": "'Should not' ke baad verb seedha aata hai, isliye extra 'to' hatao: 'should not look'.",
+   "wrong": {
+    "A": "'should' fit hai: yeh tumhari safety ke liye salah hai. Not ke baad wala word check karo.",
+    "B": "'not' theek hai: 'should not' kuch na karne ki salah hai. Agla word dekho.",
+    "D": "'look' sahi simple form hai. Isse theek pehle wala word dekho."
+   }
+  },
+  "48": {
+   "why": "'Can' ke baad verb simple form mein rehta hai, bina '-s' ke: 'can bowl'.",
+   "wrong": {
+    "A": "'bowls' mein '-s' hai. 'Can' ke baad verb ko kabhi '-s' nahi lagta, he ke saath bhi nahi.",
+    "B": "'bowling' '-ing' form hai. 'Can' ke baad simple form lagao: 'bowl'."
+   }
+  },
+  "49": {
+   "why": "Baarish se match late shuru ho sakta hai, pakka nahi, isliye 'might' aur simple verb: 'might start'.",
+   "wrong": {
+    "B": "'mights' mein '-s' laga hai, par 'might' kabhi nahi badalta.",
+    "C": "'might to' mein extra 'to' hai. 'Might' ke baad verb seedha aata hai: 'start'."
+   }
+  },
+  "50": {
+   "why": "Yeh safety ki salah hai, ek achha idea, isliye 'should' lagate hain, aur turant verb: 'should wear'.",
+   "wrong": {
+    "A": "'shoulds' mein '-s' laga hai, par 'should' kabhi nahi badalta.",
+    "B": "'should to' mein extra 'to' hai. 'Should' ke baad verb seedha aata hai: 'should wear'."
+   }
+  },
+  "51": {
+   "why": "Captain ek insaan hai, isliye 'have to' ban jaata hai 'has to', aur verb simple rehta hai: 'has to choose'.",
+   "wrong": {
+    "A": "'have to' 'I', 'you', 'we', 'they' ke liye hai. Captain ek insaan hai: 'has to'.",
+    "B": "'chooses' mein '-s' hai, par 'has to' ke baad verb simple rehta hai: 'choose'.",
+    "C": "'must to' mein extra 'to' hai. 'Must' ke baad verb seedha aata hai."
+   }
+  },
+  "52": {
+   "why": "'Against the rules' matlab iski permission nahi, isliye 'mustn't' lagate hain: 'mustn't argue'.",
+   "wrong": {
+    "B": "'don't have to' ka matlab hai zaroori nahi, par permission hai. Yeh niyam ke khilaaf hai.",
+    "C": "'might not' ka matlab hai shayad tum nahi karoge. Niyam batata hai kya mana hai."
+   }
+  },
+  "53": {
+   "why": "Can't ke baad verb simple rehta hai, bina '-s' ke: Dev 'can't' play tomorrow.",
+   "wrong": {
+    "A": "'can't' fit hai: chot ki wajah se woh khel nahi sakta. Iske baad wala verb check karo.",
+    "C": "'tomorrow' theek hai: yeh batata hai kab. 'Can't' ke baad wala verb dekho.",
+    "D": "'injury' theek hai: yeh wajah hai. 'Can't' ke baad wala verb dekho."
+   }
+  },
+  "54": {
+   "why": "'Don't have to' ka matlab hai kuch zaroori nahi: player chaahe to bat kar sakta hai, par zaroorat nahi.",
+   "wrong": {
+    "A": "'Not allowed' ke liye 'mustn't' hota. 'Don't have to' ka matlab bas zaroori nahi.",
+    "B": "'A bad idea' ke liye 'shouldn't' hota. 'Don't have to' ka matlab bas zaroori nahi."
+   }
+  },
+  "55": {
+   "why": "Have to ke saath sawaal 'do' se banta hai. We ek se zyada hain, isliye: Do we 'have to' wear?",
+   "wrong": {
+    "A": "'Does' 'he', 'she', 'it' ke liye hai. We ke saath 'Do' se poocho.",
+    "B": "'Do' aur 'must' saath nahi aate. 'Do we have to' bolo, ya 'Must we'.",
+    "D": "'Do' ke baad 'have' simple rehta hai: Do we have to, Do we has to nahi."
+   }
+  },
+  "56": {
+   "why": "'The warden's rule' ise zaroori banata hai, aur students ek se zyada hain, isliye: 'have to return'.",
+   "wrong": {
+    "B": "'has to' ek insaan ke liye hai. Hostel students ek se zyada hain.",
+    "C": "'haves' English ka word hi nahi hai. They ke saath 'have to' bolo."
+   }
+  },
+  "57": {
+   "why": "'It's not allowed' niyam batata hai, isliye 'mustn't' lagate hain: 'mustn't use your phone'.",
+   "wrong": {
+    "B": "'should' use karne ki salah deta hai. Niyam kehta hai permission nahi hai.",
+    "C": "'don't have to' ka matlab hai zaroori nahi, par permission hai. Yahan bilkul permission nahi."
+   }
+  },
+  "58": {
+   "why": "'Last year' past hai, isliye tab kar paane ke liye 'could' lagate hain: she could speak a little.",
+   "wrong": {
+    "A": "'can' abhi kar paane ke liye hai. 'Last year' past hai, isliye 'could' lagao.",
+    "C": "'must' ka matlab hai zaroori hai. Yeh sentence batata hai ki woh kya kar paati thi."
+   }
+  },
+  "59": {
+   "why": "Salah poochne ke liye 'should' ko I se pehle rakho, phir simple verb: Should I submit?",
+   "wrong": {
+    "A": "'to' extra hai. 'Should I' ke baad verb seedha aata hai: 'submit'.",
+    "B": "'Do' ki zaroorat nahi. 'Should' akela sawaal bana deta hai: Should I submit?",
+    "C": "'submits' mein '-s' hai. 'Should' ke baad verb simple rehta hai: 'submit'."
+   }
+  },
+  "60": {
+   "why": "'Free for students' matlab pay karna zaroori nahi. We ke saath 'don't have to pay' bolte hain.",
+   "wrong": {
+    "A": "'mustn't' ka matlab hai pay karna mana hai. Free ka matlab bas zaroori nahi.",
+    "B": "'doesn't' 'he', 'she', 'it' ke liye hai. We ke saath 'don't have to' bolo.",
+    "C": "'shouldn't' ka matlab hai pay karna bura idea hai. Yahan bas zaroori nahi."
+   }
+  },
+  "61": {
+   "why": "'Can' ko kabhi '-s' nahi lagta, my roommate jaise ek insaan ke saath bhi nahi: My roommate can play.",
+   "wrong": {
+    "A": "'roommate' theek hai: wahi baja sakta hai. Agla word dekho.",
+    "C": "'play' sahi hai: 'can' ke baad verb simple rehta hai. Isse pehle wala word check karo.",
+    "D": "'flute' theek hai: yeh doosri cheez hai jo woh bajata hai. Roommate ke baad wala word dekho."
+   }
+  },
+  "62": {
+   "why": "'Should' batata hai ki kya karna achha hai, isliye 'You should start revising' salah deta hai.",
+   "wrong": {
+    "A": "'might' sirf kehta hai shayad tum shuru karoge. Yeh nahi batata ki kya achha hai.",
+    "C": "'can't' ka matlab hai tum nahi kar sakte ya permission nahi. Isme koi salah nahi."
+   }
+  },
+  "63": {
+   "why": "'Last semester' past hai, aur 'must' ka koi past form nahi, isliye 'had to' lagate hain: 'had to stay'.",
+   "wrong": {
+    "B": "'must' ka koi past form nahi. Past mein zaroori kaam ke liye 'had to' bolo.",
+    "C": "'has to' abhi ki baat hai. 'Last semester' past hai, isliye 'had to' bolo."
+   }
+  },
+  "64": {
+   "why": "Yeh office ka niyam hai, isliye 'must' lagate hain, aur turant verb: 'must wear'.",
+   "wrong": {
+    "A": "'musts' mein '-s' laga hai, par 'must' kabhi nahi badalta.",
+    "B": "'must to' mein extra 'to' hai. 'Must' ke baad verb seedha aata hai: 'wear'.",
+    "C": "'is' ki zaroorat nahi. 'Must' akela kaafi hai: All staff must wear."
+   }
+  },
+  "65": {
+   "why": "'Because of the deadline' zaroorat dikhata hai, aur my manager ek insaan hai, isliye: 'has to work'.",
+   "wrong": {
+    "A": "'have to' 'I', 'you', 'we', 'they' ke liye hai. My manager ek insaan hai: 'has to'.",
+    "C": "'having to' yahan main verb nahi ban sakta. 'Has to work' bolo."
+   }
+  },
+  "66": {
+   "why": "Politely permission maangne ke liye 'May I' bolo, phir simple verb: May I leave early?",
+   "wrong": {
+    "B": "'to' extra hai. 'May I' ke baad verb seedha aata hai: 'leave'.",
+    "C": "'Do' ki zaroorat nahi. 'May' akela sawaal bana deta hai: May I leave?"
+   }
+  },
+  "67": {
+   "why": "We ke saath 'not' wala word 'don't' hota hai, isliye: We don't have to come on Saturdays.",
+   "wrong": {
+    "B": "'have' 'not' wale word ke baad sahi hai. Isse pehle wala word check karo.",
+    "C": "'office' theek hai: yahin aane ki zaroorat nahi. 'Not' wala word dekho.",
+    "D": "'Saturdays' theek hai: yeh batata hai kaunse din. We ke baad wala 'not' word dekho."
+   }
+  },
+  "68": {
+   "why": "Traffic mein phase hone se late join karna ho sakta hai, isliye 'might' lagate hain: She might join late.",
+   "wrong": {
+    "A": "'mustn't' ka matlab hai mana hai. Traffic se sirf late hona ho sakta hai.",
+    "C": "'should to' mein extra 'to' hai, aur 'should' salah deta hai. Traffic se sirf late hona ho sakta hai."
+   }
+  },
+  "69": {
+   "why": "'Should' salah deta hai, aur iske baad verb simple rehta hai, bina 'to' ke: 'should reply'.",
+   "wrong": {
+    "A": "'replies' mein '-s' hai. 'Should' ke baad verb simple rehta hai: 'reply'.",
+    "B": "'should to' mein extra 'to' hai. 'Should' ke baad verb seedha aata hai: 'reply'."
+   }
+  },
+  "70": {
+   "why": "'Mustn't' ka matlab hai kisi cheez ki permission nahi: yeh report share karne ke khilaaf niyam hai.",
+   "wrong": {
+    "A": "'Not needed' ke liye 'don't have to' hota. 'Mustn't' zyada strong hai: permission nahi.",
+    "B": "'You may share it' permission deta hai. 'Mustn't' iska ulta kehta hai."
+   }
+  },
+  "71": {
+   "why": "'Yesterday' past hai, aur 'must' ka koi past form nahi, isliye 'had to' bolte hain: the team had to stay.",
+   "wrong": {
+    "A": "'team' theek hai: 'the whole team' ek group hai. Iske baad wala word dekho.",
+    "C": "'stay' simple form mein sahi hai. Isse pehle wala word check karo.",
+    "D": "'presentation' theek hai: yahi unhone poora kiya. Team ke baad wala word dekho."
+   }
+  },
+  "72": {
+   "why": "Achha gaana batata hai ki woh kya kar sakti hain, isliye 'can' lagate hain: she can sing.",
+   "wrong": {
+    "A": "'cans' mein '-s' laga hai, par 'can' kabhi nahi badalta.",
+    "B": "'can to' mein extra 'to' hai. 'Can' ke baad verb seedha aata hai: 'sing'.",
+    "C": "'is' ki zaroorat nahi. 'Can' verb se pehle akela kaafi hai: 'can sing'."
+   }
+  },
+  "73": {
+   "why": "Show tak pahunchne ke liye 6 baje tak nikalna zaroori hai, aur we ke saath 'have to' bolte hain: 'have to leave'.",
+   "wrong": {
+    "A": "'having to' yahan main verb nahi ban sakta. We 'have to' leave bolo.",
+    "C": "'has to' 'he', 'she', 'it' ke liye hai. We ke saath 'have to' bolo."
+   }
+  },
+  "74": {
+   "why": "'It disturbs others' batata hai ki yeh bura idea hai, isliye salah hai 'shouldn't', phir verb: 'shouldn't talk'.",
+   "wrong": {
+    "A": "'shouldn't to' mein extra 'to' hai. 'Shouldn't' ke baad verb seedha aata hai: 'talk'.",
+    "B": "'should' baat karne ki salah deta hai. 'It disturbs others' kehta hai yeh bura idea hai."
+   }
+  },
+  "75": {
+   "why": "Can ke baad verb simple rehta hai, bina '-s' ke: Rahul 'can' dance.",
+   "wrong": {
+    "A": "'Rahul' theek hai: wahi dance karta hai. 'Can' ke baad wala verb dekho.",
+    "C": "'hero' theek hai: woh isi ki tarah dance karta hai. 'Can' ke baad wala verb check karo.",
+    "D": "'song' theek hai: dance isi gaane ka hai. 'Can' ke baad wala verb dekho."
+   }
+  },
+  "76": {
+   "why": "'Almost sold out' se aisa ho sakta hai, pakka nahi, isliye 'might not' lagate hain: we might not get seats.",
+   "wrong": {
+    "B": "'must not' ka matlab hai mana hai. Seats lene se koi nahi rok raha.",
+    "C": "'should not' ka matlab hai bura idea hai. Saath mein seats lena bura idea nahi."
+   }
+  },
+  "77": {
+   "why": "'As a child' past hai, isliye kar paane ke liye 'could', aur uske baad verb simple: 'could sing'.",
+   "wrong": {
+    "B": "'can' abhi kar paane ke liye hai. 'As a child' past hai, isliye 'could' lagao.",
+    "C": "'sang' past form hai. 'Could' ke baad simple form lagao: 'sing'.",
+    "D": "'could to' mein extra 'to' hai. 'Could' ke baad verb seedha aata hai: 'sing'."
+   }
+  },
+  "78": {
+   "why": "'Have to' ka matlab hai kuch zaroori hai: ticket dikhaye bina andar nahi ja sakte.",
+   "wrong": {
+    "A": "'might' ka matlab sirf shayad hai. Yeh nahi kehta ki zaroori hai.",
+    "B": "'can' ka matlab hai tum kar sakte ho ya permission hai. Yeh nahi kehta ki zaroori hai."
+   }
+  },
+  "79": {
+   "why": "'Last winter' past hai, isliye 'not able' 'couldn't' ban jaata hai: the director couldn't shoot.",
+   "wrong": {
+    "A": "'can't' abhi ki baat hai. 'Last winter' past hai, isliye 'couldn't' lagao.",
+    "C": "'mustn't' ka matlab hai mana hai, aur iska past nahi hota. Barf ne shooting namumkin kar di."
+   }
+  },
+  "80": {
+   "why": "TTE ID check karta hai, isliye saath rakhna zaroori hai: 'must' lagate hain, phir verb: 'must carry'.",
+   "wrong": {
+    "B": "'must to' mein extra 'to' hai. 'Must' ke baad verb seedha aata hai: 'carry'.",
+    "C": "'musts' mein '-s' laga hai, par 'must' kabhi nahi badalta."
+   }
+  },
+  "81": {
+   "why": "'Very cold' mein garam kapde achha idea hai, isliye salah hai 'should': 'should pack'.",
+   "wrong": {
+    "A": "'shouldn't' unhe na rakhne ki salah deta hai. Thand mein garam kapde achha idea hain.",
+    "C": "'mustn't' ka matlab hai rakhna mana hai. Garam kapde rakhne se koi nahi rokta."
+   }
+  },
+  "82": {
+   "why": "Bus late hai to train chhoot sakti hai, pakka nahi, isliye 'might' lagate hain: 'might miss'.",
+   "wrong": {
+    "B": "'must' ka matlab hai zaroori hai. Train chhodna kisi ke liye zaroori nahi; bas ho sakta hai.",
+    "C": "'can to' mein extra 'to' hai, aur 'can' kar paane ki baat hai. Chhootna sirf ho sakta hai."
+   }
+  },
+  "83": {
+   "why": "Sawaal mein 'should', we se pehle aata hai, phir simple verb: Where should we stay?",
+   "wrong": {
+    "A": "Hindi sawaal mein normal order rehta hai, par English mein 'should', we se pehle aata hai.",
+    "C": "'to' extra hai. 'Should we' ke baad verb seedha aata hai: 'stay'.",
+    "D": "'do' ki zaroorat nahi. 'Should' akela sawaal bana deta hai."
+   }
+  },
+  "84": {
+   "why": "'Must' ke baad verb seedha aata hai, isliye extra 'to' hatao: guests must check out.",
+   "wrong": {
+    "A": "'hotel' theek hai: niyam isi ne banaya. 'Must' ke baad wala word dekho.",
+    "B": "'guests' theek hai: yahi check out karte hain. 'Must' ke baad wala word dekho.",
+    "D": "'check' sahi simple form hai. Isse pehle wala word dekho."
+   }
+  },
+  "85": {
+   "why": "'They travel free' matlab ticket zaroori nahi, aur children ek se zyada hain: 'don't have to buy'.",
+   "wrong": {
+    "A": "'doesn't' 'he', 'she', 'it' ke liye hai. Children ek se zyada hain, isliye 'don't' bolo.",
+    "B": "'mustn't' ka matlab hai ticket lena mana hai. Free ka matlab bas zaroori nahi."
+   }
+  },
+  "86": {
+   "why": "'Had to', 'have to' aur 'must' ka past hai, isliye yeh batata hai ki pehle kuch zaroori tha.",
+   "wrong": {
+    "A": "'must wait' abhi ya baad ki baat hai. 'Must' ka past form nahi; 'had to' lagao.",
+    "B": "'might wait' ka matlab hai shayad, abhi ya baad mein. Yeh past ki baat nahi.",
+    "C": "'have to wait' ka matlab hai abhi zaroori. Past ke liye 'had to' lagao."
+   }
+  },
+  "87": {
+   "why": "Had to ke baad verb simple rehta hai: We 'had to' wait. Had pehle se past dikhata hai.",
+   "wrong": {
+    "A": "'had' sahi hai: yeh dikhata hai ki past mein intezaar zaroori tha. Agla verb check karo.",
+    "C": "'hour' theek hai: yeh batata hai kitni der. 'To' ke baad wala verb dekho.",
+    "D": "'ferry' theek hai: isi ka intezaar tha. 'To' ke baad wala verb dekho."
+   }
+  },
+  "88": {
+   "why": "'I don't have enough money' matlab tum nahi kar sakte, isliye 'can't' lagate hain, phir verb: 'can't buy'.",
+   "wrong": {
+    "A": "'can't to' mein extra 'to' hai. 'Can't' ke baad verb seedha aata hai: 'buy'.",
+    "B": "'don't can' English nahi hai. 'Can' apna 'not' khud banata hai: 'can't'."
+   }
+  },
+  "89": {
+   "why": "'By Monday' deadline dikhata hai, aur my brother ek insaan hai, isliye: 'has to pay'.",
+   "wrong": {
+    "A": "'have to' 'I', 'you', 'we', 'they' ke liye hai. My brother he hai: 'has to'.",
+    "B": "'is' ki zaroorat nahi. Bas 'has to' bolo: My brother has to pay."
+   }
+  },
+  "90": {
+   "why": "Daam badhna sirf ho sakta hai, isliye 'might' lagate hain, phir verb: Prices might go up.",
+   "wrong": {
+    "A": "'must to' mein extra 'to' hai, aur 'must' ka matlab hai zaroori. Daam badhna shayad hai.",
+    "C": "'is' 'might' se pehle nahi chahiye. 'Might' akela kaafi hai: 'might go up'."
+   }
+  },
+  "91": {
+   "why": "Free paise ka vaada karne wale links aksar fraud hote hain, isliye salah hai 'shouldn't': 'shouldn't click'.",
+   "wrong": {
+    "B": "'should' click karne ki salah deta hai. Aise links aksar fraud hote hain.",
+    "C": "'don't have to' ka matlab sirf zaroori nahi. Yahan click karna bura idea hai."
+   }
+  },
+  "92": {
+   "why": "Customers ek se zyada hain (they), isliye 'has to' ban jaata hai 'have to': Customers have to pay.",
+   "wrong": {
+    "B": "'pay' sahi hai: 'to' ke baad verb simple rehta hai. To se pehle wala word dekho.",
+    "C": "'GST' theek hai: yahi tax woh dete hain. Customers ke baad wala word dekho.",
+    "D": "'phone' theek hai: yahi woh khareedte hain. Customers ke baad wala word dekho."
+   }
+  },
+  "93": {
+   "why": "Kuch karne ki permission poochne ke liye 'Can I' bolo, phir simple verb: Can I pay?",
+   "wrong": {
+    "A": "'paying' '-ing' form hai. 'Can' ke baad simple form lagao: 'pay'.",
+    "C": "'to' extra hai. 'Can I' ke baad verb seedha aata hai: 'pay'."
+   }
+  },
+  "94": {
+   "why": "'Could', 'can' ka past hai, isliye yeh batata hai ki Arjun last year paise bacha paaya.",
+   "wrong": {
+    "A": "'had to' ka matlab hai bachana zaroori tha, yeh nahi ki woh bacha paaya.",
+    "B": "'might save' ka matlab hai shayad woh bachayega. Yeh past mein kar paane ki baat nahi."
+   }
+  },
+  "95": {
+   "why": "Dukaan jaldi band ho rahi hai, isliye jaldi karna zaroori hai. We ke saath 'have to' bolte hain: 'have to hurry'.",
+   "wrong": {
+    "A": "'mustn't' ka matlab hai jaldi karna mana hai. Yahan jaldi karna zaroori hai.",
+    "B": "'has to' 'he', 'she', 'it' ke liye hai. We ke saath 'have to' bolo.",
+    "C": "'might' ka matlab sirf shayad. Band hoti dukaan jaldi karna zaroori bana deti hai."
+   }
+  },
+  "96": {
+   "why": "'You have a fever' par salah chahiye, ek achha idea, isliye 'should' lagate hain: 'should rest'.",
+   "wrong": {
+    "B": "'shouldn't' aaram na karne ki salah deta hai. Bukhaar mein aaram achha idea hai.",
+    "C": "'mustn't' ka matlab hai aaram karna mana hai. Bukhaar mein aaram achha idea hai."
+   }
+  },
+  "97": {
+   "why": "5 km chalna batata hai ki woh kya kar sakte hain, isliye 'can' lagate hain: 'can walk'.",
+   "wrong": {
+    "A": "'cans' mein '-s' laga hai, par 'can' kabhi nahi badalta, he ke saath bhi nahi.",
+    "C": "'can to' mein extra 'to' hai. 'Can' ke baad verb seedha aata hai: 'walk'."
+   }
+  },
+  "98": {
+   "why": "Is test se pehle khaana mana hai, isliye 'mustn't' lagate hain: 'mustn't eat for 12 hours'.",
+   "wrong": {
+    "B": "'don't have to' ka matlab hai khaana zaroori nahi, par permission hai. Yahan permission nahi.",
+    "C": "'might' ka matlab hai shayad tum khaoge. Doctor ka niyam batata hai kya mana hai."
+   }
+  },
+  "99": {
+   "why": "Ravi ek insaan hai, isliye 'have to' ban jaata hai 'has to', aur verb simple rehta hai: 'has to take'.",
+   "wrong": {
+    "A": "'have to' 'I', 'you', 'we', 'they' ke liye hai. Ravi he hai: 'has to'.",
+    "B": "'takes' mein '-s' hai, par 'has to' ke baad verb simple rehta hai: 'take'.",
+    "D": "'must to' mein extra 'to' hai. 'Must' ke baad verb seedha aata hai."
+   }
+  },
+  "100": {
+   "why": "Should ke baad verb simple rehta hai, bina '-s' ke: You 'should' drink.",
+   "wrong": {
+    "B": "'eight' theek hai: yeh batata hai kitne glass. 'Should' ke baad wala verb dekho.",
+    "C": "'water' theek hai: yahi tum peete ho. 'Should' ke baad wala verb dekho.",
+    "D": "'day' theek hai: 'every day' batata hai kitni baar. 'Should' ke baad wala verb dekho."
+   }
+  },
+  "101": {
+   "why": "'Before I started yoga' past hai, isliye 'not able' 'couldn't' ban jaata hai: I couldn't touch my toes.",
+   "wrong": {
+    "A": "'can't' abhi ki baat hai. Sentence yoga se pehle, yaani past ki baat karta hai.",
+    "C": "'mustn't' ka matlab hai mana hai. Sentence na kar paane ki baat karta hai."
+   }
+  },
+  "102": {
+   "why": "'Might' ka matlab hai shayad: doctor ko lagta hai X-ray ho sakta hai, par abhi pakka nahi.",
+   "wrong": {
+    "A": "'For sure' ke liye 'must' ya 'have to' hota. 'Might' sirf shayad hai.",
+    "C": "'Not allowed' ke liye 'mustn't' hota. 'Might' sirf shayad hai."
+   }
+  },
+  "103": {
+   "why": "'Not' 'should' ke baad aata hai, aur uske baad verb simple rehta hai: 'should not lift'.",
+   "wrong": {
+    "A": "'lifts' mein '-s' hai. 'Should not' ke baad verb simple rehta hai: 'lift'.",
+    "B": "'not' 'should' ke baad aata hai, pehle nahi: 'should not lift'.",
+    "C": "'to' extra hai. 'Should not' ke baad verb seedha aata hai: 'lift'."
+   }
+  },
+  "104": {
+   "why": "Baadal se baarish ho sakti hai, pakka nahi, isliye 'might' lagate hain, phir verb: It might rain.",
+   "wrong": {
+    "B": "'is' 'might' se pehle nahi chahiye. 'Might' akela kaafi hai: It might rain.",
+    "C": "'must to' mein extra 'to' hai, aur 'must' ka matlab hai zaroori. Baarish shayad hai."
+   }
+  },
+  "105": {
+   "why": "'He learned' batata hai ki ab woh chala sakte hain, isliye 'can' lagate hain, phir verb: 'can drive'.",
+   "wrong": {
+    "A": "'can to' mein extra 'to' hai. 'Can' ke baad verb seedha aata hai: 'drive'.",
+    "C": "'cans' mein '-s' laga hai, par 'can' kabhi nahi badalta, he ke saath bhi nahi."
+   }
+  },
+  "106": {
+   "why": "Farmers ek se zyada hain (they), aur baarish zaroori hai, isliye: 'have to wait'.",
+   "wrong": {
+    "A": "'has to' ek insaan ke liye hai. Farmers ek se zyada hain.",
+    "B": "'having to' yahan main verb nahi ban sakta. They 'have to' wait bolo."
+   }
+  },
+  "107": {
+   "why": "Lakshmi ek insaan hai (she), isliye 'have to' ban jaata hai 'has to': Lakshmi has to milk the cows.",
+   "wrong": {
+    "B": "'milk' sahi hai: 'to' ke baad verb simple rehta hai. To se pehle wala word dekho.",
+    "C": "'cows' theek hai: ek se zyada gaay. Lakshmi ke baad wala word dekho.",
+    "D": "'sunrise' theek hai: yeh batata hai kab. Lakshmi ke baad wala word dekho."
+   }
+  },
+  "108": {
+   "why": "Yeh salah hai, faslon ke liye ek achha idea, isliye 'should' lagate hain: 'should use'.",
+   "wrong": {
+    "A": "'shoulds' mein '-s' laga hai, par 'should' kabhi nahi badalta.",
+    "C": "'should to' mein extra 'to' hai. 'Should' ke baad verb seedha aata hai: 'use'."
+   }
+  },
+  "109": {
+   "why": "'Might' ke baad 'be' lagao, 'is' nahi: 'might be closed'. 'Might' khud kabhi nahi badalta.",
+   "wrong": {
+    "A": "'is' 'might' ke baad nahi aa sakta. Might ke baad simple form 'be' hai.",
+    "B": "'mights' mein '-s' laga hai, par 'might' kabhi nahi badalta."
+   }
+  },
+  "110": {
+   "why": "Baarish ki wajah se pichhle hafte paani dena zaroori nahi tha, isliye 'don't have to' ka past: 'didn't have to water'.",
+   "wrong": {
+    "B": "'mustn't' abhi ki baat hai aur iska matlab hai mana hai. Baarish ne bas paani dena gair-zaroori kar diya.",
+    "C": "'Don't' ke baad simple form lagao, aur past ke liye 'didn't' bolo: 'didn't have to water'."
+   }
+  },
+  "111": {
+   "why": "'Last year' past hai, isliye 'not able' 'couldn't' ban jaata hai: the farmers couldn't sell.",
+   "wrong": {
+    "A": "'farmers' theek hai: yahi bechne wale hain. Sell se pehle wala word dekho.",
+    "C": "'sell' simple form mein sahi hai. Isse pehle wala word check karo.",
+    "D": "'price' theek hai: 'a good price' unhe chahiye tha. Sell se pehle wala word dekho."
+   }
+  }
+ }
+}

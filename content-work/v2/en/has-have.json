@@ -1,0 +1,2049 @@
+{
+ "id": "has-have",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'have' and 'has' to say what someone owns, or what someone or something is like: I have a bike. Riya has long hair. This phone has two cameras. We also use them for family, illness and plans: I have two sisters. He has a fever. We have an exam tomorrow."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'has' with 'he', 'she', 'it' or one person or thing (Riya, my father, this flat). Use 'have' with 'I', 'you', 'we', 'they' or more than one. 'Everyone', 'each' and 'nobody' take 'has'."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "I / you / we / they + have; he / she / it / Riya + has → Riya has a new phone."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "For the past, use 'had' with everyone: 'I had', 'she had', 'they had'. When I was a child, I had a red cycle."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To say 'not', put 'don't', 'doesn't' or 'didn't' before 'have'. To ask, start with 'Do', 'Does' or 'Did'. After these words, always say 'have', never 'has' or 'had': She doesn't have a laptop. Did you have an umbrella?"
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "don't / doesn't / didn't / Do / Does / Did + have (never has or had) → Does Arjun have a cricket kit?"
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "I have two brothers. Riya has a new phone."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "We had a big house in Lucknow."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Does Arjun have a cricket kit? No, he doesn't."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "My grandfather doesn't have a smartphone."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Our flat has two bedrooms and a balcony."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "For owning things, don't use the '-ing' form: say 'I have a car' and 'Our flat has three rooms', not 'I am having a car'. 'I am having lunch' is fine, because there 'have' means eat."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't put 'has' or 'had' after 'does' or 'did': say 'Does she have a pen?', not 'Does she has a pen?', and 'Did you have fun?', not 'Did you had fun?'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I ___ a red bicycle.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "B",
+   "why": "The person is 'I', and with 'I' we always use 'have', never 'has'.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it' or one person. With 'I', use 'have'.",
+    "C": "'having' can't stand alone, and for owning something we don't use the '-ing' form."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya ___ long hair.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "Riya is one person ('she'), so we use 'has' to say what she looks like.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. Riya is 'she', so use 'has'.",
+    "C": "'having' can't stand alone. To say what someone looks like, use 'has'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "My grandparents ___ a small house in the village.",
+   "options": [
+    "is",
+    "has",
+    "have"
+   ],
+   "answer": "C",
+   "why": "My grandparents are two people ('they'), so we use 'have' to say what they own.",
+   "wrong": {
+    "A": "'is' says what someone is or where. To say what they own, use 'have'.",
+    "B": "'has' is for one person. My grandparents are more than one."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Last year, Arjun ___ a dog named Tommy.",
+   "options": [
+    "has",
+    "have",
+    "had"
+   ],
+   "answer": "C",
+   "why": "'Last year' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'has' is for now. 'Last year' is the past, so use 'had'.",
+    "B": "'have' is for now, and for 'I', 'you', 'we', 'they'. Here it is the past."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "___ you have a pen? I forgot mine.",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Have"
+   ],
+   "answer": "A",
+   "why": "To ask about having something, start with 'Do' or 'Does'. With 'you', use 'Do'.",
+   "wrong": {
+    "B": "'Does' is for 'he', 'she', 'it'. With 'you', use 'Do'.",
+    "C": "'Are' can't go with 'have' here. To ask about owning, start with 'Do'.",
+    "D": "'Have you have' uses 'have' twice. Start the question with 'Do'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She doesn't has a laptop.",
+    "She doesn't have a laptop.",
+    "She don't have a laptop.",
+    "She not has a laptop."
+   ],
+   "answer": "B",
+   "why": "With 'she', the 'not' word is 'doesn't', and after 'doesn't' we always say 'have'.",
+   "wrong": {
+    "A": "'doesn't has' marks 'she' twice. After 'doesn't', always say 'have'.",
+    "C": "'don't' is for 'I', 'you', 'we', 'they'. With 'she', use 'doesn't'.",
+    "D": "'not' can't work alone before 'has'. Use 'doesn't', then 'have'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? My brother have a new cricket bat.",
+   "options": [
+    "My",
+    "have",
+    "new",
+    "bat"
+   ],
+   "answer": "B",
+   "why": "My brother is one person ('he'), so we use 'has' to say what he owns.",
+   "wrong": {
+    "A": "'My' is fine: it says whose brother. Look at the word after brother.",
+    "C": "'new' is fine: it describes the bat. Check the word after brother.",
+    "D": "'bat' is fine: it is what he owns. Look at the word after brother."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'मेरे दो भाई हैं'?",
+   "options": [
+    "I has two brothers.",
+    "I am two brothers.",
+    "I have two brothers."
+   ],
+   "answer": "C",
+   "why": "For family members, English uses 'have', and with 'I' it is always 'have'.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "B": "'I am two brothers' would mean you are two people. For family, use 'have'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ Arjun have a phone?",
+   "options": [
+    "Do",
+    "Does",
+    "Has",
+    "Is"
+   ],
+   "answer": "B",
+   "why": "Arjun is one person ('he'), so the question starts with 'Does', and then 'have'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. Arjun is 'he', so use 'Does'.",
+    "C": "'Has Arjun have' uses 'has' and 'have' together. Start with 'Does'.",
+    "D": "'Is' can't go with 'have' here. To ask about owning, start with 'Does'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Did you had a good time at the party?",
+   "options": [
+    "Did",
+    "you",
+    "had",
+    "time"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so after it we always say 'have': Did you have...?",
+   "wrong": {
+    "A": "'Did' is fine: it starts a question about the past. Check the word after you.",
+    "B": "'you' is fine: it is the person we ask. Look at the word after it.",
+    "D": "'time' is fine: 'a good time' is a normal phrase. Look at the word after you."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I am having a car.",
+    "I having a car.",
+    "I has a car.",
+    "I have a car."
+   ],
+   "answer": "D",
+   "why": "For owning something we use 'have', not the '-ing' form. With 'I', it is 'have'.",
+   "wrong": {
+    "A": "'am having' is for actions like eating ('am having lunch'), not for owning a car.",
+    "B": "'having' can't stand alone, and owning doesn't take the '-ing' form.",
+    "C": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "When I was a child, I ___ a lot of toys.",
+   "options": [
+    "had",
+    "have",
+    "has"
+   ],
+   "answer": "A",
+   "why": "'When I was a child' shows the past, so we use 'had'.",
+   "wrong": {
+    "B": "'have' is for now. Childhood is the past, so use 'had'.",
+    "C": "'has' is for 'he', 'she', 'it', and for now. Here it is 'I', in the past."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Everyone in my class ___ a tiffin box.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Everyone' means each single person, so it works like 'he' or 'she' and takes 'has'.",
+   "wrong": {
+    "A": "'have' sounds right for many people, but 'everyone' works like 'he' or 'she': 'has'.",
+    "C": "'are' says what someone is. To say what they own, use 'has'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'क्या तुम्हारे पास छाता था?'",
+   "options": [
+    "Do you have an umbrella?",
+    "Did you have an umbrella?",
+    "Did you had an umbrella?",
+    "Does you have an umbrella?"
+   ],
+   "answer": "B",
+   "why": "The Hindi asks about the past, so we start with 'Did', and after 'Did' we always say 'have'.",
+   "wrong": {
+    "A": "'Do' asks about now. The Hindi asks about the past, so start with 'Did'.",
+    "C": "'Did you had' marks the past twice. After 'Did', say 'have'.",
+    "D": "'Does' is for 'he', 'she', 'it', and for now. With 'you' in the past, use 'Did'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Riya's parents doesn't have a car.",
+   "options": [
+    "Riya's",
+    "doesn't",
+    "have",
+    "car"
+   ],
+   "answer": "B",
+   "why": "Riya's parents are two people ('they'), so the 'not' word is 'don't': 'don't have'.",
+   "wrong": {
+    "A": "'Riya's' is fine: it says whose parents. Check the 'not' word.",
+    "C": "'have' is right after 'don't' or 'doesn't'. Look at the word before it.",
+    "D": "'car' is fine: it is what they don't own. Check the 'not' word."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "My mother ___ a big steel pressure cooker.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "My mother is one person ('she'), so we use 'has' to say what she owns.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. My mother is 'she', so use 'has'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "We ___ two gas stoves in our kitchen.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "With 'we', the right word is 'have', to say what our kitchen has.",
+   "wrong": {
+    "B": "'has' is for 'he', 'she', 'it' or one person. With 'we', use 'have'.",
+    "C": "'are' says what we are or where. To say what we own, use 'have'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Rohan ___ a small tiffin centre near the station.",
+   "options": [
+    "have",
+    "is",
+    "having",
+    "has"
+   ],
+   "answer": "D",
+   "why": "Rohan is one person ('he'), so we use 'has' to say what he owns.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they'. Rohan is 'he', so use 'has'.",
+    "B": "'is' says what someone is or where. To say what he owns, use 'has'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? This recipe have only five ingredients.",
+   "options": [
+    "recipe",
+    "have",
+    "only",
+    "ingredients"
+   ],
+   "answer": "B",
+   "why": "This recipe is one thing ('it'), so we use 'has' to say what it contains.",
+   "wrong": {
+    "A": "'recipe' is fine: it is the thing we talk about. Check the word after it.",
+    "C": "'only' is fine: it means no more than five. Look at the word before it.",
+    "D": "'ingredients' is fine: there are five of them. Look at the word after recipe."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "We ___ no sugar at home yesterday, so Amma made chai without it.",
+   "options": [
+    "have",
+    "has",
+    "having",
+    "had"
+   ],
+   "answer": "D",
+   "why": "'Yesterday' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'have' is for now. 'Yesterday' is the past, so use 'had'.",
+    "B": "'has' is for 'he', 'she', 'it', and for now. Here it is we, yesterday.",
+    "C": "'having' can't stand alone. For the past, use 'had'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does your restaurant have a tandoor?",
+    "Does your restaurant has a tandoor?",
+    "Do your restaurant have a tandoor?"
+   ],
+   "answer": "A",
+   "why": "Your restaurant is one place ('it'), so we ask with 'Does', and after 'Does' we always say 'have'.",
+   "wrong": {
+    "B": "'Does ... has' marks 'it' twice. After 'Does', always say 'have'.",
+    "C": "'Do' is for 'I', 'you', 'we', 'they'. A restaurant is 'it', so use 'Does'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Priya is having lunch with her friends now.",
+    "Priya is having a new mixer at home.",
+    "Priya are having lunch with her friends now."
+   ],
+   "answer": "A",
+   "why": "Here 'having' means eating, an action going on now, so the '-ing' form is fine.",
+   "wrong": {
+    "B": "'is having' can't be used for owning a mixer. For owning, say 'has'.",
+    "C": "'are' is for 'you', 'we', 'they'. Priya is one person, so use 'is'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? My aunt doesn't has an oven, so she bakes cakes in a cooker.",
+   "options": [
+    "aunt",
+    "doesn't",
+    "has",
+    "bakes"
+   ],
+   "answer": "C",
+   "why": "'Doesn't' already carries the '-s', so after it we always say 'have': 'doesn't have'.",
+   "wrong": {
+    "A": "'aunt' is fine: she is the person we talk about. Look at the word after 'doesn't'.",
+    "B": "'doesn't' is right for my aunt, one person. Check the word after it.",
+    "D": "'bakes' is fine: she is one person, so bake gets '-s'. Look at 'has'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This phone ___ two cameras.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "A",
+   "why": "This phone is one thing ('it'), so we use 'has' to say what it is like.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they' or more than one. The phone is it.",
+    "C": "'is' says what something is. To say what it contains, use 'has'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My friends ___ smartwatches.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "A",
+   "why": "'My friends' means more than one person ('they'), so we use 'have'.",
+   "wrong": {
+    "B": "'has' is for one person. My friends are more than one.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Imran have a new laptop for coding.",
+   "options": [
+    "Imran",
+    "have",
+    "new",
+    "coding"
+   ],
+   "answer": "B",
+   "why": "Imran is one person ('he'), so we use 'has' to say what he owns.",
+   "wrong": {
+    "A": "'Imran' is fine: he is the person we talk about. Check the word after him.",
+    "C": "'new' is fine: it describes the laptop. Look at the word after Imran.",
+    "D": "'coding' is fine: it says what the laptop is for. Look at the word after Imran."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ your brother have a UPI app?",
+   "options": [
+    "Do",
+    "Has",
+    "Is",
+    "Does"
+   ],
+   "answer": "D",
+   "why": "Your brother is one person ('he'), so the question starts with 'Does', and then 'have'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. Your brother is 'he', so use 'Does'.",
+    "B": "'Has your brother have' uses 'has' and 'have' together. Start with 'Does'.",
+    "C": "'Is' can't go with 'have' here. To ask about owning, start with 'Does'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "My first computer, in 2015, ___ only 2 GB of memory.",
+   "options": [
+    "had",
+    "has",
+    "have"
+   ],
+   "answer": "A",
+   "why": "'In 2015' shows the past, and in the past every person or thing takes 'had'.",
+   "wrong": {
+    "B": "'has' is for now. The year 2015 is the past, so use 'had'.",
+    "C": "'have' is for now, and for 'I', 'you', 'we', 'they'. Here it is one computer, in the past."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The new robot don't have arms.",
+    "The new robot doesn't has arms.",
+    "The new robot not has arms.",
+    "The new robot doesn't have arms."
+   ],
+   "answer": "D",
+   "why": "The robot is one thing ('it'), so the 'not' word is 'doesn't', and after it we say 'have'.",
+   "wrong": {
+    "A": "'don't' is for 'I', 'you', 'we', 'they'. The robot is 'it', so use 'doesn't'.",
+    "B": "'doesn't has' marks 'it' twice. After 'doesn't', always say 'have'.",
+    "C": "'not' can't work alone before 'has'. Use 'doesn't', then 'have'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our college lab has fifty computers.",
+    "Our college lab is having fifty computers.",
+    "Our college lab have fifty computers."
+   ],
+   "answer": "A",
+   "why": "The lab is one place ('it'), and owning or containing doesn't take '-ing', so we say 'has'.",
+   "wrong": {
+    "B": "'is having' is not used for what a place contains. Say 'has'.",
+    "C": "'have' is for 'I', 'you', 'we', 'they'. The lab is 'it', so use 'has'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Everyone in the coding club ___ a GitHub account.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "'Everyone' means each single person, so it works like 'he' or 'she' and takes 'has'.",
+   "wrong": {
+    "B": "'have' sounds right for many people, but 'everyone' works like 'he' or 'she': 'has'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ two years of work experience.",
+   "options": [
+    "have",
+    "has",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The person is 'I', and with 'I' we always use 'have'.",
+   "wrong": {
+    "B": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "C": "'am' says who or where you are. For experience, we say 'have'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "She ___ a degree in commerce.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "She is one person, so we use 'has' to say what she holds.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. With 'she', use 'has'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ an interview at 10 o'clock tomorrow.",
+   "options": [
+    "has",
+    "am",
+    "have"
+   ],
+   "answer": "C",
+   "why": "The person is 'I', and we use 'have' for plans: I have an interview.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "B": "'am an interview' would mean you are the interview. For a plan, use 'have'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? The company didn't had any jobs for freshers last year.",
+   "options": [
+    "company",
+    "didn't",
+    "had",
+    "freshers"
+   ],
+   "answer": "C",
+   "why": "'Didn't' already shows the past, so after it we always say 'have': 'didn't have'.",
+   "wrong": {
+    "A": "'company' is fine: it is the thing we talk about. Look at the word after 'didn't'.",
+    "B": "'didn't' is fine for 'last year'. But it already shows the past, so check the next word.",
+    "D": "'freshers' is fine: it says who the jobs were for. Look at the word after 'didn't'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does you have a copy of your résumé?",
+    "Do you has a copy of your résumé?",
+    "Do you have a copy of your résumé?"
+   ],
+   "answer": "C",
+   "why": "With 'you', the question starts with 'Do', and after 'Do' we always say 'have'.",
+   "wrong": {
+    "A": "'Does' is for 'he', 'she', 'it'. With 'you', use 'Do'.",
+    "B": "'has' is for 'he', 'she', 'it'. After 'Do', always say 'have'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "In my last job, I ___ a team of five people.",
+   "options": [
+    "have",
+    "has",
+    "having",
+    "had"
+   ],
+   "answer": "D",
+   "why": "'My last job' is over, so this is the past, and in the past we use 'had'.",
+   "wrong": {
+    "A": "'have' is for now. Your last job is over, so use 'had'.",
+    "B": "'has' is for 'he', 'she', 'it', and for now. Here it is 'I', in the past.",
+    "C": "'having' can't stand alone. For a past job, use 'had'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "The HR manager asks, 'Do you have a driving licence?' Which reply is correct?",
+   "options": [
+    "Yes, I do.",
+    "Yes, I am.",
+    "Yes, I does."
+   ],
+   "answer": "A",
+   "why": "The question starts with 'Do', so the short answer uses 'do' too: Yes, I do.",
+   "wrong": {
+    "B": "'am' answers an Are question (Are you ready?). This question starts with 'Do'.",
+    "C": "'does' is for 'he', 'she', 'it'. With 'I', say 'do'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? Each candidate have ten minutes to speak in the group discussion.",
+   "options": [
+    "Each",
+    "candidate",
+    "have",
+    "minutes"
+   ],
+   "answer": "C",
+   "why": "'Each candidate' means every single person, one at a time, so it works like 'he' or 'she': 'has'.",
+   "wrong": {
+    "A": "'Each' is fine: it means every single one. So check the word after candidate.",
+    "B": "'candidate' is fine: it is one person. Look at the word after it.",
+    "D": "'minutes' is fine: there are ten of them. Look at the word after candidate."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "An insect ___ six legs.",
+   "options": [
+    "have",
+    "is",
+    "has"
+   ],
+   "answer": "C",
+   "why": "An insect is one animal ('it'), so we use 'has' to say what its body is like.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they' or more than one. An insect is it.",
+    "B": "'is six legs' would mean the insect is legs. Use 'has'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Spiders ___ eight legs.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'Spiders' means more than one ('they'), so we use 'have'.",
+   "wrong": {
+    "B": "'has' is for one thing. Spiders are more than one.",
+    "C": "'are eight legs' would mean spiders are legs. Use 'have'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? The Earth have one moon.",
+   "options": [
+    "Earth",
+    "have",
+    "one",
+    "moon"
+   ],
+   "answer": "B",
+   "why": "The Earth is one planet ('it'), so we use 'has'.",
+   "wrong": {
+    "A": "'Earth' is fine: it is the planet we talk about. Check the word after it.",
+    "C": "'one' is fine: the Earth really has one moon. Look at the word before it.",
+    "D": "'moon' is fine: it is what the Earth has. Look at the word after Earth."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Some dinosaurs ___ very long necks.",
+   "options": [
+    "have",
+    "has",
+    "had"
+   ],
+   "answer": "C",
+   "why": "Dinosaurs lived long ago, so this is the past, and in the past we use 'had'.",
+   "wrong": {
+    "A": "'have' is for now. Dinosaurs lived long ago, so use 'had'.",
+    "B": "'has' is for one thing, and for now. Dinosaurs are many, and long gone."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A snake don't have legs.",
+    "A snake doesn't has legs.",
+    "A snake not have legs.",
+    "A snake doesn't have legs."
+   ],
+   "answer": "D",
+   "why": "A snake is one animal ('it'), so the 'not' word is 'doesn't', and after it we say 'have'.",
+   "wrong": {
+    "A": "'don't' is for 'I', 'you', 'we', 'they'. A snake is 'it', so use 'doesn't'.",
+    "B": "'doesn't has' marks 'it' twice. After 'doesn't', always say 'have'.",
+    "C": "'not' can't work alone before 'have'. Use 'doesn't': 'doesn't have'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ Mars have any moons?",
+   "options": [
+    "Do",
+    "Has",
+    "Is",
+    "Does"
+   ],
+   "answer": "D",
+   "why": "Mars is one planet ('it'), so the question starts with 'Does', and then 'have'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. Mars is 'it', even with its s.",
+    "B": "'Has Mars have' uses 'has' and 'have' together. Start with 'Does'.",
+    "C": "'Is' can't go with 'have' here. To ask what it has, start with 'Does'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Each of our hands ___ 27 bones.",
+   "options": [
+    "has",
+    "have",
+    "are having"
+   ],
+   "answer": "A",
+   "why": "'Each' means every single one, so it works like 'it' and takes 'has'.",
+   "wrong": {
+    "B": "'have' fits 'our hands', but the subject is each, one hand at a time.",
+    "C": "'are having' is not used for what something contains. Say 'has'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? Plants has tiny holes called stomata in their leaves.",
+   "options": [
+    "Plants",
+    "has",
+    "holes",
+    "leaves"
+   ],
+   "answer": "B",
+   "why": "'Plants' means more than one ('they'), so we use 'have'. See 'their' later in the sentence.",
+   "wrong": {
+    "A": "'Plants' is fine: there are many. So check the word after it.",
+    "C": "'holes' is fine: there are many tiny holes. Look at the word before tiny.",
+    "D": "'leaves' is fine: it says where the holes are. Look at the word after Plants."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain ___ a new bat for the season.",
+   "options": [
+    "have",
+    "having",
+    "has"
+   ],
+   "answer": "C",
+   "why": "Our captain is one person ('he'), so we use 'has' to say what he owns.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they'. Our captain is 'he', so use 'has'.",
+    "B": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The players ___ a practice session in the nets every morning.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'The players' means more than one ('they'), so we use 'have'.",
+   "wrong": {
+    "B": "'has' is for one person. The players are more than one.",
+    "C": "'are a practice session' would mean they are the session. Use 'have'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "I ___ a signed cricket ball at home.",
+   "options": [
+    "has",
+    "am",
+    "having",
+    "have"
+   ],
+   "answer": "D",
+   "why": "The person is 'I', and with 'I' we always use 'have'.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "B": "'am' says who or where you are. To say what you own, use 'have'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our wicketkeeper don't have new gloves.",
+   "options": [
+    "wicketkeeper",
+    "don't",
+    "have",
+    "gloves"
+   ],
+   "answer": "B",
+   "why": "Our wicketkeeper is one person ('he'), so the 'not' word is 'doesn't': 'doesn't have'.",
+   "wrong": {
+    "A": "'wicketkeeper' is fine: he is the person we talk about. Check the 'not' word.",
+    "C": "'have' is right after 'don't' or 'doesn't'. Look at the word before it.",
+    "D": "'gloves' is fine: it is what he doesn't own. Check the 'not' word."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Last season, Aarav ___ a knee injury, so he missed five matches.",
+   "options": [
+    "has",
+    "have",
+    "had"
+   ],
+   "answer": "C",
+   "why": "'Last season' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'has' is for now. 'Last season' is the past, so use 'had'.",
+    "B": "'have' is for now, and for 'I', 'you', 'we', 'they'. Here it is Aarav, in the past."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ the stadium have floodlights for night matches?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "The stadium is one place ('it'), so the question starts with 'Does', and then 'have'.",
+   "wrong": {
+    "B": "'Do' is for 'I', 'you', 'we', 'they' or more than one. The stadium is it.",
+    "C": "'Is' can't go with 'have' here. To ask what it has, start with 'Does'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did the team had a coach last year?",
+    "Did the team have a coach last year?",
+    "Does the team had a coach last year?"
+   ],
+   "answer": "B",
+   "why": "'Last year' is the past, so we ask with 'Did', and after 'Did' we always say 'have'.",
+   "wrong": {
+    "A": "'Did ... had' marks the past twice. After 'Did', say 'have'.",
+    "C": "'Does' is for now, and after it we never say 'had'. Use 'Did' ... 'have'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "'Does Joseph have his own kit?' Which short answer is correct?",
+   "options": [
+    "No, he isn't.",
+    "No, he don't.",
+    "No, he doesn't."
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', so the short answer uses 'does' with not: No, he doesn't.",
+   "wrong": {
+    "A": "'isn't' answers an Is question. This question starts with 'Does'.",
+    "B": "'don't' is for 'I', 'you', 'we', 'they'. Joseph is 'he', so say 'doesn't'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Our college ___ a big library.",
+   "options": [
+    "have",
+    "has",
+    "is"
+   ],
+   "answer": "B",
+   "why": "Our college is one place ('it'), so we use 'has' to say what it contains.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they' or more than one. The college is it.",
+    "C": "'is a big library' would mean the college is a library. Use 'has'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We ___ an exam on Monday.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "With 'we', the right word is 'have', and we use it for plans like exams.",
+   "wrong": {
+    "B": "'has' is for 'he', 'she', 'it'. With 'we', use 'have'.",
+    "C": "'are an exam' would mean we are the exam. For a plan, use 'have'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? My roommate have a guitar and a cycle.",
+   "options": [
+    "roommate",
+    "have",
+    "guitar",
+    "cycle"
+   ],
+   "answer": "B",
+   "why": "My roommate is one person ('he' or 'she'), so we use 'has'.",
+   "wrong": {
+    "A": "'roommate' is fine: it is one person. So check the word after it.",
+    "C": "'guitar' is fine: it is one thing the roommate owns. Look at the word before a.",
+    "D": "'cycle' is fine: it is another thing the roommate owns. Look at the word after roommate."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Sneha ___ a fever yesterday, so she missed the lab.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "had"
+   ],
+   "answer": "D",
+   "why": "'Yesterday' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'has' is for now. 'Yesterday' is the past, so use 'had'.",
+    "B": "'have' is for now, and for 'I', 'you', 'we', 'they'. Here it is Sneha, yesterday.",
+    "C": "'having' can't stand alone. For the past, use 'had'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "My hostel room ___ a fan.",
+   "options": [
+    "don't have",
+    "doesn't have",
+    "doesn't has"
+   ],
+   "answer": "B",
+   "why": "The room is one thing ('it'), so the 'not' word is 'doesn't', and after it we say 'have'.",
+   "wrong": {
+    "A": "'don't' is for 'I', 'you', 'we', 'they'. The room is 'it', so use 'doesn't'.",
+    "C": "'doesn't has' marks 'it' twice. After 'doesn't', always say 'have'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does your classmates have the notes?",
+    "Do your classmates has the notes?",
+    "Do your classmates have the notes?"
+   ],
+   "answer": "C",
+   "why": "Your classmates are more than one ('they'), so we ask with 'Do', and then 'have'.",
+   "wrong": {
+    "A": "'Does' is for one person. Your classmates are more than one.",
+    "B": "'has' never comes after 'Do'. After 'Do', always say 'have'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? Nobody in our class have the answer to question five.",
+   "options": [
+    "Nobody",
+    "class",
+    "have",
+    "answer"
+   ],
+   "answer": "C",
+   "why": "'Nobody' means not one single person, so it works like 'he' or 'she' and takes 'has'.",
+   "wrong": {
+    "A": "'Nobody' is fine as the subject. But it works like 'he' or 'she', so check 'have'.",
+    "B": "'class' is fine: it says whose class. Look at the word after it.",
+    "D": "'answer' is fine: it is what nobody has. Look at the word before the."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Arjun and Kavya ___ the same project guide.",
+   "options": [
+    "have",
+    "has",
+    "is having"
+   ],
+   "answer": "A",
+   "why": "'Arjun and Kavya' are two people ('they'), so we use 'have'.",
+   "wrong": {
+    "B": "'has' is for one person. Arjun and Kavya are two.",
+    "C": "'is having' is for one person, and sharing a guide is not an action. Use 'have'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "I ___ a meeting at 3 o'clock.",
+   "options": [
+    "has",
+    "am",
+    "have"
+   ],
+   "answer": "C",
+   "why": "The person is 'I', and we use 'have' for plans: I have a meeting.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "B": "'am a meeting' would mean you are the meeting. For a plan, use 'have'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our office ___ a canteen on the top floor.",
+   "options": [
+    "have",
+    "is",
+    "having",
+    "has"
+   ],
+   "answer": "D",
+   "why": "Our office is one place ('it'), so we use 'has' to say what it contains.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they' or more than one. The office is it.",
+    "B": "'is a canteen' would mean the office is a canteen. Use 'has'.",
+    "C": "'having' can't stand alone, and what a place contains doesn't take '-ing'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The new interns ___ laptops yet.",
+   "options": [
+    "don't have",
+    "doesn't have",
+    "don't has"
+   ],
+   "answer": "A",
+   "why": "The interns are more than one ('they'), so the 'not' word is 'don't', and then 'have'.",
+   "wrong": {
+    "B": "'doesn't' is for 'he', 'she', 'it'. The interns are more than one.",
+    "C": "'has' never comes after 'don't'. After 'don't', always say 'have'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? My boss have two phones, one for work and one for home.",
+   "options": [
+    "boss",
+    "have",
+    "two",
+    "work"
+   ],
+   "answer": "B",
+   "why": "My boss is one person ('he' or 'she'), so we use 'has'.",
+   "wrong": {
+    "A": "'boss' is fine: it is one person. So check the word after it.",
+    "C": "'two' is fine: it says how many phones. Look at the word before it.",
+    "D": "'work' is fine: it says what one phone is for. Look at the word after boss."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Last month we ___ three deadlines in one week.",
+   "options": [
+    "have",
+    "had",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Last month' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'have' is for now. 'Last month' is the past, so use 'had'.",
+    "C": "'has' is for 'he', 'she', 'it', and for now. Here it is we, last month."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does Ms Rao have time for a quick call?",
+    "Does Ms Rao has time for a quick call?",
+    "Is Ms Rao have time for a quick call?"
+   ],
+   "answer": "A",
+   "why": "Ms Rao is one person ('she'), so we ask with 'Does', and after 'Does' we always say 'have'.",
+   "wrong": {
+    "B": "'Does ... has' marks 'she' twice. After 'Does', always say 'have'.",
+    "C": "'Is' can't go with 'have' here. To ask about having, start with 'Does'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "One of my colleagues ___ a house in Goa.",
+   "options": [
+    "have",
+    "are having",
+    "has"
+   ],
+   "answer": "C",
+   "why": "The subject is 'one' of my colleagues, just one person, so we use 'has'.",
+   "wrong": {
+    "A": "'have' fits 'my colleagues', but the subject is one of them, just one person.",
+    "B": "'are having' is not used for owning a house. And one person needs 'has'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence means the company owns three offices now?",
+   "options": [
+    "The company is having three offices.",
+    "The company has three offices.",
+    "The company had three offices."
+   ],
+   "answer": "B",
+   "why": "'has' tells us what the company owns now. Owning doesn't take the '-ing' form.",
+   "wrong": {
+    "A": "'is having' is not used for owning things. For owning now, say 'has'.",
+    "C": "'had' tells us about the past. Maybe the company doesn't own them now."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "This film ___ great songs.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "This film is one thing ('it'), so we use 'has' to say what it contains.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they' or more than one. The film is it.",
+    "C": "'having' can't stand alone. To say what a film contains, use 'has'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "My cousins ___ a big collection of old Hindi film songs.",
+   "options": [
+    "has",
+    "is",
+    "have"
+   ],
+   "answer": "C",
+   "why": "'My cousins' means more than one person ('they'), so we use 'have'.",
+   "wrong": {
+    "A": "'has' is for one person. My cousins are more than one.",
+    "B": "'is' says what someone is. To say what they own, use 'have'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? The hero have a twin brother in the film.",
+   "options": [
+    "hero",
+    "have",
+    "twin",
+    "film"
+   ],
+   "answer": "B",
+   "why": "The hero is one person ('he'), so we use 'has' to talk about his family.",
+   "wrong": {
+    "A": "'hero' is fine: he is the person we talk about. Check the word after him.",
+    "C": "'twin' is fine: it says what kind of brother. Look at the word before a.",
+    "D": "'film' is fine: it says where this story is. Look at the word after hero."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Last Sunday we ___ tickets for the late show.",
+   "options": [
+    "have",
+    "has",
+    "having",
+    "had"
+   ],
+   "answer": "D",
+   "why": "'Last Sunday' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'have' is for now. 'Last Sunday' is the past, so use 'had'.",
+    "B": "'has' is for 'he', 'she', 'it', and for now. Here it is we, last Sunday.",
+    "C": "'having' can't stand alone. For the past, use 'had'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "___ the theatre near your house have recliner seats?",
+   "options": [
+    "Do",
+    "Is",
+    "Has",
+    "Does"
+   ],
+   "answer": "D",
+   "why": "The theatre is one place ('it'), so the question starts with 'Does', and then 'have'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. The theatre is 'it', so use 'Does'.",
+    "B": "'Is' can't go with 'have' here. To ask what it has, start with 'Does'.",
+    "C": "'Has the theatre have' uses 'has' and 'have' together. Start with 'Does'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The new OTT app don't have Tamil films.",
+    "The new OTT app doesn't have Tamil films.",
+    "The new OTT app not have Tamil films."
+   ],
+   "answer": "B",
+   "why": "The app is one thing ('it'), so the 'not' word is 'doesn't', and after it we say 'have'.",
+   "wrong": {
+    "A": "'don't' is for 'I', 'you', 'we', 'they'. The app is 'it', so use 'doesn't'.",
+    "C": "'not' can't work alone before 'have'. Use 'doesn't': 'doesn't have'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? Old films didn't had colour, only black and white.",
+   "options": [
+    "Old",
+    "didn't",
+    "had",
+    "colour"
+   ],
+   "answer": "C",
+   "why": "'Didn't' already shows the past, so after it we always say 'have': 'didn't have'.",
+   "wrong": {
+    "A": "'Old' is fine: it says which films. Look at the word after 'didn't'.",
+    "B": "'didn't' is fine for old films. But it already shows the past, so check the next word.",
+    "D": "'colour' is fine: it is what the films lacked. Look at the word before it."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Every song in this album ___ a beautiful tune.",
+   "options": [
+    "have",
+    "are having",
+    "has"
+   ],
+   "answer": "C",
+   "why": "'Every song' means each single song, one at a time, so it works like 'it' and takes 'has'.",
+   "wrong": {
+    "A": "'have' sounds right for many songs, but 'every song' works like 'it': 'has'.",
+    "B": "'are having' is not used for what something contains. Say 'has'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "I ___ a window seat on the train.",
+   "options": [
+    "have",
+    "has",
+    "am"
+   ],
+   "answer": "A",
+   "why": "The person is 'I', and with 'I' we always use 'have'.",
+   "wrong": {
+    "B": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "C": "'am a window seat' would mean you are the seat. Use 'have'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "This hotel ___ a swimming pool.",
+   "options": [
+    "have",
+    "has",
+    "is"
+   ],
+   "answer": "B",
+   "why": "This hotel is one place ('it'), so we use 'has' to say what it contains.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they' or more than one. The hotel is it.",
+    "C": "'is a swimming pool' would mean the hotel is a pool. Use 'has'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We ___ two big bags and one small bag.",
+   "options": [
+    "has",
+    "are",
+    "having",
+    "have"
+   ],
+   "answer": "D",
+   "why": "With 'we', the right word is 'have', to say what we carry or own.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'we', use 'have'.",
+    "B": "'are two big bags' would mean we are bags. Use 'have'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Did you has your ticket when the TT came?",
+   "options": [
+    "Did",
+    "you",
+    "has",
+    "ticket"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so after it we always say 'have': Did you have...?",
+   "wrong": {
+    "A": "'Did' is fine: the TT came in the past. Check the word after you.",
+    "B": "'you' is fine: it is the person we ask. Look at the word after it.",
+    "D": "'ticket' is fine: it is what you had. Look at the word before your."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Last summer, the bus to Ooty ___ no AC, so the trip was hot.",
+   "options": [
+    "has",
+    "had",
+    "have"
+   ],
+   "answer": "B",
+   "why": "'Last summer' shows the past, and in the past every person or thing takes 'had'.",
+   "wrong": {
+    "A": "'has' is for now. 'Last summer' is the past, so use 'had'.",
+    "C": "'have' is for now, and for 'I', 'you', 'we', 'they'. Here it is the bus, last summer."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does this train has a pantry car?",
+    "Is this train having a pantry car?",
+    "Does this train have a pantry car?"
+   ],
+   "answer": "C",
+   "why": "The train is one thing ('it'), so we ask with 'Does', and after 'Does' we always say 'have'.",
+   "wrong": {
+    "A": "'Does ... has' marks 'it' twice. After 'Does', always say 'have'.",
+    "B": "'is having' is not used for what a train contains. Ask with 'Does' ... 'have'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? Both my sisters has a seat on the same bus.",
+   "options": [
+    "Both",
+    "sisters",
+    "has",
+    "seat"
+   ],
+   "answer": "C",
+   "why": "'Both my sisters' are two people ('they'), so we use 'have'.",
+   "wrong": {
+    "A": "'Both' is fine: it shows there are two sisters. Check the word after sisters.",
+    "B": "'sisters' is fine: there are two of them. Look at the word after it.",
+    "D": "'seat' is fine: each sister has one seat. Look at the word after sisters."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence talks about a trip in the past?",
+   "options": [
+    "We had a great trip to Kerala.",
+    "We will have a great trip to Kerala.",
+    "We are having a great trip to Kerala."
+   ],
+   "answer": "A",
+   "why": "'had' is the past form of 'have', so this sentence tells us the trip is over.",
+   "wrong": {
+    "B": "'will have' talks about the future, a trip that hasn't happened yet.",
+    "C": "'are having' means the trip is going on now, not in the past."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I ___ only 200 rupees in my wallet.",
+   "options": [
+    "has",
+    "am",
+    "have"
+   ],
+   "answer": "C",
+   "why": "The person is 'I', and with 'I' we always use 'have'.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "B": "'am' says who or where you are. To say what you own, use 'have'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My sister ___ a savings account in the post office.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "My sister is one person ('she'), so we use 'has' to say what she owns.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. My sister is 'she', so use 'has'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? This shop have good prices on school bags.",
+   "options": [
+    "shop",
+    "have",
+    "good",
+    "bags"
+   ],
+   "answer": "B",
+   "why": "This shop is one place ('it'), so we use 'has'.",
+   "wrong": {
+    "A": "'shop' is fine: it is the place we talk about. Check the word after it.",
+    "C": "'good' is fine: it describes the prices. Look at the word after shop.",
+    "D": "'bags' is fine: there are many bags. Look at the word after shop."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "We ___ enough money for a new fridge last year.",
+   "options": [
+    "didn't had",
+    "doesn't have",
+    "don't have",
+    "didn't have"
+   ],
+   "answer": "D",
+   "why": "'Last year' shows the past, so the 'not' word is 'didn't', and after it we always say 'have'.",
+   "wrong": {
+    "A": "'didn't had' marks the past twice. After 'didn't', say 'have'.",
+    "B": "'doesn't' is for 'he', 'she', 'it', and for now. Here it is we, last year.",
+    "C": "'don't' is for now. 'Last year' is the past, so use 'didn't'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "___ Meera have a credit card?",
+   "options": [
+    "Do",
+    "Does",
+    "Has"
+   ],
+   "answer": "B",
+   "why": "Meera is one person ('she'), so the question starts with 'Does', and then 'have'.",
+   "wrong": {
+    "A": "'Do' is for 'I', 'you', 'we', 'they'. Meera is 'she', so use 'Does'.",
+    "C": "'Has Meera have' uses 'has' and 'have' together. Start with 'Does'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Joseph is having two bank accounts.",
+    "Joseph has two bank accounts.",
+    "Joseph have two bank accounts."
+   ],
+   "answer": "B",
+   "why": "Joseph is one person ('he'), and owning doesn't take the '-ing' form, so we say 'has'.",
+   "wrong": {
+    "A": "'is having' is not used for owning things. For owning, say 'has'.",
+    "C": "'have' is for 'I', 'you', 'we', 'they'. Joseph is 'he', so use 'has'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "All the phones in this shop ___ a one-year warranty.",
+   "options": [
+    "have",
+    "has",
+    "is having"
+   ],
+   "answer": "A",
+   "why": "The subject is all the phones, more than one ('they'), not the shop, so we use 'have'.",
+   "wrong": {
+    "B": "'has' fits 'this shop', but the subject is the phones, which are many.",
+    "C": "'is having' is not used for what something comes with. And the phones are many."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Everybody in my family have a UPI app on their phone.",
+   "options": [
+    "Everybody",
+    "family",
+    "have",
+    "phone"
+   ],
+   "answer": "C",
+   "why": "'Everybody' means each single person, so it works like 'he' or 'she' and takes 'has'.",
+   "wrong": {
+    "A": "'Everybody' is fine as the subject. But it works like 'he' or 'she', so check 'have'.",
+    "B": "'family' is fine: it says whose family. Look at the word after it.",
+    "D": "'phone' is fine: it is where the app is. Look at the word after family."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I ___ a headache today.",
+   "options": [
+    "has",
+    "am",
+    "have"
+   ],
+   "answer": "C",
+   "why": "The person is 'I', and we use 'have' for illness and pain: I have a headache.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'I', use 'have'.",
+    "B": "'am a headache' would mean you are the headache. For pain, use 'have'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "My grandmother ___ a bad cough.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "A",
+   "why": "My grandmother is one person ('she'), and we use 'has' for illness.",
+   "wrong": {
+    "B": "'have' is for 'I', 'you', 'we', 'they'. My grandmother is 'she', so use 'has'.",
+    "C": "'is a bad cough' would mean she is the cough. For illness, use 'has'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "We ___ a yoga class at 6 every morning.",
+   "options": [
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "B",
+   "why": "With 'we', the right word is 'have', and we use it for things on our timetable.",
+   "wrong": {
+    "A": "'has' is for 'he', 'she', 'it'. With 'we', use 'have'.",
+    "C": "'are a yoga class' would mean we are the class. Use 'have'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? My brother have a gym membership, but he never goes.",
+   "options": [
+    "brother",
+    "have",
+    "gym",
+    "goes"
+   ],
+   "answer": "B",
+   "why": "My brother is one person ('he'), so we use 'has'.",
+   "wrong": {
+    "A": "'brother' is fine: he is the person we talk about. Check the word after him.",
+    "C": "'gym' is fine: it says what kind of membership. Look at the word before a.",
+    "D": "'goes' is fine: he is one person, so go gets '-es'. Look at the word after brother."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Ananya ___ a fever last night, but she is better now.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "had"
+   ],
+   "answer": "D",
+   "why": "'Last night' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'has' is for now. The fever was last night, and now she is better.",
+    "B": "'have' is for now, and for 'I', 'you', 'we', 'they'. Here it is Ananya, last night.",
+    "C": "'having' can't stand alone. For the past, use 'had'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I doesn't have time for breakfast on weekdays.",
+    "I don't has time for breakfast on weekdays.",
+    "I don't have time for breakfast on weekdays."
+   ],
+   "answer": "C",
+   "why": "With 'I', the 'not' word is 'don't', and after 'don't' we always say 'have'.",
+   "wrong": {
+    "A": "'doesn't' is for 'he', 'she', 'it'. With 'I', use 'don't'.",
+    "B": "'has' never comes after 'don't'. After 'don't', always say 'have'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Did the doctor had any advice for your back pain?",
+   "options": [
+    "Did",
+    "doctor",
+    "had",
+    "advice"
+   ],
+   "answer": "C",
+   "why": "'Did' already shows the past, so after it we always say 'have': Did the doctor have...?",
+   "wrong": {
+    "A": "'Did' is fine: it starts a question about the past. Check the word after doctor.",
+    "B": "'doctor' is fine: 'he' or 'she' is the person we ask about. Look at the next word.",
+    "D": "'advice' is fine: it is what the doctor gave. Look at the word after doctor."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Both my parents ___ high blood pressure, so we eat less salt.",
+   "options": [
+    "has",
+    "are having",
+    "have"
+   ],
+   "answer": "C",
+   "why": "'Both my parents' are two people ('they'), so we use 'have' for an illness.",
+   "wrong": {
+    "A": "'has' is for one person. Both my parents are two people.",
+    "B": "'are having' is not used for an illness someone lives with. Say 'have'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My uncle ___ five cows and two buffaloes.",
+   "options": [
+    "have",
+    "is",
+    "having",
+    "has"
+   ],
+   "answer": "D",
+   "why": "My uncle is one person ('he'), so we use 'has' to say what he owns.",
+   "wrong": {
+    "A": "'have' is for 'I', 'you', 'we', 'they'. My uncle is 'he', so use 'has'.",
+    "B": "'is' says who or where someone is. To say what he owns, use 'has'.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers ___ a new tractor for the whole village.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "A",
+   "why": "'The farmers' means more than one person ('they'), so we use 'have'.",
+   "wrong": {
+    "B": "'has' is for one person. The farmers are more than one.",
+    "C": "'having' can't stand alone, and owning doesn't take the '-ing' form."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? Our village have a school and a small hospital.",
+   "options": [
+    "village",
+    "have",
+    "school",
+    "hospital"
+   ],
+   "answer": "B",
+   "why": "Our village is one place ('it'), so we use 'has'.",
+   "wrong": {
+    "A": "'village' is fine: it is one place. So check the word after it.",
+    "C": "'school' is fine: it is one thing the village has. Look at the word after village.",
+    "D": "'hospital' is fine: it is another thing the village has. Look at the word after village."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Last year the farmers ___ a good wheat crop.",
+   "options": [
+    "have",
+    "had",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Last year' shows the past, and in the past every person takes 'had'.",
+   "wrong": {
+    "A": "'have' is for now. 'Last year' is the past, so use 'had'.",
+    "C": "'has' is for one person, and for now. Here it is the farmers, last year."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Our well ___ much water in May.",
+   "options": [
+    "don't have",
+    "doesn't has",
+    "not have",
+    "doesn't have"
+   ],
+   "answer": "D",
+   "why": "Our well is one thing ('it'), so the 'not' word is 'doesn't', and after it we say 'have'.",
+   "wrong": {
+    "A": "'don't' is for 'I', 'you', 'we', 'they'. The well is 'it', so use 'doesn't'.",
+    "B": "'doesn't has' marks 'it' twice. After 'doesn't', always say 'have'.",
+    "C": "'not' can't work alone before 'have'. Use 'doesn't': 'doesn't have'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Does the farmers have enough seeds?",
+    "Do the farmers has enough seeds?",
+    "Do the farmers have enough seeds?"
+   ],
+   "answer": "C",
+   "why": "The farmers are more than one ('they'), so we ask with 'Do', and then 'have'.",
+   "wrong": {
+    "A": "'Does' is for one person. The farmers are more than one.",
+    "B": "'has' never comes after 'Do'. After 'Do', always say 'have'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence talks about the past?",
+   "options": [
+    "My grandfather had ten goats.",
+    "My grandfather has ten goats.",
+    "My grandfather is having ten goats."
+   ],
+   "answer": "A",
+   "why": "'had' is the past form of 'has', so this sentence tells us about a time that is over.",
+   "wrong": {
+    "B": "'has' tells us what he owns now, not in the past.",
+    "C": "'is having' is not used for owning animals. And it doesn't show the past."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Each house in our village ___ its own toilet now.",
+   "options": [
+    "have",
+    "has",
+    "are having"
+   ],
+   "answer": "B",
+   "why": "'Each house' means every single house, one at a time, so it works like 'it' and takes 'has'.",
+   "wrong": {
+    "A": "'have' sounds right for many houses, but 'each house' works like 'it': 'has'.",
+    "C": "'are having' is not used for what a house 'contains'. Say 'has'."
+   }
+  }
+ ]
+}

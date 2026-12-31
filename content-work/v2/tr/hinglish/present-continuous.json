@@ -1,0 +1,842 @@
+{
+ "title": "Present Continuous: abhi ho raha hai",
+ "lesson": {
+  "1": "Jo kaam abhi, bolte waqt ho raha hai, uske liye present continuous lagate hain. Clue words: 'now', 'right now', 'at the moment', 'Look!', 'Listen!' Look! Riya is dancing.",
+  "2": "Jo kaam abhi ke aas-paas thode time ke liye chal raha hai, uske liye bhi ise lagate hain, chahe woh isi second na ho raha ho: I am staying with my aunt this week. Imran is learning to drive these days.",
+  "3": "Ise do hisson se banate hain: pehle 'am', 'is' ya 'are', phir action word par '-ing'. I ke saath 'am', he, she, it ya ek insaan ke saath 'is', aur you, we, they ke saath 'are'. Dono hisse zaroori hain: 'She is reading', 'She reading' ya 'She is read' nahin.",
+  "4": "I ke saath am, he, she, Riya ke saath is, you, we, they ke saath are, phir cooking, reading, waiting jaisa -ing word: They are waiting for the metro.",
+  "5": "Spelling dhyaan se likho. Aakhir ka chup 'e' hata do: 'make' se 'making', 'write' se 'writing'. Ek vowel aur ek consonant par khatam hone wale chhote words ka aakhri letter double hota hai: 'sit' se 'sitting', 'swim' se 'swimming'. 'ie' ban jaata hai 'y': 'lie' se 'lying'.",
+  "6": "Not ke liye isn't / aren't, sawaal ke liye Is / Are / Am pehle; playing, eating, going ka -ing bana rehta hai: Why are you laughing?",
+  "7": "Dekho! Riya naach rahi hai.",
+  "8": "Hum abhi cricket match dekh rahe hain.",
+  "9": "Arjun padh nahin raha hai. Woh apne phone par game khel raha hai.",
+  "10": "Meri behen is mahine hostel mein reh rahi hai.",
+  "11": "Mann, feelings aur kisi cheez ke maalik hone wale words action nahin hote, isliye inpar aam taur par '-ing' nahin lagta: 'know', 'understand', 'believe', 'like', 'hate', 'want', 'need', 'own', 'belong', 'cost', aur 'have' jab uska matlab 'paas hona' ho. 'I know him' bolo, 'I am knowing him' nahin.",
+  "12": "'-ing' abhi ke liye ya aajkal ke liye hai, aadaton ke liye nahin. 'I am going to the gym now', lekin 'I go to the gym every day'. Aur 'am', 'is' ya 'are' mat bhoolo: 'I am eating' bolo, 'I eating' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'Look!' batata hai ki kaam abhi ho raha hai, aur baby ek bachcha hai, isliye 'is sleeping'.",
+   "wrong": {
+    "A": "'sleeps' aadat ya hamesha sach baat ke liye hai. 'Look!' ka matlab hai abhi.",
+    "C": "'sleep' mein na 'is' hai na '-ing'. Abhi ke liye 'is sleeping' bolo."
+   }
+  },
+  "2": {
+   "why": "'Right now' yaani isi pal, aur I ke saath 'am' aur '-ing' form lagta hai: 'am doing'.",
+   "wrong": {
+    "B": "'do' aadat ke liye hai (I do it every day). 'Right now' ke liye 'am doing'.",
+    "C": "'does' he, she, it ke liye hai aur aadat batata hai. I ke saath, abhi: 'am doing'.",
+    "D": "'is' he, she, it ke liye hai. I ke saath 'am' lagao: 'am doing'."
+   }
+  },
+  "3": {
+   "why": "'At the moment' yaani abhi, aur Riya aur Meena do log (they) hain, isliye 'are playing'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Riya aur Meena do hain, isliye 'are'.",
+    "B": "'play' aadat ke liye hai. 'At the moment' yaani abhi: 'are playing'.",
+    "D": "'playing' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "4": {
+   "why": "'is' ke baad '-ing' form chahiye. 'Swim' ek vowel aur ek consonant ('i', 'm') par khatam hota hai, isliye 'm' double hota hai.",
+   "wrong": {
+    "A": "'swims' mein aadat wala '-s' hai. 'is' ke baad '-ing' form chahiye.",
+    "B": "'swiming' mein sirf ek 'm' hai. 'Swim' jaise chhote words ka aakhri letter double hota hai: 'swimming'."
+   }
+  },
+  "5": {
+   "why": "'Please be quiet' batata hai ki Dadi isi waqt sun rahi hain. Dadi she hain, isliye 'is listening'.",
+   "wrong": {
+    "A": "'listens' aadat ke liye hai. Chup rehne ko isliye kaha kyunki woh abhi sun rahi hain.",
+    "C": "'listen' mein na 'is' hai na '-ing'. Dadi ek insaan hain: 'is listening'."
+   }
+  },
+  "6": {
+   "why": "Dono hisse chahiye: 'is', phir '-ing' form. 'Write' ka aakhri 'e' '-ing' se pehle hat jaata hai: 'writing'.",
+   "wrong": {
+    "A": "'is write' mein '-ing' nahin hai. 'is' ke baad '-ing' form lagao: 'writing'.",
+    "B": "'She writing' mein 'is' nahin hai. English mein '-ing' word se pehle 'is' chahiye.",
+    "D": "'writeing' mein 'e' reh gaya. Chup 'e' wale words '-ing' se pehle e hata dete hain."
+   }
+  },
+  "7": {
+   "why": "They yaani ek se zyada log, aur they ke saath 'are' lagta hai: They are waiting.",
+   "wrong": {
+    "B": "'waiting' theek hai: yahan '-ing' form sahi hai. Usse pehle wala word dekho.",
+    "C": "'for' theek hai: wait ke saath for aata hai. 'They' ke baad wala word check karo.",
+    "D": "'metro' theek hai: woh isi ka wait kar rahe hain. 'They' ke baad wala word dekho."
+   }
+  },
+  "8": {
+   "why": "'Coming' '-ing' word hai aur person you hai, isliye sawaal 'Are' se shuru hota hai: Are you coming?",
+   "wrong": {
+    "B": "'Is' he, she, it ke liye hai. You ke saath 'Are' lagao.",
+    "C": "'Do' 'coming' jaise '-ing' word ke saath nahin aata. 'Are' lagao.",
+    "D": "'Am' sirf I ke liye hai. You ke saath 'Are' lagao."
+   }
+  },
+  "9": {
+   "why": "'Kha raha hoon' abhi ho raha hai, isliye 'am' aur '-ing' form chahiye: I am eating.",
+   "wrong": {
+    "A": "'I eat' aadat ke liye hai (main khata hoon). Yeh abhi ho raha hai.",
+    "B": "'I eating' mein 'am' nahin hai. Aakhir wala 'hoon' English mein 'am' hai.",
+    "C": "'am eat' mein '-ing' nahin hai. 'am' ke baad '-ing' form lagao: 'eating'."
+   }
+  },
+  "10": {
+   "why": "'At the moment' yaani abhi, aur 'is not' ke baad '-ing' form chahiye: 'is not watching'.",
+   "wrong": {
+    "A": "'Riya' theek hai: kaam karne wali wahi hai. 'not' ke baad wala action word dekho.",
+    "B": "'is' Riya ke liye theek hai, woh ek insaan hai. 'not' ke baad wala word dekho.",
+    "D": "'moment' theek hai: 'at the moment' yaani abhi. Action word check karo."
+   }
+  },
+  "11": {
+   "why": "'Understand' mann ki baat hai, action nahin, isliye '-ing' nahin lagta. I aur 'not' ke saath: 'don't understand'.",
+   "wrong": {
+    "A": "'understand' mann ki baat hai, chalta hua action nahin, isliye '-ing' nahin lagate.",
+    "C": "'not' akela action word se pehle kaam nahin karta. 'understand' se pehle 'don't' lagao."
+   }
+  },
+  "12": {
+   "why": "Sawaal mein 'are' you se pehle aata hai, aur action word par '-ing' lagta hai: Why are you laughing?",
+   "wrong": {
+    "A": "Hindi mein sawaal mein bhi order wahi rehta hai, par English mein 'are' you se pehle aata hai.",
+    "C": "'are you laugh' mein '-ing' nahin hai. 'are' you ke baad 'laughing' bolo.",
+    "D": "'do' '-ing' word ke saath nahin aata. 'are' lagao: 'are you laughing'."
+   }
+  },
+  "13": {
+   "why": "'Listen!' batata hai ki yeh abhi ho raha hai. Somebody ek insaan hai, isliye 'is knocking'.",
+   "wrong": {
+    "B": "'knocks' aadat ke liye hai. 'Listen!' yaani yeh isi waqt ho raha hai.",
+    "C": "'knock' mein na 'is' hai na '-ing'. Abhi ke liye 'is knocking' bolo."
+   }
+  },
+  "14": {
+   "why": "'Usually' uski aadat hai, par 'today' alag hai, sirf abhi ke liye, isliye 'is taking'.",
+   "wrong": {
+    "A": "'takes' aadat ke liye hai. 'Today' batata hai ki aaj roz se kuch alag hai.",
+    "C": "'take' mein na 'is' hai na '-ing'. Riya she hai: 'is taking'."
+   }
+  },
+  "15": {
+   "why": "'Nahin khel rahe hain' abhi ki baat hai, isliye 'are not' aur '-ing' form: 'are not playing'.",
+   "wrong": {
+    "A": "'do not play' aadat ki baat hai (ve nahin khelte). Yeh abhi ki baat hai.",
+    "B": "'They not playing' mein 'are' nahin hai. Aakhir ka 'hain' yahan 'are' hai.",
+    "D": "'are not play' mein '-ing' nahin hai. 'are not' ke baad 'playing' bolo."
+   }
+  },
+  "16": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai, aur milk ek cheez (it) hai, isliye 'is boiling'.",
+   "wrong": {
+    "B": "'boils' baar-baar hone wali baat ke liye hai. 'Look!' yaani abhi.",
+    "C": "'boil' mein na 'is' hai na '-ing'. The milk it hai: 'is boiling'."
+   }
+  },
+  "17": {
+   "why": "'Right now' yaani isi pal, aur Meera aur uski behen do log hain, isliye 'are making'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Meera aur uski behen do hain, isliye 'are'.",
+    "B": "'making' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "18": {
+   "why": "'Cut' chhota word hai jo ek vowel aur ek consonant ('u', 't') par khatam hota hai, isliye 't' double hota hai: 'cutting'.",
+   "wrong": {
+    "A": "'am' I ke saath theek hai. '-ing' wale word ki spelling dekho.",
+    "C": "'onions' theek hai: main yahi kaat raha hoon. '-ing' wale word ki spelling check karo.",
+    "D": "'biryani' theek hai: main yahi bana raha hoon. '-ing' wala word dekho."
+   }
+  },
+  "19": {
+   "why": "Sawaal mein 'adding' hai, ek '-ing' word, aur Ammi ek insaan hain, isliye 'Is' se shuru karte hain.",
+   "wrong": {
+    "A": "'Are' you, we, they ke liye hai. Ammi she hain, isliye 'Is' lagao.",
+    "B": "'Does' simple action word ke saath aata hai (Does she add?). 'adding' ke saath 'Is' lagao."
+   }
+  },
+  "20": {
+   "why": "Cooker ek cheez (it) hai, aur 'now' ke liye 'is' aur '-ing' form chahiye: 'is whistling'.",
+   "wrong": {
+    "A": "'whistling' se pehle 'is' chahiye. Akela yeh action word nahin ban sakta.",
+    "B": "'is whistle' mein '-ing' nahin hai. 'is' ke baad 'whistling' lagao.",
+    "C": "'are' ek se zyada ke liye hai. Cooker ek cheez hai, isliye 'is'."
+   }
+  },
+  "21": {
+   "why": "'Now' isi pal ko batata hai, isliye 'not' 'is' ke saath aata hai, phir '-ing' form: Priya isn't cutting.",
+   "wrong": {
+    "A": "'doesn't cut' ka matlab hai woh aadatan kabhi nahin kaatti. Yahan abhi ki baat hai.",
+    "B": "'not cutting' mein 'is' nahin hai. 'isn't cutting' bolo."
+   }
+  },
+  "22": {
+   "why": "'This week because his mother is away' thode time ki baat batata hai, hamesha ki nahin, isliye 'is cooking'.",
+   "wrong": {
+    "A": "'cooks every night' aadat hai, jo woh hamesha karta hai.",
+    "C": "'cooked last night' beete time ki ek baat hai jo khatam ho chuki."
+   }
+  },
+  "23": {
+   "why": "'Like' ek feeling hai, chalta hua action nahin, isliye '-ing' nahin lagta. Imran he hai: 'likes'.",
+   "wrong": {
+    "A": "'is liking' feeling par '-ing' laga raha hai. 'Like' aam taur par simple rehta hai: 'likes'.",
+    "B": "'liking' akela action word nahin ban sakta, aur yahan 'like' par '-ing' nahin lagta."
+   }
+  },
+  "24": {
+   "why": "'Right now' batata hai ki yeh isi pal ho raha hai, aur my phone it hai, isliye 'is downloading'.",
+   "wrong": {
+    "B": "'downloads' baar-baar hone wale kaam ke liye hai. 'Right now' ke liye 'is downloading'.",
+    "C": "'download' mein na 'is' hai na '-ing'. My phone it hai: 'is downloading'."
+   }
+  },
+  "25": {
+   "why": "'At the moment' yaani abhi, aur I ke saath 'am' aur '-ing' form lagta hai: 'am typing'.",
+   "wrong": {
+    "B": "'is' he, she, it ke liye hai. I ke saath 'am' lagao.",
+    "C": "'typing' se pehle 'am' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "26": {
+   "why": "Robot ek cheez (it) hai, isliye 'is' lagta hai: the robot is moving.",
+   "wrong": {
+    "A": "'robot' theek hai: kaam yahi kar raha hai. Iske baad wala word dekho.",
+    "C": "'moving' theek hai: 'move' ka 'e' '-ing' se pehle hat jaata hai. Usse pehle wala word dekho.",
+    "D": "'boxes' theek hai: 'robot' inhi ko move kar raha hai. robot ke baad wala word check karo."
+   }
+  },
+  "27": {
+   "why": "'These days' batata hai ki abhi ke aas-paas kuch time se kuch chal raha hai, isliye 'is learning'.",
+   "wrong": {
+    "A": "'learns' regular aadat ya fact ke liye hai. 'These days' abhi chal rahi baat batata hai.",
+    "B": "'learn' mein na 'is' hai na '-ing'. My brother he hai: 'is learning'."
+   }
+  },
+  "28": {
+   "why": "The students ek se zyada hain, aur 'using' '-ing' word hai, isliye sawaal 'Are' se shuru hota hai.",
+   "wrong": {
+    "B": "'Is' ek insaan ya cheez ke liye hai. Students kai hain, isliye 'Are' lagao.",
+    "C": "'Do' simple action word ke saath aata hai (Do they use?). 'using' ke saath 'Are' se poochho."
+   }
+  },
+  "29": {
+   "why": "Abhi ki baat mein 'not' ho to not ko 'is' ke baad rakho, phir '-ing' form: Aarav is not charging.",
+   "wrong": {
+    "A": "'not charging' mein 'is' nahin hai. Aarav he hai: 'is not charging'.",
+    "B": "'is not charge' mein '-ing' nahin hai. 'is not' ke baad 'charging' lagao.",
+    "C": "'does not' '-ing' word ke saath nahin aata. 'is not' lagao."
+   }
+  },
+  "30": {
+   "why": "'Need' ka matlab hai kisi cheez ki zaroorat, chalta hua action nahin, isliye '-ing' nahin: Sana needs a new charger.",
+   "wrong": {
+    "B": "'charger' theek hai: use yahi chahiye. 'Sana' ke baad wala action word dekho.",
+    "C": "'old' theek hai: yeh uske charger ke baare mein batata hai. 'Sana' ke baad wala action word dekho.",
+    "D": "'working' theek hai: machine abhi kaam nahin kar rahi, isliye '-ing'. 'needing' ko dekho."
+   }
+  },
+  "31": {
+   "why": "'is paying' mein 'is' aur '-ing' form hai, isliye yeh batata hai ki kaam abhi, bolte waqt ho raha hai.",
+   "wrong": {
+    "A": "'uses' aur 'every bill' aadat batate hain, yeh pal nahin.",
+    "B": "'paid' aur 'yesterday' beete time ki ek khatam ho chuki baat hai."
+   }
+  },
+  "32": {
+   "why": "'Right now' batata hai ki yeh isi pal ho raha hai, aur manager ek insaan hai: 'is interviewing'.",
+   "wrong": {
+    "A": "'interviews' aadat ya kisi ke kaam ke liye hai. 'Right now' ke liye 'is interviewing'.",
+    "B": "'interview' mein na 'is' hai na '-ing'. Manager ek insaan hai: 'is interviewing'."
+   }
+  },
+  "33": {
+   "why": "'Now' isi pal ko batata hai, aur we yaani ek se zyada log, isliye 'are waiting'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. We ke saath 'are' lagao.",
+    "C": "'am' sirf I ke liye hai. We ke saath 'are' lagao."
+   }
+  },
+  "34": {
+   "why": "'am' ke baad '-ing' form chahiye, aur 'this week' abhi chal rahi baat batata hai: I am preparing.",
+   "wrong": {
+    "A": "'am' I ke saath theek hai. Iske baad wala action word dekho.",
+    "C": "'HR' theek hai: yeh batata hai kaunsa round. 'am' ke baad wala action word dekho.",
+    "D": "'week' theek hai: 'this week' abhi chal rahi baat batata hai. Action word check karo."
+   }
+  },
+  "35": {
+   "why": "'These days' batata hai ki abhi ke aas-paas thode time se kuch chal raha hai, isliye I ke saath 'am doing'.",
+   "wrong": {
+    "B": "'do' regular aadaton ke liye hai. Jo course abhi beech mein chal raha hai, uske liye 'am doing'.",
+    "C": "'does' he, she, it ke liye hai. I ke saath 'am doing' bolo."
+   }
+  },
+  "36": {
+   "why": "'Leaving' '-ing' word hai aur person you hai, isliye sawaal mein 'are' aata hai: Why are you leaving?",
+   "wrong": {
+    "A": "'do' simple action word ke saath aata hai (Why do you leave?). 'leaving' ke saath 'are' lagao.",
+    "B": "'is' he, she, it ke liye hai. You ke saath 'are' lagao."
+   }
+  },
+  "37": {
+   "why": "Joseph ek insaan hai, isliye 'is' lagta hai, phir '-ing' form: 'is answering'.",
+   "wrong": {
+    "A": "'answering' se pehle 'is' chahiye. Akela yeh action word nahin ban sakta.",
+    "B": "'is answer' mein '-ing' nahin hai. 'is' ke baad 'answering' lagao.",
+    "D": "'are' you, we, they ke liye hai. Joseph he hai, isliye 'is' lagao."
+   }
+  },
+  "38": {
+   "why": "'Believe' ka matlab hai aap kya sochte ho, chalta hua action nahin, isliye '-ing' nahin. I ke saath: 'believe'.",
+   "wrong": {
+    "A": "'am believing' soch par '-ing' laga raha hai. 'Believe' aam taur par simple rehta hai.",
+    "B": "'believing' akela action word nahin ban sakta. I ke saath bas 'believe' bolo."
+   }
+  },
+  "39": {
+   "why": "'Sit' chhota word hai jo ek vowel aur ek consonant ('i', 't') par khatam hota hai, isliye 't' double hota hai: 'sitting'.",
+   "wrong": {
+    "A": "'is' Ananya ke liye theek hai, woh ek insaan hai. Agle word ki spelling check karo.",
+    "C": "'waiting' theek hai: 'wait' mein do vowels ('ai') hain, isliye 't' double nahin hota. 'siting' ko dekho.",
+    "D": "'reading' theek hai: 'read' mein do vowels ('ea') hain, isliye kuch double nahin hota. 'siting' ko dekho."
+   }
+  },
+  "40": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai, aur ice ek cheez (it) hai, isliye 'is melting'.",
+   "wrong": {
+    "B": "'melts' fact ke liye hai (ice garmi mein pighalti hai). 'Look!' yaani abhi.",
+    "C": "'melt' mein na 'is' hai na '-ing'. The ice it hai: 'is melting'."
+   }
+  },
+  "41": {
+   "why": "The students ek se zyada hain, aur 'right now' yaani isi pal, isliye 'are watering'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Students kai hain, isliye 'are' lagao.",
+    "B": "'watering' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "42": {
+   "why": "Rocket ek cheez (it) hai, isliye 'is' lagta hai: the rocket is standing.",
+   "wrong": {
+    "A": "'rocket' theek hai: baat isi ki ho rahi hai. Iske baad wala word dekho.",
+    "C": "'standing' theek hai: abhi ke liye '-ing' form sahi hai. Usse pehle wala word dekho.",
+    "D": "'pad' theek hai: launch pad par hi 'rocket' khade hote hain. rocket ke baad wala word check karo."
+   }
+  },
+  "43": {
+   "why": "'Raining' '-ing' word hai aur it ek cheez hai, isliye 'Is' se poochhte hain: Is it raining?",
+   "wrong": {
+    "A": "'Does' simple action word ke saath aata hai (Does it rain?). 'raining' ke saath 'Is' lagao.",
+    "B": "'Are' you, we, they ke liye hai. It ke saath 'Is' lagao."
+   }
+  },
+  "44": {
+   "why": "'This week' abhi thode time ke liye chal rahi baat batata hai, aur our class it hai: 'is learning'.",
+   "wrong": {
+    "A": "'learns' aadat ya fact ke liye hai. 'This week' abhi ka chhota samay batata hai.",
+    "C": "'learning' se pehle 'is' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "45": {
+   "why": "The scientists ek se zyada hain, isliye 'not' 'are' ke saath aata hai, phir '-ing' form: 'aren't using'.",
+   "wrong": {
+    "B": "'isn't' ek insaan ya cheez ke liye hai. Scientists kai hain: 'aren't'.",
+    "C": "'don't' '-ing' word ke saath nahin aata. 'aren't' lagao.",
+    "D": "'not using' mein 'are' nahin hai. 'aren't using' bolo."
+   }
+  },
+  "46": {
+   "why": "'boils' par '-ing' nahin hai, isliye yeh hamesha sach rehne wala fact batata hai. Baaki do is pal ki baat hain.",
+   "wrong": {
+    "A": "'is boiling' abhi is bartan ka paani dikhata hai, hamesha ka fact nahin.",
+    "C": "'is getting hot now' is pal ki baat hai, hamesha sach rehne wali nahin."
+   }
+  },
+  "47": {
+   "why": "'Know' mann mein rehne wali baat hai, ek state, action nahin, isliye '-ing' nahin: Riya knows.",
+   "wrong": {
+    "B": "'names' theek hai: use yahi pata hain. 'Riya' ke baad wala action word dekho.",
+    "C": "'eight' theek hai: planets aath hi hain. Action word dekho.",
+    "D": "'planets' theek hai. 'Riya' ke baad wala action word check karo."
+   }
+  },
+  "48": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai. Kabir ek insaan hai, isliye 'is batting'.",
+   "wrong": {
+    "A": "'bats' aadat ke liye hai. 'Look!' yaani abhi.",
+    "B": "'bat' mein na 'is' hai na '-ing'. Kabir he hai: 'is batting'."
+   }
+  },
+  "49": {
+   "why": "Fans bahut saare log hain, aur 'right now' yaani isi pal, isliye 'are cheering'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Fans bahut log hain, isliye 'are' lagao.",
+    "B": "'cheering' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "50": {
+   "why": "'Run' chhota word hai jo ek vowel aur ek consonant ('u', 'n') par khatam hota hai, isliye 'n' double hota hai: 'running'.",
+   "wrong": {
+    "A": "'bowler' theek hai: kaam wahi kar raha hai. '-ing' wale word ki spelling check karo.",
+    "C": "'bowl' theek hai: 'to' ke baad simple form sahi hai. 'runing' ko dekho.",
+    "D": "'over' theek hai: ek over mein chhe balls hoti hain. '-ing' wala word dekho."
+   }
+  },
+  "51": {
+   "why": "'Watching' '-ing' word hai aur person you hai, isliye sawaal 'Are' se shuru hota hai.",
+   "wrong": {
+    "B": "'Do' simple action word ke saath aata hai (Do you watch?). 'watching' ke saath 'Are' lagao.",
+    "C": "'Is' he, she, it ke liye hai. You ke saath 'Are' lagao."
+   }
+  },
+  "52": {
+   "why": "'Now' isi pal ko batata hai, aur captain ek insaan hai, isliye 'is changing'.",
+   "wrong": {
+    "A": "'changes' aadat ke liye hai. 'Now' ke liye 'is changing'.",
+    "C": "'change' mein na 'is' hai na '-ing'. Captain ek insaan hai: 'is changing'."
+   }
+  },
+  "53": {
+   "why": "Players ek se zyada hain, isliye 'not' 'are' ke saath aata hai, phir '-ing' form: 'aren't playing'.",
+   "wrong": {
+    "A": "'isn't' ek insaan ke liye hai. Players kai hain: 'aren't'.",
+    "B": "'don't' '-ing' word ke saath nahin aata. 'aren't' lagao.",
+    "D": "'not playing' mein 'are' nahin hai. 'aren't playing' bolo."
+   }
+  },
+  "54": {
+   "why": "'Usually' uski aadat hai, par 'today' alag hai aur sirf abhi ke liye, isliye 'is opening'.",
+   "wrong": {
+    "B": "'opens' aadat ke liye hai. 'Today' batata hai ki aaj uski jagah badli hai.",
+    "C": "'open' mein na 'is' hai na '-ing'. Harpreet she hai: 'is opening'."
+   }
+  },
+  "55": {
+   "why": "'Want' ek ichha hai, chalta hua action nahin, isliye '-ing' nahin: our coach wants a big score.",
+   "wrong": {
+    "A": "'coach' theek hai: kuch chahne wala wahi hai. 'is' ke baad wala word dekho.",
+    "C": "'batters' theek hai: hit wahi kar rahe hain. 'wanting' ko dekho.",
+    "D": "'hitting' theek hai: abhi chal raha action '-ing' leta hai. 'wanting' check karo."
+   }
+  },
+  "56": {
+   "why": "'Shh!' batata hai ki woh abhi padh rahi hai, isliye hum chup hain. My roommate she hai: 'is studying'.",
+   "wrong": {
+    "A": "'studies' aadat ke liye hai. 'Shh!' batata hai ki yeh isi waqt ho raha hai.",
+    "B": "'study' mein na 'is' hai na '-ing'. My roommate she hai: 'is studying'."
+   }
+  },
+  "57": {
+   "why": "'Right now' yaani isi pal, aur I ke saath 'am' aur '-ing' form lagta hai: 'am sitting'.",
+   "wrong": {
+    "B": "'is' he, she, it ke liye hai. I ke saath 'am' lagao.",
+    "C": "'sitting' se pehle 'am' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "58": {
+   "why": "Imran aur Joseph do log (they) hain, isliye 'are' lagta hai: Imran and Joseph are working.",
+   "wrong": {
+    "A": "'Imran' theek hai: kaam karne wale do logon mein se ek wahi hai. 'Joseph' ke baad wala word dekho.",
+    "C": "'working' theek hai: '-ing' form sahi hai. Usse pehle wala word dekho.",
+    "D": "'library' theek hai: yeh jagah batata hai. 'Joseph' ke baad wala word check karo."
+   }
+  },
+  "59": {
+   "why": "'Today' sirf aaj ka din batata hai, isliye 'not' 'is' ke saath aata hai, phir '-ing' form: 'isn't serving'.",
+   "wrong": {
+    "A": "'doesn't' '-ing' word ke saath nahin aata. 'isn't serving' lagao.",
+    "C": "'not serving' mein 'is' nahin hai. 'isn't serving' bolo."
+   }
+  },
+  "60": {
+   "why": "'Doing' '-ing' word hai aur Lakshmi ek insaan hai, isliye 'is' se poochhte hain: What is Lakshmi doing?",
+   "wrong": {
+    "A": "'does' simple action word ke saath aata hai (What does she do?). 'doing' ke saath 'is' lagao.",
+    "B": "'are' you, we, they ke liye hai. Lakshmi she hai, isliye 'is' lagao."
+   }
+  },
+  "61": {
+   "why": "'This semester' abhi ke aas-paas ka chhota samay hai, isliye I ke saath 'am staying'.",
+   "wrong": {
+    "B": "'I staying' mein 'am' nahin hai. I am staying bolo.",
+    "C": "'am stay' mein '-ing' nahin hai. 'am' ke baad 'staying' lagao.",
+    "D": "'is' he, she, it ke liye hai. I ke saath 'am' lagao."
+   }
+  },
+  "62": {
+   "why": "'is studying' aur 'at the moment' batate hain ki kaam abhi, bolte waqt chal raha hai.",
+   "wrong": {
+    "A": "'studies every evening' aadat hai, abhi ki baat nahin.",
+    "C": "'studied last night' beete time ki ek baat hai jo khatam ho chuki."
+   }
+  },
+  "63": {
+   "why": "'Belong' batata hai ki cheez kiski hai, yeh ek state hai, action nahin, isliye '-ing' nahin: this laptop belongs to Vikram.",
+   "wrong": {
+    "A": "'laptop' theek hai: baat isi ki ho rahi hai. Action word dekho.",
+    "C": "'please' theek hai: yeh request ko polite banata hai. 'belonging' ko dekho.",
+    "D": "'use' theek hai: 'don't' ke baad simple form sahi hai. 'belonging' check karo."
+   }
+  },
+  "64": {
+   "why": "'Now' isi pal ko batata hai, aur Mr. Rao ek insaan (he) hain, isliye 'is talking'.",
+   "wrong": {
+    "A": "'talks' aadat ke liye hai. Woh isi pal busy hain, isliye 'is talking'.",
+    "B": "'talk' mein na 'is' hai na '-ing'. Mr. Rao he hain: 'is talking'."
+   }
+  },
+  "65": {
+   "why": "'This month' abhi ke aas-paas ka chhota samay hai, aur we ek se zyada hain, isliye 'are working'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. We ke saath 'are' lagao.",
+    "C": "'working' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "66": {
+   "why": "'Share' ke aakhir mein chup 'e' hai, aur '-ing' se pehle woh 'e' hat jaata hai: 'sharing'.",
+   "wrong": {
+    "A": "'Fatima' theek hai: kaam wahi kar rahi hai. '-ing' wale word ki spelling check karo.",
+    "C": "'slides' theek hai: woh yahi share kar rahi hai. '-ing' wala word dekho.",
+    "D": "'team' theek hai: slides isi ko mil rahi hain. '-ing' wala word dekho."
+   }
+  },
+  "67": {
+   "why": "Yeh isi pal ki problem hai, aur printer it hai, isliye 'isn't working'.",
+   "wrong": {
+    "B": "'doesn't' '-ing' word ke saath nahin aata. 'isn't working' lagao.",
+    "C": "'not working' mein 'is' nahin hai. 'isn't working' bolo."
+   }
+  },
+  "68": {
+   "why": "Rahul aur Meera do log hain, aur 'staying' '-ing' word hai, isliye 'are' se poochhte hain.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Rahul aur Meera do hain, isliye 'are'.",
+    "B": "'do' simple action word ke saath aata hai (Why do they stay?). 'staying' ke saath 'are' lagao."
+   }
+  },
+  "69": {
+   "why": "'This week' chhota samay hai, aur I ke saath 'am' aur '-ing' form lagta hai: 'am handling'.",
+   "wrong": {
+    "A": "'I handling' mein 'am' nahin hai. I am handling bolo.",
+    "B": "'am handle' mein '-ing' nahin hai. 'am' ke baad 'handling' lagao.",
+    "C": "'is' he, she, it ke liye hai. I ke saath 'am' lagao."
+   }
+  },
+  "70": {
+   "why": "Yahan 'have' ka matlab hai paas hona (maalik hona), yeh state hai, action nahin, isliye '-ing' nahin: she has two laptops.",
+   "wrong": {
+    "A": "'leader' theek hai: baat isi ki ho rahi hai. Action word dekho.",
+    "C": "'using' theek hai: aaj woh ek use kar rahi hai, yeh abhi chal raha action hai. 'having' ko dekho.",
+    "D": "'today' theek hai: yeh time batata hai. 'leader' ke baad wala action word check karo."
+   }
+  },
+  "71": {
+   "why": "Sawaal mein 'is' the client se pehle aata hai, phir not aur '-ing' form: 'is the client not answering'.",
+   "wrong": {
+    "A": "'Why the client is' normal order mein hai. English sawaal mein 'is' pehle aata hai.",
+    "B": "'does' '-ing' word ke saath nahin aata. 'is' lagao.",
+    "C": "'not answer' mein '-ing' nahin hai. 'is' ... not ke baad 'answering' lagao."
+   }
+  },
+  "72": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai, aur actors ek se zyada hain, isliye 'are dancing'.",
+   "wrong": {
+    "A": "'dance' aadat ke liye hai. 'Look!' yaani abhi.",
+    "C": "'is' ek insaan ke liye hai. Actors kai hain, isliye 'are' lagao."
+   }
+  },
+  "73": {
+   "why": "'Right now' yaani isi pal, aur my sister she hai, isliye 'is watching'.",
+   "wrong": {
+    "B": "'are' you, we, they ke liye hai. My sister she hai, isliye 'is' lagao.",
+    "C": "'watches' aadat ke liye hai. 'Right now' ke liye 'is watching'."
+   }
+  },
+  "74": {
+   "why": "Singer ek insaan hai, isliye 'is' lagta hai: the singer is practising.",
+   "wrong": {
+    "A": "'Listen' theek hai: yeh batata hai ki kaam abhi ho raha hai. singer ke baad wala word dekho.",
+    "C": "'practising' theek hai: abhi ke liye '-ing' form sahi hai. Usse pehle wala word dekho.",
+    "D": "'concert' theek hai: yeh batata hai gaana kis liye hai. singer ke baad wala word check karo."
+   }
+  },
+  "75": {
+   "why": "'These days' batata hai ki abhi ke aas-paas kuch time se kuch chal raha hai, isliye we ke saath: 'are watching'.",
+   "wrong": {
+    "A": "'watch' regular aadat ke liye hai. Jo series abhi beech mein chal rahi hai, uske liye 'are watching'.",
+    "B": "'watches' he, she, it ke liye hai aur aadat batata hai. We ke saath: 'are watching'."
+   }
+  },
+  "76": {
+   "why": "Your parents do log hain, aur 'watching' '-ing' word hai, isliye sawaal 'Are' se shuru hota hai.",
+   "wrong": {
+    "A": "'Is' ek insaan ke liye hai. Your parents do hain, isliye 'Are' lagao.",
+    "C": "'Do' simple action word ke saath aata hai (Do they watch?). 'watching' ke saath 'Are' lagao."
+   }
+  },
+  "77": {
+   "why": "'Today' sirf aaj ka din batata hai, aur Tenzin he hai, isliye 'isn't singing'.",
+   "wrong": {
+    "B": "'doesn't' '-ing' word ke saath nahin aata. 'isn't singing' lagao.",
+    "C": "'not singing' mein 'is' nahin hai. 'isn't singing' bolo.",
+    "D": "'isn't sing' mein '-ing' nahin hai. 'isn't' ke baad 'singing' lagao."
+   }
+  },
+  "78": {
+   "why": "'Know' mann mein rehne wali baat hai, ek state, action nahin, isliye '-ing' nahin. I ke saath: 'know'.",
+   "wrong": {
+    "A": "'know' mann ki state hai, chalta hua action nahin, isliye 'am knowing' nahin bolte.",
+    "C": "'knowing' akela action word nahin ban sakta. I ke saath bas 'know' bolo."
+   }
+  },
+  "79": {
+   "why": "'Wave' ke aakhir mein chup 'e' hai, aur '-ing' se pehle woh 'e' hat jaata hai: 'waving'.",
+   "wrong": {
+    "A": "'crowd' theek hai: yeh ek group hai, isliye is iske saath chalta hai. '-ing' wale words dekho.",
+    "B": "'cheering' theek hai: 'cheer' par bas '-ing' lagta hai. Doosra '-ing' word dekho.",
+    "D": "'them' theek hai: iska matlab crowd hai. '-ing' wale words ki spelling check karo."
+   }
+  },
+  "80": {
+   "why": "'Hurry up!' batata hai ki yeh abhi ho raha hai, aur train ek cheez (it) hai, isliye 'is leaving'.",
+   "wrong": {
+    "B": "'leaves' timetable ya aadat ke liye hai. 'Hurry up!' bilkul isi pal ki baat hai.",
+    "C": "'leave' mein na 'is' hai na '-ing'. The train it hai: 'is leaving'."
+   }
+  },
+  "81": {
+   "why": "My parents do log hain, aur 'right now' yaani isi pal, isliye 'are packing'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. My parents do hain, isliye 'are'.",
+    "C": "'packing' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "82": {
+   "why": "I ke saath '-ing' word se pehle hamesha 'am' lagta hai, kabhi 'is' nahin: I am sitting.",
+   "wrong": {
+    "B": "'sitting' theek hai: 'sit' ka 't' '-ing' se pehle double hota hai. I ke baad wala word dekho.",
+    "C": "'window' theek hai: yeh jagah batata hai. I ke baad wala word dekho.",
+    "D": "'bus' theek hai: yeh batata hai main kahan hoon. I ke baad wala word check karo."
+   }
+  },
+  "83": {
+   "why": "'This week' abhi ke aas-paas ka chhota stay batata hai, aur Joseph ek insaan hai, isliye 'is staying'.",
+   "wrong": {
+    "A": "'stays' aadat ya hamesha sach baat ke liye hai. Yeh thode din ka stay hai.",
+    "B": "'stay' mein na 'is' hai na '-ing'. Joseph he hai: 'is staying'."
+   }
+  },
+  "84": {
+   "why": "'Going' '-ing' word hai aur person you hai, isliye sawaal mein 'are' aata hai: Where are you going?",
+   "wrong": {
+    "A": "'do' simple action word ke saath aata hai (Where do you go?). 'going' ke saath 'are' lagao.",
+    "B": "'is' he, she, it ke liye hai. You ke saath 'are' lagao."
+   }
+  },
+  "85": {
+   "why": "Bus ek cheez hai, isliye 'not' 'is' ke baad aata hai, phir '-ing' form: 'is not moving'.",
+   "wrong": {
+    "A": "'not moving' mein 'is' nahin hai. 'is not moving' bolo.",
+    "B": "'does not' '-ing' word ke saath nahin aata. 'is not' lagao.",
+    "C": "'are' ek se zyada ke liye hai. Bus ek cheez hai: 'is'."
+   }
+  },
+  "86": {
+   "why": "'is leaving' aur 'now' batate hain ki kaam isi pal chal raha hai.",
+   "wrong": {
+    "A": "'leaves ... every evening' timetable hai, roz ek jaisa.",
+    "C": "'left ... yesterday' beete time ki ek baat hai jo khatam ho chuki."
+   }
+  },
+  "87": {
+   "why": "'ie' par khatam hone wale words mein '-ing' se pehle ie ban jaata hai 'y': lie se lying, die se dying.",
+   "wrong": {
+    "A": "'Tired' theek hai: yeh batata hai Priya kaisa feel kar rahi hai. '-ing' wale word ki spelling check karo.",
+    "B": "'Priya' theek hai: kaam karne wali wahi hai. '-ing' wala word dekho.",
+    "D": "'bed' theek hai: yeh jagah batata hai. '-ing' wala word dekho."
+   }
+  },
+  "88": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai, aur Dad ek insaan (he) hain, isliye 'is paying'.",
+   "wrong": {
+    "B": "'pays' aadat ke liye hai. 'Look!' yaani abhi.",
+    "C": "'pay' mein na 'is' hai na '-ing'. Dad he hain: 'is paying'."
+   }
+  },
+  "89": {
+   "why": "Shopkeepers ek se zyada hain, aur 'right now' yaani isi pal, isliye 'are changing'.",
+   "wrong": {
+    "A": "'changing' se pehle 'are' chahiye. Akela yeh action word nahin ban sakta.",
+    "B": "'is' ek insaan ke liye hai. Shopkeepers kai hain, isliye 'are' lagao."
+   }
+  },
+  "90": {
+   "why": "Harpreet ek insaan hai, isliye 'is' lagta hai: Harpreet is saving.",
+   "wrong": {
+    "A": "'Harpreet' theek hai: saving wahi kar rahi hai. Uske naam ke baad wala word dekho.",
+    "C": "'money' theek hai: woh yahi bacha rahi hai. 'Harpreet' ke baad wala word check karo.",
+    "D": "'phone' theek hai: woh isi ke liye bacha rahi hai. 'Harpreet' ke baad wala word check karo."
+   }
+  },
+  "91": {
+   "why": "'This month' abhi ke aas-paas ka chhota samay hai, isliye I aur 'not' ke saath 'am not spending'.",
+   "wrong": {
+    "B": "'don't' '-ing' word ke saath nahin aata. I ke saath 'am not' lagao.",
+    "C": "'not spending' mein 'am' nahin hai. 'am not spending' bolo."
+   }
+  },
+  "92": {
+   "why": "The price ek cheez hai, aur 'going' '-ing' word hai, isliye sawaal mein 'is' aata hai.",
+   "wrong": {
+    "B": "'are' ek se zyada ke liye hai. Price ek cheez hai, chahe baad mein tomatoes aaye.",
+    "C": "'does' simple action word ke saath aata hai (Why does it go up?). 'going' ke saath 'is' lagao."
+   }
+  },
+  "93": {
+   "why": "'Right now' ke liye 'is' aur '-ing' form chahiye, aur my brother he hai: 'is buying'.",
+   "wrong": {
+    "A": "'buying' se pehle 'is' chahiye. 'is buying' bolo.",
+    "B": "'is buy' mein '-ing' nahin hai. 'is' ke baad 'buying' lagao.",
+    "C": "'are' you, we, they ke liye hai. My brother he hai: 'is'."
+   }
+  },
+  "94": {
+   "why": "'Cost' daam batata hai, yeh state hai, chalta hua action nahin, isliye '-ing' nahin: this shirt costs.",
+   "wrong": {
+    "A": "'is costing' daam ke liye '-ing' laga raha hai. Daam ek state hai, isliye simple rehta hai: 'costs'.",
+    "C": "'costing' akela action word nahin ban sakta. The shirt it hai: 'costs'."
+   }
+  },
+  "95": {
+   "why": "Sawaal mein 'are' you se pehle aata hai, phir '-ing' form: How much are you paying?",
+   "wrong": {
+    "B": "'you are' normal order mein hai. English sawaal mein 'are' you se pehle aata hai.",
+    "C": "'do' '-ing' word ke saath nahin aata. 'are' lagao.",
+    "D": "'are you pay' mein '-ing' nahin hai. 'are' you ke baad 'paying' lagao."
+   }
+  },
+  "96": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai, aur Grandpa ek insaan (he) hain, isliye 'is doing'.",
+   "wrong": {
+    "A": "'does' aadat ke liye hai (he does yoga daily). 'Look!' yaani abhi.",
+    "B": "'do' mein na 'is' hai na '-ing'. Grandpa he hain: 'is doing'."
+   }
+  },
+  "97": {
+   "why": "'At the moment' yaani abhi, aur I ke saath 'am' aur '-ing' form lagta hai: 'am running'.",
+   "wrong": {
+    "B": "'is' he, she, it ke liye hai. I ke saath 'am' lagao.",
+    "C": "'running' se pehle 'am' chahiye. Akela yeh action word nahin ban sakta."
+   }
+  },
+  "98": {
+   "why": "Meera aur Sana do log (they) hain, isliye 'are' lagta hai: Meera and Sana are jogging.",
+   "wrong": {
+    "A": "'Look' theek hai: yeh batata hai ki kaam abhi ho raha hai. 'Sana' ke baad wala word check karo.",
+    "B": "'Meera' theek hai: daudne wali do mein se ek wahi hai. 'Sana' ke baad wala word dekho.",
+    "D": "'park' theek hai: yeh jagah batata hai. 'Sana' ke baad wala word check karo."
+   }
+  },
+  "99": {
+   "why": "'These days' abhi ke aas-paas ka samay batata hai, isliye 'not' 'is' ke saath aata hai, phir '-ing' form: 'isn't eating'.",
+   "wrong": {
+    "A": "'doesn't' '-ing' word ke saath nahin aata. 'isn't eating' lagao.",
+    "C": "'not eating' mein 'is' nahin hai. 'isn't eating' bolo."
+   }
+  },
+  "100": {
+   "why": "'Feeling' '-ing' word hai aur person you hai, isliye 'Are' se poochhte hain: Are you feeling better?",
+   "wrong": {
+    "A": "'Do' simple action word ke saath aata hai (Do you feel?). 'feeling' ke saath 'Are' lagao.",
+    "B": "'Is' he, she, it ke liye hai. You ke saath 'Are' lagao."
+   }
+  },
+  "101": {
+   "why": "'This month' abhi ke aas-paas ka chhota samay hai, aur Lakshmi she hai, isliye 'is trying'.",
+   "wrong": {
+    "A": "'trying' se pehle 'is' chahiye. 'is trying' bolo.",
+    "B": "'are' you, we, they ke liye hai. Lakshmi she hai: 'is'.",
+    "C": "'is try' mein '-ing' nahin hai. 'is' ke baad 'trying' lagao."
+   }
+  },
+  "102": {
+   "why": "'Hate' ek feeling hai, chalta hua action nahin, isliye '-ing' nahin: Tenzin hates the gym.",
+   "wrong": {
+    "B": "'gym' theek hai: use yahi pasand nahin. 'Tenzin' ke baad wala action word dekho.",
+    "C": "'running' theek hai: running aajkal chal raha action hai. 'hating' ko dekho.",
+    "D": "'park' theek hai: yeh batata hai woh kahan daudta hai. 'Tenzin' ke baad wala action word check karo."
+   }
+  },
+  "103": {
+   "why": "Sawaal mein 'is' your knee se pehle aata hai, aur hurt par '-ing' lagta hai: Why is your knee hurting?",
+   "wrong": {
+    "A": "'your knee is' normal order mein hai. English sawaal mein 'is' pehle aata hai.",
+    "B": "'does' '-ing' word ke saath nahin aata. 'is' lagao.",
+    "C": "'are' ek se zyada ke liye hai. Your knee ek cheez hai: 'is'."
+   }
+  },
+  "104": {
+   "why": "'Look!' batata hai ki yeh abhi ho raha hai, aur farmers ek se zyada hain, isliye 'are planting'.",
+   "wrong": {
+    "B": "'plants' ek insaan ke liye hai aur aadat batata hai. 'Look!' yaani abhi, aur farmers kai hain.",
+    "C": "'is' ek insaan ke liye hai. Farmers kai hain, isliye 'are' lagao."
+   }
+  },
+  "105": {
+   "why": "'Right now' yaani isi pal, aur Lakshmi ek insaan (she) hai, isliye 'is milking'.",
+   "wrong": {
+    "A": "'milking' se pehle 'is' chahiye. Akela yeh action word nahin ban sakta.",
+    "C": "'are' you, we, they ke liye hai. Lakshmi she hai, isliye 'is' lagao."
+   }
+  },
+  "106": {
+   "why": "'Children' yaani ek se zyada bachche, isliye 'are' lagta hai: the children are playing.",
+   "wrong": {
+    "A": "'village' theek hai: yeh batata hai kaun se bachche. 'children' ke baad wala word dekho.",
+    "B": "'children' theek hai: iska matlab ek se zyada bachche. Iske baad wala word dekho.",
+    "D": "'rain' theek hai: yeh batata hai kab. 'children' ke baad wala word check karo."
+   }
+  },
+  "107": {
+   "why": "'This year' abhi ke aas-paas ka samay hai, isliye 'not' 'is' ke saath aata hai, phir '-ing' form: 'isn't growing'.",
+   "wrong": {
+    "B": "'doesn't' '-ing' word ke saath nahin aata. 'isn't growing' lagao.",
+    "C": "'not growing' mein 'is' nahin hai. 'isn't growing' bolo."
+   }
+  },
+  "108": {
+   "why": "Farmers ek se zyada hain, aur 'selling' '-ing' word hai, isliye 'are' se poochhte hain.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. Farmers kai hain, isliye 'are' lagao.",
+    "C": "'do' simple action word ke saath aata hai (What do they sell?). 'selling' ke saath 'are' lagao."
+   }
+  },
+  "109": {
+   "why": "Tractor ek cheez (it) hai, isliye 'is' lagta hai, phir '-ing' form: 'is pulling'.",
+   "wrong": {
+    "A": "'pulling' se pehle 'is' chahiye. 'is pulling' bolo.",
+    "B": "'is pull' mein '-ing' nahin hai. 'is' ke baad 'pulling' lagao.",
+    "D": "'are' ek se zyada ke liye hai. Tractor ek cheez hai: 'is'."
+   }
+  },
+  "110": {
+   "why": "'Get' chhota word hai jo ek vowel aur ek consonant ('e', 't') par khatam hota hai, isliye 't' double hota hai: 'getting'.",
+   "wrong": {
+    "A": "'mangoes' theek hai: ek se zyada mango hain, isliye are sahi hai. '-ing' wala word dekho.",
+    "C": "'ripe' theek hai: yeh batata hai mangoes kya ban rahe hain. '-ing' wale word ki spelling check karo.",
+    "D": "'sun' theek hai: yeh batata hai woh kyun pak rahe hain. '-ing' wala word dekho."
+   }
+  },
+  "111": {
+   "why": "'Own' batata hai ki aapke paas kya hai, yeh state hai, action nahin, isliye '-ing' nahin. My grandfather he hain: 'owns'.",
+   "wrong": {
+    "B": "'is owning' state ke liye '-ing' laga raha hai. 'Own' aam taur par simple rehta hai: 'owns'.",
+    "C": "'own' I, you, we, they ke liye hai. My grandfather he hain, isliye '-s' lagao."
+   }
+  }
+ }
+}

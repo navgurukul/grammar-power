@@ -1,0 +1,838 @@
+{
+ "title": "Nouns aur Pronouns: naam wale shabd",
+ "lesson": {
+  "1": "Noun woh shabd hai jo kisi insaan, jagah, cheez ya bhaav ka naam batata hai: 'Riya', 'Delhi', 'book', 'happiness'. Kisi ek khaas insaan, jagah, din, mahine, tyohaar ya bhasha ka naam capital letter se shuru hota hai: 'Riya', 'Pune', 'Monday', 'March', 'Diwali', 'Hindi'.",
+  "2": "Pronoun ek chhota shabd hai jo hum lagate hain taaki noun baar-baar na bolna pade: Arjun plays cricket. He plays every day. Aadmi ya ladke ke liye 'he', aurat ya ladki ke liye 'she', cheez ya jaanwar ke liye 'it', aur ek se zyada ke liye 'they'. Hindi mein sab ke liye 'woh' chalta hai, par English mein chunna padta hai.",
+  "3": "Jo kaam karta hai, verb se pehle, woh 'I', 'he', 'she', 'we' ya 'they' hota hai. Jis par kaam hota hai, verb ke baad ya 'to', 'with', 'for' jaise shabdon ke baad, woh 'me', 'him', 'her', 'us' ya 'them' hota hai: She called me. Come with us. ('You' aur 'it' waise hi rehte hain.)",
+  "4": "Pehle kaam karne wala (I, he, she, we, they), phir called, phir jis par kaam hua (me, him, her, us, them): We called her last night.",
+  "5": "Kiska hai, yeh batane ke liye noun se pehle 'my', 'your', 'his', 'her', 'its', 'our' ya 'their' lagao: 'my phone', 'their house'. Jab baad mein koi noun na ho, tab 'mine', 'yours', 'his', 'hers', 'ours' ya 'theirs': The phone is mine. In shabdon mein kabhi apostrophe nahin lagta.",
+  "6": "my, your, his, her, its, our, their ke baad phone, bag, book jaisa noun aata hai: Her bag is red.",
+  "7": "mine, yours, his, hers, ours, theirs akele aate hain, inke baad kuch nahin aata: The red bag is hers.",
+  "8": "Arjun mera bhai hai. Woh mere saath cricket khelta hai.",
+  "9": "Meri behen Kolkata mein rehti hai. Woh ek bank mein kaam karti hai.",
+  "10": "Yeh pen tumhara nahin hai. Yeh uska (us ladki ka) hai.",
+  "11": "Riya ne humein phone kiya, aur hum usse metro station par mile.",
+  "12": "Kaam karne wale ke liye 'me' mat lagao. 'Riya and I went to the market' bolo, 'Me and Riya went' nahin. 'to' ya 'with' ke baad 'me' bolo: 'He gave sweets to Riya and me.' Akela bolkar test karo: 'I went', 'to me'.",
+  "13": "'Its' (bina apostrophe) ka matlab hai 'of it', yaani uska: The dog wagged its tail. 'It's' ka matlab hai 'it is': It's raining."
+ },
+ "questions": {
+  "1": {
+   "why": "'Delhi' ek khaas shehar ka naam hai, isliye 'Riya' ki tarah yeh bhi capital letter se shuru hota hai.",
+   "wrong": {
+    "A": "'friend' ek aam shabd hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "C": "'lives' action word hai, naam nahin. Kisi jagah ka naam dhoondho."
+   }
+  },
+  "2": {
+   "why": "Khaali jagah par kaam karne wala aayega ('plays'), aur Arjun ladka hai, isliye 'He'.",
+   "wrong": {
+    "B": "'Him' us insaan ke liye hai jis par kaam hota hai (I saw him). Yahan Arjun khud kaam karta hai.",
+    "C": "'His' batata hai kiska, aur iske baad noun chahiye ('his ball'). Yahan kaam karne wala chahiye."
+   }
+  },
+  "3": {
+   "why": "Khaali jagah verb 'give' ke theek baad hai, aur yeh woh insaan hai jise book milegi, isliye 'me'.",
+   "wrong": {
+    "A": "'I' sirf kaam karne wale ke liye hai, verb se pehle (I read). 'give' ke baad 'me' bolo.",
+    "C": "'my' ke baad noun chahiye ('my book'). Yahan woh insaan chahiye jise book milegi.",
+    "D": "'mine' ka matlab hai 'meri cheez' (The book is mine). 'give' ke baad insaan chahiye: 'me'."
+   }
+  },
+  "4": {
+   "why": "Khaali jagah ke theek baad noun ('phone') hai, isliye kiska phone hai, yeh batane ke liye 'her'.",
+   "wrong": {
+    "A": "'she' kaam karti hai, jaise 'she lost'. Noun 'phone' se pehle 'her' lagao.",
+    "B": "'hers' akela aata hai, uske baad noun nahin (The phone is hers). Yahan phone aage hai.",
+    "D": "'herself' tab lagta hai jab koi apne aap ke saath kuch kare (she hurt herself). 'phone' se pehle 'her'."
+   }
+  },
+  "5": {
+   "why": "Khaali jagah ke baad koi noun nahin, 'mine' ki tarah, isliye akela aane wala shabd: 'yours'.",
+   "wrong": {
+    "A": "'you' insaan hai, uski cheez nahin. 'It is yours' ka matlab hai yeh tumhara hai.",
+    "B": "'your' ke baad noun chahiye ('your bag'). Baad mein kuch na ho to 'yours' bolo."
+   }
+  },
+  "6": {
+   "why": "'with' ke baad woh shabd lagta hai jo kaam paane walon ke liye hai, isliye come with 'us'.",
+   "wrong": {
+    "B": "'we' kaam karta hai, verb se pehle (we are going). 'with' ke baad 'us' bolo.",
+    "C": "'our' ke baad noun chahiye ('our car'). 'with' ke baad 'us' chahiye.",
+    "D": "'ours' ka matlab hai 'hamari cheez' (The car is ours). 'with' ke baad 'us' bolo."
+   }
+  },
+  "7": {
+   "why": "Tail kutte ki hai aur baad mein noun ('tail') aata hai, isliye 'its', bina apostrophe.",
+   "wrong": {
+    "A": "'it's' ka matlab 'it is' hai. 'It is tail' ka koi matlab nahin, isliye 'its'.",
+    "C": "'it' khud kutta hai. Kiski tail, yeh batane ke liye 'its'.",
+    "D": "'itself' tab lagta hai jab koi apne aap ke saath kuch kare (it hurt itself). 'tail' se pehle 'its'."
+   }
+  },
+  "8": {
+   "why": "Arjun aur bolne wala kaam kar rahe hain ('went'), isliye 'I', aur doosre insaan ka naam pehle.",
+   "wrong": {
+    "A": "'Me' kaam nahin kar sakta. 'I' lagao, aur doosre insaan ka naam pehle rakho.",
+    "B": "'me' us insaan ke liye hai jis par kaam hota hai. Akela bolkar dekho: 'me went' ajeeb lagta hai.",
+    "D": "'my' ke baad noun chahiye ('my friend'). Yahan kaam karne wala chahiye: 'I'."
+   }
+  },
+  "9": {
+   "why": "Yahan 'Hamari' ke baad koi noun nahin, isliye English mein akela aane wala 'ours' lagta hai.",
+   "wrong": {
+    "A": "'us' woh log hain jin par kaam hota hai ('call us'). Kiski book, iske liye 'ours'.",
+    "B": "'our' ke baad noun chahiye ('our book'). End mein 'ours' bolo.",
+    "D": "'we' kaam karta hai (we read). Kiska hai, yeh batane ke liye 'ours'."
+   }
+  },
+  "10": {
+   "why": "'Their' noun 'house' se pehle aata hai. End mein koi noun nahin, to 'ours' ka matlab hai 'our house'.",
+   "wrong": {
+    "A": "'our' ke baad noun chahiye. Sentence ke end mein 'ours' bolo.",
+    "C": "'Theirs' akela aata hai. Noun 'house' se pehle 'Their' lagao.",
+    "D": "'There' ka matlab hai us jagah. Kiska ghar, iske liye spelling 'Their' hai."
+   }
+  },
+  "11": {
+   "why": "'her' ke baad kuch nahin aata, isliye 'mine' jaisa akela aane wala shabd chahiye: Those sweets are hers.",
+   "wrong": {
+    "A": "'Those' theek hai: yeh wahan rakhi sweets ki taraf ishaara karta hai. 'are' ke baad wala shabd dekho.",
+    "B": "'sweets' theek hai: inki hi baat ho rahi hai. 'are' ke baad wala shabd dekho.",
+    "D": "'mine' theek hai: yeh akela hai, baad mein noun nahin. Isse pehle wala shabd dekho."
+   }
+  },
+  "12": {
+   "why": "'to' ke baad woh shabd lagta hai jo kuch paane wale ke liye hai: 'to Riya and me'. Test karo: 'to me'.",
+   "wrong": {
+    "A": "'teacher' theek hai: kaam teacher ne kiya. 'to' ke baad wale shabd dekho.",
+    "B": "'gave' theek hai: yeh 'give' ka past form hai. Sentence ka end dekho.",
+    "C": "'Riya' theek hai. Use hata kar test karo: 'gave the prize to I' ajeeb lagta hai."
+   }
+  },
+  "13": {
+   "why": "'He' kaam karta hai, 'me' woh hai jise cycle milti hai, aur noun 'bicycle' se pehle 'his' aata hai.",
+   "wrong": {
+    "B": "'I' sirf kaam karne wale ke liye hai. 'gave' ke baad, jise milta hai woh 'me' hai.",
+    "C": "'Him' kaam nahin kar sakta. 'gave' se pehle 'He' lagao.",
+    "D": "'him' us insaan ke liye hai jis par kaam hota hai. 'bicycle' se pehle 'his' lagao."
+   }
+  },
+  "14": {
+   "why": "Khaali jagah ke baad kuch nahin, 'yours' ki tarah. Arjun ke liye akela aane wala shabd 'his' hai.",
+   "wrong": {
+    "A": "'he' kaam karta hai (he plays). Kiska bat hai, yeh batane ke liye 'his'.",
+    "B": "'him' par kaam hota hai (give it to him). Kiska bat hai, yeh batane ke liye 'his'.",
+    "C": "'he's' ka matlab 'he is' hai. 'Is this bat he is' ka koi matlab nahin."
+   }
+  },
+  "15": {
+   "why": "Arjun's sister aur woh kaam kar rahe hain ('are coming'), isliye 'him' nahin, 'he' chahiye.",
+   "wrong": {
+    "A": "'sister' theek hai: Arjun ki behen bhi aa rahi hai. 'and' ke baad wala shabd dekho.",
+    "C": "'our' theek hai: yeh noun 'house' se pehle hai. 'and' ke baad wala shabd dekho.",
+    "D": "'chai' theek hai: yeh batata hai woh kyun aa rahe hain. 'and' ke baad wala shabd dekho."
+   }
+  },
+  "16": {
+   "why": "Meri mummy aurat hain, aur kaam woh kar rahi hain ('adds'), isliye 'She'.",
+   "wrong": {
+    "B": "'He' aadmi ya ladke ke liye hai. Hindi ka 'woh' dono ke liye chalta hai, par aurat ke liye English mein 'she'.",
+    "C": "'Her' kiska batata hai ('her dal') ya jis par kaam ho ('help her'). Yahan kaam woh khud kar rahi hain."
+   }
+  },
+  "17": {
+   "why": "'for' ke baad woh shabd lagta hai jo kuch paane walon ke liye hai, isliye Imran made chai for 'us'.",
+   "wrong": {
+    "B": "'we' kaam karta hai, verb se pehle (we drank it). 'for' ke baad 'us' bolo.",
+    "C": "'our' ke baad noun chahiye ('our guests'). 'for' ke baad 'us' chahiye."
+   }
+  },
+  "18": {
+   "why": "Khaali jagah ke baad kuch nahin, 'mine' ki tarah, isliye akela aane wala shabd: 'yours'.",
+   "wrong": {
+    "A": "'your' ke baad noun chahiye ('your tiffin'). End mein 'yours' bolo.",
+    "C": "'you' insaan hai, uski cheez nahin. Kiska hai, yeh poochne ke liye 'yours'."
+   }
+  },
+  "19": {
+   "why": "Aarav aur bolne wala kaam kar rahe hain ('cooked'), isliye 'me' nahin, 'I' chahiye: Aarav and I cooked.",
+   "wrong": {
+    "A": "'Aarav' theek hai: woh bhi khana bana raha hai. 'and' ke baad wala shabd dekho.",
+    "C": "'cooked' theek hai: yeh 'cook' ka past form hai. Isse pehle wala shabd dekho.",
+    "D": "'our' theek hai: yeh noun 'parents' se pehle hai. Khana banane walon ko dekho."
+   }
+  },
+  "20": {
+   "why": "Whistle cooker ki hai aur baad mein noun aata hai, isliye 'its', bina apostrophe.",
+   "wrong": {
+    "B": "'it's' ka matlab 'it is' hai. 'It is whistle' ka yahan koi matlab nahin.",
+    "C": "'it' khud cooker hai. Kiski whistle, yeh batane ke liye 'its'."
+   }
+  },
+  "21": {
+   "why": "'Chennai' ek khaas shehar ka naam hai, isliye capital 'C'. 'Aunt', 'dosa' aur 'stall' aam shabd hain.",
+   "wrong": {
+    "A": "'aunt' yahan aam shabd hai, unka naam nahin, isliye chhote letter mein rehta hai.",
+    "B": "'dosa' ek khaane ki cheez hai, aam cheez, isliye chhote letter mein rehta hai."
+   }
+  },
+  "22": {
+   "why": "'to' ke baad woh shabd lagta hai jo kuch paane wale ke liye hai. Akela test karo: to me, to I nahin.",
+   "wrong": {
+    "A": "'I' sirf kaam karne wale ke liye hai. 'my cousin and' hata kar dekho: 'gave it to I' ajeeb lagta hai.",
+    "C": "'mine' ka matlab hai 'meri cheez' (The laddoo is mine). 'to' ke baad insaan chahiye: 'me'."
+   }
+  },
+  "23": {
+   "why": "Biryani restaurant ki hai, isliye 'its' chahiye, bina apostrophe. It's ka matlab 'it is' hai.",
+   "wrong": {
+    "A": "'new' theek hai: yeh restaurant ke baare mein batata hai. 'biryani' se pehle wala shabd dekho.",
+    "B": "'our' theek hai: yeh noun 'college' se pehle hai. 'biryani' se pehle wala shabd dekho.",
+    "C": "'famous' theek hai: yeh batata hai log kya sochte hain. 'biryani' se pehle wala shabd dekho."
+   }
+  },
+  "24": {
+   "why": "Thanks khaali jagah wale ko mila, verb 'thanked' ke theek baad, isliye 'she' nahin, 'her'.",
+   "wrong": {
+    "B": "'she' kaam karti hai, verb se pehle (she fixed it). 'thanked' ke baad 'her' bolo.",
+    "C": "'hers' ka matlab hai 'uski cheez' (The laptop is hers). 'thanked' ke baad 'her' chahiye."
+   }
+  },
+  "25": {
+   "why": "'Friday' ek khaas din ka naam hai, aur dinon ke naam hamesha capital se shuru hote hain: 'Friday'.",
+   "wrong": {
+    "A": "'phone' aam cheez hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "C": "'new' sirf phone ke baare mein batata hai. Yeh naam nahin, isliye capital nahin."
+   }
+  },
+  "26": {
+   "why": "Rahul aur Joseph do log hain, aur kaam woh kar rahe hain ('want'), isliye 'They'.",
+   "wrong": {
+    "A": "'He' ek aadmi ya ladke ke liye hai. Rahul aur Joseph do log hain, isliye 'They'.",
+    "C": "'Them' un logon ke liye hai jin par kaam hota hai ('call them'). Yahan kaam woh khud kar rahe hain."
+   }
+  },
+  "27": {
+   "why": "Link bolne wale ko mila, verb 'sent' ke theek baad, isliye 'me' chahiye: Meera sent me the link.",
+   "wrong": {
+    "A": "'Meera' theek hai: link Meera ne bheja. 'sent' ke baad wala shabd dekho.",
+    "B": "'sent' theek hai: yeh 'send' ka past form hai. Iske baad wala shabd dekho.",
+    "D": "'link' theek hai: yahi Meera ne bheja. Jise mila, us insaan ko dekho."
+   }
+  },
+  "28": {
+   "why": "Khaali jagah ke baad kuch nahin, isliye 'theirs', jo akela aata hai aur matlab hai 'their charger'.",
+   "wrong": {
+    "B": "'their' ke baad noun chahiye ('their charger'). End mein 'theirs' bolo.",
+    "C": "'them' khud twins hain, unki cheez nahin. Kiska hai, yeh batane ke liye 'theirs'."
+   }
+  },
+  "29": {
+   "why": "Battery phone ki hai, isliye noun 'battery' se pehle 'its' lagta hai, bina apostrophe.",
+   "wrong": {
+    "A": "'it's' ka matlab 'it is' hai. 'It is battery lasts' ka koi matlab nahin, isliye 'its'.",
+    "C": "'it' khud phone hai. Kiski battery, yeh batane ke liye 'its'."
+   }
+  },
+  "30": {
+   "why": "App Ananya aur bolne wale ko dikhaya gaya, verb 'showed' ke baad, isliye 'me' chahiye: Ananya and me.",
+   "wrong": {
+    "A": "'Priya' theek hai: app dikhane walon mein woh bhi hai. 'showed' ke baad dekho.",
+    "C": "'their' theek hai: app Priya aur Fatima ka hai. 'showed' ke baad wale logon ko dekho.",
+    "D": "'app' theek hai: yahi unhone dikhaya. 'showed' ke baad wale logon ko dekho."
+   }
+  },
+  "31": {
+   "why": "Khaali jagah ke baad koi noun nahin, isliye akela aane wala shabd chahiye: 'hers', matlab uska laptop.",
+   "wrong": {
+    "B": "'she' kaam karti hai, verb se pehle (she said yes). 'use' ke baad she fit nahin hota.",
+    "C": "'her' akela ho to matlab woh dost khud. Uska laptop kehna ho aur baad mein noun na ho, to 'hers'."
+   }
+  },
+  "32": {
+   "why": "Sawaal khaali jagah wale se poocha gaya, verb 'asked' ke theek baad, isliye 'I' nahin, 'me'.",
+   "wrong": {
+    "A": "'I' sirf kaam karne wale ke liye hai, verb se pehle (I answered). 'asked' ke baad 'me' bolo.",
+    "C": "'my' ke baad noun chahiye ('my job'). Yahan insaan chahiye: 'me'."
+   }
+  },
+  "33": {
+   "why": "'English' ek bhasha ka naam hai, aur bhashaon ke naam capital se shuru hote hain: 'English'.",
+   "wrong": {
+    "B": "'college' yahan aam shabd hai, college ka naam nahin, isliye capital nahin.",
+    "C": "'studied' action word hai, naam nahin. Kisi bhasha ka naam dhoondho."
+   }
+  },
+  "34": {
+   "why": "Resume Ms Rao ko milega, verb 'give' ke theek baad, isliye 'she' nahin, 'her'.",
+   "wrong": {
+    "B": "'she' kaam karti hai, verb se pehle (she will ask). 'give' ke baad 'her' bolo.",
+    "C": "'hers' ka matlab hai 'uski cheez'. Yahan woh insaan chahiye jise resume milega: 'her'."
+   }
+  },
+  "35": {
+   "why": "Bharosa hum par kiya gaya, verb 'trusted' ke theek baad, isliye 'us' chahiye: 'trusted us'.",
+   "wrong": {
+    "A": "'leader' theek hai: bharosa leader ne kiya. 'trusted' ke baad wala shabd dekho.",
+    "B": "'trusted' theek hai: yeh 'trust' ka past form hai. Iske baad wala shabd dekho.",
+    "D": "'client' theek hai: yeh batata hai kis cheez ka bharosa mila. 'trusted' ke baad wala shabd dekho."
+   }
+  },
+  "36": {
+   "why": "Khaali jagah ke baad noun ('offer letters') hai, isliye kiske letters, yeh batane ke liye 'Their'.",
+   "wrong": {
+    "A": "'They' kaam karte hain (they joined). Noun 'letters' se pehle 'Their' lagao.",
+    "C": "'Them' par kaam hota hai ('call them'). Noun 'letters' se pehle 'Their' lagao."
+   }
+  },
+  "37": {
+   "why": "Meri behen ladki hai, aur woh hi subject hai ('is calm'), isliye 'She'.",
+   "wrong": {
+    "B": "'He' aadmi ya ladke ke liye hai. Hindi ka 'woh' dono ke liye chalta hai, par ladki ke liye English mein 'she'.",
+    "C": "'Her' kiska batata hai ('her round') ya jis par kaam ho. Yahan calm woh khud hai."
+   }
+  },
+  "38": {
+   "why": "'Our' noun 'answers' se pehle aata hai. End mein koi noun nahin, isliye 'theirs'.",
+   "wrong": {
+    "A": "'their' ke baad noun chahiye. Sentence ke end mein 'theirs' bolo.",
+    "C": "'ours' akela aata hai. Noun 'answers' se pehle 'our' lagao."
+   }
+  },
+  "39": {
+   "why": "Kaam ('prepared') mein bolne wala bhi hai, isliye 'I' lagao, dost ka naam pehle: My friend Simran and I.",
+   "wrong": {
+    "B": "'friend' theek hai: yeh batata hai Simran kaun hai. Pehla shabd dekho.",
+    "C": "'prepared' theek hai: yeh 'prepare' ka past form hai. Pehla shabd dekho.",
+    "D": "'together' theek hai: yeh batata hai dono ne saath mein taiyaari ki. Pehla shabd dekho."
+   }
+  },
+  "40": {
+   "why": "Moon ek cheez hai, insaan nahin, aur kaam wahi karta hai ('takes'), isliye 'It'.",
+   "wrong": {
+    "B": "'She' aurat ya ladki ke liye hai. Moon jaisi cheez ke liye 'it'.",
+    "C": "'They' ek se zyada ke liye hai. Moon ek hi cheez hai, isliye 'it'."
+   }
+  },
+  "41": {
+   "why": "Model khaali jagah walon ko dikhaya gaya, verb 'showed' ke theek baad, isliye 'we' nahin, 'us'.",
+   "wrong": {
+    "A": "'we' kaam karta hai, verb se pehle (we watched). 'showed' ke baad 'us' bolo.",
+    "C": "'our' ke baad noun chahiye ('our class'). Yahan log chahiye: 'us'."
+   }
+  },
+  "42": {
+   "why": "'Sriharikota' ek khaas jagah ka naam hai, isliye yeh capital 'S' se shuru hota hai.",
+   "wrong": {
+    "A": "'rocket' aam cheez hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "C": "'morning' samay ka aam shabd hai, naam nahin, isliye capital nahin."
+   }
+  },
+  "43": {
+   "why": "Khaana plant ka hai, jo ek cheez hai, isliye noun se pehle 'its', bina apostrophe.",
+   "wrong": {
+    "B": "'it's' ka matlab 'it is' hai. 'It is own food' ka yahan koi matlab nahin.",
+    "C": "'their' ek se zyada ke liye hai. Plant ek cheez hai, isliye 'its'."
+   }
+  },
+  "44": {
+   "why": "Kaam scientists kar rahe hain ('shared'), isliye 'them' nahin, 'they' chahiye: and then they shared.",
+   "wrong": {
+    "A": "'scientists' theek hai: testing unhone ki. 'shared' se pehle wala shabd dekho.",
+    "B": "'medicine' theek hai: yahi test hua. 'shared' se pehle wala shabd dekho.",
+    "D": "'results' theek hai: yahi share hua. Dekho share kisne kiya."
+   }
+  },
+  "45": {
+   "why": "'to' ke baad woh shabd lagta hai jis par kaam hota hai, isliye we listened to 'him'.",
+   "wrong": {
+    "A": "'he' kaam karta hai, verb se pehle (he explained). 'to' ke baad 'him' bolo.",
+    "C": "'his' ke baad noun chahiye ('his voice'). 'to' ke baad 'him' chahiye."
+   }
+  },
+  "46": {
+   "why": "Hive bees ka hai, jo ek se zyada hain, isliye noun 'hive' se pehle 'their'.",
+   "wrong": {
+    "A": "'there' ka matlab hai us jagah. Kiska hive, iske liye spelling 'their' hai.",
+    "B": "'them' par kaam hota hai ('watch them'). Noun 'hive' se pehle 'their' lagao."
+   }
+  },
+  "47": {
+   "why": "Yahan matlab hai 'it is also a good cleaner', isliye apostrophe wala 'it's' chahiye. 'Its' ka matlab 'of it' hai.",
+   "wrong": {
+    "A": "'Water' theek hai: isi ki baat ho rahi hai. 'and' ke baad wala shabd dekho.",
+    "B": "'boils' theek hai: water ek cheez hai, isliye boils mein '-s' hai. 'and' ke baad wala shabd dekho.",
+    "D": "'cleaner' theek hai: yeh batata hai water kya hai. 'also' se pehle wala shabd dekho."
+   }
+  },
+  "48": {
+   "why": "'for' ke baad woh shabd lagta hai jis par kaam hota hai, isliye the crowd cheered for 'him'.",
+   "wrong": {
+    "B": "'he' kaam karta hai, verb se pehle (he hit a six). 'for' ke baad 'him' bolo.",
+    "C": "'his' ke baad noun chahiye ('his bat'). 'for' ke baad 'him' chahiye."
+   }
+  },
+  "49": {
+   "why": "'Sunday' ek din ka naam hai, aur dinon ke naam hamesha capital se shuru hote hain: 'Sunday'.",
+   "wrong": {
+    "A": "'final' aakhri match ke liye aam shabd hai, naam nahin, isliye capital nahin.",
+    "B": "'stadium' yahan aam shabd hai, uska naam nahin, isliye chhote letter mein rehta hai."
+   }
+  },
+  "50": {
+   "why": "Khaali jagah ke baad kuch nahin, 'mine' ki tarah, isliye 'yours', jo akela aata hai.",
+   "wrong": {
+    "A": "'your' ke baad noun chahiye ('your pads'). End mein 'yours' bolo.",
+    "C": "'you' insaan hai, uske pads nahin. Kiske hain, yeh poochne ke liye 'yours'."
+   }
+  },
+  "51": {
+   "why": "Mera bhai ladka hai, isliye English mein 'he'. Hindi ka 'woh' dono ke liye chalta hai, par English chunti hai: he can't bat.",
+   "wrong": {
+    "A": "'brother' theek hai: isi ki baat ho rahi hai. 'but' ke baad wala shabd dekho.",
+    "B": "'bowls' theek hai: ek insaan hai, isliye bowls mein '-s' hai. 'but' ke baad wala shabd dekho.",
+    "D": "'bat' theek hai: yahi woh nahin kar paata. 'but' ke baad wala shabd dekho."
+   }
+  },
+  "52": {
+   "why": "Shine ball ki hai aur baad mein noun aata hai, isliye 'its', bina apostrophe.",
+   "wrong": {
+    "A": "'it' khud ball hai. Kiski shine, yeh batane ke liye 'its'.",
+    "B": "'it's' ka matlab 'it is' hai. 'It is shine' ka yahan koi matlab nahin."
+   }
+  },
+  "53": {
+   "why": "Coach ne khaali jagah walon ko dekha, verb 'watched' ke theek baad, isliye 'we' nahin, 'us'.",
+   "wrong": {
+    "B": "'our' ke baad noun chahiye ('our batting'). Yahan log chahiye: 'us'.",
+    "C": "'we' kaam karta hai, verb se pehle (we practised). 'watched' ke baad 'us' bolo."
+   }
+  },
+  "54": {
+   "why": "Kiran aur bolne wala kaam kar rahe hain ('opened'), isliye 'I', aur doosre insaan ka naam pehle.",
+   "wrong": {
+    "B": "'me' kaam nahin kar sakta. Akela bolkar dekho: 'me opened' ajeeb lagta hai, isliye I bolo.",
+    "C": "'Me' kaam nahin kar sakta, aur aam taur par doosre ka naam pehle aata hai: Kiran and I.",
+    "D": "'my' ke baad noun chahiye ('my bat'). Yahan kaam karne wala chahiye: 'I'."
+   }
+  },
+  "55": {
+   "why": "Bowler ko bola gaya, verb 'told' ke theek baad, isliye 'him' chahiye: told him to wait.",
+   "wrong": {
+    "A": "'umpire' theek hai: kaam umpire karta hai. 'told' ke baad wala shabd dekho.",
+    "B": "'ball' theek hai: yahi umpire ne wapas diya. 'told' ke baad wala shabd dekho.",
+    "C": "'bowler' theek hai: ball use mili. 'told' ke baad wala shabd dekho."
+   }
+  },
+  "56": {
+   "why": "Khaali jagah ke baad noun ('room') hai, isliye kiska room, yeh batane ke liye 'Her'.",
+   "wrong": {
+    "A": "'She' kaam karti hai (she lives). Noun 'room' se pehle 'Her' lagao.",
+    "C": "'Hers' akela aata hai, uske baad noun nahin. 'room' se pehle 'Her' lagao."
+   }
+  },
+  "57": {
+   "why": "Test khaali jagah walon ko mila, verb 'gave' ke theek baad, isliye 'we' nahin, 'us'.",
+   "wrong": {
+    "A": "'we' kaam karta hai, verb se pehle (we wrote it). 'gave' ke baad 'us' bolo.",
+    "B": "'our' ke baad noun chahiye ('our class'). Yahan log chahiye: 'us'."
+   }
+  },
+  "58": {
+   "why": "'February' ek mahine ka naam hai, aur mahinon ke naam hamesha capital se shuru hote hain.",
+   "wrong": {
+    "B": "'college' yahan aam shabd hai, naam nahin, isliye capital nahin.",
+    "C": "'fest' aam shabd hai, naam nahin, isliye chhote letter mein rehta hai."
+   }
+  },
+  "59": {
+   "why": "Notes Tenzin ke hain aur baad mein noun aata hai, isliye 'his' chahiye: 'his notes'.",
+   "wrong": {
+    "A": "'lent' theek hai: yeh 'lend' ka past form hai. 'notes' se pehle wala shabd dekho.",
+    "B": "'me' theek hai: 'notes' bolne wale ko mile. notes se pehle wala shabd dekho.",
+    "D": "'exam' theek hai: yeh batata hai kab. 'notes' se pehle wala shabd dekho."
+   }
+  },
+  "60": {
+   "why": "'with' ke baad woh shabd lagta hai jo kaam paane walon ke liye hai, isliye with 'them'.",
+   "wrong": {
+    "B": "'they' kaam karte hain, verb se pehle (they cook). 'with' ke baad 'them' bolo.",
+    "C": "'their' ke baad noun chahiye ('their friends'). 'with' ke baad 'them' chahiye."
+   }
+  },
+  "61": {
+   "why": "Khaali jagah ke baad kuch nahin, isliye 'yours', jo akela aata hai aur matlab hai 'your calculator'.",
+   "wrong": {
+    "A": "'your' ke baad noun chahiye ('your calculator'). End mein 'yours' bolo.",
+    "C": "'you're' ka matlab 'you are' hai. 'Is this you are' ka koi matlab nahin."
+   }
+  },
+  "62": {
+   "why": "Dono shabdon ke baad koi noun nahin, isliye akele aane wale shabd: 'ours' aur 'theirs'.",
+   "wrong": {
+    "B": "'our' ke baad noun chahiye ('our project'). End mein 'ours' bolo.",
+    "C": "'their' ke baad noun chahiye. Sentence ke end mein 'theirs' bolo.",
+    "D": "'our's' mein apostrophe hai, par 'ours', 'yours' aur 'theirs' mein kabhi apostrophe nahin lagta."
+   }
+  },
+  "63": {
+   "why": "Taareef Sneha aur Kabir ki hui, verb 'praised' ke theek baad, isliye 'them' chahiye: 'praised them'.",
+   "wrong": {
+    "A": "'their' theek hai: yeh noun 'project' se pehle hai. Aakhri shabd dekho.",
+    "B": "'project' theek hai: yahi unhone khatam kiya. Aakhri shabd dekho.",
+    "C": "'professor' theek hai: taareef professor ne ki. 'praised' ke baad wala shabd dekho."
+   }
+  },
+  "64": {
+   "why": "Mr Khan aadmi hain, aur kaam woh kar rahe hain ('sends'), isliye 'He'.",
+   "wrong": {
+    "A": "'Him' us insaan ke liye hai jis par kaam hota hai ('call him'). Yahan report woh khud bhejte hain.",
+    "B": "'His' ke baad noun chahiye ('his report'). Yahan kaam karne wala chahiye: 'He'."
+   }
+  },
+  "65": {
+   "why": "Madad interns ko chahiye, verb 'help' ke theek baad, isliye 'they' nahin, 'them'.",
+   "wrong": {
+    "B": "'they' kaam karte hain, verb se pehle (they are nervous). 'help' ke baad 'them' bolo.",
+    "C": "'their' ke baad noun chahiye ('their laptops'). Yahan log chahiye: 'them'."
+   }
+  },
+  "66": {
+   "why": "'Holi' ek tyohaar ka naam hai, isliye yeh capital 'H' se shuru hota hai.",
+   "wrong": {
+    "A": "'office' aam jagah hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "C": "'week' samay ka aam shabd hai, naam nahin, isliye capital nahin."
+   }
+  },
+  "67": {
+   "why": "Mrs Menon aurat hain, isliye English mein 'she'. Hindi ka 'woh' dono ke liye chalta hai, par English chunti hai: she would approve.",
+   "wrong": {
+    "A": "'leader' theek hai: yeh batata hai Mrs Menon kaun hain. 'said' ke baad wala shabd dekho.",
+    "B": "'Mrs' theek hai: yeh shaadishuda aurat ke naam se pehle lagta hai. 'said' ke baad wala shabd dekho.",
+    "D": "'leave' theek hai: yahi woh approve karengi. 'said' ke baad wala shabd dekho."
+   }
+  },
+  "68": {
+   "why": "Khaali jagah ke baad koi noun nahin, isliye 'Yours', jo akela aata hai aur matlab hai 'your desk'.",
+   "wrong": {
+    "A": "'Your' ke baad noun chahiye ('your desk'). Akela ho to 'Yours' bolo.",
+    "C": "'You' insaan hai, desk nahin. 'Your' desk kehna ho to 'Yours' bolo."
+   }
+  },
+  "69": {
+   "why": "Colleagues aur bolne wala kaam kar rahe hain ('finished'), isliye 'me' nahin, 'I'.",
+   "wrong": {
+    "A": "'me' kaam nahin kar sakta. Akela bolkar dekho: 'me finished' ajeeb lagta hai, isliye I bolo.",
+    "B": "'my' ke baad noun chahiye ('my team'). Yahan kaam karne wala chahiye: 'I'."
+   }
+  },
+  "70": {
+   "why": "'Their' noun 'team' se pehle aata hai. 'Ours' akela aata hai aur matlab hai 'our team'.",
+   "wrong": {
+    "B": "'our' ke baad noun chahiye. Yahan noun nahin, seedha 'is' aata hai, isliye 'ours' bolo.",
+    "C": "'Theirs' akela aata hai. Noun 'team' se pehle 'Their' lagao.",
+    "D": "'There' ka matlab hai us jagah. Kiski team, iske liye spelling 'Their' hai."
+   }
+  },
+  "71": {
+   "why": "Bharosa interns par hai, verb 'trusts' ke theek baad, isliye 'them' chahiye: 'trusts them'.",
+   "wrong": {
+    "A": "'interns' theek hai: inki hi baat ho rahi hai. 'trusts' ke baad wala shabd dekho.",
+    "B": "'manager' theek hai: bharosa manager karta hai. 'trusts' ke baad wala shabd dekho.",
+    "C": "'trusts' theek hai: manager ek insaan hai, isliye trusts mein '-s' hai. Agla shabd dekho."
+   }
+  },
+  "72": {
+   "why": "'Tamil' ek bhasha ka naam hai, aur bhashaon ke naam capital se shuru hote hain: a Tamil film.",
+   "wrong": {
+    "A": "'film' aam cheez hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "B": "'cinema' yahan aam jagah hai, uska naam nahin, isliye capital nahin."
+   }
+  },
+  "73": {
+   "why": "'for' ke baad woh shabd lagta hai jis par kaam hota hai, isliye they cheered for 'her'.",
+   "wrong": {
+    "B": "'she' kaam karti hai, verb se pehle (she sang). 'for' ke baad 'her' bolo.",
+    "C": "'hers' ka matlab hai 'uski cheez'. 'for' ke baad insaan chahiye: 'her'."
+   }
+  },
+  "74": {
+   "why": "Khaali jagah ke baad kuch nahin, isliye 'ours', jo akela aata hai aur matlab hai 'our tickets'.",
+   "wrong": {
+    "A": "'us' log hain, tickets nahin. Kiske hain, yeh batane ke liye 'ours'.",
+    "C": "'our' ke baad noun chahiye ('our tickets'). End mein 'ours' bolo."
+   }
+  },
+  "75": {
+   "why": "Kaam ('loved') mere dost aur main kar rahe hain, isliye 'us' nahin, 'we' chahiye: and we loved the music.",
+   "wrong": {
+    "A": "'friends' theek hai: unhone bhi film dekhi. 'loved' se pehle wala shabd dekho.",
+    "B": "'watched' theek hai: yeh 'watch' ka past form hai. 'loved' se pehle wala shabd dekho.",
+    "D": "'music' theek hai: yahi unhe pasand aaya. 'loved' se pehle wala shabd dekho."
+   }
+  },
+  "76": {
+   "why": "Khaali jagah ke baad noun ('film') hai, isliye kiski film, yeh batane ke liye 'their'.",
+   "wrong": {
+    "A": "'they're' ka matlab 'they are' hai. 'They are film' ka koi matlab nahin.",
+    "B": "'there' ka matlab hai us jagah. Kiski film, iske liye spelling 'their' hai."
+   }
+  },
+  "77": {
+   "why": "Ring ek cheez hai, aur 'found' ke theek baad us par kaam hota hai, isliye 'it'.",
+   "wrong": {
+    "B": "'its' ke baad noun chahiye ('its box'). 'found' ke baad 'it' chahiye.",
+    "C": "'it's' ka matlab 'it is' hai. 'Found it is' ka koi matlab nahin."
+   }
+  },
+  "78": {
+   "why": "Thanks Asha aur bolne wale ko mila, verb 'thanked' ke theek baad, isliye 'me'. Akela test karo: 'thanked me'.",
+   "wrong": {
+    "A": "'I' sirf kaam karne wale ke liye hai. 'Asha and' hata kar dekho: 'thanked I' ajeeb lagta hai.",
+    "C": "'my' ke baad noun chahiye ('my friend'). Yahan insaan chahiye: 'me'."
+   }
+  },
+  "79": {
+   "why": "Paanch songs ek se zyada hain, isliye 'them' chahiye: fans sing them everywhere. It ek cheez ke liye hai.",
+   "wrong": {
+    "A": "'director' theek hai: songs director ne likhe. 'sing' ke baad wala shabd dekho.",
+    "B": "'wrote' theek hai: yeh 'write' ka past form hai. 'sing' ke baad wala shabd dekho.",
+    "C": "'songs' theek hai: paanch songs, yaani ek se zyada. Jo shabd unki jagah aaya hai, use dekho."
+   }
+  },
+  "80": {
+   "why": "Khaali jagah ke baad noun ('ticket') hai, isliye kiska ticket, yeh batane ke liye 'my'.",
+   "wrong": {
+    "A": "'me' us insaan ke liye hai jis par kaam hota hai ('help me'). 'ticket' se pehle 'my' lagao.",
+    "B": "'mine' akela aata hai, uske baad noun nahin. 'ticket' se pehle 'my' lagao."
+   }
+  },
+  "81": {
+   "why": "'Goa' ek khaas jagah ka naam hai, isliye yeh capital 'G' se shuru hota hai.",
+   "wrong": {
+    "A": "'month' samay ka aam shabd hai, naam nahin, isliye capital nahin.",
+    "C": "'train' aam cheez hai, naam nahin, isliye chhote letter mein rehta hai."
+   }
+  },
+  "82": {
+   "why": "Milne hum dada-dadi se jaate hain, verb 'visit' ke theek baad, isliye 'they' nahin, 'them'.",
+   "wrong": {
+    "B": "'their' ke baad noun chahiye ('their house'). Yahan log chahiye: 'them'.",
+    "C": "'they' kaam karte hain, verb se pehle (they live). 'visit' ke baad 'them' bolo."
+   }
+  },
+  "83": {
+   "why": "Sawaal humse poocha gaya, verb 'asked' ke theek baad, isliye 'us' chahiye: 'asked us'.",
+   "wrong": {
+    "A": "'checker' theek hai: sawaal ticket checker ne poocha. 'asked' ke baad wala shabd dekho.",
+    "B": "'asked' theek hai: yeh 'ask' ka past form hai. Iske baad wala shabd dekho.",
+    "D": "'our' theek hai: yeh noun 'tickets' se pehle hai. 'asked' ke baad wala shabd dekho."
+   }
+  },
+  "84": {
+   "why": "Khaali jagah ke baad koi noun nahin, 'mine' ki tarah, isliye 'hers', matlab uska bag.",
+   "wrong": {
+    "A": "'she' kaam karti hai, verb se pehle (she packed it). Isse kiska hai, yeh pata nahin chalta.",
+    "C": "'her' ke baad noun chahiye ('her bag'). End mein 'hers' bolo."
+   }
+  },
+  "85": {
+   "why": "Train ek cheez hai, aur kaam wahi kar rahi hai ('will reach'), isliye 'It'.",
+   "wrong": {
+    "A": "'It's' ka matlab 'it is' hai. 'It is will reach' ka koi matlab nahin.",
+    "B": "'Its' kiska batata hai aur iske baad noun chahiye ('its engine'). Yahan 'It' chahiye."
+   }
+  },
+  "86": {
+   "why": "Mere parents do log hain, aur kaam woh kar rahe hain ('want'), isliye 'they'.",
+   "wrong": {
+    "B": "'he' ek aadmi ke liye hai. Mere parents do log hain, isliye 'they'.",
+    "C": "'them' kaam nahin kar sakta. 'want' se pehle parents ke liye 'they' chahiye."
+   }
+  },
+  "87": {
+   "why": "Bags pilgrims ke hain, isliye noun 'bags' se pehle 'their' chahiye. 'There' ka matlab hai us jagah.",
+   "wrong": {
+    "A": "'pilgrims' theek hai: yahi yatri hain. 'bags' se pehle wala shabd dekho.",
+    "C": "'hotel' theek hai: yeh batata hai 'bags' kahan chhode. bags se pehle wala shabd dekho.",
+    "D": "'temple' theek hai: yeh batata hai woh kahan gaye. 'bags' se pehle wala shabd dekho."
+   }
+  },
+  "88": {
+   "why": "Kaam papa kar rahe hain ('uses'), isliye kaam karne wale ka shabd 'He'.",
+   "wrong": {
+    "A": "'Him' us insaan ke liye hai jis par kaam hota hai ('pay him'). Yahan kaam woh khud karte hain.",
+    "C": "'His' ke baad noun chahiye ('his phone'). Yahan kaam karne wala chahiye: 'He'."
+   }
+  },
+  "89": {
+   "why": "Khaali jagah ke baad noun ('piggy bank') hai, isliye kiska hai, yeh batane ke liye 'his'.",
+   "wrong": {
+    "A": "'him' us insaan ke liye hai jis par kaam hota hai. 'piggy bank' se pehle 'his' lagao.",
+    "B": "'he' kaam karta hai, verb se pehle. 'piggy bank' se pehle 'his' lagao."
+   }
+  },
+  "90": {
+   "why": "'Eid' ek tyohaar ka naam hai, isliye yeh capital 'E' se shuru hota hai.",
+   "wrong": {
+    "A": "'clothes' aam shabd hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "B": "'market' yahan aam jagah hai, uska naam nahin, isliye capital nahin."
+   }
+  },
+  "91": {
+   "why": "Thanks Rani ko mila, verb 'thanked' ke theek baad, isliye 'her' chahiye: 'thanked her'.",
+   "wrong": {
+    "A": "'paid' theek hai: yeh 'pay' ka past form hai. 'thanked' ke baad wala shabd dekho.",
+    "B": "'seller' theek hai: thanks seller ne kaha. 'thanked' ke baad wala shabd dekho.",
+    "C": "'thanked' theek hai: yeh 'thank' ka past form hai. Agla shabd dekho."
+   }
+  },
+  "92": {
+   "why": "Shirt ek cheez hai, aur 'returned' ke theek baad us par kaam hota hai, isliye 'it'.",
+   "wrong": {
+    "B": "'its' ke baad noun chahiye ('its price'). 'returned' ke baad 'it' chahiye.",
+    "C": "'it's' ka matlab 'it is' hai. 'Returned it is' ka koi matlab nahin."
+   }
+  },
+  "93": {
+   "why": "Khaali jagah ke baad noun ('shop') hai, isliye kiski shop, yeh batane ke liye 'Their'.",
+   "wrong": {
+    "A": "'There' ka matlab hai us jagah. Kiski shop, iske liye spelling 'Their' hai.",
+    "C": "'They' kaam karte hain (they sell sweets). Noun 'shop' se pehle 'Their' lagao."
+   }
+  },
+  "94": {
+   "why": "Dono shabdon ke baad koi noun nahin, isliye 'mine' aur 'yours', bina apostrophe.",
+   "wrong": {
+    "B": "'your's' mein apostrophe hai, par 'yours', 'ours' aur 'theirs' mein kabhi apostrophe nahin lagta.",
+    "C": "'my' ke baad noun chahiye ('my wallet'). Akela ho to 'mine' bolo.",
+    "D": "'your' ke baad noun chahiye ('your wallet'). Akela ho to 'yours' bolo."
+   }
+  },
+  "95": {
+   "why": "Iske baad 'old car' aata hai, isliye kiski car, yeh batane ke liye 'their' chahiye: their old car.",
+   "wrong": {
+    "A": "'neighbours' theek hai: car unhone bechi. 'old car' se pehle wala shabd dekho.",
+    "C": "'car' theek hai: yahi unhone bechi. 'old' se pehle wala shabd dekho.",
+    "D": "'scooter' theek hai: yahi unhone khareeda. 'old' car se pehle wala shabd dekho."
+   }
+  },
+  "96": {
+   "why": "Kaam Kavya kar rahi hai ('loves'), isliye kaam karne wale ka shabd 'She'.",
+   "wrong": {
+    "A": "'Her' kiska batata hai ('her mat') ya jis par kaam ho. Yahan kaam woh khud karti hai.",
+    "B": "'Hers' ka matlab hai 'uski cheez'. Yahan kaam karne wala insaan chahiye: 'She'."
+   }
+  },
+  "97": {
+   "why": "Khaali jagah ke baad noun ('blood pressure') hai, isliye kiska hai, yeh batane ke liye 'my'.",
+   "wrong": {
+    "B": "'me' us insaan ke liye hai jis par kaam hota hai ('check me'). 'blood pressure' se pehle 'my' lagao.",
+    "C": "'I' kaam karta hai, verb se pehle. 'blood pressure' se pehle 'my' lagao."
+   }
+  },
+  "98": {
+   "why": "'Bengaluru' ek khaas shehar ka naam hai, isliye yeh capital 'B' se shuru hota hai.",
+   "wrong": {
+    "B": "'uncle' yahan aam shabd hai, unka naam nahin, isliye chhote letter mein rehta hai.",
+    "C": "'lake' yahan aam jagah hai, uska naam nahin, isliye capital nahin."
+   }
+  },
+  "99": {
+   "why": "Iske baad noun ('plans') aata hai, isliye kiske plans, yeh batane ke liye 'his' chahiye: 'his plans'.",
+   "wrong": {
+    "A": "'trainer' theek hai: yeh batata hai strict kaun hai. 'plans' se pehle wala shabd dekho.",
+    "B": "'strict' theek hai: yeh trainer ke baare mein batata hai. 'plans' se pehle wala shabd dekho.",
+    "D": "'plans' theek hai: yeh trainer ke hain. Isse pehle wala shabd dekho."
+   }
+  },
+  "100": {
+   "why": "Fit grandparents rehte hain, aur woh verb 'keeps' ke theek baad aate hain, isliye 'they' nahin, 'them'.",
+   "wrong": {
+    "A": "'their' ke baad noun chahiye ('their health'). Yahan log chahiye: 'them'.",
+    "C": "'they' kaam karte hain, verb se pehle (they do yoga). 'keeps' ke baad 'them' bolo."
+   }
+  },
+  "101": {
+   "why": "Khaali jagah ke baad kuch nahin, isliye 'yours', jo akela aata hai aur matlab hai 'your bottle'.",
+   "wrong": {
+    "A": "'your' ke baad noun chahiye ('your bottle'). End mein 'yours' bolo.",
+    "B": "'you' insaan hai, bottle nahin. Kiski hai, yeh poochne ke liye 'yours'."
+   }
+  },
+  "102": {
+   "why": "Yahan matlab hai 'it is free', isliye 'it's' chahiye, jismein apostrophe chhoote letter ki jagah hai.",
+   "wrong": {
+    "B": "'its' ka matlab 'of it' hai aur iske baad noun chahiye. Yahan matlab 'it is' hai: 'it's'.",
+    "C": "'it free' mein koi verb nahin. 'it is' chahiye, ya chhota roop 'it's'."
+   }
+  },
+  "103": {
+   "why": "'told' ke theek baad woh log hain jinse kaha gaya (bhai aur bolne wala), isliye 'me' chahiye: 'my brother and me'.",
+   "wrong": {
+    "A": "'doctor' theek hai: bolne wala doctor hai. 'and' ke baad wala shabd dekho.",
+    "B": "'told' theek hai: yeh 'tell' ka past form hai. 'and' ke baad wala shabd dekho.",
+    "C": "'brother' theek hai. 'my brother and' hata kar dekho: 'told I' ajeeb lagta hai."
+   }
+  },
+  "104": {
+   "why": "Khaana gaayon ko milta hai, verb 'feeds' ke theek baad, isliye 'they' nahin, 'them'.",
+   "wrong": {
+    "A": "'they' kaam karte hain, verb se pehle (they eat grass). 'feeds' ke baad 'them' bolo.",
+    "C": "'their' ke baad noun chahiye ('their food'). Yahan 'them' chahiye."
+   }
+  },
+  "105": {
+   "why": "'April' ek mahine ka naam hai, aur mahinon ke naam hamesha capital se shuru hote hain.",
+   "wrong": {
+    "A": "'farmers' aam shabd hai, naam nahin, isliye chhote letter mein rehta hai.",
+    "B": "'mandi' yahan market ka aam shabd hai, uska naam nahin, isliye capital nahin.",
+    "D": "'wheat' ek fasal hai, aam cheez, isliye chhote letter mein rehta hai."
+   }
+  },
+  "106": {
+   "why": "Izzat meri aunt ki hoti hai, verb 'respects' ke theek baad, isliye 'she' nahin, 'her'.",
+   "wrong": {
+    "A": "'she' kaam karti hai, verb se pehle (she helps). 'respects' ke baad 'her' bolo.",
+    "B": "'hers' ka matlab hai 'uski cheez'. Yahan insaan chahiye: 'her'."
+   }
+  },
+  "107": {
+   "why": "Meri aunt aurat hain, isliye English mein 'she'. Hindi ka 'woh' dono ke liye chalta hai, par English chunti hai: 'she takes'.",
+   "wrong": {
+    "A": "'aunt' theek hai: doodh wahi nikaalti hain. 'then' ke baad wala shabd dekho.",
+    "B": "'buffalo' theek hai: isi jaanwar ka doodh nikalta hai. 'then' ke baad wala shabd dekho.",
+    "D": "'dairy' theek hai: doodh yahin jaata hai. 'then' ke baad wala shabd dekho."
+   }
+  },
+  "108": {
+   "why": "Tomatoes ek se zyada hain, aur 'waters' ke theek baad unhe paani milta hai, isliye 'them'.",
+   "wrong": {
+    "B": "'they' kaam karte hain, verb se pehle (they grow). 'waters' ke baad 'them' bolo.",
+    "C": "'its' kiska batata hai aur iske baad noun chahiye. Yahan paudhe chahiye: 'them'."
+   }
+  },
+  "109": {
+   "why": "Khaali jagah ke baad kuch nahin, aur 'his' akela aane par bhi his hi rehta hai: the goats are his.",
+   "wrong": {
+    "A": "'him' insaan hai, uski bakriyan nahin. Kiski hain, yeh batane ke liye 'his'.",
+    "C": "'he' kaam karta hai (he sells milk). Kiski hain, yeh batane ke liye 'his'."
+   }
+  },
+  "110": {
+   "why": "'January' ek mahine ka naam hai, isliye capital 'J' chahiye, bilkul 'Tamil Nadu' aur 'Pongal' jaise naamon ki tarah.",
+   "wrong": {
+    "A": "'year' samay ka aam shabd hai, naam nahin, isliye capital nahin.",
+    "C": "'village' yahan aam shabd hai, gaon ka naam nahin, isliye chhote letter mein rehta hai."
+   }
+  },
+  "111": {
+   "why": "Hens ek se zyada hain, isliye eggs unke hain: 'their' eggs. 'Its' sirf ek cheez ke liye hai.",
+   "wrong": {
+    "A": "'hens' theek hai: ande yahi deti hain. 'eggs' se pehle wala shabd dekho.",
+    "B": "'noisy' theek hai: yeh hens ke baare mein batata hai. 'eggs' se pehle wala shabd dekho.",
+    "D": "'eggs' theek hai: bahut saare ande, yaani ek se zyada. Isse pehle wala shabd dekho."
+   }
+  }
+ }
+}

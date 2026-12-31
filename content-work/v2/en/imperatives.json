@@ -1,0 +1,1771 @@
+{
+ "id": "imperatives",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "To tell someone to do something (an order, an instruction, a direction or advice), start straight with the simple form of the verb: Open the window. Add salt. Sit down. There is no 'you' and no 'to' before it."
+  },
+  {
+   "n": 2,
+   "type": "pattern",
+   "en": "open / add / sit / wait (the simple form, nothing before it) → Add a pinch of salt."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "To tell someone not to do something, put 'don't' before the simple form of the verb: Don't touch. Don't run. 'Not' or 'no' alone can't do this job. With 'be', say Be careful and Don't be late."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "Don't / Please don't + touch, run, be late → Please don't touch the hot pan."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "Add 'please' to make an instruction polite. It can go at the start or at the end: Please sit down. Sit down, please. Please don't shout. The verb stays simple after 'please'."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "To suggest that you and others do something together, say 'Let's' and the simple form of the verb: Let's go. Let's eat. To suggest not doing it, say 'Let's not': Let's not wait."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "Let's / Let's not + go, eat, wait → Let's not take the bus today."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Please wait here for two minutes."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Switch off the fan before you leave."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Don't use your phone in class."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Be careful on the stairs."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Let's go to the canteen."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't add 'to' or '-ing' after 'don't', 'please' or 'let's'. Say 'Don't run', 'Please sit', 'Let's go', not 'Don't to run', 'Please to sit', 'Let's to go' or 'Let's going'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "In Hindi we often start with the person (aap baithiye), but an English instruction starts with the verb. Say 'Please sit down', not 'Please you sit down'. For 'not', say 'Let's not', never 'Let's don't'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ the onions into small pieces.",
+   "options": [
+    "Cut",
+    "Cuts",
+    "Cutting"
+   ],
+   "answer": "A",
+   "why": "This is an instruction, so it starts with the simple form of the verb: Cut the onions.",
+   "wrong": {
+    "B": "'Cuts' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form: 'Cut'.",
+    "C": "'Cutting' is the '-ing' form. An instruction starts with the simple form: 'Cut'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ touch the pressure cooker. It is very hot!",
+   "options": [
+    "Don't",
+    "Not",
+    "Doesn't"
+   ],
+   "answer": "A",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't touch.",
+   "wrong": {
+    "B": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't touch.",
+    "C": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Please ___ the dal for ten minutes.",
+   "options": [
+    "to stir",
+    "stirring",
+    "stir"
+   ],
+   "answer": "C",
+   "why": "After 'please', an instruction uses the simple form of the verb, with nothing else: Please stir.",
+   "wrong": {
+    "A": "'to stir' adds 'to', but after 'please' the verb comes straight: Please stir.",
+    "B": "'stirring' is the '-ing' form. After 'please', use the simple form: 'stir'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let's to make chai for everyone.",
+    "Let's making chai for everyone.",
+    "Let's make chai for everyone."
+   ],
+   "answer": "C",
+   "why": "'Let's' is a suggestion for us together, and it is followed by the simple form of the verb: Let's make.",
+   "wrong": {
+    "A": "'to' can't come after 'Let's'. The verb comes straight after it: Let's make.",
+    "B": "'making' is the '-ing' form. After 'Let's', use the simple form: 'make'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Don't to add too much salt to the sabzi.",
+   "options": [
+    "Don't",
+    "to",
+    "add",
+    "salt"
+   ],
+   "answer": "B",
+   "why": "After 'don't', the simple form of the verb comes straight, with no 'to': Don't add.",
+   "wrong": {
+    "A": "'Don't' is right for telling someone not to do something. Look at the word after it.",
+    "C": "'add' is the right form after 'don't'. The extra word before it is the problem.",
+    "D": "'salt' is fine: it is what we add. Look at the word just after 'Don't'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ careful with the knife.",
+   "options": [
+    "Are",
+    "Being",
+    "Be"
+   ],
+   "answer": "C",
+   "why": "This is an instruction with 'careful', so it starts with the simple form of 'be': Be careful.",
+   "wrong": {
+    "A": "'Are' is for statements like 'You are careful'. An instruction starts with 'Be'.",
+    "B": "'Being' is the '-ing' form. An instruction starts with the simple form: 'Be'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let's don't order pizza tonight.",
+    "Let's no order pizza tonight.",
+    "Not let's order pizza tonight.",
+    "Let's not order pizza tonight."
+   ],
+   "answer": "D",
+   "why": "To suggest not doing something together, put 'not' straight after 'Let's': Let's not order.",
+   "wrong": {
+    "A": "'Let's don't' mixes two forms. For a 'not' suggestion, say 'Let's not'.",
+    "B": "'no' can't make a verb 'not'. After 'Let's', use 'not': Let's not order.",
+    "C": "'Not' can't come before 'Let's'. Put it after: Let's not order."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence is a polite request to Mum?",
+   "options": [
+    "You give me one more roti.",
+    "Gives me one more roti.",
+    "Please give me one more roti."
+   ],
+   "answer": "C",
+   "why": "'Please' makes a request polite, and the verb after it stays simple: Please give.",
+   "wrong": {
+    "A": "'You give' sounds like a statement or a rough order. Start with 'Please' and the verb.",
+    "B": "'Gives' has '-s', which is for 'he', 'she' or 'it'. A request uses the simple form: 'give'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ off your phone before the exam starts.",
+   "options": [
+    "Switches",
+    "Switch",
+    "Switching"
+   ],
+   "answer": "B",
+   "why": "This is an instruction, so it starts with the simple form of the verb: Switch off.",
+   "wrong": {
+    "A": "'Switches' has '-es', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Switching' is the '-ing' form. An instruction starts with the simple form: 'Switch'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ share your OTP with anyone.",
+   "options": [
+    "No",
+    "Doesn't",
+    "Don't"
+   ],
+   "answer": "C",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't share.",
+   "wrong": {
+    "A": "'No' can't make a verb 'not'. Put 'don't' before the verb: Don't share.",
+    "B": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Please restarts your laptop now.",
+   "options": [
+    "Please",
+    "restarts",
+    "laptop",
+    "now"
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please restart.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the instruction polite. Look at the verb after it.",
+    "C": "'laptop' is fine: it is what you restart. Look at the verb after 'Please'.",
+    "D": "'now' is fine: it says when. Look at the verb after 'Please'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Please ___ for the app to update.",
+   "options": [
+    "wait",
+    "to wait",
+    "waiting"
+   ],
+   "answer": "A",
+   "why": "After 'please', the verb comes in its simple form with nothing before it: Please wait.",
+   "wrong": {
+    "B": "'to wait' adds 'to', but after 'please' the verb comes straight: Please wait.",
+    "C": "'waiting' is the '-ing' form. After 'please', use the simple form: 'wait'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Not click on strange links.",
+    "Don't clicking on strange links.",
+    "Don't click on strange links."
+   ],
+   "answer": "C",
+   "why": "To tell someone not to do something, put 'don't' before the simple form of the verb: Don't click.",
+   "wrong": {
+    "A": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't click.",
+    "B": "'clicking' is the '-ing' form. After 'don't', use the simple form: 'click'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Let's ___ a simple app for our class.",
+   "options": [
+    "build",
+    "building",
+    "to build"
+   ],
+   "answer": "A",
+   "why": "'Let's' makes a suggestion for us together, and the simple form of the verb follows: Let's build.",
+   "wrong": {
+    "B": "'building' is the '-ing' form. After 'Let's', use the simple form: 'build'.",
+    "C": "'to build' adds 'to', but after 'Let's' the verb comes straight: Let's build."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Let's don't use AI to write our whole project.",
+   "options": [
+    "Let's",
+    "don't",
+    "use",
+    "whole"
+   ],
+   "answer": "B",
+   "why": "To suggest not doing something together, we say 'Let's not', never 'Let's don't': Let's not use AI.",
+   "wrong": {
+    "A": "'Let's' is fine: it is a suggestion for us together. Look at the next word.",
+    "C": "'use' is the right simple form after 'Let's not'. Look at the word before it.",
+    "D": "'whole' is fine: it says all of the project. Look at the word after 'Let's'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please you type your password again.",
+    "Please to type your password again.",
+    "Please typing your password again.",
+    "Type your password again, please."
+   ],
+   "answer": "D",
+   "why": "'Please' can go at the end, and the instruction starts with the simple form of the verb: 'Type'.",
+   "wrong": {
+    "A": "'you' is not needed. After 'please', the verb comes straight: Please type.",
+    "B": "'to' can't come after 'please'. The verb comes straight: Please type.",
+    "C": "'typing' is the '-ing' form. After 'please', use the simple form: 'type'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ the interviewer with a smile.",
+   "options": [
+    "Greets",
+    "Greeting",
+    "Greet"
+   ],
+   "answer": "C",
+   "why": "This is advice for an interview, so it starts with the simple form of the verb: 'Greet'.",
+   "wrong": {
+    "A": "'Greets' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "B": "'Greeting' is the '-ing' form. Advice like this starts with the simple form: 'Greet'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ be late for the HR round.",
+   "options": [
+    "Don't",
+    "Not",
+    "No"
+   ],
+   "answer": "A",
+   "why": "This tells someone not to do something, so we put 'don't' before 'be': Don't be late.",
+   "wrong": {
+    "B": "'Not' alone can't start an instruction. Say 'Don't be late'.",
+    "C": "'No' can't make a verb 'not'. Put 'don't' before 'be': Don't be late."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Please ___ your seat. The panel is ready.",
+   "options": [
+    "take",
+    "takes",
+    "to take"
+   ],
+   "answer": "A",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please take.",
+   "wrong": {
+    "B": "'takes' has '-s', which is for 'he', 'she' or 'it'. After 'please', use 'take'.",
+    "C": "'to take' adds 'to', but after 'please' the verb comes straight: Please take."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Don't worried about the group discussion.",
+   "options": [
+    "Don't",
+    "worried",
+    "group",
+    "discussion"
+   ],
+   "answer": "B",
+   "why": "After 'don't', the verb stays in its simple form: Don't worry.",
+   "wrong": {
+    "A": "'Don't' is right for telling someone not to do something. Look at the verb after it.",
+    "C": "'group' is fine: it says what kind of discussion. Look at the verb after 'Don't'.",
+    "D": "'discussion' is fine: it is the round you are worried about. Look at the verb after 'Don't'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Don't nervous in the interview.",
+    "Don't be nervous in the interview.",
+    "Not be nervous in the interview."
+   ],
+   "answer": "B",
+   "why": "'Nervous' is not a verb, so it needs 'be': Don't be nervous.",
+   "wrong": {
+    "A": "'nervous' is not a verb, so 'don't' can't sit with it alone. Add 'be': Don't be nervous.",
+    "C": "'Not' alone can't start an instruction. Put 'don't' before 'be': Don't be nervous."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Let's ___ for the interview together this evening.",
+   "options": [
+    "practising",
+    "to practise",
+    "practise"
+   ],
+   "answer": "C",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's practise.",
+   "wrong": {
+    "A": "'practising' is the '-ing' form. After 'Let's', use the simple form: 'practise'.",
+    "B": "'to practise' adds 'to', but after 'Let's' the verb comes straight: Let's practise."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "The interviewer says, 'Please sit down.' What does please do here?",
+   "options": [
+    "It makes the instruction polite.",
+    "It turns the sentence into a question.",
+    "It shows the action happened before."
+   ],
+   "answer": "A",
+   "why": "'Please' makes an instruction polite. 'Please sit down' still asks you to sit, but kindly.",
+   "wrong": {
+    "B": "'Please sit down' ends with a full stop and asks you to do something. It is not a question.",
+    "C": "'sit' is the simple form, so nothing happened before. It asks you to sit now."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? Don't forgets to bring your documents tomorrow.",
+   "options": [
+    "Don't",
+    "forgets",
+    "to",
+    "bring"
+   ],
+   "answer": "B",
+   "why": "After 'don't', the verb stays simple, with no '-s': Don't forget.",
+   "wrong": {
+    "A": "'Don't' is right for telling someone not to do something. Look at the verb after it.",
+    "C": "'to' is fine here: 'forget to bring' is a normal pair. Look at the word after 'Don't'.",
+    "D": "'bring' is fine after 'to'. Look at the verb straight after 'Don't'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ the water and watch the thermometer.",
+   "options": [
+    "Heat",
+    "Heats",
+    "Heating"
+   ],
+   "answer": "A",
+   "why": "This is a step in an experiment, so it starts with the simple form of the verb: 'Heat'.",
+   "wrong": {
+    "B": "'Heats' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Heating' is the '-ing' form. An instruction starts with the simple form: 'Heat'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ look straight at the sun. It can hurt your eyes.",
+   "options": [
+    "Doesn't",
+    "Not",
+    "Don't"
+   ],
+   "answer": "C",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't look.",
+   "wrong": {
+    "A": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'.",
+    "B": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't look."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? Please wearing your safety glasses in the lab.",
+   "options": [
+    "Please",
+    "wearing",
+    "safety",
+    "lab"
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb: Please wear.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the instruction polite. Look at the verb after it.",
+    "C": "'safety' is fine: it says what kind of glasses. Look at the verb after 'Please'.",
+    "D": "'lab' is fine: it says where. Look at the verb after 'Please'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Let's ___ the plants every morning and note how tall they grow.",
+   "options": [
+    "measure",
+    "measuring",
+    "to measure"
+   ],
+   "answer": "A",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's measure.",
+   "wrong": {
+    "B": "'measuring' is the '-ing' form. After 'Let's', use the simple form: 'measure'.",
+    "C": "'to measure' adds 'to', but after 'Let's' the verb comes straight: Let's measure."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "No mix these two chemicals.",
+    "Don't mixing these two chemicals.",
+    "Don't mix these two chemicals."
+   ],
+   "answer": "C",
+   "why": "To tell someone not to do something, put 'don't' before the simple form of the verb: Don't mix.",
+   "wrong": {
+    "A": "'No' can't make a verb 'not'. Put 'don't' before the verb: Don't mix.",
+    "B": "'mixing' is the '-ing' form. After 'don't', use the simple form: 'mix'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ quiet near the nest, or the birds will fly away.",
+   "options": [
+    "Are",
+    "Be",
+    "Being"
+   ],
+   "answer": "B",
+   "why": "This is an instruction with 'quiet', so it starts with the simple form of 'be': Be quiet.",
+   "wrong": {
+    "A": "'Are' is for statements like 'You are quiet'. An instruction starts with 'Be'.",
+    "C": "'Being' is the '-ing' form. An instruction starts with the simple form: 'Be'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please be careful with the gas burner.",
+    "Please careful with the gas burner.",
+    "Please are careful with the gas burner."
+   ],
+   "answer": "A",
+   "why": "'Careful' is not a verb, so the instruction needs 'be' after 'please': Please be careful.",
+   "wrong": {
+    "B": "'careful' is not a verb, so it can't follow 'please' alone. Add 'be': Please be careful.",
+    "C": "'are' is for statements like 'You are careful'. An instruction uses 'be'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence is an instruction, not a fact?",
+   "options": [
+    "Boil the water for five minutes.",
+    "Water boils at 100 degrees.",
+    "The water is boiling now."
+   ],
+   "answer": "A",
+   "why": "An instruction starts with the simple form of the verb and has no person before it: Boil the water.",
+   "wrong": {
+    "B": "'Water boils' tells a fact that is always true. It doesn't ask anyone to do anything.",
+    "C": "'is boiling' tells what is happening now. It doesn't ask anyone to do anything."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ your eyes on the ball.",
+   "options": [
+    "Keeps",
+    "Keep",
+    "Keeping"
+   ],
+   "answer": "B",
+   "why": "This is advice to a batter, so it starts with the simple form of the verb: 'Keep'.",
+   "wrong": {
+    "A": "'Keeps' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Keeping' is the '-ing' form. Advice like this starts with the simple form: 'Keep'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ hit the ball towards the windows!",
+   "options": [
+    "Don't",
+    "Not",
+    "No"
+   ],
+   "answer": "A",
+   "why": "This tells the players not to do something, so we put 'don't' before the verb: Don't hit.",
+   "wrong": {
+    "B": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't hit.",
+    "C": "'No' can't make a verb 'not'. Put 'don't' before the verb: Don't hit."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Let's ___ gully cricket after school.",
+   "options": [
+    "to play",
+    "playing",
+    "play"
+   ],
+   "answer": "C",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's play.",
+   "wrong": {
+    "A": "'to play' adds 'to', but after 'Let's' the verb comes straight: Let's play.",
+    "B": "'playing' is the '-ing' form. After 'Let's', use the simple form: 'play'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Please bowls slowly to the little kids.",
+   "options": [
+    "Please",
+    "bowls",
+    "slowly",
+    "kids"
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please bowl.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the instruction polite. Look at the verb after it.",
+    "C": "'slowly' is fine: it says how to bowl. Look at the verb after 'Please'.",
+    "D": "'kids' is fine: it says who you bowl to. Look at the verb after 'Please'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Wear your helmet in the nets.",
+    "You wears your helmet in the nets.",
+    "Wearing your helmet in the nets."
+   ],
+   "answer": "A",
+   "why": "An instruction starts straight with the simple form of the verb, with no person before it: 'Wear'.",
+   "wrong": {
+    "B": "'You wears' adds a person and an '-s'. An instruction starts with the simple form: 'Wear'.",
+    "C": "'Wearing' is the '-ing' form, so this is not a full instruction. Start with 'Wear'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Don't ___ with the umpire.",
+   "options": [
+    "argues",
+    "arguing",
+    "argue"
+   ],
+   "answer": "C",
+   "why": "After 'don't', the verb stays in its simple form: Don't argue.",
+   "wrong": {
+    "A": "'argues' has '-s', which is for 'he', 'she' or 'it'. After 'don't', use 'argue'.",
+    "B": "'arguing' is the '-ing' form. After 'don't', use the simple form: 'argue'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Let's not to lose hope. We need only 20 runs.",
+   "options": [
+    "Let's",
+    "not",
+    "to",
+    "hope"
+   ],
+   "answer": "C",
+   "why": "After 'Let's not', the simple form of the verb comes straight, with no 'to': Let's not lose.",
+   "wrong": {
+    "A": "'Let's' is fine: it is a suggestion for the whole team. Look after 'not'.",
+    "B": "'not' is right after 'Let's' for a 'not' suggestion. Look at the next word.",
+    "D": "'hope' is fine: it is what we shouldn't lose. Look at the word before 'lose'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "The coach will run too. Which sentence includes him and the team?",
+   "options": [
+    "Let's run three rounds of the ground.",
+    "Run three rounds of the ground.",
+    "Don't run three rounds of the ground."
+   ],
+   "answer": "A",
+   "why": "'Let's' means you and me together, so it includes the coach as well as the players: Let's run.",
+   "wrong": {
+    "B": "'Run three rounds' tells only the players to run. The coach is not included.",
+    "C": "'Don't run' tells the players not to run, so nobody runs the rounds."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ your ID card to the guard at the gate.",
+   "options": [
+    "Show",
+    "Shows",
+    "Showing"
+   ],
+   "answer": "A",
+   "why": "This is an instruction, so it starts with the simple form of the verb: 'Show'.",
+   "wrong": {
+    "B": "'Shows' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Showing' is the '-ing' form. An instruction starts with the simple form: 'Show'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ use your phone in the exam hall.",
+   "options": [
+    "Doesn't",
+    "No",
+    "Don't"
+   ],
+   "answer": "C",
+   "why": "This tells students not to do something, so we put 'don't' before the verb: Don't use.",
+   "wrong": {
+    "A": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'.",
+    "B": "'No' can't make a verb 'not'. Put 'don't' before the verb: Don't use."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please sit in the front row.",
+    "Please to sit in the front row.",
+    "Please sitting in the front row."
+   ],
+   "answer": "A",
+   "why": "After 'please', an instruction uses the simple form of the verb: Please sit.",
+   "wrong": {
+    "B": "'to' can't come after 'please'. The verb comes straight: Please sit.",
+    "C": "'sitting' is the '-ing' form. After 'please', use the simple form: 'sit'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Let's ___ in the canteen after class.",
+   "options": [
+    "meeting",
+    "meet",
+    "to meet"
+   ],
+   "answer": "B",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's meet.",
+   "wrong": {
+    "A": "'meeting' is the '-ing' form. After 'Let's', use the simple form: 'meet'.",
+    "C": "'to meet' adds 'to', but after 'Let's' the verb comes straight: Let's meet."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Not make noise in the hostel after 10 p.m.",
+   "options": [
+    "Not",
+    "make",
+    "noise",
+    "hostel"
+   ],
+   "answer": "A",
+   "why": "To tell someone not to do something, start with 'Don't', not 'Not': Don't make noise.",
+   "wrong": {
+    "B": "'make' is the right simple form for an instruction. Look at the word before it.",
+    "C": "'noise' is fine: it is what you shouldn't make. Look at the first word.",
+    "D": "'hostel' is fine: it says where. Look at the first word of the sentence."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "___ late for the practical exam.",
+   "options": [
+    "Don't be",
+    "Don't",
+    "Not be"
+   ],
+   "answer": "A",
+   "why": "'Late' is not a verb, so it needs 'be', and 'don't' goes before 'be': Don't be late.",
+   "wrong": {
+    "B": "'Don't' needs a verb after it, and 'late' is not a verb. Add 'be': Don't be late.",
+    "C": "'Not' alone can't start an instruction. Put 'don't' before 'be': Don't be late."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please not copy your friend's project.",
+    "Please doesn't copy your friend's project.",
+    "Please don't to copy your friend's project.",
+    "Please don't copy your friend's project."
+   ],
+   "answer": "D",
+   "why": "A polite 'not' instruction is 'please', then 'don't', then the simple form of the verb: Please don't copy.",
+   "wrong": {
+    "A": "'not' alone can't make the instruction. Put 'don't' after 'please': Please don't copy.",
+    "B": "'doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'don't'.",
+    "C": "'to' can't come after 'don't'. The verb comes straight: 'don't copy'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Your friend says, 'Let's study in the library.' Who will study?",
+   "options": [
+    "Only your friend",
+    "Only you",
+    "You and your friend"
+   ],
+   "answer": "C",
+   "why": "'Let's' means 'let us', so it is a suggestion for the speaker and the listener together.",
+   "wrong": {
+    "A": "'Let's' includes the person speaking, so your friend will study too, with you.",
+    "B": "'Let's' includes you, but also the speaker. Your friend will study with you."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ the report to Mr. Shah by 5 p.m.",
+   "options": [
+    "Send",
+    "Sends",
+    "Sending"
+   ],
+   "answer": "A",
+   "why": "This is an instruction at work, so it starts with the simple form of the verb: 'Send'.",
+   "wrong": {
+    "B": "'Sends' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Sending' is the '-ing' form. An instruction starts with the simple form: 'Send'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please ___ the door when you leave the office.",
+   "options": [
+    "locks",
+    "to lock",
+    "lock"
+   ],
+   "answer": "C",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please lock.",
+   "wrong": {
+    "A": "'locks' has '-s', which is for 'he', 'she' or 'it'. After 'please', use 'lock'.",
+    "B": "'to lock' adds 'to', but after 'please' the verb comes straight: Please lock."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? Don't forgetting to mark your attendance.",
+   "options": [
+    "Don't",
+    "forgetting",
+    "mark",
+    "attendance"
+   ],
+   "answer": "B",
+   "why": "After 'don't', the verb stays in its simple form, not the '-ing' form: Don't forget.",
+   "wrong": {
+    "A": "'Don't' is right for telling someone not to do something. Look at the verb after it.",
+    "C": "'mark' is fine after 'to': 'to mark'. Look at the verb straight after 'Don't'.",
+    "D": "'attendance' is fine: it is what you mark. Look at the verb after 'Don't'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let's starting the meeting now.",
+    "Let's start the meeting now.",
+    "Lets starts the meeting now."
+   ],
+   "answer": "B",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's start.",
+   "wrong": {
+    "A": "'starting' is the '-ing' form. After 'Let's', use the simple form: 'start'.",
+    "C": "'starts' has '-s', and 'Let's' needs its apostrophe. Say 'Let's start'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "___ reply to that email. It looks like a scam.",
+   "options": [
+    "Don't",
+    "Doesn't",
+    "Not"
+   ],
+   "answer": "A",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't reply.",
+   "wrong": {
+    "B": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'.",
+    "C": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't reply."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Please ___ patient. The manager is on a call.",
+   "options": [
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": "C",
+   "why": "'Patient' is not a verb, so the instruction needs 'be' after 'please': Please be patient.",
+   "wrong": {
+    "A": "'is' is for statements like 'He is patient'. An instruction uses 'be'.",
+    "B": "'are' is for statements like 'You are patient'. An instruction uses 'be'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? Please you check the file and send it back to me.",
+   "options": [
+    "Please",
+    "you",
+    "check",
+    "send"
+   ],
+   "answer": "B",
+   "why": "An instruction starts with the verb, even after 'please'. There is no 'you': Please check the file.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the instruction polite. Look at the word after it.",
+    "C": "'check' is the right simple form for an instruction. Look at the word before it.",
+    "D": "'send' is fine: it is the second instruction. Look at the word after 'Please'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Don't late and don't forget your laptop.",
+    "Don't be late and don't forgot your laptop.",
+    "Don't be late and don't forget your laptop.",
+    "Not be late and don't forget your laptop."
+   ],
+   "answer": "C",
+   "why": "Both parts tell someone not to do something: 'don't be late', then 'don't forget', with the simple form.",
+   "wrong": {
+    "A": "'late' is not a verb, so it needs 'be': Don't be late.",
+    "B": "'forgot' is the past form. After 'don't', use the simple form: 'forget'.",
+    "D": "'Not' alone can't start an instruction. Put 'don't' before 'be': Don't be late."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ your phone on silent in the cinema hall.",
+   "options": [
+    "Puts",
+    "Putting",
+    "Put"
+   ],
+   "answer": "C",
+   "why": "This is an instruction for the audience, so it starts with the simple form of the verb: 'Put'.",
+   "wrong": {
+    "A": "'Puts' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "B": "'Putting' is the '-ing' form. An instruction starts with the simple form: 'Put'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ tell me the ending of the film!",
+   "options": [
+    "Don't",
+    "Doesn't",
+    "No"
+   ],
+   "answer": "A",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't tell.",
+   "wrong": {
+    "B": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'.",
+    "C": "'No' can't make a verb 'not'. Put 'don't' before the verb: Don't tell."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Let's ___ the new Malayalam film tonight.",
+   "options": [
+    "watching",
+    "to watch",
+    "watch"
+   ],
+   "answer": "C",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's watch.",
+   "wrong": {
+    "A": "'watching' is the '-ing' form. After 'Let's', use the simple form: 'watch'.",
+    "B": "'to watch' adds 'to', but after 'Let's' the verb comes straight: Let's watch."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Please turns up the volume for this song.",
+   "options": [
+    "Please",
+    "turns",
+    "volume",
+    "song"
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please turn up.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the request polite. Look at the verb after it.",
+    "C": "'volume' is fine: it is what you turn up. Look at the verb after 'Please'.",
+    "D": "'song' is fine: it says which music you mean. Look at the verb after 'Please'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Don't talk during the film.",
+    "Don't to talk during the film.",
+    "Not talking during the film."
+   ],
+   "answer": "A",
+   "why": "To tell someone not to do something, put 'don't' before the simple form of the verb: Don't talk.",
+   "wrong": {
+    "B": "'to' can't come after 'don't'. The verb comes straight: Don't talk.",
+    "C": "'Not talking' has no 'don't' and uses the '-ing' form. Say 'Don't talk'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Let's ___ watch the trailer. It shows the whole story.",
+   "options": [
+    "don't",
+    "not",
+    "no"
+   ],
+   "answer": "B",
+   "why": "To suggest not doing something together, put 'not' straight after 'Let's': Let's not watch.",
+   "wrong": {
+    "A": "'Let's don't' mixes two forms. For a 'not' suggestion, say 'Let's not'.",
+    "C": "'no' can't make a verb 'not'. After 'Let's', use 'not': Let's not watch."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? Please don't playing loud music after 10 p.m.",
+   "options": [
+    "Please",
+    "don't",
+    "playing",
+    "music"
+   ],
+   "answer": "C",
+   "why": "After 'don't', the verb stays in its simple form, not the '-ing' form: Please don't play.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the request polite. Look at the verb after 'don't'.",
+    "B": "'don't' is right for asking someone not to do something. Look at the verb after it.",
+    "D": "'music' is fine: it is what you play. Look at the verb after 'don't'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please not spoil the ending for us.",
+    "Please don't spoils the ending for us.",
+    "Please you don't spoil the ending for us.",
+    "Please don't spoil the ending for us."
+   ],
+   "answer": "D",
+   "why": "A polite 'not' instruction is 'please', then 'don't', then the simple form of the verb: Please don't spoil.",
+   "wrong": {
+    "A": "'not' alone can't make the instruction. Put 'don't' after 'please': Please don't spoil.",
+    "B": "'spoils' has '-s'. After 'don't', the verb stays simple: 'spoil'.",
+    "C": "'you' is not needed. After 'please', go straight to 'don't': Please don't spoil."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ your ticket before you get on the train.",
+   "options": [
+    "Check",
+    "Checks",
+    "Checking"
+   ],
+   "answer": "A",
+   "why": "This is an instruction for travellers, so it starts with the simple form of the verb: 'Check'.",
+   "wrong": {
+    "B": "'Checks' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Checking' is the '-ing' form. An instruction starts with the simple form: 'Check'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ lean out of the train door.",
+   "options": [
+    "Don't",
+    "Not",
+    "Doesn't"
+   ],
+   "answer": "A",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't lean.",
+   "wrong": {
+    "B": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't lean.",
+    "C": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? Please keeps your bags under the seat.",
+   "options": [
+    "Please",
+    "keeps",
+    "bags",
+    "seat"
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please keep.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the instruction polite. Look at the verb after it.",
+    "C": "'bags' is fine: it is what you keep. Look at the verb after 'Please'.",
+    "D": "'seat' is fine: it says where. Look at the verb after 'Please'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Let's ___ the early bus to Mysuru.",
+   "options": [
+    "taking",
+    "to take",
+    "take"
+   ],
+   "answer": "C",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's take.",
+   "wrong": {
+    "A": "'taking' is the '-ing' form. After 'Let's', use the simple form: 'take'.",
+    "B": "'to take' adds 'to', but after 'Let's' the verb comes straight: Let's take."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please to stand behind the yellow line.",
+    "Please stand behind the yellow line.",
+    "Please you stand behind the yellow line."
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb, with nothing before it: Please stand.",
+   "wrong": {
+    "A": "'to' can't come after 'please'. The verb comes straight: Please stand.",
+    "C": "'you' is not needed. An instruction starts with the verb: Please stand."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "___ careful on the mountain road. It is wet.",
+   "options": [
+    "Be",
+    "Are",
+    "Being"
+   ],
+   "answer": "A",
+   "why": "This is an instruction with 'careful', so it starts with the simple form of 'be': Be careful.",
+   "wrong": {
+    "B": "'Are' is for statements like 'You are careful'. An instruction starts with 'Be'.",
+    "C": "'Being' is the '-ing' form. An instruction starts with the simple form: 'Be'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence is NOT an instruction?",
+   "options": [
+    "Show your ticket at the gate.",
+    "Don't feed the monkeys.",
+    "The train leaves at six."
+   ],
+   "answer": "C",
+   "why": "'The train leaves at six' tells a fact about the timetable. It doesn't ask anyone to do anything.",
+   "wrong": {
+    "A": "'Show' starts the sentence, so it tells someone to do something. It is an instruction.",
+    "B": "'Don't feed' tells someone not to do something. It is an instruction."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let's don't take the night bus to Goa.",
+    "Let's not taking the night bus to Goa.",
+    "Let's not take the night bus to Goa.",
+    "Not let's take the night bus to Goa."
+   ],
+   "answer": "C",
+   "why": "To suggest not doing something together, say 'Let's not' and the simple form of the verb: Let's not take.",
+   "wrong": {
+    "A": "'Let's don't' mixes two forms. For a 'not' suggestion, say 'Let's not'.",
+    "B": "'taking' is the '-ing' form. After 'Let's not', use the simple form: 'take'.",
+    "D": "'Not' can't come before 'Let's'. Put it after: Let's not take."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "___ the price before you pay.",
+   "options": [
+    "Check",
+    "Checked",
+    "Checking"
+   ],
+   "answer": "A",
+   "why": "This is advice for shoppers, so it starts with the simple form of the verb: 'Check'.",
+   "wrong": {
+    "B": "'Checked' is the past form. An instruction uses the simple form: 'Check'.",
+    "C": "'Checking' is the '-ing' form. An instruction starts with the simple form: 'Check'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "___ spend all your pocket money on snacks.",
+   "options": [
+    "Don't",
+    "Doesn't",
+    "Not"
+   ],
+   "answer": "A",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't spend.",
+   "wrong": {
+    "B": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'.",
+    "C": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't spend."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please to pay by UPI.",
+    "Please paying by UPI.",
+    "Please pay by UPI."
+   ],
+   "answer": "C",
+   "why": "After 'please', an instruction uses the simple form of the verb: Please pay.",
+   "wrong": {
+    "A": "'to' can't come after 'please'. The verb comes straight: Please pay.",
+    "B": "'paying' is the '-ing' form. After 'please', use the simple form: 'pay'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Let's ___ a little money every month.",
+   "options": [
+    "save",
+    "saving",
+    "to save"
+   ],
+   "answer": "A",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's save.",
+   "wrong": {
+    "B": "'saving' is the '-ing' form. After 'Let's', use the simple form: 'save'.",
+    "C": "'to save' adds 'to', but after 'Let's' the verb comes straight: Let's save."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Not share your UPI PIN with anyone.",
+   "options": [
+    "Not",
+    "share",
+    "PIN",
+    "anyone"
+   ],
+   "answer": "A",
+   "why": "To tell someone not to do something, start with 'Don't', not 'Not': Don't share your PIN.",
+   "wrong": {
+    "B": "'share' is the right simple form for an instruction. Look at the word before it.",
+    "C": "'PIN' is fine: it is what you shouldn't share. Look at the first word.",
+    "D": "'anyone' is fine: it says nobody at all. Look at the first word of the sentence."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Please ___ ready with the exact change.",
+   "options": [
+    "are",
+    "is",
+    "be"
+   ],
+   "answer": "C",
+   "why": "'Ready' is not a verb, so the instruction needs 'be' after 'please': Please be ready.",
+   "wrong": {
+    "A": "'are' is for statements like 'You are ready'. An instruction uses 'be'.",
+    "B": "'is' is for statements like 'He is ready'. An instruction uses 'be'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Let's to compare prices online before we buy.",
+   "options": [
+    "Let's",
+    "to",
+    "compare",
+    "prices"
+   ],
+   "answer": "B",
+   "why": "After 'Let's', the simple form of the verb comes straight, with no 'to': Let's compare.",
+   "wrong": {
+    "A": "'Let's' is fine: it is a suggestion for us together. Look at the next word.",
+    "C": "'compare' is the right simple form after 'Let's'. The word before it is the problem.",
+    "D": "'prices' is fine: it is what we compare. Look at the word after 'Let's'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Don't wasting money and save some every month.",
+    "Don't waste money and saves some every month.",
+    "No waste money and save some every month.",
+    "Don't waste money and save some every month."
+   ],
+   "answer": "D",
+   "why": "Both parts are instructions: 'don't waste', then 'save', each with the simple form of the verb.",
+   "wrong": {
+    "A": "'wasting' is the '-ing' form. After 'don't', use the simple form: 'waste'.",
+    "B": "'saves' has '-s'. The second instruction also uses the simple form: 'save'.",
+    "C": "'No' can't make a verb 'not'. Start with 'Don't': Don't waste money."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ eight glasses of water every day.",
+   "options": [
+    "Drink",
+    "Drinks",
+    "Drinking"
+   ],
+   "answer": "A",
+   "why": "This is health advice, so it starts with the simple form of the verb: 'Drink'.",
+   "wrong": {
+    "B": "'Drinks' has '-s', which is for 'he', 'she' or 'it'. Advice like this uses the simple form.",
+    "C": "'Drinking' is the '-ing' form. An instruction starts with the simple form: 'Drink'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ skip breakfast. It gives you energy for the day.",
+   "options": [
+    "No",
+    "Don't",
+    "Doesn't"
+   ],
+   "answer": "B",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't skip.",
+   "wrong": {
+    "A": "'No' can't make a verb 'not'. Put 'don't' before the verb: Don't skip.",
+    "C": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? Please sleeps for at least seven hours.",
+   "options": [
+    "Please",
+    "sleeps",
+    "least",
+    "hours"
+   ],
+   "answer": "B",
+   "why": "After 'please', an instruction uses the simple form of the verb, with no '-s': Please sleep.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the advice polite. Look at the verb after it.",
+    "C": "'least' is fine: 'at least' means not less than. Look at the verb after 'Please'.",
+    "D": "'hours' is fine: it says how long. Look at the verb after 'Please'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Let's ___ for a walk after dinner.",
+   "options": [
+    "going",
+    "to go",
+    "go"
+   ],
+   "answer": "C",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's go.",
+   "wrong": {
+    "A": "'going' is the '-ing' form. After 'Let's', use the simple form: 'go'.",
+    "B": "'to go' adds 'to', but after 'Let's' the verb comes straight: Let's go."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Don't be afraid of the injection.",
+    "Don't afraid of the injection.",
+    "Don't are afraid of the injection."
+   ],
+   "answer": "A",
+   "why": "'Afraid' is not a verb, so it needs 'be', and 'don't' goes before 'be': Don't be afraid.",
+   "wrong": {
+    "B": "'afraid' is not a verb, so 'don't' can't sit with it alone. Add 'be': Don't be afraid.",
+    "C": "'are' can't follow 'don't'. In an instruction, use 'be': Don't be afraid."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "___ your back straight when you sit.",
+   "options": [
+    "Keep",
+    "To keep",
+    "Keeping"
+   ],
+   "answer": "A",
+   "why": "This is advice, so it starts with the simple form of the verb, with nothing before it: 'Keep'.",
+   "wrong": {
+    "B": "'To keep' adds 'to'. An instruction starts straight with the verb: 'Keep'.",
+    "C": "'Keeping' is the '-ing' form. An instruction starts with the simple form: 'Keep'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let's don't eat fried food this week.",
+    "Let's not eating fried food this week.",
+    "Let's no eat fried food this week.",
+    "Let's not eat fried food this week."
+   ],
+   "answer": "D",
+   "why": "To suggest not doing something together, say 'Let's not' and the simple form of the verb: Let's not eat.",
+   "wrong": {
+    "A": "'Let's don't' mixes two forms. For a 'not' suggestion, say 'Let's not'.",
+    "B": "'eating' is the '-ing' form. After 'Let's not', use the simple form: 'eat'.",
+    "C": "'no' can't make a verb 'not'. After 'Let's', use 'not': Let's not eat."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Please don't eats too much sugar at night.",
+   "options": [
+    "Please",
+    "don't",
+    "eats",
+    "sugar"
+   ],
+   "answer": "C",
+   "why": "After 'don't', the verb stays simple, with no '-s': Please don't eat.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the advice polite. Look at the verb after 'don't'.",
+    "B": "'don't' is right for telling someone not to do something. Look at the verb after it.",
+    "D": "'sugar' is fine: it is what you shouldn't eat. Look at the verb after 'don't'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ the cows before you go to school.",
+   "options": [
+    "Feed",
+    "Feeds",
+    "Feeding"
+   ],
+   "answer": "A",
+   "why": "This is an instruction, so it starts with the simple form of the verb: Feed the cows.",
+   "wrong": {
+    "B": "'Feeds' has '-s', which is for 'he', 'she' or 'it'. An instruction uses the simple form.",
+    "C": "'Feeding' is the '-ing' form. An instruction starts with the simple form: 'Feed'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ cut the young mango trees.",
+   "options": [
+    "Doesn't",
+    "Not",
+    "Don't"
+   ],
+   "answer": "C",
+   "why": "This tells someone not to do something, so we put 'don't' before the verb: Don't cut.",
+   "wrong": {
+    "A": "'Doesn't' is for 'he', 'she' or 'it' in a statement. An instruction uses 'Don't'.",
+    "B": "'Not' alone can't start an instruction. Put 'don't' before the verb: Don't cut."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let's going to the village fair.",
+    "Let's go to the village fair.",
+    "Let's to go to the village fair."
+   ],
+   "answer": "B",
+   "why": "'Let's' is a suggestion for us together, followed by the simple form of the verb: Let's go.",
+   "wrong": {
+    "A": "'going' is the '-ing' form. After 'Let's', use the simple form: 'go'.",
+    "C": "'to' can't come after 'Let's'. The verb comes straight: Let's go."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which sentence tells someone NOT to do something?",
+   "options": [
+    "Don't water the plants today.",
+    "Please water the plants.",
+    "Let's water the plants."
+   ],
+   "answer": "A",
+   "why": "'Don't' before the verb tells someone not to do the action: Don't water the plants.",
+   "wrong": {
+    "B": "'Please water' asks someone to do it, politely. There is no 'don't'.",
+    "C": "'Let's water' suggests we do it together. There is no 'not'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Don't to burn the crop waste in the field.",
+   "options": [
+    "Don't",
+    "to",
+    "burn",
+    "field"
+   ],
+   "answer": "B",
+   "why": "After 'don't', the simple form of the verb comes straight, with no 'to': Don't burn.",
+   "wrong": {
+    "A": "'Don't' is right for telling someone not to do something. Look at the word after it.",
+    "C": "'burn' is the right form after 'don't'. The extra word before it is the problem.",
+    "D": "'field' is fine: it says where. Look at the word just after 'Don't'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "___ ready before the rain comes. Cover the grain.",
+   "options": [
+    "Are",
+    "Being",
+    "Be"
+   ],
+   "answer": "C",
+   "why": "'Ready' is not a verb, so the instruction starts with the simple form of 'be': Be ready.",
+   "wrong": {
+    "A": "'Are' is for statements like 'You are ready'. An instruction starts with 'Be'.",
+    "B": "'Being' is the '-ing' form. An instruction starts with the simple form: 'Be'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? Please you close the gate, or the goats will get out.",
+   "options": [
+    "Please",
+    "you",
+    "close",
+    "goats"
+   ],
+   "answer": "B",
+   "why": "An instruction starts with the verb, even after 'please'. There is no 'you': Please close the gate.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the instruction polite. Look at the word after it.",
+    "C": "'close' is the right simple form for an instruction. Look at the word before it.",
+    "D": "'goats' is fine: they are the ones who will get out. Look at the word after 'Please'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Close the gate and don't lets the goats out.",
+    "Closes the gate and don't let the goats out.",
+    "Close the gate and don't let the goats out.",
+    "Close the gate and no let the goats out."
+   ],
+   "answer": "C",
+   "why": "Both parts are instructions: 'close', then 'don't let', each with the simple form of the verb.",
+   "wrong": {
+    "A": "'lets' has '-s'. After 'don't', the verb stays simple: 'let'.",
+    "B": "'Closes' has '-s', which is for 'he', 'she' or 'it'. An instruction starts with 'Close'.",
+    "D": "'no' can't make a verb 'not'. Say 'don't let'."
+   }
+  }
+ ],
+ "topic": {
+  "title": "Instructions and Requests",
+  "summary": "Sit down, please wait, don't run, let's go"
+ }
+}

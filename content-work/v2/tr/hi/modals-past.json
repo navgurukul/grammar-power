@@ -1,0 +1,718 @@
+{
+ "title": "should have, could have, must have: पछतावा और अंदाज़ा",
+ "lesson": {
+  "1": "बीती भूल पर पीछे देखने के लिए 'should have' और verb का third form ('gone', 'eaten', 'studied') लगाइए। 'I should have studied' मतलब मैंने पढ़ाई नहीं की, और अब पछतावा है। 'Shouldn't have' मतलब आपने वो किया, और वो अच्छा idea नहीं था: I shouldn't have eaten so much.",
+  "2": "'Could have' और third form मतलब मौका था, पर हुआ नहीं: You could have called me! (आपने call नहीं किया)। 'Might have' या 'may have' मतलब शायद हुआ हो, आप पक्का नहीं जानते: He might have missed the bus.",
+  "3": "'Must have' और third form बीती बात का पक्का अंदाज़ा है, किसी ऐसे clue से जो अभी दिख रहा है: The road is wet, so it must have rained. 'Can't have' या 'couldn't have' मतलब आपको पक्का पता है कि वो नहीं हुआ: She can't have left; her bag is still here.",
+  "4": "should, could, must या might के बाद have, फिर gone, eaten, studied जैसा third form: I should have studied harder.",
+  "5": "shouldn't, can't या couldn't के बाद have, फिर said, left, forgotten जैसा third form: You shouldn't have said that.",
+  "6": "'should', 'could', 'must' और 'might' के बाद हमेशा 'have' बोलिए, कभी 'has' या 'had' नहीं, he या she के साथ भी। फिर third form लगाइए, past form नहीं: She should have gone. She should has gone या She should have went नहीं।",
+  "7": "मुझे छाता ले लेना चाहिए था।",
+  "8": "तुम मुझे पहले बता सकते थे।",
+  "9": "सड़कें गीली हैं। रात को ज़रूर बारिश हुई होगी।",
+  "10": "मीरा अभी तक नहीं आई। शायद उसकी बस छूट गई हो।",
+  "11": "हो ही नहीं सकता कि उसने पूरी बिरयानी अकेले खत्म कर दी हो।",
+  "12": "'should have went' या 'must had seen' मत बोलिए। 'have' के बाद third form लगाइए: 'I should have gone', 'He must have seen it'.",
+  "13": "बीती बात के पछतावे के लिए सिर्फ़ 'should' काफ़ी नहीं। 'I should study' अभी या बाद की बात है। 'I should have studied' बोलिए, 'I should study' या 'I should have to study' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'Too salty' दिखाता है कि अब पछतावा है, इसलिए 'shouldn't have', फिर third form: 'shouldn't have added'.",
+   "wrong": {
+    "B": "'should' के बाद has कभी नहीं आता। 'should' या 'shouldn't' के बाद हमेशा 'have' लगाइए।",
+    "C": "'should' के बाद had कभी नहीं आता। बोलिए 'shouldn't have added'."
+   }
+  },
+  "2": {
+   "why": "'should have' के बाद verb का third form लगाइए: 'turned off'. 'turn' का third form past form जैसा ही दिखता है।",
+   "wrong": {
+    "A": "'turn off' simple form है। 'have' के बाद third form लगाइए: 'turned off'.",
+    "C": "'turning off' '-ing' form है। 'should have' के बाद third form लगाइए।"
+   }
+  },
+  "3": {
+   "why": "खुशबू एक पक्का clue है, इसलिए बीती बात का पक्का अंदाज़ा: Mum must have baked.",
+   "wrong": {
+    "A": "'shouldn't have' कहता है कि bake करना अच्छा idea नहीं था। खुशबू तो अंदाज़े का clue है।",
+    "B": "'can't have' मतलब आपको पक्का पता है कि उन्होंने bake नहीं किया। खुशबू कहती है कि किया।"
+   }
+  },
+  "4": {
+   "why": "'should have' के बाद 'go' का third form लगाइए: I should have gone. 'Went' simple past form है।",
+   "wrong": {
+    "A": "'should' पछतावे के लिए ठीक है। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' ठीक है: 'should' के बाद हमेशा 'have'. उसके बाद वाला शब्द देखिए।",
+    "D": "'closed' ठीक है: market ने यही किया। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "5": {
+   "why": "'Could have', फिर third form, ऐसा मौका दिखाता है जो इस्तेमाल नहीं हुआ: 'could have asked'.",
+   "wrong": {
+    "A": "'could' के बाद has कभी नहीं आता। 'could' के बाद हमेशा 'have' लगाइए।",
+    "B": "'ask' simple form है। 'could have' के बाद third form लगाइए: 'asked'.",
+    "C": "'have' छूट गया। बीते मौके के लिए बोलिए 'could have asked'."
+   }
+  },
+  "6": {
+   "why": "'Isn't hungry' एक clue है, पर हम पक्का नहीं जानते, इसलिए 'might have eaten' मतलब शायद उसने वहाँ खाया।",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि उसने नहीं खाया। भूख न होना दिखाता है कि खाया।",
+    "C": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "7": {
+   "why": "'Should have added' बीती बात को देखता है: आपने sugar नहीं डाली, और अब पछतावा है।",
+   "wrong": {
+    "A": "'must have added' पक्का अंदाज़ा है कि आपने sugar डाली थी। यह तो उल्टा है।",
+    "B": "'should add' अभी या बाद के लिए सलाह है, बीती बात का पछतावा नहीं।"
+   }
+  },
+  "8": {
+   "why": "'must' के बाद हमेशा 'have' लगता है, 'had' कभी नहीं: Dadi must have left the milk on the gas.",
+   "wrong": {
+    "B": "'left' 'leave' का सही third form है। इससे पहले वाला शब्द देखिए।",
+    "C": "'milk' ठीक है: यही चीज़ उन्होंने छोड़ी। 'must' के बाद वाला शब्द देखिए।",
+    "D": "'boiled' ठीक है: दूध ने यही किया। 'must' के बाद वाला शब्द देखिए।"
+   }
+  },
+  "9": {
+   "why": "Photos खो जाना बीती बात का पछतावा है, इसलिए 'should have', फिर third form: 'should have backed up'.",
+   "wrong": {
+    "A": "अकेला 'should' simple form के साथ आता है और अभी की बात है। बीते पछतावे के लिए 'should have' बोलिए।",
+    "B": "'should' के बाद has कभी नहीं आता। 'should' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "10": {
+   "why": "दस missed calls पक्का clue हैं, इसलिए पक्का अंदाज़ा: something must have happened.",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि कुछ नहीं हुआ। दस calls कहती हैं कि कुछ हुआ।",
+    "C": "'shouldn't have' कहता है कि वो अच्छा idea नहीं था। यहाँ हम clue से अंदाज़ा लगा रहे हैं।"
+   }
+  },
+  "11": {
+   "why": "'could have' के बाद 'pay' का third form लगाइए: 'paid'. यह ऐसा मौका दिखाता है जो आपने नहीं लिया।",
+   "wrong": {
+    "A": "'pay' simple form है। 'could have' के बाद third form लगाइए: 'paid'.",
+    "B": "'payed' की spelling ठीक नहीं। 'pay' बदलकर 'paid' हो जाता है।"
+   }
+  },
+  "12": {
+   "why": "'Shouldn't have', फिर third form, बताता है कि बीता काम अच्छा idea नहीं था: 'shouldn't have shared'.",
+   "wrong": {
+    "A": "'share' simple form है। 'shouldn't have' के बाद third form लगाइए: 'shared'.",
+    "C": "'should' के बाद has कभी नहीं आता। 'shouldn't' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "13": {
+   "why": "'Someone dropped it' से पक्का है कि laptop अपने आप नहीं टूटा, इसलिए 'can't have broken'.",
+   "wrong": {
+    "B": "'must have' पक्का अंदाज़ा है कि वो अपने आप टूटा। Clue कहता है कि किसी ने गिराया।",
+    "C": "'should have' अच्छे idea या उम्मीद की बात करता है। यहाँ हम पक्के हैं कि ऐसा नहीं हुआ।"
+   }
+  },
+  "14": {
+   "why": "'should have' के बाद 'write' का third form लगाइए: I should have written. 'Wrote' simple past form है।",
+   "wrong": {
+    "A": "'should' बीती बात के पछतावे के लिए ठीक है। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' ठीक है: यहाँ 'should' के बाद 'have' आता है। अगला शब्द देखिए।",
+    "D": "'carefully' ठीक है: यह बताता है कैसे। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "15": {
+   "why": "'Must have' अभी दिख रही बात से पक्का अंदाज़ा है: हमें लगभग पक्का पता है कि app update हुआ।",
+   "wrong": {
+    "A": "'might have' सिर्फ़ शायद है, पक्का अंदाज़ा नहीं।",
+    "C": "'should have' कहता है कि ऐसा होना चाहिए था या अच्छा idea था, पक्का अंदाज़ा नहीं।"
+   }
+  },
+  "16": {
+   "why": "'Why didn't you ask?' छूटा हुआ मौका दिखाता है, इसलिए 'could have fixed' लगाइए।",
+   "wrong": {
+    "B": "'can have' छूटे मौके के लिए नहीं लगता। बीती बात के लिए 'could have' लगाइए।",
+    "C": "'could' के बाद has कभी नहीं आता। 'could' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "17": {
+   "why": "Nervous होने से लगता है काश practice की होती। यह पछतावा है, इसलिए 'should have practised'.",
+   "wrong": {
+    "A": "'must have' जो हुआ उसका पक्का अंदाज़ा है। यहाँ जो नहीं किया उसका पछतावा है।",
+    "C": "'can't have' मतलब आपको पक्का पता है कि नहीं हुआ। यहाँ पछतावे की बात है।"
+   }
+  },
+  "18": {
+   "why": "'should have' के बाद 'bring' का third form लगाइए: 'brought'.",
+   "wrong": {
+    "A": "'bring' simple form है। 'should have' के बाद third form लगाइए: 'brought'.",
+    "C": "'bringed' English में नहीं होता। 'bring' बदलकर 'brought' हो जाता है।"
+   }
+  },
+  "19": {
+   "why": "Offer मिलना पक्का clue है, इसलिए पक्का अंदाज़ा: she must have done well.",
+   "wrong": {
+    "B": "'shouldn't have' कहता है कि अच्छा करना बुरा idea था। यहाँ इसका कोई मतलब नहीं बनता।",
+    "C": "'can't have' मतलब आपको पक्का पता है कि उसने अच्छा नहीं किया। Offer दिखाता है कि किया।"
+   }
+  },
+  "20": {
+   "why": "बीते पछतावे के लिए 'should have', फिर third form बोलिए: 'should have prepared'.",
+   "wrong": {
+    "A": "'should have to prepare' से बीता पछतावा नहीं बोलते। बोलिए 'should have prepared'.",
+    "B": "'prepare' simple form है। 'should have' के बाद third form लगाइए: 'prepared'.",
+    "C": "'have' छूट गया। बीती बात के लिए बोलिए 'should have prepared'."
+   }
+  },
+  "21": {
+   "why": "'Looked confused' इशारा करता है, पर साबित नहीं करता, कि वो समझा नहीं, इसलिए: 'might not have understood'.",
+   "wrong": {
+    "A": "'must have understood' पक्का अंदाज़ा है कि वो समझा। 'Looked confused' कहता है कि शायद नहीं समझा।",
+    "B": "'might' के बाद has कभी नहीं आता। 'might not' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "22": {
+   "why": "सफ़र एक घंटे का है और वो दस मिनट पहले निकला, इसलिए हम पक्के हैं: he can't have reached yet.",
+   "wrong": {
+    "A": "'must have reached' पक्का अंदाज़ा है कि वो पहुँच गया। दस मिनट बहुत कम हैं।",
+    "C": "'should have reached' मतलब उम्मीद थी। दस मिनट में कोई ऐसी उम्मीद नहीं करता।"
+   }
+  },
+  "23": {
+   "why": "'Could have joined' मतलब बीते समय में मौका था, पर उसने वो मौका नहीं लिया।",
+   "wrong": {
+    "B": "'could have joined' का मतलब यह नहीं कि उसने join किया। मतलब मौका था पर join नहीं किया।",
+    "C": "'could have' मतलब मौका था। यह नहीं कहता कि उसे इजाज़त नहीं थी।"
+   }
+  },
+  "24": {
+   "why": "'shouldn't have' के बाद 'speak' का third form लगाइए: 'spoken'. 'Spoke' simple past form है।",
+   "wrong": {
+    "A": "'shouldn't' ठीक है: तेज़ बोलना अच्छा idea नहीं था। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'shouldn't' के बाद ठीक है। उसके बाद वाला verb देखिए।",
+    "D": "'round' ठीक है: 'HR round' interview का नाम है। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "25": {
+   "why": "सूखा पौधा दिखाता है कि पहले कुछ छूट गया, इसलिए 'should have watered': आपने पानी नहीं दिया, और ज़रूरत थी।",
+   "wrong": {
+    "A": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।",
+    "C": "'must have watered' पक्का अंदाज़ा है कि आपने पानी दिया। सूखा पौधा कहता है कि नहीं दिया।"
+   }
+  },
+  "26": {
+   "why": "'Scientists think' दिखाता है कि बात शायद सच है पर साबित नहीं, इसलिए 'may have', फिर third form: 'may have killed'.",
+   "wrong": {
+    "B": "'may' के बाद has कभी नहीं आता। 'may' के बाद हमेशा 'have' लगाइए।",
+    "C": "'may' के बाद had कभी नहीं आता। बोलिए 'may have killed'."
+   }
+  },
+  "27": {
+   "why": "'must have' के बाद verb का third form लगाइए: 'rained'. यह कल रात के बारे में पक्का अंदाज़ा है।",
+   "wrong": {
+    "A": "'raining' '-ing' form है। 'must have' के बाद third form लगाइए: 'rained'.",
+    "B": "'rain' simple form है। 'must have' के बाद third form लगाइए: 'rained'."
+   }
+  },
+  "28": {
+   "why": "'Should have', फिर third form, बीती बात पर पछतावा दिखाता है: 'should have measured'.",
+   "wrong": {
+    "A": "'have' छूट गया। बीते पछतावे के लिए बोलिए 'should have measured'.",
+    "B": "'should' के बाद had कभी नहीं आता। 'should' के बाद हमेशा 'have' लगाइए।",
+    "C": "'measure' simple form है। 'should have' के बाद third form लगाइए: 'measured'."
+   }
+  },
+  "29": {
+   "why": "'must have' के बाद 'see' का third form लगाइए: 'seen'. 'Saw' simple past form है।",
+   "wrong": {
+    "A": "'must' ठीक है: यह बीती बात का पक्का अंदाज़ा है। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'must' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'stars' ठीक है: यही उन्होंने देखा। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "30": {
+   "why": "Launch का सफल होना पक्का clue है, इसलिए पक्का अंदाज़ा: the team must have worked hard.",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि उन्होंने मेहनत नहीं की। सफलता कहती है कि की।",
+    "C": "'shouldn't have' कहता है कि मेहनत करना बुरा idea था। यहाँ इसका कोई मतलब नहीं बनता।"
+   }
+  },
+  "31": {
+   "why": "'Can't have' मतलब बोलने वाला पक्का है कि कुछ नहीं हुआ: meteor समुद्र में नहीं गिरा।",
+   "wrong": {
+    "B": "'might have' मतलब शायद गिरा। बोलने वाला किसी तरफ़ पक्का नहीं है।",
+    "C": "'must have' मतलब बोलने वाला पक्का है कि ऐसा हुआ। यह तो उल्टा है।"
+   }
+  },
+  "32": {
+   "why": "उसने beaker छुआ, और वो बुरा idea था, इसलिए बीते काम के लिए 'shouldn't have done'.",
+   "wrong": {
+    "A": "'couldn't have' मतलब आपको पक्का पता है कि ऐसा नहीं हुआ। पर उसने छुआ था।",
+    "C": "'mustn't have' से बीते काम पर राय नहीं देते। बुरे idea के लिए 'shouldn't have' बोलिए।"
+   }
+  },
+  "33": {
+   "why": "Catch छोड़ने से match हार गए, यह पछतावा है, इसलिए 'shouldn't have dropped it'.",
+   "wrong": {
+    "A": "'must have' पक्का अंदाज़ा है। आपको पता है कि catch छूटा; यह पछतावा है।",
+    "B": "'might have' मतलब शायद। आपको पता है कि catch छूटा; यह पछतावा है।"
+   }
+  },
+  "34": {
+   "why": "'should have' के बाद 'choose' का third form लगाइए: 'chosen'.",
+   "wrong": {
+    "A": "'chose' simple past form है। 'should have' के बाद third form लगाइए: 'chosen'.",
+    "C": "'choose' simple form है। 'should have' के बाद third form लगाइए: 'chosen'."
+   }
+  },
+  "35": {
+   "why": "Pitch की दरारें पक्का clue हैं, इसलिए पक्का अंदाज़ा: it must have been dry.",
+   "wrong": {
+    "A": "'can't have been' मतलब आपको पक्का पता है कि pitch सूखी नहीं थी। दरारें कहती हैं कि थी।",
+    "C": "'shouldn't have been' बुरे idea की बात है, पर मौसम कोई नहीं चुनता। यहाँ हम अंदाज़ा लगा रहे हैं।"
+   }
+  },
+  "36": {
+   "why": "'Could have', फिर third form, ऐसा मौका दिखाता है जो नहीं हुआ: 'could have scored a century'.",
+   "wrong": {
+    "A": "'could' के बाद has कभी नहीं आता। 'could' के बाद हमेशा 'have' लगाइए।",
+    "B": "'score' simple form है। 'could have' के बाद third form लगाइए: 'scored'.",
+    "D": "'can have' बीते मौके के लिए नहीं लगता। बोलिए 'could have scored'."
+   }
+  },
+  "37": {
+   "why": "'should have' के बाद 'bowl' का third form लगाइए: The bowler should have bowled.",
+   "wrong": {
+    "A": "'should' ठीक है: slower ball बेहतर choice थी। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'should' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'last' ठीक है: यह बताता है कौन सा over. 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "38": {
+   "why": "खाली stadium से लगता है match cancel हुआ, पर हम पक्के नहीं, इसलिए: 'might have been called off'.",
+   "wrong": {
+    "B": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।",
+    "C": "'might' के बाद had कभी नहीं आता। बोलिए 'might have been'."
+   }
+  },
+  "39": {
+   "why": "'Should have run' मतलब आप नहीं भागे, और coach के हिसाब से भागना सही choice थी।",
+   "wrong": {
+    "B": "वो 'shouldn't have run' होता। 'Should have run' मतलब आप नहीं भागे।",
+    "C": "'You must run' आगे के लिए नियम है। 'Should have run' बीती बात को देखता है।"
+   }
+  },
+  "40": {
+   "why": "Ball पहले टप्पा खा गई, इसलिए पक्का है कि catch सही नहीं था: 'can't have', फिर third form: 'can't have taken'.",
+   "wrong": {
+    "A": "'can't' के बाद has कभी नहीं आता। 'can't' के बाद हमेशा 'have' लगाइए।",
+    "B": "'took' simple past form है। 'have' के बाद third form लगाइए: 'taken'.",
+    "C": "'have' छूट गया। पक्का कहने के लिए कि ऐसा नहीं हुआ, 'can't have taken' लगाइए।"
+   }
+  },
+  "41": {
+   "why": "मौका था पर आपने मुझे नहीं बताया, इसलिए 'could have told' लगाइए।",
+   "wrong": {
+    "B": "'could' के बाद has कभी नहीं आता। 'could' के बाद हमेशा 'have' लगाइए।",
+    "C": "'can have' छूटे मौके के लिए नहीं लगता। बोलिए 'could have told'."
+   }
+  },
+  "42": {
+   "why": "अचानक साफ़ कमरा पक्का clue है, इसलिए पक्का अंदाज़ा: his parents must have come.",
+   "wrong": {
+    "A": "'shouldn't have' कहता है कि उनका आना बुरा idea था। यहाँ हम clue से अंदाज़ा लगा रहे हैं।",
+    "C": "'can't have' मतलब आपको पक्का पता है कि वो नहीं आए। साफ़ कमरा कहता है कि आए।"
+   }
+  },
+  "43": {
+   "why": "'should have' के बाद 'get' का third form लगाइए: 'should have got up'.",
+   "wrong": {
+    "A": "'get' simple form है। 'should have' के बाद third form लगाइए: 'got'.",
+    "B": "'getting' '-ing' form है। 'should have' के बाद third form लगाइए।"
+   }
+  },
+  "44": {
+   "why": "'can't have' के बाद 'write' का third form लगाइए: 'written'. 'Wrote' simple past form है।",
+   "wrong": {
+    "A": "'can't' ठीक है: handwriting से पक्का है कि उसने नहीं लिखा। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'can't' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'handwriting' ठीक है: यही clue है। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "45": {
+   "why": "'I'm not sure' बताता है कि यह सिर्फ़ शायद है, इसलिए 'might have gone' लगाइए।",
+   "wrong": {
+    "A": "'must have' पक्का अंदाज़ा है। 'I'm not sure' के लिए शायद चाहिए: 'might have'.",
+    "B": "'should have' कहता है कि अच्छा idea था या उम्मीद थी। यहाँ हमें पता नहीं क्या हुआ।"
+   }
+  },
+  "46": {
+   "why": "'Shouldn't have', फिर third form, बताता है कि बीता काम अच्छा idea नहीं था: 'shouldn't have copied'.",
+   "wrong": {
+    "A": "'have' छूट गया। बीते बुरे काम के लिए बोलिए 'shouldn't have copied'.",
+    "B": "'should' के बाद has कभी नहीं आता। 'shouldn't' के बाद हमेशा 'have' लगाइए।",
+    "C": "'copy' simple form है। 'shouldn't have' के बाद third form लगाइए: 'copied'."
+   }
+  },
+  "47": {
+   "why": "'Should have studied' बीती बात को देखता है: आपने पढ़ाई नहीं की, और अब पछतावा है।",
+   "wrong": {
+    "B": "'should study' अभी या बाद के लिए सलाह है, बीती बात के लिए नहीं।",
+    "C": "'must study' कहता है कि अभी या बाद में ज़रूरी है, बीते समय में नहीं।"
+   }
+  },
+  "48": {
+   "why": "बिना coaching class में top करना मुश्किल है, इसलिए हम पक्के हैं कि आसान नहीं था: 'can't have been easy'.",
+   "wrong": {
+    "A": "'can't' के बाद has कभी नहीं आता। 'can't' के बाद हमेशा 'have' लगाइए।",
+    "C": "'can't' के बाद had कभी नहीं आता। 'can't' के बाद हमेशा 'have': 'can't have been'."
+   }
+  },
+  "49": {
+   "why": "Email दूसरे client को चला गया, इसका पछतावा है, इसलिए 'should have checked'.",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि ऐसा नहीं हुआ। यहाँ पछतावे की बात है।",
+    "C": "'must have' पक्का अंदाज़ा है। आपको पता है क्या हुआ; यह पछतावा है।"
+   }
+  },
+  "50": {
+   "why": "हमें नहीं पता वो कहाँ है, इसलिए 'may have', फिर third form से अंदाज़ा: 'may have gone'.",
+   "wrong": {
+    "A": "'may' के बाद had कभी नहीं आता। 'may' के बाद हमेशा 'have' लगाइए।",
+    "B": "'may' के बाद has कभी नहीं आता। 'may' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "51": {
+   "why": "'should have' के बाद 'come' का third form लगाइए, जो 'come' ही है: 'should have come'.",
+   "wrong": {
+    "A": "'came' simple past form है। 'should have' के बाद third form लगाइए: 'come'.",
+    "C": "'coming' '-ing' form है। 'should have' के बाद third form लगाइए।"
+   }
+  },
+  "52": {
+   "why": "'could have' के बाद 'take' का third form लगाइए: You could have taken. 'Took' simple past form है।",
+   "wrong": {
+    "A": "'could' ठीक है: taxi एक मौका था जो आपने नहीं लिया। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'could' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'walking' ठीक है: instead of के बाद '-ing' लगता है। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "53": {
+   "why": "बड़ा bonus पक्का clue है, इसलिए पक्का अंदाज़ा: his manager must have liked his work.",
+   "wrong": {
+    "A": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।",
+    "C": "'shouldn't have' कहता है कि काम पसंद करना बुरा idea था। यहाँ इसका कोई मतलब नहीं बनता।"
+   }
+  },
+  "54": {
+   "why": "Laptop दिन भर बंद था, इसलिए पक्का है कि उसने file नहीं भेजी: 'can't have sent'.",
+   "wrong": {
+    "A": "'must have sent' पक्का अंदाज़ा है कि उसने भेजी। पर उसका laptop बंद था।",
+    "B": "'send' simple form है। 'can't have' के बाद third form लगाइए: 'sent'."
+   }
+  },
+  "55": {
+   "why": "'Shouldn't have worked' मतलब आपने Sunday को काम किया, और उसके हिसाब से वो अच्छा idea नहीं था।",
+   "wrong": {
+    "A": "वो 'should have worked' होता। 'Shouldn't have' मतलब आपने काम किया।",
+    "C": "'shouldn't have' बीती बात को देखता है। यह अगले Sunday का नियम नहीं है।"
+   }
+  },
+  "56": {
+   "why": "'But we were too slow' बीती बात का पछतावा दिखाता है, इसलिए 'should have finished' बोलिए।",
+   "wrong": {
+    "B": "'should have to finish' बीते पछतावे के लिए नहीं लगता। बोलिए 'should have finished'.",
+    "C": "'have' छूट गया। बीते पछतावे के लिए बोलिए 'should have finished'."
+   }
+  },
+  "57": {
+   "why": "'The film was boring' से अपनी choice पर पछतावा होता है, इसलिए 'should have gone'.",
+   "wrong": {
+    "A": "'must have' पक्का अंदाज़ा है। आपको पता है आप कहाँ गए; यह पछतावा है।",
+    "C": "'can't have' मतलब आपको पक्का पता है कि ऐसा नहीं हुआ। यहाँ पछतावे की बात है।"
+   }
+  },
+  "58": {
+   "why": "थकी हुई आवाज़ पक्का clue है, इसलिए 'must have', फिर third form से अंदाज़ा: 'must have sung'.",
+   "wrong": {
+    "B": "'must' के बाद has कभी नहीं आता। 'must' के बाद हमेशा 'have' लगाइए।",
+    "C": "'must had' से अंदाज़ा नहीं लगाते। 'must' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "59": {
+   "why": "'should have' के बाद 'see' का third form लगाइए: 'seen'.",
+   "wrong": {
+    "A": "'see' simple form है। 'should have' के बाद third form लगाइए: 'seen'.",
+    "B": "'saw' simple past form है। 'should have' के बाद third form लगाइए: 'seen'."
+   }
+  },
+  "60": {
+   "why": "'Might have', फिर third form, मतलब शायद ऐसा हुआ: 'might have changed the ending'.",
+   "wrong": {
+    "A": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।",
+    "B": "'change' simple form है। 'might have' के बाद third form लगाइए: 'changed'.",
+    "C": "'have' छूट गया। बीती बात में शायद के लिए बोलिए 'might have changed'."
+   }
+  },
+  "61": {
+   "why": "'could have' के बाद 'watch' का third form लगाइए: We could have watched.",
+   "wrong": {
+    "A": "'could' ठीक है: 9 p.m. show एक मौका था जो हमने नहीं लिया। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'could' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'show' ठीक है: यही हम देख सकते थे। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "62": {
+   "why": "सब लोग गाना गुनगुना रहे हैं, यह पक्का clue है, इसलिए पक्का अंदाज़ा: it must have become a hit.",
+   "wrong": {
+    "A": "'can't have' मतलब आपको पक्का पता है कि गाना hit नहीं हुआ। सबका गुनगुनाना कहता है कि हुआ।",
+    "C": "'shouldn't have' कहता है कि hit होना बुरा idea था। यहाँ इसका कोई मतलब नहीं बनता।"
+   }
+  },
+  "63": {
+   "why": "'Could have become' ऐसा मौका दिखाता है जो था, पर उसने कुछ और चुना।",
+   "wrong": {
+    "B": "'must have become' पक्का अंदाज़ा है कि वो सच में actor बन गई।",
+    "C": "'should become' अभी या बाद के लिए सलाह है, बीती बात नहीं।"
+   }
+  },
+  "64": {
+   "why": "'Far too dangerous' से हम पक्के हैं कि उसने stunt खुद नहीं किया: 'can't have done'.",
+   "wrong": {
+    "A": "'must have done' पक्का अंदाज़ा है कि उसने किया। 'Too dangerous' कहता है कि नहीं किया।",
+    "B": "'should have done' कहता है कि वो अच्छा idea था। बहुत ख़तरनाक stunt अच्छा idea नहीं था।"
+   }
+  },
+  "65": {
+   "why": "बारिश में भीगना पछतावा है, इसलिए 'should have', फिर third form: 'should have brought'.",
+   "wrong": {
+    "B": "'should' के बाद has कभी नहीं आता। 'should' के बाद हमेशा 'have' लगाइए।",
+    "C": "'should' के बाद had कभी नहीं आता। बोलिए 'should have brought'."
+   }
+  },
+  "66": {
+   "why": "सर्दी में train का पाँच घंटे late होना पक्का clue है, इसलिए पक्का अंदाज़ा: there must have been fog.",
+   "wrong": {
+    "A": "'can't have' मतलब आपको पक्का पता है कि कोहरा नहीं था। देरी कहती है कि था।",
+    "C": "'shouldn't have' बुरे idea की बात है, पर कोहरा कोई नहीं चुनता। यहाँ हम अंदाज़ा लगा रहे हैं।"
+   }
+  },
+  "67": {
+   "why": "'could have' के बाद 'book' का third form लगाइए: 'booked'. यह ऐसा मौका दिखाता है जो आपने नहीं लिया।",
+   "wrong": {
+    "A": "'book' simple form है। 'could have' के बाद third form लगाइए: 'booked'.",
+    "B": "'booking' '-ing' form है। 'could have' के बाद third form लगाइए।"
+   }
+  },
+  "68": {
+   "why": "'must have' के बाद 'leave' का third form लगाइए: I must have left my charger.",
+   "wrong": {
+    "A": "'must' ठीक है: charger कहाँ है, इसका पक्का अंदाज़ा है। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'must' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'hotel' ठीक है: charger यहीं छूटा। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "69": {
+   "why": "अगले trek का plan बनाना पक्का clue है, इसलिए पक्का अंदाज़ा: she must have enjoyed it.",
+   "wrong": {
+    "A": "'can't have' मतलब आपको पक्का पता है कि उसे मज़ा नहीं आया। नया plan कहता है कि आया।",
+    "C": "'shouldn't have' कहता है कि मज़ा लेना बुरा idea था। यहाँ इसका कोई मतलब नहीं बनता।"
+   }
+  },
+  "70": {
+   "why": "'Shouldn't have', फिर third form, बताता है कि बीती choice अच्छी नहीं थी: 'shouldn't have packed'.",
+   "wrong": {
+    "B": "'have' छूट गया। बीते बुरे काम के लिए बोलिए 'shouldn't have packed'.",
+    "C": "'pack' simple form है। 'shouldn't have' के बाद third form लगाइए: 'packed'."
+   }
+  },
+  "71": {
+   "why": "'Might have' मतलब शायद: बोलने वाले को लगता है flight land हो गई, पर वो पक्का नहीं है।",
+   "wrong": {
+    "A": "'must have' पक्का अंदाज़ा है। बोलने वाला पक्का लगता है कि flight land हुई।",
+    "B": "'can't have' मतलब बोलने वाला पक्का है कि flight land नहीं हुई। यह भी पक्की बात है।"
+   }
+  },
+  "72": {
+   "why": "'must' के बाद हमेशा 'have' लगता है, 'has' कभी नहीं: The guide must have known a shortcut.",
+   "wrong": {
+    "A": "'guide' ठीक है: इसी के बारे में अंदाज़ा है। 'must' के बाद वाला शब्द देखिए।",
+    "C": "'known' 'know' का सही third form है। इससे पहले वाला शब्द देखिए।",
+    "D": "'top' ठीक है: हम यहीं पहुँचे। 'must' के बाद वाला शब्द देखिए।"
+   }
+  },
+  "73": {
+   "why": "एक हफ़्ते में सारी salary ख़र्च कर देना पछतावे की बात है, इसलिए 'should have saved'.",
+   "wrong": {
+    "A": "'might have' मतलब शायद हुआ। आपको पता है आपने नहीं बचाया; यह पछतावा है।",
+    "C": "'must have' पक्का अंदाज़ा है कि आपने बचाया। आपको पता है कि नहीं बचाया।"
+   }
+  },
+  "74": {
+   "why": "'could have' के बाद 'get' का third form लगाइए: 'got'. यह छूटा हुआ मौका दिखाता है।",
+   "wrong": {
+    "B": "'get' simple form है। 'could have' के बाद third form लगाइए: 'got'.",
+    "C": "'getting' '-ing' form है। 'could have' के बाद third form लगाइए।"
+   }
+  },
+  "75": {
+   "why": "खाली wallet पक्का clue है, इसलिए 'must have', फिर third form से अंदाज़ा: 'must have spent'.",
+   "wrong": {
+    "A": "'must had' से अंदाज़ा नहीं लगाते। 'must' के बाद हमेशा 'have' लगाइए।",
+    "C": "'must' के बाद has कभी नहीं आता। 'must' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "76": {
+   "why": "Phone बंद था, इसलिए पक्का है कि उसने UPI से pay नहीं किया: 'can't have', फिर third form: 'paid'.",
+   "wrong": {
+    "A": "'can't' के बाद has कभी नहीं आता। 'can't' के बाद हमेशा 'have' लगाइए।",
+    "B": "'must have paid' पक्का अंदाज़ा है कि उसने pay किया। पर उसका phone बंद था।",
+    "D": "'pay' simple form है। 'can't have' के बाद third form लगाइए: 'paid'."
+   }
+  },
+  "77": {
+   "why": "'buy' का third form नियम से नहीं बनता: 'bought'. इसलिए बोलते हैं I shouldn't have bought.",
+   "wrong": {
+    "A": "'shouldn't' ठीक है: इतना ख़रीदना अच्छा idea नहीं था। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'shouldn't' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'sale' ठीक है: यहीं आपने चीज़ें ख़रीदीं। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "78": {
+   "why": "भीड़ वाली दुकान में bill में गड़बड़ हो सकती है, पक्का नहीं, इसलिए 'might have made'.",
+   "wrong": {
+    "A": "'can't have' मतलब आपको पक्का पता है कि कोई गड़बड़ नहीं हुई। भीड़ में गड़बड़ हो सकती है।",
+    "C": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "79": {
+   "why": "'Could have used' मतलब मौका था, पर आपने discount use नहीं किया।",
+   "wrong": {
+    "B": "'could have used' का मतलब यह नहीं कि आपने use किया। मतलब मौका छूट गया।",
+    "C": "'could have' मतलब हो सकता था। यह नहीं कहता कि इजाज़त नहीं थी।"
+   }
+  },
+  "80": {
+   "why": "Details देने से मुसीबत आई, यह पछतावा है, इसलिए 'shouldn't have given'.",
+   "wrong": {
+    "A": "'can't have' मतलब आपको पक्का पता है कि आपने नहीं दीं। पर अफ़सोस, आपने दी थीं।",
+    "B": "'should' के बाद had कभी नहीं आता। 'shouldn't' के बाद हमेशा 'have' लगाइए।",
+    "C": "'have' छूट गया। बीते बुरे काम के लिए बोलिए 'shouldn't have given'."
+   }
+  },
+  "81": {
+   "why": "कमर दर्द से bag उठाने का पछतावा होता है, इसलिए 'shouldn't have lifted'.",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि आपने नहीं उठाया। आपको पता है उठाया; यह पछतावा है।",
+    "C": "'might' के बाद has कभी नहीं आता। 'might' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "82": {
+   "why": "'should have' के बाद 'drink' का third form लगाइए: 'drunk'.",
+   "wrong": {
+    "A": "'drank' simple past form है। 'should have' के बाद third form लगाइए: 'drunk'.",
+    "C": "'drink' simple form है। 'should have' के बाद third form लगाइए: 'drunk'."
+   }
+  },
+  "83": {
+   "why": "बहुत fit दिखना पक्का clue है, इसलिए पक्का अंदाज़ा: he must have been going regularly.",
+   "wrong": {
+    "A": "'shouldn't have' कहता है कि gym जाना बुरा idea था। यहाँ इसका कोई मतलब नहीं बनता।",
+    "B": "'can't have' मतलब आपको पक्का पता है कि वो gym नहीं गया। उसकी fitness कहती है कि गया।"
+   }
+  },
+  "84": {
+   "why": "'should have' के बाद 'eat' का third form लगाइए: You should have eaten. 'Ate' simple past form है।",
+   "wrong": {
+    "A": "'should' ठीक है: कुछ खा लेना बेहतर choice थी। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'should' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'run' ठीक है: यहाँ इसका मतलब दौड़ है। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "85": {
+   "why": "बारिश में घंटों रहने के बाद छींकना पक्का clue है, इसलिए पक्का अंदाज़ा: I must have caught a cold.",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि सर्दी नहीं लगी। बारिश के बाद छींकें कहती हैं कि लगी।",
+    "C": "'shouldn't have' कहता है कि वो बुरा idea था, पर जान-बूझकर कोई सर्दी नहीं पकड़ता।"
+   }
+  },
+  "86": {
+   "why": "'Could have', फिर third form, ऐसी बात दिखाता है जो हो सकती थी पर हुई नहीं: 'could have hurt herself'.",
+   "wrong": {
+    "A": "'Hurt' बदलता नहीं: इसका third form 'hurt' ही है, 'hurted' नहीं।",
+    "B": "'could' के बाद has कभी नहीं आता। 'could' के बाद हमेशा 'have' लगाइए।",
+    "C": "'could' के बाद had कभी नहीं आता। 'could' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "87": {
+   "why": "'Can't have taken' मतलब बोलने वाला पक्का है कि ऐसा नहीं हुआ: उसने दवाई नहीं ली।",
+   "wrong": {
+    "A": "'might have taken' मतलब शायद ली। बोलने वाला पक्का नहीं है।",
+    "C": "'must have taken' मतलब बोलने वाला पक्का है कि उसने दवाई ली। यह तो उल्टा है।"
+   }
+  },
+  "88": {
+   "why": "बिना training 10 km दौड़ना पक्का clue है, इसलिए पक्का अंदाज़ा: she must have been very tired.",
+   "wrong": {
+    "B": "'can't have' मतलब आपको पक्का पता है कि वो थकी नहीं थी। बिना training 10 km कहता है कि थकी थी।",
+    "C": "'must had' से अंदाज़ा नहीं लगाते। 'must' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "89": {
+   "why": "सूखी फ़सल से कुआँ न खोदने का पछतावा होता है, इसलिए 'should have dug'.",
+   "wrong": {
+    "A": "'must have dug' पक्का अंदाज़ा है कि आपने कुआँ खोदा। सूखी फ़सल कहती है कि नहीं खोदा।",
+    "B": "'can't have' मतलब आपको पक्का पता है कि ऐसा नहीं हुआ। यहाँ पछतावे की बात है।"
+   }
+  },
+  "90": {
+   "why": "खेत में खुरों के निशान पक्का clue हैं, इसलिए पक्का अंदाज़ा: the cows must have got out.",
+   "wrong": {
+    "A": "'can't have' मतलब आपको पक्का पता है कि गायें बाहर नहीं निकलीं। निशान कहते हैं कि निकलीं।",
+    "C": "'shouldn't have' कहता है कि वो बुरा idea था, पर गायें plan नहीं बनातीं। यहाँ clue से अंदाज़ा है।"
+   }
+  },
+  "91": {
+   "why": "'could have' के बाद 'sell' का third form लगाइए: 'sold'. यह ऐसा मौका दिखाता है जो आपने नहीं लिया।",
+   "wrong": {
+    "B": "'sell' simple form है। 'could have' के बाद third form लगाइए: 'sold'.",
+    "C": "'selled' English में नहीं होता। 'sell' बदलकर 'sold' हो जाता है।"
+   }
+  },
+  "92": {
+   "why": "'should have' के बाद 'plant' का third form लगाइए: The farmers should have planted.",
+   "wrong": {
+    "A": "'should' ठीक है: पहले बोना बेहतर choice थी। 'have' के बाद वाला verb देखिए।",
+    "B": "'have' 'should' के बाद ठीक है। उसके बाद वाला शब्द देखिए।",
+    "D": "'rain' ठीक है: यह बताता है कब। 'have' के बाद वाला verb देखिए।"
+   }
+  },
+  "93": {
+   "why": "'I'm not sure' बताता है कि यह सिर्फ़ शायद है, इसलिए 'might have used' लगाइए।",
+   "wrong": {
+    "A": "'must have' पक्का अंदाज़ा है। 'I'm not sure' के लिए शायद चाहिए: 'might have'.",
+    "C": "'should have used' कहता है कि diesel use करना अच्छा idea था। यहाँ पता नहीं क्या हुआ।"
+   }
+  },
+  "94": {
+   "why": "घंटा भर पहले भैंस shed में दिखी थी, इसलिए पक्का है कि उसने नहीं बेची: 'can't have sold'.",
+   "wrong": {
+    "A": "'must have sold' पक्का अंदाज़ा है कि उसने बेची। पर आपने घंटा भर पहले भैंस देखी।",
+    "B": "'sell' simple form है। 'can't have' के बाद third form लगाइए: 'sold'.",
+    "C": "'can't' के बाद has कभी नहीं आता। 'can't' के बाद हमेशा 'have' लगाइए।"
+   }
+  },
+  "95": {
+   "why": "'Should have sold' पीछे देखता है: दाम गिरने से पहले आपने नहीं बेचा, और अब पछतावा है।",
+   "wrong": {
+    "B": "'should sell' अभी या बाद के लिए सलाह है। बीते पछतावे के लिए have जोड़िए: 'should have sold'.",
+    "C": "'must have sold' पक्का अंदाज़ा है कि आपने बेचा। यह पछतावा नहीं है।"
+   }
+  },
+  "96": {
+   "why": "'can't' के बाद हमेशा 'have' लगता है, 'has' कभी नहीं: It can't have rained much.",
+   "wrong": {
+    "A": "'can't' ठीक है: सूखा तालाब हमें पक्का बताता है। इसके बाद वाला शब्द देखिए।",
+    "C": "'rained' सही third form है। इससे पहले वाला शब्द देखिए।",
+    "D": "'dry' ठीक है: यही clue है। 'can't' के बाद वाला शब्द देखिए।"
+   }
+  }
+ }
+}

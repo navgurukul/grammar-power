@@ -1,0 +1,824 @@
+{
+ "title": "जागा सांगणारे Prepositions",
+ "lesson": {
+  "1": "'in', 'on', 'at' सारखे words एखादी गोष्ट कुठे आहे ते सांगतात. एखाद्या space किंवा area च्या आत असेल तर 'in': in the box, in the kitchen, in Delhi, in India. एखाद्या surface ला टेकलेली असेल तर 'on': on the table, on the wall, on the second floor.",
+  "2": "एखाद्या point साठी 'at' वापरतात, म्हणजे अशी जागा जिथे आपण भेटतो, wait करतो किंवा काहीतरी करतो: at the bus stop, at the door, at the counter, at the end of the road. 'At home', 'at work' आणि 'at school' पण म्हणतात, the शिवाय.",
+  "3": "is किंवा are नंतर in, on किंवा at, मग जागा (the box, the wall, the gate): My phone is in my bag.",
+  "4": "आणखी काही words एक गोष्ट दुसऱ्या गोष्टीच्या तुलनेत कुठे आहे ते सांगतात: 'under' (तिच्या खाली), 'above' (वर, न टेकता), 'next to' (तिच्या बाजूला), 'near' (थोड्या अंतरावर), 'in front of' (तिच्या समोर), 'behind' (तिच्या मागे), 'between' (दोन गोष्टींच्या मध्ये) आणि 'among' (तीन किंवा जास्तच्या group मध्ये).",
+  "5": "between नंतर एक गोष्ट, मग and, मग दुसरी गोष्ट: The bank is between the post office and the school.",
+  "6": "माझी पुस्तकं माझ्या बॅगेत आहेत.",
+  "7": "भिंतीवर एक कॅलेंडर लावलेलं आहे.",
+  "8": "अर्जुन बस स्टॉपवर वाट पाहतोय.",
+  "9": "बँक पोस्ट ऑफिस आणि शाळेच्या मध्ये आहे.",
+  "10": "शहर आणि देशाबरोबर 'in' वापरतात: 'in Mumbai' म्हणा, 'at Mumbai' नाही. 'next to the park' म्हणा, 'next the park' नाही, आणि 'above the table' म्हणा, 'above of the table' नाही. 'Under', 'behind' आणि 'near' नंतरही 'of' लागत नाही.",
+  "11": "'at home' म्हणा, 'in home' किंवा 'at the home' नाही. Bus, train किंवा plane साठी 'on' म्हणतात: 'on the bus'. Car किंवा auto साठी 'in': 'in the car'."
+ },
+ "questions": {
+  "1": {
+   "why": "Keys table वर ठेवल्या आहेत, त्याच्या surface ला टेकल्या आहेत, म्हणून 'on' वापरतो.",
+   "wrong": {
+    "A": "'in' म्हणजे एखाद्या गोष्टीच्या आत, जसं in a box. Keys table वर ठेवल्या आहेत.",
+    "C": "'at' point साठी असतो, जसं at the door. Surface साठी 'on' वापरा."
+   }
+  },
+  "2": {
+   "why": "Students खोलीच्या आत आहेत, चारी बाजूंनी भिंती आहेत, म्हणून 'in' वापरतो.",
+   "wrong": {
+    "B": "'on' surface साठी असतो, जसं on the floor. Students खोलीच्या आत आहेत.",
+    "C": "'at' point साठी असतो, जसं at the door. खोलीच्या आत असेल तर 'in'."
+   }
+  },
+  "3": {
+   "why": "Kolkata एक शहर आहे, मोठा area, आणि शहर आणि देशाबरोबर 'in' वापरतो: in Kolkata.",
+   "wrong": {
+    "A": "'at' point साठी असतो, जसं at the bus stop. शहर मोठा area आहे, म्हणून 'in'.",
+    "B": "'on' surface साठी असतो, जसं on the wall. शहरांबरोबर 'in' वापरा."
+   }
+  },
+  "4": {
+   "why": "Bus stop हा एक point आहे जिथे लोक wait करतात, म्हणून 'at' वापरतो: at the bus stop.",
+   "wrong": {
+    "A": "'in' एखाद्या space च्या आत साठी असतो, जसं in a room. Bus stop एक point आहे, म्हणून 'at'.",
+    "B": "'on' surface साठी असतो, जसं on the table. Wait करायच्या point साठी 'at'."
+   }
+  },
+  "5": {
+   "why": "चित्र भिंतीवर टांगलेलं आहे, तिच्या surface ला टेकलेलं आहे, म्हणून 'on' वापरतो: on the wall.",
+   "wrong": {
+    "A": "'in the wall' म्हणजे विटांच्या आत. चित्र भिंतीच्या surface वर आहे.",
+    "C": "'at' point साठी असतो, जसं at the door. भिंत एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "6": {
+   "why": "B दोन letters च्या, A आणि C च्या, मध्ये आहे, म्हणून 'between' वापरतो.",
+   "wrong": {
+    "A": "'under' म्हणजे एखाद्या गोष्टीच्या खाली. B तर A आणि C च्या मध्ये आहे.",
+    "C": "'on' surface साठी असतो, जसं on the table. B दोन letters च्या मध्ये आहे.",
+    "D": "'next' नंतर 'to' लागतो (next to A), आणि त्याचा अर्थ एका बाजूला, मध्ये नाही."
+   }
+  },
+  "7": {
+   "why": "'at the side of' सांगायला English मध्ये नेहमी दोन words एकत्र येतात: 'next to' the park.",
+   "wrong": {
+    "A": "नुसता 'next' जागा सांगू शकत नाही. त्यानंतर 'to' हवा: next to.",
+    "B": "'next at' वापरत नाहीत. 'next' नंतर नेहमी 'to' येतो.",
+    "C": "'next of' मध्ये 'in front of' मधला of मिसळला. 'next' बरोबर 'to' वापरा."
+   }
+  },
+  "8": {
+   "why": "Mumbai एक शहर आहे, मोठा area, आणि शहरांबरोबर 'in' वापरतो: lives in Mumbai.",
+   "wrong": {
+    "A": "'uncle' ठीक आहे: तिथे राहणारी व्यक्ती हीच आहे. 'Mumbai' च्या आधीचा word बघा.",
+    "B": "'lives' ठीक आहे: uncle एक व्यक्ती आहे, म्हणून -s लागला आहे. 'Mumbai' च्या आधीचा word check करा.",
+    "D": "'family' ठीक आहे: 'with his family' सांगतं तो कोणाबरोबर राहतो. 'Mumbai' च्या आधी बघा."
+   }
+  },
+  "9": {
+   "why": "'Ke neeche' (के नीचे) म्हणजे एखाद्या गोष्टीच्या खाली, आणि English मध्ये याला 'under' म्हणतात: the ball is under the chair.",
+   "wrong": {
+    "B": "'on the chair' म्हणजे seat वर (खुर्चीवर), खाली नाही.",
+    "C": "'behind the chair' म्हणजे तिच्या मागे (खुर्चीच्या मागे), खाली नाही.",
+    "D": "'in the chair' मोठ्या खुर्चीत बसलेल्या व्यक्तीसाठी असतो. 'के नीचे' साठी under."
+   }
+  },
+  "10": {
+   "why": "Riya दोन लोकांच्या, Meena आणि Arjun च्या, मध्ये बसली, म्हणून 'between' वापरतो.",
+   "wrong": {
+    "A": "'among' तीन किंवा जास्त लोकांच्या group साठी असतो. इथे फक्त दोन लोक आहेत.",
+    "C": "'under' म्हणजे एखाद्या गोष्टीच्या खाली. Riya त्याच level वर, मध्ये बसली.",
+    "D": "'at' point साठी असतो, जसं at the door. दोन लोकांच्या मध्ये साठी 'between'."
+   }
+  },
+  "11": {
+   "why": "Building च्या floor बरोबर 'on' वापरतात: on the ground floor, on the second floor.",
+   "wrong": {
+    "A": "बरेच लोक 'in second floor' म्हणतात, पण English मध्ये floor बरोबर 'on' वापरतात.",
+    "C": "'at' point साठी असतो, जसं at the gate. Floor बरोबर 'on' वापरा."
+   }
+  },
+  "12": {
+   "why": "'Ke saamne' (के सामने) म्हणजे एखाद्या गोष्टीच्या पुढे, तिच्याकडे तोंड करून, आणि English मध्ये याला 'in front of' म्हणतात.",
+   "wrong": {
+    "A": "'behind' म्हणजे मागे (के पीछे), म्हणजे 'के सामने' च्या उलट.",
+    "B": "'front of' मध्ये 'in' राहिला. पूर्ण phrase 'in front of' आहे."
+   }
+  },
+  "13": {
+   "why": "'Above' एकटाच काम करतो, त्यानंतर 'of' लागत नाही: the fan is above the table.",
+   "wrong": {
+    "A": "'fan' ठीक आहे: याच गोष्टीबद्दल बोलतोय. above नंतरचा word बघा.",
+    "B": "'above' बरोबर आहे: fan table च्या वर आहे, त्याला टेकलेला नाही. पुढचा word check करा.",
+    "D": "'table' ठीक आहे: fan कशाच्या वर आहे ते सांगतं. त्याच्या आधीचा word check करा."
+   }
+  },
+  "14": {
+   "why": "Bus, train आणि plane साठी 'on' वापरतात: I was sitting on the bus.",
+   "wrong": {
+    "A": "'at the bus' म्हणजे bus च्या बाजूला उभं असल्यासारखं वाटतं. Bus मधून प्रवासासाठी 'on'.",
+    "C": "'under the bus' म्हणजे bus च्या खाली. तुम्ही त्यातून प्रवास करत होता, म्हणून 'on'."
+   }
+  },
+  "15": {
+   "why": "'Home' सुद्धा 'school' आणि 'work' सारखं आहे: 'at home' म्हणतात, 'the' शिवाय.",
+   "wrong": {
+    "A": "'in home' वापरत नाहीत. स्वतःच्या घरासाठी 'at home' म्हणा.",
+    "B": "'at the home' मध्ये 'the' जास्त आहे. 'at home' म्हणतात, 'the' शिवाय.",
+    "D": "'on' surface साठी असतो, जसं on the table. स्वतःच्या घरासाठी 'at home'."
+   }
+  },
+  "16": {
+   "why": "दूध fridge च्या आत आहे, दार बंद आहे, म्हणून 'in' वापरतो.",
+   "wrong": {
+    "B": "'on the fridge' म्हणजे fridge च्या वर, त्याच्या surface वर. दूध आत आहे.",
+    "C": "'at' point साठी असतो, जसं at the door. एखाद्या गोष्टीच्या आत असेल तर 'in'."
+   }
+  },
+  "17": {
+   "why": "Shelf एक flat surface आहे, आणि मसाल्याचा डबा त्यावर ठेवला आहे, म्हणून 'on' the shelf.",
+   "wrong": {
+    "B": "'at' point साठी असतो, जसं at the door. Shelf एक surface आहे, म्हणून 'on'.",
+    "C": "'in' बंद जागेच्या आत साठी असतो, जसं in the cupboard. Shelf एक flat surface आहे."
+   }
+  },
+  "18": {
+   "why": "Kitchen एक खोली आहे आणि आजी तिच्या आत आहे, म्हणून 'in' वापरतो: in the kitchen.",
+   "wrong": {
+    "A": "'on' surface साठी असतो, जसं on the table. Kitchen एक खोली आहे, म्हणून 'in'.",
+    "B": "'at' point साठी असतो, जसं at the door. खोलीच्या आत असेल तर 'in'."
+   }
+  },
+  "19": {
+   "why": "'Above' एकटाच काम करतो, त्यानंतर 'of' लागत नाही: the chimney is above the gas stove.",
+   "wrong": {
+    "A": "'chimney' ठीक आहे: याच गोष्टीची जागा सांगतोय. above नंतरचा word बघा.",
+    "B": "'above' बरोबर आहे: chimney stove च्या वर आहे, त्याला टेकलेली नाही. पुढचा word check करा.",
+    "D": "'kitchen' ठीक आहे: 'in our kitchen' मध्ये खोलीसाठी 'in' आहे. above नंतरचा word बघा."
+   }
+  },
+  "20": {
+   "why": "Sugar jar दोन jars च्या मध्ये आहे, म्हणून 'between' वापरतो, आणि दोघांना 'and' ने जोडतो.",
+   "wrong": {
+    "A": "'among' तीन किंवा जास्तच्या group साठी असतो. इथे प्रत्येक बाजूला एकच jar आहे.",
+    "B": "'next' नंतर 'to' लागतो, आणि त्याचा अर्थ एका बाजूला, मध्ये नाही."
+   }
+  },
+  "21": {
+   "why": "'Under' म्हणजे एखाद्या गोष्टीच्या खाली, आणि त्यानंतर 'of' लागत नाही: under the sink.",
+   "wrong": {
+    "A": "'down the sink' म्हणजे नाल्याच्या भोकात. खाली सांगायला 'under'.",
+    "B": "'under of' मध्ये एक जास्तीचा 'of' आहे. 'under' थेट गोष्टीच्या आधी येतो."
+   }
+  },
+  "22": {
+   "why": "पाच grandchildren म्हणजे तीन किंवा जास्तचा group, आणि आजी त्या group मध्ये आहे, म्हणून 'among'.",
+   "wrong": {
+    "A": "'between' दोन लोकांच्या मध्ये साठी असतो. इथे पाच grandchildren आहेत.",
+    "C": "'at' point साठी असतो, जसं at the door. Group मध्ये साठी 'among'."
+   }
+  },
+  "23": {
+   "why": "Pune एक शहर आहे, मोठा area, आणि शहरांबरोबर 'in' वापरतो: our new restaurant is in Pune.",
+   "wrong": {
+    "B": "'on' floor बरोबर बरोबर आहे: on the ground floor. Pune च्या आधीचा word बघा.",
+    "C": "'floor' ठीक आहे: कोणता level ते सांगतं. Pune च्या आधीचा word check करा.",
+    "D": "'mall' ठीक आहे: कोणती building ते सांगतं. Pune च्या आधीचा word बघा."
+   }
+  },
+  "24": {
+   "why": "Screen एक flat surface आहे जी आपण बघतो, म्हणून icons आणि pictures screen वर असतात: on the screen.",
+   "wrong": {
+    "A": "'in' एखाद्या space च्या आत साठी असतो. Icons आणि pictures screen वर दिसतात.",
+    "C": "'at' point साठी असतो, जसं at the door. Screen साठी 'on'."
+   }
+  },
+  "25": {
+   "why": "Earphones bag च्या आत आहेत, म्हणून 'in' वापरतो: in my bag.",
+   "wrong": {
+    "B": "'on my bag' म्हणजे bag च्या वर, बाहेर. Earphones आत आहेत.",
+    "C": "'at' point साठी असतो, जसं at the gate. Bag च्या आत असेल तर 'in'."
+   }
+  },
+  "26": {
+   "why": "Router TV च्या बाजूला आहे, आणि त्यासाठी दोन words एकत्र लागतात: 'next to'.",
+   "wrong": {
+    "A": "नुसता 'next' जागा सांगू शकत नाही. त्यानंतर 'to' लावा: next to.",
+    "C": "'among' तीन किंवा जास्तच्या group साठी असतो. इथे एकच TV आहे."
+   }
+  },
+  "27": {
+   "why": "Building च्या floor बरोबर 'on' वापरतात: on the ground floor, on the third floor.",
+   "wrong": {
+    "A": "बरेच लोक 'in the third floor' म्हणतात, पण English मध्ये floor बरोबर 'on' वापरतात.",
+    "B": "'at' point साठी असतो, जसं at the gate. Floor बरोबर 'on' वापरा."
+   }
+  },
+  "28": {
+   "why": "Folder मध्ये files आत असतात, box सारख्या, म्हणून 'in' the Projects folder.",
+   "wrong": {
+    "A": "'saved' ठीक आहे: ही action आहे. 'the Projects folder' च्या आधीचा word बघा.",
+    "C": "'on her laptop' बरोबर आहे: files computer वर असतात. Folder च्या आधीचा word बघा.",
+    "D": "'laptop' ठीक आहे: कोणाचा computer ते सांगतं. Folder च्या आधीचा word check करा."
+   }
+  },
+  "29": {
+   "why": "जमिनीवरचा robot sofa च्या खाली गेला आणि बाहेर येत नाही, म्हणून stuck under the sofa.",
+   "wrong": {
+    "B": "'above' म्हणजे sofa च्या वर, न टेकता. जमिनीवरचा robot तर खाली अडकतो.",
+    "C": "'among' तीन किंवा जास्त गोष्टींच्या group साठी असतो. इथे एकच sofa आहे."
+   }
+  },
+  "30": {
+   "why": "'Above' म्हणजे एखाद्या गोष्टीच्या वर, न टेकता, जसं छतावर हवेत असलेला drone.",
+   "wrong": {
+    "A": "'on the building' म्हणजे drone छतावर उतरला, त्याला टेकलेला आहे.",
+    "C": "'in the building' म्हणजे तो आत आहे, एखाद्या खोलीत."
+   }
+  },
+  "31": {
+   "why": "Photo किंवा picture मध्ये दिसणारे लोक आणि गोष्टी in असतात: in the photo, in the picture.",
+   "wrong": {
+    "B": "'on the photo' म्हणजे printed photo वर पडलेली एखादी गोष्ट. Photo मध्ये दिसणारे लोक in असतात.",
+    "C": "'at' point साठी असतो, जसं at the door. Picture साठी 'in'."
+   }
+  },
+  "32": {
+   "why": "ज्या desk जवळ लोक wait करतात किंवा मदत मागतात, तो एक point आहे, म्हणून 'at' the reception desk.",
+   "wrong": {
+    "A": "'in' एखाद्या space च्या आत साठी असतो. Desk च्या आत कोणी असू शकत नाही.",
+    "C": "'on the desk' म्हणजे desk वर, जसं papers. लोक desk जवळ wait करतात: at."
+   }
+  },
+  "33": {
+   "why": "Bengaluru एक शहर आहे, मोठा area, आणि शहरांबरोबर 'in' वापरतो: in Bengaluru.",
+   "wrong": {
+    "B": "'at' point साठी असतो, जसं at the gate. शहर मोठा area आहे, म्हणून 'in'.",
+    "C": "'on' surface साठी असतो, जसं on the table. शहरांबरोबर 'in' वापरा."
+   }
+  },
+  "34": {
+   "why": "बोलताना तुम्ही panel कडे तोंड करता, म्हणून 'in front of' them बसता. पूर्ण phrase in front of आहे.",
+   "wrong": {
+    "B": "'front of' मध्ये 'in' राहिला. पूर्ण phrase 'in front of' आहे.",
+    "C": "'behind the panel' म्हणजे त्यांच्या पाठीमागे. त्यांच्याकडे बघायला समोर बसावं लागेल."
+   }
+  },
+  "35": {
+   "why": "'Behind' म्हणजे एखाद्या गोष्टीच्या मागे, आणि त्यानंतर 'of' लागत नाही: behind the office building.",
+   "wrong": {
+    "A": "'behind of' मध्ये एक जास्तीचा 'of' आहे. 'behind' थेट जागेच्या आधी येतो.",
+    "C": "'back of' मध्ये words कमी आहेत. 'behind' म्हणा, किंवा 'at' the back of."
+   }
+  },
+  "36": {
+   "why": "Phones bags च्या आत जातात, म्हणून 'in' their bags, 'at' नाही.",
+   "wrong": {
+    "A": "'wait' ठीक आहे: must नंतर verb चा simple form येतो. 'their bags' च्या आधीचा word बघा.",
+    "B": "'in the hall' बरोबर आहे: hall एक खोली आहे. 'their bags' च्या आधीचा word बघा.",
+    "D": "'bags' ठीक आहे: प्रत्येक candidate कडे एक bag आहे. त्याच्या आधीचा word check करा."
+   }
+  },
+  "37": {
+   "why": "List कागदाच्या sheet वर लिहिलेली असते, जी एक surface आहे, म्हणून नावं on the list असतात.",
+   "wrong": {
+    "A": "बरेच लोक 'in the list' म्हणतात, पण sheet वर लिहिलेली नावं on the list असतात.",
+    "C": "'at' point साठी असतो, जसं at the door. List साठी 'on'."
+   }
+  },
+  "38": {
+   "why": "आणखी आठ candidates म्हणजे मोठा group, आणि तीन किंवा जास्तच्या group मध्ये 'among' वापरतो.",
+   "wrong": {
+    "A": "'between' दोन लोकांच्या मध्ये साठी असतो. इथे आठ लोक आहेत.",
+    "B": "'next' नंतर 'to' लागतो, आणि त्याचा अर्थ एका व्यक्तीच्या बाजूला, group मध्ये नाही."
+   }
+  },
+  "39": {
+   "why": "Résumé table च्या surface वर आहे, आणि दोन files च्या मध्ये आहे, म्हणून 'between'.",
+   "wrong": {
+    "B": "'in the table' म्हणजे लाकडाच्या आत. Papers table वर ठेवतात.",
+    "C": "'among' तीन किंवा जास्तसाठी असतो. दोन files साठी 'between'.",
+    "D": "'between of' मध्ये एक जास्तीचा 'of' आहे. 'between' थेट गोष्टींच्या आधी येतो."
+   }
+  },
+  "40": {
+   "why": "मीठ पूर्ण पाण्यात मिसळलेलं आहे, त्याच्या आत, म्हणून 'in' sea water.",
+   "wrong": {
+    "B": "'on' म्हणजे एखाद्या surface वर. मीठ पाण्याच्या आत मिसळलेलं आहे.",
+    "C": "'at' point साठी असतो, जसं at the door. मीठ पाण्याच्या आत आहे, म्हणून 'in'."
+   }
+  },
+  "41": {
+   "why": "Footprints Moon च्या surface वर आहेत, ज्या जमिनीवर तो चालला, म्हणून 'on' वापरतो.",
+   "wrong": {
+    "B": "'in the Moon' म्हणजे Moon च्या आत. Footprints त्याच्या surface वर आहेत.",
+    "C": "'at' point साठी असतो. Moon ची जमीन एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "42": {
+   "why": "मुळं मातीच्या आत वाढतात, चारी बाजूंनी माती असते, म्हणून 'in' the soil.",
+   "wrong": {
+    "A": "'on the soil' म्हणजे जमिनीवर पडलेलं. मुळं आत जातात.",
+    "B": "'at' point साठी असतो. मुळं मातीच्या आत आहेत, म्हणून 'in'."
+   }
+  },
+  "43": {
+   "why": "Earth दोन planets च्या मध्ये आहे, म्हणून 'between', आणि दोघांना 'and' ने जोडतो.",
+   "wrong": {
+    "A": "'among' तीन किंवा जास्तच्या group साठी असतो. दोन planets साठी 'between'.",
+    "B": "'between of' मध्ये एक जास्तीचा 'of' आहे. 'between' थेट नावांच्या आधी येतो.",
+    "D": "'between' आपल्या दोन गोष्टींना 'and' ने जोडतो, 'or' ने नाही."
+   }
+  },
+  "44": {
+   "why": "Satellite Earth च्या खूप वर आहे आणि तिला टेकत नाही, म्हणून 'above' वापरतो.",
+   "wrong": {
+    "B": "'under' म्हणजे एखाद्या गोष्टीच्या खाली. Satellite तर वर space मध्ये आहे.",
+    "C": "'among' तीन किंवा जास्त गोष्टींच्या group साठी असतो. इथे एकच Earth आहे."
+   }
+  },
+  "45": {
+   "why": "मासे पाण्याच्या आत असतात, चारी बाजूंनी पाणी, म्हणून fish live in water.",
+   "wrong": {
+    "A": "'live' ठीक आहे: fish अनेक आहेत, म्हणून -s नाही. पुढचा word बघा.",
+    "C": "'build' ठीक आहे: birds अनेक आहेत, म्हणून -s नाही. water च्या आधीचा word check करा.",
+    "D": "'in trees' बरोबर आहे: घरटी फांद्यांमध्ये असतात. water च्या आधीचा word बघा."
+   }
+  },
+  "46": {
+   "why": "तारा आकाशात खूप वर आहे, Pole च्या वर आणि त्याला टेकत नाही, म्हणून 'above'.",
+   "wrong": {
+    "A": "'on' म्हणजे surface ला टेकणं, जसं Pole वर बर्फ. तारा तर खूप वर आहे.",
+    "B": "'in the North Pole' म्हणजे त्या area च्या आत. तारा वर आकाशात आहे."
+   }
+  },
+  "47": {
+   "why": "आकाश खूप मोठी मोकळी space आहे, म्हणून clouds in the sky असतात, 'on' नाही.",
+   "wrong": {
+    "A": "'In the photo' बरोबर आहे: picture मध्ये दिसणाऱ्या गोष्टी in असतात. 'the sky' च्या आधीचा word बघा.",
+    "C": "'above' ठीक आहे: clouds डोंगरांच्या वर आहेत. 'the sky' च्या आधीचा word check करा.",
+    "D": "'Himalayas' ठीक आहे: हे डोंगरांचं नाव आहे. 'the sky' च्या आधीचा word बघा."
+   }
+  },
+  "48": {
+   "why": "Bowler ने ball बंद मुठीत धरला आहे, म्हणून 'in' his hand.",
+   "wrong": {
+    "B": "'on his hand' म्हणजे हातावर ठेवलेला, माशीसारखा. धरलेला ball हातात असतो: in.",
+    "C": "'at' point साठी असतो, जसं at the gate. धरलेल्या गोष्टीसाठी 'in'."
+   }
+  },
+  "49": {
+   "why": "गवत pitch वर, त्याच्या surface वर पसरलं आहे, म्हणून on the pitch.",
+   "wrong": {
+    "B": "'in the pitch' म्हणजे जमिनीच्या आत. गवत surface वर उगवतं.",
+    "C": "'at' point साठी असतो. Pitch एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "50": {
+   "why": "Numbers scoreboard च्या face वर दिसतात, screen सारखे, म्हणून 'on' वापरतो.",
+   "wrong": {
+    "A": "'at' point साठी असतो, जसं at the gate. Board एक surface आहे, म्हणून 'on'.",
+    "B": "'in' एखाद्या space च्या आत साठी असतो. Numbers board वर दिसतात, म्हणून 'on'."
+   }
+  },
+  "51": {
+   "why": "एखाद्याच्या बाजूला सांगायला English मध्ये दोन words एकत्र येतात: 'next to' the captain.",
+   "wrong": {
+    "A": "नुसता 'next' जागा सांगू शकत नाही. त्यानंतर 'to' हवा.",
+    "B": "'near of' मध्ये एक जास्तीचा 'of' आहे. 'near' थेट व्यक्तीच्या आधी येतो.",
+    "C": "'next of' वापरत नाहीत. 'next' नंतर to येतो."
+   }
+  },
+  "52": {
+   "why": "Ahmedabad एक शहर आहे, मोठा area, आणि शहरांबरोबर 'in' वापरतो: the final is in Ahmedabad.",
+   "wrong": {
+    "B": "'in a huge stadium' ठीक आहे: match stadium च्या आत होते. Ahmedabad च्या आधीचा word बघा.",
+    "C": "'huge' ठीक आहे: ते stadium बद्दल सांगतं. Ahmedabad च्या आधीचा word check करा.",
+    "D": "'stadium' ठीक आहे: ते जागेचं नाव आहे. Ahmedabad च्या आधीचा word बघा."
+   }
+  },
+  "53": {
+   "why": "Wicketkeeper stumps च्या मागे उभा असतो, म्हणून 'behind' the stumps.",
+   "wrong": {
+    "B": "'in front of the stumps' तिथे batter उभा असतो, bowler कडे तोंड करून.",
+    "C": "'under' म्हणजे एखाद्या गोष्टीच्या खाली. Keeper stumps च्या मागे उभा असतो."
+   }
+  },
+  "54": {
+   "why": "List किंवा table चा top एक point आहे, म्हणून 'at' वापरतो: at the top, at the bottom.",
+   "wrong": {
+    "A": "'in the top of' वापरत नाहीत. Table मधल्या सगळ्यात वरच्या जागेसाठी 'at' the top.",
+    "B": "'under' म्हणजे एखाद्या गोष्टीच्या खाली. पहिली जागा at the top असते."
+   }
+  },
+  "55": {
+   "why": "Dressing room एक खोली आहे, आणि players तिच्या आत होते, म्हणून 'in' the dressing room.",
+   "wrong": {
+    "A": "'During' ठीक आहे: ते कधी ते सांगतं. 'the dressing room' च्या आधीचा word check करा.",
+    "B": "'waited' ठीक आहे: त्यांनी काय केलं ते सांगतं. पुढचा word बघा.",
+    "D": "'next to' बरोबर आहे: कोणती बाजू ते सांगतं. waited नंतरचा word बघा."
+   }
+  },
+  "56": {
+   "why": "Notice board एक flat surface आहे, आणि papers त्यावर लावलेले असतात, म्हणून 'on' the notice board.",
+   "wrong": {
+    "A": "'in' एखाद्या space च्या आत साठी असतो. Papers board च्या surface वर लावलेले असतात.",
+    "B": "'at' point साठी असतो, जसं at the gate. Board एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "57": {
+   "why": "Pune एक शहर आहे, आणि शहरांबरोबर 'in' वापरतात, अगदी वाक्यात पुढे 'in Nashik' आहे तसं.",
+   "wrong": {
+    "A": "'at' point साठी असतो, जसं at the bus stop. शहर मोठा area आहे, म्हणून 'in'.",
+    "B": "'on' surface साठी असतो, जसं on the wall. शहरांबरोबर 'in' वापरा."
+   }
+  },
+  "58": {
+   "why": "Row म्हणजे seats ची एक रांग, आणि तुम्ही त्या रांगेत बसता, म्हणून 'in' the front row.",
+   "wrong": {
+    "B": "'on' surface साठी असतो, जसं on the desk. Seats च्या row साठी 'in'.",
+    "C": "'at' point साठी असतो, जसं at the door. Row बरोबर 'in' वापरतात."
+   }
+  },
+  "59": {
+   "why": "Building च्या floor बरोबर 'on' वापरतात: the library is on the second floor.",
+   "wrong": {
+    "B": "'second' ठीक आहे: कोणता floor ते सांगतं. 'the second floor' च्या आधीचा word बघा.",
+    "C": "'next to' बरोबर आहे: कोणती बाजू ते सांगतं. 'the second floor' च्या आधीचा word बघा.",
+    "D": "'lab' ठीक आहे: जवळच्या खोलीचं नाव आहे. 'the second floor' च्या आधीचा word check करा."
+   }
+  },
+  "60": {
+   "why": "Canteen दोन जागांच्या, library आणि gate च्या, मध्ये आहे, म्हणून 'between' वापरतो.",
+   "wrong": {
+    "B": "'among' तीन किंवा जास्तच्या group साठी असतो. इथे दोन जागा आहेत.",
+    "C": "'under' म्हणजे एखाद्या गोष्टीच्या खाली. Canteen मध्ये आहे, त्याच level वर."
+   }
+  },
+  "61": {
+   "why": "एखाद्या जागेच्या समोर सांगायला English मध्ये तीन words एकत्र येतात: 'in front of'.",
+   "wrong": {
+    "A": "'front of' मध्ये 'in' राहिला. पूर्ण phrase 'in front of' आहे.",
+    "B": "'in front the' मध्ये 'of' राहिला. पूर्ण phrase 'in front of' आहे."
+   }
+  },
+  "62": {
+   "why": "'Between' बरोबर दोन लोकांच्या मध्ये साठी असतो, इथे एका बाजूला Aman आणि दुसऱ्या बाजूला Joseph.",
+   "wrong": {
+    "B": "'among his friends' म्हणजे तीन किंवा जास्त लोकांच्या मोठ्या group मध्ये.",
+    "C": "'next to Aman' म्हणजे Aman च्या बाजूला, दुसऱ्या बाजूला कोणाचं नाव नाही."
+   }
+  },
+  "63": {
+   "why": "इथे दोन लोक आहेत, Fatima आणि Tenzin, म्हणून seat त्यांच्या between आहे, 'among' नाही.",
+   "wrong": {
+    "A": "'In the exam hall' बरोबर आहे: hall एक खोली आहे. दोन नावांच्या आधीचा word बघा.",
+    "C": "'near the window' ठीक आहे: म्हणजे window पासून थोड्या अंतरावर. Fatima च्या आधीचा word check करा.",
+    "D": "'window' ठीक आहे. Fatima आणि Tenzin च्या नावांच्या आधीचा word बघा."
+   }
+  },
+  "64": {
+   "why": "ID card drawer च्या आत आहे, म्हणून 'in' वापरतो: in the desk drawer.",
+   "wrong": {
+    "B": "'on the drawer' म्हणजे drawer च्या वर. Card आत आहे.",
+    "C": "'at' point साठी असतो, जसं at the door. Drawer च्या आत असेल तर 'in'."
+   }
+  },
+  "65": {
+   "why": "'At home' आणि 'at school' सारखं, 'at work' म्हणतात, 'the' शिवाय.",
+   "wrong": {
+    "A": "'at the work' मध्ये 'the' जास्त आहे. 'at work' म्हणतात, अगदी at home सारखं.",
+    "C": "'on' surface साठी असतो, जसं on the desk. कामाच्या जागेसाठी 'at work'."
+   }
+  },
+  "66": {
+   "why": "Page एक flat surface आहे, आणि logo त्यावर printed आहे, म्हणून 'on' every page.",
+   "wrong": {
+    "A": "बरेच लोक 'in every page' म्हणतात, पण कागदावर printed गोष्टी on the page असतात.",
+    "B": "'at' point साठी असतो, जसं at the door. Page एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "67": {
+   "why": "Gurugram एक शहर आहे, म्हणून 'in'; building च्या floor बरोबर 'on' वापरतात: on the fourth floor.",
+   "wrong": {
+    "B": "'at Gurugram' मध्ये शहराबरोबर 'at' वापरला आहे. शहरांबरोबर 'in' वापरतात.",
+    "C": "'in the fourth floor' मध्ये floor बरोबर 'in' वापरला आहे. Floor बरोबर 'on' वापरतात."
+   }
+  },
+  "68": {
+   "why": "Corridor चा end एक point आहे, म्हणून 'at' वापरतो: at the end of the corridor.",
+   "wrong": {
+    "B": "'in the end' म्हणजे शेवटी, सगळं झाल्यावर. जागेसाठी 'at' the end म्हणा.",
+    "C": "'on' surface साठी असतो. Corridor चा end एक point आहे, म्हणून 'at'."
+   }
+  },
+  "69": {
+   "why": "'Behind' नंतर 'of' लागत नाही: my bag is behind my chair.",
+   "wrong": {
+    "A": "'leave' ठीक आहे: I बरोबर रोजच्या सवयीसाठी. वाक्याचा शेवट बघा.",
+    "B": "'on my desk' बरोबर आहे: desk एक surface आहे. 'my bag' नंतरचे words बघा.",
+    "C": "'behind' बरोबर आहे: bag chair च्या मागे आहे. पुढचा word check करा."
+   }
+  },
+  "70": {
+   "why": "'In the middle' वरून कळतं की दोन teams च्या मध्ये between वापरायचा. आपल्या team च्या प्रत्येक बाजूला एक team आहे.",
+   "wrong": {
+    "A": "'among' तीन किंवा जास्तच्या group साठी असतो. इथे दोन इतर teams आहेत.",
+    "C": "'behind' म्हणजे मागे. 'In the middle' सांगतं की ते teams च्या between बसतात."
+   }
+  },
+  "71": {
+   "why": "'In' म्हणजे एखाद्या space च्या आत, म्हणून 'in the office' सांगतं की Joseph building च्या आत आहे.",
+   "wrong": {
+    "A": "'at the office gate' म्हणजे तो entrance वर आहे, अजून बाहेर.",
+    "B": "'near the office' म्हणजे office पासून थोड्या अंतरावर, आत नाही."
+   }
+  },
+  "72": {
+   "why": "Poster एक flat sheet आहे, आणि नाव त्याच्या surface वर printed आहे, म्हणून 'on' वापरतो.",
+   "wrong": {
+    "B": "'in' एखाद्या space च्या आत साठी असतो. Sheet वर printed words on असतात.",
+    "C": "'at' point साठी असतो, जसं at the door. Poster एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "73": {
+   "why": "Stage एक उंच floor आहे, एक surface, म्हणून performers on the stage उभे असतात.",
+   "wrong": {
+    "A": "'in the stage' म्हणजे stage च्या आत. Stage वर उभं राहतात, ती surface आहे.",
+    "C": "बरेच लोक 'at the stage' म्हणतात, पण performers on the stage उभे असतात."
+   }
+  },
+  "74": {
+   "why": "Counter एक point आहे जिथे आपण काहीतरी विकत घेतो किंवा विचारतो, म्हणून 'at' the counter.",
+   "wrong": {
+    "A": "'in the counter' म्हणजे counter च्या आत. विकत घ्यायला आपण at the counter उभे राहतो.",
+    "C": "'under the counter' म्हणजे त्याच्या खाली, लपवलेलं. इथे लोक उघडपणे विकत घेतात."
+   }
+  },
+  "75": {
+   "why": "पाऊस त्याच्या चारी बाजूंनी पडतोय, म्हणून 'in' the rain म्हणतात, जसं in the sun.",
+   "wrong": {
+    "A": "'In the last scene' बरोबर आहे: film मध्ये दिसणाऱ्या गोष्टी in असतात. 'the rain' च्या आधीचा word बघा.",
+    "C": "'front' बरोबर आहे: 'in front of' म्हणजे तो तिच्या घराकडे तोंड करून उभा आहे. 'the rain' च्या आधीचा word check करा.",
+    "D": "'house' ठीक आहे: तो कुठे तोंड करून उभा आहे ते सांगतं. 'the rain' च्या आधीचा word बघा."
+   }
+  },
+  "76": {
+   "why": "जे लोक film चा भाग असतात, ते in the film असतात, जसं photo मधले लोक.",
+   "wrong": {
+    "A": "'on' surface साठी असतो, किंवा TV आणि radio साठी (on TV). Film साठी 'in' म्हणा.",
+    "B": "'at' point साठी असतो, जसं at the door. Film चा भाग असण्यासाठी 'in'."
+   }
+  },
+  "77": {
+   "why": "TV, radio आणि screen वर दिसणाऱ्या किंवा लागणाऱ्या गोष्टींसाठी 'on' म्हणतात: 'on' TV, on the radio, on the screen.",
+   "wrong": {
+    "A": "बरेच लोक 'in TV' म्हणतात, पण shows आणि films on TV लागतात.",
+    "B": "'at' point साठी असतो, जसं at the door. TV वर दिसणाऱ्या गोष्टींसाठी 'on' TV."
+   }
+  },
+  "78": {
+   "why": "'One on each side' म्हणजे director दोन actors च्या मध्ये आहे, म्हणून 'between' वापरतो.",
+   "wrong": {
+    "A": "'among' तीन किंवा जास्तच्या group साठी असतो. इथे दोन actors आहेत.",
+    "C": "'next' नंतर 'to' लागतो, आणि त्याचा अर्थ एका व्यक्तीच्या बाजूला, मध्ये नाही."
+   }
+  },
+  "79": {
+   "why": "'Under' थेट गोष्टीच्या आधी येतो, 'of' शिवाय: her name is under the photo.",
+   "wrong": {
+    "A": "'on the poster' बरोबर आहे: poster एक surface आहे. under नंतरचा word बघा.",
+    "B": "'under' बरोबर आहे: नाव photo च्या खाली आहे. पुढचा word check करा.",
+    "D": "'name' ठीक आहे: तेच photo च्या खाली आहे. under नंतरचा word बघा."
+   }
+  },
+  "80": {
+   "why": "Manali एक town आहे, आणि town आणि शहरांबरोबर 'in' वापरतात: in Manali.",
+   "wrong": {
+    "B": "'at' point साठी असतो, जसं at the bus stop. Town एक area आहे, म्हणून 'in'.",
+    "C": "'on' surface साठी असतो, जसं on the wall. Town आणि शहरांबरोबर 'in' वापरा."
+   }
+  },
+  "81": {
+   "why": "कपडे suitcase च्या आत pack केलेले आहेत, म्हणून 'in' वापरतो: in the suitcase.",
+   "wrong": {
+    "A": "'on the suitcase' म्हणजे suitcase च्या वर, बाहेर. कपडे आत आहेत.",
+    "B": "'at' point साठी असतो, जसं at the door. Bag किंवा box च्या आत असेल तर 'in'."
+   }
+  },
+  "82": {
+   "why": "टेकडी अशी जमीन आहे जिच्यावर आपण उभे राहतो आणि बांधकाम करतो, म्हणून मंदिर on the hill आहे.",
+   "wrong": {
+    "B": "'in the hill' म्हणजे टेकडीच्या आत, गुहेसारखं.",
+    "C": "'at' point साठी असतो, जसं at the gate. टेकडीवरच्या मंदिरासाठी 'on'."
+   }
+  },
+  "83": {
+   "why": "Auto एक छोटी गाडी आहे जिच्या आत आपण बसतो, car सारखी, म्हणून 'in' the auto.",
+   "wrong": {
+    "A": "'left' ठीक आहे: तो 'leave' चा past form आहे. 'the auto' च्या आधीचा word बघा.",
+    "C": "'under the seat' बरोबर आहे: म्हणजे seat च्या खाली. 'the auto' च्या आधीचा word बघा.",
+    "D": "'seat' ठीक आहे. 'the auto' च्या आधीचा word check करा."
+   }
+  },
+  "84": {
+   "why": "Queue म्हणजे लोकांची रांग, आणि तुम्ही त्या रांगेत उभे असता, म्हणून 'in' a queue.",
+   "wrong": {
+    "B": "'on' surface साठी असतो. लोकांच्या रांगेसाठी 'in'.",
+    "C": "'at' point साठी असतो. तुम्ही queue चा भाग आहात, म्हणून 'in'."
+   }
+  },
+  "85": {
+   "why": "Car छोटी गाडी आहे, तिच्यात आपण in बसतो, पण bus, train किंवा plane मध्ये on.",
+   "wrong": {
+    "A": "'on the car' म्हणजे car च्या टपावर. Car च्या आत बसण्यासाठी 'in'.",
+    "C": "'at the car' म्हणजे car च्या बाजूला उभं राहणं, आत प्रवास करणं नाही."
+   }
+  },
+  "86": {
+   "why": "एखाद्या area च्या मधल्या भागासाठी 'in' the middle म्हणतात: in the middle of the market.",
+   "wrong": {
+    "A": "'at' point साठी असतो, जसं at the end. Area च्या मधल्या भागासाठी 'in' the middle.",
+    "C": "'on' surface साठी असतो. Area च्या मधल्या भागासाठी 'in' the middle."
+   }
+  },
+  "87": {
+   "why": "India चा south एक मोठा area आहे, आणि Kerala त्याच्या आत आहे, म्हणून 'in' वापरतो.",
+   "wrong": {
+    "A": "'at' point साठी असतो. India चा south मोठा area आहे, म्हणून 'in'.",
+    "B": "'on' surface साठी असतो. देशाच्या एखाद्या भागासाठी 'in'."
+   }
+  },
+  "88": {
+   "why": "पैसे wallet च्या आत आहेत, म्हणून 'in' वापरतो: in my wallet.",
+   "wrong": {
+    "B": "'on my wallet' म्हणजे wallet च्या वर, बाहेर. पैसे आत आहेत.",
+    "C": "'at' point साठी असतो, जसं at the counter. Wallet च्या आत असेल तर 'in'."
+   }
+  },
+  "89": {
+   "why": "Tag एक छोटं flat card आहे, आणि price त्यावर printed आहे, म्हणून 'on' the tag.",
+   "wrong": {
+    "A": "'in' एखाद्या space च्या आत साठी असतो. Card वर printed words on असतात.",
+    "B": "'at' point साठी असतो, जसं at the door. Tag एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "90": {
+   "why": "ATM एक point आहे जिथे लोक पैसे काढायला थांबतात, म्हणून 'at' the ATM.",
+   "wrong": {
+    "B": "'on the ATM' म्हणजे machine च्या वर. लोक ATM जवळ उभे राहतात: at.",
+    "C": "'under the ATM' म्हणजे machine च्या खाली. लोक ATM जवळ wait करतात: at."
+   }
+  },
+  "91": {
+   "why": "Account ला आपण अशी जागा मानतो जिच्या आत पैसे असतात, म्हणून पैसे in the account असतात.",
+   "wrong": {
+    "A": "'at' point साठी असतो, जसं bank च्या counter जवळ (at the counter). पैसे account मध्ये असतात: in.",
+    "B": "'on' surface साठी असतो. पैसे account मध्ये ठेवतात: in."
+   }
+  },
+  "92": {
+   "why": "जागा सांगायला 'next' नंतर 'to' हवा: the shop is next to the bank.",
+   "wrong": {
+    "A": "'shop' ठीक आहे: याच जागेबद्दल बोलतोय. 'the bank' च्या आधीचा word बघा.",
+    "C": "'on the main road' बरोबर आहे: दुकानं road वर असतात. 'the bank' च्या आधीचा word बघा.",
+    "D": "'road' ठीक आहे. 'the bank' च्या आधीचा word check करा."
+   }
+  },
+  "93": {
+   "why": "Page किंवा bill चा bottom एक point आहे, म्हणून 'at' the bottom म्हणतात, जसं at the top.",
+   "wrong": {
+    "A": "Page साठी 'in the bottom' वापरत नाहीत. 'at' the bottom म्हणा.",
+    "C": "'on the bottom' म्हणजे एखाद्या वस्तूच्या खालच्या बाजूवर. Bill च्या शेवटासाठी 'at'."
+   }
+  },
+  "94": {
+   "why": "'All the shops' म्हणजे मोठा group, आणि तीन किंवा जास्तच्या group मध्ये 'among' वापरतो.",
+   "wrong": {
+    "A": "'between' दोन गोष्टींच्या मध्ये साठी असतो. इथे खूप दुकानं आहेत.",
+    "C": "'at' point साठी असतो, जसं at the door. Group मध्ये साठी 'among'."
+   }
+  },
+  "95": {
+   "why": "Phrase 'in front of' आहे, शेवटी 'of' सह: in front of the building.",
+   "wrong": {
+    "A": "'kept' ठीक आहे: orders तिथे ठेवतात. वाक्याचा शेवट बघा.",
+    "B": "'at the security cabin' बरोबर आहे: ती एक point आहे जिथून वस्तू घेतो. front नंतर बघा.",
+    "C": "'front' बरोबर आहे, तो 'in front of' चा भाग आहे. त्यानंतरचा छोटा word check करा."
+   }
+  },
+  "96": {
+   "why": "दुखणं शरीराच्या एखाद्या भागाच्या आत जाणवतं, म्हणून a pain in my knee.",
+   "wrong": {
+    "B": "'on my knee' त्वचेवरच्या गोष्टीसाठी असतो, जसं bandage. दुखणं आत असतं.",
+    "C": "'at' point साठी असतो, जसं at the door. शरीराच्या आतल्या दुखण्यासाठी 'in'."
+   }
+  },
+  "97": {
+   "why": "डास चावल्याची खूण त्वचेवर असते, हाताच्या बाहेरच्या भागावर, म्हणून 'on' her arm.",
+   "wrong": {
+    "A": "'in her arm' म्हणजे हाताच्या आत, दुखण्यासारखं. चावल्याची खूण त्वचेवर असते.",
+    "B": "'at' point साठी असतो, जसं at the door. त्वचेवरच्या गोष्टीसाठी 'on'."
+   }
+  },
+  "98": {
+   "why": "Yoga mat एक flat surface आहे, आणि ती त्यावर yoga करते, म्हणून 'on' वापरतो.",
+   "wrong": {
+    "B": "'in her mat' म्हणजे mat च्या आत. Mat वर बसतात आणि उभे राहतात, ती surface आहे.",
+    "C": "'at' point साठी असतो, जसं at the door. Mat एक surface आहे, म्हणून 'on'."
+   }
+  },
+  "99": {
+   "why": "'Near' म्हणजे थोड्या अंतरावर, आणि तो थेट जागेच्या आधी येतो: near my house.",
+   "wrong": {
+    "A": "'near of' मध्ये एक जास्तीचा 'of' आहे. 'near' नंतर काही लागत नाही.",
+    "C": "'nearly' म्हणजे जवळजवळ (nearly ten). थोड्या अंतरासाठी 'near' म्हणा."
+   }
+  },
+  "100": {
+   "why": "पोहणारे pool च्या पाण्याच्या आत असतात, म्हणून she swims in the pool.",
+   "wrong": {
+    "A": "'on the pool' म्हणजे पाण्याच्या वर, पानासारखं.",
+    "C": "'between' साठी दोन गोष्टी लागतात, जसं between two lanes. इथे एकच pool आहे."
+   }
+  },
+  "101": {
+   "why": "गवत जमिनीच्या surface ला झाकतं, म्हणून आपण on the grass बसतो.",
+   "wrong": {
+    "A": "'sat' ठीक आहे: तो 'sit' चा past form आहे. 'the grass' च्या आधीचा word बघा.",
+    "C": "'under a big tree' बरोबर आहे: फांद्यांच्या खाली. 'the grass' च्या आधीचा word बघा.",
+    "D": "'tree' ठीक आहे. 'the grass' च्या आधीचा word check करा."
+   }
+  },
+  "102": {
+   "why": "दोन lungs आहेत, प्रत्येक बाजूला एक, म्हणून heart त्यांच्या between आहे.",
+   "wrong": {
+    "A": "'among' तीन किंवा जास्तच्या group साठी असतो. Lungs दोन आहेत.",
+    "B": "'under' म्हणजे त्यांच्या खाली. Heart मध्ये आहे, त्याच level वर."
+   }
+  },
+  "103": {
+   "why": "'Among' म्हणजे तीन किंवा जास्तच्या group मध्ये, जसं शेकडो runners.",
+   "wrong": {
+    "A": "'between two runners' म्हणजे फक्त दोन लोकांच्या मध्ये.",
+    "C": "'next to a runner' म्हणजे एका व्यक्तीच्या बाजूला."
+   }
+  },
+  "104": {
+   "why": "Cowshed एक building आहे, आणि गाई तिच्या आत आहेत, म्हणून 'in' वापरतो.",
+   "wrong": {
+    "B": "'on the cowshed' म्हणजे त्याच्या छपरावर. गाई आत आहेत.",
+    "C": "'at' point साठी असतो, जसं at the gate. Building च्या आत असेल तर 'in'."
+   }
+  },
+  "105": {
+   "why": "गाव एक area आहे जिथे लोक राहतात, म्हणून 'in' a village म्हणतात, जसं in a city.",
+   "wrong": {
+    "A": "'at' point साठी असतो, जसं at the bus stop. गाव एक area आहे, म्हणून 'in'.",
+    "C": "'on' surface साठी असतो, जसं on the wall. गावासाठी 'in'."
+   }
+  },
+  "106": {
+   "why": "शेतकरी झाडाच्या फांद्यांखाली, त्याच्या सावलीत आहेत, म्हणून 'under' the tree.",
+   "wrong": {
+    "A": "'above the tree' म्हणजे झाडाच्या वर, हवेत. शेतकरी त्याच्या खाली आराम करतायत.",
+    "C": "'among' तीन किंवा जास्तच्या group साठी असतो. इथे एकच झाड आहे."
+   }
+  },
+  "107": {
+   "why": "एखाद्या जागेच्या बाजूला सांगायला 'next to' म्हणतात, 'next' नंतर 'to'.",
+   "wrong": {
+    "A": "नुसता 'next' जागा सांगू शकत नाही. त्यानंतर 'to' हवा.",
+    "B": "'beside of' मध्ये एक जास्तीचा 'of' आहे. Beside सुद्धा next to सारखा थेट जागेच्या आधी येतो."
+   }
+  },
+  "108": {
+   "why": "बिया डब्याच्या आत आहेत, झाकण लावलेलं आहे, म्हणून 'in' वापरतो: in a tin box.",
+   "wrong": {
+    "A": "'on a box' म्हणजे डब्याच्या वर, बाहेर. बिया आत आहेत.",
+    "B": "'at' point साठी असतो, जसं at the gate. Box च्या आत असेल तर 'in'."
+   }
+  },
+  "109": {
+   "why": "पाणी शेतात भरतं, जे एक मोकळं area आहे, म्हणून water in the fields.",
+   "wrong": {
+    "A": "'Every monsoon' ठीक आहे: ते कधी ते सांगतं. 'the fields' च्या आधीचा word बघा.",
+    "C": "'on the village roads' बरोबर आहे: पाणी road च्या surface वर असतं. 'the fields' च्या आधी बघा.",
+    "D": "'roads' ठीक आहे. 'the fields' च्या आधीचा word check करा."
+   }
+  },
+  "110": {
+   "why": "'Behind' म्हणजे एखाद्या गोष्टीच्या मागे, म्हणून मांजर गवताच्या गंजीच्या मागे आहे.",
+   "wrong": {
+    "A": "'in front of' म्हणजे समोर, behind च्या उलट.",
+    "B": "'on the haystack' म्हणजे गंजीच्या वर बसलेली आहे."
+   }
+  },
+  "111": {
+   "why": "'Near' थेट जागेच्या आधी येतो, 'of' शिवाय: near the old well.",
+   "wrong": {
+    "A": "'parked' ठीक आहे: tractor कुठे लावला ते सांगतं. वाक्याचा शेवट बघा.",
+    "B": "'behind' बरोबर आहे: tractor office च्या मागे आहे. त्यानंतरचे words बघा.",
+    "C": "'near' बरोबर आहे: tractor विहिरीपासून थोड्या अंतरावर आहे. पुढचा word check करा."
+   }
+  }
+ }
+}

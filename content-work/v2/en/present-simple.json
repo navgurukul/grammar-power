@@ -1,0 +1,2046 @@
+{
+ "id": "present-simple",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use the present simple for things that happen again and again (habits, routines) and for things that are always true (facts). I drink chai every morning. Water boils at 100 degrees."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "When the person doing the action is he, she, it or one person or thing (Riya, my father, the train), add '-s' or '-es' to the action word: 'work' becomes 'works', 'watch' becomes 'watches', 'go' becomes 'goes', 'study' becomes 'studies'. 'Have' becomes 'has'."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "I / you / we / they + play, eat, go → We play cricket on Sundays."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "he / she / it / Riya + plays, eats, goes (add -s or -es) → Riya plays badminton."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To say 'not', put 'don't' (I, you, we, they) or 'doesn't' (he, she, it) before the action word. To ask, start with 'Do' or 'Does'. After 'don't', 'doesn't', 'do' and 'does', the action word has no '-s': She doesn't like tea. Does he play?"
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "doesn't / Does + like, play, go (no -s) → Does your brother play cricket?"
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "She plays cricket every Sunday."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "The sun rises in the east."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "My father doesn't drink coffee."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Do you take the metro to college?"
+  },
+  {
+   "n": 11,
+   "type": "tip",
+   "en": "Hindi has no '-s' ending, so it's easy to forget. Say 'He works', not 'He work'. But after 'does' or 'doesn't', the '-s' goes away: 'Does he work?', not 'Does he works?'"
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't use the '-ing' form for habits. 'I go to the gym daily' is a habit. 'I am going to the gym' means right now."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "She ___ to school every day.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "gone"
+   ],
+   "answer": "B",
+   "why": "'Every day' shows a habit, and she is one person, so the action word gets '-es': 'goes'.",
+   "wrong": {
+    "A": "'go' is for I, you, we, they. With she, add '-es'.",
+    "C": "'going' needs 'is' or 'am' before it, and it means right now. 'Every day' is a habit.",
+    "D": "'gone' goes after 'has' or 'have' (she has gone). It can't stand alone here."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I ___ chai every morning.",
+   "options": [
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "answer": "A",
+   "why": "'Every morning' shows a habit, and with I the action word stays simple, with no '-s': I drink.",
+   "wrong": {
+    "B": "'-s' is only for he, she, it or one person. With I, no '-s'.",
+    "C": "'drinking' needs 'am' before it and means right now. 'Every morning' is a habit."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun ___ his homework after dinner.",
+   "options": [
+    "doing",
+    "do",
+    "does"
+   ],
+   "answer": "C",
+   "why": "'After dinner' is his daily routine, and Arjun is one person (he), so 'do' becomes 'does'.",
+   "wrong": {
+    "A": "'doing' needs 'is' before it and means right now. This is his daily routine.",
+    "B": "'do' is for I, you, we, they. Arjun is he, so use 'does'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Water ___ at 100 degrees Celsius.",
+   "options": [
+    "boil",
+    "boils",
+    "boiling",
+    "is boil"
+   ],
+   "answer": "B",
+   "why": "This is a fact that is always true, and water is one thing (it), so the action word gets '-s': 'boils'.",
+   "wrong": {
+    "A": "'boil' without '-s' is for I, you, we, they. Water is it, so add '-s'.",
+    "C": "'boiling' needs 'is' before it, and it means right now. This is a fact that is always true.",
+    "D": "'is' and 'boil' can't sit together. A fact needs just the action word with '-s'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "My parents ___ in a bank.",
+   "options": [
+    "works",
+    "work",
+    "working"
+   ],
+   "answer": "B",
+   "why": "'My parents' means two people (they), so the action word has no '-s': 'work'.",
+   "wrong": {
+    "A": "'-s' is only for one person or thing. My parents are two people, so no '-s'.",
+    "C": "'working' needs 'are' before it ('are working'). Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Riya ___ Maths every evening.",
+   "options": [
+    "study",
+    "studys",
+    "studies"
+   ],
+   "answer": "C",
+   "why": "Riya is one person, so the action word needs '-s'. For 'study', change y to i and add '-es': 'studies'.",
+   "wrong": {
+    "A": "'study' without '-s' is for I, you, we, they. Riya is she, so it needs '-s'.",
+    "B": "'studys' adds '-s', but words like study change y to i first: 'studies', 'carries', 'tries'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He don't like spicy food.",
+    "He doesn't likes spicy food.",
+    "He doesn't like spicy food.",
+    "He not like spicy food."
+   ],
+   "answer": "C",
+   "why": "He is one person, so 'not' needs 'doesn't'. After 'doesn't', the action word has no '-s': 'like'.",
+   "wrong": {
+    "A": "'don't' is for I, you, we, they. With he, say 'doesn't'.",
+    "B": "'doesn't likes' has two '-s' marks. After 'doesn't', use the simple form: 'like'.",
+    "D": "English can't say 'not' with not alone here. With he, put 'doesn't' before like."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ your brother play cricket?",
+   "options": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "Your brother is one person (he), and 'play' has no '-s', so the question starts with 'Does'.",
+   "wrong": {
+    "A": "'Do' is for I, you, we, they. Your brother is he, so use 'Does'.",
+    "C": "'Is' needs an '-ing' word (Is he playing?), which means right now. With 'play', use 'Does'.",
+    "D": "'Are' is for you, we, they and needs an '-ing' word. Your brother is one person."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? My sister watch TV every night.",
+   "options": [
+    "My",
+    "watch",
+    "TV",
+    "night"
+   ],
+   "answer": "B",
+   "why": "My sister is she, and 'every night' is a habit, so 'watch' gets '-es': 'watches'.",
+   "wrong": {
+    "A": "'My' is fine here: it says whose sister. Look at the action word.",
+    "C": "'TV' is fine: it is what she watches. Check the action word after My sister.",
+    "D": "'night' is fine: 'every night' shows the habit. Look at the action word."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Does Arjun lives near the metro station?",
+   "options": [
+    "Does",
+    "Arjun",
+    "lives",
+    "near"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', which already carries the '-s', so the action word stays simple: 'live'.",
+   "wrong": {
+    "A": "'Does' is right for Arjun, one person. The problem is the '-s' on the action word.",
+    "B": "'Arjun' is fine: he is the person we ask about. Look at 'lives'.",
+    "D": "'near' is fine: it says where. Check the action word after 'Arjun'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'वह रोज़ बस से काम पर जाता है'?",
+   "options": [
+    "He go to work by bus every day.",
+    "He is going to work by bus every day.",
+    "He went to work by bus every day.",
+    "He goes to work by bus every day."
+   ],
+   "answer": "D",
+   "why": "'Roz jaata hai' is a daily habit in his life now, and he is one person, so we say 'goes'.",
+   "wrong": {
+    "A": "'go' is for I, you, we, they. With he, add '-es': 'goes'.",
+    "B": "'is going' means right now. 'Roz jaata hai' is a daily habit.",
+    "C": "'went' talks about the past (jaata tha). 'Jaata hai' is about his life now."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "The train to Jaipur ___ at 6:30 every morning.",
+   "options": [
+    "leaves",
+    "leave",
+    "leaving"
+   ],
+   "answer": "A",
+   "why": "A timetable that repeats every morning uses the present simple, and the train is it, so we say 'leaves'.",
+   "wrong": {
+    "B": "'leave' without '-s' is for I, you, we, they or many trains. The train is it.",
+    "C": "'leaving' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do Riya and Meena live in Pune?",
+    "Does Riya and Meena live in Pune?",
+    "Do Riya and Meena lives in Pune?",
+    "Does Riya and Meena lives in Pune?"
+   ],
+   "answer": "A",
+   "why": "Riya and Meena are two people (they), so we ask with 'Do', and the action word has no '-s': 'live'.",
+   "wrong": {
+    "B": "'Does' is for one person. Riya and Meena are two, so use 'Do'.",
+    "C": "After 'Do', the action word has no '-s': 'live', not 'lives'.",
+    "D": "'Does' is for one person, and 'lives' keeps an extra '-s'. Two people need 'Do' ... live."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'हम रविवार को स्कूल नहीं जाते'?",
+   "options": [
+    "We doesn't go to school on Sundays.",
+    "We aren't go to school on Sundays.",
+    "We don't go to school on Sundays.",
+    "We don't goes to school on Sundays."
+   ],
+   "answer": "C",
+   "why": "This is a habit with 'not'. With we, use 'don't', then the simple form of the verb: 'don't go'.",
+   "wrong": {
+    "A": "'doesn't' is for he, she, it. With we, use 'don't'.",
+    "B": "'aren't' can't sit before a simple action word like go. For a habit, use 'don't'.",
+    "D": "After 'don't', the action word has no '-s': 'go', not 'goes'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Everyone in my family get up at six o'clock.",
+   "options": [
+    "Everyone",
+    "family",
+    "get",
+    "six"
+   ],
+   "answer": "C",
+   "why": "'Everyone' means each single person, so it works like he or she, and the action word gets '-s': 'gets up'.",
+   "wrong": {
+    "A": "'Everyone' is fine as the subject. But it works like he, so look at the action word.",
+    "B": "'family' is fine: it says whose family. Look at the action word after it.",
+    "D": "'six' is fine: it gives the time. Check the action word after 'family'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "My mother ___ fresh rotis for dinner every night.",
+   "options": [
+    "makes",
+    "make",
+    "making"
+   ],
+   "answer": "A",
+   "why": "My mother is she, and 'every night' is a habit, so the action word gets '-s': 'makes'.",
+   "wrong": {
+    "B": "'make' is for I, you, we, they. My mother is she, so add '-s'.",
+    "C": "'making' needs 'is' before it and means right now. This happens every night."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "My brothers always ___ chai without sugar.",
+   "options": [
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "answer": "A",
+   "why": "'Always' shows a habit, and my brothers are more than one (they), so the action word has no '-s': 'drink'.",
+   "wrong": {
+    "B": "'-s' is only for one person or thing. My brothers are more than one.",
+    "C": "'drinking' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Rice ___ about twenty minutes to cook.",
+   "options": [
+    "is take",
+    "take",
+    "takes"
+   ],
+   "answer": "C",
+   "why": "This is a general fact, and rice is one thing (it), so the action word gets '-s': 'takes'.",
+   "wrong": {
+    "A": "'is' and 'take' can't sit together. A fact needs just the action word: 'takes'.",
+    "B": "'take' is for I, you, we, they or many things. Rice is it, so add '-s'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Dadi make the best mango pickle in our family.",
+   "options": [
+    "Dadi",
+    "make",
+    "best",
+    "pickle"
+   ],
+   "answer": "B",
+   "why": "Dadi is one person (she), and this is always true about her, so the action word gets '-s': 'makes'.",
+   "wrong": {
+    "A": "'Dadi' is fine: she is the person doing the action. Look at the action word.",
+    "C": "'best' is fine: it says her pickle beats all the others. Check 'make'.",
+    "D": "'pickle' is fine: it is what she makes. Look at the action word after 'Dadi'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ your father cook on Sundays?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "Your father is one person (he), and 'cook' has no '-s', so the question starts with 'Does'.",
+   "wrong": {
+    "B": "'Do' is for I, you, we, they. Your father is he, so use 'Does'.",
+    "C": "'Is' needs an '-ing' word (Is he cooking?). With 'cook', ask with 'Does'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The restaurant don't open on Mondays.",
+    "The restaurant doesn't opens on Mondays.",
+    "The restaurant not opens on Mondays.",
+    "The restaurant doesn't open on Mondays."
+   ],
+   "answer": "D",
+   "why": "The restaurant is one place (it), so 'not' needs 'doesn't', and then the simple form: 'doesn't open'.",
+   "wrong": {
+    "A": "'don't' is for I, you, we, they. The restaurant is it, so say 'doesn't'.",
+    "B": "'doesn't opens' has two '-s' marks. After 'doesn't', use the simple form: 'open'.",
+    "C": "'not' can't work alone before the action word. Use 'doesn't', then 'open'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence talks about a habit?",
+   "options": [
+    "Ananya is frying pakoras.",
+    "Ananya fried pakoras yesterday.",
+    "Ananya fries pakoras when it rains."
+   ],
+   "answer": "C",
+   "why": "'When it rains' shows something that happens again and again, so we use the present simple: 'fries'.",
+   "wrong": {
+    "A": "'is frying' means she is doing it right now, not again and again.",
+    "B": "'fried' and 'yesterday' talk about one time in the past, not a habit."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My uncle have a small dhaba near the highway.",
+    "My uncle is having a small dhaba near the highway.",
+    "My uncle has a small dhaba near the highway."
+   ],
+   "answer": "C",
+   "why": "My uncle is one person (he), so 'have' becomes 'has'. For owning something, we don't use the '-ing' form.",
+   "wrong": {
+    "A": "'have' is for I, you, we, they. My uncle is he, so 'have' becomes 'has'.",
+    "B": "'is having' is not used for owning things. For something he owns, say 'has'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This app ___ English words into Hindi.",
+   "options": [
+    "translates",
+    "translate",
+    "translating"
+   ],
+   "answer": "A",
+   "why": "This app is one thing (it), and this is what it always does, so the action word gets '-s': 'translates'.",
+   "wrong": {
+    "B": "'translate' without '-s' is for I, you, we, they. This app is it.",
+    "C": "'translating' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My friends ___ UPI for every small payment.",
+   "options": [
+    "use",
+    "uses",
+    "using"
+   ],
+   "answer": "A",
+   "why": "'For every small payment' shows a habit, and my friends are more than one (they), so no '-s': use.",
+   "wrong": {
+    "B": "'-s' is only for one person or thing. My friends are more than one.",
+    "C": "'using' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Meera check her WhatsApp messages every morning.",
+   "options": [
+    "Meera",
+    "check",
+    "messages",
+    "morning"
+   ],
+   "answer": "B",
+   "why": "Meera is one person, and 'every morning' is a habit, so 'check' gets '-s': 'checks'.",
+   "wrong": {
+    "A": "'Meera' is fine: she is the person doing the action. Look at the action word.",
+    "C": "'messages' is fine: it is what she checks. Look at the word after 'Meera'.",
+    "D": "'morning' is fine: 'every morning' shows the habit. Check the action word."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "My laptop ___ start when the battery is low.",
+   "options": [
+    "don't",
+    "isn't",
+    "doesn't"
+   ],
+   "answer": "C",
+   "why": "My laptop is one thing (it), so 'not' needs 'doesn't' before the simple form: 'doesn't start'.",
+   "wrong": {
+    "A": "'don't' is for I, you, we, they. My laptop is it, so say 'doesn't'.",
+    "B": "'isn't' can't sit before a simple action word like 'start'. Use 'doesn't'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ this robot understand Tamil?",
+   "options": [
+    "Is",
+    "Do",
+    "Does"
+   ],
+   "answer": "C",
+   "why": "This robot is one thing (it), and 'understand' has no '-s', so we ask with 'Does'.",
+   "wrong": {
+    "A": "'Is' can't go with a simple action word like 'understand'. Ask with 'Does'.",
+    "B": "'Do' is for I, you, we, they. This robot is it, so use 'Does'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Tenzin write code for a big company.",
+    "Tenzin is write code for a big company.",
+    "Tenzin writing code for a big company.",
+    "Tenzin writes code for a big company."
+   ],
+   "answer": "D",
+   "why": "Tenzin is one person, and this is his regular job, so the action word gets '-s': 'writes'.",
+   "wrong": {
+    "A": "'write' has no '-s', but Tenzin is he. Add '-s' for one person.",
+    "B": "'is' and 'write' can't sit together. For his regular job, just say 'writes'.",
+    "C": "'writing' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Does your sister knows how to use the new AI app?",
+   "options": [
+    "Does",
+    "sister",
+    "knows",
+    "use"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', which already carries the '-s', so the action word stays simple: 'know'.",
+   "wrong": {
+    "A": "'Does' is right for your sister, one person. Look at the '-s' on the next action word.",
+    "B": "'sister' is fine: she is the person we ask about. Check 'knows'.",
+    "D": "'use' is fine: after 'how to', the simple form is right. Look at 'knows'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "I ___ the password, so I can log in.",
+   "options": [
+    "am knowing",
+    "knows",
+    "knowing",
+    "know"
+   ],
+   "answer": "D",
+   "why": "'Know' is about what is in your mind, a state, not an action in progress, so no '-ing'. With I: 'know'.",
+   "wrong": {
+    "A": "'know' is a state, not an action happening now, so we don't say 'am knowing'.",
+    "B": "'-s' is for he, she, it. With I, the action word has no '-s'.",
+    "C": "'knowing' alone can't be the action word. With I, just say 'know'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ in Nagpur with my parents and my sister.",
+   "options": [
+    "live",
+    "lives",
+    "living"
+   ],
+   "answer": "A",
+   "why": "This is a fact about your life now. With I, the action word has no '-s': 'live'.",
+   "wrong": {
+    "B": "'-s' is only for he, she, it or one other person. With I, no '-s'.",
+    "C": "'living' needs 'am' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR round usually ___ thirty minutes.",
+   "options": [
+    "take",
+    "taking",
+    "takes"
+   ],
+   "answer": "C",
+   "why": "'Usually' shows what normally happens, and the HR round is one thing (it), so we say 'takes'.",
+   "wrong": {
+    "A": "'take' is for I, you, we, they. The HR round is it, so add '-s'.",
+    "B": "'taking' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Fatima ___ three languages: Urdu, Marathi and English.",
+   "options": [
+    "speaks",
+    "speak",
+    "speaking"
+   ],
+   "answer": "A",
+   "why": "Fatima is one person, and this is always true about her, so the action word gets '-s': 'speaks'.",
+   "wrong": {
+    "B": "'speak' is for I, you, we, they. Fatima is she, so add '-s'.",
+    "C": "'speaking' needs 'is' before it, and it means right now. This is always true."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? I doesn't have any work experience yet, but I learn quickly.",
+   "options": [
+    "I",
+    "doesn't",
+    "have",
+    "learn"
+   ],
+   "answer": "B",
+   "why": "With I, the 'not' word is don't. Doesn't is only for he, she, it, or a name like Riya.",
+   "wrong": {
+    "A": "'I' is fine: it is the person speaking. Look at the 'not' word after it.",
+    "C": "'have' is right after a 'not' word, with no '-s'. Check the word before it.",
+    "D": "'learn' is fine: with I, no '-s' is needed. Look at the 'not' word."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "___ the company give training to new staff?",
+   "options": [
+    "Does",
+    "Is",
+    "Do"
+   ],
+   "answer": "A",
+   "why": "The company is one organisation (it), and 'give' has no '-s', so the question starts with 'Does'.",
+   "wrong": {
+    "B": "'Is' can't go with a simple action word like 'give'. Ask with 'Does'.",
+    "C": "'Do' is for I, you, we, they. The company is it, so use 'Does'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My father work as a teacher in Indore.",
+    "My father is work as a teacher in Indore.",
+    "My father works as a teacher in Indore.",
+    "My father working as a teacher in Indore."
+   ],
+   "answer": "C",
+   "why": "My father is one person (he), and this is his job now, so the action word gets '-s': 'works'.",
+   "wrong": {
+    "A": "'work' without '-s' is for I, you, we, they. My father is he.",
+    "B": "'is' and 'work' can't sit together. For his regular job, say 'works'.",
+    "D": "'working' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where you see yourself in five years?",
+    "Where are you see yourself in five years?",
+    "Where does you see yourself in five years?",
+    "Where do you see yourself in five years?"
+   ],
+   "answer": "D",
+   "why": "In an English question, 'do' comes before you, and the action word stays simple: 'do you see'.",
+   "wrong": {
+    "A": "Hindi questions keep the normal order, but English needs 'do' before you.",
+    "B": "'are' can't sit with a simple action word like 'see'. Use 'do'.",
+    "C": "'does' is for he, she, it. With you, use 'do'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? A good candidate always reply to the HR email within a day.",
+   "options": [
+    "good",
+    "always",
+    "reply",
+    "within"
+   ],
+   "answer": "C",
+   "why": "A good candidate is one person, so reply needs '-s'. For 'reply', change y to i and add '-es': 'replies'.",
+   "wrong": {
+    "A": "'good' is fine: it describes the candidate. Look at the action word.",
+    "B": "'always' is fine and in the right place, before the action word. Check 'reply'.",
+    "D": "'within' is fine: it gives the time limit. Look at the action word after always."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Earth ___ around the Sun.",
+   "options": [
+    "moves",
+    "move",
+    "moving"
+   ],
+   "answer": "A",
+   "why": "This is a fact that is always true, and the Earth is one thing (it), so we say 'moves'.",
+   "wrong": {
+    "B": "'move' is for I, you, we, they or many things. The Earth is it.",
+    "C": "'moving' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Plants ___ sunlight to make their food.",
+   "options": [
+    "need",
+    "needs",
+    "needing"
+   ],
+   "answer": "A",
+   "why": "Plants are more than one (they), and this is always true, so the action word has no '-s': 'need'.",
+   "wrong": {
+    "B": "'-s' is only for one person or thing. Plants are many, so no '-s'.",
+    "C": "'needing' alone can't be the action word. For a fact, say 'need'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? The Moon go around the Earth in about 27 days.",
+   "options": [
+    "Moon",
+    "go",
+    "around",
+    "days"
+   ],
+   "answer": "B",
+   "why": "The Moon is one thing (it), and this is a fact, so 'go' gets '-es': 'goes'.",
+   "wrong": {
+    "A": "'Moon' is fine: it is the thing doing the action. Look at the action word.",
+    "C": "'around' is fine: it shows the path. Check the action word after 'Moon'.",
+    "D": "'days' is fine: 27 is more than one day. Look at the action word."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Snakes ___ have legs.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "answer": "A",
+   "why": "Snakes are more than one (they), so 'not' needs 'don't', then the simple form: 'don't have'.",
+   "wrong": {
+    "B": "'doesn't' is for he, she, it or one thing. Snakes are many.",
+    "C": "'aren't' can't sit before a simple action word like 'have'. Use 'don't'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ ISRO launch satellites from Sriharikota?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "ISRO is one organisation (it), and 'launch' has no '-s', so the question starts with 'Does'.",
+   "wrong": {
+    "B": "'Do' is for I, you, we, they. ISRO is it, so use 'Does'.",
+    "C": "'Is' needs an '-ing' word (Is ISRO launching?). With 'launch', ask with 'Does'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ice melt when it gets warm.",
+    "Ice is melt when it gets warm.",
+    "Ice melting when it gets warm.",
+    "Ice melts when it gets warm."
+   ],
+   "answer": "D",
+   "why": "This is a fact, and ice is one thing (it), so 'melt' gets '-s'. 'Gets' has '-s' for the same reason.",
+   "wrong": {
+    "A": "'melt' without '-s' is for many things. Ice is it, so add '-s'.",
+    "B": "'is' and 'melt' can't sit together. A fact needs just 'melts'.",
+    "C": "'melting' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? Light travel faster than sound, so we see lightning first.",
+   "options": [
+    "Light",
+    "travel",
+    "faster",
+    "see"
+   ],
+   "answer": "B",
+   "why": "This is a scientific fact, and light is one thing (it), so 'travel' gets '-s': 'travels'.",
+   "wrong": {
+    "A": "'Light' is fine: it is the thing doing the action. Look at the action word.",
+    "C": "'faster' is fine: it compares light with sound. Check 'travel'.",
+    "D": "'see' is fine: with we, no '-s' is needed. Look at the action word after 'Light'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "How many bones ___ an adult human body have?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "A",
+   "why": "An adult human body is one thing (it), so the question uses 'does', and have stays simple.",
+   "wrong": {
+    "B": "'do' is for I, you, we, they or many things. One adult body is it.",
+    "C": "'is' can't sit with a simple action word like 'have'. Ask with 'does'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Kabir ___ in the nets every morning before a match.",
+   "options": [
+    "practises",
+    "practise",
+    "practising"
+   ],
+   "answer": "A",
+   "why": "'Every morning' shows a habit, and Kabir is one person, so the action word gets '-s': 'practises'.",
+   "wrong": {
+    "B": "'practise' without '-s' is for I, you, we, they. Kabir is he.",
+    "C": "'practising' needs 'is' before it, and it means right now, not a habit."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The players ___ white clothes in Test matches.",
+   "options": [
+    "wear",
+    "wears",
+    "are wear"
+   ],
+   "answer": "A",
+   "why": "'The players' means more than one person (they), so the action word has no '-s': 'wear'.",
+   "wrong": {
+    "B": "'-s' is for one person or thing. 'The players' are many.",
+    "C": "'are' and 'wear' can't sit together. For something they always do, just say 'wear'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain always ___ to bat first when he wins the toss.",
+   "options": [
+    "chooses",
+    "choose",
+    "choosing"
+   ],
+   "answer": "A",
+   "why": "'Always' shows a habit, and our captain is one person (he), so 'choose' gets '-s': 'chooses'.",
+   "wrong": {
+    "B": "'choose' is for I, you, we, they. Our captain is he, so add '-s'.",
+    "C": "'choosing' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? My brother don't watch the IPL on his phone.",
+   "options": [
+    "brother",
+    "don't",
+    "watch",
+    "phone"
+   ],
+   "answer": "B",
+   "why": "My brother is he, and with he the 'not' word is doesn't: 'doesn't watch'.",
+   "wrong": {
+    "A": "'brother' is fine. It tells us who. Now check the 'not' word: he goes with 'doesn't'.",
+    "C": "'watch' is right after 'doesn't', because the '-s' goes on does. The problem is don't.",
+    "D": "'phone' is fine. Look at the 'not' word before 'watch'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ the match start at 7:30 tonight?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "A",
+   "why": "The match is one thing (it), and a fixed timetable uses the present simple, so we ask with 'Does'.",
+   "wrong": {
+    "B": "'Do' is for I, you, we, they. The match is it, so use 'Does'.",
+    "C": "'Is' needs an '-ing' word (Is the match starting?). With 'start', ask with 'Does'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Sameer always open the batting for our club.",
+    "Sameer is always open the batting for our club.",
+    "Sameer always opening the batting for our club.",
+    "Sameer always opens the batting for our club."
+   ],
+   "answer": "D",
+   "why": "'Always' shows a habit, and Sameer is one person, so we say 'opens'. 'Always' goes before the action word.",
+   "wrong": {
+    "A": "'open' has no '-s', but Sameer is he. Say 'opens'.",
+    "B": "'is' and 'open' can't sit together here. 'Drop' 'is' and add '-s': 'opens'.",
+    "C": "'opening' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Where ___ Harpreet's academy players train in the rainy season?",
+   "options": [
+    "do",
+    "does",
+    "is"
+   ],
+   "answer": "A",
+   "why": "The ones who train are the players, more than one (they), so we ask with 'do'. Harpreet's only says whose.",
+   "wrong": {
+    "B": "'does' fits one person, but the subject here is the players, not Harpreet. Use 'do'.",
+    "C": "'is' can't sit with a simple action word like 'train'. Ask with 'do'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Each team play fourteen matches in the league stage.",
+    "Each team are play fourteen matches in the league stage.",
+    "Each team plays fourteen matches in the league stage."
+   ],
+   "answer": "C",
+   "why": "'Each team' means every single team, one at a time, so it works like it: 'plays'.",
+   "wrong": {
+    "A": "'play' without '-s' is for many. Each team is one at a time, like it.",
+    "B": "'are' and 'play' can't sit together. Each team works like it: 'plays'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Our first class ___ at nine o'clock.",
+   "options": [
+    "starts",
+    "start",
+    "starting"
+   ],
+   "answer": "A",
+   "why": "Our first class is one thing (it), and this is a fixed timetable, so the action word gets '-s': 'starts'.",
+   "wrong": {
+    "B": "'start' is for I, you, we, they or many things. The class is it.",
+    "C": "'starting' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Most hostel students ___ dinner in the mess.",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ],
+   "answer": "A",
+   "why": "'Most hostel students' means many people (they), so the action word has no '-s': 'eat'.",
+   "wrong": {
+    "B": "'-s' is for one person or thing. The students are many, so no '-s'.",
+    "C": "'eating' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? Joseph go to the library after his last class.",
+   "options": [
+    "Joseph",
+    "go",
+    "library",
+    "class"
+   ],
+   "answer": "B",
+   "why": "Joseph is one person, and this is his routine, so 'go' gets '-es': 'goes'.",
+   "wrong": {
+    "A": "'Joseph' is fine: he is the person doing the action. Look at the action word.",
+    "C": "'library' is fine: it says where he goes. Check the action word.",
+    "D": "'class' is fine: it tells us when. Look at the action word after 'Joseph'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "My roommate ___ like the canteen food, so she makes her own noodles.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "A",
+   "why": "My roommate is one person (she), so 'not' needs 'doesn't' before the simple form: 'doesn't like'.",
+   "wrong": {
+    "B": "'don't' is for I, you, we, they. My roommate is she, so say 'doesn't'.",
+    "C": "'isn't' can't sit before a simple action word such as like. Use 'doesn't'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "___ you and your friends study together before exams?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "answer": "A",
+   "why": "'You and your friends' means more than one person, so the question starts with 'Do'.",
+   "wrong": {
+    "B": "'Does' is for he, she, it or one person. You and your friends are many.",
+    "C": "'Are' needs an '-ing' word (Are you studying?). With 'study', ask with 'Do'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The college fest happen every year in February.",
+    "The college fest is happen every year in February.",
+    "The college fest happens every year in February.",
+    "The college fest happening every year in February."
+   ],
+   "answer": "C",
+   "why": "'Every year' shows something that repeats, and the fest is one thing (it), so we say 'happens'.",
+   "wrong": {
+    "A": "'happen' without '-s' is for many things. The fest is it.",
+    "B": "'is' and 'happen' can't sit together. Just say 'happens'.",
+    "D": "'happening' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? Lakshmi's brother teach Physics in our college, but he doesn't take our class.",
+   "options": [
+    "brother",
+    "teach",
+    "Physics",
+    "doesn't"
+   ],
+   "answer": "B",
+   "why": "Lakshmi's brother is one person (he), so 'teach' gets '-es': 'teaches'. The doesn't later is fine.",
+   "wrong": {
+    "A": "'brother' is fine: he is the person doing the action. Look at the action word.",
+    "C": "'Physics' is fine: it is what he teaches. Check 'teach'.",
+    "D": "'doesn't' is right for he. Look at the first action word, after 'brother'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "What time ___ the library close on Saturdays?",
+   "options": [
+    "is",
+    "do",
+    "does"
+   ],
+   "answer": "C",
+   "why": "The library is one place (it), so after 'What time' we ask with 'does', and close stays simple.",
+   "wrong": {
+    "A": "'is' can't sit with a simple action word like 'close'. Ask with 'does'.",
+    "B": "'do' is for I, you, we, they. The library is it, so use 'does'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our manager ___ a team meeting every Monday.",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ],
+   "answer": "A",
+   "why": "Our manager is one person, and 'every Monday' shows a habit, so 'have' becomes 'has'.",
+   "wrong": {
+    "B": "'have' is for I, you, we, they. Our manager is one person, so say 'has'.",
+    "C": "'having' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "We ___ our salary on the first of every month.",
+   "options": [
+    "get",
+    "gets",
+    "getting"
+   ],
+   "answer": "A",
+   "why": "'Every month' shows something that repeats, and with we the action word has no '-s': 'get'.",
+   "wrong": {
+    "B": "'-s' is only for he, she, it or one person. With we, no '-s'.",
+    "C": "'getting' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? Rahul reach the office at nine every day.",
+   "options": [
+    "Rahul",
+    "reach",
+    "office",
+    "day"
+   ],
+   "answer": "B",
+   "why": "'Every day' shows a habit, and Rahul is one person, so 'reach' gets '-es': 'reaches'.",
+   "wrong": {
+    "A": "'Rahul' is fine: he is the person doing the action. Look at the action word.",
+    "C": "'office' is fine: it says where. Check the action word after 'Rahul'.",
+    "D": "'day' is fine: 'every day' shows the habit. Look at the action word."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The office canteen ___ serve food after 3 p.m.",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't"
+   ],
+   "answer": "B",
+   "why": "The canteen is one place (it), so 'not' needs 'doesn't' before the simple form: 'doesn't serve'.",
+   "wrong": {
+    "A": "'don't' is for I, you, we, they. The canteen is it, so say 'doesn't'.",
+    "C": "'isn't' can't sit before a simple action word like 'serve'. Use 'doesn't'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "How often ___ you check your work emails?",
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "answer": "A",
+   "why": "'How often' asks about a habit. With you, we ask with 'do', and check stays simple.",
+   "wrong": {
+    "B": "'does' is for he, she, it or one person. With you, use 'do'.",
+    "C": "'are' needs an '-ing' word, and it can't sit with check. For a habit, use 'do'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Mr. Iyer finishs his reports before lunch.",
+    "Mr. Iyer finish his reports before lunch.",
+    "Mr. Iyer finishes his reports before lunch.",
+    "Mr. Iyer is finish his reports before lunch."
+   ],
+   "answer": "C",
+   "why": "Mr. Iyer is one person, so the action word gets '-s'. Words ending in -sh add '-es': 'finishes'.",
+   "wrong": {
+    "A": "'finishs' adds only '-s', but words ending in -sh, -ch, '-s' or -x add '-es'.",
+    "B": "'finish' without '-s' is for I, you, we, they. Mr. Iyer is he.",
+    "D": "'is' and 'finish' can't sit together. For his routine, say 'finishes'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our team leader doesn't allows phones in meetings.",
+   "options": [
+    "team",
+    "doesn't",
+    "allows",
+    "meetings"
+   ],
+   "answer": "C",
+   "why": "Doesn't already carries the '-s', so the action word after it stays simple: 'doesn't allow'.",
+   "wrong": {
+    "A": "'team' is fine: it says whose leader. Look at the action word after 'doesn't'.",
+    "B": "'doesn't' is right for one leader (he or she). The problem is the word after it.",
+    "D": "'meetings' is fine: it says where. Check the action word after 'doesn't'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence is about a routine, not right now?",
+   "options": [
+    "Arjun is writing an email to the client.",
+    "Arjun wrote an email to the client yesterday.",
+    "Arjun sends a report to the client every Friday."
+   ],
+   "answer": "C",
+   "why": "'Every Friday' shows something that happens again and again, so it is a routine: 'sends'.",
+   "wrong": {
+    "A": "'is writing' means he is doing it right now, not every week.",
+    "B": "'wrote' and 'yesterday' talk about one time in the past."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "My sister ___ to old Hindi songs every evening.",
+   "options": [
+    "listen",
+    "listens",
+    "listening"
+   ],
+   "answer": "B",
+   "why": "'Every evening' shows a habit, and my sister is one person (she), so we add '-s': 'listens'.",
+   "wrong": {
+    "A": "'listen' is for I, you, we, they. My sister is she, so add '-s'.",
+    "C": "'listening' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Many people ___ new films on OTT apps.",
+   "options": [
+    "watch",
+    "watches",
+    "watching"
+   ],
+   "answer": "A",
+   "why": "'Many people' means more than one (they), so the action word has no '-s': 'watch'.",
+   "wrong": {
+    "B": "'-s' is for one person or thing. Many people are more than one.",
+    "C": "'watching' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The evening show ___ at 6:30 every day.",
+   "options": [
+    "starting",
+    "start",
+    "starts"
+   ],
+   "answer": "C",
+   "why": "The evening show is one thing (it), and this is a fixed timetable, so 'start' gets '-s': 'starts'.",
+   "wrong": {
+    "A": "'starting' needs 'is' before it. Alone it can't be the action word.",
+    "B": "'start' is for I, you, we, they or many shows. The show is it."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? This singer sing in Tamil, Telugu and Hindi.",
+   "options": [
+    "This",
+    "singer",
+    "sing",
+    "Tamil"
+   ],
+   "answer": "C",
+   "why": "This singer is one person (he or she), so 'sing' gets '-s': 'sings'.",
+   "wrong": {
+    "A": "'This' is fine: it points to one singer. Look at the action word.",
+    "B": "'singer' is fine: it is the person doing the action. Check the word after it.",
+    "D": "'Tamil' is fine: it is one of the languages. Look at the action word."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My parents ___ watch horror films; they find them too scary.",
+   "options": [
+    "doesn't",
+    "don't",
+    "aren't"
+   ],
+   "answer": "B",
+   "why": "My parents are two people (they), so 'not' needs 'don't' before the simple form: 'don't watch'.",
+   "wrong": {
+    "A": "'doesn't' is for he, she, it or one person. My parents are two.",
+    "C": "'aren't' can't sit before a simple action word like 'watch'. Use 'don't'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which question is correct?",
+   "options": [
+    "Does Imran sing at college concerts?",
+    "Does Imran sings at college concerts?",
+    "Do Imran sing at college concerts?",
+    "Is Imran sing at college concerts?"
+   ],
+   "answer": "A",
+   "why": "Imran is one person, so we ask with 'Does', and the action word after it has no '-s': 'sing'.",
+   "wrong": {
+    "B": "'Does ... sings' has two '-s' marks. After 'Does', use the simple form: 'sing'.",
+    "C": "'Do' is for I, you, we, they. Imran is he, so use 'Does'.",
+    "D": "'Is' can't sit with a simple action word like 'sing'. Ask with 'Does'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? Everybody in my hostel love the songs of this new film.",
+   "options": [
+    "Everybody",
+    "hostel",
+    "love",
+    "songs"
+   ],
+   "answer": "C",
+   "why": "'Everybody' means each single person, so it works like he or she, and 'love' gets '-s': 'loves'.",
+   "wrong": {
+    "A": "'Everybody' is fine as the subject. But it works like he, so look at the action word.",
+    "B": "'hostel' is fine: it says where. Check the action word after it.",
+    "D": "'songs' is fine: the film has many songs. Look at the action word."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "My cousin ___ that this film is better than the book.",
+   "options": [
+    "is thinking",
+    "think",
+    "thinking",
+    "thinks"
+   ],
+   "answer": "D",
+   "why": "Think here means having an opinion, a state, not an action going on now, so we say 'thinks'.",
+   "wrong": {
+    "A": "'is thinking' is for an idea going on in the mind right now. An opinion uses thinks.",
+    "B": "'think' without '-s' is for I, you, we, they. My cousin is one person.",
+    "C": "'thinking' alone can't be the action word. For an opinion, say 'thinks'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "This bus ___ at every small village on the way to Shimla.",
+   "options": [
+    "stop",
+    "stops",
+    "stopping"
+   ],
+   "answer": "B",
+   "why": "This bus is one thing (it), and it does this on every trip, so 'stop' gets '-s': 'stops'.",
+   "wrong": {
+    "A": "'stop' is for I, you, we, they or many buses. This bus is it.",
+    "C": "'stopping' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "My grandparents ___ to Varanasi every winter.",
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "answer": "A",
+   "why": "'Every winter' shows a habit, and my grandparents are two people (they), so no '-es': 'go'.",
+   "wrong": {
+    "B": "'-es' is for one person or thing. My grandparents are two people.",
+    "C": "'going' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? Tenzin always carry a map when he goes trekking.",
+   "options": [
+    "always",
+    "carry",
+    "map",
+    "trekking"
+   ],
+   "answer": "B",
+   "why": "'Always' shows a habit, and Tenzin is one person, so 'carry' changes y to i and adds '-es': 'carries'.",
+   "wrong": {
+    "A": "'always' is fine and in the right place, before the action word. Check 'carry'.",
+    "C": "'map' is fine: it is what he carries. Look at the action word after always.",
+    "D": "'trekking' is fine: 'goes trekking' is a normal phrase. Look at 'carry'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The hotel ___ give free breakfast, so we eat outside.",
+   "options": [
+    "isn't",
+    "don't",
+    "doesn't"
+   ],
+   "answer": "C",
+   "why": "The hotel is one place (it), so 'not' needs 'doesn't' before the simple form: 'doesn't give'.",
+   "wrong": {
+    "A": "'isn't' can't sit before a simple action word like 'give'. Use 'doesn't'.",
+    "B": "'don't' is for I, you, we, they. The hotel is it, so say 'doesn't'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "___ this train stop at Kota?",
+   "options": [
+    "Is",
+    "Do",
+    "Does"
+   ],
+   "answer": "C",
+   "why": "This train is one thing (it), and 'stop' has no '-s', so the question starts with 'Does'.",
+   "wrong": {
+    "A": "'Is' can't go with a simple action word like 'stop'. Ask with 'Does'.",
+    "B": "'Do' is for I, you, we, they or many trains. This train is it."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We usually travels by sleeper bus to Goa.",
+    "We usually travel by sleeper bus to Goa.",
+    "We are usually travel by sleeper bus to Goa."
+   ],
+   "answer": "B",
+   "why": "'Usually' shows a habit, and with we the action word has no '-s': 'travel'.",
+   "wrong": {
+    "A": "'-s' is only for he, she, it or one person. With we, no '-s'.",
+    "C": "'are' and 'travel' can't sit together. For a habit, just say 'travel'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? How much does a ticket to Ooty costs in summer?",
+   "options": [
+    "much",
+    "does",
+    "ticket",
+    "costs"
+   ],
+   "answer": "D",
+   "why": "The question already has does, which carries the '-s', so the action word stays simple: 'cost'.",
+   "wrong": {
+    "A": "'much' is fine: 'How much' asks about money. Look at the last action word.",
+    "B": "'does' is right for one ticket. The problem is the '-s' after it.",
+    "C": "'ticket' is fine: it is the thing we ask about. Check 'costs'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence means the person is doing it right now?",
+   "options": [
+    "Fatima packs her bag the night before every trip.",
+    "Fatima packed her bag last night.",
+    "Fatima is packing her bag right now."
+   ],
+   "answer": "C",
+   "why": "'Is packing' with 'right now' shows an action in progress. The present simple shows habits instead.",
+   "wrong": {
+    "A": "'packs ... before every trip' is a habit, something she does again and again.",
+    "B": "'packed' and 'last night' talk about a finished time in the past."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Ananya ___ a part of her pocket money every month.",
+   "options": [
+    "save",
+    "saves",
+    "saving"
+   ],
+   "answer": "B",
+   "why": "'Every month' shows a habit, and Ananya is one person (she), so 'save' gets '-s': 'saves'.",
+   "wrong": {
+    "A": "'save' is for I, you, we, they. Ananya is she, so add '-s'.",
+    "C": "'saving' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The vegetable sellers in our market ___ UPI payments.",
+   "options": [
+    "accepts",
+    "accept",
+    "accepting"
+   ],
+   "answer": "B",
+   "why": "The vegetable sellers are more than one (they), so the action word has no '-s': 'accept'.",
+   "wrong": {
+    "A": "'-s' is for one person or thing. The sellers are many, so no '-s'.",
+    "C": "'accepting' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? This shop sell clothes at low prices.",
+   "options": [
+    "This",
+    "shop",
+    "sell",
+    "prices"
+   ],
+   "answer": "C",
+   "why": "This shop is one thing (it), so 'sell' gets '-s': 'sells'.",
+   "wrong": {
+    "A": "'This' is fine: it points to one shop. Look at the action word.",
+    "B": "'shop' is fine: it is the thing doing the action. Check the word after it.",
+    "D": "'prices' is fine: there are many prices. Look at the action word."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "My father ___ like online shopping; he prefers the local market.",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't"
+   ],
+   "answer": "B",
+   "why": "My father is one person (he), so 'not' needs 'doesn't' before the simple form: 'doesn't like'.",
+   "wrong": {
+    "A": "'don't' is for I, you, we, they. My father is he, so say 'doesn't'.",
+    "C": "'isn't' can't sit before a simple action word such as like. Use 'doesn't'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "How much ___ a kilo of onions cost these days?",
+   "options": [
+    "do",
+    "does",
+    "is"
+   ],
+   "answer": "B",
+   "why": "A kilo is one amount (it), so after 'How much' we ask with 'does', and cost stays simple.",
+   "wrong": {
+    "A": "'do' is for I, you, we, they. The subject is a kilo, which is it.",
+    "C": "'is' can't sit with a simple action word like 'cost'. Ask with 'does'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do your parents gives you pocket money?",
+    "Does your parents give you pocket money?",
+    "Do your parents give you pocket money?"
+   ],
+   "answer": "C",
+   "why": "Your parents are two people (they), so we ask with 'Do', and 'give' has no '-s'.",
+   "wrong": {
+    "A": "After 'Do', the action word has no '-s': 'give', not 'gives'.",
+    "B": "'Does' is for one person. Your parents are two, so use 'Do'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Harpreet never spend money on things she doesn't need.",
+   "options": [
+    "never",
+    "spend",
+    "things",
+    "need"
+   ],
+   "answer": "B",
+   "why": "'Never' shows a habit, and Harpreet is one person, so 'spend' gets '-s': 'spends'. Never doesn't remove the '-s'.",
+   "wrong": {
+    "A": "'never' is fine and in the right place. But it doesn't remove the '-s'; check spend.",
+    "C": "'things' is fine: it says what she buys. Look at the action word after never.",
+    "D": "'need' is right after 'doesn't', with no '-s'. Look at the action word after never."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "The price of onions ___ in the rainy season.",
+   "options": [
+    "go up",
+    "going up",
+    "goes up"
+   ],
+   "answer": "C",
+   "why": "The subject is the price, one thing (it), not onions, so 'go' gets '-es': 'goes up'.",
+   "wrong": {
+    "A": "'go up' would fit onions, but the subject is the price, which is it.",
+    "B": "'going up' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "My grandfather ___ yoga every morning.",
+   "options": [
+    "do",
+    "does",
+    "doing"
+   ],
+   "answer": "B",
+   "why": "'Every morning' shows a habit, and my grandfather is one person (he), so 'do' becomes 'does'.",
+   "wrong": {
+    "A": "'do' is for I, you, we, they. My grandfather is he, so use 'does'.",
+    "C": "'doing' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Doctors ___ we should drink enough water every day.",
+   "options": [
+    "says",
+    "say",
+    "saying"
+   ],
+   "answer": "B",
+   "why": "Doctors are more than one (they), so the action word has no '-s': say.",
+   "wrong": {
+    "A": "'-s' is for one person or thing. Doctors are many, so no '-s'.",
+    "C": "'saying' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? Priya run five kilometres every Sunday morning.",
+   "options": [
+    "Priya",
+    "run",
+    "kilometres",
+    "morning"
+   ],
+   "answer": "B",
+   "why": "'Every Sunday' shows a habit, and Priya is one person (she), so 'run' gets '-s': 'runs'.",
+   "wrong": {
+    "A": "'Priya' is fine: she is the person doing the action. Look at the action word.",
+    "C": "'kilometres' is fine: five is more than one. Check the action word.",
+    "D": "'morning' is fine: it tells us when. Look at the action word after 'Priya'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I ___ eat junk food on weekdays.",
+   "options": [
+    "doesn't",
+    "don't",
+    "am not"
+   ],
+   "answer": "B",
+   "why": "With I, a habit with 'not' needs 'don't' before the simple form: 'don't eat'.",
+   "wrong": {
+    "A": "'doesn't' is for he, she, it. With I, use 'don't'.",
+    "C": "'am not' can't sit before a simple action word like 'eat'. Use 'don't'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "___ your trainer give you a diet plan?",
+   "options": [
+    "Do",
+    "Does",
+    "Is"
+   ],
+   "answer": "B",
+   "why": "Your trainer is one person, and 'give' has no '-s', so the question starts with 'Does'.",
+   "wrong": {
+    "A": "'Do' is for I, you, we, they. Your trainer is one person, so use 'Does'.",
+    "C": "'Is' can't go with a simple action word like 'give'. Ask with 'Does'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A good night's sleep helps your brain.",
+    "A good night's sleep help your brain.",
+    "A good night's sleep is help your brain.",
+    "A good night's sleep helping your brain."
+   ],
+   "answer": "A",
+   "why": "This is a fact, and a good night's sleep is one thing (it), so 'help' gets '-s': 'helps'.",
+   "wrong": {
+    "B": "'help' without '-s' is for many things. Sleep is it, so add '-s'.",
+    "C": "'is' and 'help' can't sit together. A fact needs just 'helps'.",
+    "D": "'helping' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Fatima's doctor say she needs more sleep and less screen time.",
+   "options": [
+    "doctor",
+    "say",
+    "needs",
+    "less"
+   ],
+   "answer": "B",
+   "why": "Fatima's doctor is one person, so 'say' gets '-s': 'says'. 'Needs' is already right.",
+   "wrong": {
+    "A": "'doctor' is fine: it is the person doing the action. Look at the word after it.",
+    "C": "'needs' is fine: she is one person, so it has '-s'. Look at the word after 'doctor'.",
+    "D": "'less' is fine: it goes with screen time. Check the action word after 'doctor'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which question is correct?",
+   "options": [
+    "How many hours you sleep at night?",
+    "How many hours does you sleep at night?",
+    "How many hours are you sleep at night?",
+    "How many hours do you sleep at night?"
+   ],
+   "answer": "D",
+   "why": "In an English question, 'do' comes before you, and sleep stays simple: 'do you sleep'.",
+   "wrong": {
+    "A": "Hindi questions keep the normal order, but English needs 'do' before you.",
+    "B": "'does' is for he, she, it. With you, use 'do'.",
+    "C": "'are' can't sit with a simple action word like 'sleep'. Use 'do'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My uncle ___ wheat and mustard on his farm.",
+   "options": [
+    "grow",
+    "grows",
+    "growing"
+   ],
+   "answer": "B",
+   "why": "My uncle is one person (he), and this is what he does every year, so 'grow' gets '-s': 'grows'.",
+   "wrong": {
+    "A": "'grow' is for I, you, we, they. My uncle is he, so add '-s'.",
+    "C": "'growing' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The cows ___ grass near the river every afternoon.",
+   "options": [
+    "eats",
+    "eat",
+    "eating"
+   ],
+   "answer": "B",
+   "why": "'Every afternoon' shows a habit, and the cows are more than one (they), so no '-s': 'eat'.",
+   "wrong": {
+    "A": "'-s' is for one person or thing. The cows are many, so no '-s'.",
+    "C": "'eating' needs 'are' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? The monsoon usually arrive in Kerala in early June.",
+   "options": [
+    "monsoon",
+    "usually",
+    "arrive",
+    "June"
+   ],
+   "answer": "C",
+   "why": "'Usually' shows what normally happens, and the monsoon is one thing (it), so 'arrive' gets '-s': 'arrives'.",
+   "wrong": {
+    "A": "'monsoon' is fine: it is the thing doing the action. Look at the action word.",
+    "B": "'usually' is fine and in the right place, before the action word. Check 'arrive'.",
+    "D": "'June' is fine: it tells us when. Look at the action word after usually."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Our village ___ have a big hospital, only a small clinic.",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't"
+   ],
+   "answer": "B",
+   "why": "Our village is one place (it), so 'not' needs 'doesn't' before the simple form: 'doesn't have'.",
+   "wrong": {
+    "A": "'don't' is for I, you, we, they. Our village is it, so say 'doesn't'.",
+    "C": "'isn't' can't sit before a simple action word like 'have'. Use 'doesn't'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "When ___ farmers sow rice in your area?",
+   "options": [
+    "does",
+    "do",
+    "are"
+   ],
+   "answer": "B",
+   "why": "Farmers are more than one (they), so after 'When' we ask with 'do', and sow stays simple.",
+   "wrong": {
+    "A": "'does' is for he, she, it or one person. Farmers are many.",
+    "C": "'are' can't sit with a simple action word like 'sow'. Ask with 'do'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Lakshmi feed the hens before she goes to school.",
+    "Lakshmi is feed the hens before she goes to school.",
+    "Lakshmi feeding the hens before she goes to school.",
+    "Lakshmi feeds the hens before she goes to school."
+   ],
+   "answer": "D",
+   "why": "This is Lakshmi's daily routine, and she is one person, so 'feed' gets '-s': 'feeds'.",
+   "wrong": {
+    "A": "'feed' without '-s' is for I, you, we, they. Lakshmi is she.",
+    "B": "'is' and 'feed' can't sit together. For a routine, just say 'feeds'.",
+    "C": "'feeding' needs 'is' before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? Does the mandi opens early on market days?",
+   "options": [
+    "Does",
+    "mandi",
+    "opens",
+    "market"
+   ],
+   "answer": "C",
+   "why": "The question starts with 'Does', which already carries the '-s', so the action word stays simple: 'open'.",
+   "wrong": {
+    "A": "'Does' is right for the mandi, one place. Look at the action word after it.",
+    "B": "'mandi' is fine: it is the place we ask about. Check 'opens'.",
+    "D": "'market' is fine: 'market days' says which days. Look at 'opens'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My grandmother is knowing the name of every plant in our village.",
+    "My grandmother know the name of every plant in our village.",
+    "My grandmother knows the name of every plant in our village."
+   ],
+   "answer": "C",
+   "why": "'Know' is a state, not an action going on now, so no '-ing'. Grandmother is she, so knows.",
+   "wrong": {
+    "A": "'is knowing' sounds like 'jaanti hai', but know is a state, so English doesn't say 'is knowing'.",
+    "B": "'know' without '-s' is for I, you, we, they. My grandmother is she."
+   }
+  }
+ ]
+}

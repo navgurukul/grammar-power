@@ -1,0 +1,1716 @@
+{
+ "id": "some-any-much-many",
+ "topic": {
+  "title": "Some, Any, Much, Many",
+  "summary": "Things you can count and can't: many bottles, much water"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Some things we can count one by one: one egg, two eggs. Others we can't count; we measure them: water, rice, money, information, advice, furniture, luggage, homework. These words never take '-s', and never take 'a' or 'an'."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'some' in positive sentences, and when you offer or ask for something: We have some rice. Would you like some chai? Use 'any' with 'not' and in most questions: There isn't any milk. Do you have any questions?"
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "some / any + eggs, rotis (we count them) or rice, milk (we don't) → We have some rice, but we don't have any eggs."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "Use 'many' for things you can count and 'much' for things you can't count, mostly with 'not' and in questions: not many people, not much time. 'A lot of' works with both, and it sounds natural in positive sentences: a lot of friends, a lot of fun."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "Ask 'How many' for a number of things (How many rotis?) and 'How much' for an amount or a price (How much rice? How much is this?). For a small number, say 'a few' (a few friends). For a small amount, say 'a little' (a little salt)."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "many / a few / How many + eggs, people, rupees → How many people are coming to the party?"
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "much / a little / How much + water, time, money → I don't have much time today."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "There isn't any milk in the fridge."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Can I have some water, please?"
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "How much money do you need for the trip?"
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "A few friends came, and we had a lot of fun."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't add '-s' to 'information', 'advice', 'luggage', 'furniture' or 'homework'. Say 'some information', not 'some informations'. For one, say 'a piece of advice'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "People can be counted, so say 'many people' or 'a lot of people', not 'much people'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "We have ___ eggs, so let's make an omelette.",
+   "options": [
+    "any",
+    "some",
+    "much"
+   ],
+   "answer": "B",
+   "why": "This is a positive sentence about eggs we have, so we use 'some': 'some eggs'.",
+   "wrong": {
+    "A": "'any' is for 'not' sentences and questions. This sentence says we have eggs.",
+    "C": "'much' goes with things we can't count, like milk. Eggs can be counted."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "There isn't ___ milk left for chai.",
+   "options": [
+    "some",
+    "many",
+    "any"
+   ],
+   "answer": "C",
+   "why": "'Isn't' makes this a 'not' sentence, so we use 'any': There isn't any milk.",
+   "wrong": {
+    "A": "'some' is for positive sentences. With 'isn't', say 'any'.",
+    "B": "'many' is for things we count, like cups. Milk can't be counted one by one."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "How ___ rotis do you want for dinner?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "B",
+   "why": "Rotis can be counted (one roti, two rotis), so we ask 'How many'.",
+   "wrong": {
+    "A": "'How much' is for things we can't count, like rice or dal. Rotis can be counted."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Add ___ salt to the dal, not too much.",
+   "options": [
+    "a few",
+    "a little",
+    "many"
+   ],
+   "answer": "B",
+   "why": "Salt can't be counted one by one, so a small amount of it is 'a little salt'.",
+   "wrong": {
+    "A": "'a few' is for things we count, like 'a few chillies'. Salt is measured, not counted.",
+    "C": "'many' is for things we count. Salt can't be counted one by one."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Mummy bought much vegetables at the market today.",
+   "options": [
+    "bought",
+    "much",
+    "vegetables",
+    "market"
+   ],
+   "answer": "B",
+   "why": "Vegetables can be counted, so 'much' doesn't fit. Say 'a lot of vegetables' or 'many vegetables'.",
+   "wrong": {
+    "A": "'bought' is fine: it happened earlier today. Look at the word before 'vegetables'.",
+    "C": "'vegetables' is fine: we count them. Check the word before it.",
+    "D": "'market' is fine: it says where. Look at the word before 'vegetables'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Can I have ___ water, please? I'm very thirsty.",
+   "options": [
+    "some",
+    "any",
+    "many"
+   ],
+   "answer": "A",
+   "why": "This is a polite request for something you want, so we use 'some', even in a question.",
+   "wrong": {
+    "B": "'any' is for most questions, but when we ask for something politely, we say 'some'.",
+    "C": "'many' is for things we can count. Water can't be counted one by one."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We need a little onions and a few ghee.",
+    "We need a few onions and a little ghee.",
+    "We need a few onions and a few ghee."
+   ],
+   "answer": "B",
+   "why": "Onions can be counted, so 'a few onions'. Ghee can't be counted, so 'a little ghee'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count, but onions can be counted: 'a few onions'.",
+    "C": "'a few' is for things we count. Ghee is measured, not counted: 'a little ghee'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which of these words can we count (one, two, three)?",
+   "options": [
+    "tomato",
+    "rice",
+    "flour",
+    "oil"
+   ],
+   "answer": "A",
+   "why": "We can say one tomato, two tomatoes, so 'tomato' can be counted.",
+   "wrong": {
+    "B": "Rice is measured in cups or kilos. We don't say 'two rices'.",
+    "C": "Flour is measured, not counted. We don't say 'two flours'.",
+    "D": "Oil is measured in litres or spoons. We don't say 'two oils' here."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I don't have ___ apps for editing photos.",
+   "options": [
+    "any",
+    "some",
+    "much"
+   ],
+   "answer": "A",
+   "why": "'Don't' makes this a 'not' sentence, so we use 'any': I don't have any apps.",
+   "wrong": {
+    "B": "'some' is for positive sentences. After 'don't', use 'any'.",
+    "C": "'much' is for things we can't count. Apps can be counted: one app, two apps."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "How ___ storage is left on your phone?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "Storage is an amount, not separate things we count, so we ask 'How much'.",
+   "wrong": {
+    "B": "'How many' is for things we count, like photos. Storage is an amount."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Are there ___ bugs in the new version of the app?",
+   "options": [
+    "much",
+    "a",
+    "any"
+   ],
+   "answer": "C",
+   "why": "This is a question about bugs, which we can count, so we use 'any': Are there any bugs?",
+   "wrong": {
+    "A": "'much' is for things we can't count. Bugs can be counted: one bug, two bugs.",
+    "B": "'a' is for one thing, but 'Are there' and 'bugs' mean more than one."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? My laptop has a lot of softwares for coding.",
+   "options": [
+    "laptop",
+    "has",
+    "lot",
+    "softwares"
+   ],
+   "answer": "D",
+   "why": "Software can't be counted, so it never takes '-s': 'a lot of software'.",
+   "wrong": {
+    "A": "'laptop' is fine: it's one thing. Look at the word after 'a lot of'.",
+    "B": "'has' is fine for one laptop. Check the word after 'a lot of'.",
+    "C": "'a lot of' is fine: it works with any kind of word. Look at the next word."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "This AI tool gives ___ useful information about crops.",
+   "options": [
+    "an",
+    "some",
+    "many"
+   ],
+   "answer": "B",
+   "why": "'Information' can't be counted, so it can't take 'an'. In a positive sentence, say 'some information'.",
+   "wrong": {
+    "A": "'an' means one thing we can count. Information can't be counted.",
+    "C": "'many' is for things we count. Information isn't counted one by one."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We got a lot of feedbacks on our app.",
+    "We got many feedback on our app.",
+    "We got a lot of feedback on our app."
+   ],
+   "answer": "C",
+   "why": "Feedback can't be counted, so it has no '-s'. 'A lot of' works with it: 'a lot of feedback'.",
+   "wrong": {
+    "A": "Feedback has no plural in English. Say 'a lot of feedback', without '-s'.",
+    "B": "'many' is for things we count. Feedback can't be counted, so say 'a lot of'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "There aren't ___ good apps for learning Bhojpuri.",
+   "options": [
+    "much",
+    "a little",
+    "many"
+   ],
+   "answer": "C",
+   "why": "Apps can be counted, so in a 'not' sentence we use 'many': 'not many good apps'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. Apps can be counted.",
+    "B": "'a little' is for things we can't count. Apps are counted one by one."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? How much hours do you spend on your phone every day?",
+   "options": [
+    "much",
+    "hours",
+    "spend",
+    "phone"
+   ],
+   "answer": "A",
+   "why": "Hours can be counted (one hour, two hours), so we ask 'How many hours'.",
+   "wrong": {
+    "B": "'hours' is fine: we count hours. Look at the word before it.",
+    "C": "'spend' is fine after 'do you'. Look at the word before 'hours'.",
+    "D": "'phone' is fine. Check the word right after 'How'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I have ___ experience in sales and marketing.",
+   "options": [
+    "any",
+    "many",
+    "some"
+   ],
+   "answer": "C",
+   "why": "This is a positive sentence, and 'experience' here is an amount, so we say 'some experience'.",
+   "wrong": {
+    "A": "'any' is for 'not' sentences and questions. This sentence says you have experience.",
+    "B": "'many' is for things we count. Experience here is an amount, not counted."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Do you have ___ questions for us?",
+   "options": [
+    "any",
+    "much",
+    "a"
+   ],
+   "answer": "A",
+   "why": "This is a question, and questions can be counted, so we ask with 'any': 'any questions'?",
+   "wrong": {
+    "B": "'much' is for things we can't count. Questions can be counted.",
+    "C": "'a' is for one thing, but 'questions' has '-s': more than one."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My teacher gave me a good advice for the interview.",
+    "My teacher gave me some good advice for the interview.",
+    "My teacher gave me some good advices for the interview."
+   ],
+   "answer": "B",
+   "why": "Advice can't be counted, so it takes no 'a' and no '-s': 'some good advice'.",
+   "wrong": {
+    "A": "'a' is for one thing we count. Advice can't be counted: 'some advice', or 'a piece of advice'.",
+    "C": "Advice has no plural in English. Say 'some advice', without '-s'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "How ___ candidates came for the group discussion?",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": "A",
+   "why": "Candidates can be counted (one candidate, two candidates), so we ask 'How many'.",
+   "wrong": {
+    "B": "'How much' is for things we can't count, like time. Candidates are people we count."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? I don't have much informations about the company yet.",
+   "options": [
+    "don't",
+    "much",
+    "informations",
+    "company"
+   ],
+   "answer": "C",
+   "why": "'Information' can't be counted, so it never takes '-s': 'much information'.",
+   "wrong": {
+    "A": "'don't' is fine with 'I'. Look at the word after 'much'.",
+    "B": "'much' is fine: it goes with things we can't count. Look at the next word.",
+    "D": "'company' is fine. Check the word after 'much'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "The interviewer asked me ___ questions about my college projects.",
+   "options": [
+    "a little",
+    "a few",
+    "much"
+   ],
+   "answer": "B",
+   "why": "Questions can be counted, so a small number of them is 'a few questions'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count, like time. Questions can be counted.",
+    "C": "'much' is for things we can't count. Questions can be counted one by one."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There weren't much people at the job fair.",
+    "There weren't many peoples at the job fair.",
+    "There weren't many people at the job fair."
+   ],
+   "answer": "C",
+   "why": "'People' means more than one person, and we can count them, so we say 'many people'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. People can be counted: 'many people'.",
+    "B": "'People' already means more than one person, so it doesn't take '-s'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which one fits both places? 'In this job I will learn ... skills and gain ... experience.'",
+   "options": [
+    "a lot of",
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "Skills can be counted and experience here can't. 'A lot of' works with both, so it fits both blanks.",
+   "wrong": {
+    "B": "'much' fits 'experience', but skills can be counted, so 'much skills' doesn't work.",
+    "C": "'many' fits 'skills', but experience here can't be counted, so 'many experience' doesn't work."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The scientist added ___ drops of acid to the test tube.",
+   "options": [
+    "a little",
+    "a few",
+    "much"
+   ],
+   "answer": "B",
+   "why": "Drops can be counted (one drop, two drops), so a small number of them is 'a few drops'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Drops are counted: 'a few'.",
+    "C": "'much' is for things we can't count. Drops can be counted one by one."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "How ___ planets are there in our solar system?",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": "A",
+   "why": "Planets can be counted (one planet, eight planets), so we ask 'How many'.",
+   "wrong": {
+    "B": "'How much' is for things we can't count, like water. Planets can be counted."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "There isn't ___ oxygen on the Moon for us to breathe.",
+   "options": [
+    "some",
+    "any",
+    "many"
+   ],
+   "answer": "B",
+   "why": "'Isn't' makes this a 'not' sentence, so we use 'any': There isn't any oxygen.",
+   "wrong": {
+    "A": "'some' is for positive sentences. With 'isn't', say 'any'.",
+    "C": "'many' is for things we count. Oxygen is a gas: it can't be counted one by one."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our teacher gave us a lot of homeworks on plants.",
+   "options": [
+    "teacher",
+    "gave",
+    "lot",
+    "homeworks"
+   ],
+   "answer": "D",
+   "why": "Homework can't be counted, so it never takes '-s': 'a lot of homework'.",
+   "wrong": {
+    "A": "'teacher' is fine: she is the one who gave it. Look at the word after 'a lot of'.",
+    "B": "'gave' is fine: it's a finished action. Check the word after 'a lot of'.",
+    "C": "'a lot of' is fine: it works with any kind of word. Look at the next word."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "We did ___ experiments with magnets in the lab today.",
+   "options": [
+    "any",
+    "much",
+    "some"
+   ],
+   "answer": "C",
+   "why": "This is a positive sentence about experiments, so we use 'some': 'some experiments'.",
+   "wrong": {
+    "A": "'any' is for 'not' sentences and questions. This sentence says we did experiments.",
+    "B": "'much' is for things we can't count. Experiments can be counted."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "How ___ rain did Mumbai get this July?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "Rain here is an amount of water, not separate things, so we ask 'How much'.",
+   "wrong": {
+    "B": "'How many' is for things we count, like days. Rain is measured, not counted."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did the rover find any waters on Mars?",
+    "Did the rover find any water on Mars?",
+    "Did the rover find many water on Mars?"
+   ],
+   "answer": "B",
+   "why": "In a question we use 'any', and water can't be counted, so it takes no '-s': 'any water'.",
+   "wrong": {
+    "A": "Water can't be counted, so it doesn't take '-s' here: 'any water'.",
+    "C": "'many' is for things we count. Water can't be counted one by one."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word can't be counted?",
+   "options": [
+    "electricity",
+    "star",
+    "battery",
+    "planet"
+   ],
+   "answer": "A",
+   "why": "Electricity is an amount of power, not separate things, so we can't say 'two electricities'.",
+   "wrong": {
+    "B": "'star' can be counted: one star, two stars.",
+    "C": "'battery' can be counted: one battery, two batteries.",
+    "D": "'planet' can be counted: one planet, eight planets."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our team scored ___ runs in the last over.",
+   "options": [
+    "much",
+    "a lot of",
+    "a little"
+   ],
+   "answer": "B",
+   "why": "Runs can be counted, and 'a lot of' works in positive sentences: 'a lot of runs'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. Runs can be counted: one run, two runs.",
+    "C": "'a little' is for things we can't count. Runs are counted one by one."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "How ___ wickets did the spinner take yesterday?",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": "A",
+   "why": "Wickets can be counted (one wicket, two wickets), so we ask 'How many'.",
+   "wrong": {
+    "B": "'How much' is for things we can't count. Wickets can be counted."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "We didn't buy ___ tickets for the IPL final.",
+   "options": [
+    "some",
+    "much",
+    "any"
+   ],
+   "answer": "C",
+   "why": "'Didn't' makes this a 'not' sentence, so we use 'any': We didn't buy any tickets.",
+   "wrong": {
+    "A": "'some' is for positive sentences. After 'didn't', use 'any'.",
+    "B": "'much' is for things we can't count. Tickets can be counted."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? There were much fans outside the stadium after the match.",
+   "options": [
+    "were",
+    "much",
+    "fans",
+    "stadium"
+   ],
+   "answer": "B",
+   "why": "Fans can be counted, so 'much' doesn't fit. Say 'many fans' or 'a lot of fans'.",
+   "wrong": {
+    "A": "'were' is fine: fans are more than one. Look at the word before 'fans'.",
+    "C": "'fans' is fine: we count fans. Check the word before it.",
+    "D": "'stadium' is fine: it says where. Look at the word before 'fans'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The groundsman needs ___ time to dry the pitch after the rain.",
+   "options": [
+    "a few",
+    "a little",
+    "many"
+   ],
+   "answer": "B",
+   "why": "Time here is an amount we can't count, so a small amount of it is 'a little time'.",
+   "wrong": {
+    "A": "'a few' is for things we count, like 'a few overs'. Time here is an amount.",
+    "C": "'many' is for things we count. Time here is an amount we can't count."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Is there ___ news about the injured bowler?",
+   "options": [
+    "many",
+    "a",
+    "any"
+   ],
+   "answer": "C",
+   "why": "This is a question, and news can't be counted, so we ask with 'any': 'any news'.",
+   "wrong": {
+    "A": "'many' is for things we count. News can't be counted, even though it ends in 's'.",
+    "B": "News can't be counted, so it can't take 'a'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The academy has a lot of new cricket equipment.",
+    "The academy has a lot of new cricket equipments.",
+    "The academy has many new cricket equipment."
+   ],
+   "answer": "A",
+   "why": "Equipment means bats, pads and so on together. It can't be counted, so no '-s': 'a lot of equipment'.",
+   "wrong": {
+    "B": "Equipment has no plural in English. Say 'a lot of equipment', without '-s'.",
+    "C": "'many' is for things we count. Equipment can't be counted, so say 'a lot of'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which question asks about an amount that can't be counted?",
+   "options": [
+    "How many sixes did he hit?",
+    "How much practice does a fast bowler need?",
+    "How many players are in a team?"
+   ],
+   "answer": "B",
+   "why": "Practice is an amount, not separate things, so we ask 'How much practice'.",
+   "wrong": {
+    "A": "Sixes can be counted, so this asks 'How many': it's about a number.",
+    "C": "Players can be counted, so this asks 'How many': it's about a number."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I have ___ homework to finish before class tomorrow.",
+   "options": [
+    "many",
+    "a few",
+    "some"
+   ],
+   "answer": "C",
+   "why": "Homework can't be counted, and this is a positive sentence, so we say 'some homework'.",
+   "wrong": {
+    "A": "'many' is for things we count. Homework can't be counted one by one.",
+    "B": "'a few' is for things we count. Homework can't be counted."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "There aren't ___ students in the library on Sundays.",
+   "options": [
+    "much",
+    "a little",
+    "many"
+   ],
+   "answer": "C",
+   "why": "Students can be counted, so in a 'not' sentence we use 'many': 'not many students'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. Students can be counted.",
+    "B": "'a little' is for things we can't count. Students are counted one by one."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? Riya has much assignments to submit this week.",
+   "options": [
+    "has",
+    "much",
+    "assignments",
+    "submit"
+   ],
+   "answer": "B",
+   "why": "Assignments can be counted, so 'much' doesn't fit. Say 'a lot of assignments'.",
+   "wrong": {
+    "A": "'has' is fine for Riya, one person. Look at the word before 'assignments'.",
+    "C": "'assignments' is fine: we count them. Check the word before it.",
+    "D": "'submit' is fine after 'to'. Look at the word before 'assignments'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "How ___ does the hostel charge for a month?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "When we ask about a price or an amount of money, we say 'How much'.",
+   "wrong": {
+    "B": "'How many' is for counting things, like rooms. For a price, say 'How much'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The new hostel rooms have a lot of furniture.",
+    "The new hostel rooms have a lot of furnitures.",
+    "The new hostel rooms have many furniture."
+   ],
+   "answer": "A",
+   "why": "Furniture means beds, tables and chairs together. It can't be counted, so it has no '-s'.",
+   "wrong": {
+    "B": "Furniture has no plural in English. Say 'a lot of furniture', without '-s'.",
+    "C": "'many' is for things we count. Furniture can't be counted, so say 'a lot of'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Did you make ___ new friends at the college fest?",
+   "options": [
+    "much",
+    "any",
+    "a"
+   ],
+   "answer": "B",
+   "why": "This is a question about friends, which we can count, so we ask with 'any': 'any new friends'?",
+   "wrong": {
+    "A": "'much' is for things we can't count. Friends can be counted.",
+    "C": "'a' is for one thing, but 'friends' has '-s': more than one."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Only ___ students passed the tough Physics exam, so the teacher was worried.",
+   "options": [
+    "a little",
+    "much",
+    "a few"
+   ],
+   "answer": "C",
+   "why": "Students can be counted, so a small number of them is 'a few': 'only a few students'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Students can be counted.",
+    "B": "'much' is for things we can't count. Students are counted one by one."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? We had a lot of fun at the fest, but there wasn't some food left.",
+   "options": [
+    "lot",
+    "fun",
+    "wasn't",
+    "some"
+   ],
+   "answer": "D",
+   "why": "After 'wasn't', this is a 'not' sentence, so we use 'any': there wasn't any food left.",
+   "wrong": {
+    "A": "'a lot of fun' is fine: 'a lot of' works with 'fun'. Look at the end of the sentence.",
+    "B": "'fun' is fine: it can't be counted, so it has no '-s'. Look after 'wasn't'.",
+    "C": "'wasn't' is fine for food, which is one amount. Check the word after it."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "We have ___ meetings today, so I'll be busy.",
+   "options": [
+    "much",
+    "a lot of",
+    "a little"
+   ],
+   "answer": "B",
+   "why": "Meetings can be counted, and 'a lot of' works in positive sentences: 'a lot of meetings'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. Meetings can be counted.",
+    "C": "'a little' is for things we can't count. Meetings are counted one by one."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "I don't have ___ time to check my emails now.",
+   "options": [
+    "many",
+    "a few",
+    "much"
+   ],
+   "answer": "C",
+   "why": "Time here can't be counted, and this is a 'not' sentence, so we say 'much': 'not much time'.",
+   "wrong": {
+    "A": "'many' is for things we count, like emails. Time here can't be counted.",
+    "B": "'a few' is for things we count. Time here is an amount."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please bring ___ photos for your ID card.",
+   "options": [
+    "some",
+    "any",
+    "much"
+   ],
+   "answer": "A",
+   "why": "This is a positive request about photos, so we use 'some': 'some photos'.",
+   "wrong": {
+    "B": "'any' is for 'not' sentences and questions. This sentence asks you to bring photos.",
+    "C": "'much' is for things we can't count. Photos can be counted."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? I have a lot of works to finish before the deadline.",
+   "options": [
+    "have",
+    "lot",
+    "works",
+    "deadline"
+   ],
+   "answer": "C",
+   "why": "'Work' meaning tasks to do can't be counted, so it has no '-s': 'a lot of work'.",
+   "wrong": {
+    "A": "'have' is fine with 'I'. Look at the word after 'a lot of'.",
+    "B": "'a lot of' is fine: it works with any kind of word. Look at the next word.",
+    "D": "'deadline' is fine: it's one date. Check the word after 'a lot of'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "How ___ emails do you get every day?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "B",
+   "why": "Emails can be counted (one email, two emails), so we ask 'How many'.",
+   "wrong": {
+    "A": "'How much' is for things we can't count. Emails can be counted."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Can I get ___ help with this Excel sheet, please?",
+   "options": [
+    "some",
+    "many",
+    "a few"
+   ],
+   "answer": "A",
+   "why": "This is a polite request, so we use 'some', and help can't be counted: 'some help'.",
+   "wrong": {
+    "B": "'many' is for things we count. Help can't be counted.",
+    "C": "'a few' is for things we count. Help is an amount."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "There aren't much traffic on the way to the office today.",
+    "There isn't much traffic on the way to the office today.",
+    "There isn't many traffic on the way to the office today."
+   ],
+   "answer": "B",
+   "why": "Traffic can't be counted, so it takes 'isn't' and 'much': There isn't much traffic.",
+   "wrong": {
+    "A": "Traffic can't be counted, so it works like one thing: 'isn't', not 'aren't'.",
+    "C": "'many' is for things we count, like cars. Traffic can't be counted."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Your manager asks, 'How much leave do you have left?' Which answer is correct?",
+   "options": [
+    "Only a little days.",
+    "Only a few day.",
+    "Only a few days."
+   ],
+   "answer": "C",
+   "why": "Days can be counted, so a small number of them is 'a few days'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Days can be counted.",
+    "B": "'a few' means more than one, so the word after it needs '-s': 'days'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Would you like ___ popcorn before the film starts?",
+   "options": [
+    "some",
+    "many",
+    "a few"
+   ],
+   "answer": "A",
+   "why": "This is an offer, and popcorn here is an amount, so we use 'some': Would you like some popcorn?",
+   "wrong": {
+    "B": "'many' is for things we count. Popcorn here is an amount we don't count.",
+    "C": "'a few' is for things we count. Popcorn here is an amount."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "How ___ did the concert tickets cost?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "When we ask about a price, we say 'How much': How much did they cost?",
+   "wrong": {
+    "B": "'How many' is for counting things, like tickets. For a price, say 'How much'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? There aren't some good films in the cinema this week.",
+   "options": [
+    "aren't",
+    "some",
+    "good",
+    "films"
+   ],
+   "answer": "B",
+   "why": "'Aren't' makes this a 'not' sentence, so we use 'any': There aren't any good films.",
+   "wrong": {
+    "A": "'aren't' is fine: films are more than one. Look at the word after it.",
+    "C": "'good' is fine: it describes the films. Look at the word before it.",
+    "D": "'films' is fine: we count films. Check the word after 'aren't'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My brother has downloaded ___ music on his phone.",
+   "options": [
+    "many",
+    "a few",
+    "a lot of"
+   ],
+   "answer": "C",
+   "why": "Music can't be counted, and 'a lot of' works with it in positive sentences: 'a lot of music'.",
+   "wrong": {
+    "A": "'many' is for things we count, like songs. Music isn't counted one by one.",
+    "B": "'a few' is for things we count, like 'a few songs'. Music can't be counted."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The director needs ___ more actors for the dance scene.",
+   "options": [
+    "a little",
+    "a few",
+    "much"
+   ],
+   "answer": "B",
+   "why": "Actors can be counted, so a small number of them is 'a few': 'a few more actors'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Actors can be counted.",
+    "C": "'much' is for things we can't count. Actors are counted one by one."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Have you heard any newses about the release date?",
+    "Have you heard a news about the release date?",
+    "Have you heard any news about the release date?"
+   ],
+   "answer": "C",
+   "why": "News can't be counted, even though it ends in 's', so it takes no 'a' and no extra '-s': 'any news'.",
+   "wrong": {
+    "A": "News already ends in 's', and it can't be counted, so it never takes another '-s'.",
+    "B": "News can't be counted, so it can't take 'a'. Say 'any news'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Not ___ people came to the first show, but the second show was full.",
+   "options": [
+    "much",
+    "many",
+    "a little"
+   ],
+   "answer": "B",
+   "why": "People can be counted, so 'not' with a number of them is 'not many': Not many people.",
+   "wrong": {
+    "A": "'much' is for things we can't count. People can be counted: 'many people'.",
+    "C": "'a little' is for things we can't count. People are counted one by one."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which one fits both places? 'Meena played ... old songs and made ... chai for her friends.'",
+   "options": [
+    "many",
+    "some",
+    "much"
+   ],
+   "answer": "B",
+   "why": "Songs can be counted and chai can't. In a positive sentence, 'some' works with both.",
+   "wrong": {
+    "A": "'many' fits 'songs', but chai can't be counted, so 'many chai' doesn't work.",
+    "C": "'much' fits 'chai' in 'not' sentences, but songs can be counted: 'much songs' doesn't work."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have two luggages for the train.",
+    "I have two luggage for the train.",
+    "I have two bags for the train."
+   ],
+   "answer": "C",
+   "why": "Luggage can't be counted, so we can't say 'two luggages'. Bags can be counted: 'two bags'.",
+   "wrong": {
+    "A": "Luggage has no plural. To count, use 'bags': 'two bags'.",
+    "B": "Luggage can't be counted with a number. Say 'two bags', or 'some luggage'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Are there ___ trains to Shimla after 8 p.m.?",
+   "options": [
+    "much",
+    "a",
+    "any"
+   ],
+   "answer": "C",
+   "why": "This is a question about trains, which we can count, so we ask with 'any': 'any trains'?",
+   "wrong": {
+    "A": "'much' is for things we can't count. Trains can be counted.",
+    "B": "'a' is for one thing, but 'Are there' and 'trains' mean more than one."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We packed ___ snacks for the long bus ride.",
+   "options": [
+    "any",
+    "some",
+    "much"
+   ],
+   "answer": "B",
+   "why": "This is a positive sentence about snacks, so we use 'some': 'some snacks'.",
+   "wrong": {
+    "A": "'any' is for 'not' sentences and questions. This sentence says we packed snacks.",
+    "C": "'much' is for things we can't count. Snacks can be counted."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "How ___ luggage can I take on the flight?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "Luggage can't be counted, so we ask about the amount: 'How much luggage'?",
+   "wrong": {
+    "B": "'How many' is for things we count, like bags. Luggage can't be counted."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? There isn't many space in the bus for our bags.",
+   "options": [
+    "isn't",
+    "many",
+    "space",
+    "bags"
+   ],
+   "answer": "B",
+   "why": "Space here means room, which can't be counted, so we say 'isn't much space'.",
+   "wrong": {
+    "A": "'isn't' is fine: space is one amount. Look at the word after it.",
+    "C": "'space' is fine: here it means room. Check the word before it.",
+    "D": "'bags' is fine: we count bags. Look at the word before 'space'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "We spent ___ days in Kerala and then went to Goa.",
+   "options": [
+    "a little",
+    "a few",
+    "much"
+   ],
+   "answer": "B",
+   "why": "Days can be counted, so a small number of them is 'a few days'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Days can be counted.",
+    "C": "'much' is for things we can't count. Days are counted one by one."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The hill station has beautiful sceneries.",
+    "The hill station has a beautiful scenery.",
+    "The hill station has beautiful scenery."
+   ],
+   "answer": "C",
+   "why": "Scenery means all the views together. It can't be counted, so it takes no '-s' and no 'a'.",
+   "wrong": {
+    "A": "Scenery means all the views together, and it can't be counted, so no '-s'.",
+    "B": "Scenery can't be counted, so it can't take 'a'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which question is correct?",
+   "options": [
+    "How much money do we need for the trip?",
+    "How many money do we need for the trip?",
+    "How much rupees do we need for the trip?"
+   ],
+   "answer": "A",
+   "why": "We count rupees, but money is an amount that can't be counted, so we ask 'How much money'.",
+   "wrong": {
+    "B": "'How many' is for things we count. Money is an amount, so say 'How much'.",
+    "C": "Rupees can be counted, so it would be 'How many rupees'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I don't have ___ money left in my wallet.",
+   "options": [
+    "some",
+    "any",
+    "many"
+   ],
+   "answer": "B",
+   "why": "'Don't' makes this a 'not' sentence, so we use 'any': I don't have any money.",
+   "wrong": {
+    "A": "'some' is for positive sentences. After 'don't', use 'any'.",
+    "C": "'many' is for things we count, like coins. Money can't be counted."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "How ___ is this kurta?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "A",
+   "why": "When we ask about a price, we say 'How much': How much is this kurta?",
+   "wrong": {
+    "B": "'How many' is for counting things. For a price, say 'How much'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Before Diwali, there are ___ shops selling diyas in our market.",
+   "options": [
+    "much",
+    "a little",
+    "a lot of"
+   ],
+   "answer": "C",
+   "why": "Shops can be counted, and 'a lot of' works in positive sentences: 'a lot of shops'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. Shops can be counted.",
+    "B": "'a little' is for things we can't count. Shops are counted one by one."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? My sister bought some silver jewelleries at the fair.",
+   "options": [
+    "bought",
+    "some",
+    "silver",
+    "jewelleries"
+   ],
+   "answer": "D",
+   "why": "Jewellery means rings, chains and so on together. It can't be counted: 'some silver jewellery'.",
+   "wrong": {
+    "A": "'bought' is fine: it's a finished action. Look at the last word before 'at'.",
+    "B": "'some' is fine in a positive sentence. Look at the word after 'silver'.",
+    "C": "'silver' is fine: it says what kind. Check the word after it."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "I have only ___ coins in my piggy bank.",
+   "options": [
+    "a little",
+    "much",
+    "a few"
+   ],
+   "answer": "C",
+   "why": "Coins can be counted, so a small number of them is 'a few coins'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Coins can be counted.",
+    "B": "'much' is for things we can't count. Coins are counted one by one."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Did the shopkeeper give you ___ change?",
+   "options": [
+    "any",
+    "many",
+    "a"
+   ],
+   "answer": "A",
+   "why": "This is a question, and change (money back) can't be counted, so we ask with 'any': 'any change'?",
+   "wrong": {
+    "B": "'many' is for things we count. Change, the money you get back, can't be counted.",
+    "C": "Change here means money you get back. It can't be counted, so it can't take 'a'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We don't have many money, but we have a lot of ideas.",
+    "We don't have much money, but we have a lot of ideas.",
+    "We don't have much money, but we have much ideas."
+   ],
+   "answer": "B",
+   "why": "Money can't be counted, so 'not much money'. Ideas can be counted, and 'a lot of' fits positive sentences.",
+   "wrong": {
+    "A": "'many' is for things we count. Money is an amount: 'not much money'.",
+    "C": "'much' is for things we can't count. Ideas can be counted: 'a lot of ideas'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "The shopkeeper asks, 'How many?' What is he asking about?",
+   "options": [
+    "the price of the rice",
+    "the amount of oil",
+    "the number of packets"
+   ],
+   "answer": "C",
+   "why": "'How many' asks about a number of things we can count, like packets.",
+   "wrong": {
+    "A": "For a price, he would ask 'How much?', not 'How many?'",
+    "B": "Oil can't be counted, so he would ask 'How much oil?'"
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Drink ___ water after your run.",
+   "options": [
+    "many",
+    "a few",
+    "some"
+   ],
+   "answer": "C",
+   "why": "Water can't be counted, and this is a positive sentence, so we say 'some water'.",
+   "wrong": {
+    "A": "'many' is for things we count. Water can't be counted one by one.",
+    "B": "'a few' is for things we count, like glasses. Water is an amount."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "How ___ push-ups can you do?",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": "A",
+   "why": "Push-ups can be counted (one push-up, ten push-ups), so we ask 'How many'.",
+   "wrong": {
+    "B": "'How much' is for things we can't count. Push-ups can be counted."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I don't eat ___ sweets during the week.",
+   "options": [
+    "much",
+    "a little",
+    "many"
+   ],
+   "answer": "C",
+   "why": "Sweets can be counted, so in a 'not' sentence we use 'many': 'not many sweets'.",
+   "wrong": {
+    "A": "'much' is for things we can't count. Sweets can be counted.",
+    "B": "'a little' is for things we can't count. Sweets are counted one by one."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The doctor gave me an advice about my sleep.",
+   "options": [
+    "doctor",
+    "gave",
+    "an",
+    "sleep"
+   ],
+   "answer": "C",
+   "why": "Advice can't be counted, so it can't take 'an'. Say 'some advice' or 'a piece of advice'.",
+   "wrong": {
+    "A": "'doctor' is fine: he is the one who gave it. Look at the word before 'advice'.",
+    "B": "'gave' is fine: it's a finished action. Look at the word before 'advice'.",
+    "D": "'sleep' is fine. Check the small word before 'advice'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Add ___ honey to warm water for your sore throat.",
+   "options": [
+    "a few",
+    "a little",
+    "many"
+   ],
+   "answer": "B",
+   "why": "Honey can't be counted, so a small amount of it is 'a little honey'.",
+   "wrong": {
+    "A": "'a few' is for things we count. Honey is measured, not counted.",
+    "C": "'many' is for things we count. Honey can't be counted one by one."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Is there ___ sugar in this energy drink?",
+   "options": [
+    "many",
+    "a",
+    "any"
+   ],
+   "answer": "C",
+   "why": "This is a question, and sugar can't be counted, so we ask with 'any': 'any sugar'?",
+   "wrong": {
+    "A": "'many' is for things we count. Sugar can't be counted one by one.",
+    "B": "Sugar can't be counted, so it can't take 'a'. Ask with 'any'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How many calories are there in one samosa?",
+    "How much calories are there in one samosa?",
+    "How many calorie are there in one samosa?"
+   ],
+   "answer": "A",
+   "why": "Calories can be counted, so we ask 'How many', and the word takes '-s': 'How many calories'.",
+   "wrong": {
+    "B": "'How much' is for things we can't count. Calories can be counted.",
+    "C": "After 'How many', the word needs '-s', because it means more than one: 'calories'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I sleep only a little hours, so I feel tired.",
+    "I sleep only a few hours, so I feel tired.",
+    "I sleep only a few hour, so I feel tired."
+   ],
+   "answer": "B",
+   "why": "Hours can be counted, so a small number of them is 'a few hours', with '-s'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Hours can be counted.",
+    "C": "'a few' means more than one, so the word after it needs '-s': 'hours'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My grandfather has ___ cows and two goats.",
+   "options": [
+    "any",
+    "much",
+    "some"
+   ],
+   "answer": "C",
+   "why": "This is a positive sentence about cows, so we use 'some': 'some cows'.",
+   "wrong": {
+    "A": "'any' is for 'not' sentences and questions. This sentence says he has cows.",
+    "B": "'much' is for things we can't count. Cows can be counted."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There wasn't ___ rain in our village this July.",
+   "options": [
+    "some",
+    "any",
+    "many"
+   ],
+   "answer": "B",
+   "why": "'Wasn't' makes this a 'not' sentence, so we use 'any': There wasn't any rain.",
+   "wrong": {
+    "A": "'some' is for positive sentences. With 'wasn't', say 'any'.",
+    "C": "'many' is for things we count, like days. Rain can't be counted."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "How ___ wheat did you sell at the mandi?",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": "B",
+   "why": "Wheat is measured in kilos or quintals, not counted grain by grain, so we ask 'How much'.",
+   "wrong": {
+    "A": "'How many' is for things we count, like sacks. Wheat is measured in kilos."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our village doesn't have some doctors, only one nurse.",
+   "options": [
+    "doesn't",
+    "have",
+    "some",
+    "doctors"
+   ],
+   "answer": "C",
+   "why": "'Doesn't' makes this a 'not' sentence, so we use 'any': 'doesn't have any doctors'.",
+   "wrong": {
+    "A": "'doesn't' is fine: our village is one place. Look at the word after 'have'.",
+    "B": "'have' is fine after 'doesn't'. Check the next word.",
+    "D": "'doctors' is fine: we count doctors. Look at the word before it."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The tractor needs ___ diesel before we go to the field.",
+   "options": [
+    "a little",
+    "a few",
+    "many"
+   ],
+   "answer": "A",
+   "why": "Diesel can't be counted, so a small amount of it is 'a little diesel'.",
+   "wrong": {
+    "B": "'a few' is for things we count. Diesel is measured in litres.",
+    "C": "'many' is for things we count. Diesel can't be counted one by one."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did the panchayat give any informations about the new well?",
+    "Did the panchayat give any information about the new well?",
+    "Did the panchayat give many information about the new well?"
+   ],
+   "answer": "B",
+   "why": "In a question we use 'any', and information can't be counted, so it takes no '-s'.",
+   "wrong": {
+    "A": "Information has no plural. Say 'any information', without '-s'.",
+    "C": "'many' is for things we count. Information can't be counted."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Not ___ water is left in the village well, so we must save it.",
+   "options": [
+    "many",
+    "a few",
+    "much"
+   ],
+   "answer": "C",
+   "why": "Water can't be counted, so 'not' with an amount of it is 'not much': Not much water.",
+   "wrong": {
+    "A": "'many' is for things we count, like buckets. Water can't be counted.",
+    "B": "'a few' is for things we count. Water is an amount."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word can't be counted with numbers?",
+   "options": [
+    "milk",
+    "goat",
+    "tractor",
+    "farmer"
+   ],
+   "answer": "A",
+   "why": "Milk is measured in litres, not counted, so we can't say 'two milks'.",
+   "wrong": {
+    "B": "'goat' can be counted: one goat, two goats.",
+    "C": "'tractor' can be counted: one tractor, two tractors.",
+    "D": "'farmer' can be counted: one farmer, many farmers."
+   }
+  }
+ ]
+}

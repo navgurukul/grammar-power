@@ -1,0 +1,2062 @@
+{
+ "id": "present-perfect",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use the present perfect when something happened before now and it still matters now, but we don't say when. Riya has finished her homework (so she is free now). I have lost my phone (so I don't have it now). It is also for life experiences: I have seen the sea."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Say 'have' (I, you, we, they) or 'has' (he, she, it, one person), then the third form of the verb, the one that goes after 'have': 'finished', 'played', 'seen'. Many common verbs have a special third form: 'go' → 'gone', 'eat' → 'eaten', 'write' → 'written', 'buy' → 'bought', 'know' → 'known'."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "I / you / we / they + have + finished, eaten, seen → We have seen this film."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "he / she / it / Riya + has + finished, eaten, seen → Riya has finished her homework."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "haven't / hasn't / Have / Has + called, started, been → Has the exam started yet?"
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "'Just' (a moment ago), 'already' (earlier than expected) and 'never' go between 'have' and the third form: I have just made chai. 'Yet' goes at the end of questions and 'not' sentences: Has the bus come yet? To ask about life experience, use 'ever': Have you ever been to Goa?"
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "For something that started in the past and is still true now, add 'for' with a length of time ('for three years') or 'since' with a starting point ('since 2018'). But with a finished time ('yesterday', 'last week', 'in 2020', 'two days ago'), drop 'have' and use the past form: I met him yesterday."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Riya has finished her homework."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "We have lived in Pune since 2015."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Arjun hasn't called me yet."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I have just made chai."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Have you ever been to Shimla?"
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't use the present perfect with a finished time like 'yesterday' or 'last year'. Hindi 'maine dekha hai' makes it tempting, but say 'I saw him yesterday', not 'I have seen him yesterday'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "In Hindi 'se' covers both 'since' and 'for'. Say 'for two years' (a length of time) and 'since 2022' (a starting point), and use 'have': 'I have lived here for two years', not 'I am living here since two years'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya ___ her homework, so now she can watch TV.",
+   "options": [
+    "have finished",
+    "finishing",
+    "has finished",
+    "has finish"
+   ],
+   "answer": "C",
+   "why": "'So now she can watch TV' shows the result now. Riya is she, so use 'has' with the third form: 'has finished'.",
+   "wrong": {
+    "A": "'have' is for I, you, we, they. Riya is one person, so use 'has'.",
+    "B": "'finishing' needs 'is' before it and means right now. The homework is already done.",
+    "D": "After 'has', use the third form of the verb: 'finished', not 'finish'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "We have lived in Delhi ___ 2018.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "in"
+   ],
+   "answer": "A",
+   "why": "2018 is a starting point, and we still live there, so use 'since': 'since 2018'.",
+   "wrong": {
+    "B": "'for' goes with a length of time ('for six years'). 2018 is a starting point.",
+    "C": "'from' needs an end point too ('from 2018 to 2020'). Up to now, use 'since'.",
+    "D": "'in 2018' is one finished time, which goes with lived, not 'have lived'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun has worked at this bank ___ three years.",
+   "options": [
+    "since",
+    "for",
+    "from"
+   ],
+   "answer": "B",
+   "why": "'Three years' is a length of time, so use 'for': 'for three years'.",
+   "wrong": {
+    "A": "In Hindi 'se' covers both, but 'since' needs a starting point, like 'since 2021'.",
+    "C": "'from three years' copies Hindi 'teen saal se'. With a length of time, use 'for'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I haven't finished my project ___.",
+   "options": [
+    "yet",
+    "already",
+    "just",
+    "since"
+   ],
+   "answer": "A",
+   "why": "In a 'not' sentence, 'not up to now' is said with 'yet' at the end: 'haven't finished yet'.",
+   "wrong": {
+    "B": "'already' means earlier than expected and goes in positive sentences: I have already finished.",
+    "C": "'just' means a moment ago and goes before the third form: I have just finished.",
+    "D": "'since' needs a starting point after it ('since Monday'). Nothing follows it here."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Look! The metro has ___ left the station.",
+   "options": [
+    "yet",
+    "ever",
+    "just",
+    "since"
+   ],
+   "answer": "C",
+   "why": "'Look!' shows it happened a moment ago, so use 'just', between 'has' and the third form: 'has just left'.",
+   "wrong": {
+    "A": "'yet' goes at the end of questions and 'not' sentences, not in the middle here.",
+    "B": "'ever' is for questions about life experience: Have you ever been to Goa?",
+    "D": "'since' needs a starting point after it, like 'since 9 a.m.'"
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "She ___ never been to Kerala.",
+   "options": [
+    "have",
+    "is",
+    "was",
+    "has"
+   ],
+   "answer": "D",
+   "why": "This is about her whole life up to now. With she, the present perfect uses 'has': 'has never been'.",
+   "wrong": {
+    "A": "'have' is for I, you, we, they. She is one person, so use 'has'.",
+    "B": "'is' can't go with 'been' here. For life experience, say 'has' never been.",
+    "C": "'was' can't go with 'been' here. For her whole life up to now, say 'has' never been."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "They have ___ a new scooter.",
+   "options": [
+    "bought",
+    "buy",
+    "buyed",
+    "buying"
+   ],
+   "answer": "A",
+   "why": "After 'have', use the third form. 'Buy' has a special third form: 'bought'.",
+   "wrong": {
+    "B": "'buy' is the simple form. After 'have', use the third form: 'bought'.",
+    "C": "'buyed' adds '-ed', but 'buy' is special: 'buy', 'bought', 'bought'.",
+    "D": "'buying' needs 'are' before it ('are buying'). After 'have', use 'bought'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have seen him yesterday.",
+    "I have saw him yesterday.",
+    "I saw him yesterday.",
+    "I seen him yesterday."
+   ],
+   "answer": "C",
+   "why": "'Yesterday' is a finished time, so we use the past form alone, with no 'have': 'saw'.",
+   "wrong": {
+    "A": "'have seen' doesn't go with a finished time like yesterday. Hindi 'dekha hai' makes this tempting.",
+    "B": "'have saw' mixes two forms. And yesterday is a finished time, so drop 'have'.",
+    "D": "'seen' can't stand alone; it needs 'have'. For yesterday, use the past form: 'saw'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She has lived here since five years.",
+    "She lives here since five years.",
+    "She is living here since five years.",
+    "She has lived here for five years."
+   ],
+   "answer": "D",
+   "why": "'Five years' is a length of time up to now, so use 'has lived' with 'for': 'for five years'.",
+   "wrong": {
+    "A": "'since' needs a starting point ('since 2020'). 'Five years' is a length, so use 'for'.",
+    "B": "'lives' is for habits and facts now. For time up to now, use 'has lived' with 'for'.",
+    "C": "'is living since' copies Hindi 'rah rahi hai'. For time up to now, use 'has lived' with 'for'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Priya have already eaten lunch.",
+   "options": [
+    "Priya",
+    "have",
+    "already",
+    "lunch"
+   ],
+   "answer": "B",
+   "why": "Priya is one person (she), so the present perfect needs 'has', not 'have': 'has already eaten'.",
+   "wrong": {
+    "A": "'Priya' is fine: she is the one who ate. Look at the word after her name.",
+    "C": "'already' is fine and in the right place, before eaten. Check 'have'.",
+    "D": "'lunch' is fine: it is what she ate. Look at the word after 'Priya'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? We have knew him since 2010.",
+   "options": [
+    "We",
+    "have",
+    "knew",
+    "since"
+   ],
+   "answer": "C",
+   "why": "After 'have', use the third form of the verb. 'Know' goes 'know', 'knew', 'known', so: 'have known'.",
+   "wrong": {
+    "A": "'We' is fine: it says who. Look at the verb after 'have'.",
+    "B": "'have' is right for we. The problem is the word after it.",
+    "D": "'since' is fine: 2010 is a starting point. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? I have been a teacher since ten years.",
+   "options": [
+    "have",
+    "been",
+    "teacher",
+    "since"
+   ],
+   "answer": "D",
+   "why": "'Ten years' is a length of time, so it needs 'for', not 'since': 'for ten years'.",
+   "wrong": {
+    "A": "'have' is right for I, and it shows time up to now. Look at the time word.",
+    "B": "'been' is the third form of 'be', so 'have been a teacher' is fine. Check 'since'.",
+    "C": "'teacher' is fine: it is the job. Look at the word before 'ten years'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'मैंने अभी-अभी खाना खाया है'?",
+   "options": [
+    "I have already eaten.",
+    "I have just eaten.",
+    "I am just eating.",
+    "I just eat."
+   ],
+   "answer": "B",
+   "why": "'Abhi-abhi' means a moment ago, which is just, between 'have' and the third form: 'have just eaten'.",
+   "wrong": {
+    "A": "'already' means earlier than expected (pehle hi), not a moment ago (abhi-abhi).",
+    "C": "'am eating' means the eating is still going on. 'Khaya hai' means it is finished.",
+    "D": "'I just eat' sounds like a habit, not something finished a moment ago."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'क्या तुम कभी शिमला गए हो?'",
+   "options": [
+    "Did you go to Shimla?",
+    "Are you ever going to Shimla?",
+    "Have you ever been to Shimla?",
+    "Have you ever went to Shimla?"
+   ],
+   "answer": "C",
+   "why": "'Kabhi gaye ho' asks about life experience up to now, so use 'Have' you ever with the third form: 'been'.",
+   "wrong": {
+    "A": "'Did you go' asks about one time in the past and has no 'ever' (kabhi).",
+    "B": "'Are you ever going' asks about the future, not your life up to now.",
+    "D": "'went' is the past form. After 'have', use the third form: 'been'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Has the exam started yet?",
+    "Did the exam started yet?",
+    "Has the exam start yet?",
+    "Has started the exam yet?"
+   ],
+   "answer": "A",
+   "why": "To ask, put 'Has' before the exam, then the third form: 'started'. 'Yet' goes at the end.",
+   "wrong": {
+    "B": "'Did ... started' marks the past twice. After 'did', the verb stays simple.",
+    "C": "After 'has', use the third form of the verb: 'started', not 'start'.",
+    "D": "In a question, the thing we ask about comes right after 'Has', before 'started'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Mummy ___ the dal, so we can eat now.",
+   "options": [
+    "have cooked",
+    "has cooked",
+    "has cook"
+   ],
+   "answer": "B",
+   "why": "'So we can eat now' shows the result now. Mummy is she, so use 'has' with the third form: 'has cooked'.",
+   "wrong": {
+    "A": "'have' is for I, you, we, they. Mummy is one person, so use 'has'.",
+    "C": "After 'has', use the third form of the verb: 'cooked', not 'cook'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "I have ___ too many gulab jamuns today!",
+   "options": [
+    "eaten",
+    "ate",
+    "eat"
+   ],
+   "answer": "A",
+   "why": "After 'have', use the third form. 'Eat' goes 'eat', 'ate', 'eaten', so: 'have eaten'.",
+   "wrong": {
+    "B": "'ate' is the past form, used alone (I ate). After 'have', use 'eaten'.",
+    "C": "'eat' is the simple form. After 'have', use the third form: 'eaten'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Oh no! The milk has ___ boiled over.",
+   "options": [
+    "yet",
+    "ever",
+    "just"
+   ],
+   "answer": "C",
+   "why": "'Oh no!' shows it happened a moment ago, so put 'just' between 'has' and the third form: 'has just boiled'.",
+   "wrong": {
+    "A": "'yet' goes at the end of questions and 'not' sentences, not after 'has' here.",
+    "B": "'ever' is for questions about life experience, like Have you ever made biryani?"
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Imran have never tasted Goan fish curry.",
+   "options": [
+    "Imran",
+    "have",
+    "never",
+    "tasted"
+   ],
+   "answer": "B",
+   "why": "Imran is one person (he), so the present perfect needs 'has', not 'have': 'has never tasted'.",
+   "wrong": {
+    "A": "'Imran' is fine: he is the person. Look at the word after his name.",
+    "C": "'never' is fine and in the right place, before 'tasted'. Check 'have'.",
+    "D": "'tasted' is the right third form after 'has'. Look at the word before 'never'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Our family has run this small dhaba ___ 2019.",
+   "options": [
+    "since",
+    "for",
+    "from"
+   ],
+   "answer": "A",
+   "why": "2019 is a starting point, and the dhaba is still running, so use 'since': 'since 2019'.",
+   "wrong": {
+    "B": "'for' goes with a length of time ('for five years'). 2019 is a starting point.",
+    "C": "'from' needs an end point too ('from 2019 to 2022'). Up to now, use 'since'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have made biryani last Sunday.",
+    "I have make biryani last Sunday.",
+    "I made biryani last Sunday.",
+    "I am made biryani last Sunday."
+   ],
+   "answer": "C",
+   "why": "'Last Sunday' is a finished time, so use the past form alone, with no 'have': 'made'.",
+   "wrong": {
+    "A": "'have made' doesn't go with a finished time like last Sunday. Drop have.",
+    "B": "'have make' is missing the third form, and last Sunday needs no 'have' at all.",
+    "D": "'am made' can't show an action you did. For last Sunday, say made."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence means the cake is ready now?",
+   "options": [
+    "Riya is baking a cake.",
+    "Riya was baking a cake.",
+    "Riya bakes cakes.",
+    "Riya has just baked a cake."
+   ],
+   "answer": "D",
+   "why": "'Has just baked' means the baking finished a moment ago, so the result, the cake, is ready now.",
+   "wrong": {
+    "A": "'is baking' means the baking is still going on, so the cake isn't ready yet.",
+    "B": "'was baking' tells what she was in the middle of at a past time, not the result now.",
+    "C": "'bakes cakes' talks about a habit, not about a cake that is ready now."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? My brother hasn't washed the dishes already.",
+   "options": [
+    "brother",
+    "hasn't",
+    "washed",
+    "already"
+   ],
+   "answer": "D",
+   "why": "In a 'not' sentence, 'not up to now' needs 'yet' at the end, not 'already': 'hasn't washed the dishes yet'.",
+   "wrong": {
+    "A": "'brother' is fine: he is the person. Look at the time word at the end.",
+    "B": "'hasn't' is right for my brother, one person. Check the word at the end.",
+    "C": "'washed' is the right third form after 'hasn't'. Look at 'already'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I ___ my phone. Can you call it, please?",
+   "options": [
+    "have lost",
+    "has lost",
+    "have lose"
+   ],
+   "answer": "A",
+   "why": "'Can you call it?' shows the problem now. With I, use 'have' with the third form: 'have lost'.",
+   "wrong": {
+    "B": "'has' is for he, she, it or one person. With I, use 'have'.",
+    "C": "After 'have', use the third form of the verb: 'lost', not 'lose'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Arjun ___ downloaded the new UPI app.",
+   "options": [
+    "have",
+    "has",
+    "is"
+   ],
+   "answer": "B",
+   "why": "Arjun is one person (he), so the present perfect uses 'has': 'has downloaded'.",
+   "wrong": {
+    "A": "'have' is for I, you, we, they. Arjun is he, so use 'has'.",
+    "C": "'is downloaded' would mean something was done to Arjun. For his action, use 'has'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Meera has ___ her first app in Python.",
+   "options": [
+    "written",
+    "wrote",
+    "write"
+   ],
+   "answer": "A",
+   "why": "After 'has', use the third form. 'Write' goes 'write', 'wrote', 'written', so: 'has written'.",
+   "wrong": {
+    "B": "'wrote' is the past form, used alone. After 'has', use 'written'.",
+    "C": "'write' is the simple form. After 'has', use the third form: 'written'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The software update hasn't finished ___, so please wait.",
+   "options": [
+    "already",
+    "yet",
+    "never"
+   ],
+   "answer": "B",
+   "why": "In a 'not' sentence, 'not up to now' is said with 'yet' at the end: 'hasn't finished yet'.",
+   "wrong": {
+    "A": "'already' means earlier than expected and goes in positive sentences, not with 'hasn't'.",
+    "C": "'never' already means not, so with 'hasn't' the sentence says 'not' twice."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? My sister has forgot her Instagram password again.",
+   "options": [
+    "sister",
+    "has",
+    "forgot",
+    "password"
+   ],
+   "answer": "C",
+   "why": "After 'has', use the third form. 'Forget' goes 'forget', 'forgot', 'forgotten', so: 'has forgotten'.",
+   "wrong": {
+    "A": "'sister' is fine: she is the person. Look at the verb after 'has'.",
+    "B": "'has' is right for my sister, one person. Check the word after it.",
+    "D": "'password' is fine: it is what she forgot. Look at the verb after 'has'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We have used this laptop since three years.",
+    "We use this laptop since three years.",
+    "We have used this laptop for three years.",
+    "We are using this laptop since three years."
+   ],
+   "answer": "C",
+   "why": "'Three years' is a length of time up to now, so use 'have used' with 'for': 'for three years'.",
+   "wrong": {
+    "A": "'since' needs a starting point ('since 2022'). 'Three years' is a length, so use 'for'.",
+    "B": "'use' is for habits now. For time up to now, use 'have used' with 'for'.",
+    "D": "'are using since' copies Hindi 'use kar rahe hain'. Time up to now needs 'have used' with 'for'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which question asks about a life experience?",
+   "options": [
+    "Are you using an AI tool now?",
+    "Did you use an AI tool yesterday?",
+    "Do you use an AI tool every day?",
+    "Have you ever used an AI tool?"
+   ],
+   "answer": "D",
+   "why": "'Have you ever' asks about any time in your life up to now, which is a life experience.",
+   "wrong": {
+    "A": "'Are you using ... now' asks about this moment, not your whole life.",
+    "B": "'Did you use ... yesterday' asks about one finished time, not your whole life.",
+    "C": "'Do you use ... every day' asks about a habit, not about experience."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "My phone ___ since I dropped it in the water.",
+   "options": [
+    "hasn't worked",
+    "isn't working",
+    "didn't work"
+   ],
+   "answer": "A",
+   "why": "'Since I dropped it' gives a starting point, and the problem goes on now, so use 'hasn't worked'.",
+   "wrong": {
+    "B": "'isn't working since' copies Hindi 'nahi chal raha'. With 'since', use 'hasn't worked'.",
+    "C": "'didn't work' is only about the past, but 'since' runs up to now."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ completed my B.Com, and now I am looking for a job.",
+   "options": [
+    "have",
+    "has",
+    "am"
+   ],
+   "answer": "A",
+   "why": "'And now' shows the result matters now. With I, the present perfect uses 'have': 'have completed'.",
+   "wrong": {
+    "B": "'has' is for he, she, it or one person. With I, use 'have'.",
+    "C": "'am completed' can't show an action you did. Use 'have' with the third form."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Priya has ___ three interviews this week.",
+   "options": [
+    "given",
+    "give",
+    "gave"
+   ],
+   "answer": "A",
+   "why": "'This week' isn't over yet. After 'has', use the third form. 'Give' goes 'give', 'gave', 'given': 'has given'.",
+   "wrong": {
+    "B": "'give' is the simple form. After 'has', use the third form: 'given'.",
+    "C": "'gave' is the past form, used alone. After 'has', use 'given'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Joseph ___ worked in sales since 2021.",
+   "options": [
+    "is",
+    "have",
+    "has"
+   ],
+   "answer": "C",
+   "why": "'Since 2021' runs up to now. Joseph is one person (he), so the present perfect uses 'has': 'has worked'.",
+   "wrong": {
+    "A": "'is worked' can't show an action he did. For time up to now, use 'has worked'.",
+    "B": "'have' is for I, you, we, they. Joseph is he, so use 'has'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? I have learn a lot from my internship at a bank.",
+   "options": [
+    "have",
+    "learn",
+    "lot",
+    "internship"
+   ],
+   "answer": "B",
+   "why": "After 'have', use the third form of the verb: 'learnt or learned', not 'learn'.",
+   "wrong": {
+    "A": "'have' is right for I. Look at the verb after it.",
+    "C": "'lot' is fine: 'a lot' means much. Check the verb after 'have'.",
+    "D": "'internship' is fine: it says where you learnt. Look at the verb after 'have'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I have managed a team of five people ___ last March.",
+   "options": [
+    "for",
+    "since",
+    "from"
+   ],
+   "answer": "B",
+   "why": "'Last March' is a starting point, and you still manage the team, so use 'since': 'since last March'.",
+   "wrong": {
+    "A": "'for' goes with a length of time ('for eight months'). Last March is a starting point.",
+    "C": "'from' needs an end point too ('from March to June'). Up to now, use 'since'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The HR manager has already call me.",
+    "The HR manager have already called me.",
+    "The HR manager is already called me.",
+    "The HR manager has already called me."
+   ],
+   "answer": "D",
+   "why": "The HR manager is one person, so use 'has', then the third form: 'has already called'.",
+   "wrong": {
+    "A": "After 'has', use the third form of the verb: 'called', not 'call'.",
+    "B": "'have' is for I, you, we, they. The HR manager is one person, so use 'has'.",
+    "C": "'is ... called' can't show an action the manager did. Use 'has called'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? I have completed my degree in 2023 at Pune University.",
+   "options": [
+    "have",
+    "completed",
+    "degree",
+    "at"
+   ],
+   "answer": "A",
+   "why": "'In 2023' is a finished time, so drop 'have' and use the past form alone: I completed.",
+   "wrong": {
+    "B": "'completed' is the right form for a finished action. The trouble is the word before it.",
+    "C": "'degree' is fine: it is what you completed. Look at the word before 'completed'.",
+    "D": "'at' is fine: it says where. Check the word before 'completed', with 'in 2023' in mind."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "The interviewer asks, 'Have you ever led a team?' Which short answer fits?",
+   "options": [
+    "Yes, I did.",
+    "Yes, I am.",
+    "Yes, I have."
+   ],
+   "answer": "C",
+   "why": "A short answer uses the same word the question starts with. 'Have you...?' gets 'Yes, I have.'",
+   "wrong": {
+    "A": "'did' answers a Did question (Did you lead...?). This question starts with 'Have'.",
+    "B": "'am' answers an Are question (Are you...?). This question starts with 'Have'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Scientists ___ found water ice on the Moon.",
+   "options": [
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Scientists' means more than one person (they), so the present perfect uses 'have': 'have found'.",
+   "wrong": {
+    "A": "'has' is for one person or thing. Scientists are many, so use 'have'.",
+    "C": "'are found' would mean someone found the scientists. For what they did, use 'have'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The plant has ___ ten centimetres since last month.",
+   "options": [
+    "grow",
+    "grew",
+    "grown"
+   ],
+   "answer": "C",
+   "why": "After 'has', use the third form. 'Grow' goes 'grow', 'grew', 'grown', so: 'has grown'.",
+   "wrong": {
+    "A": "'grow' is the simple form. After 'has', use the third form: 'grown'.",
+    "B": "'grew' is the past form, used alone. After 'has', use 'grown'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Have you ___ seen a shooting star?",
+   "options": [
+    "ever",
+    "yet",
+    "already"
+   ],
+   "answer": "A",
+   "why": "This asks about life experience, so 'ever' goes between you and the third form: Have you ever seen.",
+   "wrong": {
+    "B": "'yet' goes at the end of a question and asks about something we are waiting for.",
+    "C": "'already' doesn't ask about life experience. For 'at any time in your life', use 'ever'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our science teacher have shown us how a rainbow forms.",
+   "options": [
+    "teacher",
+    "have",
+    "shown",
+    "rainbow"
+   ],
+   "answer": "B",
+   "why": "Our science teacher is one person, so the present perfect needs 'has', not 'have': 'has shown'.",
+   "wrong": {
+    "A": "'teacher' is fine: she is the one who showed us. Look at the word after it.",
+    "C": "'shown' is the right third form of 'show'. Check the word before it.",
+    "D": "'rainbow' is fine: it is what she explained. Look at the word after 'teacher'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "It ___ rained in our town since the start of June.",
+   "options": [
+    "hasn't",
+    "didn't",
+    "doesn't"
+   ],
+   "answer": "A",
+   "why": "'Since the start of June' runs up to now, so use 'hasn't' with the third form: 'hasn't rained'.",
+   "wrong": {
+    "B": "'didn't' needs the simple form (didn't rain) and a finished time. Since June runs up to now.",
+    "C": "'doesn't' needs the simple form (doesn't rain) and is for habits. 'Since' needs 'hasn't rained'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ravi has did the experiment twice.",
+    "Ravi has done the experiment twice.",
+    "Ravi have done the experiment twice.",
+    "Ravi has do the experiment twice."
+   ],
+   "answer": "B",
+   "why": "Ravi is one person, so use 'has', then the third form of 'do': 'done'.",
+   "wrong": {
+    "A": "'did' is the past form, used alone. After 'has', use done.",
+    "C": "'have' is for I, you, we, they. Ravi is one person, so use 'has'.",
+    "D": "'do' is the simple form. After 'has', use the third form: 'done'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "The Chandrayaan-3 lander ___ on the Moon in August 2023.",
+   "options": [
+    "landed",
+    "has landed",
+    "has land"
+   ],
+   "answer": "A",
+   "why": "'In August 2023' is a finished time, so use the past form alone, with no 'has': 'landed'.",
+   "wrong": {
+    "B": "'has landed' doesn't go with a finished time like August 2023. Drop has.",
+    "C": "'has land' is missing the third form, and a finished time needs no 'has' at all."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence shows that Dr Rao still works at ISRO?",
+   "options": [
+    "Dr Rao worked at ISRO for ten years.",
+    "Dr Rao worked at ISRO in 2010.",
+    "Dr Rao has worked at ISRO for ten years."
+   ],
+   "answer": "C",
+   "why": "'Has worked ... for ten years' joins the past with now, so he still works there.",
+   "wrong": {
+    "A": "'worked ... for ten years' talks about a finished time. Those ten years are over.",
+    "B": "'worked ... in 2010' talks about one finished time in the past."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Harpreet ___ scored two centuries this season.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "A",
+   "why": "Harpreet is one person, and this season isn't over, so the present perfect uses 'has': 'has scored'.",
+   "wrong": {
+    "B": "'have' is for I, you, we, they. Harpreet is one person, so use 'has'.",
+    "C": "'is scored' would mean someone scored Harpreet. For what Harpreet did, use 'has'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our bowlers have ___ forty overs so far.",
+   "options": [
+    "bowled",
+    "bowl",
+    "bowling"
+   ],
+   "answer": "A",
+   "why": "'So far' means up to now. After 'have', use the third form: 'bowled'.",
+   "wrong": {
+    "B": "'bowl' is the simple form. After 'have', use the third form: 'bowled'.",
+    "C": "'bowling' needs 'are' before it. After 'have', use the third form: 'bowled'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Oh no! Tenzin has ___ the ball into the neighbour's garden.",
+   "options": [
+    "hitted",
+    "hitting",
+    "hit"
+   ],
+   "answer": "C",
+   "why": "'Hit' is a special verb: 'hit', 'hit', 'hit'. After 'has', the third form is also hit.",
+   "wrong": {
+    "A": "'hitted' adds '-ed', but hit never changes: 'hit', 'hit', 'hit'.",
+    "B": "'hitting' needs 'is' before it. After 'has', use the third form: 'hit'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? I have never went to a match at Eden Gardens.",
+   "options": [
+    "have",
+    "never",
+    "went",
+    "match"
+   ],
+   "answer": "C",
+   "why": "After 'have', use the third form, not the past form 'went': have never been (or gone) to a match.",
+   "wrong": {
+    "A": "'have' is right for I and life experience. Look at the verb after 'never'.",
+    "B": "'never' is fine: it means not at any time. Check the word after it.",
+    "D": "'match' is fine: it says where you went. Look at the verb after 'never'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Our gully team hasn't won a match ___ January.",
+   "options": [
+    "for",
+    "since",
+    "from"
+   ],
+   "answer": "B",
+   "why": "January is a starting point, and the bad run goes on now, so use 'since': 'since January'.",
+   "wrong": {
+    "A": "'for' goes with a length of time ('for two months'). January is a starting point.",
+    "C": "'from' needs an end point too ('from January to March'). Up to now, use 'since'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "India has won the World Cup in 2011.",
+    "India have win the World Cup in 2011.",
+    "India is won the World Cup in 2011.",
+    "India won the World Cup in 2011."
+   ],
+   "answer": "D",
+   "why": "'In 2011' is a finished time, so use the past form alone, with no 'has': India won.",
+   "wrong": {
+    "A": "'has won' doesn't go with a finished time like 2011. Drop has.",
+    "B": "'win' after 'have' should be 'won', and 2011 is a finished time, so no 'have' at all.",
+    "C": "'is won' can't show an action India did. For 2011, say won."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Have you ever saw a Test match at the stadium?",
+   "options": [
+    "Have",
+    "ever",
+    "saw",
+    "match"
+   ],
+   "answer": "C",
+   "why": "After 'Have' you, use the third form. 'See' goes 'see', 'saw', 'seen', so: Have you ever seen.",
+   "wrong": {
+    "A": "'Have' is right to start a question about life experience. Look at the verb.",
+    "B": "'ever' is fine: it means at any time in your life. Check the word after it.",
+    "D": "'match' is fine: it is what you watched. Look at the verb after 'ever'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Kabir ___ in the Ranji Trophy team since he was nineteen.",
+   "options": [
+    "is",
+    "has been",
+    "was"
+   ],
+   "answer": "B",
+   "why": "'Since he was nineteen' runs from the past up to now, so use 'has been': 'has been in the team'.",
+   "wrong": {
+    "A": "'is ... since' copies Hindi 'team mein hai'. With 'since', use 'has been'.",
+    "C": "'was' is only about the past, but 'since' he was nineteen runs up to today."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We ___ finished our project report, so we can go to the canteen.",
+   "options": [
+    "has",
+    "have",
+    "had"
+   ],
+   "answer": "B",
+   "why": "'So we can go' shows the result now. With we, the present perfect uses 'have': 'have finished'.",
+   "wrong": {
+    "A": "'has' is for he, she, it or one person. With we, use 'have'.",
+    "C": "'had finished' is for before another past time. Here the result matters now."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Lakshmi has ___ the hostel warden about the broken fan.",
+   "options": [
+    "told",
+    "tell",
+    "telled"
+   ],
+   "answer": "A",
+   "why": "After 'has', use the third form. 'Tell' goes 'tell', 'told', 'told', so: 'has told'.",
+   "wrong": {
+    "B": "'tell' is the simple form. After 'has', use the third form: 'told'.",
+    "C": "'telled' adds '-ed', but 'tell' is special: 'tell', 'told', 'told'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I haven't seen my roommate ___ Monday.",
+   "options": [
+    "since",
+    "for",
+    "from"
+   ],
+   "answer": "A",
+   "why": "Monday is a starting point, and you still haven't seen him, so use 'since': 'since Monday'.",
+   "wrong": {
+    "B": "'for' goes with a length of time ('for three days'). Monday is a starting point.",
+    "C": "'from' needs an end point too ('from Monday to Friday'). Up to now, use 'since'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? The results has just come out on the college website.",
+   "options": [
+    "results",
+    "has",
+    "just",
+    "out"
+   ],
+   "answer": "B",
+   "why": "'The results' means more than one (they), so use 'have', not 'has': 'have just come out'.",
+   "wrong": {
+    "A": "'results' is fine: it says what came out. Look at the word after it.",
+    "C": "'just' is fine and in the right place, before the third form. Check 'has'.",
+    "D": "'out' is fine: 'come out' means appear. Look at the word after 'results'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Did you submitted your assignment yet?",
+    "Have you submit your assignment yet?",
+    "Have you submitted your assignment yet?",
+    "You have submitted your assignment yet?"
+   ],
+   "answer": "C",
+   "why": "To ask, start with 'Have', then you, then the third form: 'submitted'. 'Yet' goes at the end.",
+   "wrong": {
+    "A": "'Did ... submitted' marks the past twice. After 'did', the verb stays simple.",
+    "B": "After 'have', use the third form of the verb: 'submitted', not 'submit'.",
+    "D": "Hindi questions keep the normal order, but English puts 'Have' before you."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Aarav ___ in this hostel for two years now.",
+   "options": [
+    "lives",
+    "is living",
+    "has lived"
+   ],
+   "answer": "C",
+   "why": "'For two years now' runs from the past up to today, so use 'has lived'.",
+   "wrong": {
+    "A": "'lives' is for habits and facts now. For time up to now, use 'has lived'.",
+    "B": "'is living for' copies Hindi 'reh raha hai'. Time up to now needs 'has lived'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Riya ___ her phone in the canteen yesterday, and she hasn't found it yet.",
+   "options": [
+    "lost",
+    "has lost",
+    "have lost"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is a finished time, so use the past form alone: 'lost'. 'Hasn't found it yet' is about now.",
+   "wrong": {
+    "B": "'has lost' doesn't go with a finished time like yesterday. Drop has.",
+    "C": "'have' is for I, you, we, they, and yesterday needs no 'have' at all."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our class has already wrote three tests this month.",
+   "options": [
+    "class",
+    "already",
+    "wrote",
+    "month"
+   ],
+   "answer": "C",
+   "why": "After 'has', use the third form. 'Write' goes 'write', 'wrote', 'written', so: 'has already written'.",
+   "wrong": {
+    "A": "'class' is fine: it is the group that wrote the tests. Look at the verb.",
+    "B": "'already' is fine and in the right place, before the third form. Check 'wrote'.",
+    "D": "'month' is fine: this month is not over yet. Look at the verb after 'already'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "I ___ sent the report to my manager.",
+   "options": [
+    "has",
+    "have",
+    "am"
+   ],
+   "answer": "B",
+   "why": "With I, the present perfect uses 'have', then the third form: 'have sent'.",
+   "wrong": {
+    "A": "'has' is for he, she, it or one person. With I, use 'have'.",
+    "C": "'am sent' would mean someone sent you. For what you did, use 'have sent'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Mr Iyer has ___ the meeting to Friday.",
+   "options": [
+    "moved",
+    "move",
+    "moving"
+   ],
+   "answer": "A",
+   "why": "After 'has', use the third form of the verb: 'has moved'.",
+   "wrong": {
+    "B": "'move' is the simple form. After 'has', use the third form: 'moved'.",
+    "C": "'moving' needs 'is' before it. After 'has', use the third form: 'moved'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Sunita has worked in this office ___ ten years.",
+   "options": [
+    "since",
+    "for",
+    "from"
+   ],
+   "answer": "B",
+   "why": "'Ten years' is a length of time, so use 'for': 'for ten years'.",
+   "wrong": {
+    "A": "In Hindi 'se' covers both, but 'since' needs a starting point, like 'since 2015'.",
+    "C": "'from ten years' copies Hindi 'das saal se'. With a length of time, use 'for'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The client hasn't replied to my email since two days.",
+   "options": [
+    "client",
+    "hasn't",
+    "replied",
+    "since"
+   ],
+   "answer": "D",
+   "why": "'Two days' is a length of time, so it needs 'for', not 'since': 'for two days'.",
+   "wrong": {
+    "A": "'client' is fine: he is the one who hasn't replied. Look at the time word.",
+    "B": "'hasn't' is right for the client, one person. Check the word before 'two days'.",
+    "C": "'replied' is the right third form after 'hasn't'. Look at 'since'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "___ you finished the slides for tomorrow's meeting?",
+   "options": [
+    "Did",
+    "Have",
+    "Are"
+   ],
+   "answer": "B",
+   "why": "The verb after you is finished, the third form, so the question starts with 'Have'.",
+   "wrong": {
+    "A": "'Did' needs the simple form after it (Did you finish?). Here the verb is finished.",
+    "C": "'Are' can't go with finished and the slides here. Ask with 'Have'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our team leader has went on leave.",
+    "Our team leader have gone on leave.",
+    "Our team leader has gone on leave.",
+    "Our team leader gone on leave."
+   ],
+   "answer": "C",
+   "why": "The team leader is one person, so use 'has' with the third form of 'go': 'has gone'.",
+   "wrong": {
+    "A": "'went' is the past form, used alone. After 'has', use gone.",
+    "B": "'have' is for I, you, we, they. The team leader is one person, so use 'has'.",
+    "D": "'gone' can't stand alone; it needs 'has' before it."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? I have joined this company last year as a trainee.",
+   "options": [
+    "have",
+    "joined",
+    "company",
+    "trainee"
+   ],
+   "answer": "A",
+   "why": "'Last year' is a finished time, so drop 'have' and use the past form alone: I joined.",
+   "wrong": {
+    "B": "'joined' is the right form for a finished action. The trouble is the word before it.",
+    "C": "'company' is fine: it says where you work. Look at the word before 'joined'.",
+    "D": "'trainee' is fine: it says your first job. Look at 'last year' and the word before 'joined'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Your manager asks, 'Is the report ready?' Which reply means yes?",
+   "options": [
+    "I'm writing it now.",
+    "I write it every week.",
+    "I've just written it."
+   ],
+   "answer": "C",
+   "why": "'I've just written it' means the writing finished a moment ago, so the report is ready now.",
+   "wrong": {
+    "A": "'I'm writing it now' means the work is still going on, so it isn't ready.",
+    "B": "'I write it every week' talks about a habit, not whether it is ready now."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We ___ watched this film three times!",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "With we, the present perfect uses 'have', then the third form: 'have watched'.",
+   "wrong": {
+    "B": "'has' is for he, she, it or one person. With we, use 'have'.",
+    "C": "'are watched' would mean someone watched us. For what we did, use 'have'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Have you ___ heard this old Kishore Kumar song?",
+   "options": [
+    "yet",
+    "ever",
+    "since"
+   ],
+   "answer": "B",
+   "why": "This asks about life experience, so 'ever' goes before the third form: Have you ever heard.",
+   "wrong": {
+    "A": "'yet' goes at the end of a question, not before heard.",
+    "C": "'since' needs a starting point after it, like 'since 2020'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The director has ___ a new film about farmers.",
+   "options": [
+    "made",
+    "make",
+    "making"
+   ],
+   "answer": "A",
+   "why": "After 'has', use the third form. 'Make' goes 'make', 'made', 'made', so: 'has made'.",
+   "wrong": {
+    "B": "'make' is the simple form. After 'has', use the third form: 'made'.",
+    "C": "'making' needs 'is' before it. After 'has', use the third form: 'made'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? My cousin have seen every Tamil film this year.",
+   "options": [
+    "cousin",
+    "have",
+    "seen",
+    "year"
+   ],
+   "answer": "B",
+   "why": "My cousin is one person, so the present perfect needs 'has', not 'have': 'has seen'.",
+   "wrong": {
+    "A": "'cousin' is fine: it says who. Look at the word after it.",
+    "C": "'seen' is the right third form of 'see'. Check the word before it.",
+    "D": "'year' is fine: this year is not over yet. Look at the word after 'cousin'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "This song ___ 50 million views since Friday.",
+   "options": [
+    "has crossed",
+    "crossed",
+    "crosses"
+   ],
+   "answer": "A",
+   "why": "'Since Friday' runs from the past up to now, so use 'has' with the third form: 'has crossed'.",
+   "wrong": {
+    "B": "'crossed' is only about the past, but 'since' Friday runs up to today.",
+    "C": "'crosses' is for habits and facts. With 'since', use 'has crossed'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I didn't watched the new web series yet.",
+    "I haven't watch the new web series yet.",
+    "I haven't watched yet the new web series.",
+    "I haven't watched the new web series yet."
+   ],
+   "answer": "D",
+   "why": "Use 'haven't' with the third form, 'watched', and put 'yet' at the very end.",
+   "wrong": {
+    "A": "'didn't watched' marks the past twice. After 'didn't', the verb stays simple.",
+    "B": "After 'haven't', use the third form of the verb: 'watched', not 'watch'.",
+    "C": "'yet' goes at the very end of the sentence, not in the middle."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence tells us exactly when it happened?",
+   "options": [
+    "We have seen many Malayalam films.",
+    "We have just seen a Malayalam film.",
+    "We saw a Malayalam film on Sunday."
+   ],
+   "answer": "C",
+   "why": "'On Sunday' gives a finished time, so the past form 'saw' is used, with no 'have'.",
+   "wrong": {
+    "A": "'have seen many' talks about experience up to now, with no exact time.",
+    "B": "'have just seen' means a moment ago, but it doesn't name the time."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? Kavya has sang three songs for Telugu films so far.",
+   "options": [
+    "has",
+    "sang",
+    "songs",
+    "far"
+   ],
+   "answer": "B",
+   "why": "After 'has', use the third form. 'Sing' goes 'sing', 'sang', 'sung', so: 'has sung'.",
+   "wrong": {
+    "A": "'has' is right for Kavya and 'so far'. Look at the verb after it.",
+    "C": "'songs' is fine: it is what she sang. Check the verb after 'has'.",
+    "D": "'far' is fine: 'so far' means up to now. Look at the verb after 'has'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "My parents ___ never travelled by plane.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "This is about their whole life up to now. My parents are two people (they), so use 'have'.",
+   "wrong": {
+    "B": "'has' is for one person. My parents are two, so use 'have'.",
+    "C": "'are never travelled' can't show what they did. Use 'have' with the third form."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Hurry! The train to Chennai has ___ arrived on platform 4.",
+   "options": [
+    "just",
+    "yet",
+    "ever"
+   ],
+   "answer": "A",
+   "why": "'Hurry!' shows it happened a moment ago, so use 'just' between 'has' and the third form: 'has just arrived'.",
+   "wrong": {
+    "B": "'yet' goes at the end of questions and 'not' sentences, not after 'has' here.",
+    "C": "'ever' is for questions about life experience: Have you ever been to Chennai?"
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We have ___ our bags for the trip to Manali.",
+   "options": [
+    "pack",
+    "packing",
+    "packed"
+   ],
+   "answer": "C",
+   "why": "After 'have', use the third form of the verb: 'have packed'.",
+   "wrong": {
+    "A": "'pack' is the simple form. After 'have', use the third form: 'packed'.",
+    "B": "'packing' needs 'are' before it. After 'have', use the third form: 'packed'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Have you ever be to Ladakh in winter?",
+   "options": [
+    "Have",
+    "ever",
+    "be",
+    "winter"
+   ],
+   "answer": "C",
+   "why": "After 'Have' you, use the third form. 'Be' goes 'be', 'was', 'been', so: Have you ever been.",
+   "wrong": {
+    "A": "'Have' is right to start a question about life experience. Look at the verb.",
+    "B": "'ever' is fine: it means at any time in your life. Check the word after it.",
+    "D": "'winter' is fine: it says when. Look at the verb after 'ever'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The bus ___ yet, so we are still waiting at the stop.",
+   "options": [
+    "isn't come",
+    "hasn't come",
+    "doesn't come"
+   ],
+   "answer": "B",
+   "why": "'Yet' and 'still waiting' show 'not up to now', so use 'hasn't' with the third form: 'hasn't come'.",
+   "wrong": {
+    "A": "'isn't come' mixes two forms. To say 'not up to now', use 'hasn't come'.",
+    "C": "'doesn't come' is for habits. Here we mean the bus hasn't arrived up to now."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have visited Varanasi two years ago.",
+    "I have visit Varanasi two years ago.",
+    "I am visited Varanasi two years ago.",
+    "I visited Varanasi two years ago."
+   ],
+   "answer": "D",
+   "why": "'Two years ago' is a finished time, so use the past form alone, with no 'have': 'visited'.",
+   "wrong": {
+    "A": "'have visited' doesn't go with 'ago', which is a finished time. Drop have.",
+    "B": "'have visit' is missing the third form, and 'ago' needs no 'have' at all.",
+    "C": "'am visited' can't show what you did. For 'two years ago', say 'visited'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "How many states ___ you visited so far?",
+   "options": [
+    "did",
+    "are",
+    "have"
+   ],
+   "answer": "C",
+   "why": "'So far' means up to now, and the verb is visited, the third form, so the question needs 'have'.",
+   "wrong": {
+    "A": "'did' needs the simple form after it (did you visit). Here the verb is visited.",
+    "B": "'are' can't go with visited here. For 'so far', ask with 'have'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? Meera and Joseph has already booked their tickets to Goa.",
+   "options": [
+    "Meera",
+    "has",
+    "already",
+    "booked"
+   ],
+   "answer": "B",
+   "why": "Meera and Joseph are two people (they), so use 'have', not 'has': 'have already booked'.",
+   "wrong": {
+    "A": "'Meera' is fine: she is one of the travellers. Look at the word after 'Joseph'.",
+    "C": "'already' is fine and in the right place, before 'booked'. Check 'has'.",
+    "D": "'booked' is the right third form. Look at the word before 'already'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I ___ saved 5,000 rupees this month.",
+   "options": [
+    "has",
+    "have",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'This month' isn't over yet. With I, the present perfect uses 'have', then the third form: 'have saved'.",
+   "wrong": {
+    "A": "'has' is for he, she, it or one person. With I, use 'have'.",
+    "C": "'am saved' can't show what you did. Use 'have' with the third form."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Dad has ___ the electricity bill on the UPI app.",
+   "options": [
+    "paid",
+    "payed",
+    "pay"
+   ],
+   "answer": "A",
+   "why": "After 'has', use the third form. 'Pay' is special: pay, paid, paid, so: 'has paid'.",
+   "wrong": {
+    "B": "'payed' adds '-ed', but 'pay' is special: 'pay', 'paid', 'paid'.",
+    "C": "'pay' is the simple form. After 'has', use the third form: 'paid'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My online order ___ arrived yet.",
+   "options": [
+    "didn't",
+    "hasn't",
+    "isn't"
+   ],
+   "answer": "B",
+   "why": "'Yet' at the end shows 'not up to now', so use 'hasn't' with the third form: 'hasn't arrived'.",
+   "wrong": {
+    "A": "'didn't' needs the simple form after it (didn't arrive). Here the verb is arrived.",
+    "C": "'isn't arrived' mixes two forms. To say 'not up to now', use 'hasn't'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Prices of vegetables has gone up since last week.",
+   "options": [
+    "Prices",
+    "has",
+    "gone",
+    "since"
+   ],
+   "answer": "B",
+   "why": "'Prices' means more than one (they), so use 'have', not 'has': 'have gone up'.",
+   "wrong": {
+    "A": "'Prices' is fine: it says what went up. Look at the word before 'gone'.",
+    "C": "'gone' is the right third form of 'go'. Check the word before it.",
+    "D": "'since' is fine: last week is a starting point. Look at the word before 'gone'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "We have had this savings account ___ ten years.",
+   "options": [
+    "since",
+    "from",
+    "for"
+   ],
+   "answer": "C",
+   "why": "'Ten years' is a length of time, so use 'for': 'for ten years'.",
+   "wrong": {
+    "A": "In Hindi 'se' covers both, but 'since' needs a starting point, like 'since 2014'.",
+    "B": "'from ten years' copies Hindi 'das saal se'. With a length of time, use 'for'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Rahul has spend all his pocket money.",
+    "Rahul have spent all his pocket money.",
+    "Rahul has spended all his pocket money.",
+    "Rahul has spent all his pocket money."
+   ],
+   "answer": "D",
+   "why": "Rahul is one person, so use 'has'. 'Spend' goes 'spend', 'spent', 'spent', so: 'has spent'.",
+   "wrong": {
+    "A": "After 'has', use the third form of the verb: 'spent', not 'spend'.",
+    "B": "'have' is for I, you, we, they. Rahul is one person, so use 'has'.",
+    "C": "'spended' adds '-ed', but 'spend' is special: 'spend', 'spent', 'spent'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence means the old phone is not with Priya now?",
+   "options": [
+    "Priya is selling her old phone.",
+    "Priya has sold her old phone.",
+    "Priya wants to sell her old phone."
+   ],
+   "answer": "B",
+   "why": "'Has sold' shows a finished action with a result now: the phone belongs to someone else.",
+   "wrong": {
+    "A": "'is selling' means the sale is still going on, so she may still have it.",
+    "C": "'wants to sell' means she still has the phone and plans to sell it."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "I ___ my bank balance yesterday, and it was fine.",
+   "options": [
+    "checked",
+    "have checked",
+    "has checked"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is a finished time, so use the past form alone, with no 'have': 'checked'.",
+   "wrong": {
+    "B": "'have checked' doesn't go with a finished time like yesterday. Drop have.",
+    "C": "'has' is for he, she, it, and yesterday needs no 'has' at all."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Grandpa ___ started doing yoga every morning.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "A",
+   "why": "Grandpa is one person (he), so the present perfect uses 'has': 'has started'.",
+   "wrong": {
+    "B": "'have' is for I, you, we, they. Grandpa is one person, so use 'has'.",
+    "C": "'is started' can't show what Grandpa did. Use 'has' with the third form."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I have ___ eight glasses of water today.",
+   "options": [
+    "drank",
+    "drunk",
+    "drink"
+   ],
+   "answer": "B",
+   "why": "After 'have', use the third form. 'Drink' goes 'drink', 'drank', 'drunk', so: 'have drunk'.",
+   "wrong": {
+    "A": "'drank' is the past form, used alone. After 'have', use 'drunk'.",
+    "C": "'drink' is the simple form. After 'have', use the third form: 'drunk'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Ayesha has been at the gym ___ 7 a.m.",
+   "options": [
+    "for",
+    "since",
+    "from"
+   ],
+   "answer": "B",
+   "why": "7 a.m. is a starting point, and she is still there, so use 'since': 'since 7 a.m.'",
+   "wrong": {
+    "A": "'for' goes with a length of time ('for two hours'). 7 a.m. is a starting point.",
+    "C": "'from' needs an end point too ('from 7 to 9'). Up to now, use 'since'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The doctor has gave me some tablets for my cough.",
+   "options": [
+    "doctor",
+    "has",
+    "gave",
+    "tablets"
+   ],
+   "answer": "C",
+   "why": "After 'has', use the third form. 'Give' goes 'give', 'gave', 'given', so: 'has given'.",
+   "wrong": {
+    "A": "'doctor' is fine: she is the one who gave the tablets. Look at the verb.",
+    "B": "'has' is right for the doctor, one person. Check the word after it.",
+    "D": "'tablets' is fine: it is what you got. Look at the verb after 'has'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I ___ felt this fit in years!",
+   "options": [
+    "didn't",
+    "don't",
+    "haven't"
+   ],
+   "answer": "C",
+   "why": "'In years' means up to now, and the verb is felt, the third form, so use 'haven't': 'haven't felt'.",
+   "wrong": {
+    "A": "'didn't' needs the simple form after it (didn't feel). Here the verb is felt.",
+    "B": "'don't' needs the simple form after it (don't feel). Here the verb is felt."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She has run five kilometres today.",
+    "She has ran five kilometres today.",
+    "She have run five kilometres today.",
+    "She has running five kilometres today."
+   ],
+   "answer": "A",
+   "why": "'Run' is special: 'run', 'ran', 'run'. After 'has', the third form is run: 'has run'.",
+   "wrong": {
+    "B": "'ran' is the past form, used alone. After 'has', use run.",
+    "C": "'have' is for I, you, we, they. She is one person, so use 'has'.",
+    "D": "'has running' doesn't work. After 'has', use the third form: 'run'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? I have had a fever since three days.",
+   "options": [
+    "have",
+    "had",
+    "fever",
+    "since"
+   ],
+   "answer": "D",
+   "why": "'Three days' is a length of time, so it needs 'for', not 'since': 'for three days'.",
+   "wrong": {
+    "A": "'have' is right for I and time up to now. Look at the time word.",
+    "B": "'had' is the third form of 'have', so 'have had' is fine. Check 'since'.",
+    "C": "'fever' is fine: it is what you have. Look at the word before 'three days'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Riya ___ any junk food since she joined the running club.",
+   "options": [
+    "didn't eat",
+    "hasn't eaten",
+    "doesn't eat"
+   ],
+   "answer": "B",
+   "why": "'Since she joined' runs from the past up to now, so use 'hasn't' with the third form: 'hasn't eaten'.",
+   "wrong": {
+    "A": "'didn't eat' is only about the past, but 'since' she joined runs up to now.",
+    "C": "'doesn't eat' is for habits now. With 'since', use 'hasn't eaten'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers ___ sown the wheat seeds.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "A",
+   "why": "The farmers are more than one (they), so use 'have', then the third form: 'have sown'.",
+   "wrong": {
+    "B": "'has' is for one person or thing. The farmers are many, so use 'have'.",
+    "C": "'are sown' would mean someone sowed the farmers. For what they did, use 'have'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Finally, the monsoon rain has ___ to our village.",
+   "options": [
+    "came",
+    "come",
+    "coming"
+   ],
+   "answer": "B",
+   "why": "'Come' is special: 'come', 'came', 'come'. After 'has', the third form is come: 'has come'.",
+   "wrong": {
+    "A": "'came' is the past form, used alone. After 'has', use 'come'.",
+    "C": "'coming' needs 'is' before it. After 'has', use the third form: 'come'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Our cow ___ given ten litres of milk today.",
+   "options": [
+    "have",
+    "is",
+    "has"
+   ],
+   "answer": "C",
+   "why": "Our cow is one animal (it), so use 'has', then the third form: 'has given'.",
+   "wrong": {
+    "A": "'have' is for I, you, we, they. Our cow is it, so use 'has'.",
+    "B": "'is given' would mean someone gave the cow. For what the cow did, use 'has'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ramesh has bought a new tractor last month.",
+   "options": [
+    "Ramesh",
+    "has",
+    "bought",
+    "tractor"
+   ],
+   "answer": "B",
+   "why": "'Last month' is a finished time, so drop 'has' and use the past form alone: Ramesh bought.",
+   "wrong": {
+    "A": "'Ramesh' is fine: he is the buyer. Look at the word after his name.",
+    "C": "'bought' is the right form for a finished action. The trouble is the word before it.",
+    "D": "'tractor' is fine: it is what he bought. Look at 'last month' and the word after 'Ramesh'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "There ___ no rain here since July, and the fields are dry.",
+   "options": [
+    "was",
+    "is",
+    "has been"
+   ],
+   "answer": "C",
+   "why": "'Since July' runs from the past up to now, so use 'has been': There has been no rain.",
+   "wrong": {
+    "A": "'was' is only about the past, but 'since' July runs up to today.",
+    "B": "'is ... since' copies Hindi. With 'since', use 'has been'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The sarpanch has already fixed the village road.",
+    "The sarpanch has already fix the village road.",
+    "The sarpanch have already fixed the village road.",
+    "The sarpanch is already fixed the village road."
+   ],
+   "answer": "A",
+   "why": "The sarpanch is one person, so use 'has', then the third form: 'has already fixed'.",
+   "wrong": {
+    "B": "After 'has', use the third form of the verb: 'fixed', not 'fix'.",
+    "C": "'have' is for I, you, we, they. The sarpanch is one person, so use 'has'.",
+    "D": "'is ... fixed' can't show what the sarpanch did. Use 'has fixed'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? My uncle has kept these goats since five years.",
+   "options": [
+    "uncle",
+    "kept",
+    "goats",
+    "since"
+   ],
+   "answer": "D",
+   "why": "'Five years' is a length of time, so it needs 'for', not 'since': 'for five years'.",
+   "wrong": {
+    "A": "'uncle' is fine: he owns the goats. Look at the time word.",
+    "B": "'kept' is the right third form of 'keep'. Check the word before 'five years'.",
+    "C": "'goats' is fine: it is what he keeps. Look at 'since'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which question asks if something we are waiting for has happened?",
+   "options": [
+    "Have you ever seen a mango farm?",
+    "Have the mangoes ripened yet?",
+    "Did the mangoes ripen last May?"
+   ],
+   "answer": "B",
+   "why": "'Yet' at the end asks if something we expect has happened up to now.",
+   "wrong": {
+    "A": "'Have you ever' asks about life experience, not something we are waiting for.",
+    "C": "'Did ... last May' asks about one finished time in the past."
+   }
+  }
+ ]
+}

@@ -1,0 +1,2027 @@
+{
+ "id": "conjunctions",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Joining words link two ideas in one sentence. 'And' adds one more idea. 'But' shows a contrast (something different or unexpected). 'Or' gives a choice; after an order, it warns: Hurry, or you'll miss the bus. Riya was tired, but she finished her homework."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "'Because' and 'so' tell the same story from two ends. 'Because' goes before the reason: We stayed home because it rained. 'So' goes before the result: It rained, so we stayed home. Use only one of them in a sentence."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "'Although' shows a surprise: the second idea is not what you expect after the first. 'Although' does the whole job alone, so don't add 'but' in the same sentence: Although it was raining, we played cricket."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "'Unless' means 'if not'. After 'unless', don't add 'not', and talk about the future with the present form: Unless you hurry, you will miss the bus. 'Because of' goes before a noun (because of the rain); 'because' goes before a full idea with its own verb (because it rained)."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "the reason + so + the result / the result + because + the reason → It rained, so we stayed at home."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "both ... and (the two) / either ... or (one of the two) / neither ... nor (not this one, not that one) → You can take either the metro or an auto."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "I was tired, but I finished my homework."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Arjun stayed at home because he was ill."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Although it was raining, we played cricket."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "You will miss the train unless you hurry."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Neither my brother nor my father can cook biryani."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "In Hindi we say 'haalaanki ... lekin' and 'kyunki ... isliye', but English uses only one joining word. Say 'Although it was late, we went out', not 'Although it was late, but we went out'. The same goes for 'because' and 'so'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Unless' already means 'if not', so don't say 'Unless you don't hurry'. Say 'Unless you hurry, you will miss the train.'"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "My phone is old, ___ it works well.",
+   "options": [
+    "but",
+    "so",
+    "or",
+    "because"
+   ],
+   "answer": "A",
+   "why": "The two ideas are set against each other, so 'but' joins them: old, but it works well.",
+   "wrong": {
+    "B": "'so' would make working well a result of being old. One doesn't cause the other.",
+    "C": "'or' gives a choice between two things. Both facts are true about the phone.",
+    "D": "'because' would make working well the reason it is old. That doesn't make sense."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun was hungry, ___ he ate two samosas.",
+   "options": [
+    "but",
+    "because",
+    "so",
+    "or"
+   ],
+   "answer": "C",
+   "why": "Eating two samosas is the result of being hungry, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'but' shows a contrast. Eating when you are hungry is expected, not a surprise.",
+    "B": "'because' would make the samosas the reason he was hungry. They are the result.",
+    "D": "'or' gives a choice between two things. Both things really happened."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "We stayed at home ___ it was raining heavily.",
+   "options": [
+    "but",
+    "because",
+    "so",
+    "or"
+   ],
+   "answer": "B",
+   "why": "The heavy rain is the reason we stayed at home, so 'because' brings in the reason.",
+   "wrong": {
+    "A": "'but' shows a contrast. Staying home in heavy rain is expected, not a surprise.",
+    "C": "'so' would make the rain a result of staying home. The rain is the cause.",
+    "D": "'or' gives a choice between two things. Both things really happened."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Hurry up, ___ you will miss the bus.",
+   "options": [
+    "and",
+    "if",
+    "or",
+    "but"
+   ],
+   "answer": "C",
+   "why": "After an order like 'Hurry up', 'or' means 'if you don't': if you don't hurry, you'll miss the bus.",
+   "wrong": {
+    "A": "'and' here would mean hurrying makes you miss the bus. That is the opposite.",
+    "B": "'if' starts a condition, but then the sentence makes no sense. We want 'if you don't hurry', which is 'or'.",
+    "D": "'but' shows a contrast and doesn't give a warning. For 'if you don't', use 'or'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Although it was late, but we went for a walk.",
+    "Although it was late, so we went for a walk.",
+    "Although late it was, we went for a walk.",
+    "Although it was late, we went for a walk."
+   ],
+   "answer": "D",
+   "why": "'Although' joins the two ideas by itself, so we don't add 'but' or 'so' after it.",
+   "wrong": {
+    "A": "'Although' and 'but' do the same job. In Hindi we use both, but English uses only one.",
+    "B": "'so' shows a result, and 'although' already joins the ideas. Drop 'so'.",
+    "C": "'late it was' mixes up the order of the words. In English, say it was late."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "___ he is rich, he lives in a small house.",
+   "options": [
+    "Because",
+    "Unless",
+    "So",
+    "Although"
+   ],
+   "answer": "D",
+   "why": "A rich man living in a small house is a surprise, so 'Although' brings in the unexpected fact.",
+   "wrong": {
+    "A": "'Because' would make his money the reason for the small house. That doesn't follow.",
+    "B": "'Unless' means 'if not' and sets a condition. This is a fact about him.",
+    "C": "'So' brings a result and can't start the sentence like this. For a surprise, use 'Although'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "You will not pass ___ you study hard.",
+   "options": [
+    "if",
+    "because",
+    "although",
+    "unless"
+   ],
+   "answer": "D",
+   "why": "'Unless' means 'if not': you will not pass if you don't study hard.",
+   "wrong": {
+    "A": "'if you study hard' would mean studying stops you passing. We need 'if not': 'unless'.",
+    "B": "'because' would make studying the reason you fail. That doesn't make sense.",
+    "C": "'although' would mean you fail even when you study hard. The sentence sets a condition: 'unless'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Unless you don't hurry, you will miss the train.",
+    "Unless you hurry, you will miss the train.",
+    "Unless you will hurry, you will miss the train."
+   ],
+   "answer": "B",
+   "why": "'Unless' already means 'if not', so we don't add 'don't', and we don't use 'will' right after it.",
+   "wrong": {
+    "A": "'Unless you don't' says 'not' twice. 'Unless' already carries the 'not'.",
+    "C": "After 'unless', don't use 'will'. Talk about the future with the present form: 'unless you hurry'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? I couldn't come to the party because of I was ill.",
+   "options": [
+    "couldn't",
+    "party",
+    "of",
+    "ill"
+   ],
+   "answer": "C",
+   "why": "'I was ill' is a full idea with its own verb, so it needs 'because', not 'because of'.",
+   "wrong": {
+    "A": "'couldn't' is fine: it is the past of can't. Look at the words before 'I was ill'.",
+    "B": "'party' is fine: it's where I couldn't go. Look at 'because of'.",
+    "D": "'ill' is fine: it says how I was. Look at the word right after 'because'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The shop was closed, ___ we went home.",
+   "options": [
+    "so",
+    "because",
+    "although",
+    "unless"
+   ],
+   "answer": "A",
+   "why": "Going home is the result of the shop being closed, so 'so' joins the cause and the result.",
+   "wrong": {
+    "B": "'because' would make going home the reason the shop closed. It is the result.",
+    "C": "'although' shows a surprise. Going home when the shop is closed is expected.",
+    "D": "'unless' means 'if not' and sets a condition. Both things really happened."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'वह बीमार था, फिर भी वह स्कूल गया।'?",
+   "options": [
+    "Although he was ill, he went to school.",
+    "Because he was ill, he went to school.",
+    "Unless he was ill, he went to school.",
+    "He was ill, so he went to school."
+   ],
+   "answer": "A",
+   "why": "'Phir bhi' shows a surprise: he was ill and still went. In English, 'although' marks that surprise.",
+   "wrong": {
+    "B": "'Because' makes his illness the reason he went to school. 'Phir bhi' means a surprise.",
+    "C": "'Unless' means 'if not', a condition. The Hindi talks about what really happened.",
+    "D": "'so' makes going to school a result of being ill. 'Phir bhi' shows a surprise."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "She didn't go to college ___ her illness.",
+   "options": [
+    "because",
+    "although",
+    "because of",
+    "so"
+   ],
+   "answer": "C",
+   "why": "'Her illness' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "A": "'because' needs a full idea with a verb (because she was ill).",
+    "B": "'although' shows a surprise and needs a full idea. Her illness is the reason here.",
+    "D": "'so' brings a result, and her illness is the reason. Before a noun, use 'because of'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both Riya and Arjun likes cricket.",
+    "Both Riya or Arjun like cricket.",
+    "Both Riya and Arjun like cricket.",
+    "Both Riya as well Arjun like cricket."
+   ],
+   "answer": "C",
+   "why": "'Both' pairs with 'and', and two people take a verb with no -s: like.",
+   "wrong": {
+    "A": "'likes' with -s is for one person. Riya and Arjun are two, so say like.",
+    "B": "'or' pairs with 'either'. After 'both', use 'and'.",
+    "D": "'as well' needs another 'as' ('as well as') and doesn't pair with 'both'. Use 'both ... and'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "You can take either the metro ___ an auto.",
+   "options": [
+    "or",
+    "nor",
+    "and",
+    "but"
+   ],
+   "answer": "A",
+   "why": "'Either' pairs with 'or' to give a choice of one: the metro or an auto.",
+   "wrong": {
+    "B": "'nor' pairs with 'neither' and means 'not'. After 'either', use 'or'.",
+    "C": "'and' pairs with 'both'. 'Either' gives a choice, so it needs 'or'.",
+    "D": "'but' shows a contrast and doesn't pair with 'either'. Use 'or'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Despite he was tired, he kept working.",
+   "options": [
+    "Despite",
+    "tired",
+    "kept",
+    "working"
+   ],
+   "answer": "A",
+   "why": "'Despite' can't take a full idea like 'he was tired'. Say 'Although he was tired' or 'Despite being tired'.",
+   "wrong": {
+    "B": "'tired' is fine: it says how he felt. Look at the first word.",
+    "C": "'kept' is fine: 'kept working' means he didn't stop. Look at the first word.",
+    "D": "'working' is fine after kept. Look at the joining word at the start."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The dal was too salty, ___ Meera added some water.",
+   "options": [
+    "so",
+    "because",
+    "but"
+   ],
+   "answer": "A",
+   "why": "Adding water is the result of the salty dal, so 'so' joins the cause and the result.",
+   "wrong": {
+    "B": "'because' would make the water the reason for the salt. The water came after, as the fix.",
+    "C": "'but' shows a contrast. Adding water to salty dal is the expected fix, not a surprise."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "We can make poha ___ upma for breakfast, not both.",
+   "options": [
+    "and",
+    "or",
+    "so"
+   ],
+   "answer": "B",
+   "why": "'Not both' shows we pick one of two dishes, so 'or' gives the choice.",
+   "wrong": {
+    "A": "'and' means we make both. The sentence says 'not both', so we need a choice.",
+    "C": "'so' brings a result. Upma is not a result of poha; it is the other choice."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Arjun cooked the rice, ___ his sister made the sabzi.",
+   "options": [
+    "because",
+    "or",
+    "and"
+   ],
+   "answer": "C",
+   "why": "Both jobs were done, one by each person, so 'and' adds the second idea.",
+   "wrong": {
+    "A": "'because' gives a reason. His sister's sabzi isn't the reason Arjun cooked rice.",
+    "B": "'or' gives a choice between two things. Here both things really happened."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Although the kheer was too sweet, but everyone asked for more.",
+   "options": [
+    "kheer",
+    "sweet",
+    "but",
+    "asked"
+   ],
+   "answer": "C",
+   "why": "'Although' already shows the contrast, so the sentence can't also have 'but'. Use only one joining word.",
+   "wrong": {
+    "A": "'kheer' is fine: it is what was too sweet. Look at the joining words.",
+    "B": "'sweet' is fine: it tells us about the kheer. Look at the joining words.",
+    "D": "'asked' is fine: it is what everyone did. Look at the word after the comma."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ you stir the milk, it will stick to the pan.",
+   "options": [
+    "Unless",
+    "If",
+    "Because"
+   ],
+   "answer": "A",
+   "why": "'Unless' means 'if not': if you don't stir the milk, it will stick to the pan.",
+   "wrong": {
+    "B": "'If you stir' would mean stirring makes it stick. Stirring stops it, so we need 'if not': 'unless'.",
+    "C": "'Because' would make stirring the reason it sticks. Stirring actually stops it sticking."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Because the tawa was too hot, so the roti burnt.",
+    "The roti burnt because the tawa was too hot.",
+    "The roti burnt because of the tawa was too hot."
+   ],
+   "answer": "B",
+   "why": "'The tawa was too hot' is a full idea with its own verb, so it follows 'because', with nothing else.",
+   "wrong": {
+    "A": "'Because' and 'so' can't share one sentence. Use only one of them.",
+    "C": "'because of' goes before a noun (because of the heat). Before 'the tawa was', use 'because'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Neither my brother ___ my father knows how to make biryani.",
+   "options": [
+    "or",
+    "nor",
+    "and"
+   ],
+   "answer": "B",
+   "why": "'Neither' always pairs with 'nor': neither my brother nor my father.",
+   "wrong": {
+    "A": "'or' pairs with 'either' (either ... or). After 'neither', use 'nor'.",
+    "C": "'and' pairs with 'both' (both ... and). After 'neither', use 'nor'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence means 'the cake will burn if you don't take it out now'?",
+   "options": [
+    "The cake will burn unless you don't take it out now.",
+    "The cake will burn if you take it out now.",
+    "The cake will burn because you take it out now.",
+    "The cake will burn unless you take it out now."
+   ],
+   "answer": "D",
+   "why": "'Unless' already means 'if not', so 'if you don't take it out' becomes 'unless you take it out'.",
+   "wrong": {
+    "A": "'unless you don't' says 'not' twice. 'Unless' already carries the 'not'.",
+    "B": "'if you take it out' means taking it out makes it burn. The 'not' is missing.",
+    "C": "'because' makes taking it out the reason it burns. That is the opposite of the meaning."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My phone battery was low, ___ I plugged in the charger.",
+   "options": [
+    "but",
+    "so",
+    "or"
+   ],
+   "answer": "B",
+   "why": "Plugging in the charger is the result of a low battery, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'but' shows a contrast. Charging a phone with a low battery is expected, not a surprise.",
+    "C": "'or' gives a choice between two things. Here one thing led to the other."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Priya's new phone is cheap, ___ the camera is excellent.",
+   "options": [
+    "so",
+    "because",
+    "but"
+   ],
+   "answer": "C",
+   "why": "A cheap phone with an excellent camera is a nice surprise, so 'but' joins the two ideas.",
+   "wrong": {
+    "A": "'so' would make the excellent camera a result of the low price. That doesn't follow.",
+    "B": "'because' would make the camera the reason the phone is cheap. That doesn't make sense."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "You can log in with your email ___ your phone number.",
+   "options": [
+    "or",
+    "so",
+    "but"
+   ],
+   "answer": "A",
+   "why": "We pick one of two ways to log in, so 'or' gives the choice.",
+   "wrong": {
+    "B": "'so' brings a result. The phone number is not a result of the email; it is another choice.",
+    "C": "'but' shows a contrast. Here we only offer two equal ways to log in."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Unless you don't update the app, it will stop working.",
+   "options": [
+    "don't",
+    "update",
+    "stop",
+    "working"
+   ],
+   "answer": "A",
+   "why": "'Unless' already means 'if not', so 'don't' is extra: unless you update the app.",
+   "wrong": {
+    "B": "'update' is fine: it is what you need to do. Look at the word before it.",
+    "C": "'stop' is fine after will. Look at the 'not' word after 'Unless'.",
+    "D": "'working' is fine after stop. Look at the 'not' word after 'Unless'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The video call kept freezing ___ the Wi-Fi signal was weak.",
+   "options": [
+    "because",
+    "so",
+    "although"
+   ],
+   "answer": "A",
+   "why": "The weak signal is the reason for the freezing, so 'because' brings in the reason.",
+   "wrong": {
+    "B": "'so' would make the weak signal a result of the freezing. It is the cause.",
+    "C": "'although' shows a surprise. A weak signal and a frozen call go together, so there is no surprise."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Online classes stopped for a day ___ a power cut.",
+   "options": [
+    "because",
+    "because of",
+    "so"
+   ],
+   "answer": "B",
+   "why": "'A power cut' is a noun, not a full idea with a verb, so we use 'because of'.",
+   "wrong": {
+    "A": "'because' needs a full idea with a verb (because there was a power cut).",
+    "C": "'so' brings a result, and it needs a full idea after it. The power cut is the reason."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both the laptop and the tablet needs charging.",
+    "Both the laptop or the tablet need charging.",
+    "Either the laptop and the tablet need charging.",
+    "Both the laptop and the tablet need charging."
+   ],
+   "answer": "D",
+   "why": "'Both' pairs with 'and', and two things together take a verb with no -s: need.",
+   "wrong": {
+    "A": "'needs' is for one thing. The laptop and the tablet are two, so say need.",
+    "B": "'or' pairs with 'either'. After 'both', use 'and'.",
+    "C": "'Either' pairs with 'or', not 'and'. For the two together, use 'both ... and'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence shows a surprise?",
+   "options": [
+    "The robot was small, so it fit under the table.",
+    "The robot was small because it had few parts.",
+    "Although the robot was small, it lifted a heavy box."
+   ],
+   "answer": "C",
+   "why": "'Although' tells us the second idea is unexpected: a small robot lifting a heavy box is a surprise.",
+   "wrong": {
+    "A": "'so' shows a result. Fitting under a table is expected for a small robot.",
+    "B": "'because' gives a reason for being small. Nothing surprising happens here."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I am nervous, ___ I am well prepared for the interview.",
+   "options": [
+    "but",
+    "so",
+    "because"
+   ],
+   "answer": "A",
+   "why": "Being nervous and being well prepared pull in different directions, so 'but' joins them.",
+   "wrong": {
+    "B": "'so' would make being prepared a result of being nervous. That doesn't follow.",
+    "C": "'because' would make preparation the reason for the nerves. The two ideas contrast."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Ravi has a degree in commerce ___ two years of sales experience.",
+   "options": [
+    "and",
+    "but",
+    "or"
+   ],
+   "answer": "A",
+   "why": "Both facts are true and both are good points, so 'and' adds the second one.",
+   "wrong": {
+    "B": "'but' shows a contrast. Experience doesn't go against a degree; it adds to it.",
+    "C": "'or' gives a choice between two things. Ravi has both, not one of them."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Arrive ten minutes early, ___ you may miss your interview slot.",
+   "options": [
+    "and",
+    "or",
+    "so"
+   ],
+   "answer": "B",
+   "why": "After an instruction, 'or' gives a warning: if you don't arrive early, you may miss your slot.",
+   "wrong": {
+    "A": "'and' would mean arriving early leads to missing the slot. That is the opposite.",
+    "C": "'so' would make missing the slot a result of arriving early. It's a warning, so use 'or'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? I missed the HR round because of my train was late.",
+   "options": [
+    "missed",
+    "round",
+    "of",
+    "late"
+   ],
+   "answer": "C",
+   "why": "'My train was late' is a full idea with its own verb, so it follows 'because', not 'because of'.",
+   "wrong": {
+    "A": "'missed' is fine: it is the past form. Look at the words before 'my train'.",
+    "B": "'round' is fine: the HR round is the interview stage. Look at 'because of'.",
+    "D": "'late' is fine: it says what happened to the train. Check the word after 'because'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "___ I had no work experience, the company gave me a chance.",
+   "options": [
+    "Because",
+    "Unless",
+    "Although"
+   ],
+   "answer": "C",
+   "why": "Getting a chance with no experience is a surprise, so 'Although' brings in the unexpected fact.",
+   "wrong": {
+    "A": "'Because' would make having no experience the reason for the chance. That's the opposite.",
+    "B": "'Unless' means 'if not' and sets a condition. This is a fact from the past."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Because I love numbers, so I chose accounting.",
+    "Because I love numbers, I chose accounting.",
+    "Because of I love numbers, I chose accounting."
+   ],
+   "answer": "B",
+   "why": "'Because' gives the reason, and that is enough. We don't add 'so' in the same sentence.",
+   "wrong": {
+    "A": "'Because' and 'so' can't share one sentence. Here 'because' is enough.",
+    "C": "'because of' goes before a noun (because of my love of numbers). 'I love numbers' needs 'because'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "You won't get the offer letter ___ you clear the final round.",
+   "options": [
+    "if",
+    "unless",
+    "because"
+   ],
+   "answer": "B",
+   "why": "'Unless' means 'if not': you won't get the offer if you don't clear the final round.",
+   "wrong": {
+    "A": "'if you clear' would mean clearing the round stops the offer. We need 'if not': 'unless'.",
+    "C": "'because' would make clearing the round the reason for no offer. That doesn't make sense."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I can join either on Monday nor on Tuesday.",
+    "I can join neither on Monday or on Tuesday.",
+    "I can join both on Monday or on Tuesday.",
+    "I can join either on Monday or on Tuesday."
+   ],
+   "answer": "D",
+   "why": "'Either' pairs with 'or' to offer one of two choices: either on Monday or on Tuesday.",
+   "wrong": {
+    "A": "'nor' pairs with 'neither'. After 'either', use 'or'.",
+    "B": "'neither' pairs with 'nor', not 'or'. And 'neither' would mean you can't join at all.",
+    "C": "'both' pairs with 'and', and it would mean joining on two days. Use 'either ... or'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Plants need sunlight ___ water to grow.",
+   "options": [
+    "and",
+    "or",
+    "but"
+   ],
+   "answer": "A",
+   "why": "Plants need both things, so 'and' adds water to sunlight.",
+   "wrong": {
+    "B": "'or' would mean plants need only one of the two. They need both.",
+    "C": "'but' shows a contrast. Water doesn't go against sunlight; it is one more need."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The sky looked stormy, ___ the scientists delayed the weather balloon launch.",
+   "options": [
+    "but",
+    "so",
+    "or"
+   ],
+   "answer": "B",
+   "why": "Delaying the launch is the result of the stormy sky, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'but' shows a contrast. Delaying a launch in bad weather is expected, not a surprise.",
+    "C": "'or' gives a choice between two things. Here one thing caused the other."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "We sweat ___ our body needs to cool down.",
+   "options": [
+    "so",
+    "because",
+    "but"
+   ],
+   "answer": "B",
+   "why": "Needing to cool down is the reason we sweat, so 'because' brings in the reason.",
+   "wrong": {
+    "A": "'so' would make the need to cool down a result of sweating. It is the cause.",
+    "C": "'but' shows a contrast. Sweating and cooling down go together."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Although the Moon looks bright, so it has no light of its own.",
+   "options": [
+    "Moon",
+    "bright",
+    "so",
+    "own"
+   ],
+   "answer": "C",
+   "why": "'Although' already joins the two ideas and shows the surprise, so the extra 'so' has to go.",
+   "wrong": {
+    "A": "'Moon' is fine: it is what looks bright. Look at the joining words.",
+    "B": "'bright' is fine: it describes the Moon. Look at the word after the comma.",
+    "D": "'own' is fine: 'of its own' means it makes no light itself. Look at the joining words."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Seeds will not sprout ___ they get water.",
+   "options": [
+    "unless",
+    "if",
+    "because"
+   ],
+   "answer": "A",
+   "why": "'Unless' means 'if not': seeds will not sprout if they don't get water.",
+   "wrong": {
+    "B": "'if they get water' would mean water stops seeds sprouting. We need 'if not': 'unless'.",
+    "C": "'because' would make water the reason seeds don't sprout. Water helps them grow."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The rocket launch was put off ___ strong winds.",
+   "options": [
+    "because",
+    "although",
+    "because of"
+   ],
+   "answer": "C",
+   "why": "'Strong winds' is a noun with no verb of its own, so we use 'because of'.",
+   "wrong": {
+    "A": "'because' needs a full idea with a verb (because the winds were strong).",
+    "B": "'although' shows a surprise and needs a full idea. The winds are the reason here."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Neither Mercury or Venus has a moon.",
+    "Both Mercury nor Venus have a moon.",
+    "Neither Mercury nor Venus doesn't have a moon.",
+    "Neither Mercury nor Venus has a moon."
+   ],
+   "answer": "D",
+   "why": "'Neither' pairs with 'nor' and already means 'not', so the rest of the sentence stays positive: has a moon.",
+   "wrong": {
+    "A": "'or' pairs with 'either'. After 'neither', use 'nor'.",
+    "B": "'Both' pairs with 'and', and it would say they have moons. For 'not either one', use 'neither ... nor'.",
+    "C": "'doesn't' adds a second 'not'. 'Neither' already carries the 'not'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence gives a reason?",
+   "options": [
+    "Iron is strong, but it rusts in the rain.",
+    "Paint the gate, or the iron will rust.",
+    "Iron rusts because it reacts with water and air."
+   ],
+   "answer": "C",
+   "why": "'Because' brings in a reason: reacting with water and air explains why iron rusts.",
+   "wrong": {
+    "A": "'but' shows a contrast between strong and rusting. It doesn't give a reason.",
+    "B": "'or' after an instruction gives a warning, not a reason."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "It started raining, ___ the umpires stopped the match.",
+   "options": [
+    "so",
+    "but",
+    "because"
+   ],
+   "answer": "A",
+   "why": "Stopping the match is the result of the rain, so 'so' joins the cause and the result.",
+   "wrong": {
+    "B": "'but' shows a contrast. Stopping play for rain is expected, not a surprise.",
+    "C": "'because' would make stopping the match the reason it rained. It's the other way round."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Kabir bowled well, ___ his team still lost the match.",
+   "options": [
+    "so",
+    "but",
+    "or"
+   ],
+   "answer": "B",
+   "why": "'Still' shows the result was not what we expected after good bowling, so we use 'but'.",
+   "wrong": {
+    "A": "'so' would make losing a result of good bowling. That doesn't follow.",
+    "C": "'or' gives a choice between two things. Both things really happened."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Do you want to bat first ___ bowl first?",
+   "options": [
+    "or",
+    "and",
+    "so"
+   ],
+   "answer": "A",
+   "why": "Only one can come first, so 'or' gives a choice between the two.",
+   "wrong": {
+    "B": "'and' would mean doing both first. Only one can come first, so use 'or'.",
+    "C": "'so' brings a result. Bowling is not a result of batting; it is the other choice."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Unless it will rain tomorrow, we can finish the Test match.",
+   "options": [
+    "Unless",
+    "will",
+    "finish",
+    "match"
+   ],
+   "answer": "B",
+   "why": "After 'unless', we talk about the future with the present form: 'unless it rains', not 'unless it will rain'.",
+   "wrong": {
+    "A": "'Unless' fits: it means 'if it doesn't rain'. Look at the word after 'it'.",
+    "C": "'finish' is fine after can. Look at the word right after 'it'.",
+    "D": "'match' is fine: the Test match is what we want to finish. Look after 'Unless'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ the pitch was dry and dusty, the spinners took most of the wickets.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless"
+   ],
+   "answer": "A",
+   "why": "A dry, dusty pitch helps spin bowling, so it is the reason, and 'Because' brings it in.",
+   "wrong": {
+    "B": "'Although' shows a surprise. Spinners doing well on a dry, dusty pitch is expected.",
+    "C": "'Unless' means 'if not' and sets a condition. This is a fact about the match."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Although our team lost, but the fans cheered loudly.",
+    "Although our team lost, so the fans cheered loudly.",
+    "Although our team lost, the fans cheered loudly."
+   ],
+   "answer": "C",
+   "why": "'Although' joins the two ideas by itself, so nothing else is needed before 'the fans'.",
+   "wrong": {
+    "A": "'Although' and 'but' do the same job. In English, use only one of them.",
+    "B": "'so' shows a result, and 'although' already joins the ideas. Drop 'so'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "In the last over, either Raza ___ Tenzin will bowl.",
+   "options": [
+    "or",
+    "nor",
+    "and"
+   ],
+   "answer": "A",
+   "why": "'Either' pairs with 'or': one of the two will bowl the last over.",
+   "wrong": {
+    "B": "'nor' pairs with 'neither'. After 'either', use 'or'.",
+    "C": "'and' pairs with 'both'. Only one bowler can bowl an over, so use 'either ... or'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Both Harpreet and Joseph ___ in the nets every morning.",
+   "options": [
+    "practises",
+    "practise",
+    "is practising"
+   ],
+   "answer": "B",
+   "why": "'Both ... and' joins two people, so the verb is for more than one: practise, with no -s.",
+   "wrong": {
+    "A": "'practises' with -s is for one person. Harpreet and Joseph are two.",
+    "C": "'is' is for one person, and 'every morning' is a habit. Two people need practise."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I studied all night, ___ I felt sleepy in the exam.",
+   "options": [
+    "so",
+    "because",
+    "or"
+   ],
+   "answer": "A",
+   "why": "Feeling sleepy is the result of studying all night, so 'so' joins the cause and the result.",
+   "wrong": {
+    "B": "'because' would make sleepiness the reason for studying all night. It's the result.",
+    "C": "'or' gives a choice between two things. Both things really happened."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The canteen food is cheap, ___ it is not very tasty.",
+   "options": [
+    "or",
+    "but",
+    "so"
+   ],
+   "answer": "B",
+   "why": "Cheap is a good point and not tasty is a bad one, so 'but' shows the contrast.",
+   "wrong": {
+    "A": "'or' gives a choice between two things. Both facts are true about the food.",
+    "C": "'so' would make the taste a result of the price. The sentence shows a contrast."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Meera missed the lecture ___ her bus broke down.",
+   "options": [
+    "so",
+    "but",
+    "because"
+   ],
+   "answer": "C",
+   "why": "The bus breaking down is the reason she missed the lecture, so we use 'because'.",
+   "wrong": {
+    "A": "'so' would make the breakdown a result of missing the lecture. It was the cause.",
+    "B": "'but' shows a contrast. A broken bus and a missed lecture go together."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Both Aarav or Fatima are in the college cricket team.",
+   "options": [
+    "Aarav",
+    "or",
+    "are",
+    "team"
+   ],
+   "answer": "B",
+   "why": "'Both' pairs with 'and': both Aarav and Fatima. 'Or' belongs with 'either'.",
+   "wrong": {
+    "A": "'Aarav' is fine: he is one of the two people. Look at the word joining the names.",
+    "C": "'are' is fine: two people take are. Look at the word between the names.",
+    "D": "'team' is fine: it says where they play. Look at the word between the names."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "___ the hostel is far from the library, Imran goes there every evening.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless"
+   ],
+   "answer": "B",
+   "why": "Going every evening to a library that is far away is a surprise, so 'Although' brings in the fact.",
+   "wrong": {
+    "A": "'Because' would make the distance the reason he goes. Distance makes it harder, not easier.",
+    "C": "'Unless' means 'if not' and sets a condition. This is a fact about Imran."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Unless you will submit the project by Friday, you will lose marks.",
+    "Unless you don't submit the project by Friday, you will lose marks.",
+    "Unless you submit the project by Friday, you will lose marks."
+   ],
+   "answer": "C",
+   "why": "After 'unless', use the present form for the future, and no extra 'not': 'unless you submit'.",
+   "wrong": {
+    "A": "After 'unless', don't use 'will'. Say 'unless you submit', not 'unless you will submit'.",
+    "B": "'Unless you don't' says 'not' twice. 'Unless' already means 'if not'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "___ the Wi-Fi in the hostel was slow, Joseph studied in the library.",
+   "options": [
+    "Because",
+    "Because of",
+    "So"
+   ],
+   "answer": "A",
+   "why": "'The Wi-Fi in the hostel was slow' is a full idea with a verb, and it is the reason, so start with 'Because'.",
+   "wrong": {
+    "B": "'Because of' goes before a noun (because of the slow Wi-Fi). Here a full idea follows.",
+    "C": "'So' brings a result and can't start the reason like this. Use 'Because' for the reason."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence means 'if you don't hurry, you'll miss the placement talk'?",
+   "options": [
+    "Hurry up, and you'll miss the placement talk.",
+    "Hurry up, or you'll miss the placement talk.",
+    "Hurry up, so you'll miss the placement talk."
+   ],
+   "answer": "B",
+   "why": "After an order, 'or' means 'if you don't': if you don't hurry, you'll miss the talk.",
+   "wrong": {
+    "A": "'and' here means hurrying leads to missing the talk. That is the opposite.",
+    "C": "'so' would make missing the talk a result of hurrying. The meaning needs 'or'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The meeting ran late, ___ I missed my usual metro.",
+   "options": [
+    "but",
+    "or",
+    "so"
+   ],
+   "answer": "C",
+   "why": "Missing the metro is the result of the late meeting, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'but' shows a contrast. Missing a train after a long meeting is expected.",
+    "B": "'or' gives a choice between two things. Both things really happened."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please send both the report ___ the invoice by 5 p.m.",
+   "options": [
+    "and",
+    "or",
+    "nor"
+   ],
+   "answer": "A",
+   "why": "'Both' pairs with 'and': the manager wants the two files.",
+   "wrong": {
+    "B": "'or' pairs with 'either' and offers a choice. 'Both' needs 'and'.",
+    "C": "'nor' pairs with 'neither' and means 'not'. 'Both' needs 'and'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Sunita worked till midnight, ___ the slides are still not ready.",
+   "options": [
+    "so",
+    "but",
+    "or"
+   ],
+   "answer": "B",
+   "why": "Working till midnight should get the slides done, so 'still not ready' is a contrast: 'but'.",
+   "wrong": {
+    "A": "'so' would make the unfinished slides a result of hard work. That doesn't follow.",
+    "C": "'or' gives a choice between two things. Both things are true."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Because the server was down, so nobody could send emails.",
+   "options": [
+    "server",
+    "down",
+    "so",
+    "emails"
+   ],
+   "answer": "C",
+   "why": "'Because' already joins the two ideas, so the extra 'so' has to go. In English, use only one.",
+   "wrong": {
+    "A": "'server' is fine: it is what was down. Look at the joining words.",
+    "B": "'down' is fine: it means not working. Look at the word after the comma.",
+    "D": "'emails' is fine: it is what they couldn't send. Look at the joining words."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The office will close early on Friday ___ the Diwali party.",
+   "options": [
+    "because",
+    "because of",
+    "although"
+   ],
+   "answer": "B",
+   "why": "'The Diwali party' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "A": "'because' needs a full idea with a verb (because there is a Diwali party).",
+    "C": "'although' shows a surprise and needs a full idea. The party is the reason."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which sentence makes sense?",
+   "options": [
+    "Because Fatima was new, she led the team meeting well.",
+    "Fatima was new, so she led the team meeting well.",
+    "Although Fatima was new, she led the team meeting well."
+   ],
+   "answer": "C",
+   "why": "Leading a meeting well when you are new is a surprise, so 'although' fits the two ideas.",
+   "wrong": {
+    "A": "'Because' would make being new the reason she led well. Being new usually makes it harder.",
+    "B": "'so' would make leading well a result of being new. That doesn't follow."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "I will send the file today ___ my laptop crashes again.",
+   "options": [
+    "if",
+    "unless",
+    "because"
+   ],
+   "answer": "B",
+   "why": "'Unless' means 'if not': I will send it today if my laptop doesn't crash again.",
+   "wrong": {
+    "A": "'if my laptop crashes' would mean the crash makes me send it. We need 'if not': 'unless'.",
+    "C": "'because' would make a crash the reason for sending the file. That doesn't make sense."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Because of the traffic was heavy, I reached the office late.",
+    "Because the traffic, I reached the office late.",
+    "Because of the traffic, so I reached the office late.",
+    "Because of the traffic, I reached the office late."
+   ],
+   "answer": "D",
+   "why": "'The traffic' is a noun, so it follows 'because of', and nothing more is needed to join the ideas.",
+   "wrong": {
+    "A": "'the traffic was heavy' is a full idea with a verb, so it needs 'because', not 'because of'.",
+    "B": "'because' alone needs a full idea with a verb. Before a noun like the traffic, add of.",
+    "C": "'so' is extra: 'because of' already links the reason to the result."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The film was very long, ___ nobody left the hall early.",
+   "options": [
+    "so",
+    "but",
+    "because"
+   ],
+   "answer": "B",
+   "why": "We might expect people to leave a very long film early, so nobody leaving is a contrast: 'but'.",
+   "wrong": {
+    "A": "'so' would make staying a result of the film being long. That doesn't follow.",
+    "C": "'because' would make nobody leaving the reason the film was long. That doesn't make sense."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Shall we watch a Tamil film ___ a Marathi film? We only have time for one.",
+   "options": [
+    "and",
+    "or",
+    "so"
+   ],
+   "answer": "B",
+   "why": "'Only time for one' means we choose between the two films, so we use 'or'.",
+   "wrong": {
+    "A": "'and' would mean watching both films. There is time for only one.",
+    "C": "'so' brings a result. A Marathi film is not a result of a Tamil film; it's the other choice."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Lakshmi practises the veena every day ___ she has a concert next week.",
+   "options": [
+    "so",
+    "but",
+    "because"
+   ],
+   "answer": "C",
+   "why": "The concert next week is the reason for her daily practice, so 'because' brings in the reason.",
+   "wrong": {
+    "A": "'so' would make the concert a result of her practice. The concert is the reason.",
+    "B": "'but' shows a contrast. Practising before a concert is expected, not a surprise."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Neither the story or the songs were good.",
+   "options": [
+    "story",
+    "or",
+    "songs",
+    "good"
+   ],
+   "answer": "B",
+   "why": "'Neither' pairs with 'nor': neither the story nor the songs. 'Or' belongs with 'either'.",
+   "wrong": {
+    "A": "'story' is fine: it is one thing that wasn't good. Look at the word after it.",
+    "C": "'songs' is fine: it is the second thing. Look at the word that joins them.",
+    "D": "'good' is fine: it says what they were not. Look at the word between story and songs."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "___ the trailer was boring, the film became a big hit.",
+   "options": [
+    "Although",
+    "Because",
+    "Unless"
+   ],
+   "answer": "A",
+   "why": "A boring trailer and a big hit don't match, so 'Although' brings in the surprising fact.",
+   "wrong": {
+    "B": "'Because' would make the boring trailer the reason for the hit. That doesn't follow.",
+    "C": "'Unless' means 'if not' and sets a condition. This is a fact about the film."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Because the theatre was full, so we booked tickets for the late show.",
+    "The theatre was full, so we booked tickets for the late show.",
+    "The theatre was full because we booked tickets for the late show."
+   ],
+   "answer": "B",
+   "why": "The full theatre is the cause and booking the late show is the result, so 'so' joins them.",
+   "wrong": {
+    "A": "'Because' and 'so' can't share one sentence. Use only one of them.",
+    "C": "'because' would make our booking the reason the theatre was full. It's the other way round."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Book the concert tickets now, ___ the best seats will be gone.",
+   "options": [
+    "and",
+    "or",
+    "so"
+   ],
+   "answer": "B",
+   "why": "After an instruction, 'or' means 'if you don't': if you don't book now, the best seats will go.",
+   "wrong": {
+    "A": "'and' here would mean booking now makes the best seats disappear. That's the opposite.",
+    "C": "'so' would make the seats going a result of booking. The meaning is a warning: 'or'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Many people watched the show because its songs.",
+    "Many people watched the show because of its songs were catchy.",
+    "Many people watched the show because of its songs.",
+    "Many people watched the show, so its songs were catchy."
+   ],
+   "answer": "C",
+   "why": "'Its songs' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "A": "'because' alone needs a full idea with a verb (because its songs were catchy).",
+    "B": "'because of' can't take a full idea with a verb. Use 'because' before 'its songs were'.",
+    "D": "'so' makes catchy songs a result of people watching. The songs were the reason."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The train was late, ___ we waited on the platform for two hours.",
+   "options": [
+    "so",
+    "but",
+    "or"
+   ],
+   "answer": "A",
+   "why": "Waiting two hours is the result of the late train, so 'so' joins the cause and the result.",
+   "wrong": {
+    "B": "'but' shows a contrast. Waiting for a late train is expected, not a surprise.",
+    "C": "'or' gives a choice between two things. Both things really happened."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We can go to Shimla by bus ___ by train. Which do you prefer?",
+   "options": [
+    "and",
+    "or",
+    "but"
+   ],
+   "answer": "B",
+   "why": "These are two ways to get there and we pick one, so 'or' gives the choice.",
+   "wrong": {
+    "A": "'and' would mean using the bus and the train together. We choose one way.",
+    "C": "'but' shows a contrast. Here we only offer two equal ways to travel."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Tenzin packed a warm jacket ___ it gets cold in Ladakh at night.",
+   "options": [
+    "but",
+    "because",
+    "so"
+   ],
+   "answer": "B",
+   "why": "The cold nights in Ladakh are the reason for packing a jacket, so 'because' brings in the reason.",
+   "wrong": {
+    "A": "'but' shows a contrast. Packing a jacket for cold nights is expected.",
+    "C": "'so' would make the cold a result of packing a jacket. It is the reason."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Because of the road was closed, our bus took a longer route.",
+   "options": [
+    "of",
+    "closed",
+    "bus",
+    "longer"
+   ],
+   "answer": "A",
+   "why": "'The road was closed' is a full idea with a verb, so we use only 'because', without 'of'.",
+   "wrong": {
+    "B": "'closed' is fine: it says what happened to the road. Look at the first words.",
+    "C": "'bus' is fine: it is what took the longer route. Look at the word after 'Because'.",
+    "D": "'longer' is fine: it compares the new route with the usual one. Look after 'Because'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "___ the hotel was cheap, the rooms were very clean.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless"
+   ],
+   "answer": "B",
+   "why": "We may not expect a cheap hotel to be very clean, so 'Although' brings in the surprise.",
+   "wrong": {
+    "A": "'Because' would make the low price the reason the rooms were clean. That doesn't follow.",
+    "C": "'Unless' means 'if not' and sets a condition. This is a fact about the hotel."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both my parents or my grandmother are coming to Varanasi.",
+    "Both my parents and my grandmother is coming to Varanasi.",
+    "Both my parents and my grandmother are coming to Varanasi."
+   ],
+   "answer": "C",
+   "why": "'Both' pairs with 'and', and the group is more than one person, so the verb is are.",
+   "wrong": {
+    "A": "'or' pairs with 'either'. After 'both', use 'and'.",
+    "B": "'is' is for one person. My parents and my grandmother are more than one, so say are."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "___ you carry a valid ID, you can't board the train.",
+   "options": [
+    "If",
+    "Because",
+    "Unless"
+   ],
+   "answer": "C",
+   "why": "'Unless' means 'if not': if you don't carry a valid ID, you can't board the train.",
+   "wrong": {
+    "A": "'If you carry an ID' would mean the ID stops you boarding. We need 'if not': 'unless'.",
+    "B": "'Because' would make the ID the reason you can't board. The ID lets you board."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "In which sentence does 'or' mean 'if not'?",
+   "options": [
+    "Do you want tea or coffee on the train?",
+    "We can visit Goa or Kerala this winter.",
+    "Wear a cap, or you will get sunburnt on the beach."
+   ],
+   "answer": "C",
+   "why": "After the order 'Wear a cap', 'or' warns what happens if you don't: you will get sunburnt.",
+   "wrong": {
+    "A": "Here 'or' gives a choice between two drinks. It doesn't mean 'if not'.",
+    "B": "Here 'or' gives a choice between two places. It doesn't mean 'if not'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Rohan wanted new shoes, ___ he started saving fifty rupees a week.",
+   "options": [
+    "but",
+    "so",
+    "or"
+   ],
+   "answer": "B",
+   "why": "Saving money is the result of wanting new shoes, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'but' shows a contrast. Saving for something you want is expected, not a surprise.",
+    "C": "'or' gives a choice between two things. Here one thing led to the other."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "You can pay by UPI ___ in cash, as you like.",
+   "options": [
+    "or",
+    "and",
+    "so"
+   ],
+   "answer": "A",
+   "why": "'As you like' shows you pick one of two ways to pay, so 'or' gives the choice.",
+   "wrong": {
+    "B": "'and' would mean paying both ways at once. You choose one.",
+    "C": "'so' brings a result. Paying in cash is not a result of UPI; it's the other choice."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I liked the dress, ___ it was too expensive for me.",
+   "options": [
+    "so",
+    "because",
+    "but"
+   ],
+   "answer": "C",
+   "why": "Liking the dress is a good point and the high price is a problem, so 'but' shows the contrast.",
+   "wrong": {
+    "A": "'so' would make the high price a result of my liking it. That doesn't follow.",
+    "B": "'because' would make the price the reason I liked it. That doesn't make sense."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Unless you will compare prices online, you may pay too much.",
+   "options": [
+    "will",
+    "compare",
+    "online",
+    "much"
+   ],
+   "answer": "A",
+   "why": "After 'unless', we use the present form for the future: 'unless you compare', not 'unless you will compare'.",
+   "wrong": {
+    "B": "'compare' is fine: it is what you should do. Look at the word before it.",
+    "C": "'online' is fine: it says where you compare prices. Look at the word after you.",
+    "D": "'much' is fine: 'too much' means more than you need to. Look right after 'Unless you'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "The price of onions went up ___ the poor harvest.",
+   "options": [
+    "because",
+    "because of",
+    "so"
+   ],
+   "answer": "B",
+   "why": "'The poor harvest' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "A": "'because' needs a full idea with a verb (because the harvest was poor).",
+    "C": "'so' brings a result, and the poor harvest is the reason. Use 'because of'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Although the shop had a big sale, but Joseph bought nothing.",
+    "Although the shop had a big sale, Joseph bought nothing.",
+    "Because the shop had a big sale, Joseph bought nothing."
+   ],
+   "answer": "B",
+   "why": "A big sale usually means buying, so 'Although' shows the surprise, and it needs no 'but'.",
+   "wrong": {
+    "A": "'Although' and 'but' do the same job. In English, use only one of them.",
+    "C": "'Because' would make the sale the reason he bought nothing. That doesn't follow."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have neither cash or a card with me.",
+    "I don't have neither cash nor a card with me.",
+    "I have either cash nor a card with me.",
+    "I have neither cash nor a card with me."
+   ],
+   "answer": "D",
+   "why": "'Neither ... nor' means not this and not that, and it already carries the 'not': neither cash nor a card.",
+   "wrong": {
+    "A": "'or' pairs with 'either'. After 'neither', use 'nor'.",
+    "B": "'don't' and 'neither' both say 'not', so it's a double 'not'. Drop don't.",
+    "C": "'either' pairs with 'or', and 'nor' pairs with 'neither'. Here we mean 'not', so 'neither ... nor'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence shows a contrast?",
+   "options": [
+    "The phone was cheap, so I bought it.",
+    "The phone was cheap because it was an old model.",
+    "The phone was cheap, but the battery was weak."
+   ],
+   "answer": "C",
+   "why": "'But' links a good point (cheap) with a bad one (weak battery), so this sentence shows a contrast.",
+   "wrong": {
+    "A": "'so' shows a result: buying it because it was cheap. Nothing contrasts here.",
+    "B": "'because' gives a reason why it was cheap. Nothing contrasts here."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I was very tired, ___ I went to bed early.",
+   "options": [
+    "so",
+    "because",
+    "but"
+   ],
+   "answer": "A",
+   "why": "Going to bed early is the result of being tired, so 'so' joins the cause and the result.",
+   "wrong": {
+    "B": "'because' would make going to bed the reason for being tired. It's the result.",
+    "C": "'but' shows a contrast. Sleeping early when you are tired is expected."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor told Fatima to drink more water ___ walk every day.",
+   "options": [
+    "but",
+    "and",
+    "so"
+   ],
+   "answer": "B",
+   "why": "The doctor gave two pieces of advice, so 'and' adds the second one.",
+   "wrong": {
+    "A": "'but' shows a contrast. Walking doesn't go against drinking water; it's more advice.",
+    "C": "'so' brings a result. Walking every day is not a result of drinking water."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Arjun runs every morning ___ he wants to stay fit.",
+   "options": [
+    "so",
+    "or",
+    "because"
+   ],
+   "answer": "C",
+   "why": "Wanting to stay fit is the reason he runs, so 'because' brings in the reason.",
+   "wrong": {
+    "A": "'so' would make wanting to be fit a result of running. It is the reason.",
+    "B": "'or' gives a choice between two things. Here one idea explains the other."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Both yoga or walking are good for your back.",
+   "options": [
+    "yoga",
+    "or",
+    "walking",
+    "good"
+   ],
+   "answer": "B",
+   "why": "'Both' pairs with 'and': both yoga and walking. 'Or' belongs with 'either'.",
+   "wrong": {
+    "A": "'yoga' is fine: it's the first activity. Look at the word joining the two.",
+    "C": "'walking' is fine: it's the second activity. Look at the word before it.",
+    "D": "'good' is fine: it says what they are for your back. Look at the joining word."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "You won't get better ___ you rest properly.",
+   "options": [
+    "because",
+    "unless",
+    "or"
+   ],
+   "answer": "B",
+   "why": "'Unless' means 'if not': you won't get better if you don't rest properly.",
+   "wrong": {
+    "A": "'because' would make resting the reason you don't get better. Rest helps you heal.",
+    "C": "'or' gives a choice, which doesn't fit here. We need 'if not': 'unless'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "The school marathon was put off ___ the heat wave.",
+   "options": [
+    "because of",
+    "because",
+    "although"
+   ],
+   "answer": "A",
+   "why": "'The heat wave' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "B": "'because' needs a full idea with a verb (because there was a heat wave).",
+    "C": "'although' shows a surprise and needs a full idea. The heat is the reason."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Because she slept only four hours, so Priya felt dizzy.",
+    "Priya felt dizzy because of she slept only four hours.",
+    "Priya felt dizzy, so she slept only four hours.",
+    "Priya felt dizzy because she slept only four hours."
+   ],
+   "answer": "D",
+   "why": "Sleeping only four hours is the reason, a full idea with a verb, so it follows 'because' alone.",
+   "wrong": {
+    "A": "'Because' and 'so' can't share one sentence. Use only one of them.",
+    "B": "'because of' goes before a noun (because of poor sleep). Before 'she slept', use 'because'.",
+    "C": "'so' makes the short sleep a result of feeling dizzy. It was the cause."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which sentence shows a surprise?",
+   "options": [
+    "Nikhil ate a big lunch, so he skipped dinner.",
+    "Although Nikhil ate a big lunch, he felt hungry an hour later.",
+    "Nikhil ate a big lunch because he was very hungry."
+   ],
+   "answer": "B",
+   "why": "Feeling hungry soon after a big lunch is unexpected, and 'Although' marks that surprise.",
+   "wrong": {
+    "A": "'so' shows a result: skipping dinner after a big lunch is expected, not a surprise.",
+    "C": "'because' gives a reason for the big lunch. Nothing surprising happens."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The monsoon came late, ___ the farmers planted their rice late.",
+   "options": [
+    "or",
+    "so",
+    "but"
+   ],
+   "answer": "B",
+   "why": "Planting late is the result of the late monsoon, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'or' gives a choice between two things. Both things really happened.",
+    "C": "'but' shows a contrast. Late rain and late planting go together."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Our village has a school ___ a health centre.",
+   "options": [
+    "and",
+    "or",
+    "but"
+   ],
+   "answer": "A",
+   "why": "The village has both places, so 'and' adds the second one.",
+   "wrong": {
+    "B": "'or' would mean the village has only one of the two. It has both.",
+    "C": "'but' shows a contrast. A health centre doesn't go against a school; it's one more place."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The cows are hungry, ___ Kishan is feeding them hay.",
+   "options": [
+    "because",
+    "but",
+    "so"
+   ],
+   "answer": "C",
+   "why": "Feeding them is the result of the cows being hungry, so 'so' joins the cause and the result.",
+   "wrong": {
+    "A": "'because' would make Kishan's feeding the reason they are hungry. It's the result.",
+    "B": "'but' shows a contrast. Feeding hungry cows is expected."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Although the harvest was good, but prices at the mandi were low.",
+   "options": [
+    "harvest",
+    "good",
+    "but",
+    "low"
+   ],
+   "answer": "C",
+   "why": "'Although' already joins the two ideas and shows the contrast, so 'but' is extra. Use only one.",
+   "wrong": {
+    "A": "'harvest' is fine: it's what was good this year. Look at the joining words.",
+    "B": "'good' is fine: it describes the harvest. Look at the word after the comma.",
+    "D": "'low' is fine: it describes the prices. Look at the word after the comma."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The crops will dry up ___ it rains this week.",
+   "options": [
+    "unless",
+    "if",
+    "so"
+   ],
+   "answer": "A",
+   "why": "'Unless' means 'if not': the crops will dry up if it doesn't rain this week.",
+   "wrong": {
+    "B": "'if it rains' would mean rain dries up the crops. We need 'if not': 'unless'.",
+    "C": "'so' brings a result and doesn't fit before a condition. We need 'if not': 'unless'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The panchayat meeting was put off ___ the village fair.",
+   "options": [
+    "because",
+    "so",
+    "because of"
+   ],
+   "answer": "C",
+   "why": "'The village fair' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "A": "'because' needs a full idea with a verb (because the fair was on).",
+    "B": "'so' brings a result. The fair is the reason, and it's a noun: 'because of'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Either we sell the wheat now nor we store it till prices rise.",
+    "Either we sell the wheat now or we store it till prices rise.",
+    "Neither we sell the wheat now or we store it till prices rise."
+   ],
+   "answer": "B",
+   "why": "'Either ... or' offers two choices: sell the wheat now, or store it and sell later.",
+   "wrong": {
+    "A": "'nor' pairs with 'neither'. After 'either', use 'or'.",
+    "C": "'neither' pairs with 'nor' and means 'not'. For two choices, use 'either ... or'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence says Ramu has no tractor and no bullock cart?",
+   "options": [
+    "Ramu has either a tractor or a bullock cart.",
+    "Ramu has both a tractor and a bullock cart.",
+    "Ramu has neither a tractor nor a bullock cart."
+   ],
+   "answer": "C",
+   "why": "'Neither ... nor' means not this one and not that one, so Ramu has none of the two.",
+   "wrong": {
+    "A": "'either ... or' means Ramu has one of the two. The question says he has none.",
+    "B": "'both ... and' means Ramu has the two of them. The question says he has none."
+   }
+  }
+ ]
+}

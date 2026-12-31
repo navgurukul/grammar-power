@@ -1,0 +1,838 @@
+{
+ "title": "Past Continuous: tab ho raha tha",
+ "lesson": {
+  "1": "Past continuous un kaamon ke liye hai jo past mein kisi time par chal rahe the: shuru ho chuke the, par abhi khatam nahin hue the. At 9 last night, I was watching TV ka matlab: 9 baje main TV dekh hi raha tha.",
+  "2": "Pehle 'was' ya 'were' bolo, phir verb ke saath '-ing'. 'I', 'he', 'she', 'it' ya ek insaan ke saath 'was' (Riya 'was' cooking). You, 'we', 'they' ya ek se zyada ke saath 'were' (The boys 'were' playing). You ke saath hamesha 'were', chahe ek hi insaan ho. 'not' ke liye 'wasn't' ya 'weren't' bolo. Sawaal poochhne ke liye was ya were pehle rakho: Were 'you' sleeping?",
+  "3": "I, he, she, it ya Riya ke saath was, phir cooking, reading, sleeping jaisa -ing wala verb: At 8 last night, Riya was cooking dinner.",
+  "4": "you, we, they ya the boys ke saath were, phir playing, waiting, studying jaisa -ing wala verb: We were studying at 10 last night.",
+  "5": "Aksar ek lamba kaam kisi chhote kaam se beech mein kat jaata hai. Lambe kaam ke liye 'was' ya 'were' aur '-ing' form, chhote kaam ke liye past form ('rang', 'came', 'went'). Chhote kaam se pehle 'when' lagao: I was cooking when the phone rang.",
+  "6": "Lambe kaam se pehle 'while' lagao, khaaskar jab ek hi time par chal rahe do lambe kaam jodne hon: While Riya was reading, Arjun was singing. 'During' kisi cheez se pehle aata hai, poore kaam se pehle nahin: 'during the match'.",
+  "7": "Lamba kaam was ya were ke saath (cooking, walking), phir when, phir chhota kaam past form mein (rang, came, started): We were walking home when it started to rain.",
+  "8": "Kal raat 8 baje hum match dekh rahe the.",
+  "9": "Jab Arjun ki mummy ne phone kiya, tab woh so raha tha.",
+  "10": "Jab Riya chai bana rahi thi, tab uska bhai kamra saaf kar raha tha.",
+  "11": "Jab light gayi, kya tum padh rahe the?",
+  "12": "Hindi 'padh rahe the' mein 'the' hota hai, isliye 'was' ya 'were' mat chhodo, aur '-ing' bhi mat chhodo. 'We were studying' bolo, 'We studying' ya 'We were study' nahin. Aur 'you' ke saath 'were' lagao: 'You were sleeping', 'You was sleeping' nahin.",
+  "13": "'know', 'like', 'want', 'need' aur 'have' (jab matlab ho 'paas hona') jaise words haalat batate hain, kaam nahin, isliye inke saath '-ing' nahin lagta. 'I knew the answer' bolo, 'I was knowing the answer' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'At 9 p.m. yesterday' past ka ek pal hai, aur 'I' ke saath 'was' lagta hai: I was watching.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'was' lagao: 'was watching'.",
+    "C": "'am watching' ka matlab hai abhi. 'Yesterday' isse past mein le jaata hai, isliye 'was'.",
+    "D": "'watching' I ke baad akela nahin aa sakta. Pehle 'was' chahiye: 'was watching'."
+   }
+  },
+  "2": {
+   "why": "Baarish shuru hui tab game chal raha tha, aur 'they' ke saath 'were' lagta hai: they were playing.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. They ek se zyada hain, isliye 'were'.",
+    "C": "'are playing' ka matlab hai abhi. 'Started' batata hai ki yeh past ki baat hai.",
+    "D": "'play' abhi ki aadaton ke liye hai. Game past ke ek pal par chal raha tha: 'were playing'."
+   }
+  },
+  "3": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was writing'.",
+   "wrong": {
+    "A": "'write' simple form hai. 'was' ke baad '-ing' form lagao: 'writing'.",
+    "B": "'wrote' pehle se past hai. 'was' past dikha deta hai, isliye '-ing' form: 'writing'.",
+    "D": "'written' 'has' ya 'had' ke baad aata hai ('had written'). 'was' ke baad 'writing' lagao."
+   }
+  },
+  "4": {
+   "why": "Phone ek chhote pal mein baja aur cooking beech mein ruk gayi, isliye uske pehle 'when' lagta hai.",
+   "wrong": {
+    "A": "'while' lambe chalte kaam ke saath aata hai (while I was cooking). Phone bajna chhota kaam hai.",
+    "C": "'during' kisi cheez se pehle aata hai, jaise 'during dinner', 'the phone rang' se pehle nahin."
+   }
+  },
+  "5": {
+   "why": "Do lambe kaam ek hi time par chal rahe the, isliye unhe 'while' se jodte hain.",
+   "wrong": {
+    "A": "'During' kisi cheez se pehle aata hai, jaise 'during the holidays', 'Riya was reading' se pehle nahin.",
+    "C": "'Meanwhile' full stop ke baad naya sentence shuru karta hai. Yeh aise do hisson ko nahin jod sakta."
+   }
+  },
+  "6": {
+   "why": "Past mein 'you' ke saath hamesha 'were' lagta hai, chahe ek hi insaan ho: you were sleeping.",
+   "wrong": {
+    "B": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'You' ke saath, ek insaan ho tab bhi, 'were'.",
+    "C": "'is' 'he', 'she', 'it' ke liye hai aur abhi ki baat karta hai. Past mein 'you' ke saath 'were'.",
+    "D": "'are' abhi ki baat karta hai. 'I called' isse past mein le jaata hai: 'were'."
+   }
+  },
+  "7": {
+   "why": "'Last night' past hai, aur sawaal hai ki kya chal raha tha, isliye 'you' se pehle 'were' aata hai.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'You' ke saath 'were' lagao.",
+    "B": "'did' simple form ke saath aata hai (What did you do?). 'doing' ke saath 'were' lagao.",
+    "D": "'are' abhi ke baare mein poochhta hai. 'Last night' past hai, isliye 'were'."
+   }
+  },
+  "8": {
+   "why": "'We' ek se zyada log hain, isliye 'were', aur verb par '-ing': 'were going'.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao.",
+    "C": "'were go' mein '-ing' nahin hai. 'were' ke baad 'going' bolo.",
+    "D": "'We going' mein 'were' nahin hai. Hindi 'ja rahe the' mein 'the' hai; English mein 'were' chahiye."
+   }
+  },
+  "9": {
+   "why": "The students ek se zyada hain, isliye 'were', phir '-ing' form: 'were writing'.",
+   "wrong": {
+    "A": "'was' ek insaan ke liye hai. The students kai hain, isliye 'were'.",
+    "B": "'were write' mein '-ing' nahin hai. 'were' ke baad 'writing' bolo.",
+    "C": "'The students writing' mein 'were' nahin hai. '-ing' form se pehle 'were' chahiye."
+   }
+  },
+  "10": {
+   "why": "Arjun ek insaan ('he') hai, isliye 'were' nahin, 'was': Arjun was sleeping.",
+   "wrong": {
+    "A": "'Arjun' theek hai: wahi so raha hai. Uske naam ke baad wala word dekho.",
+    "C": "'sleeping' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'arrived' theek hai: guests ek chhote pal mein aaye. 'were' ko dekho."
+   }
+  },
+  "11": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was walking'.",
+   "wrong": {
+    "A": "'I' theek hai: yahi paidal ja raha tha. 'was' ke baad wala verb dekho.",
+    "B": "'was' 'I' ke saath sahi hai. Gadbad uske baad wale word mein hai.",
+    "D": "'saw' theek hai: dekhna ek chhote pal mein hua. 'walk' ko dekho."
+   }
+  },
+  "12": {
+   "why": "'were' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'were studying'.",
+   "wrong": {
+    "A": "'lights' theek hai: yahi band hui thi. Sentence ka aakhri hissa dekho.",
+    "B": "'went' theek hai: light ek chhote pal mein gayi. 'study' ko dekho.",
+    "C": "'were' 'we' ke saath sahi hai. Gadbad uske baad wale word mein hai."
+   }
+  },
+  "13": {
+   "why": "'Ja raha tha' chal raha tha, isliye 'was going'; 'shuru ho gayi' chhota kaam hai, isliye 'started'.",
+   "wrong": {
+    "A": "Iska matlab hai ki jab tum gaye, baarish pehle se ho rahi thi. Hindi mein baarish raaste mein shuru hoti hai.",
+    "C": "'is raining' abhi ki baat hai. Poori kahani past mein hai.",
+    "D": "'was start' saath nahin aa sakte, aur 'go' abhi ki baat hai. started aur 'was going' bolo."
+   }
+  },
+  "14": {
+   "why": "'Padh rahe the' ka matlab hai us past ke pal par kaam chal raha tha, isliye 'were studying'.",
+   "wrong": {
+    "A": "'are studying' ka matlab hai abhi. 'Yesterday' ke saath past chahiye: 'were studying'.",
+    "B": "'studied' sirf batata hai ki kaam hua. 'Padh rahe the' matlab 6 baje chal raha tha.",
+    "D": "'have been studying' abhi tak pahunchta hai. 'Yesterday' khatam ho chuka time hai."
+   }
+  },
+  "15": {
+   "why": "Dinner lamba kaam tha, isliye 'was having'; bell chhota tha, isliye 'rang', past form.",
+   "wrong": {
+    "B": "'was ring' saath nahin aa sakte. Chhote kaam ke liye past form: 'rang'.",
+    "C": "'the doorbell ringing' mein koi asli verb nahin hai. Chhote kaam ko 'rang' chahiye.",
+    "D": "'am having' matlab abhi, par 'rang' past hai. Dono ko past mein rakho: 'was having'."
+   }
+  },
+  "16": {
+   "why": "'At 7 last night' past ka ek pal hai, aur Amma ek insaan hain, isliye 'was cooking'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ke liye hai. Amma ek insaan hain, isliye 'was'.",
+    "C": "'is cooking' matlab abhi. 'Last night' isse past mein le jaata hai."
+   }
+  },
+  "17": {
+   "why": "My brothers ek se zyada hain, aur yeh past mein chal raha tha, isliye 'were chopping'.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. My brothers ek se zyada hain: 'were'.",
+    "C": "'are' abhi ki baat hai. 'I entered' kahani ko past mein rakhta hai."
+   }
+  },
+  "18": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was making'.",
+   "wrong": {
+    "A": "'made' pehle se past hai. 'was' past dikha deta hai, isliye '-ing' form: 'making'.",
+    "B": "'make' simple form hai. 'was' ke baad '-ing' form lagao: 'making'."
+   }
+  },
+  "19": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was whistling'.",
+   "wrong": {
+    "A": "'cooker' theek hai: wahi seeti de raha tha. Verb ko dekho.",
+    "B": "'was' ek cheez, yaani cooker, ke liye sahi hai. Uske baad wala word dekho.",
+    "D": "'came' theek hai: Imran ek chhote pal mein ghar aaya. 'whistle' ko dekho."
+   }
+  },
+  "20": {
+   "why": "Light ek chhote pal mein gayi aur laddoo banana beech mein ruk gaya, isliye uske pehle 'when'.",
+   "wrong": {
+    "B": "'while' lambe kaam se pehle aata hai (while we were making). Light jaana chhota kaam hai.",
+    "C": "'during' kisi cheez se pehle aata hai, jaise 'during Diwali', 'the lights went off' se pehle nahin."
+   }
+  },
+  "21": {
+   "why": "Papa ek insaan hain, isliye 'was', aur '-ing' form batata hai ki kaam chal raha tha: 'was frying'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. Papa ek insaan hain, isliye 'was'.",
+    "B": "'was fry' mein '-ing' nahin hai. 'was' ke baad 'frying' bolo.",
+    "C": "'Papa frying' mein 'was' nahin hai. '-ing' form se pehle 'was' chahiye."
+   }
+  },
+  "22": {
+   "why": "'Was cooking' dikhata hai ki kaam beech mein chal raha tha, yaani biryani abhi tayyar nahin thi.",
+   "wrong": {
+    "A": "'cooked ... when the guests arrived' ka matlab hai ki usne mehmaanon ke aane ke baad banana shuru kiya.",
+    "C": "'had cooked' ka matlab hai ki mehmaanon ke aane se pehle khaana ban chuka tha."
+   }
+  },
+  "23": {
+   "why": "'Like' ek feeling hai, chalta hua kaam nahin, isliye '-ing' nahin lagta. Past form lagao: 'liked'.",
+   "wrong": {
+    "B": "'like' ek feeling hai, chalta hua kaam nahin, isliye 'was liking' nahin bolte.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai, aur 'like' ke saath waise bhi '-ing' nahin lagta. 'liked' bolo."
+   }
+  },
+  "24": {
+   "why": "Battery khatam hui tab update chal raha tha, aur my phone ek cheez hai, isliye 'was updating'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ya ek se zyada ke liye hai. My phone ek cheez hai.",
+    "C": "'is' abhi ki baat hai. 'Died' kahani ko past mein rakhta hai."
+   }
+  },
+  "25": {
+   "why": "'At 10 last night' past ka pal hai, aur Ananya aur Kabir do log hain, isliye 'were building'.",
+   "wrong": {
+    "B": "'was' ek insaan ke liye hai. Ananya aur Kabir do hain, isliye 'were'.",
+    "C": "'are building' matlab abhi. 'Last night' ke saath past chahiye."
+   }
+  },
+  "26": {
+   "why": "Tenzin ek insaan ('he') hai, isliye 'were' nahin, 'was': Tenzin was watching.",
+   "wrong": {
+    "A": "'Tenzin' theek hai: wahi video dekh raha hai. Uske naam ke baad wala word dekho.",
+    "C": "'watching' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'called' theek hai: phone ek chhote pal mein aaya. 'were' ko dekho."
+   }
+  },
+  "27": {
+   "why": "Do lambe kaam ek hi time par chal rahe the, isliye unhe 'while' se jodte hain.",
+   "wrong": {
+    "A": "'During' kisi cheez se pehle aata hai, jaise 'during the class', 'the AI tool was writing' se pehle nahin.",
+    "B": "'Meanwhile' naya sentence shuru karta hai. Yeh 'while' ki tarah do hisson ko nahin jodta."
+   }
+  },
+  "28": {
+   "why": "Sawaal hai ki past ke ek pal par kya chal raha tha, aur 'you' ke saath hamesha 'were': Were you using?",
+   "wrong": {
+    "A": "'Was' 'I', 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Were' lagao.",
+    "C": "'Did' simple form ke saath aata hai (Did you use?). 'using' ke saath 'Were' se poochho."
+   }
+  },
+  "29": {
+   "why": "The robot ek cheez hai, isliye 'not' ke saath 'wasn't', aur verb par '-ing': 'wasn't moving'.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' ke liye hai. The robot ek cheez hai: 'wasn't'.",
+    "B": "'wasn't move' mein '-ing' nahin hai. 'wasn't' ke baad 'moving' bolo.",
+    "C": "'not moving' se pehle 'wasn't' chahiye. 'Not' yahan akela kaam nahin kar sakta."
+   }
+  },
+  "30": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was downloading'.",
+   "wrong": {
+    "A": "'While' theek hai: yeh lamba kaam shuru karta hai. 'was' ke baad wala verb dekho.",
+    "B": "'was' 'I' ke saath sahi hai. Gadbad uske baad wale word mein hai.",
+    "D": "'stopped' theek hai: Wi-Fi ek chhote pal mein band hua. 'download' ko dekho."
+   }
+  },
+  "31": {
+   "why": "'Was charging' lamba kaam hai, aur 'went off' chhota kaam hai jisne use beech mein roka.",
+   "wrong": {
+    "B": "'charged ... and then' do kaam ek ke baad ek dikhata hai, ek doosre ko beech mein nahin rokta.",
+    "C": "Yeh ek hi time par chal rahe do lambe kaam dikhata hai. Koi kisi ko nahin rokta."
+   }
+  },
+  "32": {
+   "why": "Tumhara naam bulaya gaya tab waiting chal rahi thi, aur 'I' ke saath 'was': 'was waiting'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'was' lagao.",
+    "C": "'am waiting' matlab abhi. 'Called' isse past mein le jaata hai."
+   }
+  },
+  "33": {
+   "why": "'were' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'were checking'.",
+   "wrong": {
+    "A": "'check' simple form hai. 'were' ke baad 'checking' lagao.",
+    "B": "'checked' pehle se past hai. 'were' past dikha deta hai, isliye 'checking'."
+   }
+  },
+  "34": {
+   "why": "Sawaal past ke ek time ke baare mein hai, aur 'you' ke saath 'were' lagta hai: What were you doing?",
+   "wrong": {
+    "B": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'You' ke saath 'were' lagao.",
+    "C": "'are' abhi ke baare mein poochhta hai. 'Before you joined' past hai."
+   }
+  },
+  "35": {
+   "why": "'I was speaking' jaise poore kaam se pehle 'while' lagta hai. 'During' kisi cheez se pehle aata hai: 'during the interview'.",
+   "wrong": {
+    "B": "'speaking' theek hai: 'was speaking' lamba kaam dikhata hai. Pehla word dekho.",
+    "C": "'member' theek hai: ek panel member ke saath 'was' aata hai. Pehla word dekho.",
+    "D": "'taking' theek hai: 'was taking' dikhata hai ki kya chal raha tha. Pehla word dekho."
+   }
+  },
+  "36": {
+   "why": "She ek insaan hai, isliye lamba kaam 'was answering' hai, aur chhota kaam 'went off'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. She ek insaan hai: 'was'.",
+    "C": "'was answer' mein '-ing' nahin hai. 'was' ke baad 'answering' bolo.",
+    "D": "'She answering' mein 'was' nahin hai. '-ing' form se pehle 'was' chahiye."
+   }
+  },
+  "37": {
+   "why": "'We' ek se zyada hain, aur alarm baja tab discussion chal raha tha, isliye 'were having'.",
+   "wrong": {
+    "A": "'were have' mein '-ing' nahin hai. 'were' ke baad 'having' lagao.",
+    "B": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao."
+   }
+  },
+  "38": {
+   "why": "'Know' dimaag mein jo hai uske baare mein hai, ek haalat, chalta hua kaam nahin, isliye past form: 'knew'.",
+   "wrong": {
+    "A": "'know' ek haalat hai, chalta hua kaam nahin, isliye 'was knowing' nahin bolte.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai, aur 'know' ke saath waise bhi '-ing' nahin lagta. 'knew' bolo."
+   }
+  },
+  "39": {
+   "why": "Do kaam saath-saath chal rahe the, isliye dono mein 'was' aur '-ing' form: 'was reading', 'was waiting'.",
+   "wrong": {
+    "A": "'I waiting' mein 'was' nahin hai. Har lambe kaam ko 'was' ya 'were' chahiye.",
+    "B": "'The interviewer reading' mein '-ing' form se pehle 'was' nahin hai.",
+    "C": "'were' ek se zyada ke liye hai. The interviewer ek insaan hai: 'was'."
+   }
+  },
+  "40": {
+   "why": "'At 6 a.m. yesterday' past ka pal hai, aur scientists kai hain, isliye 'were watching'.",
+   "wrong": {
+    "B": "'was' ek insaan ke liye hai. Scientists kai hain, isliye 'were'.",
+    "C": "'are watching' matlab abhi. 'Yesterday' ke saath past chahiye."
+   }
+  },
+  "41": {
+   "why": "Balloon upar gaya tab baarish chal rahi thi, aur 'it' ke saath 'was': it was raining.",
+   "wrong": {
+    "A": "'is raining' matlab abhi. 'Went up' isse past mein le jaata hai.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai. 'It' ke saath 'was' lagta hai."
+   }
+  },
+  "42": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was studying'.",
+   "wrong": {
+    "B": "'study' simple form hai. 'was' ke baad 'studying' lagao.",
+    "C": "'studied' pehle se past hai. 'was' past dikha deta hai, isliye 'studying'."
+   }
+  },
+  "43": {
+   "why": "The teacher ek insaan hai, isliye 'were' nahin, 'was': the teacher was watching.",
+   "wrong": {
+    "A": "'While' theek hai: yeh do lambe kaam jodta hai. Doosra hissa dekho.",
+    "B": "'mixing' theek hai: 'was mixing' batata hai Joseph kya kar raha tha. Teacher wala hissa dekho.",
+    "D": "'watching' theek hai: '-ing' form sahi hai. Uske pehle wala word dekho."
+   }
+  },
+  "44": {
+   "why": "The sky ek cheez hai, aur woh dheere-dheere badal raha tha, isliye 'was getting': '-ing' form dikhata hai ki yeh chal raha tha.",
+   "wrong": {
+    "A": "'getting' akela verb ka kaam nahin kar sakta. Pehle 'was' chahiye: 'was getting'.",
+    "B": "'were' ek se zyada ke liye hai. The sky ek cheez hai: 'was'."
+   }
+  },
+  "45": {
+   "why": "The plants ek se zyada hain, isliye sawaal 'Were' se shuru hota hai, phir '-ing' form: 'growing'.",
+   "wrong": {
+    "A": "'Was' ek cheez ke liye hai. The plants kai hain: 'Were'.",
+    "C": "'grow' mein '-ing' nahin hai. 'Were the plants' ke baad 'growing' bolo."
+   }
+  },
+  "46": {
+   "why": "'Everyone' ka matlab hai har ek insaan, isliye yeh 'he' ya 'she' ki tarah chalta hai aur 'was' leta hai: 'was talking'.",
+   "wrong": {
+    "B": "'were' ek se zyada ke liye hai, par 'everyone' ek insaan ki tarah chalta hai: 'was'.",
+    "C": "'talking' akela verb ka kaam nahin kar sakta. Pehle 'was' chahiye."
+   }
+  },
+  "47": {
+   "why": "'We' ek se zyada hain, isliye 'was' nahin, 'were': while we were looking.",
+   "wrong": {
+    "A": "'While' theek hai: yeh lamba kaam shuru karta hai. 'we' ke baad wala word dekho.",
+    "C": "'looking' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'flashed' theek hai: shooting star chhota kaam tha. 'was' ko dekho."
+   }
+  },
+  "48": {
+   "why": "Coach ne bulaya tab Rohan batting ke beech mein tha, aur woh ek insaan hai: 'was batting'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. Rohan ek insaan hai: 'was'.",
+    "C": "'is batting' matlab abhi. 'Called' isse past mein le jaata hai."
+   }
+  },
+  "49": {
+   "why": "'were' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'were shouting'.",
+   "wrong": {
+    "B": "'shout' simple form hai. 'were' ke baad 'shouting' lagao.",
+    "C": "'shouted' pehle se past hai. 'were' past dikha deta hai, isliye 'shouting'."
+   }
+  },
+  "50": {
+   "why": "'We' ek se zyada hain, aur khidki tooti tab game chal raha tha, isliye 'were playing'.",
+   "wrong": {
+    "A": "'are playing' matlab abhi. 'Broke' isse past mein le jaata hai.",
+    "B": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao."
+   }
+  },
+  "51": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was running'.",
+   "wrong": {
+    "A": "'bowler' theek hai: wahi daudta hua aa raha hai. Verb ko dekho.",
+    "B": "'was' ek bowler ke liye sahi hai. Uske baad wala word dekho.",
+    "D": "'started' theek hai: baarish ek pal mein shuru hui. 'run' ko dekho."
+   }
+  },
+  "52": {
+   "why": "Do lambe kaam ek hi time par chal rahe the, isliye unhe 'while' se jodte hain.",
+   "wrong": {
+    "B": "'During' kisi cheez se pehle aata hai, jaise 'during the match', 'the openers were batting' se pehle nahin.",
+    "C": "'Meanwhile' naya sentence shuru karta hai. Yeh 'while' ki tarah do hisson ko nahin jodta."
+   }
+  },
+  "53": {
+   "why": "The umpire ek insaan hai, isliye 'not' ke saath 'wasn't', phir '-ing' form: 'wasn't looking'.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' ke liye hai. The umpire ek insaan hai: 'wasn't'.",
+    "B": "'wasn't look' mein '-ing' nahin hai. 'wasn't' ke baad 'looking' bolo.",
+    "C": "'not looking' se pehle 'wasn't' chahiye. 'Not' yahan akela kaam nahin kar sakta."
+   }
+  },
+  "54": {
+   "why": "Stumps par lagna ek chhote pal mein hua aur run ko beech mein roka, isliye past form: 'hit'.",
+   "wrong": {
+    "A": "'was hitting' lamba kaam dikhata hai. Stumps udana jaldi hota hai, isliye 'hit'.",
+    "C": "'hitting' akela verb ka kaam nahin kar sakta. Chhote kaam ko 'hit' chahiye."
+   }
+  },
+  "55": {
+   "why": "'Was going on' dikhata hai ki match pehle se chal raha tha, aur 'started raining' beech ka chhota kaam hai.",
+   "wrong": {
+    "A": "'rained when the match started' ka matlab hai baarish theek shuru mein aayi.",
+    "C": "'started after it rained' ka matlab hai baarish pehle aayi, match se pehle."
+   }
+  },
+  "56": {
+   "why": "'At midnight last night' past ka pal hai, aur the boys ek se zyada hain, isliye 'were studying'.",
+   "wrong": {
+    "B": "'was' ek insaan ke liye hai. The boys kai hain, isliye 'were'.",
+    "C": "'are studying' matlab abhi. 'Last night' ke saath past chahiye."
+   }
+  },
+  "57": {
+   "why": "Dost aaye tab Sana khaane ke beech mein thi, aur woh ek insaan hai: 'was eating'.",
+   "wrong": {
+    "A": "'eating' akela verb ka kaam nahin kar sakta. Pehle 'was' chahiye: 'was eating'.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai. Sana ek insaan hai: 'was'."
+   }
+  },
+  "58": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was explaining'.",
+   "wrong": {
+    "A": "'professor' theek hai: yahi samjha raha tha. Verb ko dekho.",
+    "B": "'was' ek professor ke liye sahi hai. Uske baad wala word dekho.",
+    "D": "'rang' theek hai: phone ek chhote pal mein baja. 'explain' ko dekho."
+   }
+  },
+  "59": {
+   "why": "Harpreet ek insaan hai, isliye 'not' ke saath 'wasn't', phir '-ing' form: 'wasn't paying'.",
+   "wrong": {
+    "B": "'weren't' 'you', 'we', 'they' ke liye hai. Harpreet ek insaan hai: 'wasn't'.",
+    "C": "'didn't' simple form ke saath aata hai ('didn't pay'), 'paying' ke saath kabhi nahin."
+   }
+  },
+  "60": {
+   "why": "Decorating lamba kaam tha ('were decorating'), aur baarish ek pal mein aayi: 'started', past form.",
+   "wrong": {
+    "A": "'was start' saath nahin aa sakte. Chhote kaam ko past form chahiye: 'started'.",
+    "B": "'We decorating' mein 'were' nahin hai. '-ing' form se pehle 'were' chahiye.",
+    "C": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao."
+   }
+  },
+  "61": {
+   "why": "'While' lambe kaam ke saath aata hai, aur Joseph ek insaan hai, isliye 'was practising'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. Joseph ek insaan hai: 'was'.",
+    "B": "'practising' akela verb ka kaam nahin kar sakta. Pehle 'was' chahiye."
+   }
+  },
+  "62": {
+   "why": "Sawaal hai ki Aarav kya karne ke beech mein tha, aur woh ek insaan hai: What was he doing?",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ke liye hai. Aarav ek insaan hai: 'was'.",
+    "C": "'did' simple form ke saath aata hai (What did he do?). 'doing' ke saath 'was' se poochho."
+   }
+  },
+  "63": {
+   "why": "Call past ke ek pal par aayi jab lecture chal raha tha, isliye 'was attending'.",
+   "wrong": {
+    "A": "'attend' abhi ki aadaton ke liye hai. Call past ke ek pal par aayi thi.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'was' lagao: 'was attending'."
+   }
+  },
+  "64": {
+   "why": "Internet gaya tab Rahul likhne ke beech mein tha, aur woh ek insaan hai: 'was writing'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ke liye hai. Rahul ek insaan hai: 'was'.",
+    "C": "'is writing' matlab abhi. 'Went down' isse past mein le jaata hai."
+   }
+  },
+  "65": {
+   "why": "Divya and I do log ('we') hain, aur yeh kal 3 baje chal raha tha, isliye 'were sitting'.",
+   "wrong": {
+    "B": "'was' ek insaan ke liye hai. Divya and I do hain, isliye 'were'.",
+    "C": "'sitting' akela verb ka kaam nahin kar sakta. Pehle 'were' chahiye."
+   }
+  },
+  "66": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was printing'.",
+   "wrong": {
+    "A": "'printed' pehle se past hai. 'was' past dikha deta hai, isliye 'printing'.",
+    "B": "'print' simple form hai. 'was' ke baad 'printing' lagao."
+   }
+  },
+  "67": {
+   "why": "Past mein 'you' ke saath hamesha 'were' lagta hai, chahe ek hi insaan ho: you were talking.",
+   "wrong": {
+    "A": "'You' theek hai: yahi baat kar raha tha. Uske baad wala word dekho.",
+    "C": "'talking' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'during' yahan theek hai: yeh ek cheez, the meeting, se pehle aata hai. 'was' ko dekho."
+   }
+  },
+  "68": {
+   "why": "'We were discussing' ek lamba kaam hai jismein karne wala aur verb dono hain, isliye uske pehle 'while'.",
+   "wrong": {
+    "B": "'during' kisi cheez se pehle aata hai, jaise 'during the meeting', 'we were discussing' se pehle nahin.",
+    "C": "'meanwhile' naya sentence shuru karta hai. Yeh 'while' ki tarah do hisson ko nahin jodta."
+   }
+  },
+  "69": {
+   "why": "Aarav ek insaan hai, isliye sawaal 'Was' se shuru hota hai, phir '-ing' form: Was Aarav working?",
+   "wrong": {
+    "A": "'Were' 'you', 'we', 'they' ke liye hai. Aarav ek insaan hai: 'Was'.",
+    "B": "'work' mein '-ing' nahin hai. 'Was Aarav' ke baad 'working' bolo.",
+    "C": "'Did' simple form ke saath aata hai (Did he work?), 'working' ke saath nahin."
+   }
+  },
+  "70": {
+   "why": "'Need' ek haalat hai, chalta hua kaam nahin, isliye '-ing' nahin lagta. Past form lagao: 'needed'.",
+   "wrong": {
+    "A": "'need' ek haalat hai, chalta hua kaam nahin, isliye 'was needing' nahin bolte.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai, aur 'need' ke saath waise bhi '-ing' nahin lagta. 'needed' bolo."
+   }
+  },
+  "71": {
+   "why": "Dono hisson mein 'was' aur '-ing' form hai, aur 'while' unhe jodta hai, isliye dono saath-saath ho rahe the.",
+   "wrong": {
+    "A": "'typed ... and then' ek ke baad ek kaam dikhata hai, ek saath nahin.",
+    "B": "'called' chhota kaam hai jisne typing ko beech mein roka. Yeh saath-saath nahin chal raha tha."
+   }
+  },
+  "72": {
+   "why": "'We' ek se zyada hain, aur light gayi tab film chal rahi thi, isliye 'were watching'.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao.",
+    "B": "'are watching' matlab abhi. 'Went off' isse past mein le jaata hai."
+   }
+  },
+  "73": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was singing'.",
+   "wrong": {
+    "A": "'sing' simple form hai. 'was' ke baad 'singing' lagao.",
+    "C": "'sang' pehle se past hai. 'was' past dikha deta hai, isliye 'singing'."
+   }
+  },
+  "74": {
+   "why": "'At 9 last night' past ka pal hai, aur my sister ek insaan hai, isliye 'was watching'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ke liye hai. My sister ek insaan hai: 'was'.",
+    "C": "'watching' akela verb ka kaam nahin kar sakta. Pehle 'was' chahiye."
+   }
+  },
+  "75": {
+   "why": "The actors ek se zyada hain, isliye 'was' nahin, 'were': the actors were rehearsing.",
+   "wrong": {
+    "A": "'actors' theek hai: wahi rehearse kar rahe the. Uske baad wala word dekho.",
+    "C": "'rehearsing' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'arrived' theek hai: director ek chhote pal mein aaye. 'was' ko dekho."
+   }
+  },
+  "76": {
+   "why": "'The movie' ek cheez hai, verb wala poora kaam nahin, isliye 'during': during the movie.",
+   "wrong": {
+    "A": "'while' ke baad poora kaam chahiye, jaise 'while the movie was playing'.",
+    "C": "'when' ke baad poora kaam chahiye, jaise 'when the movie started'."
+   }
+  },
+  "77": {
+   "why": "Ishaan ek insaan hai, isliye 'not' ke saath 'wasn't', phir '-ing' form: 'wasn't enjoying'.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' ke liye hai. Ishaan ek insaan hai: 'wasn't'.",
+    "B": "'wasn't enjoy' mein '-ing' nahin hai. 'wasn't' ke baad 'enjoying' bolo.",
+    "C": "'not enjoying' se pehle 'wasn't' chahiye. 'Not' yahan akela kaam nahin kar sakta."
+   }
+  },
+  "78": {
+   "why": "Hero ka aana chhota kaam tha jo heroine ke rone ke beech mein hua, isliye past form: 'arrived'.",
+   "wrong": {
+    "B": "'was arriving' lamba kaam dikhata hai. Yahan aana ek pal ka kaam hai, isliye 'arrived'.",
+    "C": "'arriving' akela verb ka kaam nahin kar sakta. Chhote kaam ko 'arrived' chahiye."
+   }
+  },
+  "79": {
+   "why": "'Understand' dimaag ki haalat hai, chalta hua kaam nahin, isliye 'didn't understand' bolte hain.",
+   "wrong": {
+    "A": "'understand' dimaag ki haalat hai, isliye 'wasn't understanding' nahin bolte.",
+    "B": "'weren't understand' do form mila deta hai, aur 'weren't' I ke liye nahin hai. 'didn't understand' bolo."
+   }
+  },
+  "80": {
+   "why": "'We' ek se zyada hain, aur train rukne tak safar chal raha tha, isliye 'were travelling'.",
+   "wrong": {
+    "B": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao.",
+    "C": "'are travelling' matlab abhi. 'Stopped' isse past mein le jaata hai."
+   }
+  },
+  "81": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was packing'.",
+   "wrong": {
+    "A": "'packed' pehle se past hai. 'was' past dikha deta hai, isliye 'packing'.",
+    "B": "'pack' simple form hai. 'was' ke baad 'packing' lagao."
+   }
+  },
+  "82": {
+   "why": "'At 5 a.m. yesterday' past ka pal hai, aur Meera ek insaan hai, isliye 'was waiting'.",
+   "wrong": {
+    "A": "'is waiting' matlab abhi. 'Yesterday' ke saath past chahiye.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai. Meera ek insaan hai: 'was'."
+   }
+  },
+  "83": {
+   "why": "Mausam ke liye 'it' lagta hai, jo ek cheez ki tarah chalta hai, isliye 'were' nahin, 'was': 'it' was snowing.",
+   "wrong": {
+    "A": "'It' theek hai: yeh mausam ki baat karta hai. Uske baad wala word dekho.",
+    "C": "'snowing' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'reached' theek hai: hum ek pal mein pahunche. 'were' ko dekho."
+   }
+  },
+  "84": {
+   "why": "Your parents do log hain, aur sawaal hai ki kya chal raha tha, isliye 'were': What were they doing?",
+   "wrong": {
+    "A": "'did' simple form ke saath aata hai (What did they do?). 'doing' ke saath 'were' lagao.",
+    "B": "'was' ek insaan ke liye hai. Your parents do hain: 'were'."
+   }
+  },
+  "85": {
+   "why": "Chadhai lamba kaam tha ('were climbing'), aur baarish ek pal mein shuru hui: 'started'.",
+   "wrong": {
+    "A": "'were climb' mein '-ing' nahin hai. 'were' ke baad 'climbing' bolo.",
+    "B": "'we climbing' mein 'were' nahin hai. '-ing' form se pehle 'were' chahiye.",
+    "C": "'was start' saath nahin aa sakte. Chhote kaam ko past form chahiye: 'started'."
+   }
+  },
+  "86": {
+   "why": "Bandar ka jhapatna ek jaldi hua kaam tha jisne guide ki baat beech mein roki, isliye past form: 'grabbed'.",
+   "wrong": {
+    "B": "'was grabbing' lamba kaam dikhata hai. Jhapatna jaldi hota hai, isliye 'grabbed'.",
+    "C": "'grab' simple form hai, abhi ke liye. Kahani past mein hai: 'grabbed'."
+   }
+  },
+  "87": {
+   "why": "'Were you doing' aur 'at 8 last night' poochhte hain ki us past ke pal par kya chal raha tha.",
+   "wrong": {
+    "A": "'What did you do' khatam ho chuke kaamon ke baare mein poochhta hai, ek pal par chalte kaam ke baare mein nahin.",
+    "C": "'What do you do' abhi ki aadat ya kaam ke baare mein poochhta hai."
+   }
+  },
+  "88": {
+   "why": "Purse khoya tab Riya shopping ke beech mein thi, aur woh ek insaan hai: 'was shopping'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' ke liye hai. Riya ek insaan hai: 'was'.",
+    "C": "'is shopping' matlab abhi. 'Lost' isse past mein le jaata hai."
+   }
+  },
+  "89": {
+   "why": "'were' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'were talking'.",
+   "wrong": {
+    "A": "'talk' simple form hai. 'were' ke baad 'talking' lagao.",
+    "C": "'talked' pehle se past hai. 'were' past dikha deta hai, isliye 'talking'."
+   }
+  },
+  "90": {
+   "why": "'At 11 last night' past ka pal hai, aur 'we' ek se zyada hain, isliye 'were comparing'.",
+   "wrong": {
+    "A": "'comparing' akela verb ka kaam nahin kar sakta. Pehle 'were' chahiye.",
+    "B": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao."
+   }
+  },
+  "91": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was counting'.",
+   "wrong": {
+    "A": "'shopkeeper' theek hai: wahi paise gin raha tha. Verb ko dekho.",
+    "B": "'was' ek shopkeeper ke liye sahi hai. Uske baad wala word dekho.",
+    "D": "'came' theek hai: payment ek chhote pal mein aaya. 'count' ko dekho."
+   }
+  },
+  "92": {
+   "why": "Past mein 'you' ke saath hamesha 'were', aur bargaining mein '-ing' hai, isliye sawaal 'Were' se shuru hota hai.",
+   "wrong": {
+    "B": "'Was' 'I', 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Were' lagao.",
+    "C": "'Did' simple form ke saath aata hai (Did you bargain?), 'bargaining' ke saath nahin."
+   }
+  },
+  "93": {
+   "why": "The children ek se zyada hain, isliye 'not' ke saath 'weren't', phir '-ing' form: 'weren't listening'.",
+   "wrong": {
+    "A": "'wasn't' ek insaan ke liye hai. The children kai hain: 'weren't'.",
+    "B": "'weren't listen' mein '-ing' nahin hai. 'weren't' ke baad 'listening' bolo.",
+    "C": "'didn't' simple form ke saath aata hai ('didn't listen'), 'listening' ke saath kabhi nahin."
+   }
+  },
+  "94": {
+   "why": "Yahan 'have' ka matlab hai paas hona, ek haalat, chalta hua kaam nahin, isliye 'didn't have'.",
+   "wrong": {
+    "B": "'have' jab paas hone ke liye ho to haalat hai, isliye 'wasn't having' nahin bolte.",
+    "C": "'weren't' 'you', 'we', 'they' ke liye hai, aur paas hone wale have ke saath '-ing' nahin lagta. 'didn't have' bolo."
+   }
+  },
+  "95": {
+   "why": "'Was paying' dikhata hai ki woh payment ke beech mein thi, aur 'crashed' chhota kaam hai jisne use roka.",
+   "wrong": {
+    "A": "'paid after the app crashed' ka matlab hai crash pehle hua aur payment baad mein.",
+    "C": "'paid, and then' ka matlab hai crash se pehle payment ho chuka tha."
+   }
+  },
+  "96": {
+   "why": "Dard aaya tab Arjun daudne ke beech mein tha, aur woh ek insaan hai: 'was running'.",
+   "wrong": {
+    "A": "'is running' matlab abhi. 'Felt' isse past mein le jaata hai.",
+    "C": "'were' 'you', 'we', 'they' ke liye hai. Arjun ek insaan hai: 'was'."
+   }
+  },
+  "97": {
+   "why": "'At 6 yesterday morning' past ka pal hai, aur my grandparents do log hain, isliye 'were doing'.",
+   "wrong": {
+    "B": "'was' ek insaan ke liye hai. My grandparents do hain: 'were'.",
+    "C": "'doing' akela verb ka kaam nahin kar sakta. Pehle 'were' chahiye."
+   }
+  },
+  "98": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was sleeping'.",
+   "wrong": {
+    "A": "'sleep' simple form hai. 'was' ke baad 'sleeping' lagao.",
+    "B": "'slept' pehle se past hai. 'was' past dikha deta hai, isliye 'sleeping'."
+   }
+  },
+  "99": {
+   "why": "The patients ek se zyada hain, isliye 'was' nahin, 'were': the patients were waiting.",
+   "wrong": {
+    "A": "'patients' theek hai: wahi intezaar kar rahe the. Uske baad wala word dekho.",
+    "C": "'waiting' theek hai: '-ing' form dikhata hai ki kaam chal raha tha. Uske pehle wala word dekho.",
+    "D": "'opened' theek hai: clinic ek pal mein khula. 'was' ko dekho."
+   }
+  },
+  "100": {
+   "why": "'I' ke saath 'not' 'wasn't' hota hai, aur '-ing' form batata hai ki us time tum kaise the: 'wasn't feeling'.",
+   "wrong": {
+    "B": "'weren't' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'wasn't' lagao.",
+    "C": "'wasn't feel' mein '-ing' nahin hai. 'wasn't' ke baad 'feeling' bolo."
+   }
+  },
+  "101": {
+   "why": "Do lambe kaam saath hue, isliye 'while' unhe jodta hai, aur har ek-insaan wale hisse mein 'was' aur '-ing'.",
+   "wrong": {
+    "A": "'Joseph lifting' mein 'was' nahin hai. '-ing' form se pehle 'was' chahiye.",
+    "B": "'were' ek se zyada ke liye hai. His friend ek insaan hai: 'was'.",
+    "C": "'During' kisi cheez se pehle aata hai, jaise 'during the workout'. Poore kaam se pehle 'while' lagao."
+   }
+  },
+  "102": {
+   "why": "'Was working out' dikhata hai ki workout chal raha tha, aur 'hurt' uske beech ka chhota kaam hai.",
+   "wrong": {
+    "B": "'after he finished' ka matlab hai chot lagne se pehle workout khatam ho chuka tha.",
+    "C": "'and then he worked out' ka matlab hai pehle chot lagi, phir exercise ki."
+   }
+  },
+  "103": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was swimming', double 'm' ke saath.",
+   "wrong": {
+    "A": "'While' theek hai: yeh do lambe kaam jodta hai. 'was' ke baad wala verb dekho.",
+    "B": "'was' 'I' ke saath sahi hai. Uske baad wala word dekho.",
+    "D": "'timing' theek hai: 'was timing' coach ka lamba kaam dikhata hai. 'swim' ko dekho."
+   }
+  },
+  "104": {
+   "why": "Baarish shuru hui tab ropai chal rahi thi, aur the farmers kai hain, isliye 'were planting'.",
+   "wrong": {
+    "B": "'was' ek insaan ke liye hai. The farmers kai hain: 'were'.",
+    "C": "'are planting' matlab abhi. 'Began' isse past mein le jaata hai."
+   }
+  },
+  "105": {
+   "why": "'was' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'was milking'.",
+   "wrong": {
+    "A": "'milk' simple form hai. 'was' ke baad 'milking' lagao.",
+    "C": "'milked' pehle se past hai. 'was' past dikha deta hai, isliye 'milking'."
+   }
+  },
+  "106": {
+   "why": "'At sunrise yesterday' past ka pal hai, aur Lakshmi ek insaan hai, isliye 'was carrying'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. Lakshmi ek insaan hai: 'was'.",
+    "B": "'carrying' akela verb ka kaam nahin kar sakta. Pehle 'was' chahiye."
+   }
+  },
+  "107": {
+   "why": "'were' ke baad verb par '-ing' lagta hai, yeh dikhane ke liye ki kaam chal raha tha: 'were playing'.",
+   "wrong": {
+    "A": "'children' theek hai: wahi khel rahe the. Verb ko dekho.",
+    "B": "'were' the children, yaani ek se zyada, ke liye sahi hai. Uske baad wala word dekho.",
+    "D": "'walked' theek hai: bhains ek pal mein andar aayi. 'play' ko dekho."
+   }
+  },
+  "108": {
+   "why": "Panchayat members ek se zyada hain, aur sawaal hai ki kya chal raha tha: were they discussing?",
+   "wrong": {
+    "A": "'was' ek insaan ke liye hai. Members kai hain: 'were'.",
+    "C": "'did' simple form ke saath aata hai (What did they discuss?), 'discussing' ke saath nahin."
+   }
+  },
+  "109": {
+   "why": "'It' ke saath 'was' aur the farmers ke saath 'were', aur dono lambe kaamon mein '-ing': 'was raining', 'were sleeping'.",
+   "wrong": {
+    "A": "'It were' theek nahin baithta. It ek cheez hai, isliye 'was'.",
+    "B": "'the farmers was' theek nahin baithta. The farmers kai hain: 'were'.",
+    "C": "'was rain' mein '-ing' nahin hai. 'was' ke baad 'raining' bolo."
+   }
+  },
+  "110": {
+   "why": "Pahiya ek chhote pal mein nikla aur jutai beech mein ruki, isliye past form: 'came'.",
+   "wrong": {
+    "A": "'was coming' lamba kaam dikhata hai. Pahiya nikalna achaanak hota hai: 'came'.",
+    "C": "'coming' akela verb ka kaam nahin kar sakta. Chhote kaam ko 'came' chahiye."
+   }
+  },
+  "111": {
+   "why": "'we were walking' jaise poore kaam se pehle 'while' lagao. 'During' kisi cheez se pehle aata hai: 'during the fair'.",
+   "wrong": {
+    "B": "'were' 'we' ke saath sahi hai. Pehla word dekho.",
+    "C": "'walking' theek hai: 'were walking' lamba kaam hai. Pehla word dekho.",
+    "D": "'began' theek hai: baarish ek pal mein shuru hui. Pehla word dekho."
+   }
+  }
+ }
+}

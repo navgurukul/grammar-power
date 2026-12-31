@@ -1,0 +1,735 @@
+{
+ "title": "I Wish aur If Only: kaash!",
+ "lesson": {
+  "1": "'I wish' tab lagao jab tum chahte ho ki koi cheez asal se alag hoti. Abhi ki 'wish' ke liye wish ke baad past form lagao, chahe matlab abhi ka ho: I don't have a bike, so I wish I had a bike. I wish I knew Tamil (mujhe Tamil nahin aati).",
+  "2": "'wish' ke baad har insaan aur cheez ke saath 'were' lagta hai: I wish I were taller. I wish it were Sunday. (Normal baatcheet mein 'was' bhi sunoge.) 'Can' ka 'could' ho jaata hai: I wish I could swim.",
+  "3": "I wish ya If only ke baad past form: I had, I knew, I were, I could. Jaise: I wish I had more time.",
+  "4": "Beeti hui baat ka pachhtawa ho, to 'wish' ke baad 'had' aur third form ('studied', 'gone', 'eaten') lagao: I didn't study, and now I wish I had studied. 'not' ke liye 'hadn't': I wish I hadn't eaten so much.",
+  "5": "Beeti baat ke pachhtawe ke liye I wish ya If only ke baad had ya hadn't aur third form: I had studied, I had left, I hadn't eaten. Jaise: I wish I had left home earlier.",
+  "6": "Jab tum chahte ho ki koi aur insaan ya cheez badle, aksar kyunki woh tumhe pareshan karti hai, to 'wish' ke saath 'would' lagao: 'I wish' it would stop raining. I wish you would call more often. 'I wish I would' mat bolo. 'If only' ka matlab I wish jaisa hi hai, bas zyada zor se: If only I had a job!",
+  "7": "Kisi aur ko badalte dekhna chahte ho to I wish ke baad he, it, you aur would: he would stop, it would rain, you would call. Jaise: I wish my brother would stop shouting.",
+  "8": "Kaash mujhe gaadi chalana aata.",
+  "9": "Kaash main abhi ghar par hota.",
+  "10": "Kaash maine exam ke liye aur mehnat se padhai ki hoti.",
+  "11": "Kaash yeh baarish ruk jaaye!",
+  "12": "Kaash mera padosi apna music dheema kar de.",
+  "13": "'wish' ke baad time mein ek step peeche jao. 'I wish I have a car' ya 'I wish I will get a job' mat bolo. 'I wish I had a car' bolo. Beeti baat ke liye 'I wish I had studied' bolo, 'I wish I studied' nahin.",
+  "14": "Future ki achhi kaamna ke liye 'hope' lagao: 'I hope you get the job', 'I wish you would get the job' nahin. Par 'wish' ke baad koi insaan aur koi cheez theek hai: 'I wish you a happy Diwali.'"
+ },
+ "questions": {
+  "1": {
+   "why": "'I can't cook' abhi ka sach hai. Abhi ki 'wish' ke liye wish ke baad past form lagta hai: I wish I knew.",
+   "wrong": {
+    "B": "'know' jo sach mein hai uske liye hai. 'wish' ke baad ek step peeche jao: 'knew'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'knew' bolo."
+   }
+  },
+  "2": {
+   "why": "'Our kitchen is tiny' abhi ka sach hai. 'wish' ke baad har insaan aur cheez ke saath 'were': I wish it were bigger.",
+   "wrong": {
+    "A": "'is' batata hai ki asal mein kaisa hai. Alag sochne ke liye 'wish' ke baad 'were' lagao.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi alag sochne ke liye 'were' bolo."
+   }
+  },
+  "3": {
+   "why": "Abhi ki 'wish' mein wish ke baad past form aata hai: I wish I had a mixer grinder.",
+   "wrong": {
+    "B": "'mixer' theek hai: yeh machine ka naam hai. 'I wish I' ke baad wala verb dekho.",
+    "C": "'grinder' theek hai: yeh machine ka naam hai. Isse pehle wala verb dekho.",
+    "D": "'home' theek hai: yeh jagah batata hai. 'I wish I' ke baad wala shabd dekho."
+   }
+  },
+  "4": {
+   "why": "'Now it has boiled over': galti pehle ho chuki, isliye 'had' aur third form: 'had watched'.",
+   "wrong": {
+    "A": "'I wish I watched' abhi ki baat hai. Ho chuki galti ke liye 'had watched' bolo.",
+    "B": "'have watched' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had watched' lagao.",
+    "C": "'wish' ke baad 'will' nahin lagta. Doodh ubal chuka, isliye 'had watched' bolo."
+   }
+  },
+  "5": {
+   "why": "'He always leaves it' tumhe pareshan karta hai, tum chahte ho woh badle, isliye 'would': I wish he would wash.",
+   "wrong": {
+    "B": "'washes' kehta hai ki woh sach mein dhota hai. Use badalna chahte ho to 'would wash' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Kisi ko badalna chahte ho to 'would wash' bolo."
+   }
+  },
+  "6": {
+   "why": "Future ki achhi kaamna ke liye 'hope' lagao, 'wish' nahin: I hope your restaurant does well.",
+   "wrong": {
+    "A": "'wish' ke baad 'does' fit nahin hota. Future ki good luck ke liye 'I hope' bolo.",
+    "B": "'wish ... will' nahin chalta. Future ki achhi kaamna ke liye 'hope' lagao."
+   }
+  },
+  "7": {
+   "why": "Cheeni pehle daal di aur ab pachhtawa hai, isliye 'hadn't' aur third form: 'hadn't put'.",
+   "wrong": {
+    "A": "'wish' ke baad 'didn't put' abhi ki baat hai, beeti galti ki nahin. 'hadn't put' bolo.",
+    "B": "'haven't put' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'hadn't put' lagao.",
+    "C": "'wish' ke baad 'will' ya 'won't' nahin lagta. Cheeni pad chuki, isliye 'hadn't put' bolo."
+   }
+  },
+  "8": {
+   "why": "'had' ke baad verb ka third form lagta hai: If only I had added less salt.",
+   "wrong": {
+    "A": "'only' theek hai: If only zyada zor wala I wish hai. Verb dekho.",
+    "B": "'had' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "D": "'less' theek hai: yeh batata hai kitna namak. 'had' ke baad wala shabd dekho."
+   }
+  },
+  "9": {
+   "why": "Abhi ki 'wish' mein wish ke baad past form aata hai, chahe matlab abhi ka ho: I wish I had.",
+   "wrong": {
+    "A": "'have' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'had'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'had' bolo.",
+    "C": "'I wish I would' nahin chalta: 'would' doosron ko badalna chahne ke liye hai. 'had' bolo."
+   }
+  },
+  "10": {
+   "why": "Tum abhi code nahin kar sakte, isliye 'wish' ke baad 'can' ka 'could' ho jaata hai: I wish I could code like her.",
+   "wrong": {
+    "B": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Jo abhi nahin kar sakte, uske liye 'could' bolo."
+   }
+  },
+  "11": {
+   "why": "'wish' ke baad 'will' mat lagao. Kuch badalna chahte ho to 'would' lagao: I wish this app would work.",
+   "wrong": {
+    "A": "'app' theek hai: yahi cheez tum badalna chahte ho. Iske baad wala shabd dekho.",
+    "C": "'work' apne simple form mein theek hai. Isse theek pehle wala shabd dekho.",
+    "D": "'internet' theek hai. 'this app' ke baad wala shabd dekho."
+   }
+  },
+  "12": {
+   "why": "'Before my phone broke' beeti baat hai aur ab pachhtawa hai, isliye 'had' aur third form: 'had taken'.",
+   "wrong": {
+    "A": "'wish' ke baad 'took' abhi ki baat hai. Phone toot chuka, isliye 'had taken' bolo.",
+    "B": "'have taken' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had taken' lagao.",
+    "C": "'would take' kuch badalna chahne ke liye hai, beete pachhtawe ke liye nahin. 'had taken' bolo."
+   }
+  },
+  "13": {
+   "why": "'It's so annoying' batata hai ki tum chahte ho log badlein, isliye 'wish' ke baad 'would': 'would stop'.",
+   "wrong": {
+    "A": "'stop' batata hai ki asal mein kya hota hai. Logon ko badalna chahte ho to 'would stop' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Badlaav chahiye to 'would stop' lagao."
+   }
+  },
+  "14": {
+   "why": "Tumhe abhi AI ke baare mein zyada nahin pata, isliye wish mein past form: I wish I knew.",
+   "wrong": {
+    "A": "'know' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'knew'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ke liye 'knew' bolo.",
+    "C": "'I wish I would' nahin chalta: 'would' doosron ko badalna chahne ke liye hai. 'knew' bolo."
+   }
+  },
+  "15": {
+   "why": "Click pehle ho chuka aur ab pachhtawa hai, isliye 'hadn't' aur third form: 'hadn't clicked'.",
+   "wrong": {
+    "A": "'wish' ke baad 'didn't click' abhi ki baat karta hai. Beeti galti ke liye 'hadn't clicked' bolo.",
+    "B": "'hope' un baaton ke liye hai jinka pakka pata nahin. Tumhe pata hai ki tumne click kiya."
+   }
+  },
+  "16": {
+   "why": "'had' ke baad third form lagta hai. 'Buy' ka alag hai: 'had bought', 'buyed' nahin.",
+   "wrong": {
+    "A": "'she' theek hai: Ananya she hai. 'had' ke baad wala verb dekho.",
+    "B": "'had' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "D": "'memory' theek hai. 'had' ke baad wala verb dekho."
+   }
+  },
+  "17": {
+   "why": "'I get very nervous' abhi ka sach hai. 'wish' ke baad har insaan ke saath 'were': I wish I were more confident.",
+   "wrong": {
+    "A": "'am' jo sach mein hai uske liye hai. Alag sochne ke liye 'wish' ke baad 'were' lagao.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'were' bolo."
+   }
+  },
+  "18": {
+   "why": "'Tomorrow' future ki achhi kaamna dikhata hai, isliye 'hope' bolte hain: I hope you get the job.",
+   "wrong": {
+    "B": "'I wish you get' nahin chalta. Future ki achhi kaamna ke liye 'hope' lagao.",
+    "C": "'am wishing' good luck ke liye nahin bolte. Future ke liye 'I hope' bolo."
+   }
+  },
+  "19": {
+   "why": "Abhi ki kaabiliyat ki wish mein 'can' ka 'could' ho jaata hai: I wish I could speak.",
+   "wrong": {
+    "B": "'speak' apne simple form mein theek hai. Isse theek pehle wala shabd dekho.",
+    "C": "'fluently' theek hai: yeh batata hai kaise. 'I wish I' ke baad wala shabd dekho.",
+    "D": "'friend' theek hai. 'I wish I' ke baad wala shabd dekho."
+   }
+  },
+  "20": {
+   "why": "'I didn't say anything useful' beeta pachhtawa dikhata hai, isliye 'had' aur third form: 'had prepared'.",
+   "wrong": {
+    "A": "'wish' ke baad 'prepared' abhi ki baat hai. Discussion ho chuki, isliye 'had prepared' bolo.",
+    "C": "'have prepared' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had prepared' lagao."
+   }
+  },
+  "21": {
+   "why": "Rahul ki 'wish' abhi ki hai, isliye wish ke baad past form, he ke saath bhi: 'he wishes he had'.",
+   "wrong": {
+    "A": "'has' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'had'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'had' bolo."
+   }
+  },
+  "22": {
+   "why": "'had' ke baad third form lagta hai, past form nahin: 'had spoken', 'had spoke' nahin.",
+   "wrong": {
+    "A": "'had' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "C": "'slowly' theek hai: yeh batata hai kaise. 'had' ke baad wala verb dekho.",
+    "D": "'interview' theek hai. 'had' ke baad wala verb dekho."
+   }
+  },
+  "23": {
+   "why": "'Yesterday' beeta pachhtawa dikhata hai, isliye 'If only' ke baad 'hadn't' aur third form: 'hadn't been late'.",
+   "wrong": {
+    "A": "'didn't come' beete pachhtawe ke liye nahin chalta. 'hadn't been late' bolo.",
+    "B": "'haven't been' 'If only' ke baad nahin aata. Beeti baat ke liye 'hadn't been' lagao.",
+    "C": "'won't be' future ki baat hai, par interview kal tha."
+   }
+  },
+  "24": {
+   "why": "'wish' ke baad 'Had taken' ek beete faisle ki baat karta hai jiska ab pachhtawa hai.",
+   "wrong": {
+    "B": "'hope ... get' aage future ki taraf dekhta hai. Isme pachhtawa nahin hai.",
+    "C": "'wish' ke baad 'had a job offer' abhi ki baat hai: abhi tumhare paas offer nahin hai."
+   }
+  },
+  "25": {
+   "why": "Abhi tumhare paas telescope nahin hai, isliye 'wish' ke baad past form: I wish I had.",
+   "wrong": {
+    "B": "'have' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'had'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'had' bolo."
+   }
+  },
+  "26": {
+   "why": "Insaan ud nahin sakte, isliye 'wish' ke baad 'can' ka 'could' ho jaata hai: I wish I could fly.",
+   "wrong": {
+    "A": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Jo nahin kar sakte, uske liye 'could' bolo."
+   }
+  },
+  "27": {
+   "why": "Abhi ko alag sochne ke liye 'wish' ke baad har insaan ke saath 'were': I wish I were.",
+   "wrong": {
+    "B": "'astronaut' theek hai: yahi tum banna chahte ho. 'I wish I' ke baad wala shabd dekho.",
+    "C": "'station' theek hai: yeh jagah batata hai. 'I wish I' ke baad wala shabd dekho.",
+    "D": "'now' theek hai: yeh dikhata hai ki wish abhi ki hai. I ke baad wala shabd dekho."
+   }
+  },
+  "28": {
+   "why": "'The result was useless' beeta pachhtawa dikhata hai, isliye 'wish' ke baad 'had' aur third form: 'had done'.",
+   "wrong": {
+    "A": "'wish' ke baad 'did' abhi ki baat hai. Experiment ho chuka, isliye 'had done' bolo.",
+    "B": "'have done' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had done' lagao."
+   }
+  },
+  "29": {
+   "why": "Tum chahte ho ki baadal abhi hatein, isliye 'wish' ke baad 'would': I wish the clouds would move away.",
+   "wrong": {
+    "A": "'move' batata hai ki asal mein kya hota hai. Baadal hatwane ki chahat ke liye 'would move' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Badlaav chahiye to 'would move' lagao."
+   }
+  },
+  "30": {
+   "why": "'Yesterday' beeta pachhtawa dikhata hai, isliye 'wish' ke baad 'had' aur third form: 'had listened'.",
+   "wrong": {
+    "A": "'wish' ke baad 'listened' abhi ki baat hai. 'Yesterday' beeta hua hai, isliye 'had listened' bolo.",
+    "B": "'have listened' 'wish' ke baad nahin aata. Beeti baat ke liye 'had listened' lagao.",
+    "C": "'wish' ke baad 'would' kuch badalna chahne ke liye hai, beeti baat ke liye nahin. 'had listened' bolo."
+   }
+  },
+  "31": {
+   "why": "Paudhe abhi baat nahin kar sakte, isliye wish mein 'could' aata hai: I wish plants could talk.",
+   "wrong": {
+    "B": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "C": "'hope' us baat ke liye hai jo sach mein ho sakti hai. Paudhe bol nahin sakte, isliye 'wish' lagao."
+   }
+  },
+  "32": {
+   "why": "'would' ke baad verb apne simple form mein rehta hai: 'would stop'.",
+   "wrong": {
+    "A": "'rain' theek hai: yahi cheez tum badalna chahte ho. 'would' ke baad wala verb dekho.",
+    "B": "'would' sahi hai: tum chahte ho baarish badle. Iske baad wala verb dekho.",
+    "D": "'launch' 'could' ke baad theek hai. 'would' ke baad wala verb dekho."
+   }
+  },
+  "33": {
+   "why": "Tum abhi itni tez bowling nahin kar sakte, isliye 'wish' ke baad 'can' ka 'could': I wish I could bowl.",
+   "wrong": {
+    "A": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could bowl'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Jo abhi nahin kar sakte, uske liye 'could bowl' bolo."
+   }
+  },
+  "34": {
+   "why": "'Right now' abhi ki 'wish' dikhata hai, isliye wish ke baad har insaan ke saath 'were': I wish I were.",
+   "wrong": {
+    "B": "'am' batata hai ki tum asal mein kahan ho. Alag sochne ke liye 'wish' ke baad 'were' lagao.",
+    "C": "'wish' ke baad 'will' nahin lagta. 'Right now' ke saath 'were' chahiye."
+   }
+  },
+  "35": {
+   "why": "Abhi ki wish mein past form aata hai, he ke saath bhi: 'he wishes he had more time'.",
+   "wrong": {
+    "A": "'captain' theek hai: wahi wish kar raha hai. he ke baad wala verb dekho.",
+    "C": "'time' theek hai: use yahi zyada chahiye. he ke baad wala shabd dekho.",
+    "D": "'nets' theek hai: yeh batata hai woh kahan practice karta hai. he ke baad wala shabd dekho."
+   }
+  },
+  "36": {
+   "why": "'The pitch got harder' dikhata hai ki match ho chuka, isliye pachhtawe mein 'had' aur third form: 'had batted'.",
+   "wrong": {
+    "A": "'wish' ke baad 'batted' abhi ki baat hai. Match ho chuka, isliye 'had batted' bolo.",
+    "B": "'have batted' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had batted' lagao."
+   }
+  },
+  "37": {
+   "why": "'He makes us run for hours' tumhe pareshan karta hai, tum chahte ho woh badle: I wish he would give.",
+   "wrong": {
+    "A": "'gives' batata hai ki woh asal mein kya karta hai. Use badalna chahte ho to 'would give' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Kisi ko badalna chahte ho to 'would give' bolo."
+   }
+  },
+  "38": {
+   "why": "'Tomorrow' future ki achhi kaamna dikhata hai, isliye 'hope' lagao: I hope you score a century.",
+   "wrong": {
+    "A": "'I wish you score' nahin chalta. Future ki good luck ke liye 'I hope' bolo.",
+    "C": "'wish ... will' nahin chalta. Future ki achhi kaamna ke liye 'hope' lagao."
+   }
+  },
+  "39": {
+   "why": "Catch pehle chhoot gaya aur ab pachhtawa hai, isliye 'If only' ke baad 'hadn't' aur third form: 'hadn't dropped'.",
+   "wrong": {
+    "A": "'didn't drop' beete pachhtawe ke liye nahin chalta. 'hadn't dropped' bolo.",
+    "B": "'doesn't drop' abhi ki baat hai. Catch toh chhoot chuka.",
+    "C": "'won't' future ki baat hai. Catch toh chhoot chuka."
+   }
+  },
+  "40": {
+   "why": "'Yesterday' beeta hua hai, isliye pachhtawe mein 'had' aur third form chahiye: I wish our team had won.",
+   "wrong": {
+    "A": "'team' theek hai. won se pehle wala shabd dekho.",
+    "C": "'won' theek hai: yeh 'win' ka third form bhi hai. Dikkat isse pehle wale shabd mein hai.",
+    "D": "'toss' theek hai. won se pehle wala shabd dekho."
+   }
+  },
+  "41": {
+   "why": "Tum abhi hostel mein nahin rehte, isliye 'wish' ke baad past form: I wish I lived.",
+   "wrong": {
+    "A": "'live' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'lived'.",
+    "B": "'am living' 'wish' ke baad nahin aata. Abhi ki wish ke liye 'lived' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. 'lived' bolo."
+   }
+  },
+  "42": {
+   "why": "'All the best' ek cheez hai jo tum kisi ko dete ho, aur 'wish' ke baad insaan aur cheez aati hai: I wish you all the best.",
+   "wrong": {
+    "A": "'hope' ke baad poora sentence chahiye ('I hope you do well'). 'all the best' ke saath 'wish' lagao.",
+    "B": "'am hoping' ke baad poora sentence chahiye. 'all the best' ke saath 'I wish you' bolo."
+   }
+  },
+  "43": {
+   "why": "'wish' ke baad ek step peeche past form mein jao, 'not' ke liye bhi: I wish I didn't have exams.",
+   "wrong": {
+    "B": "'not' wale shabd ke baad 'have' theek hai. Isse theek pehle wala 'not' wala shabd dekho.",
+    "C": "'exams' theek hai. 'I wish I' ke baad wala 'not' wala shabd dekho.",
+    "D": "'week' theek hai. 'I wish I' ke baad wala 'not' wala shabd dekho."
+   }
+  },
+  "44": {
+   "why": "'In my first year' beeta hua time hai aur ab pachhtawa hai, isliye 'had' aur third form: 'had joined'.",
+   "wrong": {
+    "B": "'wish' ke baad 'joined' abhi ki baat hai. First year beet chuka, isliye 'had joined' bolo.",
+    "C": "'have joined' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had joined' lagao."
+   }
+  },
+  "45": {
+   "why": "'It rings at five every day' tumhe pareshan karta hai, tum chahte ho woh badle: I wish he would switch it off.",
+   "wrong": {
+    "A": "'switches' batata hai ki woh asal mein kya karta hai. Use badalna chahte ho to 'would switch' bolo.",
+    "B": "'wish' ke baad 'will' nahin lagta. Kisi ko badalna chahte ho to 'would switch' bolo."
+   }
+  },
+  "46": {
+   "why": "Tum abhi maths mein achhe nahin ho, isliye 'wish' ke baad har insaan ke saath 'were': I wish I were.",
+   "wrong": {
+    "A": "'am' jo sach mein hai uske liye hai. 'wish' ke baad 'were' lagao.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'were' bolo.",
+    "C": "'I wish I would' nahin chalta: 'would' doosron ko badalna chahne ke liye hai. 'were' bolo."
+   }
+  },
+  "47": {
+   "why": "Apply na karna beeti baat hai aur ab pachhtawa hai, isliye 'had' aur third form: 'had applied'.",
+   "wrong": {
+    "A": "'wish' ke baad 'applied' abhi ki baat hai. Beete pachhtawe ke liye 'had applied' bolo.",
+    "C": "'hope' un baaton ke liye hai jinka pakka pata nahin. Tumhe pata hai ki tumne apply nahin kiya."
+   }
+  },
+  "48": {
+   "why": "'hadn't' ke baad verb ka third form lagta hai. 'forget' ka third form 'forgotten' hai: 'hadn't forgotten'.",
+   "wrong": {
+    "A": "'only' theek hai: If only zyada zor wala I wish hai. Verb dekho.",
+    "B": "'hadn't' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "D": "'card' theek hai. 'hadn't' ke baad wala verb dekho."
+   }
+  },
+  "49": {
+   "why": "Tumhari shift abhi lambi hai, isliye wish mein har insaan aur cheez ke saath 'were': I wish my shift were shorter.",
+   "wrong": {
+    "B": "'is' batata hai ki asal mein kaisa hai. Alag sochne ke liye 'wish' ke baad 'were' lagao.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'were' bolo."
+   }
+  },
+  "50": {
+   "why": "Lamba safar abhi ka sach hai, isliye 'wish' ke baad 'were': I wish my office were closer.",
+   "wrong": {
+    "A": "'is' batata hai ki office asal mein kahan hai. 'wish' ke baad 'were' lagao.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'were' bolo."
+   }
+  },
+  "51": {
+   "why": "Abhi ki kaabiliyat ki wish mein 'can' ka 'could' ho jaata hai: 'he wishes he could hire'.",
+   "wrong": {
+    "A": "'manager' theek hai: wahi wish kar raha hai. he ke baad wala shabd dekho.",
+    "C": "'hire' apne simple form mein theek hai. Isse theek pehle wala shabd dekho.",
+    "D": "'people' theek hai. he ke baad wala shabd dekho."
+   }
+  },
+  "52": {
+   "why": "Email ja chuka aur ab pachhtawa hai, isliye 'wish' ke baad 'had' aur third form: 'had checked'.",
+   "wrong": {
+    "A": "'wish' ke baad 'checked' abhi ki baat hai. Email ja chuka, isliye 'had checked' bolo.",
+    "B": "'have checked' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had checked' lagao.",
+    "C": "'wish' ke baad 'would' doosron ko badalna chahne ke liye hai. Apni beeti galti ke liye 'had checked' bolo."
+   }
+  },
+  "53": {
+   "why": "'Always late' tumhe pareshan karta hai, tum chahte ho woh apni aadat badlein, isliye 'wish' ke baad 'would': 'would come'.",
+   "wrong": {
+    "A": "'come' batata hai ki asal mein kya hota hai. Unhe badalna chahte ho to 'would come' bolo.",
+    "B": "'wish' ke baad 'will' nahin lagta. Logon ko badalna chahte ho to 'would come' bolo."
+   }
+  },
+  "54": {
+   "why": "Kisi ke future ki achhi kaamna ke liye 'hope' lagao: I hope you enjoy your new job.",
+   "wrong": {
+    "A": "'I wish you enjoy' nahin chalta. Future ki achhi kaamna ke liye 'I hope' bolo.",
+    "B": "'wish ... will' nahin chalta. Future ki achhi kaamna ke liye 'hope' lagao.",
+    "C": "'wish ... would' shikayat jaisa lagta hai. Achhi kaamna ke liye 'I hope you are happy' bolo."
+   }
+  },
+  "55": {
+   "why": "'wish' ke baad 'Would' dikhata hai ki tum pareshan ho aur badlaav chahte ho: printer baar baar atakta hai.",
+   "wrong": {
+    "B": "'hadn't jammed' ek beete time ki baat hai, aaj subah ki, baar baar hone wali baat nahin.",
+    "C": "'hope ... works' umeed se aage dekhta hai. Isme shikayat nahin hai."
+   }
+  },
+  "56": {
+   "why": "'hadn't' ke baad verb ka third form lagta hai: 'hadn't agreed'.",
+   "wrong": {
+    "A": "'hadn't' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "C": "'work' to ke baad theek hai. 'hadn't' ke baad wala verb dekho.",
+    "D": "'weekend' theek hai. 'hadn't' ke baad wala verb dekho."
+   }
+  },
+  "57": {
+   "why": "Tum abhi waise nahin ga sakte, isliye 'wish' ke baad 'can' ka 'could': I wish I could sing.",
+   "wrong": {
+    "A": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Jo nahin kar sakte, uske liye 'could' bolo."
+   }
+  },
+  "58": {
+   "why": "Series abhi chhoti hai aur tum use alag chahte ho, isliye 'wish' ke baad 'were': I wish it were longer.",
+   "wrong": {
+    "B": "'is' batata hai ki asal mein kaisa hai. Alag sochne ke liye 'wish' ke baad 'were' lagao.",
+    "C": "'wish' ke baad 'will' nahin lagta. Alag sochne ke liye 'were' bolo."
+   }
+  },
+  "59": {
+   "why": "Abhi ki 'wish' mein wish ke baad past form aata hai: I wish I knew the name.",
+   "wrong": {
+    "B": "'name' theek hai: yahi tum jaanna chahte ho. 'I wish I' ke baad wala verb dekho.",
+    "C": "'old' theek hai: yeh gaane ke baare mein batata hai. 'I wish I' ke baad wala verb dekho.",
+    "D": "'song' theek hai. 'I wish I' ke baad wala verb dekho."
+   }
+  },
+  "60": {
+   "why": "'It looked so small' dikhata hai ki tum film dekh chuke ho, isliye pachhtawe mein 'had' aur third form: 'had watched'.",
+   "wrong": {
+    "A": "'wish' ke baad 'watched' abhi ki baat hai. Tum phone par dekh chuke ho, isliye 'had watched' bolo.",
+    "C": "'have watched' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had watched' lagao."
+   }
+  },
+  "61": {
+   "why": "'She always tells me' tumhe pareshan karta hai aur tum chahte ho woh ruke, isliye 'wish' ke baad 'wouldn't': 'wouldn't tell'.",
+   "wrong": {
+    "B": "'doesn't tell' batata hai ki asal mein kya hota hai. Use badalna chahte ho to 'wouldn't tell' bolo.",
+    "C": "'wish' ke baad 'will' ya 'won't' nahin lagta. Kisi ko badalna chahte ho to 'wouldn't tell' bolo."
+   }
+  },
+  "62": {
+   "why": "'Last week' beeta pachhtawa dikhata hai, isliye 'If only' ke baad 'had' aur third form: 'had booked'.",
+   "wrong": {
+    "A": "'If only' ke baad 'booked' abhi ki baat hai. 'Last week' beeta hua hai, isliye 'had booked' bolo.",
+    "B": "'have booked' 'If only' ke baad nahin aata. Beeti baat ke liye 'had booked' lagao.",
+    "C": "'will book' future ki baat hai, par 'last week' beeta hua hai."
+   }
+  },
+  "63": {
+   "why": "'wish' ke baad 'Knew' past jaisa dikhta hai par abhi ki baat karta hai: tumhe abhi naam nahin pata.",
+   "wrong": {
+    "A": "'had seen' beeti baat karta hai: tumne pehla part nahin dekha.",
+    "B": "'hadn't watched' ek beete faisle ki baat hai jiska pachhtawa hai."
+   }
+  },
+  "64": {
+   "why": "'had' ke baad third form lagta hai, past form nahin: 'had chosen', 'had chose' nahin.",
+   "wrong": {
+    "A": "'only' theek hai: If only zyada zor wala I wish hai. Verb dekho.",
+    "B": "'director' theek hai: yeh batata hai kisne chuna. 'had' ke baad wala verb dekho.",
+    "D": "'ending' theek hai. 'had' ke baad wala verb dekho."
+   }
+  },
+  "65": {
+   "why": "Abhi tumhare paas car nahin hai, isliye 'wish' ke baad past form: I wish we had a car.",
+   "wrong": {
+    "A": "'have' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'had'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'had' bolo.",
+    "C": "'I wish we would' nahin chalta: 'would' doosron ko badalna chahne ke liye hai. 'had' bolo."
+   }
+  },
+  "66": {
+   "why": "'But I have exams' dikhata hai ki tum nahin ja sakte, isliye 'wish' ke baad 'can' ka 'could': I wish I could go.",
+   "wrong": {
+    "A": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Jo nahin kar sakte, uske liye 'could' bolo."
+   }
+  },
+  "67": {
+   "why": "'wish' ke baad 'will' mat lagao. Kuch badalna chahte ho to 'would' lagao: I wish the train would come.",
+   "wrong": {
+    "A": "'train' theek hai: yahi cheez tum badalna chahte ho. Iske baad wala shabd dekho.",
+    "C": "'come' apne simple form mein theek hai. Isse theek pehle wala shabd dekho.",
+    "D": "'once' theek hai: 'for once' matlab bas is ek baar. train ke baad wala shabd dekho."
+   }
+  },
+  "68": {
+   "why": "Packing trip se pehle hui aur ab pachhtawa hai, isliye 'had' aur third form: 'had packed'.",
+   "wrong": {
+    "A": "'wish' ke baad 'packed' abhi ki baat hai. Packing trip se pehle hui thi, isliye 'had packed' bolo.",
+    "C": "'have packed' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had packed' lagao."
+   }
+  },
+  "69": {
+   "why": "Meera ki 'wish' abhi ki hai, isliye wish ke baad past form: 'she wishes she knew'.",
+   "wrong": {
+    "A": "'knows' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'knew'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'knew' bolo."
+   }
+  },
+  "70": {
+   "why": "Kisi ke safar ki achhi kaamna ke liye 'hope' aur poora sentence lagao: I hope you have a safe journey.",
+   "wrong": {
+    "B": "'I wish you have' nahin chalta. Future ki achhi kaamna ke liye 'I hope' bolo.",
+    "C": "'wish ... will' nahin chalta. Future ki achhi kaamna ke liye 'hope' lagao."
+   }
+  },
+  "71": {
+   "why": "'If only' ke baad 'Had left' beeti baat ka pachhtawa hai: der se nikle, isliye train chhoot gayi.",
+   "wrong": {
+    "A": "'could leave' abhi ya baad ki wish hai, chhooti hui train ki nahin.",
+    "C": "'hope' aage future ko dekhta hai, yaani train abhi chhooti nahin."
+   }
+  },
+  "72": {
+   "why": "'hadn't' ke baad third form lagta hai, past form nahin: 'hadn't taken', 'hadn't took' nahin.",
+   "wrong": {
+    "A": "'hadn't' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "C": "'long' theek hai: yeh road ke baare mein batata hai. 'hadn't' ke baad wala verb dekho.",
+    "D": "'road' theek hai. 'hadn't' ke baad wala verb dekho."
+   }
+  },
+  "73": {
+   "why": "'Only ₹500' abhi ka sach hai, isliye 'wish' ke baad past form: I wish I had more savings.",
+   "wrong": {
+    "B": "'have' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'had'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'had' bolo."
+   }
+  },
+  "74": {
+   "why": "Oonche daam abhi ka sach hain, isliye 'wish' ke baad 'were' aur not: I wish prices weren't so high.",
+   "wrong": {
+    "A": "'aren't' batata hai ki asal mein kaisa hai. 'wish' ke baad 'weren't' lagao.",
+    "B": "'wish' ke baad 'will' ya 'won't' nahin lagta. Abhi ki wish ke liye 'weren't' bolo."
+   }
+  },
+  "75": {
+   "why": "Abhi ko alag sochne ke liye 'wish' ke baad 'were' lagao: I wish online shopping were cheaper.",
+   "wrong": {
+    "A": "'online' theek hai: yeh batata hai kaisi shopping. Verb dekho.",
+    "B": "'shopping' theek hai. Iske baad wala shabd dekho.",
+    "D": "'cheaper' theek hai: yeh daam ki tulna karta hai. Isse pehle wala shabd dekho."
+   }
+  },
+  "76": {
+   "why": "'Now I have no money' beeta pachhtawa dikhata hai, isliye 'hadn't' aur third form: 'hadn't bought'.",
+   "wrong": {
+    "A": "'wish' ke baad 'didn't buy' abhi ki baat hai. Tum khareed chuke ho, isliye 'hadn't bought' bolo.",
+    "B": "'haven't bought' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'hadn't bought' lagao.",
+    "C": "'wish' ke baad 'will' ya 'won't' nahin lagta. Ghadi toh khareedi ja chuki hai."
+   }
+  },
+  "77": {
+   "why": "'He keeps saying next week' tumhe pareshan karta hai, tum chahte ho woh kuch kare, isliye 'wish' ke baad 'would': 'would pay'.",
+   "wrong": {
+    "A": "'pays' batata hai ki asal mein kya hota hai. Use badalna chahte ho to 'would pay' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Kisi ko badalna chahte ho to 'would pay' bolo."
+   }
+  },
+  "78": {
+   "why": "Tum abhi zyada bacha nahin paate, isliye 'wish' ke baad 'can' ka 'could': I wish I could save more.",
+   "wrong": {
+    "A": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Kar paane ke liye 'could' bolo.",
+    "C": "'I wish I would' nahin chalta: 'would' doosron ko badalna chahne ke liye hai. 'could' bolo."
+   }
+  },
+  "79": {
+   "why": "Kharcha pehle ho chuka aur ab pachhtawa hai, isliye 'hadn't' aur third form: 'hadn't spent'.",
+   "wrong": {
+    "B": "'haven't spent' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'hadn't spent' lagao.",
+    "C": "'hope ... don't spend' future ki baat hai. Paisa toh kharch ho chuka."
+   }
+  },
+  "80": {
+   "why": "'had' ke baad verb ka third form lagta hai: If only I had compared prices.",
+   "wrong": {
+    "A": "'only' theek hai: If only zyada zor wala I wish hai. Verb dekho.",
+    "B": "'had' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "D": "'fridge' theek hai. 'had' ke baad wala verb dekho."
+   }
+  },
+  "81": {
+   "why": "'I get tired' abhi ka sach hai, isliye 'wish' ke baad har insaan ke saath 'were': I wish I were fitter.",
+   "wrong": {
+    "A": "'am' jo sach mein hai uske liye hai. 'wish' ke baad 'were' lagao.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'were' bolo."
+   }
+  },
+  "82": {
+   "why": "Tum abhi itna nahin daud sakte, isliye 'wish' ke baad 'can' ka 'could': I wish I could run.",
+   "wrong": {
+    "B": "'can' jo sach hai uske liye hai. 'wish' ke baad ek step peeche: 'could'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Jo nahin kar sakte, uske liye 'could' bolo."
+   }
+  },
+  "83": {
+   "why": "Abhi ko alag sochne ke liye 'wish' ke baad har insaan ke saath 'were': I wish I were not so stressed.",
+   "wrong": {
+    "B": "'not' theek hai. Isse theek pehle wala shabd dekho, 'I wish I' ke baad.",
+    "C": "'stressed' theek hai: yeh batata hai tum kaisa feel karte ho. 'I wish I' ke baad wala shabd dekho.",
+    "D": "'exams' theek hai. 'I wish I' ke baad wala shabd dekho."
+   }
+  },
+  "84": {
+   "why": "'Last night' beeta pachhtawa dikhata hai, isliye 'wish' ke baad 'hadn't' aur third form: 'hadn't eaten'.",
+   "wrong": {
+    "A": "'wish' ke baad 'didn't eat' abhi ki baat hai. 'Last night' beeta hua hai, isliye 'hadn't eaten' bolo.",
+    "B": "'haven't eaten' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'hadn't eaten' lagao."
+   }
+  },
+  "85": {
+   "why": "Tum chahte ho papa apni aadat badlein, isliye 'wish' ke baad 'would': I wish he would give it up.",
+   "wrong": {
+    "A": "'gives' batata hai ki asal mein kya hota hai. Unhe badalna chahte ho to 'would give' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Kisi ko badalna chahte ho to 'would give' bolo."
+   }
+  },
+  "86": {
+   "why": "'Years ago' beeta pachhtawa dikhata hai, isliye 'wish' ke baad 'had' aur third form: 'had started'.",
+   "wrong": {
+    "A": "'wish' ke baad 'started' abhi ki baat hai. 'Years ago' beeta hua hai, isliye 'had started' bolo.",
+    "B": "'have started' 'wish' ke baad nahin aata. Beeti baat ke liye 'had started' lagao.",
+    "C": "'would start' kuch badalna chahne ke liye hai, beeti baat ke liye nahin. 'had started' bolo."
+   }
+  },
+  "87": {
+   "why": "Kam neend abhi ka sach hai, isliye wish mein past form: I wish I slept more.",
+   "wrong": {
+    "A": "'had slept' ek beete time ki baat hai, jaise kal raat. Yahan baat tumhari abhi ki zindagi ki hai.",
+    "B": "'hope' aage future ko dekhta hai. Yeh nahin batata ki tum abhi se khush nahin ho."
+   }
+  },
+  "88": {
+   "why": "'had' ke baad third form lagta hai, past form nahin: 'had gone', 'had went' nahin.",
+   "wrong": {
+    "A": "'had' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "C": "'doctor' theek hai. 'had' ke baad wala verb dekho.",
+    "D": "'earlier' theek hai: yeh beeta time dikhata hai. 'had' ke baad wala verb dekho."
+   }
+  },
+  "89": {
+   "why": "Tum chahte ho mausam badle, isliye 'wish' ke baad 'would': I wish it would rain.",
+   "wrong": {
+    "A": "'rains' batata hai ki asal mein kya hota hai. Mausam badalna chahte ho to 'would rain' bolo.",
+    "C": "'wish' ke baad 'will' nahin lagta. Badlaav chahiye to 'would rain' bolo."
+   }
+  },
+  "90": {
+   "why": "Gaon mein abhi hospital nahin hai, isliye 'wish' ke baad past form: 'had'.",
+   "wrong": {
+    "B": "'has' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'had'.",
+    "C": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'had' bolo."
+   }
+  },
+  "91": {
+   "why": "Abhi ki 'wish' mein wish ke baad past form aata hai: I wish we had a cold store.",
+   "wrong": {
+    "B": "'cold' theek hai: yeh store ke baare mein batata hai. we ke baad wala verb dekho.",
+    "C": "'store' theek hai. we ke baad wala verb dekho.",
+    "D": "'tomatoes' theek hai. we ke baad wala verb dekho."
+   }
+  },
+  "92": {
+   "why": "Toofan aa chuka aur ab pachhtawa hai, isliye 'wish' ke baad 'had' aur third form: 'had harvested'.",
+   "wrong": {
+    "A": "'wish' ke baad 'harvested' abhi ki baat hai. Toofan aa chuka, isliye 'had harvested' bolo.",
+    "C": "'have harvested' 'wish' ke baad nahin aata. Beete pachhtawe ke liye 'had harvested' lagao."
+   }
+  },
+  "93": {
+   "why": "Ramesh ki 'wish' abhi ki hai, isliye wish ke baad past form: 'he wishes he owned more land'.",
+   "wrong": {
+    "A": "'owns' jo sach mein hai uske liye hai. 'wish' ke baad past form lagao: 'owned'.",
+    "B": "'wish' ke baad 'will' nahin lagta. Abhi ki wish ke liye 'owned' bolo."
+   }
+  },
+  "94": {
+   "why": "Bandar tumhe pareshan karte hain aur tum chahte ho woh badlein, isliye 'wish' ke baad 'would' aur simple form: 'would stop'.",
+   "wrong": {
+    "A": "'wish' ke baad 'will' nahin lagta. Badlaav chahiye to 'would stop' bolo.",
+    "B": "'stops' mein '-s' hai, par bandar ek se zyada hain. Badlaav chahiye to 'would stop' bolo.",
+    "C": "'would' ke baad verb simple rehta hai: 'would stop'."
+   }
+  },
+  "95": {
+   "why": "'had sold' ke saath 'If only' beeta pachhtawa hai: pichhle mahine nahin becha, aur ab pachhta raha hai.",
+   "wrong": {
+    "B": "'If only I had sold' ka matlab hai usne nahin becha. Isme pachhtawa hai, khushi nahin.",
+    "C": "'had sold ... last month' peeche beete time ko dekhta hai, aage ke plan ko nahin."
+   }
+  },
+  "96": {
+   "why": "'had' ke baad verb ka third form lagta hai: 'had fixed'.",
+   "wrong": {
+    "A": "'panchayat' theek hai: yeh batata hai kise theek karna tha. Verb dekho.",
+    "B": "'had' beete pachhtawe ke liye sahi hai. Iske baad wala verb dekho.",
+    "D": "'road' theek hai. 'had' ke baad wala verb dekho."
+   }
+  }
+ }
+}

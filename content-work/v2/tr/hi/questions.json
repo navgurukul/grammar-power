@@ -1,0 +1,850 @@
+{
+ "title": "प्रश्नवाचक वाक्य",
+ "lesson": {
+  "1": "Yes/no question से पता करते हैं कि कोई बात सच है या नहीं। इसके लिए helping verb ('am', 'is', 'are', 'was', 'were', 'can', 'will', 'has', 'have') को आगे ले आओ, person या चीज़ से पहले: You are tired बन जाता है Are you tired? Riya can swim बन जाता है Can Riya swim?",
+  "2": "पहले Are, Is, Was, Can या Will, फिर you, Riya या the bus, फिर ready, coming, swim जैसे words: Can Riya swim?",
+  "3": "अगर helping verb नहीं है (I like, she plays, they went), तो question को 'Do' (I, you, we, they), 'Does' (he, she, it) या 'Did' (past के लिए) से शुरू करो। इनके बाद verb वापस simple form में आ जाता है: Does she play? Did you go?",
+  "4": "पहले Do, Does या Did, फिर you, she या they, फिर like, play, go जैसा simple form: Did you eat lunch?",
+  "5": "जानकारी पूछनी हो तो question word सबसे पहले रखो, फिर वही क्रम जो yes/no question में होता है: Where are you going? What did Riya buy? 'Who' इंसान के बारे में पूछता है, 'where' जगह, 'when' समय, 'why' कारण, 'how much' दाम या मात्रा, 'how many' गिनती।",
+  "6": "पहले Where, What या Why, फिर do, does, did या is, फिर you या Riya, फिर live, buy, going: Where does Riya live?",
+  "7": "जब 'who' या 'what' ख़ुद काम करने वाला हो, तो 'do', 'does' या 'did' मत लगाओ। आम वाक्य वाला क्रम रखो: Who made this kheer? What happened? (Who did make, What did happen नहीं)।",
+  "8": "क्या तुम परीक्षा के लिए तैयार हो?",
+  "9": "क्या अर्जुन क्रिकेट खेलता है?",
+  "10": "तुम्हारी मेट्रो क्यों छूट गई?",
+  "11": "यह किताब कितने की है?",
+  "12": "यह खीर किसने बनाई?",
+  "13": "हिंदी में हम बस 'क्या' जोड़ देते हैं और क्रम वही रहता है। English में क्रम बदलता है: 'You are coming?' बन जाता है 'Are you coming?', और 'Where you are going?' बन जाता है 'Where are you going?'",
+  "14": "'do', 'does' या 'did' के बाद verb पर न '-s' लगता है, न past form आता है। 'Did you see?' बोलो, 'Did you saw?' नहीं, और 'Does he work?' बोलो, 'Does he works?' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'you' के साथ, और 'like' verb है, इसलिए question 'Do' से शुरू होता है: Do you like?",
+   "wrong": {
+    "B": "'Does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'Do' लगाओ।",
+    "C": "'Are' 'like' जैसे simple verb के साथ नहीं आता। 'Do' से पूछो।",
+    "D": "'Is' 'he', 'she', 'it' के लिए है, और 'like' के साथ नहीं आता। 'Do' लगाओ।"
+   }
+  },
+  "2": {
+   "why": "'She' एक इंसान है, और 'live' simple verb है, इसलिए question 'Does' से शुरू होता है।",
+   "wrong": {
+    "A": "'Do' 'I', 'you', 'we', 'they' के लिए है। 'She' के साथ 'Does' लगाओ।",
+    "C": "'Is' 'live' जैसे simple verb के साथ नहीं आता। 'Does' से पूछो।",
+    "D": "'Are' 'you', 'we', 'they' के लिए है, और 'live' के साथ नहीं आता।"
+   }
+  },
+  "3": {
+   "why": "यहाँ कोई verb नहीं है, 'yesterday' past है, और 'they' एक से ज़्यादा हैं, इसलिए 'Were' से पूछते हैं।",
+   "wrong": {
+    "A": "'Did' के बाद 'they' के साथ 'go' जैसा verb चाहिए। यहाँ सिर्फ़ 'at home' है।",
+    "B": "'Was' 'I', 'he', 'she', 'it' के लिए है। 'They' एक से ज़्यादा हैं, इसलिए 'Were' लगाओ।",
+    "C": "'Are' अभी के लिए है। 'Yesterday' past है, इसलिए 'Were' लगाओ।"
+   }
+  },
+  "4": {
+   "why": "'Last Sunday' past है, इसलिए 'did' से पूछते हैं, और 'go' simple रहता है: Where did you go?",
+   "wrong": {
+    "A": "'do' अभी या आदत के लिए है। 'Last Sunday' past है, इसलिए 'did' लगाओ।",
+    "C": "'does' 'he', 'she', 'it' और अभी के लिए है। Past में 'you' के साथ 'did' लगाओ।",
+    "D": "'were' 'go' जैसे simple verb के साथ नहीं आता। 'did' से पूछो।"
+   }
+  },
+  "5": {
+   "why": "'does' के बाद verb simple रहता है, बिना '-s': Does Arjun speak?",
+   "wrong": {
+    "B": "'speaks' में एक extra '-s' है। 'Does' में -s पहले से है, इसलिए 'speak' बोलो।",
+    "C": "'spoke' past form है। 'does' के बाद simple form लगाओ: 'speak'.",
+    "D": "'speaking' से पहले 'is' चाहिए। 'does' के बाद simple form लगाओ।"
+   }
+  },
+  "6": {
+   "why": "तुम्हारा favourite cricketer एक इंसान है, इसलिए 'Who' से पूछते हैं।",
+   "wrong": {
+    "A": "'Where' जगह पूछता है। Cricketer एक इंसान है।",
+    "B": "'When' समय पूछता है। यहाँ हम इंसान के बारे में पूछ रहे हैं।",
+    "D": "'Why' कारण पूछता है। यहाँ जानना है कि कौन-सा इंसान।"
+   }
+  },
+  "7": {
+   "why": "जवाब एक समय है ('at 6:30'), इसलिए 'When' से पूछते हैं।",
+   "wrong": {
+    "A": "'Where' जगह पूछता है, जैसे platform. जवाब एक समय है।",
+    "C": "'Who' इंसान के बारे में पूछता है। यहाँ जवाब एक समय है।",
+    "D": "'Which' के बाद कोई चीज़ चाहिए, जैसे 'which train'. जवाब एक समय है।"
+   }
+  },
+  "8": {
+   "why": "यहाँ दाम पूछ रहे हैं, और दाम के लिए 'How much' बोलते हैं: How much does it cost?",
+   "wrong": {
+    "A": "'How many' गिनने वाली चीज़ों के लिए है, जैसे books. दाम के लिए 'How much' बोलो।",
+    "C": "'How long' समय पूछता है, दाम नहीं।",
+    "D": "'How far' दूरी पूछता है, दाम नहीं।"
+   }
+  },
+  "9": {
+   "why": "Question में 'are', 'you' से पहले आता है, फिर '-ing' वाला word: Where are you going?",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English question में 'are', 'you' से पहले आता है।",
+    "B": "'are' आख़िर में नहीं आ सकता। इसे 'Where' के ठीक बाद, 'you' से पहले रखो।",
+    "C": "'going' 'you' के बाद आता है, पहले नहीं। क्रम है 'Where', 'are', 'you', 'going'."
+   }
+  },
+  "10": {
+   "why": "Past के लिए Riya से पहले 'did' रखो, और verb simple रहता है: What did Riya buy?",
+   "wrong": {
+    "B": "'bought' से past दो बार दिखता है। 'did' के बाद simple form लगाओ: 'buy'.",
+    "C": "यह हिंदी वाला क्रम है। English में Riya से पहले 'did' चाहिए।",
+    "D": "'does' अभी के लिए है, और 'bought' past है। 'did' के साथ 'buy' लगाओ।"
+   }
+  },
+  "11": {
+   "why": "Question 'Does' से शुरू होता है, जिसमें '-s' पहले से है, इसलिए verb simple रहता है: 'work'.",
+   "wrong": {
+    "A": "'Does' your brother के लिए सही है, वह एक इंसान है। उसके बाद वाला verb देखो।",
+    "B": "'brother' ठीक है: हम उसी के बारे में पूछ रहे हैं। 'works' को देखो।",
+    "D": "'Delhi' ठीक है: यह जगह बताता है। 'works' को देखो।"
+   }
+  },
+  "12": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: Did you see?",
+   "wrong": {
+    "A": "'Did' past के question के लिए सही है। दिक़्क़त अगले verb में है।",
+    "C": "'new' ठीक है: यह film के बारे में बताता है। 'saw' को देखो।",
+    "D": "'film' ठीक है: यही तुमने देखी। you के बाद वाला verb देखो।"
+   }
+  },
+  "13": {
+   "why": "Riya और Arjun दो लोग हैं, इसलिए 'Do' से पूछते हैं, और verb पर '-s' नहीं लगता: 'live'.",
+   "wrong": {
+    "A": "'Do' दो लोगों के लिए सही है। उनके नाम के बाद वाला verb देखो।",
+    "B": "'and' ठीक है: यह दोनों नाम जोड़ता है। 'lives' को देखो।",
+    "D": "'school' ठीक है: यह जगह बताता है। 'lives' को देखो।"
+   }
+  },
+  "14": {
+   "why": "जवाब एक जगह बताता है, इसलिए 'Where' पूछो, फिर 'you' से पहले 'do', और 'live' simple रहता है।",
+   "wrong": {
+    "B": "यह हिंदी वाला क्रम है। English में 'you' से पहले 'do' चाहिए।",
+    "C": "'does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'do' लगाओ।",
+    "D": "'are' 'live' जैसे simple verb के साथ नहीं आता। 'do' लगाओ।"
+   }
+  },
+  "15": {
+   "why": "'Khaya' past की बात है, इसलिए 'did' से पूछते हैं, और 'eat' simple रहता है: What did you eat?",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Past के लिए English में 'you' से पहले 'did' चाहिए।",
+    "C": "'did' के साथ 'ate' से past दो बार दिखता है। 'did' के बाद 'eat' लगाओ।",
+    "D": "'do you eat' अभी की आदत पूछता है। 'Khaya' past की बात है।"
+   }
+  },
+  "16": {
+   "why": "Your mother एक इंसान ('she') है, और 'make' simple verb है, इसलिए question 'Does' से शुरू होता है।",
+   "wrong": {
+    "A": "'Do' 'I', 'you', 'we', 'they' के लिए है। Your mother 'she' है, इसलिए 'Does' लगाओ।",
+    "B": "'Is' 'make' जैसे simple verb के साथ नहीं आता। 'Does' से पूछो।"
+   }
+  },
+  "17": {
+   "why": "यहाँ कोई verb नहीं, सिर्फ़ 'ready' है, और chai एक चीज़ है, इसलिए 'Is' से पूछते हैं।",
+   "wrong": {
+    "A": "'Does' के बाद 'make' या 'taste' जैसा verb चाहिए। यहाँ सिर्फ़ 'ready' है।",
+    "B": "'Are' 'you', 'we', 'they' या कई चीज़ों के लिए है। Chai एक चीज़ है।"
+   }
+  },
+  "18": {
+   "why": "जवाब एक जगह है ('in the blue box'), इसलिए 'Where' से पूछते हैं।",
+   "wrong": {
+    "B": "'Who' इंसान के बारे में पूछता है। यहाँ जवाब एक जगह है।",
+    "C": "'When' समय पूछता है। 'In the blue box' एक जगह है।"
+   }
+  },
+  "19": {
+   "why": "Onions गिने जा सकते हैं (one onion, two onions), इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' उन चीज़ों के लिए है जो एक-एक करके नहीं गिनते, जैसे oil. Onions गिने जाते हैं।",
+    "C": "'How long' समय पूछता है, जैसे कितनी देर पकेगा। यहाँ onions गिन रहे हैं।"
+   }
+  },
+  "20": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है, और 'did', 'you' से पहले आता है: Did you add?",
+   "wrong": {
+    "A": "'added' से past दो बार दिखता है। 'did' के बाद simple form लगाओ: 'add'.",
+    "B": "'adding' से पहले 'is' या 'are' चाहिए। 'did' के बाद simple form लगाओ: 'add'.",
+    "C": "'Do' अभी के लिए है, और 'added' past है। Past के लिए 'did' के साथ 'add' लगाओ।"
+   }
+  },
+  "21": {
+   "why": "Question 'Does' से शुरू होता है, जिसमें '-s' पहले से है, इसलिए verb simple रहता है: 'cook'.",
+   "wrong": {
+    "A": "'Does' Imran के लिए सही है, वह एक इंसान है। उसके नाम के बाद वाला verb देखो।",
+    "B": "'Imran' ठीक है: हम उसी के बारे में पूछ रहे हैं। 'cooks' को देखो।",
+    "D": "'function' ठीक है: यह बताता है कि वह कब बनाता है। 'cooks' को देखो।"
+   }
+  },
+  "22": {
+   "why": "'Who' यहाँ बनाने वाले के बारे में पूछता है, जो काम कर रहा है, इसलिए 'did' नहीं लगता। बस past form लगाओ: 'made'.",
+   "wrong": {
+    "A": "'did made' से past दो बार दिखता है। और यहाँ 'who' ही बनाने वाला है, इसलिए 'did' नहीं।",
+    "B": "'make' से past नहीं दिखता, पर जवाब का 'did' past दिखाता है। Past form लगाओ: 'made'."
+   }
+  },
+  "23": {
+   "why": "जवाब एक समय बताता है, इसलिए 'What time' पूछो, फिर 'you' से पहले 'do', और 'cook' simple रहता है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में 'you' से पहले 'do' चाहिए।",
+    "B": "'do' के बाद verb simple रहता है: 'cook', 'cooking' नहीं।",
+    "C": "'are' 'cook' जैसे simple verb के साथ नहीं आता। आदत के लिए 'do' लगता है।"
+   }
+  },
+  "24": {
+   "why": "'you' के साथ, और 'use' verb है, इसलिए question 'Do' से शुरू होता है।",
+   "wrong": {
+    "A": "'Does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'Do' लगाओ।",
+    "C": "'Are' 'use' जैसे simple verb के साथ नहीं आता। 'Do' से पूछो।"
+   }
+  },
+  "25": {
+   "why": "'Working' एक '-ing' वाला word है, और laptop एक चीज़ है, इसलिए question 'Is' से शुरू होता है।",
+   "wrong": {
+    "B": "'Does' simple verb के साथ आता है (Does it work?). 'Working' के साथ 'Is' लगाओ।",
+    "C": "'Do' 'I', 'you', 'we', 'they' और simple verb के लिए है। यहाँ 'working' है।"
+   }
+  },
+  "26": {
+   "why": "कई apps में से एक चुन रहे हैं, और blank के ठीक बाद 'app' है, इसलिए 'Which app' पूछते हैं।",
+   "wrong": {
+    "B": "'Who' इंसान के बारे में पूछता है। App एक चीज़ है।",
+    "C": "'Where' जगह पूछता है, और यह 'app' से ठीक पहले नहीं आ सकता।"
+   }
+  },
+  "27": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'fix'.",
+   "wrong": {
+    "A": "'Did' सही है: 'yesterday' past है। दिक़्क़त अगले verb में है।",
+    "B": "'brother' ठीक है: हम उसी के बारे में पूछ रहे हैं। 'fixed' को देखो।",
+    "D": "'yesterday' ठीक है: यह past दिखाता है, जो 'did' पहले ही दिखा रहा है। 'fixed' को देखो।"
+   }
+  },
+  "28": {
+   "why": "'How' के बाद 'this robot' से पहले 'does' रखो, और verb simple रहता है: 'know'.",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में 'this robot' से पहले 'does' चाहिए।",
+    "B": "'does' के बाद verb का '-s' हट जाता है: 'know', 'knows' नहीं।",
+    "C": "'do' 'I', 'you', 'we', 'they' के लिए है। This robot 'it' है, इसलिए 'does' लगाओ।"
+   }
+  },
+  "29": {
+   "why": "जवाब करने का तरीक़ा बताता है (click 'Forgot password'), इसलिए 'How' से पूछते हैं।",
+   "wrong": {
+    "A": "'Why' कारण पूछता है। यहाँ जवाब करने का तरीक़ा है।",
+    "C": "'Who' इंसान के बारे में पूछता है। जवाब करने का तरीक़ा बताता है।"
+   }
+  },
+  "30": {
+   "why": "'Who' यहाँ भेजने वाले के बारे में पूछता है, जो काम कर रहा है, इसलिए 'did' नहीं लगता। बस past form लगाओ: 'sent'.",
+   "wrong": {
+    "B": "'did sent' से past दो बार दिखता है। और यहाँ 'who' ही भेजने वाला है, इसलिए 'did' नहीं।",
+    "C": "'send' से past नहीं दिखता, पर जवाब का 'did' past दिखाता है। Past form लगाओ: 'sent'."
+   }
+  },
+  "31": {
+   "why": "यहाँ 'what' मतलब पूछ रहा है, काम करने वाला नहीं है, इसलिए 'AI' से पहले 'does' आता है, और 'mean' simple रहता है।",
+   "wrong": {
+    "A": "यहाँ 'what' काम करने वाला नहीं है: यह मतलब है। इसलिए English में 'AI' से पहले 'does' चाहिए।",
+    "B": "'does' के बाद verb का '-s' हट जाता है: 'mean', 'means' नहीं।",
+    "C": "'is' 'mean' जैसे simple verb के साथ नहीं आता। 'does' से पूछो।"
+   }
+  },
+  "32": {
+   "why": "यहाँ कोई verb नहीं, सिर्फ़ 'free' है, और 'you' के साथ 'Are' लगता है।",
+   "wrong": {
+    "A": "'Do' के बाद 'you' के साथ 'come' या 'have' जैसा verb चाहिए। यहाँ सिर्फ़ 'free' है।",
+    "B": "'Is' 'he', 'she', 'it' के लिए है। 'You' के साथ 'Are' लगाओ।"
+   }
+  },
+  "33": {
+   "why": "'you' के साथ, और 'have' verb है, इसलिए question 'Do' से शुरू होता है।",
+   "wrong": {
+    "A": "'Are' 'have' जैसे simple verb के साथ नहीं आता। 'Do' से पूछो।",
+    "C": "'Does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'Do' लगाओ।"
+   }
+  },
+  "34": {
+   "why": "जवाब एक कारण देता है ('I want to grow in sales'), इसलिए 'Why' से पूछते हैं।",
+   "wrong": {
+    "A": "'Where' जगह पूछता है। यहाँ जवाब एक कारण है।",
+    "C": "'When' समय पूछता है। जवाब एक कारण देता है।"
+   }
+  },
+  "35": {
+   "why": "जवाब कितने समय तक है ('for three years'), इसलिए 'How long' पूछते हैं।",
+   "wrong": {
+    "A": "'How much' मात्रा या दाम पूछता है, कितना समय नहीं।",
+    "B": "'How many' के बाद गिनने वाली चीज़ चाहिए, जैसे 'how many years'."
+   }
+  },
+  "36": {
+   "why": "Question में पहले से 'does' है, जिसमें '-s' है, इसलिए verb simple रहता है: 'want'.",
+   "wrong": {
+    "A": "'Why' ठीक है: यह उसका कारण पूछता है। Ananya के बाद वाला verb देखो।",
+    "B": "'does' Ananya के लिए सही है, वह एक इंसान है। दिक़्क़त उसके बाद वाले '-s' में है।",
+    "D": "'current' ठीक है: यह बताता है कौन-सी job. 'wants' को देखो।"
+   }
+  },
+  "37": {
+   "why": "'Strengths' मतलब एक से ज़्यादा, इसलिए 'are' लगता है, और 'are', 'your strengths' से पहले आता है।",
+   "wrong": {
+    "B": "यह हिंदी वाला क्रम है। Question में 'are', 'your strengths' से पहले आता है।",
+    "C": "'is' एक चीज़ के लिए है। 'Strengths' एक से ज़्यादा हैं, इसलिए 'are' लगाओ।"
+   }
+  },
+  "38": {
+   "why": "जवाब past की बात है, इसलिए 'How did you' पूछो, फिर simple form: 'hear'.",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Past के लिए English में 'you' से पहले 'did' चाहिए।",
+    "B": "'did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'hear'.",
+    "C": "'do' अभी के लिए है, और 'heard' past है। Past के लिए 'did' के साथ 'hear' लगाओ।"
+   }
+  },
+  "39": {
+   "why": "'Who' यहाँ call करने वाले के बारे में पूछता है, जो काम कर रहा है, इसलिए 'did' नहीं लगता। बस past form लगाओ: 'called'.",
+   "wrong": {
+    "B": "'did called' से past दो बार दिखता है। और यहाँ 'who' ही call करने वाला है, इसलिए 'did' नहीं।",
+    "C": "'does call' अभी की बात करता है, पर जवाब का 'did' past दिखाता है।"
+   }
+  },
+  "40": {
+   "why": "Plants एक से ज़्यादा हैं ('they'), और 'need' simple verb है, इसलिए 'Do' से पूछते हैं।",
+   "wrong": {
+    "A": "'Does' एक चीज़ के लिए है। Plants एक से ज़्यादा हैं, इसलिए 'Do' लगाओ।",
+    "C": "'Are' 'need' जैसे simple verb के साथ नहीं आता। 'Do' से पूछो।"
+   }
+  },
+  "41": {
+   "why": "यहाँ कोई verb नहीं, सिर्फ़ 'bigger' है, और Moon एक चीज़ है, इसलिए 'Is' से पूछते हैं।",
+   "wrong": {
+    "A": "'Does' के बाद the Moon के साथ कोई verb चाहिए। यहाँ सिर्फ़ 'bigger' है।",
+    "C": "'Are' एक से ज़्यादा चीज़ों के लिए है। Moon एक है, इसलिए 'Is' लगाओ।"
+   }
+  },
+  "42": {
+   "why": "जवाब एक समय है ('in July 2023'), इसलिए 'When' से पूछते हैं।",
+   "wrong": {
+    "A": "'Where' जगह पूछता है, जैसे Sriharikota. जवाब एक समय है।",
+    "B": "'Who' इंसान के बारे में पूछता है। यहाँ जवाब एक समय है।"
+   }
+  },
+  "43": {
+   "why": "Bones गिनी जा सकती हैं, और जवाब एक number है, इसलिए 'How many' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' उन चीज़ों के लिए है जो एक-एक करके नहीं गिनते, जैसे water. Bones गिनी जाती हैं।",
+    "C": "'How long' समय या लंबाई पूछता है, चीज़ों की गिनती नहीं।"
+   }
+  },
+  "44": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'find'.",
+   "wrong": {
+    "A": "'Did' past के question के लिए सही है। अगला verb देखो।",
+    "B": "'scientists' ठीक है: हम उन्हीं के बारे में पूछ रहे हैं। 'found' को देखो।",
+    "D": "'Moon' ठीक है: यह जगह बताता है। 'found' को देखो।"
+   }
+  },
+  "45": {
+   "why": "Ice एक चीज़ ('it') है, इसलिए 'Why' के बाद 'ice' से पहले 'does' रखो, और 'float' simple रहता है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में 'ice' से पहले 'does' चाहिए।",
+    "B": "'does' के बाद verb का '-s' हट जाता है: 'float', 'floats' नहीं।",
+    "C": "'do' 'I', 'you', 'we', 'they' के लिए है। Ice 'it' है, इसलिए 'does' लगाओ।"
+   }
+  },
+  "46": {
+   "why": "जवाब एक दूरी है ('150 million kilometres'), इसलिए 'How far' पूछते हैं।",
+   "wrong": {
+    "B": "'How long' समय पूछता है, जैसे trip में कितना समय लगता है। जवाब एक दूरी है।",
+    "C": "'How much' मात्रा या दाम पूछता है, दूरी नहीं।"
+   }
+  },
+  "47": {
+   "why": "'does' के बाद verb simple रहता है, इसलिए 'has' वापस 'have' बन जाता है: does it have.",
+   "wrong": {
+    "A": "'many' सही है: planets गिने जा सकते हैं। आख़िरी verb देखो।",
+    "B": "'planets' ठीक है: 'How many' के बाद एक से ज़्यादा। 'has' को देखो।",
+    "C": "'does' our solar system के लिए सही है, वह एक चीज़ है। दिक़्क़त 'has' में है।"
+   }
+  },
+  "48": {
+   "why": "2011 past में है, और 'win' simple verb है, इसलिए 'Did' से पूछते हैं।",
+   "wrong": {
+    "A": "'Does' अभी या आदत के लिए है। 2011 past है, इसलिए 'Did' लगाओ।",
+    "C": "'Was' 'win' जैसे simple verb के साथ नहीं आता। Past के लिए 'Did' से पूछो।"
+   }
+  },
+  "49": {
+   "why": "यहाँ कोई verb नहीं है, और players एक से ज़्यादा हैं, इसलिए 'Are' से पूछते हैं।",
+   "wrong": {
+    "A": "'Is' एक इंसान या चीज़ के लिए है। Players एक से ज़्यादा हैं, इसलिए 'Are' लगाओ।",
+    "C": "'Do' के बाद the players के साथ कोई verb चाहिए। यहाँ कोई verb नहीं है।"
+   }
+  },
+  "50": {
+   "why": "जवाब एक इंसान है (Harpreet), इसलिए 'Who' से पूछते हैं।",
+   "wrong": {
+    "A": "'Whose' पूछता है कि चीज़ किसकी है, जैसे 'whose bat'. यहाँ इंसान चाहिए।",
+    "B": "'Where' जगह पूछता है। जवाब एक इंसान है।"
+   }
+  },
+  "51": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'give'.",
+   "wrong": {
+    "A": "'Why' ठीक है: यह कारण पूछता है। umpire के बाद वाला verb देखो।",
+    "B": "'did' past के question के लिए सही है। दिक़्क़त अगले verb में है।",
+    "D": "'out' ठीक है: यह बताता है कि umpire ने क्या फ़ैसला दिया। 'gave' को देखो।"
+   }
+  },
+  "52": {
+   "why": "जवाब बताता है कितनी बार ('four times a week'), इसलिए 'How often' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' मात्रा या दाम पूछता है, कितनी बार नहीं।",
+    "C": "'How long' समय पूछता है, जैसे two hours. 'Four times a week' 'How often' का जवाब है।"
+   }
+  },
+  "53": {
+   "why": "यहाँ 'which team' ही काम करने वाली है, इसलिए 'did' नहीं लगता। 'Last year' past है, इसलिए 'won' लगता है।",
+   "wrong": {
+    "A": "'winned' कोई word नहीं है। 'Win' का past form अलग है: 'won'.",
+    "B": "'did won' से past दो बार दिखता है। और यहाँ 'which team' ही काम करने वाली है, इसलिए 'did' नहीं।",
+    "C": "'wins' अभी या आदत की बात करता है, पर 'last year' past है।"
+   }
+  },
+  "54": {
+   "why": "हम bowler के बारे में पूछ रहे हैं, जो काम करने वाला है, इसलिए 'Who' पहले आता है, past form के साथ, बिना 'did': 'bowled'.",
+   "wrong": {
+    "A": "'did bowled' से past दो बार दिखता है। 'Who' काम करने वाला है, इसलिए बस 'bowled' लगाओ।",
+    "B": "'bowl' simple form है, पर जवाब past में है: 'bowled'.",
+    "C": "'Whom' उस इंसान के लिए है जिसके साथ कुछ होता है। Bowler काम करने वाला है: 'Who'."
+   }
+  },
+  "55": {
+   "why": "Kabir and his brother दो लोग हैं ('they'), इसलिए question 'Do' से शुरू होता है, 'Does' से नहीं।",
+   "wrong": {
+    "B": "'brother' ठीक है: वह दूसरा इंसान है। पहला word देखो, जो दो लोगों से मेल खाना चाहिए।",
+    "C": "'play' सही है: 'Do' या 'Does' के बाद '-s' नहीं लगता। पहला word देखो।",
+    "D": "'Sundays' ठीक है: यह बताता है कि वे कब खेलते हैं। पहला word देखो।"
+   }
+  },
+  "56": {
+   "why": "यहाँ कोई verb नहीं है, और Priya और Ravi दो लोग हैं, इसलिए 'Are' से पूछते हैं।",
+   "wrong": {
+    "A": "'Is' एक इंसान के लिए है। Priya और Ravi दो हैं, इसलिए 'Are' लगाओ।",
+    "C": "'Do' के बाद नामों के साथ कोई verb चाहिए। यहाँ कोई verb नहीं है।"
+   }
+  },
+  "57": {
+   "why": "'Last week' past है, और 'go' simple verb है, इसलिए 'Did' से पूछते हैं।",
+   "wrong": {
+    "A": "'Do' अभी या आदत के लिए है। 'Last week' past है, इसलिए 'Did' लगाओ।",
+    "C": "'Were' 'go' जैसे simple verb के साथ नहीं आता। 'Did' से पूछो।"
+   }
+  },
+  "58": {
+   "why": "जवाब एक जगह है ('next to the library'), इसलिए 'Where' से पूछते हैं।",
+   "wrong": {
+    "A": "'When' समय पूछता है। 'Next to the library' एक जगह है।",
+    "B": "'What' किसी चीज़ के बारे में पूछता है। 'Next to the library' एक जगह है।"
+   }
+  },
+  "59": {
+   "why": "Exam एक चीज़ ('it') है, और 'start' simple verb है, इसलिए 'does' से पूछते हैं।",
+   "wrong": {
+    "B": "'do' 'I', 'you', 'we', 'they' के लिए है। Exam 'it' है, इसलिए 'does' लगाओ।",
+    "C": "'is' 'start' जैसे simple verb के साथ नहीं आता। 'does' से पूछो।"
+   }
+  },
+  "60": {
+   "why": "Your roommates एक से ज़्यादा हैं ('they'), इसलिए question में 'do' चाहिए, 'does' नहीं।",
+   "wrong": {
+    "B": "'roommates' ठीक है: एक से ज़्यादा, और 'their' इससे मेल खाता है। 'Where' के बाद वाला word देखो।",
+    "C": "'keep' सही है: 'do' या 'does' के बाद '-s' नहीं लगता। 'your' से पहले वाला word देखो।",
+    "D": "'their' ठीक है: यह 'roommates' से मेल खाता है। 'Where' के बाद वाला word देखो।"
+   }
+  },
+  "61": {
+   "why": "'Who' पहले आता है, फिर 'is', क्योंकि your favourite teacher एक इंसान है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Question में 'is', 'Who' के ठीक बाद आता है।",
+    "C": "'are' एक से ज़्यादा के लिए है। Your favourite teacher एक इंसान है: 'is'."
+   }
+  },
+  "62": {
+   "why": "जवाब एक दिन है (Friday), इसलिए 'When' पूछो, फिर 'the project' से पहले 'is'.",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Question में 'is', 'the project' से पहले आता है।",
+    "B": "'due' verb नहीं है, इसलिए 'does' नहीं लगता। 'is' लगाओ।",
+    "C": "'Where' जगह पूछता है। यहाँ जवाब एक दिन है।"
+   }
+  },
+  "63": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'study'.",
+   "wrong": {
+    "A": "'did' past के question के लिए सही है। अगला verb देखो।",
+    "B": "'Fatima' ठीक है: वह उन लोगों में से एक है जिनके बारे में पूछ रहे हैं। 'studied' को देखो।",
+    "D": "'test' ठीक है: यह बताता है कि किस चीज़ के लिए पढ़ाई की। 'studied' को देखो।"
+   }
+  },
+  "64": {
+   "why": "कोई कर सकता है या नहीं, यह पूछने के लिए 'you' से पहले 'can' रखो, और 'join' simple रहता है।",
+   "wrong": {
+    "B": "'Does' 'he', 'she', 'it' के लिए है। यह 'you' के साथ नहीं आता।",
+    "C": "'Are' 'join' जैसे simple verb के साथ नहीं आता।"
+   }
+  },
+  "65": {
+   "why": "यहाँ कोई verb नहीं है, और meeting एक चीज़ है, इसलिए 'Is' से पूछते हैं।",
+   "wrong": {
+    "A": "'Does' के बाद the meeting के साथ कोई verb चाहिए। यहाँ कोई verb नहीं है।",
+    "C": "'Are' एक से ज़्यादा चीज़ों के लिए है। Meeting एक है, इसलिए 'Is' लगाओ।"
+   }
+  },
+  "66": {
+   "why": "जवाब एक कारण देता है ('I had a fever'), इसलिए 'Why' से पूछते हैं।",
+   "wrong": {
+    "A": "'When' समय पूछता है। जवाब एक कारण देता है।",
+    "B": "'Where' जगह पूछता है। जवाब एक कारण देता है।"
+   }
+  },
+  "67": {
+   "why": "'Tomorrow' future है, और नाम के बाद 'be' आता है, इसलिए 'Will' से पूछते हैं।",
+   "wrong": {
+    "B": "'Does' 'be' से पहले नहीं आ सकता। Tomorrow के लिए 'Will' से पूछो।",
+    "C": "'Is' एक और 'be' से पहले नहीं आ सकता। Tomorrow के लिए 'Will' लगाओ।"
+   }
+  },
+  "68": {
+   "why": "'has' के बाद verb का third form आता है, जो 'have' के बाद लगता है: 'finished'.",
+   "wrong": {
+    "A": "'Has' the team के लिए सही है, वह एक group है। उसके बाद वाला verb देखो।",
+    "B": "'team' ठीक है: यही वह group है जिसके बारे में पूछ रहे हैं। 'finish' को देखो।",
+    "D": "'presentation' ठीक है: यही उन्होंने बनाया। 'finish' को देखो।"
+   }
+  },
+  "69": {
+   "why": "'Leave' (काम से छुट्टी) एक-एक करके नहीं गिनते, इसलिए 'How much leave' पूछते हैं।",
+   "wrong": {
+    "A": "'How many' के लिए गिनने वाली चीज़ें चाहिए, जैसे days. 'Leave' ख़ुद गिनी नहीं जाती।",
+    "C": "'How long' 'leave' से पहले ऐसे नहीं आता। 'How much leave' पूछो।"
+   }
+  },
+  "70": {
+   "why": "यहाँ 'how many people' ही काम करने वाले हैं, इसलिए 'do' नहीं लगता। People कई हैं, इसलिए 'work' पर '-s' नहीं।",
+   "wrong": {
+    "A": "'does' यहाँ नहीं आता: people ही काम करने वाले हैं, इसलिए 'does' नहीं।",
+    "B": "'works' एक इंसान के लिए है। People कई हैं, इसलिए '-s' नहीं: 'work'.",
+    "C": "'are' 'work' जैसे simple verb के साथ नहीं आता।"
+   }
+  },
+  "71": {
+   "why": "जवाब मालिक बताता है (Tenzin's), इसलिए 'Whose' से पूछते हैं, फिर चीज़: Whose laptop.",
+   "wrong": {
+    "B": "'Who's' का मतलब है 'who is'. 'Who is laptop' का कोई मतलब नहीं बनता; हमें मालिक वाला word चाहिए।",
+    "C": "'Who' इंसान के बारे में पूछता है, पर उसके ठीक बाद 'laptop' है, इसलिए मालिक वाला word 'Whose' चाहिए।"
+   }
+  },
+  "72": {
+   "why": "यहाँ कोई verb नहीं है, और songs एक से ज़्यादा हैं, इसलिए 'Are' से पूछते हैं।",
+   "wrong": {
+    "A": "'Is' एक चीज़ के लिए है। Songs एक से ज़्यादा हैं, इसलिए 'Are' लगाओ।",
+    "C": "'Do' के बाद the songs के साथ कोई verb चाहिए। यहाँ सिर्फ़ 'good' है।"
+   }
+  },
+  "73": {
+   "why": "जवाब एक समय है ('at 9:15'), इसलिए 'When' से पूछते हैं।",
+   "wrong": {
+    "A": "'Where' जगह पूछता है, जैसे कौन-सा hall. जवाब एक समय है।",
+    "B": "'Why' कारण पूछता है। यहाँ जवाब एक समय है।"
+   }
+  },
+  "74": {
+   "why": "Question 'Does' से शुरू होता है, जिसमें '-s' पहले से है, इसलिए verb simple रहता है: 'like'.",
+   "wrong": {
+    "A": "'Does' your sister के लिए सही है, वह एक इंसान है। उसके बाद वाला verb देखो।",
+    "B": "'sister' ठीक है: हम उसी के बारे में पूछ रहे हैं। 'likes' को देखो।",
+    "D": "'songs' ठीक है: यही उसे पसंद हैं। 'likes' को देखो।"
+   }
+  },
+  "75": {
+   "why": "जवाब कितने समय का है ('almost three hours'), इसलिए 'How long' पूछते हैं।",
+   "wrong": {
+    "B": "'How much' मात्रा या दाम पूछता है, जैसे ticket का।",
+    "C": "'How far' दूरी पूछता है। Three hours समय की लंबाई है।"
+   }
+  },
+  "76": {
+   "why": "Past के लिए 'they' से पहले 'did' रखो, और verb simple रहता है: Where did they shoot?",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Past के लिए English में 'they' से पहले 'did' चाहिए।",
+    "B": "'did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'shoot'.",
+    "C": "'do' अभी के लिए है, और 'shot' past है। 'did' के साथ 'shoot' लगाओ।"
+   }
+  },
+  "77": {
+   "why": "Film के songs में से एक song चुन रहे हैं, इसलिए 'Which song' पूछते हैं।",
+   "wrong": {
+    "A": "'Who' इंसान के बारे में पूछता है। Song एक चीज़ है।",
+    "C": "'Whose' पूछता है कि चीज़ किसकी है। यहाँ film के songs में से एक चुन रहे हैं।"
+   }
+  },
+  "78": {
+   "why": "Question में पहले से 'does' है, जिसमें '-s' है, इसलिए verb simple रहता है: 'begin'.",
+   "wrong": {
+    "A": "'time' ठीक है: 'What time' घंटा पूछता है। Verb देखो।",
+    "B": "'does' concert के लिए सही है, वह एक चीज़ है। दिक़्क़त उसके बाद वाले '-s' में है।",
+    "D": "'Saturday' ठीक है: यह बताता है कौन-सा दिन। 'begins' को देखो।"
+   }
+  },
+  "79": {
+   "why": "जवाब में 'are watching' है, इसलिए question में 'are', 'you' से पहले आता है और 'watching' वैसा ही रहता है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Question में 'are', 'you' से पहले आता है।",
+    "B": "'are' के बाद verb पर '-ing' चाहिए: 'watching'.",
+    "C": "'do' '-ing' वाले word के साथ नहीं आता। 'watching' के साथ 'are' लगाओ।"
+   }
+  },
+  "80": {
+   "why": "This train एक चीज़ ('it') है, और 'go' simple verb है, इसलिए 'Does' से पूछते हैं।",
+   "wrong": {
+    "A": "'Do' 'I', 'you', 'we', 'they' के लिए है। This train 'it' है, इसलिए 'Does' लगाओ।",
+    "C": "'Is' 'go' जैसे simple verb के साथ नहीं आता। 'Does' से पूछो।"
+   }
+  },
+  "81": {
+   "why": "यहाँ कोई verb नहीं, सिर्फ़ 'late' है, और 'we' के साथ 'Are' लगता है।",
+   "wrong": {
+    "B": "'Do' के बाद 'we' के साथ कोई verb चाहिए। यहाँ सिर्फ़ 'late' है।",
+    "C": "'Is' 'he', 'she', 'it' के लिए है। 'We' के साथ 'Are' लगाओ।"
+   }
+  },
+  "82": {
+   "why": "जवाब एक जगह है ('near the bus stand'), इसलिए 'Where' से पूछते हैं।",
+   "wrong": {
+    "B": "'Who' इंसान के बारे में पूछता है। यहाँ जवाब एक जगह है।",
+    "C": "'When' समय पूछता है। 'Near the bus stand' एक जगह है।"
+   }
+  },
+  "83": {
+   "why": "जवाब कितने समय का है ('about four hours'), इसलिए 'How long' पूछते हैं।",
+   "wrong": {
+    "A": "'How far' दूरी पूछता है। Four hours समय की लंबाई है।",
+    "C": "'How often' पूछता है कितनी बार। जवाब समय की लंबाई है।"
+   }
+  },
+  "84": {
+   "why": "Your parents एक से ज़्यादा हैं, इसलिए question में 'are' चाहिए, 'is' नहीं।",
+   "wrong": {
+    "B": "'parents' ठीक है: हम उन्हीं के बारे में पूछ रहे हैं। 'Where' के बाद वाला word देखो।",
+    "C": "'going' 'is' या 'are' के साथ सही है। 'Where' के बाद वाला word देखो।",
+    "D": "'holidays' ठीक है: यह बताता है कब। 'Where' के बाद वाला word देखो।"
+   }
+  },
+  "85": {
+   "why": "Flight एक चीज़ ('it') है, इसलिए उससे पहले 'does' रखो, और 'leave' simple रहता है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में the flight से पहले 'does' चाहिए।",
+    "B": "'does' के बाद verb का '-s' हट जाता है: 'leave', 'leaves' नहीं।",
+    "C": "'do' 'I', 'you', 'we', 'they' के लिए है। Flight 'it' है, इसलिए 'does' लगाओ।"
+   }
+  },
+  "86": {
+   "why": "'Ever been' के लिए 'you' से पहले 'have' चाहिए, क्योंकि 'been' वह form है जो 'have' के बाद आता है।",
+   "wrong": {
+    "A": "'Did' के बाद simple form आता है (Did you go?). 'Been', 'have' के साथ आता है।",
+    "B": "'Are' 'been' से पहले नहीं आ सकता। 'Been', 'have' के बाद आता है।"
+   }
+  },
+  "87": {
+   "why": "'Luggage' एक-एक करके नहीं गिनते ('luggages' नहीं बोलते), इसलिए 'How much luggage' पूछते हैं।",
+   "wrong": {
+    "B": "'luggage' ठीक है: इसका plural नहीं होता ('luggages' नहीं)। दिक़्क़त इससे पहले वाले word में है।",
+    "C": "'take' 'can' के बाद सही है। 'How' के बाद वाला word देखो।",
+    "D": "'flight' ठीक है: यह बताता है कहाँ। 'How' के बाद वाला word देखो।"
+   }
+  },
+  "88": {
+   "why": "कोई चीज़ हो सकती है या नहीं, यह पूछने के लिए 'I' से पहले 'can' रखो, और 'pay' simple रहता है।",
+   "wrong": {
+    "A": "'Am' 'pay' जैसे simple verb के साथ नहीं आता।",
+    "C": "'Does' 'he', 'she', 'it' के लिए है। यह 'I' के साथ नहीं आता।"
+   }
+  },
+  "89": {
+   "why": "यहाँ कोई verb नहीं है, और vegetables एक से ज़्यादा हैं, इसलिए 'Are' से पूछते हैं।",
+   "wrong": {
+    "A": "'Is' एक चीज़ के लिए है। Vegetables एक से ज़्यादा हैं, इसलिए 'Are' लगाओ।",
+    "B": "'Do' के बाद the vegetables के साथ कोई verb चाहिए। यहाँ सिर्फ़ 'fresh' है।"
+   }
+  },
+  "90": {
+   "why": "जवाब एक दाम है ('two hundred rupees'), इसलिए 'How much' पूछते हैं।",
+   "wrong": {
+    "A": "'How many' गिनने वाली चीज़ों के लिए है, जैसे covers. दाम के लिए 'How much' बोलो।",
+    "C": "'How long' समय या लंबाई पूछता है, दाम नहीं।"
+   }
+  },
+  "91": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'pay'.",
+   "wrong": {
+    "A": "'Did' past के question के लिए सही है। अगला verb देखो।",
+    "B": "'Rohan' ठीक है: हम उसी के बारे में पूछ रहे हैं। 'paid' को देखो।",
+    "D": "'time' ठीक है: 'on time' बताता है कब। 'paid' को देखो।"
+   }
+  },
+  "92": {
+   "why": "जवाब तरीक़ा बताता है ('I put some in a piggy bank'), इसलिए 'How' से पूछते हैं।",
+   "wrong": {
+    "A": "'Why' कारण पूछता है। जवाब तरीक़ा बताता है, कारण नहीं।",
+    "C": "'Who' इंसान के बारे में पूछता है। जवाब तरीक़ा बताता है।"
+   }
+  },
+  "93": {
+   "why": "Money एक-एक करके नहीं गिनते, इसलिए 'How much' पूछते हैं, फिर 'you' से पहले 'do' आता है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में 'you' से पहले 'do' चाहिए।",
+    "B": "'many' गिनने वाली चीज़ों के लिए है, जैसे coins. Money के साथ 'much' लगता है।",
+    "C": "'does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'do' लगाओ।"
+   }
+  },
+  "94": {
+   "why": "जवाब past की बात है और एक जगह बताता है ('online'), इसलिए 'Where did you' पूछो, फिर 'buy'.",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। Past के लिए English में 'you' से पहले 'did' चाहिए।",
+    "B": "'did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'buy'.",
+    "C": "'do you buy' अभी की आदत पूछता है। जवाब में 'Bought' past है।"
+   }
+  },
+  "95": {
+   "why": "Prices एक से ज़्यादा हैं ('they'), इसलिए question में 'do' चाहिए, 'does' नहीं।",
+   "wrong": {
+    "B": "'prices' ठीक है: हम उन्हीं के बारे में पूछ रहे हैं। 'Why' के बाद वाला word देखो।",
+    "C": "'go' सही है: 'do' या 'does' के बाद '-s' नहीं लगता। 'Why' के बाद वाला word देखो।",
+    "D": "'Diwali' ठीक है: यह बताता है कब। 'Why' के बाद वाला word देखो।"
+   }
+  },
+  "96": {
+   "why": "'Every morning' आदत है, और 'you' के साथ question 'Do' से शुरू होता है।",
+   "wrong": {
+    "A": "'Are' 'do' जैसे simple verb के साथ नहीं आता। 'Do' से पूछो।",
+    "B": "'Does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'Do' लगाओ।"
+   }
+  },
+  "97": {
+   "why": "'Feeling' एक '-ing' वाला word है, और your father एक इंसान है, इसलिए question 'Is' से शुरू होता है।",
+   "wrong": {
+    "A": "'Does' simple verb के साथ आता है (Does he feel?). 'Feeling' के साथ 'Is' लगाओ।",
+    "B": "'Are' 'you', 'we', 'they' के लिए है। Your father एक इंसान है, इसलिए 'Is' लगाओ।"
+   }
+  },
+  "98": {
+   "why": "जवाब एक समय है ('before and after the run'), इसलिए 'When' से पूछते हैं।",
+   "wrong": {
+    "B": "'Who' इंसान के बारे में पूछता है। यहाँ जवाब एक समय है।",
+    "C": "'Where' जगह पूछता है। 'Before and after the run' एक समय है।"
+   }
+  },
+  "99": {
+   "why": "जवाब doctor की बात बताता है ('it needs rest'), इसलिए 'What' से पूछते हैं।",
+   "wrong": {
+    "A": "'Who' इंसान के बारे में पूछता है। जवाब वह है जो doctor ने कहा।",
+    "C": "'When' समय पूछता है। जवाब वह है जो doctor ने कहा।"
+   }
+  },
+  "100": {
+   "why": "Your grandfather एक इंसान ('he') है, इसलिए question 'Does' से शुरू होता है, और 'walk' simple रहता है।",
+   "wrong": {
+    "B": "'grandfather' ठीक है: हम उन्हीं के बारे में पूछ रहे हैं। पहला word देखो।",
+    "C": "'walk' सही है: 'Do' या 'Does' के बाद '-s' नहीं लगता। पहला word देखो।",
+    "D": "'park' ठीक है: यह जगह बताता है। पहला word देखो।"
+   }
+  },
+  "101": {
+   "why": "'you' और '-ing' वाले word 'going' के साथ question 'Are' से शुरू होता है।",
+   "wrong": {
+    "A": "'are' के बाद verb पर '-ing' चाहिए: 'going'.",
+    "B": "'Do' '-ing' वाले word के साथ नहीं आता। 'going' के साथ 'Are' लगाओ।",
+    "C": "'Is' 'he', 'she', 'it' के लिए है। 'You' के साथ 'Are' लगाओ।"
+   }
+  },
+  "102": {
+   "why": "जवाब एक दूरी है ('five kilometres'), इसलिए 'How far' पूछो, फिर 'you' से पहले 'do'.",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में 'you' से पहले 'do' चाहिए।",
+    "B": "'are' 'run' जैसे simple verb के साथ नहीं आता। 'do' लगाओ।",
+    "C": "'How long' समय पूछता है, जैसे thirty minutes. जवाब एक दूरी है।"
+   }
+  },
+  "103": {
+   "why": "'you' के साथ question में 'do' चाहिए, 'does' नहीं: 'do you prefer'.",
+   "wrong": {
+    "A": "'Have' सही है: Have you ever tried. दूसरा question देखो।",
+    "B": "'tried' 'have' के बाद सही है। 'you prefer' से पहले वाला word देखो।",
+    "D": "'prefer' सही है: 'do' या 'does' के बाद '-s' नहीं लगता। 'you' से पहले वाला word देखो।"
+   }
+  },
+  "104": {
+   "why": "Your cows एक से ज़्यादा हैं ('they'), और 'give' simple verb है, इसलिए 'Do' से पूछते हैं।",
+   "wrong": {
+    "A": "'Does' एक जानवर या चीज़ के लिए है। Your cows एक से ज़्यादा हैं।",
+    "C": "'Are' 'give' जैसे simple verb के साथ नहीं आता। 'Do' से पूछो।"
+   }
+  },
+  "105": {
+   "why": "'Raining' एक '-ing' वाला word है, और 'it' के साथ 'Is' लगता है।",
+   "wrong": {
+    "A": "'Does' simple verb के साथ आता है (Does it rain?). 'Raining' के साथ 'Is' लगाओ।",
+    "B": "'Are' 'you', 'we', 'they' के लिए है। 'It' के साथ 'Is' लगाओ।"
+   }
+  },
+  "106": {
+   "why": "जवाब एक समय है ('next Monday'), इसलिए 'When' से पूछते हैं।",
+   "wrong": {
+    "B": "'Where' जगह पूछता है। जवाब एक दिन है।",
+    "C": "'Who' इंसान के बारे में पूछता है। यहाँ जवाब एक दिन है।"
+   }
+  },
+  "107": {
+   "why": "'Last year' past है, कोई verb नहीं है, और farmers कई हैं, इसलिए 'Were' से पूछते हैं।",
+   "wrong": {
+    "A": "'Did' के बाद the farmers के साथ कोई verb चाहिए। यहाँ सिर्फ़ 'happy' है।",
+    "C": "'Was' एक इंसान या चीज़ के लिए है। Farmers एक से ज़्यादा हैं।"
+   }
+  },
+  "108": {
+   "why": "'Did' से past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'buy'.",
+   "wrong": {
+    "A": "'When' ठीक है: यह समय पूछता है। Verb देखो।",
+    "B": "'grandfather' ठीक है: हम उन्हीं के बारे में पूछ रहे हैं। 'bought' को देखो।",
+    "D": "'land' ठीक है: यही उन्होंने ली। 'bought' को देखो।"
+   }
+  },
+  "109": {
+   "why": "Crops एक से ज़्यादा हैं, इसलिए 'are' लगता है, और 'are', 'the crops' से पहले आता है।",
+   "wrong": {
+    "B": "यह हिंदी वाला क्रम है। Question में 'are', 'the crops' से पहले आता है।",
+    "C": "'is' एक चीज़ के लिए है। Crops एक से ज़्यादा हैं, इसलिए 'are' लगाओ।"
+   }
+  },
+  "110": {
+   "why": "जवाब एक जगह बताता है ('the mandi'), इसलिए 'Where' पूछो, फिर 'you' से पहले 'do', और 'sell' simple रहता है।",
+   "wrong": {
+    "A": "यह हिंदी वाला क्रम है। English में 'you' से पहले 'do' चाहिए।",
+    "B": "'does' 'he', 'she', 'it' के लिए है। 'You' के साथ 'do' लगाओ।",
+    "C": "'are' 'sell' जैसे simple verb के साथ नहीं आता। 'do' लगाओ।"
+   }
+  },
+  "111": {
+   "why": "'Who' काम करने वाले के बारे में पूछता है, इसलिए 'does' नहीं लगता, और 'who', 'he' या 'she' की तरह चलता है: 'milks'.",
+   "wrong": {
+    "A": "'does milks' में दो बार '-s' है, और यहाँ 'who' ही काम करने वाला है, इसलिए 'does' नहीं।",
+    "C": "'milk' पर '-s' नहीं है, पर यहाँ 'who', 'he' या 'she' की तरह चलता है, इसलिए '-s' लगाओ।"
+   }
+  }
+ }
+}

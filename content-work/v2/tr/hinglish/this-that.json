@@ -1,0 +1,845 @@
+{
+ "title": "This, That, These, Those: yeh aur woh",
+ "lesson": {
+  "1": "Paas ke ek insaan ya cheez ki taraf ishara karne ke liye 'this', aur paas ki ek se zyada cheezon ke liye 'these' lagate hain. This bag is mine. These books are new.",
+  "2": "Door ke ek insaan ya cheez ke liye 'that', aur door ki ek se zyada cheezon ke liye 'those' lagate hain. That bus goes to Agra. Those trees are very old.",
+  "3": "'This' aur 'that' ek cheez ke saath aate hain, aur unke saath 'is' ya 'was' lagta hai: 'this book is'. 'These' aur 'those' ek se zyada cheezon ke saath aate hain, aur unke saath 'are' ya 'were': 'these books are'. Jo cheezein hum ek-ek karke nahi ginte, jaise water, rice, money aur news, woh ek cheez ki tarah chalti hain: 'this rice is'.",
+  "4": "Yeh akele bhi aa sakte hain: This is my brother. Those are my shoes. Time ke liye 'this' matlab abhi ('this week', 'these days') aur 'that' matlab beeta hua time ('that day', 'in those days'). Phone par apna naam batane ke liye 'this' bolte hain: Hello, this is Priya.",
+  "5": "this ya that ke saath ek cheez (book, phone, girl), phir is: This phone is new.",
+  "6": "these ya those ke saath ek se zyada cheezein (books, phones, girls), phir are: Those girls are my cousins.",
+  "7": "Yeh mera school bag hai.",
+  "8": "Yeh aam bahut meethe hain.",
+  "9": "Wahan khade woh ladke Class 9 ke hain.",
+  "10": "Kya gate ke bahar woh scooter tumhara hai?",
+  "11": "Is hafte mere teen exam hain.",
+  "12": "Hindi mein 'yeh' aur 'woh' aksar ek aur kai, dono ke liye chal jaate hain, isliye pehle socho: ek hai ya ek se zyada? 'these shoes' bolo, 'this shoes' nahi, aur 'This is my cup' bolo, 'These is my cup' nahi.",
+  "13": "Jo time beet gaya, uske liye 'that' ya 'those' lagao: 'that day', 'in those days'. Jis time mein hum abhi hain, uske liye 'this' ya 'these': 'this year', 'these days'."
+ },
+ "questions": {
+  "1": {
+   "why": "'In my hand' matlab paas, aur 'pen' ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "B": "'These' paas ki ek se zyada cheezon ke liye hai. Pen ek hai, aur verb 'is' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Pen ek hai, aur mere haath mein hai."
+   }
+  },
+  "2": {
+   "why": "'Stars' ek se zyada hain, aur sky bahut door hai, isliye 'those' lagega.",
+   "wrong": {
+    "A": "'this' paas ki ek cheez ke liye hai. Stars bahut saare hain, aur door hain.",
+    "B": "'that' door ki ek cheez ke liye hai. 'Stars' matlab ek se zyada, isliye 'those' lagao."
+   }
+  },
+  "3": {
+   "why": "Shoes maine pehne hain, isliye woh paas hain, aur 'shoes' ek se zyada hain: 'these'.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai. 'Shoes' ek se zyada hain, aur verb 'are' hai.",
+    "B": "'That' door ki ek cheez ke liye hai. Shoes do hain, aur mere pairon mein hain.",
+    "D": "'Those' door ki cheezon ke liye hai. Shoes mere pairon mein hain, yaani paas hain."
+   }
+  },
+  "4": {
+   "why": "'Up there in the sky' matlab door, aur 'aeroplane' ek cheez hai, isliye 'that' lagega.",
+   "wrong": {
+    "A": "'this' paas ki ek cheez ke liye hai. Aeroplane upar sky mein hai, door.",
+    "C": "'these' paas ki ek se zyada cheezon ke liye hai. Yahan ek hi aeroplane hai, door.",
+    "D": "'those' ek se zyada cheezon ke liye hai. 'aeroplane' mein '-s' nahi hai, toh woh ek hi hai."
+   }
+  },
+  "5": {
+   "why": "'Books' ek se zyada hain, isliye 'these', aur ek se zyada ke saath 'are': 'these books are'.",
+   "wrong": {
+    "A": "'These' ke saath ek se zyada chahiye: 'books'. Aur ek se zyada ke saath 'are' lagta hai, 'is' nahi.",
+    "B": "'This' ek cheez ke liye hai, par 'books' ek se zyada hain. 'These books' bolo.",
+    "C": "'This book' ek cheez hai, isliye verb 'is' hoga, 'are' nahi."
+   }
+  },
+  "6": {
+   "why": "'Ye aam meethe hain' paas ke ek se zyada aamon ki baat hai, isliye 'these mangoes are' bolte hain.",
+   "wrong": {
+    "A": "'This mango is' ek aam ki baat hai. 'Meethe hain' ek se zyada dikhata hai.",
+    "C": "'Those' door ki cheezon ke liye hai. 'Ye' paas ki cheezon ki taraf ishara karta hai.",
+    "D": "'These' ke saath ek se zyada chahiye, isliye word mein '-es' lagega: 'mangoes'."
+   }
+  },
+  "7": {
+   "why": "'House' aur 'is' ek cheez dikhate hain, aur hill door hai, isliye 'that' chahiye: 'That house'.",
+   "wrong": {
+    "B": "'house' theek hai: 'is' dikhata hai ki ghar ek hai. Uske pehle wala ishara karne wala word dekho.",
+    "C": "'hill' theek hai: yeh batata hai ki ghar kahan hai. Pehla word check karo.",
+    "D": "'old' theek hai: yeh ghar ke baare mein batata hai. Pehla word dekho."
+   }
+  },
+  "8": {
+   "why": "Riya aur Meena do log hain jo mere bagal mein baithe hain, yaani paas: 'these are'.",
+   "wrong": {
+    "A": "'This' ek insaan ke liye hai, aur 'is' ke saath aata hai. Yahan do dost hain.",
+    "B": "'That' door ke ek insaan ke liye hai. Riya aur Meena do hain, aur paas hain.",
+    "D": "'Those' door ke logon ke liye hai. 'Sitting next to me' matlab paas."
+   }
+  },
+  "9": {
+   "why": "'Bag' ek cheez hai, isliye 'this', aur sawaal 'is' se: Is this your bag?",
+   "wrong": {
+    "A": "'these' ek se zyada ke liye hai, par 'bag' ek cheez hai. 'This' lagao.",
+    "C": "'this' ek cheez ke liye hai, par 'bags' ek se zyada hain. 'Bags' ke saath 'these' lagta hai.",
+    "D": "'those' ek se zyada ke liye hai, par 'bag' ek cheez hai. 'Is' ke saath 'this' lagao."
+   }
+  },
+  "10": {
+   "why": "Ek ladki door khadi hai, isliye 'that', 'girl' aur 'is' ke saath: 'That girl is'.",
+   "wrong": {
+    "B": "'This' paas wale insaan ke liye hai. Ladki door khadi hai.",
+    "C": "'Those' ek se zyada logon ke liye hai. Girl ek hai, isliye 'that' lagao.",
+    "D": "'That' ek insaan ke liye hai, isliye 'girl' mein '-s' nahi lagta: 'that girl'."
+   }
+  },
+  "11": {
+   "why": "'Children' matlab ek se zyada bachche, aur verb 'are' hai, isliye 'these' ya 'those' chahiye, 'this' nahi.",
+   "wrong": {
+    "B": "'children' theek hai: matlab ek se zyada bachche, aur yeh are se match karta hai. Pehla word dekho.",
+    "C": "'playing' theek hai: 'are playing' dikhata hai ki woh abhi khel rahe hain. Pehla word check karo.",
+    "D": "'park' theek hai: yeh batata hai kahan. 'Children' se pehle wala word dekho."
+   }
+  },
+  "12": {
+   "why": "School ka pehla din bahut pehle tha, beeta hua din, isliye 'that day' bolte hain.",
+   "wrong": {
+    "A": "'This day' aaj ki taraf ishara karta hai, jis time mein hum hain. Tumhara pehla school day bahut pehle tha.",
+    "C": "'These' ek se zyada ke liye hai, par 'day' ek hai. Beete hue din ke liye 'that' lagao.",
+    "D": "'Those' ek se zyada ke liye hai: 'those days'. Yahan ek din hai: 'that day'."
+   }
+  },
+  "13": {
+   "why": "'People' matlab ek se zyada log, aur woh gate ke bahar hain, humse door, isliye: 'those people'.",
+   "wrong": {
+    "A": "'this' paas ki ek cheez ke liye hai. 'People' ek se zyada hain, aur humse door hain.",
+    "B": "'that' ek ke liye hai. 'People' matlab ek se zyada log, isliye 'those' lagao."
+   }
+  },
+  "14": {
+   "why": "'Samosas' ek se zyada hain, aur 'yesterday' beeta hua time hai, isliye 'those' lagega.",
+   "wrong": {
+    "A": "'That' ek cheez ke liye hai. 'Samosas' mein '-s' hai, toh woh ek se zyada hain.",
+    "B": "'This' paas ki ek cheez ke liye hai. 'Samosas' ek se zyada hain, aur kal khaaye the."
+   }
+  },
+  "15": {
+   "why": "'Is' aur 'cup' ek cheez dikhate hain, isliye 'this' chahiye: This is my favourite cup.",
+   "wrong": {
+    "B": "'my' theek hai: yeh batata hai cup kiska hai. Pehla word dekho.",
+    "C": "'favourite' theek hai: matlab yeh cup tumhe sabse zyada pasand hai. Pehla word check karo.",
+    "D": "'cup' theek hai, aur woh ek cheez hai. Toh pehla word bhi ek ke liye hona chahiye."
+   }
+  },
+  "16": {
+   "why": "'On my plate' matlab mere paas, aur 'roti' ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai. Yahan ek roti hai, aur verb 'is' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Roti ek hai, meri plate mein."
+   }
+  },
+  "17": {
+   "why": "'Over there' matlab mujhse door, aur 'spoons' ek se zyada hain, isliye 'those' lagega.",
+   "wrong": {
+    "B": "'this' paas ki ek cheez ke liye hai. Spoons kai hain, aur wahan door hain.",
+    "C": "'that' door ki ek cheez ke liye hai. 'Spoons' mein '-s' hai, toh woh ek se zyada hain."
+   }
+  },
+  "18": {
+   "why": "'Onions' ek se zyada hain, aur 'make' mein '-s' nahi hai, isliye 'these' chahiye: 'These onions'.",
+   "wrong": {
+    "B": "'onions' theek hai: bina '-s' wala make ek se zyada se match karta hai. Pehla word dekho.",
+    "C": "'make' ek se zyada 'onions' ke liye theek hai. Onions se pehle wala word check karo.",
+    "D": "'eyes' theek hai: hamari do aankhein hain. Pehla word dekho."
+   }
+  },
+  "19": {
+   "why": "Rice ko hum daana-daana nahi ginte, isliye woh ek cheez ki tarah chalta hai: 'this rice is'.",
+   "wrong": {
+    "A": "'These' un cheezon ke liye hai jo hum ek-ek karke ginte hain. 'Rice' ek cheez ki tarah chalta hai: 'this rice'.",
+    "B": "'Rice' mein '-s' nahi lagta, aur uske saath 'is' aata hai. 'This rice is' bolo.",
+    "D": "'Rice' ko kabhi '-s' ke saath nahi ginte. Woh ek cheez ki tarah chalta hai: 'this rice is'."
+   }
+  },
+  "20": {
+   "why": "'Last year' beeta hua, khatam time hai, aur 'dal' ek cheez ki tarah chalti hai, isliye 'that dal' bolte hain.",
+   "wrong": {
+    "A": "'this' paas ki ya abhi ki cheez ke liye hai. Dal pichhle saal bani thi, isliye 'that' lagao.",
+    "C": "'those' ek se zyada cheezon ke liye hai. 'Dal' ek cheez ki tarah chalti hai, isliye 'that' lagao."
+   }
+  },
+  "21": {
+   "why": "'Here on the counter' matlab paas, aur 'spices' ek se zyada hain, isliye 'these are' bolte hain.",
+   "wrong": {
+    "B": "'This' ek cheez ke liye hai aur 'is' ke saath aata hai. 'Spices' ek se zyada hain.",
+    "C": "'That' door ki ek cheez ke liye hai. Spices kai hain, aur yahin paas hain."
+   }
+  },
+  "22": {
+   "why": "Cooker ek cheez hai aur upar wale shelf par door rakha hai, isliye 'is' ke saath 'that' lagega.",
+   "wrong": {
+    "A": "'This' paas ki cheez ke liye hai. Cooker door hai, upar shelf par.",
+    "C": "'Those' ek se zyada cheezon ke liye hai. Cooker ek hai, isliye 'that' lagao."
+   }
+  },
+  "23": {
+   "why": "'Those' aur 'are' ek se zyada dikhate hain, isliye word mein '-es' chahiye: 'those tomatoes are'.",
+   "wrong": {
+    "A": "'Those' theek hai: basket wahan door hai, aur 'are' ek se zyada dikhata hai. Agla word dekho.",
+    "C": "'basket' theek hai: basket ek hai. 'Those' ke baad wala word check karo.",
+    "D": "'are' theek hai: yeh 'Those' se match karta hai, ek se zyada. 'Those' ke baad wala word dekho."
+   }
+  },
+  "24": {
+   "why": "'In my pocket' matlab mere paas, aur 'phone' ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai. Phone ek hai, aur verb 'is' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Phone ek hai, meri pocket mein."
+   }
+  },
+  "25": {
+   "why": "'Here next to my laptop' matlab paas, aur 'earphones' ek se zyada hain, isliye: 'Are these'.",
+   "wrong": {
+    "B": "'this' ek cheez ke liye hai aur 'is' ke saath aata hai. 'Earphones' ek se zyada hain.",
+    "C": "'that' door ki ek cheez ke liye hai. Earphones ek pair hain, yahin paas."
+   }
+  },
+  "26": {
+   "why": "'At the far end' matlab door, aur 'robots' ek se zyada hain, isliye 'those' lagega.",
+   "wrong": {
+    "A": "'That' ek cheez ke liye hai. 'Robots' mein '-s' hai, toh woh ek se zyada hain.",
+    "B": "'These' paas ki cheezon ke liye hai. Robots hall ke door wale kone mein hain."
+   }
+  },
+  "27": {
+   "why": "'Laptop' ek cheez hai aur sawaal mein 'is' hai, isliye 'this' chahiye: Is this your new laptop?",
+   "wrong": {
+    "A": "'Is' theek hai: yeh ek laptop ke saath jaata hai. Uske baad wala ishara karne wala word dekho.",
+    "C": "'your' theek hai: yeh poochta hai laptop kiska hai. Uske pehle wala word check karo.",
+    "D": "'laptop' theek hai: ek laptop, 'is' ke saath. 'Is' ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "'That' ek cheez ke liye hai, isliye uske saath 'app' (bina '-s') aur 'is' aata hai: That app is free.",
+   "wrong": {
+    "A": "'That' ek cheez ke liye hai, par 'apps' ek se zyada hain. 'That app' bolo.",
+    "B": "'Those' ek se zyada ke liye hai, par 'app' mein '-s' nahi hai aur 'is' ek dikhata hai.",
+    "C": "'Those apps' ek se zyada hain, isliye verb 'are' hona chahiye, 'is' nahi."
+   }
+  },
+  "29": {
+   "why": "Phone par apna naam batane ke liye 'this is' bolte hain: This is Priya.",
+   "wrong": {
+    "B": "Phone par 'that' saamne wale insaan ke liye hota hai (Is that Ravi?). Apna naam batane ke liye 'this' lagao.",
+    "C": "'these' ek se zyada ke liye hai. 'Priya' ek insaan hai, isliye 'this is'."
+   }
+  },
+  "30": {
+   "why": "'These days' matlab aajkal, jis time mein hum abhi jee rahe hain, aur pays dikhata hai ki yeh abhi sach hai.",
+   "wrong": {
+    "A": "'Those days' matlab beeta hua time. 'Pays' dikhata hai ki yeh abhi sach hai.",
+    "C": "'This' ek cheez ke liye hai, par 'days' ek se zyada hain. 'These days' bolo."
+   }
+  },
+  "31": {
+   "why": "2005 bahut pehle ka time hai, aur 'days' ek se zyada hain, isliye in 'those days' bolte hain.",
+   "wrong": {
+    "A": "'these days' matlab aajkal. 2005 beeta hua time hai, isliye 'those days' bolo.",
+    "B": "'that' ek cheez ke liye hai. 'Days' ek se zyada hain, isliye 'those' lagao."
+   }
+  },
+  "32": {
+   "why": "Main ek resume de raha hoon, toh woh mere paas hai: 'this is'.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai aur 'are' ke saath aata hai. Resume ek hai.",
+    "B": "'Those' door ki ek se zyada cheezon ke liye hai. Resume mere haath mein hai."
+   }
+  },
+  "33": {
+   "why": "'In my file' matlab mere paas, aur 'certificates' ek se zyada hain, isliye 'these' lagega.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai. 'Certificates' mein '-s' hai, toh woh ek se zyada hain.",
+    "C": "'That' door ki ek cheez ke liye hai. Certificates kai hain, meri file mein."
+   }
+  },
+  "34": {
+   "why": "'Candidate' aur 'is' ek insaan dikhate hain, jo door hai, isliye 'that' chahiye: 'That candidate'.",
+   "wrong": {
+    "B": "'candidate' theek hai: 'is' dikhata hai ki insaan ek hai. Pehla word dekho.",
+    "C": "'over' theek hai: 'over there' dikhata hai ki woh insaan door hai. Pehla word check karo.",
+    "D": "'Lucknow' theek hai: yeh batata hai ki woh kahan se hai. Pehla word dekho."
+   }
+  },
+  "35": {
+   "why": "'At the end of the corridor' matlab door, aur 'room' ek jagah hai, isliye 'that' lagega.",
+   "wrong": {
+    "B": "'this' paas ki jagah ke liye hai. Room corridor ke end mein hai.",
+    "C": "'those' ek se zyada ke liye hai. Room ek hai, isliye 'that' lagao."
+   }
+  },
+  "36": {
+   "why": "'Questions' ek se zyada hain, isliye 'these', aur ek se zyada ke saath 'are' lagta hai.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai, par 'questions' ek se zyada hain. 'These' bolo.",
+    "B": "'These questions' ek se zyada hain, isliye 'are' lagao, 'is' nahi.",
+    "D": "'This question' ek cheez hai, isliye uske saath 'is' aata hai, 'are' nahi."
+   }
+  },
+  "37": {
+   "why": "Call centre wali job 2022 mein thi, jo time khatam ho chuka, isliye 'that job' bolte hain.",
+   "wrong": {
+    "A": "'this job' aisa lagta hai jaise abhi wali job. Call centre 2022 mein tha.",
+    "C": "'these' ek se zyada ke liye hai. Job ek hai, isliye 'that' lagao."
+   }
+  },
+  "38": {
+   "why": "'Information' ko ek-ek karke nahi ginte, isliye woh ek cheez ki tarah chalti hai: 'this information is'.",
+   "wrong": {
+    "A": "'This' theek hai: 'information' ek cheez ki tarah chalti hai. Verb dekho.",
+    "B": "'information' bina '-s' ke theek hai. Uske baad wala verb check karo.",
+    "D": "'useful' theek hai: yeh information ke baare mein batata hai. Uske pehle wala verb dekho."
+   }
+  },
+  "39": {
+   "why": "'Advice' ko ek-ek karke nahi ginte, isliye usme '-s' nahi lagta aur woh ek cheez ki tarah chalti hai: 'this advice'.",
+   "wrong": {
+    "A": "'These' ginne wali cheezon ke liye hai. 'Advice' ek cheez ki tarah chalti hai: 'this advice'.",
+    "B": "'Advice' mein kabhi '-s' nahi lagta. 'This advice' bolo.",
+    "C": "'Advice' mein '-s' nahi lagta aur woh ek cheez ki tarah chalti hai, isliye: 'this advice'."
+   }
+  },
+  "40": {
+   "why": "'In my hand' matlab mere paas, aur 'leaf' ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "B": "'These' ek se zyada cheezon ke liye hai. Leaf ek hai, aur verb 'is' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Leaf mere haath mein hai."
+   }
+  },
+  "41": {
+   "why": "Stars sky mein bahut door hain, aur ek se zyada hain, isliye 'those' lagega.",
+   "wrong": {
+    "A": "'that' ek cheez ke liye hai. 'Stars' mein '-s' hai, toh woh ek se zyada hain.",
+    "B": "'this' paas ki ek cheez ke liye hai. Stars kai hain, aur upar sky mein door hain."
+   }
+  },
+  "42": {
+   "why": "'Here on my table' matlab paas, aur 'test tubes' ek se zyada hain, isliye 'these' lagega.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai. 'Test tubes' mein '-s' hai, aur verb 'are' hai.",
+    "C": "'That' door ki ek cheez ke liye hai. Test tubes kai hain, aur yahin paas hain."
+   }
+  },
+  "43": {
+   "why": "'Planets' ek se zyada hain, aur verb 'are' hai, isliye 'those' chahiye: 'Those planets'.",
+   "wrong": {
+    "B": "'planets' theek hai: are ek se zyada dikhata hai. Pehla word dekho.",
+    "C": "'far' theek hai: yeh batata hai planets kahan hain. Pehla word check karo.",
+    "D": "'Sun' theek hai: Sun ek hi hai. 'Planets' se pehle wala word dekho."
+   }
+  },
+  "44": {
+   "why": "'In my glass' matlab mere paas, aur 'water' ek cheez ki tarah chalta hai, isliye 'this water' bolte hain.",
+   "wrong": {
+    "B": "'These' ek-ek karke ginne wali cheezon ke liye hai. 'Water' ek cheez ki tarah chalta hai: 'this'.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Water mere glass mein hai."
+   }
+  },
+  "45": {
+   "why": "'Seeds' ek se zyada hain, isliye 'these', aur action word 'grow' mein '-s' nahi lagta.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai, par 'seeds' ek se zyada hain. 'These seeds' bolo.",
+    "B": "'These' ke saath ek se zyada chahiye, isliye word mein '-s' lagega: 'these seeds' grow.",
+    "C": "'That' ek cheez ke liye hai. 'Seeds' ek se zyada hain, isliye 'these' ya 'those' lagao."
+   }
+  },
+  "46": {
+   "why": "1969 bahut pehle ka saal hai, beeta hua, isliye 'that year' bolte hain.",
+   "wrong": {
+    "A": "'This year' matlab jis saal mein hum abhi hain. 1969 bahut pehle tha.",
+    "B": "'These' ek se zyada ke liye hai. Year ek hai, isliye 'that' lagao."
+   }
+  },
+  "47": {
+   "why": "'Information' ko ek-ek karke nahi ginte aur uske saath 'is' aata hai, isliye woh ek cheez ki tarah chalti hai: 'That information'.",
+   "wrong": {
+    "B": "'information' bina '-s' ke theek hai. Uske pehle wala ishara karne wala word dekho.",
+    "C": "'website' theek hai: yeh batata hai information kahan hai. Pehla word check karo.",
+    "D": "'useful' theek hai: yeh information ke baare mein batata hai. Pehla word dekho."
+   }
+  },
+  "48": {
+   "why": "'In my hand' matlab mere paas, aur 'bat' ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai. Mere haath mein ek bat hai.",
+    "B": "'That' door ki ek cheez ke liye hai. Bat yahin mere haath mein hai."
+   }
+  },
+  "49": {
+   "why": "'Over there' matlab door, aur 'players' ek se zyada hain, isliye: 'those players'.",
+   "wrong": {
+    "B": "'that' ek insaan ke liye hai. 'Players' mein '-s' hai, toh woh ek se zyada hain.",
+    "C": "'these' paas ke logon ke liye hai. Players wahan nets mein hain."
+   }
+  },
+  "50": {
+   "why": "'Here' matlab paas, aur 'gloves' ek se zyada hain, isliye 'these gloves are' bolte hain.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai aur 'is' ke saath aata hai. Gloves ek pair hain, ek se zyada.",
+    "C": "'Those' door ki cheezon ke liye hai. 'Here' matlab gloves paas hain."
+   }
+  },
+  "51": {
+   "why": "'Pads' ek se zyada hain, aur verb 'are' hai, isliye 'these' chahiye: 'These pads'.",
+   "wrong": {
+    "B": "'pads' theek hai: are ek se zyada dikhata hai. Pehla word dekho.",
+    "C": "'tight' theek hai: yeh batata hai pads kaise lagte hain. Pehla word check karo.",
+    "D": "'legs' theek hai: hamare do pair hain. 'Pads' se pehle wala word dekho."
+   }
+  },
+  "52": {
+   "why": "Ek umpire, ground ke door wale end par, isliye 'is' ke saath 'that' lagega.",
+   "wrong": {
+    "A": "'This' paas wale insaan ke liye hai. Umpire door wale end par hai.",
+    "B": "'Those' ek se zyada logon ke liye hai. Umpire ek hai.",
+    "D": "'That umpire' ek insaan hai, isliye verb 'is' hoga, 'are' nahi."
+   }
+  },
+  "53": {
+   "why": "2011 ka final bahut pehle tha, beete time ki ek raat, isliye 'that night' bolte hain.",
+   "wrong": {
+    "B": "'This night' abhi ki taraf ishara karta hai. Final 2011 mein tha, isliye 'that' lagao.",
+    "C": "'Those' ek se zyada ke liye hai. Night ek hai, isliye 'that' lagao."
+   }
+  },
+  "54": {
+   "why": "'These days' matlab aajkal, aur learn dikhata hai ki yeh abhi sach hai.",
+   "wrong": {
+    "A": "'In those days' matlab beeta hua time, aur learned bhi past hai.",
+    "C": "'That year' beete time ke ek saal ki baat karta hai, abhi ki nahi."
+   }
+  },
+  "55": {
+   "why": "Ball maine pakdi hai, toh woh mere paas hai, aur ball ek hai: 'This ball'.",
+   "wrong": {
+    "B": "'ball' theek hai: is dikhata hai ki ball ek hai. Pehla word dekho.",
+    "C": "'holding' theek hai: 'I am holding' matlab abhi. Pehla word check karo.",
+    "D": "'new' theek hai: yeh ball ke baare mein batata hai. Pehla word dekho."
+   }
+  },
+  "56": {
+   "why": "'In my bag' matlab mere paas, aur 'notes' ek se zyada hain, isliye 'these' lagega.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai aur 'is' ke saath aata hai. 'Notes' ek se zyada hain.",
+    "B": "'That' door ki ek cheez ke liye hai. Notes kai hain, mere bag mein."
+   }
+  },
+  "57": {
+   "why": "'Over there' matlab door, aur 'building' ek cheez hai, isliye 'that' lagega.",
+   "wrong": {
+    "B": "'Those' ek se zyada cheezon ke liye hai. 'Building' mein '-s' nahi hai, toh woh ek hai.",
+    "C": "'This' paas ki cheez ke liye hai. Building wahan door hai."
+   }
+  },
+  "58": {
+   "why": "'Is' aur 'number' ek cheez dikhate hain, isliye 'this' chahiye: This is my roll number.",
+   "wrong": {
+    "B": "'my' theek hai: yeh batata hai roll number kiska hai. Pehla word dekho.",
+    "C": "'roll' theek hai: roll 'number' ek cheez hai. Pehla word check karo.",
+    "D": "'number' theek hai, aur woh ek cheez hai. Toh pehla word bhi ek ke liye hona chahiye."
+   }
+  },
+  "59": {
+   "why": "'Over there' matlab door, aur 'books' ek se zyada hain, isliye poochte hain: 'Are those'.",
+   "wrong": {
+    "A": "'that' ek cheez ke liye hai. 'Books' ek se zyada hain, aur sawaal mein 'are' hai.",
+    "C": "'this' paas ki ek cheez ke liye hai. Books kai hain, aur wahan door hain."
+   }
+  },
+  "60": {
+   "why": "'Semester' ek hai, aur yeh wahi hai jis mein hum abhi hain, isliye 'this semester is' bolte hain.",
+   "wrong": {
+    "A": "'This semester' ek cheez hai, isliye verb 'is' hoga, 'are' nahi.",
+    "C": "'These' ek se zyada ke liye hai, par 'semester' mein '-s' nahi hai.",
+    "D": "'These semesters' ek se zyada hain, isliye uske saath are lagta."
+   }
+  },
+  "61": {
+   "why": "Test Class 8 mein tha, beete time ka ek din, isliye 'that day' bolte hain.",
+   "wrong": {
+    "A": "'this day' aaj ki taraf ishara karta hai, jis time mein hum hain. Class 8 beet chuka hai.",
+    "B": "'these' ek se zyada ke liye hai. Day ek hai, isliye 'that' lagao."
+   }
+  },
+  "62": {
+   "why": "'Homework' ko ek-ek karke nahi ginte, isliye woh ek cheez ki tarah chalta hai: 'this homework is'.",
+   "wrong": {
+    "A": "'This' theek hai: 'homework' ek cheez ki tarah chalta hai. Verb dekho.",
+    "B": "'homework' bina '-s' ke theek hai. Uske saath wala verb check karo.",
+    "C": "'class' theek hai: ek History class. Uske baad wala verb dekho."
+   }
+  },
+  "63": {
+   "why": "Papa ke padhai wale din beet chuke hain, aur 'days' ek se zyada hain, isliye: in 'those days'.",
+   "wrong": {
+    "A": "'These days' matlab aajkal. Unke padhai ke din beet chuke hain.",
+    "B": "'that' ek ke liye hai. 'Days' ek se zyada hain, isliye 'those days' bolo.",
+    "D": "'this' ek ke liye hai, aur abhi ki taraf ishara karta hai. In 'those days' bolo."
+   }
+  },
+  "64": {
+   "why": "File meri desk par hai, mere paas, aur woh ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai. File ek hai, aur verb 'is' hai.",
+    "B": "'Those' door ki ek se zyada cheezon ke liye hai. File ek hai, meri desk par."
+   }
+  },
+  "65": {
+   "why": "'Near the far window' matlab humse door, aur 'chairs' ek se zyada hain, isliye: 'those'.",
+   "wrong": {
+    "B": "'That' ek cheez ke liye hai. 'Chairs' mein '-s' hai, aur verb 'are' hai.",
+    "C": "'These' paas ki cheezon ke liye hai. Chairs door wali window ke paas hain."
+   }
+  },
+  "66": {
+   "why": "Saath khade ek insaan ka parichay 'this is' bolkar karwate hain: This is Harpreet.",
+   "wrong": {
+    "A": "'These' ek se zyada logon ke liye hai. Harpreet ek hai, isliye 'this is'.",
+    "C": "'Those' door ke ek se zyada logon ke liye hai. Harpreet ek hai, yahin paas."
+   }
+  },
+  "67": {
+   "why": "'These emails' matlab ek se zyada, isliye verb 'are' hona chahiye: 'These emails are'.",
+   "wrong": {
+    "A": "'These' theek hai: emails kai hain, aur mere inbox mein hain. Verb dekho.",
+    "B": "'emails' theek hai: yeh 'These' se match karta hai. Aage wala verb check karo.",
+    "C": "'inbox' theek hai: yeh batata hai emails kahan hain. Verb dekho."
+   }
+  },
+  "68": {
+   "why": "Fatima aur Joseph do log hain, isliye 'are' ke saath 'those' lagega.",
+   "wrong": {
+    "A": "'That' ek insaan ke liye hai. Fatima aur Joseph do hain.",
+    "B": "'Those' ek se zyada ke liye hai, isliye uske saath 'are' aata hai, 'is' nahi.",
+    "C": "'This' ek insaan ke liye hai aur 'is' ke saath aata hai. Yahan do log hain."
+   }
+  },
+  "69": {
+   "why": "Purani building humne pichhle saal chhod di, toh woh beete time ki baat hai: 'that old building'.",
+   "wrong": {
+    "B": "'This' us jagah ki taraf ishara karta hai jahan hum abhi hain. Hum purani building chhod chuke hain.",
+    "C": "'Those' ek se zyada ke liye hai. Building ek hai, isliye 'that' lagao."
+   }
+  },
+  "70": {
+   "why": "'Until Friday' dikhata hai ki baat isi hafte ki hai, jis mein hum abhi hain: 'this week'.",
+   "wrong": {
+    "A": "'that week' beete hue ya door ke kisi hafte ki taraf ishara karta hai. Yahan abhi wala hafta hai.",
+    "C": "'these' ek se zyada ke liye hai. Week ek hai, isliye 'this week'."
+   }
+  },
+  "71": {
+   "why": "'Furniture' ko ek-ek karke nahi ginte aur uske saath 'looks' aata hai, isliye woh ek cheez ki tarah chalta hai: 'That furniture'.",
+   "wrong": {
+    "B": "'furniture' bina '-s' ke theek hai. Uske pehle wala ishara karne wala word dekho.",
+    "C": "'office' theek hai: yeh batata hai furniture kahan hai. Pehla word check karo.",
+    "D": "'looks' theek hai: 'furniture' ek cheez ki tarah chalta hai. Pehla word dekho."
+   }
+  },
+  "72": {
+   "why": "Song mere phone par hai, mere paas, aur woh ek song hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai. Song ek hai, aur verb 'is' hai.",
+    "B": "'Those' door ki ek se zyada cheezon ke liye hai. Song ek hai, mere phone par."
+   }
+  },
+  "73": {
+   "why": "'Across the road' matlab door, aur 'posters' ek se zyada hain, isliye: 'those posters'.",
+   "wrong": {
+    "A": "'that' ek cheez ke liye hai. 'Posters' mein '-s' hai, toh woh ek se zyada hain.",
+    "C": "'this' paas ki ek cheez ke liye hai. Posters kai hain, sadak ke us paar."
+   }
+  },
+  "74": {
+   "why": "'Song' aur 'is' ek cheez dikhate hain, isliye 'this' chahiye: This song is my favourite.",
+   "wrong": {
+    "B": "'song' theek hai: is dikhata hai ki song ek hai. Pehla word dekho.",
+    "C": "'my' theek hai: yeh batata hai favourite kiska hai. Pehla word check karo.",
+    "D": "'favourite' theek hai: matlab jo sabse zyada pasand ho. Pehla word dekho."
+   }
+  },
+  "75": {
+   "why": "Daadi ki jawaani ke din beet chuke hain, aur 'days' ek se zyada hain, isliye: in 'those days'.",
+   "wrong": {
+    "B": "'these days' matlab aajkal. Black-and-white films beete time ki baat hain.",
+    "C": "'that' ek ke liye hai. 'Days' ek se zyada hain, isliye 'those days' bolo."
+   }
+  },
+  "76": {
+   "why": "'Actors' ek se zyada hain, isliye 'these', aur ek se zyada ke saath 'are' lagta hai.",
+   "wrong": {
+    "A": "'This' ek insaan ke liye hai, par 'actors' ek se zyada hain. 'These' bolo.",
+    "B": "'These' ke saath ek se zyada chahiye, isliye word mein '-s' lagega: actors.",
+    "C": "'These actors' ek se zyada hain, isliye verb 'are' hoga, 'is' nahi."
+   }
+  },
+  "77": {
+   "why": "'At the back of the hall' matlab door, aur man ek insaan hai, isliye: 'that man'.",
+   "wrong": {
+    "A": "'those' ek se zyada logon ke liye hai. Man ek hai, isliye 'that' lagao.",
+    "B": "'this' paas wale insaan ke liye hai. Woh aadmi hall ke peeche hai."
+   }
+  },
+  "78": {
+   "why": "'These days' matlab aajkal, aur watch dikhata hai ki yeh abhi sach hai.",
+   "wrong": {
+    "A": "'In those days' matlab beeta hua time, aur watched bhi past hai.",
+    "C": "'That year' beete time ke ek saal ki baat karta hai, abhi ki nahi."
+   }
+  },
+  "79": {
+   "why": "'That film' ek film hai, isliye verb bhi ek wala hoga: That film was very long.",
+   "wrong": {
+    "A": "'That' theek hai: ek film, jo pichhle hafte dekhi, beete time mein. Verb dekho.",
+    "B": "'film' theek hai: yeh 'That' se match karta hai, ek film. Aakhir wala verb check karo.",
+    "C": "'saw' theek hai: yeh see ka past hai. Doosra verb dekho."
+   }
+  },
+  "80": {
+   "why": "'In my hand' matlab mere paas, aur 'ticket' ek cheez hai, isliye 'this' lagega.",
+   "wrong": {
+    "B": "'These' ek se zyada cheezon ke liye hai. Ticket ek hai, aur verb 'is' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Ticket mere haath mein hai."
+   }
+  },
+  "81": {
+   "why": "'Far away' aur 'mountains' (ek se zyada) batate hain ki 'those' lagega.",
+   "wrong": {
+    "A": "'That' ek cheez ke liye hai. 'Mountains' mein '-s' hai, aur verb 'are' hai.",
+    "B": "'These' paas ki cheezon ke liye hai. Pahaad door hain."
+   }
+  },
+  "82": {
+   "why": "'Seat' ek cheez hai, hum dono ke paas, isliye 'this' aur 'is' se poochte hain.",
+   "wrong": {
+    "B": "'these' ek se zyada cheezon ke liye hai. Seat ek hai, aur verb 'is' hai.",
+    "C": "'those' door ki ek se zyada cheezon ke liye hai. Seat ek hai, yahin paas."
+   }
+  },
+  "83": {
+   "why": "'Bags' ek se zyada hain, aur sawaal mein 'are' hai, isliye 'these' chahiye: Are these bags yours?",
+   "wrong": {
+    "A": "'Are' theek hai: yeh bags ke saath jaata hai, ek se zyada. Uske baad wala word dekho.",
+    "C": "'bags' theek hai: yeh Are se match karta hai. Uske pehle wala word check karo.",
+    "D": "'yours' theek hai: yeh poochta hai bags kiske hain. 'Are' ke baad wala word dekho."
+   }
+  },
+  "84": {
+   "why": "Ek hotel, door pahaadi par, isliye 'that', hotel aur 'is' lagega.",
+   "wrong": {
+    "A": "'Those' ek se zyada ke liye hai. 'Hotel' mein '-s' nahi hai, toh woh ek hai.",
+    "B": "'That hotel' ek cheez hai, isliye verb 'is' hoga, 'are' nahi.",
+    "D": "'That' ek ke liye hai, isliye 'hotel' mein '-s' nahi lagta: 'that hotel'."
+   }
+  },
+  "85": {
+   "why": "Trip 2019 mein thi, jo time khatam ho chuka, isliye 'that trip' bolte hain.",
+   "wrong": {
+    "A": "'This trip' aisa lagta hai jaise trip abhi chal rahi ho. Manali 2019 mein tha.",
+    "C": "'Those' ek se zyada ke liye hai. Trip ek hai, isliye 'that' lagao."
+   }
+  },
+  "86": {
+   "why": "'Luggage' ko ek-ek karke nahi ginte, isliye woh ek cheez ki tarah chalta hai, aur 'here' matlab paas: 'this luggage'.",
+   "wrong": {
+    "A": "'these' ek-ek karke ginne wali cheezon ke liye hai. 'Luggage' ek cheez ki tarah chalta hai: 'this'.",
+    "B": "'those' door ki ek se zyada cheezon ke liye hai. 'Luggage' ek cheez ki tarah chalta hai, aur yahin hai."
+   }
+  },
+  "87": {
+   "why": "'Trains' ek se zyada hain, aur 'leave' mein '-s' nahi hai, isliye 'these' chahiye: 'These trains'.",
+   "wrong": {
+    "B": "'trains' theek hai: bina '-s' wala leave ek se zyada se match karta hai. Pehla word dekho.",
+    "C": "'leave' ek se zyada trains ke liye theek hai. Pehla word check karo.",
+    "D": "'platform' theek hai: ek platform, number 4. Pehla word dekho."
+   }
+  },
+  "88": {
+   "why": "'In my purse' matlab mere paas, aur 'coins' ek se zyada hain, isliye 'these' lagega.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai aur 'is' ke saath aata hai. 'Coins' ek se zyada hain.",
+    "C": "'That' door ki ek cheez ke liye hai. Coins kai hain, mere purse mein."
+   }
+  },
+  "89": {
+   "why": "'Over there' matlab door, aur 'shirt' ek cheez hai, isliye 'that shirt' ke baare mein poochte hain.",
+   "wrong": {
+    "A": "'those' ek se zyada cheezon ke liye hai. 'Shirt' mein '-s' nahi hai, toh woh ek hai.",
+    "B": "'this' paas ki cheez ke liye hai. Shirt wahan door window mein hai."
+   }
+  },
+  "90": {
+   "why": "'Those shoes' matlab ek se zyada, isliye verb 'are' hona chahiye: 'Those shoes are'.",
+   "wrong": {
+    "A": "'Those' theek hai: shoes ek pair hain, ek se zyada. Verb dekho.",
+    "B": "'shoes' theek hai: yeh 'Those' se match karta hai. Uske baad wala verb check karo.",
+    "D": "'costly' theek hai: matlab shoes mehnge hain. Uske pehle wala verb dekho."
+   }
+  },
+  "91": {
+   "why": "'In my wallet' matlab mere paas, aur 'money' ek cheez ki tarah chalta hai, isliye: 'this money is'.",
+   "wrong": {
+    "B": "'These' ek-ek karke ginne wali cheezon ke liye hai. 'Money' ek cheez ki tarah chalta hai: 'this money'.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. 'Money' ek cheez ki tarah chalta hai, mere wallet mein."
+   }
+  },
+  "92": {
+   "why": "'Bananas' ek se zyada hain, isliye 'these', aur ek se zyada ke saath 'are' lagta hai.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai, par 'bananas' ek se zyada hain. 'These' bolo.",
+    "C": "'These' ke saath ek se zyada chahiye, isliye word mein '-s' lagega: bananas.",
+    "D": "'These bananas' ek se zyada hain, isliye verb 'are' hoga, 'is' nahi."
+   }
+  },
+  "93": {
+   "why": "'Last month' khatam ho gaya, aur 'I am saving' abhi ki baat hai, isliye jis mahine mein hum hain: 'this month'.",
+   "wrong": {
+    "A": "'That month' beete hue ya door ke kisi mahine ki taraf ishara karta hai. Main abhi bacha raha hoon, isliye 'this month'.",
+    "B": "'These' ek se zyada ke liye hai. Month ek hai, isliye 'this month'."
+   }
+  },
+  "94": {
+   "why": "Bag ek cheez hai aur Lakshmi se door, upar shelf par, isliye woh 'that one' bolti hai.",
+   "wrong": {
+    "B": "'this one' paas ki cheez ke liye hai. Bag door hai, upar shelf par.",
+    "C": "'those' ek se zyada cheezon ke liye hai. 'One' dikhata hai ki use ek hi bag chahiye."
+   }
+  },
+  "95": {
+   "why": "English mein jeans hamesha ek se zyada maane jaate hain, isliye 'these jeans' aur they fit bolte hain.",
+   "wrong": {
+    "A": "'Jeans' hamesha ek se zyada hote hain, isliye 'these' aur they chahiye, 'this' aur it nahi.",
+    "C": "Kapde ke liye bina '-s' wala 'jean' nahi bolte. 'These jeans' bolo.",
+    "D": "'this' ek cheez ke liye hai, par jeans hamesha ek se zyada hote hain. 'These jeans' bolo."
+   }
+  },
+  "96": {
+   "why": "'In my hand' matlab mere paas, aur medicine ek cheez ki tarah chalti hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada cheezon ke liye hai, aur 'are' ke saath aata hai. Yahan verb 'is' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Medicine mere haath mein hai."
+   }
+  },
+  "97": {
+   "why": "'Over there' matlab door, aur 'people' matlab ek se zyada log, isliye: 'those people'.",
+   "wrong": {
+    "A": "'That' ek ke liye hai. 'People' matlab ek se zyada log, isliye 'those' lagao.",
+    "C": "'This' paas ki ek cheez ke liye hai. Log kai hain, wahan door."
+   }
+  },
+  "98": {
+   "why": "'Exercises' ek se zyada hain, aur verb 'are' hai, isliye 'these' chahiye: 'These exercises'.",
+   "wrong": {
+    "B": "'exercises' theek hai: are ek se zyada dikhata hai. Pehla word dekho.",
+    "C": "'good' theek hai: yeh batata hai exercises kya karti hain. Pehla word check karo.",
+    "D": "'back' theek hai: tumhari ek hi back hai. 'Exercises' se pehle wala word dekho."
+   }
+  },
+  "99": {
+   "why": "'In my hand' matlab paas, aur 'tablets' ek se zyada hain, isliye poochte hain: 'are these tablets'.",
+   "wrong": {
+    "A": "'this' ek cheez ke liye hai. 'Tablets' mein '-s' hai, aur sawaal mein 'are' hai.",
+    "B": "'that' door ki ek cheez ke liye hai. Tablets kai hain, mere haath mein."
+   }
+  },
+  "100": {
+   "why": "Ek gym, door sadak ke us paar, isliye gym aur 'is' ke saath 'that' lagega.",
+   "wrong": {
+    "A": "'Those' ek se zyada ke liye hai. 'Gym' mein '-s' nahi hai, toh woh ek hai.",
+    "B": "'That' ek ke liye hai, isliye 'gym' mein '-s' nahi lagta: 'that gym'.",
+    "D": "'This' paas ki jagah ke liye hai. Gym sadak ke us paar hai."
+   }
+  },
+  "101": {
+   "why": "'Last Monday' beete time ka ek din hai, isliye 'that day' bolte hain.",
+   "wrong": {
+    "B": "'This day' aaj ki taraf ishara karta hai, jis time mein hum hain. Last Monday beet chuka hai.",
+    "C": "'These' ek se zyada ke liye hai. Day ek hai, isliye 'that' lagao."
+   }
+  },
+  "102": {
+   "why": "'In my hands' matlab mere paas, aur 'apples' ek se zyada hain, isliye 'these' chahiye: 'These apples'.",
+   "wrong": {
+    "B": "'apples' theek hai: are ek se zyada dikhata hai. Pehla word dekho.",
+    "C": "'hands' theek hai: do haath. Yeh dikhate hain ki apples paas hain. Pehla word check karo.",
+    "D": "'fibre' theek hai: yeh batata hai apples mein kya hai. Pehla word dekho."
+   }
+  },
+  "103": {
+   "why": "'News' ke end mein 's' hai, par woh ek se zyada nahi: woh ek cheez ki tarah chalti hai, isliye: 'this news is'.",
+   "wrong": {
+    "B": "'are' ek se zyada ke liye hai. 'News' ke end mein 's' hai, par woh ek cheez ki tarah chalti hai.",
+    "C": "'were' ek se zyada ke liye hai, aur past bhi hai. 'News' ek cheez ki tarah chalti hai: 'is'."
+   }
+  },
+  "104": {
+   "why": "'Next to me' matlab paas, aur 'calf' ek jaanwar hai, isliye 'this' lagega.",
+   "wrong": {
+    "A": "'These' ek se zyada ke liye hai. Calf ek hai, aur verb 'was' hai.",
+    "C": "'Those' door ki ek se zyada cheezon ke liye hai. Calf ek hai, mere bagal mein."
+   }
+  },
+  "105": {
+   "why": "'Far away' aur 'fields' (ek se zyada) batate hain ki 'those' lagega.",
+   "wrong": {
+    "A": "'That' ek cheez ke liye hai. 'Fields' mein '-s' hai, toh woh ek se zyada hain.",
+    "B": "'This' paas ki ek cheez ke liye hai. Khet kai hain, aur door hain."
+   }
+  },
+  "106": {
+   "why": "'Here with me' matlab paas, aur 'goats' ek se zyada hain, isliye 'these are' bolte hain.",
+   "wrong": {
+    "A": "'This' ek ke liye hai aur 'is' ke saath aata hai. 'Goats' ek se zyada hain.",
+    "C": "'That' door ki ek cheez ke liye hai. Goats kai hain, yahin paas."
+   }
+  },
+  "107": {
+   "why": "'Buffaloes' ek se zyada hain, aur verb 'are' hai, isliye 'those' chahiye: 'Those buffaloes'.",
+   "wrong": {
+    "B": "'buffaloes' theek hai: are ek se zyada dikhata hai. Pehla word dekho.",
+    "C": "'pond' theek hai: yeh batata hai buffaloes kahan hain. Pehla word check karo.",
+    "D": "'ours' theek hai: yeh batata hai buffaloes kiski hain. Pehla word dekho."
+   }
+  },
+  "108": {
+   "why": "'Crops' ek se zyada hain, isliye 'these', aur action word 'need' mein '-s' nahi lagta.",
+   "wrong": {
+    "A": "'This' ek cheez ke liye hai, par 'crops' ek se zyada hain. 'These' bolo.",
+    "B": "'These' ke saath ek se zyada chahiye, isliye word mein '-s' lagega: crops.",
+    "C": "'These crops' ek se zyada hain, isliye need mein '-s' nahi lagta."
+   }
+  },
+  "109": {
+   "why": "2023 beeta hua saal hai, isliye 'that year' bolte hain.",
+   "wrong": {
+    "A": "'This year' matlab jis saal mein hum abhi hain. 2023 beet chuka hai.",
+    "B": "'Those' ek se zyada ke liye hai. Year ek hai, isliye 'that' lagao."
+   }
+  },
+  "110": {
+   "why": "'Milk' ko ek-ek karke nahi ginte aur uske saath 'is' aata hai, isliye woh ek cheez ki tarah chalta hai: 'That milk'.",
+   "wrong": {
+    "B": "'milk' bina '-s' ke theek hai. Uske pehle wala ishara karne wala word dekho.",
+    "C": "'cows' theek hai: hamare paas ek se zyada gaayein hain. Pehla word check karo.",
+    "D": "'dairy' theek hai: yeh batata hai milk kahan jaata hai. Pehla word dekho."
+   }
+  },
+  "111": {
+   "why": "'Before tractors' aur ploughed bahut pehle ka time dikhate hain, aur 'days' ek se zyada hain: 'those days'.",
+   "wrong": {
+    "B": "'these days' matlab aajkal. Bailon se hal chalana beete time ki baat hai.",
+    "C": "'this' ek ke liye hai, aur abhi ki taraf ishara karta hai. In 'those days' bolo."
+   }
+  }
+ }
+}

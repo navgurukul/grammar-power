@@ -1,0 +1,830 @@
+{
+ "title": "Prepositions of Time: kab?",
+ "lesson": {
+  "1": "Ghadi ke exact time ke liye 'at' lagta hai: 'at 7 o'clock', 'at 9:30', 'at noon', 'at midnight'. 'At night' bhi bolte hain. Din ya date ke liye 'on' lagta hai: 'on Monday', 'on 15 August', 'on my birthday'.",
+  "2": "Lambe time ke liye 'in' lagta hai: mahine, saal aur season ('in June', 'in 2024', 'in winter', 'in the monsoon'), aur din ke hisse ('in the morning', 'in the evening'). Kisi naam wale din ke hisse ke liye 'on': 'on Monday morning'.",
+  "3": "Ghadi ka time at ke saath, din aur date on ke saath, mahina, saal aur din ka hissa in ke saath: The exam starts at 9 o'clock on Monday.",
+  "4": "Kuch kab shuru hua, us point ke saath 'since' lagta hai ('since 2019', 'since Monday', 'since 6 o'clock'). Kitni der chala, uske saath 'for' ('for two hours', 'for three years'). Hindi mein dono ke liye 'se' bolte hain, par English mein nahi.",
+  "5": "Shuru hone ka point since ke saath (since 2019, since Monday), kitni der ye for ke saath (for two hours, for three years): We have lived in Pune since 2018.",
+  "6": "Kisi event ya time ke beech kuch hota hai to 'during' lagta hai: 'during the exam', 'during the holidays'. Deadline ke liye 'by' lagta hai, matlab 'isse late nahi': finish it 'by Friday'.",
+  "7": "Deadline batane ke liye by, matlab isse late nahi (by Friday, by 5 p.m., by the end of the month): Please submit your project by Friday.",
+  "8": "Exam Monday ko 9 baje shuru hota hai.",
+  "9": "July mein bahut baarish hoti hai.",
+  "10": "Hum 2018 se Pune mein reh rahe hain.",
+  "11": "Class ke beech mein mera phone baj gaya.",
+  "12": "Apna homework raat 8 baje tak khatam kar lo.",
+  "13": "Hindi ka 'se' 'since' aur 'for' dono ka kaam karta hai, isliye ye mix ho jaate hain. 'for three years' bolo, 'since three years' nahi. 'Since' ke saath shuru hone ka point chahiye: 'since 2021'.",
+  "14": "today, tomorrow, yesterday, tonight, ya 'next', 'last', 'this' wale time se pehle 'at', 'on' ya 'in' mat lagao. 'See you next Monday' bolo, 'See you on next Monday' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "7 o'clock ghadi ka exact time hai, isliye 'at' lagega: 'at 7 o'clock'.",
+   "wrong": {
+    "A": "'in' lambe time ke liye hai, jaise mahine aur saal ('in June'). Ghadi ke time ke saath 'at' lagta hai.",
+    "B": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai."
+   }
+  },
+  "2": {
+   "why": "June ek mahina hai, aur mahine lambe time hote hain, isliye 'in' lagega: 'in June'.",
+   "wrong": {
+    "B": "'on' ek din ya date ke liye hai ('on 5 June'). Poore mahine ke saath 'in' lagta hai.",
+    "C": "'at' ghadi ke exact time ke liye hai ('at 7 o'clock'). Mahine ke saath 'in' lagta hai."
+   }
+  },
+  "3": {
+   "why": "Monday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Monday'.",
+   "wrong": {
+    "A": "'in' mahine, saal aur season ke liye hai. Monday jaise din ke saath 'on' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai ('at 9:30'). Monday jaise din ke saath 'on' lagta hai."
+   }
+  },
+  "4": {
+   "why": "2011 ek saal hai, aur saal lamba time hota hai, isliye 'in' lagega: 'in 2011'.",
+   "wrong": {
+    "A": "'on' din ya date ke liye hai ('on 4 March 2011'). Sirf saal ke saath 'in' lagta hai.",
+    "B": "'at' ghadi ke exact time ke liye hai. Poore saal ke saath 'in' lagta hai."
+   }
+  },
+  "5": {
+   "why": "The afternoon din ka ek hissa hai, aur din ke hisse ke saath 'in' lagta hai: 'in the afternoon'.",
+   "wrong": {
+    "B": "'on' din aur date ke liye hai. Din ke hisse ke liye 'in the afternoon' bolo.",
+    "C": "'at' ghadi ke time aur 'at night' ke liye hai. The afternoon ke saath 'in' lagta hai."
+   }
+  },
+  "6": {
+   "why": "2019 woh point hai jab uska rehna shuru hua, isliye 'since' lagega: 'since 2019'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for five years'). 2019 shuru hone ka point hai, isliye 'since'.",
+    "C": "'during' matlab kisi event ya time ke beech. Yahan hum 2019 se ab tak gin rahe hain.",
+    "D": "'by' matlab deadline, isse late nahi. Yahan hum 2019 se ab tak gin rahe hain."
+   }
+  },
+  "7": {
+   "why": "Two hours batata hai ki intezaar kitni der chala, isliye 'for' lagega: 'for two hours'.",
+   "wrong": {
+    "B": "'since' ke saath shuru hone ka point chahiye, jaise 'since 6 o'clock'. Two hours kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the trip'), ghante ginne ke saath nahi."
+   }
+  },
+  "8": {
+   "why": "'It cannot be late' se deadline pata chalti hai, aur 'by' matlab isse late nahi: 'by Friday'.",
+   "wrong": {
+    "A": "'since' matlab us point se ab tak. Deadline ke liye 'by' chahiye.",
+    "B": "'during' matlab kisi time ke beech, jaise 'during the week'. Deadline ke liye 'by' chahiye."
+   }
+  },
+  "9": {
+   "why": "Exam ek event hai, aur phone uske beech mein baja, isliye 'during' lagega.",
+   "wrong": {
+    "A": "'for' batata hai kuch kitni der chala ('for an hour'). Exam ek event hai.",
+    "C": "'since' ke saath shuru hone ka point aur ab tak ka time chahiye. Phone exam ke beech baja."
+   }
+  },
+  "10": {
+   "why": "'Next Monday' se pehle 'at', 'on' ya 'in' nahi lagta. 'next', 'last' aur 'this' khud time bata dete hain.",
+   "wrong": {
+    "A": "'on' sirf Monday ke saath theek hai, par next Monday se pehle kuch nahi lagta.",
+    "B": "'in' din ke saath kabhi nahi lagta. Aur next Monday se pehle kuch nahi lagta.",
+    "D": "'at' ghadi ke time ke liye hai. Next Monday se pehle kuch nahi lagta."
+   }
+  },
+  "11": {
+   "why": "Five years batata hai ki dosti kitni der se chal rahi hai, isliye 'for' chahiye: 'for five years'.",
+   "wrong": {
+    "A": "'has' theek hai: Riya ek ladki hai aur dosti abhi bhi chal rahi hai. 'since' ko dekho.",
+    "B": "'been' has ke baad theek hai: 'has been my friend'. 'five years' se pehle wala word dekho.",
+    "D": "'years' theek hai: five years kitni der hai. Uske pehle 'for' aana chahiye."
+   }
+  },
+  "12": {
+   "why": "'In the morning' aur 'in the evening' bolte hain, par night alag hai: 'at night'.",
+   "wrong": {
+    "B": "'in' the morning aur the evening ke saath lagta hai, par night ke saath 'at': 'at night'.",
+    "C": "'on' din aur date ke liye hai. Raat ke liye English mein 'at night' bolte hain."
+   }
+  },
+  "13": {
+   "why": "15 August ek date hai, aur date ke saath 'on' lagta hai: 'on 15 August'.",
+   "wrong": {
+    "A": "'Independence' theek hai: ye din ka naam hai. Date se pehle wala word dekho.",
+    "B": "'is' theek hai: Independence Day ek din hai. '15 August' se pehle wala word dekho.",
+    "D": "'August' theek hai. Mahine ke liye 'in August' bolte hain, par 15 August jaisi date ke saath 'on'."
+   }
+  },
+  "14": {
+   "why": "The evening din ka hissa hai, aur din ke hisse ke saath 'in' lagta hai: 'in the evening'.",
+   "wrong": {
+    "A": "'on' din aur date ke liye hai. 'on' sirf naam wale din ke saath: 'on Sunday evening'.",
+    "C": "'at' night aur ghadi ke time ke saath lagta hai. The evening ke saath 'in'."
+   }
+  },
+  "15": {
+   "why": "Three years kitni der hai, isliye 'for'. Ye pehle shuru hua aur abhi bhi chal raha hai: 'have been learning'.",
+   "wrong": {
+    "A": "'am learning' se pata nahi chalta ki ye teen saal pehle shuru hua, aur 'since' ko shuru hone ka point chahiye.",
+    "B": "'have been learning' sahi hai, par three years kitni der hai, isliye 'for' lagao.",
+    "D": "'from' ke saath 'to' chahiye ('from 2020 to 2023'). Ab tak kitni der, iske liye 'for'."
+   }
+  },
+  "16": {
+   "why": "1 o'clock ghadi ka exact time hai, isliye 'at' lagega: 'at 1 o'clock'.",
+   "wrong": {
+    "B": "'in' lambe time ke liye hai, jaise mahine aur season. Ghadi ke time ke saath 'at'.",
+    "C": "'on' din aur date ke liye hai. 1 o'clock jaise time ke saath 'at' lagta hai."
+   }
+  },
+  "17": {
+   "why": "May ek mahina hai, aur mahine lambe time hote hain, isliye 'in' lagega: 'in May'.",
+   "wrong": {
+    "B": "'on' ek din ya date ke liye hai ('on 5 May'). Poore mahine ke saath 'in' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai ('at 5 o'clock'). Mahine ke saath 'in' lagta hai."
+   }
+  },
+  "18": {
+   "why": "Saturday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Saturday'.",
+   "wrong": {
+    "A": "'at' ghadi ke time ke liye hai ('at 11 a.m.'). Saturday jaise din ke saath 'on'.",
+    "C": "'in' mahine, saal aur season ke liye hai. Saturday jaise din ke saath 'on'."
+   }
+  },
+  "19": {
+   "why": "Eight hours batata hai ki rajma kitni der bhigona hai, isliye 'for' lagega: 'for eight hours'.",
+   "wrong": {
+    "B": "'since' ke saath shuru hone ka point chahiye, jaise 'since morning'. Eight hours kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during lunch'), ghante ginne ke saath nahi."
+   }
+  },
+  "20": {
+   "why": "Six months batata hai kitni der, isliye 'for' chahiye: 'for six months'. 'Since' ko shuru hone ka point chahiye.",
+   "wrong": {
+    "A": "'Meera' theek hai: wahi ise chalati hai. 'six months' se pehle wala word dekho.",
+    "B": "'run' has ke baad theek hai: 'has run'. 'six months' se pehle wala word dekho.",
+    "D": "'months' theek hai: six months kitni der hai. Uske pehle 'for' aana chahiye."
+   }
+  },
+  "21": {
+   "why": "Party 6:30 pe shuru hai, isliye 6 p.m. deadline hai. 'By' matlab isse late nahi: 'by 6 p.m.'",
+   "wrong": {
+    "A": "'since' matlab us point se ab tak. Yahan deadline chahiye, isliye 'by' lagao.",
+    "B": "'during' event ya time ke saath lagta hai, ghadi ke time ke saath nahi. Deadline ke liye 'by'."
+   }
+  },
+  "22": {
+   "why": "'In the morning' bolte hain, par jab din ka naam ho to 'on' lagta hai: 'on Sunday mornings'.",
+   "wrong": {
+    "B": "'in' 'in the morning' mein theek hai, par Sunday jaisa naam wala din aaye to 'on' lagta hai.",
+    "C": "'at' ghadi ke time aur 'at night' ke liye hai. Naam wale din ke saath 'on' lagao."
+   }
+  },
+  "23": {
+   "why": "'By' matlab isse late nahi, to 'by 8 o'clock' matlab 8 baje ya pehle. Ye deadline hai.",
+   "wrong": {
+    "A": "'at 8 o'clock' matlab theek 8 baje, '8 ya pehle' nahi. Deadline ke liye 'by' chahiye.",
+    "B": "'since' matlab kisi point se ab tak. Isse kisi kaam ki deadline nahi banti."
+   }
+  },
+  "24": {
+   "why": "6:15 ghadi ka exact time hai, isliye 'at' lagega: 'at 6:15'.",
+   "wrong": {
+    "B": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai.",
+    "C": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'."
+   }
+  },
+  "25": {
+   "why": "Tomorrow se pehle 'at', 'on' ya 'in' nahi lagta. Ye word khud time bata deta hai.",
+   "wrong": {
+    "A": "'on' Monday jaise din ke saath lagta hai, par tomorrow se pehle kuch nahi lagta.",
+    "C": "'in' mahine aur saal ke saath lagta hai. Tomorrow se pehle kuch nahi lagta."
+   }
+  },
+  "26": {
+   "why": "Tuesday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Tuesday'.",
+   "wrong": {
+    "A": "'app' theek hai: ye batata hai kaunsa update. 'Tuesday' se pehle wala word dekho.",
+    "B": "'update' theek hai: yahi cheez aa rahi hai. 'Tuesday' se pehle wala word dekho.",
+    "C": "'coming' 'is' ke baad theek hai: 'is coming'. 'Tuesday' se pehle wala word dekho."
+   }
+  },
+  "27": {
+   "why": "2021 woh point hai jab maine ise use karna shuru kiya, isliye 'since' lagega: 'since 2021'.",
+   "wrong": {
+    "B": "'for' kitni der ke saath lagta hai ('for four years'). 2021 shuru hone ka point hai, isliye 'since'.",
+    "C": "'by' matlab deadline, isse late nahi. Yahan hum 2021 se ab tak gin rahe hain."
+   }
+  },
+  "28": {
+   "why": "Online class ek event hai, aur rule uske beech ke time ke liye hai, isliye 'during' lagega.",
+   "wrong": {
+    "B": "'since' ke saath shuru hone ka point aur ab tak ka time chahiye. Class ek event hai: 'during'.",
+    "C": "'by' matlab deadline, isse late nahi. Yahan class ke beech ki baat hai: 'during'."
+   }
+  },
+  "29": {
+   "why": "5 p.m. ghadi ka time hai, isliye 'at'. Fridays din hain, isliye 'on'.",
+   "wrong": {
+    "A": "'on 5 p.m.' aur 'at Fridays' ulte ho gaye. Ghadi ke time ke saath 'at', din ke saath 'on'.",
+    "C": "'in' mahine aur saal ke liye hai. 5 p.m. jaise ghadi ke time ke saath 'at'."
+   }
+  },
+  "30": {
+   "why": "Contest midnight ko band hota hai, isliye 11:59 p.m. deadline hai. 'By' matlab isse late nahi.",
+   "wrong": {
+    "B": "'since' matlab us point se ab tak. Deadline ke liye 'by' lagao.",
+    "C": "'during' event ya time ke saath lagta hai, ghadi ke time ke saath nahi. Deadline ke liye 'by'."
+   }
+  },
+  "31": {
+   "why": "Two days batata hai kitni der, isliye 'for' chahiye: 'for two days'. 'Since' ko shuru hone ka point chahiye.",
+   "wrong": {
+    "A": "'has' theek hai: Wi-Fi ek cheez hai aur problem ab tak chal rahi hai. 'since' ko dekho.",
+    "B": "'worked' has not ke baad theek hai. 'two days' se pehle wala word dekho.",
+    "D": "'days' theek hai: two days kitni der hai. Uske pehle 'for' aana chahiye."
+   }
+  },
+  "32": {
+   "why": "Thursday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Thursday'.",
+   "wrong": {
+    "A": "'in' mahine, saal aur season ke liye hai. Thursday jaise din ke saath 'on'.",
+    "B": "'at' ghadi ke time ke liye hai ('at 10:30'). Thursday jaise din ke saath 'on'."
+   }
+  },
+  "33": {
+   "why": "10:30 ghadi ka exact time hai, isliye 'at' lagega: 'at 10:30'.",
+   "wrong": {
+    "B": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai.",
+    "C": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'."
+   }
+  },
+  "34": {
+   "why": "July ek mahina hai, aur mahine lambe time hote hain, isliye 'in' lagega: 'in July'.",
+   "wrong": {
+    "B": "'on' ek din ya date ke liye hai ('on 1 July'). Poore mahine ke saath 'in' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai. July jaise mahine ke saath 'in'."
+   }
+  },
+  "35": {
+   "why": "Two years batata hai ki maine kitni der kaam kiya, isliye 'for' lagega: 'for two years'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since 2023'. Two years kitni der hai.",
+    "B": "'during' event ya time ke saath lagta hai ('during college'), saal ginne ke saath nahi."
+   }
+  },
+  "36": {
+   "why": "'We can't accept late forms' se deadline pata chalti hai. 'By' matlab isse late nahi: 'by 15 March'.",
+   "wrong": {
+    "B": "'since' matlab us point se ab tak. Deadline ke liye 'by' chahiye.",
+    "C": "'during' event ya time ke saath lagta hai, ek date ke saath nahi. Deadline ke liye 'by'."
+   }
+  },
+  "37": {
+   "why": "The morning din ka hissa hai, aur din ke hisse ke saath 'in' lagta hai: 'in the morning'.",
+   "wrong": {
+    "A": "'felt' theek hai: ye uss waqt ki feeling batata hai. 'the morning' se pehle wala word dekho.",
+    "B": "'group' theek hai: group discussion ek HR round hai. 'the morning' se pehle wala word dekho.",
+    "D": "'morning' theek hai, par uske pehle 'in' aana chahiye: 'in the morning'."
+   }
+  },
+  "38": {
+   "why": "Two weeks kitni der hai, isliye 'for'. Ye pehle shuru hua aur abhi bhi chal raha hai: 'have been preparing'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since Monday'. Two weeks kitni der hai.",
+    "B": "'am preparing' se pata nahi chalta ki ye do hafte pehle shuru hua, aur 'since' ko shuru hone ka point chahiye.",
+    "C": "'from' ke saath 'to' chahiye ('from May to June'). Ab tak kitni der, iske liye 'for'."
+   }
+  },
+  "39": {
+   "why": "Last summer se pehle 'at', 'on' ya 'in' nahi lagta. 'last', 'next' ya 'this' wale words khud time bata dete hain.",
+   "wrong": {
+    "A": "'learned' theek hai: 'last summer' beet chuka time hai. last summer se pehle wala word dekho.",
+    "B": "'Excel' theek hai: yahi maine seekha. 'last summer' se pehle wala word dekho.",
+    "C": "'internship' theek hai: ye batata hai kahan seekha. 'last summer' se pehle wala word dekho."
+   }
+  },
+  "40": {
+   "why": "Winter ek season hai, aur season lamba time hota hai, isliye 'in' lagega: 'in winter'.",
+   "wrong": {
+    "B": "'on' din aur date ke liye hai. Winter jaise season ke saath 'in' lagta hai.",
+    "C": "'at' ghadi ke time aur 'at night' ke liye hai. Season ke saath 'in' lagta hai."
+   }
+  },
+  "41": {
+   "why": "'In the morning' aur 'in the evening' bolte hain, par night alag hai: 'at night'.",
+   "wrong": {
+    "A": "'in' the morning aur the evening ke saath lagta hai, par night ke saath 'at' lagta hai.",
+    "C": "'on' din aur date ke liye hai. Raat ke liye English mein 'at night' bolte hain."
+   }
+  },
+  "42": {
+   "why": "23 August 2023 ek date hai, aur date ke saath 'on' lagta hai: 'on 23 August'.",
+   "wrong": {
+    "B": "'in' sirf August ya sirf 2023 ke saath theek hai, par poori date ke saath 'on' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai. 23 August jaisi date ke saath 'on'."
+   }
+  },
+  "43": {
+   "why": "Monday woh point hai jab humne naapna shuru kiya, isliye 'since' lagega: 'since Monday'.",
+   "wrong": {
+    "B": "'for' kitni der ke saath lagta hai ('for five days'). Monday shuru hone ka point hai, isliye 'since'.",
+    "C": "'by' matlab deadline, isse late nahi. Yahan hum Monday se ab tak gin rahe hain."
+   }
+  },
+  "44": {
+   "why": "Two days batata hai ki beej kitni der paani mein rakhne hain, isliye 'for' lagega: 'for two days'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since Monday'. Two days kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the class'), din ginne ke saath nahi."
+   }
+  },
+  "45": {
+   "why": "Winter ek season hai, aur season ke saath 'in' lagta hai: 'in winter'.",
+   "wrong": {
+    "A": "'birds' theek hai: many birds matlab ek se zyada, isliye come sahi hai. 'on' ko dekho.",
+    "B": "'come' theek hai: bahut saare birds har saal aisa karte hain. 'winter' se pehle wala word dekho.",
+    "C": "'India' theek hai: ye batata hai birds kahan aate hain. 'winter' se pehle wala word dekho."
+   }
+  },
+  "46": {
+   "why": "2:15 ghadi ka time hai, isliye 'at'. An hour batata hai kitni der chala, isliye 'for'.",
+   "wrong": {
+    "B": "'since' ke saath shuru hone ka point chahiye. 'An hour' kitni der hai, isliye 'for' lagao.",
+    "C": "'on' din aur date ke liye hai. 2:15 jaise ghadi ke time ke saath 'at'.",
+    "D": "'in' mahine aur saal ke liye hai. 2:15 jaise ghadi ke time ke saath 'at'."
+   }
+  },
+  "47": {
+   "why": "'Before the heat began' se deadline pata chalti hai. 'By' matlab isse late nahi: 'by sunrise'.",
+   "wrong": {
+    "A": "'since' matlab us point se ab tak. Yahan deadline chahiye, isliye 'by' lagao.",
+    "B": "'in' mahine, saal aur din ke hisse ke liye hai. Deadline ke liye 'by' lagao."
+   }
+  },
+  "48": {
+   "why": "7:30 p.m. ghadi ka exact time hai, isliye 'at' lagega: 'at 7:30 p.m.'",
+   "wrong": {
+    "B": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'.",
+    "C": "'on' din aur date ke liye hai ('on Sunday'). Ghadi ke time ke saath 'at' lagta hai."
+   }
+  },
+  "49": {
+   "why": "Friday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Friday'.",
+   "wrong": {
+    "B": "'in' mahine, saal aur season ke liye hai. Friday jaise din ke saath 'on'.",
+    "C": "'at' ghadi ke time ke liye hai ('at 9:30'). Friday jaise din ke saath 'on'."
+   }
+  },
+  "50": {
+   "why": "2011 ek saal hai, aur saal lamba time hota hai, isliye 'in' lagega: 'in 2011'.",
+   "wrong": {
+    "A": "'on' din ya date ke liye hai ('on 2 April 2011'). Sirf saal ke saath 'in' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai. 2011 jaise saal ke saath 'in'."
+   }
+  },
+  "51": {
+   "why": "Three hours batata hai ki unhone kitni der practice ki, isliye 'for' lagega: 'for three hours'.",
+   "wrong": {
+    "B": "'since' ke saath shuru hone ka point chahiye, jaise 'since 6 a.m.' Three hours kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the match'), ghante ginne ke saath nahi."
+   }
+  },
+  "52": {
+   "why": "Four seasons batata hai kitni der, isliye 'for' chahiye: 'for four seasons'. 'Since' ko shuru hone ka point chahiye.",
+   "wrong": {
+    "A": "'captain' theek hai: wahi khela hai. 'four seasons' se pehle wala word dekho.",
+    "B": "'played' has ke baad theek hai: 'has played'. 'four seasons' se pehle wala word dekho.",
+    "C": "'for' yahan theek hai: 'played for the team' matlab team mein. 'since' ko dekho."
+   }
+  },
+  "53": {
+   "why": "'Since' ko shuru hone ka point chahiye, aur March woh point hai jab jeet ka silsila shuru hua: 'since March'.",
+   "wrong": {
+    "A": "'two months' kitni der hai, isliye uske saath 'for': 'for two months'.",
+    "C": "'a long time' kitni der hai, isliye uske saath 'for': 'for a long time'."
+   }
+  },
+  "54": {
+   "why": "Next week se pehle 'at', 'on' ya 'in' nahi lagta. 'next', 'last' ya 'this' wale words khud time bata dete hain.",
+   "wrong": {
+    "B": "'on' Monday jaise din ke saath lagta hai, par next week se pehle kuch nahi lagta.",
+    "C": "'in' 'in a week' mein theek hai, par next week se pehle kuch nahi lagta.",
+    "D": "'at' ghadi ke time ke liye hai. Next week se pehle kuch nahi lagta."
+   }
+  },
+  "55": {
+   "why": "The start of the season woh point hai jab na haarne ka silsila shuru hua, isliye 'since' chahiye.",
+   "wrong": {
+    "A": "'team' theek hai: yahi team nahi haari. 'the start of the season' se pehle wala word dekho.",
+    "B": "'been' has ke baad theek hai: 'has been unbeaten'. 'the start of the season' se pehle wala word dekho.",
+    "C": "'unbeaten' theek hai: matlab jo haara nahi. 'the start of the season' se pehle wala word dekho."
+   }
+  },
+  "56": {
+   "why": "8:45 ghadi ka exact time hai, isliye 'at' lagega: 'at 8:45'.",
+   "wrong": {
+    "A": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai.",
+    "C": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'."
+   }
+  },
+  "57": {
+   "why": "February ek mahina hai, aur mahine lambe time hote hain, isliye 'in' lagega: 'in February'.",
+   "wrong": {
+    "B": "'at' ghadi ke time ke liye hai. February jaise mahine ke saath 'in'.",
+    "C": "'on' ek din ya date ke liye hai ('on 14 February'). Poore mahine ke saath 'in' lagta hai."
+   }
+  },
+  "58": {
+   "why": "Sunday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Sunday'.",
+   "wrong": {
+    "A": "'have' theek hai: we have no classes. 'Sunday' se pehle wala word dekho.",
+    "B": "'classes' theek hai: ye batata hai kya nahi hai. 'Sunday' se pehle wala word dekho.",
+    "D": "'Sunday' theek hai, par uske pehle 'on' aana chahiye: 'on Sunday'."
+   }
+  },
+  "59": {
+   "why": "Last July woh point hai jab mera rehna shuru hua, isliye 'since' lagega: 'since last July'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for a year'). Last July shuru hone ka point hai, isliye 'since'.",
+    "C": "'during' matlab kisi time ke beech. Yahan hum last July se ab tak gin rahe hain."
+   }
+  },
+  "60": {
+   "why": "'Or you will lose marks' se deadline pata chalti hai. 'By' matlab isse late nahi: 'by Monday'.",
+   "wrong": {
+    "B": "'since' matlab us point se ab tak. Deadline ke liye 'by' chahiye.",
+    "C": "'during' event ya time ke saath lagta hai. Deadline ke liye 'by' lagao."
+   }
+  },
+  "61": {
+   "why": "Yesterday se pehle 'at', 'on' ya 'in' nahi lagta. Ye word khud time bata deta hai.",
+   "wrong": {
+    "A": "'on' Monday jaise din ke saath lagta hai, par yesterday se pehle kuch nahi lagta.",
+    "B": "'at' ghadi ke time ke liye hai. Yesterday se pehle kuch nahi lagta."
+   }
+  },
+  "62": {
+   "why": "Two hours batata hai ki woh kitni der soya, isliye 'for' chahiye: 'for two hours'.",
+   "wrong": {
+    "A": "'slept' theek hai: ye ho chuka kaam hai. 'two hours' se pehle wala word dekho.",
+    "B": "'library' theek hai: 'in the library' batata hai kahan. 'two hours' se pehle wala word dekho.",
+    "D": "'hours' theek hai: two hours kitni der hai. Uske pehle 'for' aana chahiye."
+   }
+  },
+  "63": {
+   "why": "'On' naam wale din ke saath lagta hai, isliye Friday afternoon ke saath 'on'. Din ke bina 'in the afternoon' bolte hain.",
+   "wrong": {
+    "A": "'the afternoon' akele ke saath 'in' lagta hai: 'in the afternoon'. 'On' ko naam wala din chahiye.",
+    "C": "'night' ke saath 'at' lagta hai: 'at night'. 'On' ko naam wala din chahiye, jaise Friday night."
+   }
+  },
+  "64": {
+   "why": "11 o'clock ghadi ka exact time hai, isliye 'at' lagega: 'at 11 o'clock'.",
+   "wrong": {
+    "B": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai.",
+    "C": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'."
+   }
+  },
+  "65": {
+   "why": "'The first of every month' ek date hai, aur date ke saath 'on' lagta hai: 'on the first'.",
+   "wrong": {
+    "A": "'in' poore mahine ke saath theek hai ('in May'), par mahine ki pehli taarikh ek date hai: 'on'.",
+    "C": "'at' ghadi ke time ke liye hai. Date ke saath 'on' lagta hai."
+   }
+  },
+  "66": {
+   "why": "2022 ek saal hai, aur saal ke saath 'in' lagta hai: 'in 2022'.",
+   "wrong": {
+    "A": "'joined' theek hai: ye ho chuka kaam hai. '2022' se pehle wala word dekho.",
+    "B": "'company' theek hai: ye batata hai main kahan kaam karta hoon. '2022' se pehle wala word dekho.",
+    "D": "'2022' theek hai, par saal se pehle 'in' aana chahiye: 'in 2022'."
+   }
+  },
+  "67": {
+   "why": "Six years batata hai ki woh kitni der se manager hain, isliye 'for' lagega: 'for six years'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since 2019'. Six years kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the project'), saal ginne ke saath nahi."
+   }
+  },
+  "68": {
+   "why": "'By' matlab isse late nahi, to 4 p.m. ya usse pehle theek hai. 4:30 p.m. deadline ke baad aata hai.",
+   "wrong": {
+    "A": "'3:30 p.m.' 4 se pehle hai, to time par hai. 'By 4' matlab 4 baje ya pehle.",
+    "B": "'4 p.m.' time par hai. 'By 4' matlab 4 se late nahi, to theek 4 baje bhi chalega."
+   }
+  },
+  "69": {
+   "why": "Meeting ek event hai, aur phone uske beech silent the, isliye 'during' lagega.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point aur ab tak ka time chahiye. Meeting ek event hai.",
+    "C": "'by' matlab deadline, isse late nahi. Yahan meeting ke beech ki baat hai: 'during'."
+   }
+  },
+  "70": {
+   "why": "Monday woh point hai jab uski chhutti shuru hui, isliye 'since', aur ab tak ke time ke liye 'has been'.",
+   "wrong": {
+    "A": "'is' se pata nahi chalta ki ye Monday ko shuru hua aur ab tak chal raha hai. 'has been' bolo.",
+    "B": "'since' ke saath shuru hone ka point chahiye. Two days kitni der hai, isliye 'for' lagao.",
+    "C": "'for' kitni der ke saath lagta hai, jaise 'for two days'. Monday shuru hone ka point hai: 'since'."
+   }
+  },
+  "71": {
+   "why": "Sundays hafte ke din hain, aur din ke saath 'on' lagta hai: 'on Sundays'.",
+   "wrong": {
+    "A": "'closed' theek hai: ye batata hai office nahi khulta. 'Sundays' se pehle wala word dekho.",
+    "C": "'Sundays' theek hai, par uske pehle 'on' aana chahiye: 'on Sundays'.",
+    "D": "'on' 26 January se pehle sahi hai, kyunki date ke saath 'on' lagta hai. 'Sundays' se pehle wala word dekho."
+   }
+  },
+  "72": {
+   "why": "9:15 p.m. ghadi ka exact time hai, isliye 'at' lagega: 'at 9:15 p.m.'",
+   "wrong": {
+    "A": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'.",
+    "C": "'on' din aur date ke liye hai ('on Friday'). Ghadi ke time ke saath 'at' lagta hai."
+   }
+  },
+  "73": {
+   "why": "Friday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Friday'.",
+   "wrong": {
+    "A": "'at' ghadi ke time ke liye hai ('at 9 a.m.'). Friday jaise din ke saath 'on'.",
+    "B": "'in' mahine, saal aur season ke liye hai. Friday jaise din ke saath 'on'."
+   }
+  },
+  "74": {
+   "why": "1975 ek saal hai, aur saal ke saath 'in' lagta hai: 'in 1975'.",
+   "wrong": {
+    "A": "'Sholay' theek hai: ye film ka naam hai. '1975' se pehle wala word dekho.",
+    "B": "'came' theek hai: 'came out' matlab film release hui. '1975' se pehle wala word dekho.",
+    "D": "'1975' theek hai, par saal se pehle 'in' aana chahiye: 'in 1975'."
+   }
+  },
+  "75": {
+   "why": "Three hours batata hai ki humne kitni der dekha, isliye 'for' lagega: 'for three hours'.",
+   "wrong": {
+    "B": "'since' ke saath shuru hone ka point chahiye, jaise 'since 6 o'clock'. Three hours kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the film'), ghante ginne ke saath nahi."
+   }
+  },
+  "76": {
+   "why": "Film ek event hai, aur hum uske beech ke time ki baat kar rahe hain, isliye 'during': 'during the film'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point aur ab tak ka time chahiye. Film ek event hai: 'during'.",
+    "C": "'by' matlab deadline, isse late nahi. Yahan film ke beech ki baat hai: 'during'."
+   }
+  },
+  "77": {
+   "why": "Last night se pehle 'at', 'on' ya 'in' nahi lagta. 'last', 'next' ya 'this' wale words khud time bata dete hain.",
+   "wrong": {
+    "A": "'watched' theek hai: 'last night' beet chuka time hai. last night se pehle wala word dekho.",
+    "B": "'new' theek hai: ye web series ke baare mein batata hai. 'last night' se pehle wala word dekho.",
+    "C": "'series' theek hai: yahi maine dekhi. 'last night' se pehle wala word dekho."
+   }
+  },
+  "78": {
+   "why": "'At night' bolte hain, par jab din ka naam ho to 'on' lagta hai: 'on Saturday night'.",
+   "wrong": {
+    "A": "'at' 'at night' mein theek hai, par Saturday jaisa naam wala din aaye to 'on' lagta hai.",
+    "C": "'in' mahine, saal aur season ke liye hai. Naam wale din ke saath 'on' lagao."
+   }
+  },
+  "79": {
+   "why": "'It opened' woh point hai jab ye shuru hua, isliye 'since' lagega: 'since it opened'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for ten years'). 'It opened' shuru hone ka point hai.",
+    "B": "'during' matlab kisi event ya time ke beech. Yahan hum khulne se ab tak gin rahe hain."
+   }
+  },
+  "80": {
+   "why": "6:40 a.m. ghadi ka exact time hai, isliye 'at' lagega: 'at 6:40 a.m.'",
+   "wrong": {
+    "A": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai.",
+    "B": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'."
+   }
+  },
+  "81": {
+   "why": "January ek mahina hai, aur mahine lambe time hote hain, isliye 'in' lagega: 'in January'.",
+   "wrong": {
+    "B": "'on' ek din ya date ke liye hai ('on 26 January'). Poore mahine ke saath 'in' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai. January jaise mahine ke saath 'in'."
+   }
+  },
+  "82": {
+   "why": "Tuesday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Tuesday'.",
+   "wrong": {
+    "A": "'reach' theek hai: ye batata hai hum kya karte hain. 'Tuesday' se pehle wala word dekho.",
+    "B": "'Goa' theek hai: ye batata hai hum kahan ja rahe hain. 'Tuesday' se pehle wala word dekho.",
+    "D": "'Tuesday' theek hai, par din se pehle 'on' aana chahiye: 'on Tuesday'."
+   }
+  },
+  "83": {
+   "why": "Forty minutes batata hai ki hum kitni der khade rahe, isliye 'for' lagega: 'for forty minutes'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since 8 o'clock'. Forty minutes kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the trip'), minute ginne ke saath nahi."
+   }
+  },
+  "84": {
+   "why": "'Or you pay for one more day' se deadline pata chalti hai. 'By' matlab isse late nahi: 'by 11 a.m.'",
+   "wrong": {
+    "B": "'since' matlab us point se ab tak. Deadline ke liye 'by' chahiye.",
+    "C": "'during' event ya time ke saath lagta hai, ghadi ke time ke saath nahi. Deadline ke liye 'by'."
+   }
+  },
+  "85": {
+   "why": "Last year se pehle 'at', 'on' ya 'in' nahi lagta. 'last', 'next' ya 'this' wale words khud time bata dete hain.",
+   "wrong": {
+    "A": "'visited' theek hai: 'last year' beet chuka time hai. last year se pehle wala word dekho.",
+    "B": "'Kerala' theek hai: ye batata hai hum kahan gaye. 'last year' se pehle wala word dekho.",
+    "C": "'monsoon' theek hai: 'in the monsoon' ek season hai, to 'in' sahi hai. 'last year' se pehle wala word dekho."
+   }
+  },
+  "86": {
+   "why": "3 May ek date hai, isliye 'on'. 6 ghadi ka time hai, isliye 'at'. The morning din ka hissa hai, isliye 'in'.",
+   "wrong": {
+    "B": "'in' sirf mahine ke liye hai ('in May'). 3 May jaisi date ke saath 'on'.",
+    "C": "'on 6' mein ghadi ke time ke saath 'on' laga hai. Ghadi ke time ke saath 'at': 'at 6'.",
+    "D": "'at' ghadi ke time ke liye hai. 3 May jaisi date ke saath 'on'."
+   }
+  },
+  "87": {
+   "why": "Last October woh point hai jab woh aakhri baar ghar gaya tha, isliye 'since' lagega: 'since last October'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for a year'). Last October shuru hone ka point hai, isliye 'since'.",
+    "B": "'from' ke saath 'to' chahiye ('from May to June'). Ab tak ke time ke liye 'since' lagao."
+   }
+  },
+  "88": {
+   "why": "10 a.m. ghadi ka exact time hai, isliye 'at' lagega: 'at 10 a.m.'",
+   "wrong": {
+    "A": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'.",
+    "C": "'on' din aur date ke liye hai ('on Sunday'). Ghadi ke time ke saath 'at' lagta hai."
+   }
+  },
+  "89": {
+   "why": "October ek mahina hai, aur mahine ke saath 'in' lagta hai: 'in October'.",
+   "wrong": {
+    "A": "'Friday' ek din hai, aur din ke saath 'on' lagta hai: 'on Friday'.",
+    "B": "'10 a.m.' ghadi ka time hai, aur ghadi ke time ke saath 'at': 'at 10 a.m.'"
+   }
+  },
+  "90": {
+   "why": "Mondays hafte ke din hain, aur din ke saath 'on' lagta hai: 'on Mondays'.",
+   "wrong": {
+    "B": "'in' mahine, saal aur season ke liye hai. Monday jaise din ke saath 'on'.",
+    "C": "'at' ghadi ke time ke liye hai ('at 8 p.m.'). Monday jaise din ke saath 'on'."
+   }
+  },
+  "91": {
+   "why": "2020 woh point hai jab maine wahan paise rakhna shuru kiya, isliye 'since' lagega: 'since 2020'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for five years'). 2020 shuru hone ka point hai, isliye 'since'.",
+    "C": "'by' matlab deadline, isse late nahi. Yahan hum 2020 se ab tak gin rahe hain."
+   }
+  },
+  "92": {
+   "why": "'Or you pay a late fee' se deadline pata chalti hai. 'By' matlab isse late nahi: 'by the 10th'.",
+   "wrong": {
+    "A": "'since' matlab us point se ab tak. Deadline ke liye 'by' chahiye.",
+    "B": "'during' event ya time ke saath lagta hai, ek date ke saath nahi. Deadline ke liye 'by'."
+   }
+  },
+  "93": {
+   "why": "One year batata hai kitni der, isliye 'for' chahiye: 'for one year'. 'Since' ko shuru hone ka point chahiye.",
+   "wrong": {
+    "A": "'paid' has ke baad theek hai: 'has paid'. 'one year' se pehle wala word dekho.",
+    "B": "'rent' theek hai: yahi woh bharta hai. 'one year' se pehle wala word dekho.",
+    "C": "'UPI' theek hai: ye batata hai woh kaise bharta hai. 'one year' se pehle wala word dekho."
+   }
+  },
+  "94": {
+   "why": "This morning se pehle 'at', 'on' ya 'in' nahi lagta. 'this', 'next' ya 'last' wale words khud time bata dete hain.",
+   "wrong": {
+    "A": "'in' 'in the morning' mein theek hai, par this morning se pehle kuch nahi lagta.",
+    "B": "'on' naam wale din ke saath lagta hai ('on Monday morning'). This morning se pehle kuch nahi.",
+    "C": "'at' ghadi ke time ke liye hai. This morning se pehle kuch nahi lagta."
+   }
+  },
+  "95": {
+   "why": "Friday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Friday'.",
+   "wrong": {
+    "A": "'sale' theek hai: yahi cheez shuru hoti hai. 'Friday' se pehle wala word dekho.",
+    "B": "'starts' theek hai: sale ek cheez hai. 'Friday' se pehle wala word dekho.",
+    "C": "'at' midnight se pehle sahi hai, kyunki woh ghadi ka time hai. 'Friday' se pehle wala word dekho."
+   }
+  },
+  "96": {
+   "why": "6 o'clock ghadi ka exact time hai, isliye 'at' lagega: 'at 6 o'clock'.",
+   "wrong": {
+    "B": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'.",
+    "C": "'on' din aur date ke liye hai ('on Monday'). Ghadi ke time ke saath 'at' lagta hai."
+   }
+  },
+  "97": {
+   "why": "21 June ek date hai, aur date ke saath 'on' lagta hai: 'on 21 June'.",
+   "wrong": {
+    "A": "'in' sirf June ke saath theek hai, par 21 June jaisi date ke saath 'on' lagta hai.",
+    "C": "'at' ghadi ke time ke liye hai. 21 June jaisi date ke saath 'on'."
+   }
+  },
+  "98": {
+   "why": "Winter ek season hai, aur season lamba time hota hai, isliye 'in' lagega: 'in winter'.",
+   "wrong": {
+    "A": "'on' din aur date ke liye hai. Winter jaise season ke saath 'in' lagta hai.",
+    "B": "'at' ghadi ke time aur 'at night' ke liye hai. Season ke saath 'in' lagta hai."
+   }
+  },
+  "99": {
+   "why": "Twenty minutes batata hai ki yoga kitni der karna hai, isliye 'for' lagega: 'for twenty minutes'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since Monday'. Twenty minutes kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during lunch'), minute ginne ke saath nahi."
+   }
+  },
+  "100": {
+   "why": "1 January woh point hai jab diet shuru hui, isliye 'since' lagega: 'since 1 January'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for two months'). 1 January shuru hone ka point hai, isliye 'since'.",
+    "B": "'by' matlab deadline, isse late nahi. Yahan hum 1 January se ab tak gin rahe hain."
+   }
+  },
+  "101": {
+   "why": "'In the morning' aur 'in the evening' bolte hain, par night alag hai: 'at night'.",
+   "wrong": {
+    "A": "'Drink' theek hai: ye kisi ko batata hai kya karna hai. 'night' se pehle wala word dekho.",
+    "B": "'during' theek hai: 'during the day' matlab din ke beech. 'night' se pehle wala word dekho.",
+    "C": "'eat' don't ke baad theek hai. 'night' se pehle wala word dekho."
+   }
+  },
+  "102": {
+   "why": "Two months kitni der hai, isliye 'for'. Ye pehle shuru hua aur abhi bhi chal raha hai: 'has been running'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since March'. Two months kitni der hai.",
+    "B": "'is running' se pata nahi chalta ki ye do mahine pehle shuru hua, aur 'since' ko shuru hone ka point chahiye.",
+    "C": "'from' ke saath 'to' chahiye ('from May to June'). Ab tak kitni der, iske liye 'for'."
+   }
+  },
+  "103": {
+   "why": "'By' matlab isse late nahi: report Thursday evening tak ya usse pehle ready ho jayegi.",
+   "wrong": {
+    "A": "'since' matlab us point se ab tak. Ye aage Thursday ki taraf nahi dekh sakta.",
+    "B": "'in' 'in the evening' mein theek hai, par Thursday jaise naam wale din ke saath 'on', aur deadline ke saath 'by'."
+   }
+  },
+  "104": {
+   "why": "June ek mahina hai, aur mahine lambe time hote hain, isliye 'in' lagega: 'in June'.",
+   "wrong": {
+    "A": "'at' ghadi ke time ke liye hai. June jaise mahine ke saath 'in'.",
+    "C": "'on' ek din ya date ke liye hai ('on 5 June'). Poore mahine ke saath 'in' lagta hai."
+   }
+  },
+  "105": {
+   "why": "5 a.m. ghadi ka exact time hai, isliye 'at' lagega: 'at 5 a.m.'",
+   "wrong": {
+    "B": "'on' din aur date ke liye hai ('on Sunday'). Ghadi ke time ke saath 'at' lagta hai.",
+    "C": "'in' lambe time ke liye hai, jaise mahine aur saal. Ghadi ke time ke saath 'at'."
+   }
+  },
+  "106": {
+   "why": "Sunday hafte ka ek din hai, aur din ke saath 'on' lagta hai: 'on Sunday'.",
+   "wrong": {
+    "A": "'June' ek mahina hai, aur mahine ke saath 'in' lagta hai: 'in June'.",
+    "B": "'the evening' din ka hissa hai, aur uske saath 'in' lagta hai: 'in the evening'."
+   }
+  },
+  "107": {
+   "why": "Three weeks batata hai ki kitni der se baarish nahi hui, isliye 'for' lagega: 'for three weeks'.",
+   "wrong": {
+    "A": "'since' ke saath shuru hone ka point chahiye, jaise 'since May'. Three weeks kitni der hai.",
+    "C": "'during' event ya time ke saath lagta hai ('during the monsoon'), hafte ginne ke saath nahi."
+   }
+  },
+  "108": {
+   "why": "2005 woh point hai jab bijli aayi, isliye 'since' lagega: 'since 2005'.",
+   "wrong": {
+    "A": "'for' kitni der ke saath lagta hai ('for twenty years'). 2005 shuru hone ka point hai, isliye 'since'.",
+    "B": "'by' matlab deadline, isse late nahi. Yahan hum 2005 se ab tak gin rahe hain."
+   }
+  },
+  "109": {
+   "why": "The morning din ka hissa hai, aur din ke hisse ke saath 'in' lagta hai: 'in the morning'.",
+   "wrong": {
+    "A": "'feeds' theek hai: Grandpa ek insaan hain, isliye verb mein -s hai. 'at' ko dekho.",
+    "B": "'cows' theek hai: ye batata hai woh kise khilate hain. 'the morning' se pehle wala word dekho.",
+    "D": "'morning' theek hai, par uske pehle 'in' aana chahiye: 'in the morning'."
+   }
+  },
+  "110": {
+   "why": "'Before the summer heat' se deadline pata chalti hai. 'By' matlab isse late nahi: 'by the end of April'.",
+   "wrong": {
+    "B": "'since' matlab us point se ab tak. Deadline ke liye 'by' chahiye.",
+    "C": "'in' sirf mahine ke liye hai ('in April'). Deadline ke liye 'by' lagao."
+   }
+  },
+  "111": {
+   "why": "This year se pehle 'at', 'on' ya 'in' nahi lagta. 'this', 'next' ya 'last' wale words khud time bata dete hain.",
+   "wrong": {
+    "A": "'in' sirf saal ke saath theek hai ('in 2024'), par this year se pehle kuch nahi lagta.",
+    "C": "'on' din aur date ke liye hai. This year se pehle kuch nahi lagta."
+   }
+  }
+ }
+}

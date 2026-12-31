@@ -1,0 +1,712 @@
+{
+ "title": "There is, There are: kahin kuch hona",
+ "lesson": {
+  "1": "Kisi jagah kuch hai, ya koi cheez hoti hai, yeh batane ke liye 'there is' ya 'there are' lagate hain. There is a bus stop near my house. There are two parks in our colony.",
+  "2": "Ek cheez ke liye 'there is', aur jo cheezein hum ginte nahi (water, milk, rice, money, traffic) unke liye bhi there is. Ek se zyada cheezon ke liye 'there are'. There is a lot of traffic. There are many cars.",
+  "3": "Ek cheez ya na ginne wali cheez ke liye There is / There's lagao: a bus, an ATM, some milk. There is an ATM near the station.",
+  "4": "Ek se zyada cheezon ke liye There are lagao: two buses, many people, some chairs. There are thirty students in my class.",
+  "5": "'Nahi' kehna ho to 'there isn't' ya 'there aren't', aksar 'any' ke saath: There isn't any milk. There aren't any seats. Poochhne ke liye dono words ki jagah badlo: 'Is there' ...? 'Are there' ...? 'How many ... are there'? Chhota jawaab: Yes, there is. No, there aren't.",
+  "6": "Poochhne ke liye Is there / Are there pehle aata hai, phir a chemist, any seats jaisi cheez: Are there any seats on the 9 o'clock bus?",
+  "7": "Past mein ek cheez (ya na ginne wali cheez) ke liye 'there was', aur ek se zyada ke liye 'there were': There was a fair in our village last week. There were many stalls.",
+  "8": "Hamare gaon ke beech mein ek bada bargad ka ped hai.",
+  "9": "Meri class mein 40 students hain.",
+  "10": "Dabbe mein bilkul cheeni nahi hai.",
+  "11": "Kya aaj shaam Shimla ke liye koi train hai?",
+  "12": "Kal raat light chali gayi thi.",
+  "13": "Hindi mein bas 'hai' bolte hain, isliye 'Is a park near my house' ya 'In my village have a school' bol dena aasaan hai. English mein 'there' se shuru karo: 'There is a park near my house.' 'There is a school in my village.'",
+  "14": "'There is' ya 'there are' ke baad wala word dekho aur gino. 'There are many people' bolo, 'There is many people' nahi. Par money, water aur traffic ke saath 'is' lagta hai: 'There is a lot of traffic.'"
+ },
+ "questions": {
+  "1": {
+   "why": "'A pressure cooker' ek cheez hai, isliye stove par uska hona batane ke liye 'there is' bolte hain.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. Pressure cooker ek hai.",
+    "C": "'have' 'there' ke saath nahi lagta. Kisi jagah kuch hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "2": {
+   "why": "'Five tomatoes' matlab ek se zyada cheezein, isliye 'there are' lagega, 'there is' nahi.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Paanch tamatar ek se zyada hain, isliye 'are' lagao.",
+    "B": "'has' 'there' ke saath nahi lagta. Kisi jagah bahut saari cheezon ke liye 'there are' lagao."
+   }
+  },
+  "3": {
+   "why": "Milk aisi cheez hai jo hum ginte nahi, isliye 'some' ke saath bhi 'there is' lagta hai.",
+   "wrong": {
+    "A": "'are' ginne wali cheezon ke liye hai, jaise two eggs. Milk gina nahi jaata, isliye 'is' lagao.",
+    "B": "'have' 'there' ke saath nahi lagta. Fridge mein milk ke liye 'there is' bolo."
+   }
+  },
+  "4": {
+   "why": "Yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein, aur sugar gini nahi jaati: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' ginne wali cheezon ke liye hai, jaise eggs. Sugar ke saath 'Is there' lagta hai.",
+    "C": "'There is' seedhe sentence ka order hai. Sawaal ke liye dono ki jagah badlo: 'Is there'."
+   }
+  },
+  "5": {
+   "why": "'Three types' matlab ek se zyada, isliye 'is' ko 'are' banna hoga: 'there are three types'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "B": "'three' theek hai: yeh batata hai kitne. Three ek se zyada hai, isliye 'is' ko check karo.",
+    "C": "'dal' theek hai: yeh batata hai kaun se types. 'There' ke baad wala word dekho."
+   }
+  },
+  "6": {
+   "why": "Eggs gine jaate hain, aur yahan ek bhi nahi hai, isliye 'not' ke liye 'there aren't' lagega.",
+   "wrong": {
+    "A": "'isn't' ek cheez ya na ginne wali cheez ke liye hai. Eggs gine jaate hain, isliye 'aren't' lagao.",
+    "C": "'don't' 'there' ke saath nahi lagta. 'isn't' ya 'aren't' lagao; eggs ke saath 'aren't'."
+   }
+  },
+  "7": {
+   "why": "Kisi jagah kuch hai, yeh batane ke liye 'there' se shuru karo. Ek almirah ke saath 'is': 'there is'.",
+   "wrong": {
+    "A": "Hindi mein 'hai' se kaam chal jaata hai, par English mein yahan 'have' nahi, 'there is' chahiye.",
+    "B": "'has' 'there' ke saath nahi lagta. Kisi jagah ek cheez ke liye 'there is' lagao.",
+    "D": "'are' ek se zyada ke liye hai. 'A big steel almirah' ek cheez hai."
+   }
+  },
+  "8": {
+   "why": "'Waited' past dikhata hai, aur 'a lot of people' ek se zyada log hain, isliye 'there were' lagega.",
+   "wrong": {
+    "A": "'are' abhi ke liye hai. 'Waited' batata hai ki yeh past mein hua.",
+    "B": "'was' past hai, par ek cheez ke liye. People bahut saare hain, isliye 'were' lagao."
+   }
+  },
+  "9": {
+   "why": "'A new update' ek cheez hai, isliye uska abhi hona batane ke liye 'there is' bolte hain.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. 'A new update' ek hai.",
+    "C": "'have' 'there' ke saath nahi lagta. Koi cheez hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "10": {
+   "why": "'More than fifty apps' matlab bahut saari cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Fifty apps bahut saare hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. 'there are' bolo, ya 'My phone has fifty apps'."
+   }
+  },
+  "11": {
+   "why": "'A charger' ek cheez hai, isliye 'are' ko 'is' banna hoga: 'there is a charger'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "C": "'charger' theek hai, aur 'a charger' ek cheez hai. To 'a charger' se pehle wala word check karo.",
+    "D": "'desk' theek hai: yeh batata hai kahan. 'There' ke baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "Wi-Fi gina nahi jaata, aur yeh sawaal hai, isliye poochhenge: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' ginne wali cheezon ke liye hai, jaise computers. Wi-Fi ke saath 'Is there'.",
+    "C": "'Has there' se yeh nahi poochha jaata ki kisi jagah kuch hai ya nahi. 'Is there' poochho."
+   }
+  },
+  "13": {
+   "why": "Storage space gina nahi jaata, isliye 'not' ke liye 'there isn't' lagega.",
+   "wrong": {
+    "A": "'aren't' ginne wali cheezon ke liye hai, jaise apps. Storage ke saath 'isn't'.",
+    "B": "'hasn't' 'there' ke baad aise nahi aata. 'Not' ke liye 'isn't' ya 'aren't' lagao."
+   }
+  },
+  "14": {
+   "why": "'How many' wale sawaal mein 'are' ko 'there' se pehle rakho: 'are there'. Photos ek se zyada hain.",
+   "wrong": {
+    "A": "'there are' seedhe sentence ka order hai. Sawaal mein dono ki jagah badlo: 'are there'.",
+    "C": "'is there' ek cheez ke liye hai. 'How many photos' ek se zyada ke baare mein poochhta hai."
+   }
+  },
+  "15": {
+   "why": "'Many fake messages' matlab ek se zyada, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. 'Many messages' ek se zyada hain, isliye 'are' lagao.",
+    "B": "'have' 'there' ke saath nahi lagta. Cheezein hain, yeh batane ke liye 'there are' lagao."
+   }
+  },
+  "16": {
+   "why": "'Two years ago' past dikhata hai, aur internet gina nahi jaata, isliye 'there was' lagega.",
+   "wrong": {
+    "B": "'is' abhi ke liye hai. 'Two years ago' past dikhata hai.",
+    "C": "'were' past hai, par ek se zyada cheezon ke liye. Internet gina nahi jaata, isliye 'was' lagao."
+   }
+  },
+  "17": {
+   "why": "'Three people' matlab ek se zyada, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ya ek insaan ke liye hai. Teen log ek se zyada hain.",
+    "C": "'have' 'there' ke saath nahi lagta. Kisi jagah logon ke liye 'there are' lagao."
+   }
+  },
+  "18": {
+   "why": "'A short written test' ek cheez hai, isliye 'there is' lagega.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. 'A test' ek hai.",
+    "C": "'has' 'there' ke saath nahi lagta. Koi cheez hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "19": {
+   "why": "'Two rounds' matlab ek se zyada, isliye 'is' ko 'are' banna hoga: 'there are two rounds'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "B": "'two' theek hai: yeh batata hai kitne. Two ek se zyada hai, isliye 'is' ko check karo.",
+    "C": "'rounds' theek hai, ek se zyada ke liye '-s' laga hai. 'There' ke baad wala word check karo."
+   }
+  },
+  "20": {
+   "why": "'Yesterday's interview' past dikhata hai, aur many questions ek se zyada hain, isliye 'there were' lagega.",
+   "wrong": {
+    "A": "'was' past hai, par ek cheez ke liye. Many questions ke saath 'were'.",
+    "B": "'are' abhi ke liye hai. 'Yesterday's interview' past dikhata hai."
+   }
+  },
+  "21": {
+   "why": "Vacancies ek se zyada hain, aur yeh sawaal hai, isliye poochhenge: 'Are there'.",
+   "wrong": {
+    "A": "'Is there' ek cheez ke liye hai. Vacancies ek se zyada hain, isliye 'Are there' lagao.",
+    "C": "'Have' se yeh nahi poochh sakte ki koi cheez hai ya nahi. Sawaal 'Are there' se shuru karo."
+   }
+  },
+  "22": {
+   "why": "Competition gina nahi jaata, isliye 'a lot of competition' ke saath bhi 'there is' lagta hai.",
+   "wrong": {
+    "A": "'are' ginne wali cheezon ke liye hai. Competition gina nahi jaata, isliye 'is' lagao.",
+    "C": "'have' 'there' ke saath nahi lagta. Koi cheez hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "23": {
+   "why": "Chhote jawaab mein sawaal ke words dohrate hain: 'Is there' ...? No, 'there isn't'.",
+   "wrong": {
+    "A": "'it isn't' kisi aisi cheez ki baat karta hai jo pehle se pata hai. Sawaal 'Is there' tha, to jawaab 'there' se do.",
+    "B": "'there aren't' ek se zyada ke liye hai. Sawaal ek gap ke baare mein tha."
+   }
+  },
+  "24": {
+   "why": "'Many chances' ek se zyada hain, isliye past mein 'was' ko 'were' banna hoga: 'there were'.",
+   "wrong": {
+    "A": "'company' theek hai: yeh batata hai kahan. 'there' ke baad wala word dekho.",
+    "B": "'there' theek hai: koi cheez thi, yeh batane ke liye yeh chahiye. Uske baad wala word check karo.",
+    "D": "'chances' theek hai, ek se zyada ke liye '-s' laga hai. To 'many' se pehle wala word check karo."
+   }
+  },
+  "25": {
+   "why": "'Eight planets' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. Aath planets ek se zyada hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. Bahut saari cheezein hain, yeh batane ke liye 'there are' lagao."
+   }
+  },
+  "26": {
+   "why": "Water vapour gina nahi jaata, isliye 'a lot of water vapour' ke saath 'there is' lagta hai.",
+   "wrong": {
+    "B": "'are' ginne wali cheezon ke liye hai. Water vapour gina nahi jaata, isliye 'is' lagao.",
+    "C": "'have' 'there' ke saath nahi lagta. Hawa mein kuch hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "27": {
+   "why": "'206 bones' matlab ek se zyada, isliye 'is' ko 'are' banna hoga: 'there are 206 bones'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "C": "'bones' theek hai, ek se zyada ke liye '-s' laga hai. To '206' se pehle wala word check karo.",
+    "D": "'body' theek hai: yeh batata hai bones kahan hain. 'There' ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "Air gini nahi jaati, isliye 'there is' lagega. 'No' mein pehle se 'not' ka matlab hai: 'there is no air'.",
+   "wrong": {
+    "A": "'isn't' ke saath 'no' lagane se do baar 'not' ho jaata hai. 'there is no air' bolo ya 'there isn't any air'.",
+    "B": "'are' ginne wali cheezon ke liye hai. Air gini nahi jaati, isliye 'is' lagao."
+   }
+  },
+  "29": {
+   "why": "Life gini nahi jaati, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "A": "'Are there' ginne wali cheezon ke liye hai, jaise planets. Life ke saath 'Is there'.",
+    "C": "'There is' seedhe sentence ka order hai. Sawaal ke liye dono ki jagah badlo: 'Is there'."
+   }
+  },
+  "30": {
+   "why": "'Millions of years ago' past dikhata hai, aur dinosaurs bahut saare the, isliye 'there were' lagega.",
+   "wrong": {
+    "A": "'are' abhi ke liye hai. 'Millions of years ago' past dikhata hai.",
+    "C": "'was' past hai, par ek cheez ke liye. Dinosaurs bahut saare the, isliye 'were' lagao."
+   }
+  },
+  "31": {
+   "why": "'How many' wale sawaal mein 'are there' se pehle aata hai, aur moons ek se zyada hain: 'are' 'there'.",
+   "wrong": {
+    "B": "'there are' seedhe sentence ka order hai. Sawaal mein dono ki jagah badlo: 'are there'.",
+    "C": "'is' ek cheez ke liye hai. 'How many moons' ek se zyada ke baare mein poochhta hai.",
+    "D": "'have' yahan 'there' ke saath nahi lagta. 'are there' se poochho."
+   }
+  },
+  "32": {
+   "why": "Salt gina nahi jaata, isliye 'a lot of salt' ke saath 'is' lagega: 'there is a lot of salt'.",
+   "wrong": {
+    "B": "'lot' theek hai: 'a lot of' badi maatra batata hai. 'There' ke baad wala word check karo.",
+    "C": "'salt' theek hai, par salt gina nahi jaata. To 'There' ke baad wala word check karo.",
+    "D": "'drink' theek hai: 'can't' ke baad simple form hi aata hai. 'are' ko dekho."
+   }
+  },
+  "33": {
+   "why": "'Eleven players' matlab ek se zyada log, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ya ek insaan ke liye hai. Gyarah players ek se zyada hain.",
+    "B": "'has' 'there' ke saath nahi lagta. 'there are' bolo, ya 'A team has eleven players'."
+   }
+  },
+  "34": {
+   "why": "'Six balls' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. Chhe balls ek se zyada hain, isliye 'are' lagao.",
+    "C": "'have' 'there' ke saath nahi lagta. Bahut saari cheezon ke liye 'there are' lagao."
+   }
+  },
+  "35": {
+   "why": "'A practice match' ek cheez hai, isliye 'there is' lagega.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. 'A practice match' ek hai.",
+    "C": "'have' 'there' ke saath nahi lagta. Koi cheez hogi, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "36": {
+   "why": "Tickets ek se zyada hain, aur yeh sawaal hai, isliye 'are' pehle aur 'there' baad mein: 'Are there'.",
+   "wrong": {
+    "A": "'Is there' ek cheez ke liye hai. Tickets ek se zyada hain, isliye 'Are there' lagao.",
+    "B": "'There are' seedhe sentence ka order hai. Sawaal ke liye dono ki jagah badlo: 'Are there'."
+   }
+  },
+  "37": {
+   "why": "'Four sixes' ek se zyada hain, aur yesterday past hai, isliye 'was' ko 'were' banna hoga.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "B": "'sixes' theek hai, ek se zyada ke liye '-es' laga hai. To 'four' se pehle wala word check karo.",
+    "C": "'over' theek hai: yeh batata hai kab. 'There' ke baad wala word dekho."
+   }
+  },
+  "38": {
+   "why": "'Was played' past dikhata hai, aur rain gini nahi jaati, isliye 'not' ke liye 'there wasn't' lagega.",
+   "wrong": {
+    "B": "'weren't' ek se zyada cheezon ke liye hai. Rain gini nahi jaati, isliye 'wasn't' lagao.",
+    "C": "'isn't' abhi ke liye hai. 'Was played' batata hai ki yeh past mein hua."
+   }
+  },
+  "39": {
+   "why": "Chhote yes jawaab mein sawaal ke words dohrate hain: 'Is there' ...? Yes, 'there is'. Aakhir mein chhota mat karo.",
+   "wrong": {
+    "A": "'there's' short form hai, par chhota jawaab isse khatam nahi ho sakta. Poora 'there is' bolo.",
+    "C": "'it is' kisi aisi cheez ki baat karta hai jo pehle se pata hai. Sawaal 'Is there' tha, to jawaab 'there' se do."
+   }
+  },
+  "40": {
+   "why": "'Was bowled' past dikhata hai, aur noise gini nahi jaati, isliye 'there was' lagega.",
+   "wrong": {
+    "A": "'were' ek se zyada cheezon ke liye hai. Noise gini nahi jaati, isliye 'was' lagao.",
+    "B": "'are' abhi ke liye hai. 'Was bowled' batata hai ki yeh past mein hua."
+   }
+  },
+  "41": {
+   "why": "'A canteen' ek jagah hai, isliye woh kahan hai yeh batane ke liye 'there is' lagega.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. 'A canteen' ek hai.",
+    "C": "'have' 'there' ke saath nahi lagta. Kisi jagah kuch hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "42": {
+   "why": "'Forty students' matlab ek se zyada log, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ya ek insaan ke liye hai. Chaalees students bahut hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. 'there are' bolo, ya 'Our class has forty students'."
+   }
+  },
+  "43": {
+   "why": "'A big library' ek cheez hai, isliye 'are' ko 'is' banna hoga: 'there is a big library'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "C": "'big' theek hai: yeh library ke baare mein batata hai. 'There' ke baad wala word check karo.",
+    "D": "'floor' theek hai: yeh batata hai kahan. 'There' ke baad wala word dekho."
+   }
+  },
+  "44": {
+   "why": "Fans gine jaate hain, aur yahan ek bhi nahi hai, isliye 'not' ke liye 'there aren't' lagega.",
+   "wrong": {
+    "A": "'isn't' ek cheez ya na ginne wali cheez ke liye hai. Fans gine jaate hain, isliye 'aren't' lagao.",
+    "B": "'don't' 'there' ke saath nahi lagta. 'isn't' ya 'aren't' lagao; fans ke saath 'aren't'."
+   }
+  },
+  "45": {
+   "why": "'A fest' ek cheez hai, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' ek se zyada cheezon ke liye hai. 'A fest' ek hai.",
+    "C": "'Does' 'there' ke saath nahi lagta. Koi cheez hai ya nahi, yeh poochhne ke liye 'Is there' lagao."
+   }
+  },
+  "46": {
+   "why": "'Last week' past dikhata hai, aur 'a quiz' ek cheez hai, isliye 'there was' lagega.",
+   "wrong": {
+    "A": "'is' abhi ke liye hai. 'Last week' past dikhata hai.",
+    "C": "'were' past hai, par ek se zyada cheezon ke liye. 'A quiz' ek hai."
+   }
+  },
+  "47": {
+   "why": "English mein homework gina nahi jaata, isliye uspar '-s' nahi lagta aur 'there is' aata hai.",
+   "wrong": {
+    "A": "'are' ginne wali cheezon ke liye hai. Homework gina nahi jaata, isliye 'is' lagao.",
+    "B": "'homeworks' jaisa koi word nahi hai: homework ka plural nahi hota. homework ke saath 'is' lagao."
+   }
+  },
+  "48": {
+   "why": "Yahan time gina nahi jaata, aur yeh 'How much' wala sawaal hai, isliye 'is' 'there' se pehle aata hai.",
+   "wrong": {
+    "B": "'are there' ginne wali cheezon ke liye hai. Yahan time gina nahi jaata, isliye 'is' lagao.",
+    "C": "'there is' seedhe sentence ka order hai. Sawaal mein dono ki jagah badlo: 'is there'."
+   }
+  },
+  "49": {
+   "why": "'Yesterday' past ka time hai, aur 'there was', 'there is' ka past hai.",
+   "wrong": {
+    "A": "'There is' aur 'today' abhi ki baat karte hain, past ki nahi.",
+    "C": "'There are' aur 'today' abhi ki baat karte hain, past ki nahi."
+   }
+  },
+  "50": {
+   "why": "'Two printers' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Do printers ek se zyada hain, isliye 'are' lagao.",
+    "B": "'has' 'there' ke saath nahi lagta. Kisi jagah bahut saari cheezon ke liye 'there are' lagao."
+   }
+  },
+  "51": {
+   "why": "'Five new people' matlab ek se zyada, isliye 'is' ko 'are' banna hoga: 'there are five'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "B": "'five' theek hai: yeh batata hai kitne. Five ek se zyada hai, isliye 'is' ko check karo.",
+    "C": "'team' theek hai: yeh batata hai kahan. 'There' ke baad wala word dekho."
+   }
+  },
+  "52": {
+   "why": "Parking gini nahi jaati, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' ginne wali cheezon ke liye hai, jaise cars. Parking ke saath 'Is there'.",
+    "C": "'There is' seedhe sentence ka order hai. Sawaal ke liye dono ki jagah badlo: 'Is there'."
+   }
+  },
+  "53": {
+   "why": "Emails gine jaate hain, aur yahan ek bhi nahi hai, isliye 'not' ke liye 'there aren't' lagega.",
+   "wrong": {
+    "A": "'isn't' ek cheez ya na ginne wali cheez ke liye hai. Emails gine jaate hain, isliye 'aren't' lagao.",
+    "C": "'doesn't' 'there' ke saath nahi lagta. 'isn't' ya 'aren't' lagao; emails ke saath 'aren't'."
+   }
+  },
+  "54": {
+   "why": "'Yesterday' past dikhata hai, aur work gina nahi jaata, isliye 'there was' lagega.",
+   "wrong": {
+    "A": "'is' abhi ke liye hai. 'Yesterday' aur 'stayed' past dikhate hain.",
+    "B": "'were' ek se zyada cheezon ke liye hai. Work gina nahi jaata, isliye 'was' lagao."
+   }
+  },
+  "55": {
+   "why": "English mein information gini nahi jaati, isliye uspar '-s' nahi lagta aur 'there is' aata hai.",
+   "wrong": {
+    "B": "'informations' jaisa koi word nahi hai: information ka plural nahi hota. information ke saath 'is' lagao.",
+    "C": "'are' ginne wali cheezon ke liye hai. Information gini nahi jaati, isliye 'is' lagao."
+   }
+  },
+  "56": {
+   "why": "Chhote jawaab mein sawaal ke words dohrate hain: 'Are there' ...? No, 'there aren't'.",
+   "wrong": {
+    "B": "'there isn't' ek cheez ke liye hai. Sawaal rooms ke baare mein tha, jo ek se zyada hain.",
+    "C": "'aren't there' sawaal ka order hai. Jawaab mein 'there' pehle aata hai."
+   }
+  },
+  "57": {
+   "why": "'A new Marathi film' ek cheez hai, isliye 'there is' lagega.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. 'A new film' ek hai.",
+    "B": "'have' 'there' ke saath nahi lagta. Koi film lagi hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "58": {
+   "why": "'Six songs' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Chhe songs ek se zyada hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. 'there are' bolo, ya 'This film has six songs'."
+   }
+  },
+  "59": {
+   "why": "'A long queue' ek cheez hai, isliye 'are' ko 'is' banna hoga: 'there is a long queue'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "C": "'long' theek hai: yeh queue ke baare mein batata hai. 'There' ke baad wala word check karo.",
+    "D": "'cinema' theek hai: yeh batata hai kahan. 'There' ke baad wala word dekho."
+   }
+  },
+  "60": {
+   "why": "Shows ek se zyada hain, aur yeh sawaal hai, isliye 'are' pehle aur 'there' baad mein: 'Are there'.",
+   "wrong": {
+    "B": "'Is there' ek cheez ke liye hai. Comedy shows ek se zyada hain.",
+    "C": "'There are' seedhe sentence ka order hai. Sawaal ke liye dono ki jagah badlo: 'Are there'."
+   }
+  },
+  "61": {
+   "why": "'Couldn't' past dikhata hai, aur subtitles ek se zyada hain, isliye 'not' ke liye 'there weren't' lagega.",
+   "wrong": {
+    "A": "'wasn't' ek cheez ke liye hai. Subtitles ek se zyada hain, isliye 'weren't' lagao.",
+    "B": "'aren't' abhi ke liye hai. 'Couldn't' batata hai ki yeh past mein hua."
+   }
+  },
+  "62": {
+   "why": "'A cinema' ek cheez hai, isliye 'not' ke liye 'there isn't' lagega. Matlab town mein cinema nahi hai.",
+   "wrong": {
+    "A": "'aren't' ek se zyada cheezon ke liye hai. 'A cinema' ek hai, isliye 'isn't' lagao.",
+    "C": "'It isn't a cinema' kisi jaani-pehchaani building ki baat karta hai ki woh cinema nahi hai."
+   }
+  },
+  "63": {
+   "why": "Songs gine jaate hain, aur bahut saare hain, isliye 'a lot of songs' ke saath 'there are' lagega.",
+   "wrong": {
+    "A": "'a lot of' ke saath agla word dekho. Songs bahut saare hain, isliye 'are' lagao.",
+    "C": "'have' 'there' ke saath nahi lagta. Bahut saari cheezon ke liye 'there are' lagao."
+   }
+  },
+  "64": {
+   "why": "'Many people' ek se zyada hain, isliye past ke sawaal mein 'Was there' nahi, 'Were there' chahiye.",
+   "wrong": {
+    "B": "'many' theek hai: yeh people ke saath jaata hai. People bahut saare hain, isliye pehla word check karo.",
+    "C": "'people' theek hai, iska matlab ek se zyada log. Pehla word dekho.",
+    "D": "'night' theek hai: 'last night' past dikhata hai. Pehla word dekho."
+   }
+  },
+  "65": {
+   "why": "'A big map' ek cheez hai, isliye woh kahan hai yeh batane ke liye 'there is' lagega.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. 'A big map' ek hai.",
+    "B": "'have' 'there' ke saath nahi lagta. Kisi jagah kuch hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "66": {
+   "why": "'Many hotels' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. Many hotels ek se zyada hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. Kisi jagah bahut saari cheezon ke liye 'there are' lagao."
+   }
+  },
+  "67": {
+   "why": "'Two buses' matlab ek se zyada, isliye 'is' ko 'are' banna hoga: 'there are two buses'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "B": "'buses' theek hai, ek se zyada ke liye '-es' laga hai. To 'two' se pehle wala word check karo.",
+    "C": "'morning' theek hai: yeh batata hai kab. 'There' ke baad wala word dekho."
+   }
+  },
+  "68": {
+   "why": "'A toilet' ek cheez hai, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' ek se zyada cheezon ke liye hai. 'A toilet' ek hai.",
+    "C": "'Has there' se yeh nahi poochha jaata ki kisi jagah kuch hai ya nahi. 'Is there' poochho."
+   }
+  },
+  "69": {
+   "why": "'Took' past dikhata hai, aur seats ek se zyada hain, isliye 'not' ke liye 'there weren't' lagega.",
+   "wrong": {
+    "A": "'wasn't' ek cheez ke liye hai. Seats ek se zyada hain, isliye 'weren't' lagao.",
+    "B": "'aren't' abhi ke liye hai. 'Took' batata hai ki yeh past mein hua."
+   }
+  },
+  "70": {
+   "why": "'Last December' past dikhata hai, aur snow gini nahi jaati, isliye 'there was' lagega.",
+   "wrong": {
+    "A": "'were' ek se zyada cheezon ke liye hai. Snow gini nahi jaati, isliye 'was' lagao.",
+    "C": "'is' abhi ke liye hai. 'Last December' past dikhata hai."
+   }
+  },
+  "71": {
+   "why": "Kisi jagah cheezein hain, yeh batane ke liye 'there' se shuru karo, aur many ashrams ke saath 'are': 'there are'.",
+   "wrong": {
+    "A": "Hindi mein 'hain' se kaam chal jaata hai, par English mein yahan 'have' nahi, 'there are' chahiye.",
+    "B": "'have' 'there' ke saath nahi lagta. Kisi jagah bahut saari cheezon ke liye 'there are' lagao.",
+    "D": "'is' ek cheez ke liye hai. 'Many ashrams' ek se zyada hain, isliye 'are' lagao."
+   }
+  },
+  "72": {
+   "why": "'How many' wale sawaal mein 'are there' se pehle aata hai, aur stops ek se zyada hain: 'are' 'there'.",
+   "wrong": {
+    "B": "'is there' ek cheez ke liye hai. 'How many stops' ek se zyada ke baare mein poochhta hai.",
+    "C": "'there are' seedhe sentence ka order hai. Sawaal mein dono ki jagah badlo: 'are there'."
+   }
+  },
+  "73": {
+   "why": "'An ATM' ek cheez hai, isliye woh kahan hai yeh batane ke liye 'there is' lagega.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. 'An ATM' ek hai.",
+    "B": "'has' 'there' ke saath nahi lagta. Kisi jagah kuch hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "74": {
+   "why": "'Ten shops' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Das shops ek se zyada hain, isliye 'are' lagao.",
+    "C": "'have' 'there' ke saath nahi lagta. 'there are' bolo, ya 'This market has ten shops'."
+   }
+  },
+  "75": {
+   "why": "'A big sale' ek cheez hai, isliye 'are' ko 'is' banna hoga: 'there is a big sale'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "C": "'sale' theek hai, aur 'a big sale' ek cheez hai. To 'There' ke baad wala word check karo.",
+    "D": "'weekend' theek hai: yeh batata hai kab. 'There' ke baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "Money gina nahi jaata, isliye 'not' ke liye 'there isn't' lagega, chahe rupees ki baat ho.",
+   "wrong": {
+    "B": "'aren't' ginne wali cheezon ke liye hai. Money gina nahi jaata, isliye 'isn't' lagao.",
+    "C": "'don't' 'there' ke saath nahi lagta. 'isn't' ya 'aren't' lagao; money ke saath 'isn't'."
+   }
+  },
+  "77": {
+   "why": "Yahan 'Discount' gina nahi ja raha, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "A": "'Are there' ek se zyada cheezon ke liye hai, jaise discounts. 'Any discount' ke saath 'Is there'.",
+    "B": "'There is' seedhe sentence ka order hai. Sawaal ke liye dono ki jagah badlo: 'Is there'."
+   }
+  },
+  "78": {
+   "why": "'Last Diwali' past dikhata hai, aur offers ek se zyada hain, isliye 'there were' lagega.",
+   "wrong": {
+    "A": "'was' past hai, par ek cheez ke liye. Offers ek se zyada hain, isliye 'were' lagao.",
+    "C": "'are' abhi ke liye hai. 'Last Diwali' past dikhata hai."
+   }
+  },
+  "79": {
+   "why": "Money gina nahi jaata, isliye 'a little money' ke saath 'there is' lagega.",
+   "wrong": {
+    "B": "'are' ginne wali cheezon ke liye hai. Money gina nahi jaata, isliye 'is' lagao.",
+    "C": "'have' 'there' ke saath nahi lagta. Kuch bacha hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "80": {
+   "why": "Shops ek se zyada hain, isliye 'not' ke liye 'aren't' lagega: 'there aren't any good shops'.",
+   "wrong": {
+    "B": "'any' theek hai: yeh 'not' ke saath jaata hai. 'There' ke baad wala word check karo.",
+    "C": "'good' theek hai: yeh shops ke baare mein batata hai. 'Not' wala word dekho.",
+    "D": "'shops' theek hai, ek se zyada ke liye '-s' laga hai. To 'not' wala word check karo."
+   }
+  },
+  "81": {
+   "why": "'A yoga class' ek cheez hai, isliye 'there is' lagega.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. 'A yoga class' ek hai.",
+    "B": "'have' 'there' ke saath nahi lagta. Kisi jagah kuch hota hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "82": {
+   "why": "'Many vitamins' matlab ek se zyada cheezein, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Many vitamins ek se zyada hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. Bahut saari cheezon ke liye 'there are' lagao."
+   }
+  },
+  "83": {
+   "why": "'Three doctors' matlab ek se zyada log, isliye 'is' ko 'are' banna hoga: 'there are three doctors'.",
+   "wrong": {
+    "A": "'There' theek hai: isse sentence shuru hota hai. Uske baad wala word dekho.",
+    "B": "'doctors' theek hai, ek se zyada ke liye '-s' laga hai. To 'three' se pehle wala word check karo.",
+    "C": "'clinic' theek hai: yeh batata hai kahan. 'There' ke baad wala word dekho."
+   }
+  },
+  "84": {
+   "why": "'A gym' ek cheez hai, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "B": "'Are there' ek se zyada cheezon ke liye hai. 'A gym' ek hai.",
+    "C": "'Have' 'there' ke saath nahi lagta. Kisi jagah kuch hai ya nahi, yeh poochhne ke liye 'Is there' lagao."
+   }
+  },
+  "85": {
+   "why": "Sugar aisi cheez hai jo hum ginte nahi, isliye 'not' ke liye 'there isn't' lagega: 'there isn't any sugar'.",
+   "wrong": {
+    "A": "'aren't' ginne wali cheezon ke liye hai. Sugar gini nahi jaati, isliye 'isn't' lagao.",
+    "B": "'don't' 'there' ke saath nahi lagta. 'isn't' ya 'aren't' lagao; sugar ke saath 'isn't'."
+   }
+  },
+  "86": {
+   "why": "'Last Sunday' past dikhata hai, aur 'a lot of people' ek se zyada hain, isliye 'there were' lagega.",
+   "wrong": {
+    "A": "'was' past hai, par ek cheez ke liye. People bahut saare hain, isliye 'were' lagao.",
+    "C": "'are' abhi ke liye hai. 'Last Sunday' past dikhata hai."
+   }
+  },
+  "87": {
+   "why": "Salt gina nahi jaata, isliye uske saath 'there is' aur 'much' lagta hai, 'many' nahi.",
+   "wrong": {
+    "B": "'are' ginne wali cheezon ke liye hai. Salt gina nahi jaata, isliye 'is' lagao.",
+    "C": "'many' aur 'are' ginne wali cheezon ke liye hain. Salt ke saath 'is' aur 'much'."
+   }
+  },
+  "88": {
+   "why": "Chhote yes jawaab mein sawaal ke words dohrate hain: 'Is there' ...? Yes, 'there is'.",
+   "wrong": {
+    "A": "'there are' ek se zyada cheezon ke liye hai. Sawaal pain ke baare mein 'Is there' tha.",
+    "B": "'it has' se 'Is there' ka jawaab nahi banta. Sawaal ke words dohrao: 'there is'."
+   }
+  },
+  "89": {
+   "why": "'A big banyan tree' ek cheez hai, isliye woh kahan hai yeh batane ke liye 'there is' lagega.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. 'A big banyan tree' ek hai.",
+    "C": "'have' 'there' ke saath nahi lagta. Kisi jagah kuch hai, yeh batane ke liye 'there is' lagao."
+   }
+  },
+  "90": {
+   "why": "'Many buffaloes' matlab ek se zyada jaanwar, isliye 'there are' lagega.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Many buffaloes ek se zyada hain, isliye 'are' lagao.",
+    "C": "'has' 'there' ke saath nahi lagta. 'there are' bolo, ya 'My uncle's shed has many buffaloes'."
+   }
+  },
+  "91": {
+   "why": "Hindi mein 'hai' bolte hain, par kisi jagah kuch hai yeh batane ke liye English mein 'have' nahi, 'there is' lagta hai.",
+   "wrong": {
+    "A": "'In' theek hai: 'In my village' batata hai kahan. Action word dekho.",
+    "B": "'village' theek hai: yeh jagah hai. 'have' ko check karo.",
+    "D": "'school' theek hai: yahi cheez gaon mein hai. 'have' ko dekho."
+   }
+  },
+  "92": {
+   "why": "Water gina nahi jaata, aur yeh sawaal hai, isliye 'is' pehle aur 'there' baad mein: 'Is there'.",
+   "wrong": {
+    "A": "'Are there' ginne wali cheezon ke liye hai. Water gina nahi jaata, isliye 'Is there' lagao.",
+    "B": "'have' 'there' ke saath nahi lagta. Koi cheez hai ya nahi, yeh poochhne ke liye 'Is there' lagao."
+   }
+  },
+  "93": {
+   "why": "'Twenty years ago' past dikhata hai, aur tractors ek se zyada hain, isliye 'not' ke liye 'there weren't' lagega.",
+   "wrong": {
+    "B": "'wasn't' ek cheez ke liye hai. Tractors ek se zyada hain, isliye 'weren't' lagao.",
+    "C": "'aren't' abhi ke liye hai. 'Twenty years ago' past dikhata hai."
+   }
+  },
+  "94": {
+   "why": "'Last year' past dikhata hai, aur rain gini nahi jaati, isliye 'there was' lagega.",
+   "wrong": {
+    "B": "'were' ek se zyada cheezon ke liye hai. Rain gini nahi jaati, isliye 'was' lagao.",
+    "C": "'is' abhi ke liye hai. 'Last year' past dikhata hai."
+   }
+  },
+  "95": {
+   "why": "Koi cheez hoti hai ya hai, yeh batane ke liye 'there' se shuru karo, aur 'a fair' ek cheez hai: 'there is'.",
+   "wrong": {
+    "A": "Hindi mein 'mela hai' se shuru kar sakte hain, par English mein 'is' se pehle 'there' chahiye.",
+    "B": "'are' ek se zyada cheezon ke liye hai. 'A fair' ek hai, isliye 'is' lagao."
+   }
+  },
+  "96": {
+   "why": "'Now' present dikhata hai, aur 'How many' wale sawaal mein 'are there' se pehle aata hai: 'are' 'there'.",
+   "wrong": {
+    "A": "'there are' seedhe sentence ka order hai. Sawaal mein dono ki jagah badlo: 'are there'.",
+    "C": "'were there' past hai. 'Now' present ke baare mein poochhta hai."
+   }
+  }
+ }
+}

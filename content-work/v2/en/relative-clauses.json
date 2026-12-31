@@ -1,0 +1,1769 @@
+{
+ "id": "relative-clauses",
+ "topic": {
+  "title": "Who, Which, That, Where",
+  "summary": "Adding information: the girl who won, the bus that goes to Pune"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'who', 'which', 'that', 'where' or 'whose' to add information and say exactly which person, thing or place you mean. Two short ideas become one: The girl won the quiz. She is my cousin. → The girl who won the quiz is my cousin."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'who' for people and 'which' for things. 'That' works for both people and things. Use 'where' for a place where something happens (the shop where we buy rice), and 'whose' to say whose something is (the boy whose father is a pilot)."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "the girl / my friend / the doctor + who + won, lives, teaches → The girl who won the quiz is my cousin."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "the bus / the phone / the film + which or that + goes, costs, I bought → The bus that goes to Pune leaves at six."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "the village / the shop / the hotel + where + I was born, we stayed → This is the village where I was born."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "'Who', 'which' and 'that' already stand for the person or thing, so don't add 'him', 'her', 'it' or 'them' again: the phone which I bought, not the phone which I bought it. And don't use 'what' here: the phone that I bought, not the phone what I bought."
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "When the extra part only adds information about someone or something already clear (my mother, Mumbai), put commas around it and use 'who' or 'which', never 'that': My mother, who is a nurse, works at night."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "The girl who won the quiz is my cousin."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "This is the bus that goes to Pune."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Pune is the city where my sister studies."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I have a friend whose father is a pilot."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "My grandfather, who is 80, still walks every morning."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Which' is only for things. Don't say 'the man which sells chai'. Say 'the man who sells chai'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "For a place where something happens, use 'where': say 'the village where I was born', not 'the village which I was born'. But a place you visit or see takes 'which': the fort which we visited."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The woman ___ runs this dhaba is from Punjab.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": "A",
+   "why": "The woman is a person, so we use 'who' to say which woman: the woman who runs this dhaba.",
+   "wrong": {
+    "B": "'which' is for things. The woman is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "This is the pressure cooker ___ my mother bought in the Diwali sale.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The pressure cooker is a thing, so we use 'which' to say which cooker we mean.",
+   "wrong": {
+    "A": "'who' is for people. A pressure cooker is a thing, so use 'which'.",
+    "C": "'where' is for places. The cooker is a thing that was bought: 'which'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Do you know a shop ___ we can buy fresh paneer?",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "C",
+   "why": "A shop is a place, and we buy paneer there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "B": "'who' is for people. A shop is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The dal which my aunt made it was very tasty.",
+   "options": [
+    "which",
+    "aunt",
+    "it",
+    "tasty"
+   ],
+   "answer": "C",
+   "why": "'Which' already stands for the dal, so 'it' is extra. Say: the dal which my aunt made was very tasty.",
+   "wrong": {
+    "A": "'which' is fine: dal is a thing. Look for a word that repeats the dal.",
+    "B": "'aunt' is fine: she made the dal. Look for a word that repeats the dal.",
+    "D": "'tasty' is fine: it describes the dal. Look for the extra word before was."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "I have a friend ___ father owns a sweet shop.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The father belongs to my friend, so we use 'whose' to show whose father: a friend whose father.",
+   "wrong": {
+    "A": "'who father' doesn't work. To say whose father it is, use 'whose'.",
+    "B": "'who's' means 'who is'. 'A friend who is father' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The recipe that Dadi taught me is very easy.",
+    "The recipe what Dadi taught me is very easy.",
+    "The recipe who Dadi taught me is very easy."
+   ],
+   "answer": "A",
+   "why": "A recipe is a thing, so we join it to the extra words with 'that' (or 'which'), never 'what'.",
+   "wrong": {
+    "B": "'what' can't join a thing to extra words. Say the recipe 'that' or 'which'.",
+    "C": "'who' is for people. A recipe is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "My grandmother, ___ makes the best pickles, lives in Udupi.",
+   "options": [
+    "that",
+    "who",
+    "which"
+   ],
+   "answer": "B",
+   "why": "The part between commas only adds information about my grandmother, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "C": "'which' is for things. My grandmother is a person, so use 'who'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Join the two sentences: This is the restaurant. We ate biryani there.",
+   "options": [
+    "This is the restaurant where we ate biryani.",
+    "This is the restaurant which we ate biryani.",
+    "This is the restaurant where we ate biryani there."
+   ],
+   "answer": "A",
+   "why": "'There' points to a place, so we join with 'where'. 'Where' already means 'there', so we drop it.",
+   "wrong": {
+    "B": "'which' alone loses the place idea. For a place where something happened, use 'where'.",
+    "C": "'where' already means 'there', so 'there' at the end says it twice."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Meera is the girl ___ made our college app.",
+   "options": [
+    "which",
+    "who",
+    "what"
+   ],
+   "answer": "B",
+   "why": "Meera is a person, so we use 'who' to add information about her: the girl who made the app.",
+   "wrong": {
+    "A": "'which' is for things. Meera is a person, so use 'who'.",
+    "C": "'what' can't join a person to extra words. For a person, use 'who'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I need a charger ___ works with this phone.",
+   "options": [
+    "who",
+    "where",
+    "that"
+   ],
+   "answer": "C",
+   "why": "A charger is a thing, so we join it with 'that' (or 'which'): a charger that works.",
+   "wrong": {
+    "A": "'who' is for people. A charger is a thing, so use 'that' or 'which'.",
+    "B": "'where' is for places. A charger is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This is the cyber cafe ___ I filled in my exam form.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The cyber cafe is a place, and I filled in my form there, so we use 'where'.",
+   "wrong": {
+    "B": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "C": "'who' is for people. A cyber cafe is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? The man which repaired my laptop charged only 300 rupees.",
+   "options": [
+    "man",
+    "which",
+    "repaired",
+    "rupees"
+   ],
+   "answer": "B",
+   "why": "The man is a person, so 'which' becomes 'who': the man who repaired my laptop.",
+   "wrong": {
+    "A": "'man' is fine: he is the person we talk about. Look at the joining word.",
+    "C": "'repaired' is fine: it says what he did. Check the word after 'man'.",
+    "D": "'rupees' is fine: it gives the price. Check the joining word after 'man'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Ravi uses an app ___ turns his voice notes into text.",
+   "options": [
+    "what",
+    "who",
+    "that"
+   ],
+   "answer": "C",
+   "why": "An app is a thing, so we join it with 'that' (or 'which'): an app that turns notes into text.",
+   "wrong": {
+    "A": "'what' can't join a thing to extra words. Use 'that' or 'which'.",
+    "B": "'who' is for people. An app is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The laptop which I bought it last year is already slow.",
+    "The laptop what I bought last year is already slow.",
+    "The laptop who I bought last year is already slow.",
+    "The laptop which I bought last year is already slow."
+   ],
+   "answer": "D",
+   "why": "'Which' stands for the laptop, so no extra 'it' is needed. 'What' and 'who' can't be used for a thing here.",
+   "wrong": {
+    "A": "'it' repeats the laptop. 'Which' already stands for it, so drop it.",
+    "B": "'what' can't join a thing to extra words. Use 'which' or 'that'.",
+    "C": "'who' is for people. A laptop is a thing, so use 'which' or 'that'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Ananya is a coder ___ apps are used by lakhs of farmers.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The apps belong to Ananya, so we use 'whose' to show whose apps they are.",
+   "wrong": {
+    "A": "'who apps' doesn't work. To say whose apps they are, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is apps' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "My phone, ___ is five years old, still works well.",
+   "options": [
+    "which",
+    "that",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about my phone, a thing, so we use 'which', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. For a thing, use 'which'.",
+    "C": "'who' is for people. My phone is a thing, so use 'which'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR manager ___ took my interview was very kind.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The HR manager is a person, so we use 'who' to say which manager we mean.",
+   "wrong": {
+    "A": "'which' is for things. The HR manager is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I applied for a job ___ needs good English.",
+   "options": [
+    "who",
+    "where",
+    "that"
+   ],
+   "answer": "C",
+   "why": "A job is a thing here, and it needs good English, so we join with 'that' (or 'which').",
+   "wrong": {
+    "A": "'who' is for people. A job is a thing, so use 'that' or 'which'.",
+    "B": "'where' needs a full idea after it (where I can grow). Here the job needs English: 'that'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "This is the office ___ I had my first interview.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The office is a place, and I had my interview there, so we use 'where'.",
+   "wrong": {
+    "B": "'which' alone leaves the sentence broken here. For a place where something happened, use 'where'.",
+    "C": "'who' is for people. An office is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Candidates which speak two languages have an advantage.",
+    "Candidates who speak two languages have an advantage.",
+    "Candidates what speak two languages have an advantage."
+   ],
+   "answer": "B",
+   "why": "Candidates are people, so we join them to the extra words with 'who' (or 'that').",
+   "wrong": {
+    "A": "'which' is for things. Candidates are people, so use 'who'.",
+    "C": "'what' can't join people to extra words. For people, use 'who'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? The company which I joined it last month makes solar panels.",
+   "options": [
+    "company",
+    "which",
+    "it",
+    "panels"
+   ],
+   "answer": "C",
+   "why": "'Which' already stands for the company, so 'it' is extra: the company which I joined last month.",
+   "wrong": {
+    "A": "'company' is fine: it is what we talk about. Look for a word that repeats it.",
+    "B": "'which' is fine for a company. Look for a word that repeats the company.",
+    "D": "'panels' is fine: it is what the company makes. Look for the extra word."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I want to work with a manager ___ gives clear feedback.",
+   "options": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": "A",
+   "why": "A manager is a person, and he or she gives the feedback, so we use 'who'.",
+   "wrong": {
+    "B": "'which' is for things. A manager is a person, so use 'who'.",
+    "C": "'whose' shows whose something is (whose team). Here the manager does the giving: 'who'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Ms Iyer, ___ interviewed me, asked about my final-year project.",
+   "options": [
+    "that",
+    "who",
+    "which"
+   ],
+   "answer": "B",
+   "why": "The part between commas only adds information about Ms Iyer, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "C": "'which' is for things. Ms Iyer is a person, so use 'who'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Join the two sentences: I met a candidate. Her résumé was ten pages long.",
+   "options": [
+    "I met a candidate who her résumé was ten pages long.",
+    "I met a candidate who's résumé was ten pages long.",
+    "I met a candidate whose résumé was ten pages long."
+   ],
+   "answer": "C",
+   "why": "'Her résumé' shows whose it is, so we put 'whose' in place of 'her': a candidate whose résumé.",
+   "wrong": {
+    "A": "'who her' uses two words for one job. 'Whose' already means 'her' here.",
+    "B": "'who's' means 'who is'. To show whose résumé, write 'whose'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "A scientist ___ studies the stars is called an astronomer.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": "A",
+   "why": "A scientist is a person, so we use 'who' to say which kind of scientist.",
+   "wrong": {
+    "B": "'which' is for things. A scientist is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? The Sun is a star who gives us light and heat.",
+   "options": [
+    "Sun",
+    "is",
+    "star",
+    "who"
+   ],
+   "answer": "D",
+   "why": "A star is a thing, not a person, so 'who' becomes 'which' or 'that': a star which gives us light.",
+   "wrong": {
+    "A": "'Sun' is fine: it is what we talk about. Look at the joining word.",
+    "B": "'is' is fine: the Sun is one thing. Check the joining word after 'star'.",
+    "C": "'star' is fine: the Sun is a star. Look at the word just after it."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Sriharikota is the place ___ ISRO launches its rockets.",
+   "options": [
+    "which",
+    "where",
+    "who"
+   ],
+   "answer": "B",
+   "why": "Sriharikota is a place, and ISRO launches rockets there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "C": "'who' is for people. Sriharikota is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The rocket which ISRO launched it last week carried a weather satellite.",
+   "options": [
+    "rocket",
+    "which",
+    "it",
+    "satellite"
+   ],
+   "answer": "C",
+   "why": "'Which' already stands for the rocket, so 'it' is extra: the rocket which ISRO launched last week.",
+   "wrong": {
+    "A": "'rocket' is fine: it is what we talk about. Look for a word that repeats it.",
+    "B": "'which' is fine: a rocket is a thing. Look for a word that repeats the rocket.",
+    "D": "'satellite' is fine: it is what the rocket carried. Look for the extra word."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Marie Curie was a scientist ___ work changed medicine.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The work belongs to Marie Curie, so we use 'whose' to show whose work it was.",
+   "wrong": {
+    "A": "'who work' doesn't work. To say whose work it was, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is work' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Animals that eat only plants are called herbivores.",
+    "Animals what eat only plants are called herbivores.",
+    "Animals where eat only plants are called herbivores."
+   ],
+   "answer": "A",
+   "why": "We join animals to the extra words with 'that' (or 'which'). 'What' and 'where' can't do this job.",
+   "wrong": {
+    "B": "'what' can't join a word like 'animals' to extra words. Use 'that' or 'which'.",
+    "C": "'where' is for places, and it needs a full idea after it. Use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Water, ___ boils at 100 degrees, freezes at zero degrees.",
+   "options": [
+    "that",
+    "which",
+    "who"
+   ],
+   "answer": "B",
+   "why": "The part between commas only adds information about water, a thing, so we use 'which', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. For a thing, use 'which'.",
+    "C": "'who' is for people. Water is a thing, so use 'which'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Kalpana Chawla, that was born in Karnal, flew to space twice.",
+    "Kalpana Chawla, which was born in Karnal, flew to space twice.",
+    "Kalpana Chawla, who was born in Karnal, flew to space twice."
+   ],
+   "answer": "C",
+   "why": "The part between commas adds information about Kalpana Chawla, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "B": "'which' is for things. Kalpana Chawla was a person, so use 'who'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The bowler ___ took five wickets got the player of the match award.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": "A",
+   "why": "The bowler is a person, so we use 'who' to say which bowler we mean.",
+   "wrong": {
+    "B": "'which' is for things. The bowler is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "This is the bat ___ my uncle gave me for my birthday.",
+   "options": [
+    "who",
+    "that",
+    "where"
+   ],
+   "answer": "B",
+   "why": "A bat is a thing, so we join it with 'that' (or 'which'): the bat that my uncle gave me.",
+   "wrong": {
+    "A": "'who' is for people. A bat is a thing, so use 'that' or 'which'.",
+    "C": "'where' is for places. A bat is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Eden Gardens is the ground ___ we watched our first Test match.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "C",
+   "why": "Eden Gardens is a place, and we watched the match there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happened, use 'where'.",
+    "B": "'who' is for people. Eden Gardens is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The player which hit the last ball for six is only nineteen.",
+   "options": [
+    "player",
+    "which",
+    "ball",
+    "nineteen"
+   ],
+   "answer": "B",
+   "why": "The player is a person, so 'which' becomes 'who': the player who hit the last ball.",
+   "wrong": {
+    "A": "'player' is fine: he is the person we talk about. Look at the joining word.",
+    "C": "'ball' is fine: it is what he hit. Check the word after player.",
+    "D": "'nineteen' is fine: it gives his age. Check the joining word after 'player'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Arjun is the batsman ___ bat broke in the final over.",
+   "options": [
+    "whose",
+    "who",
+    "who's"
+   ],
+   "answer": "A",
+   "why": "The bat belongs to Arjun, so we use 'whose' to show whose bat it was.",
+   "wrong": {
+    "B": "'who bat' doesn't work. To say whose bat it was, use 'whose'.",
+    "C": "'who's' means 'who is'. 'Who is bat' makes no sense, so use 'whose'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The team what wins tonight will play the final.",
+    "The team where wins tonight will play the final.",
+    "The team that wins tonight will play the final."
+   ],
+   "answer": "C",
+   "why": "We join the team to the extra words with 'that' (or 'which'). 'What' and 'where' can't do this job.",
+   "wrong": {
+    "A": "'what' can't join a word like 'team' to extra words. Use 'that' or 'which'.",
+    "B": "'where' is for places, and it needs a full idea after it. Use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Our coach, ___ played for Kerala, trains us every Sunday.",
+   "options": [
+    "who",
+    "that",
+    "which"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about our coach, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "C": "'which' is for things. Our coach is a person, so use 'who'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? The boy who he took the catch is my neighbour.",
+   "options": [
+    "boy",
+    "who",
+    "he",
+    "neighbour"
+   ],
+   "answer": "C",
+   "why": "'Who' already stands for the boy, so 'he' is extra: the boy who took the catch.",
+   "wrong": {
+    "A": "'boy' is fine: he is the person we talk about. Look for a word that repeats him.",
+    "B": "'who' is fine: the boy is a person. Look at the next word.",
+    "D": "'neighbour' is fine: it says who the boy is. Look for the extra word."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The professor ___ teaches us Physics is from Assam.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The professor is a person, so we use 'who' to say which professor we mean.",
+   "wrong": {
+    "A": "'which' is for things. The professor is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I lost the ID card ___ the college gave me.",
+   "options": [
+    "that",
+    "who",
+    "where"
+   ],
+   "answer": "A",
+   "why": "An ID card is a thing, so we join it with 'that' (or 'which'): the ID card that the college gave me.",
+   "wrong": {
+    "B": "'who' is for people. An ID card is a thing, so use 'that' or 'which'.",
+    "C": "'where' is for places. An ID card is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "This is the canteen ___ we meet after class.",
+   "options": [
+    "which",
+    "where",
+    "who"
+   ],
+   "answer": "B",
+   "why": "The canteen is a place, and we meet there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "C": "'who' is for people. A canteen is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The friend which helped me with the project is Tenzin.",
+    "The friend whose helped me with the project is Tenzin.",
+    "The friend who helped me with the project is Tenzin."
+   ],
+   "answer": "C",
+   "why": "A friend is a person who did the helping, so we use 'who'.",
+   "wrong": {
+    "A": "'which' is for things. A friend is a person, so use 'who'.",
+    "B": "'whose' shows whose something is (whose notes). Here the friend did the helping: 'who'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? The notes what you sent me were very useful.",
+   "options": [
+    "notes",
+    "what",
+    "sent",
+    "useful"
+   ],
+   "answer": "B",
+   "why": "'What' can't join notes to the extra words. Use 'which' or 'that': the notes that you sent me.",
+   "wrong": {
+    "A": "'notes' is fine: they are what we talk about. Look at the joining word.",
+    "C": "'sent' is fine: it says what you did. Check the word after notes.",
+    "D": "'useful' is fine: it describes the notes. Check the joining word after 'notes'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "We have a hostel warden ___ rules are very strict.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The rules belong to the warden, so we use 'whose' to show whose rules they are.",
+   "wrong": {
+    "A": "'who rules' doesn't work. To say whose rules they are, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is rules' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Fergusson College, ___ is in Pune, is over 100 years old.",
+   "options": [
+    "which",
+    "that",
+    "where"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about the college, so we use 'which', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. Use 'which'.",
+    "C": "'where' needs a full idea after it (where I study). Here the college is in Pune: 'which'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Join the two sentences: This is the hostel. I stayed in it for three years.",
+   "options": [
+    "This is the hostel which I stayed for three years.",
+    "This is the hostel where I stayed in it for three years.",
+    "This is the hostel where I stayed for three years."
+   ],
+   "answer": "C",
+   "why": "'In it' points to a place, so we join with 'where'. 'Where' already means 'in it', so we drop it.",
+   "wrong": {
+    "A": "'which' alone loses the place idea. For a place where something happened, use 'where'.",
+    "B": "'where' already means 'in it', so 'in it' says it twice."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The colleague ___ sits next to me is from Goa.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": "A",
+   "why": "A colleague is a person, so we use 'who' to say which colleague we mean.",
+   "wrong": {
+    "B": "'which' is for things. A colleague is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please send me the file ___ has the sales figures.",
+   "options": [
+    "who",
+    "that",
+    "where"
+   ],
+   "answer": "B",
+   "why": "A file is a thing, so we join it with 'that' (or 'which'): the file that has the figures.",
+   "wrong": {
+    "A": "'who' is for people. A file is a thing, so use 'that' or 'which'.",
+    "C": "'where' is for places. A file is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "This is the room ___ we have our team meeting every Monday.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "C",
+   "why": "The room is a place, and we have our meeting there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "B": "'who' is for people. A room is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Mrs Rao is the client which called this morning.",
+   "options": [
+    "Rao",
+    "client",
+    "which",
+    "morning"
+   ],
+   "answer": "C",
+   "why": "Mrs Rao is a person, so 'which' becomes 'who': the client who called this morning.",
+   "wrong": {
+    "A": "'Rao' is fine: she is the person we talk about. Look at the joining word.",
+    "B": "'client' is fine: it says who Mrs Rao is. Look at the word after it.",
+    "D": "'morning' is fine: it says when she called. Check the joining word."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "I work for a manager ___ team won an award last year.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The team belongs to the manager, so we use 'whose' to show whose team it is.",
+   "wrong": {
+    "A": "'who team' doesn't work. To say whose team it is, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is team' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The email that I sent yesterday had a mistake.",
+    "The email that I sent it yesterday had a mistake.",
+    "The email what I sent yesterday had a mistake."
+   ],
+   "answer": "A",
+   "why": "'That' stands for the email, so no extra 'it' is needed. 'What' can't join a thing to extra words.",
+   "wrong": {
+    "B": "'it' repeats the email. 'That' already stands for it, so drop it.",
+    "C": "'what' can't join a thing to extra words. Use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Mr Joseph, ___ heads the HR team, is on leave today.",
+   "options": [
+    "that",
+    "who",
+    "which"
+   ],
+   "answer": "B",
+   "why": "The part between commas only adds information about Mr Joseph, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "C": "'which' is for things. Mr Joseph is a person, so use 'who'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Everything ___ you need for the client visit is in this folder.",
+   "options": [
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": "A",
+   "why": "After 'everything', we join with 'that'. 'What' already means 'the thing that', so it can't follow 'everything'.",
+   "wrong": {
+    "B": "'what' already means 'the thing that', so 'everything what' says it twice. Use 'that'.",
+    "C": "'who' is for people. 'Everything' here means things, so use 'that'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The actor ___ played the villain is from Hyderabad.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The actor is a person, so we use 'who' to say which actor we mean.",
+   "wrong": {
+    "A": "'which' is for things. An actor is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Have you seen the film ___ won the National Award this year?",
+   "options": [
+    "who",
+    "where",
+    "that"
+   ],
+   "answer": "C",
+   "why": "A film is a thing, so we join it with 'that' (or 'which'): the film that won the award.",
+   "wrong": {
+    "A": "'who' is for people. A film is a thing, so use 'that' or 'which'.",
+    "B": "'where' is for places. A film is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "This is the cinema hall ___ I watched my first film.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The cinema hall is a place, and I watched a film there, so we use 'where'.",
+   "wrong": {
+    "B": "'which' alone leaves the sentence broken here. For a place where something happened, use 'where'.",
+    "C": "'who' is for people. A cinema hall is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The singer ___ songs I love is coming to Pune.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The songs belong to the singer, so we use 'whose' to show whose songs they are.",
+   "wrong": {
+    "A": "'who songs' doesn't work. To say whose songs they are, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is songs' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The song which we danced to it at the wedding is everywhere.",
+   "options": [
+    "song",
+    "which",
+    "it",
+    "wedding"
+   ],
+   "answer": "C",
+   "why": "'Which' already stands for the song, so 'it' is extra: the song which we danced to.",
+   "wrong": {
+    "A": "'song' is fine: it is what we talk about. Look for a word that repeats it.",
+    "B": "'which' is fine: a song is a thing. Look for a word that repeats the song.",
+    "D": "'wedding' is fine: it says where we danced. Look for the extra word."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I like films what make me laugh.",
+    "I like films that make me laugh.",
+    "I like films who make me laugh."
+   ],
+   "answer": "B",
+   "why": "Films are things, so we join them to the extra words with 'that' (or 'which').",
+   "wrong": {
+    "A": "'what' can't join things to extra words. Use 'that' or 'which'.",
+    "C": "'who' is for people. Films are things, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Sholay, ___ came out in 1975, is still popular today.",
+   "options": [
+    "which",
+    "that",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about Sholay, a film, so we use 'which', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. For a thing, use 'which'.",
+    "C": "'who' is for people. Sholay is a film, so use 'which'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The director who's film won the award is from Manipur.",
+   "options": [
+    "director",
+    "who's",
+    "film",
+    "award"
+   ],
+   "answer": "B",
+   "why": "'Who's' means 'who is'. To show whose film it is, write 'whose': the director whose film won.",
+   "wrong": {
+    "A": "'director' is fine: it is the person we talk about. Look at the next word.",
+    "C": "'film' is fine: it is what belongs to the director. Check the word before it.",
+    "D": "'award' is fine: it is what the film won. Check the word after 'director'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The driver ___ took us to Ooty was very careful.",
+   "options": [
+    "which",
+    "where",
+    "who"
+   ],
+   "answer": "C",
+   "why": "The driver is a person, so we use 'who' to say which driver we mean.",
+   "wrong": {
+    "A": "'which' is for things. The driver is a person, so use 'who'.",
+    "B": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We took the train ___ goes to Kanyakumari.",
+   "options": [
+    "that",
+    "who",
+    "where"
+   ],
+   "answer": "A",
+   "why": "A train is a thing, so we join it with 'that' (or 'which'): the train that goes there.",
+   "wrong": {
+    "B": "'who' is for people. A train is a thing, so use 'that' or 'which'.",
+    "C": "'where' is for places. A train is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Rishikesh is the town ___ we went river rafting.",
+   "options": [
+    "which",
+    "where",
+    "who"
+   ],
+   "answer": "B",
+   "why": "Rishikesh is a place, and we went rafting there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happened, use 'where'.",
+    "C": "'who' is for people. Rishikesh is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? The hotel who we stayed at was near the lake.",
+   "options": [
+    "hotel",
+    "who",
+    "stayed",
+    "lake"
+   ],
+   "answer": "B",
+   "why": "A hotel is a thing, not a person, so 'who' becomes 'which': the hotel which we stayed at.",
+   "wrong": {
+    "A": "'hotel' is fine: it is the place we talk about. Look at the joining word.",
+    "C": "'stayed' is fine: it says what we did there. Check the word after hotel.",
+    "D": "'lake' is fine: it says where the hotel is. Check the joining word."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The fort ___ we visited last year is 400 years old.",
+   "options": [
+    "where",
+    "who",
+    "which"
+   ],
+   "answer": "C",
+   "why": "We visited the fort itself (visited what? the fort), so we use 'which', not 'where'.",
+   "wrong": {
+    "A": "'where' is for a place where something happens. Here the fort is what we visited: 'which'.",
+    "B": "'who' is for people. A fort is a thing, so use 'which'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have a friend whose family runs a homestay in Coorg.",
+    "I have a friend who family runs a homestay in Coorg.",
+    "I have a friend who's family runs a homestay in Coorg."
+   ],
+   "answer": "A",
+   "why": "The family belongs to my friend, so we use 'whose' to show whose family it is.",
+   "wrong": {
+    "B": "'who family' doesn't work. To say whose family it is, use 'whose'.",
+    "C": "'who's' means 'who is'. To show whose family, write 'whose'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Goa, ___ is famous for its beaches, gets very busy in December.",
+   "options": [
+    "that",
+    "where",
+    "which"
+   ],
+   "answer": "C",
+   "why": "The part between commas only adds information about Goa, so we use 'which', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. Use 'which'.",
+    "B": "'where' needs a full idea after it (where we swam). Here Goa is famous: 'which'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word joins these? This is the bus stop. I lost my bag there.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "A",
+   "why": "'There' points to a place, so we join with 'where': the bus stop where I lost my bag.",
+   "wrong": {
+    "B": "'which' alone loses the place idea. For a place where something happened, use 'where'.",
+    "C": "'who' is for people. A bus stop is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The shopkeeper ___ sold me this phone gave me a good discount.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The shopkeeper is a person, so we use 'who' to say which shopkeeper we mean.",
+   "wrong": {
+    "A": "'which' is for things. A shopkeeper is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? I want a school bag what costs less than 500 rupees.",
+   "options": [
+    "want",
+    "school",
+    "bag",
+    "what"
+   ],
+   "answer": "D",
+   "why": "'What' can't join a thing to extra words. Use 'that' or 'which': a bag that costs less than 500 rupees.",
+   "wrong": {
+    "A": "'want' is fine: it says what I wish for. Look at the joining word.",
+    "B": "'school' is fine: it says which kind of bag. Look at the word after 'bag'.",
+    "C": "'bag' is fine: it is the thing we talk about. Look at the word just after it."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This is the market ___ my mother buys cheap vegetables.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "C",
+   "why": "The market is a place, and my mother buys vegetables there, so we use 'where'.",
+   "wrong": {
+    "A": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "B": "'who' is for people. A market is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The money which I saved it last year paid for my course.",
+   "options": [
+    "money",
+    "which",
+    "it",
+    "course"
+   ],
+   "answer": "C",
+   "why": "'Which' already stands for the money, so 'it' is extra: the money which I saved last year.",
+   "wrong": {
+    "A": "'money' is fine: it is what we talk about. Look for a word that repeats it.",
+    "B": "'which' is fine: money is a thing. Look for a word that repeats the money.",
+    "D": "'course' is fine: it is what the money paid for. Look for the extra word."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Customers who pay by UPI get a small cashback.",
+    "Customers which pay by UPI get a small cashback.",
+    "Customers whose pay by UPI get a small cashback."
+   ],
+   "answer": "A",
+   "why": "Customers are people, and they do the paying, so we use 'who'.",
+   "wrong": {
+    "B": "'which' is for things. Customers are people, so use 'who'.",
+    "C": "'whose' shows whose something is (whose card). Here the customers do the paying: 'who'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "I bought the watch ___ you showed me online.",
+   "options": [
+    "what",
+    "that",
+    "who"
+   ],
+   "answer": "B",
+   "why": "A watch is a thing, so we join it with 'that' (or 'which'): the watch that you showed me.",
+   "wrong": {
+    "A": "'what' can't join a thing to extra words. Use 'that' or 'which'.",
+    "C": "'who' is for people. A watch is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "My bank, ___ is near the bus stand, closes at four.",
+   "options": [
+    "which",
+    "that",
+    "where"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about my bank, so we use 'which', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. Use 'which'.",
+    "C": "'where' needs a full idea after it (where I keep my money). Here the bank is near: 'which'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Fatima is the woman ___ shop sells the best bangles in town.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The shop belongs to Fatima, so we use 'whose' to show whose shop it is.",
+   "wrong": {
+    "A": "'who shop' doesn't work. To say whose shop it is, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is shop' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor ___ checked my eyes said I need glasses.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The doctor is a person, so we use 'who' to say which doctor we mean.",
+   "wrong": {
+    "A": "'which' is for things. A doctor is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Try to eat food ___ has lots of fibre.",
+   "options": [
+    "who",
+    "where",
+    "that"
+   ],
+   "answer": "C",
+   "why": "Food is a thing, so we join it with 'that' (or 'which'): food that has lots of fibre.",
+   "wrong": {
+    "A": "'who' is for people. Food is a thing, so use 'that' or 'which'.",
+    "B": "'where' is for places. Food is a thing, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "This is the park ___ I do yoga every morning.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The park is a place, and I do yoga there, so we use 'where'.",
+   "wrong": {
+    "B": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "C": "'who' is for people. A park is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The trainer which comes to our gym is very strict.",
+   "options": [
+    "trainer",
+    "which",
+    "gym",
+    "strict"
+   ],
+   "answer": "B",
+   "why": "The trainer is a person, so 'which' becomes 'who': the trainer who comes to our gym.",
+   "wrong": {
+    "A": "'trainer' is fine: he is the person we talk about. Look at the joining word.",
+    "C": "'gym' is fine: it says where he comes. Check the word after 'trainer'.",
+    "D": "'strict' is fine: it describes the trainer. Check the joining word."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Joseph is the runner ___ knee was hurt in the race.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The knee belongs to Joseph, so we use 'whose' to show whose knee it was.",
+   "wrong": {
+    "A": "'who knee' doesn't work. To say whose knee it was, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is knee' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The tablets what the doctor gave me are working.",
+    "The tablets who the doctor gave me are working.",
+    "The tablets that the doctor gave me are working."
+   ],
+   "answer": "C",
+   "why": "Tablets are things, so we join them to the extra words with 'that' (or 'which').",
+   "wrong": {
+    "A": "'what' can't join things to extra words. Use 'that' or 'which'.",
+    "B": "'who' is for people. Tablets are things, so use 'that' or 'which'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "My grandfather, ___ is 75, walks five kilometres a day.",
+   "options": [
+    "who",
+    "that",
+    "which"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about my grandfather, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "C": "'which' is for things. My grandfather is a person, so use 'who'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? The yoga teacher who she trained me lives in Mysuru.",
+   "options": [
+    "teacher",
+    "who",
+    "she",
+    "Mysuru"
+   ],
+   "answer": "C",
+   "why": "'Who' already stands for the yoga teacher, so 'she' is extra: the yoga teacher who trained me.",
+   "wrong": {
+    "A": "'teacher' is fine: she is the person we talk about. Look for a word that repeats her.",
+    "B": "'who' is fine: the teacher is a person. Look at the next word.",
+    "D": "'Mysuru' is fine: it says where she lives. Look for the extra word."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmer ___ lives next to us grows cotton.",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The farmer is a person, so we use 'who' to say which farmer we mean.",
+   "wrong": {
+    "A": "'which' is for things. A farmer is a person, so use 'who'.",
+    "C": "'where' is for places. Here we talk about a person, so use 'who'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? We bought a new tractor who runs on diesel.",
+   "options": [
+    "bought",
+    "new",
+    "tractor",
+    "who"
+   ],
+   "answer": "D",
+   "why": "A tractor is a thing, not a person, so 'who' becomes 'which' or 'that': a tractor which runs on diesel.",
+   "wrong": {
+    "A": "'bought' is fine: it says what we did. Look at the joining word.",
+    "B": "'new' is fine: it describes the tractor. Look at the word after 'tractor'.",
+    "C": "'tractor' is fine: it is the thing we talk about. Look at the word just after it."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "This is the field ___ my father grows wheat.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "A",
+   "why": "The field is a place, and my father grows wheat there, so we use 'where'.",
+   "wrong": {
+    "B": "'which' alone leaves the sentence broken here. For a place where something happens, use 'where'.",
+    "C": "'who' is for people. A field is a place, so use 'where'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The crop which we planted it in June needs more rain.",
+   "options": [
+    "crop",
+    "which",
+    "it",
+    "rain"
+   ],
+   "answer": "C",
+   "why": "'Which' already stands for the crop, so 'it' is extra: the crop which we planted in June.",
+   "wrong": {
+    "A": "'crop' is fine: it is what we talk about. Look for a word that repeats it.",
+    "B": "'which' is fine: a crop is a thing. Look for a word that repeats the crop.",
+    "D": "'rain' is fine: it is what the crop needs. Look for the extra word."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The man which sells seeds comes on Mondays.",
+    "The man who sells seeds comes on Mondays.",
+    "The man what sells seeds comes on Mondays."
+   ],
+   "answer": "B",
+   "why": "The man is a person, so we join him to the extra words with 'who'.",
+   "wrong": {
+    "A": "'which' is for things. The man is a person, so use 'who'.",
+    "C": "'what' can't join a person to extra words. For a person, use 'who'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Ramesh is the farmer ___ cows give the most milk.",
+   "options": [
+    "who",
+    "who's",
+    "which",
+    "whose"
+   ],
+   "answer": "D",
+   "why": "The cows belong to Ramesh, so we use 'whose' to show whose cows they are.",
+   "wrong": {
+    "A": "'who cows' doesn't work. To say whose cows they are, use 'whose'.",
+    "B": "'who's' means 'who is'. 'Who is cows' makes no sense, so use 'whose'.",
+    "C": "'which' is for things, and it can't show whose. Use 'whose'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Our sarpanch, ___ studied agriculture, helps farmers choose good seeds.",
+   "options": [
+    "who",
+    "that",
+    "which"
+   ],
+   "answer": "A",
+   "why": "The part between commas only adds information about our sarpanch, a person, so we use 'who', never 'that'.",
+   "wrong": {
+    "B": "'that' can't start extra information between commas. For a person, use 'who'.",
+    "C": "'which' is for things. Our sarpanch is a person, so use 'who'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "The village fair, ___ happens every January, has a big cattle market.",
+   "options": [
+    "that",
+    "which",
+    "where"
+   ],
+   "answer": "B",
+   "why": "The part between commas only adds information about the fair, so we use 'which', never 'that'.",
+   "wrong": {
+    "A": "'that' can't start extra information between commas. Use 'which'.",
+    "C": "'where' needs a full idea after it (where we buy toys). Here the fair happens: 'which'."
+   }
+  }
+ ]
+}

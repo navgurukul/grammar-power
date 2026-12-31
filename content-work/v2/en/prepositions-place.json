@@ -1,0 +1,2007 @@
+{
+ "id": "prepositions-place",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Words like 'in', 'on' and 'at' tell us where something is. Use 'in' when it is inside a space or an area: in the box, in the kitchen, in Delhi, in India. Use 'on' when it touches a surface: on the table, on the wall, on the second floor."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'at' for a point, a place where we meet, wait or do something: at the bus stop, at the door, at the counter, at the end of the road. We also say 'at home', 'at work' and 'at school', with no the."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "is / are + in, on, at + the box, the wall, the gate → My phone is in my bag."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "Other words show where one thing is next to another: 'under' (below it), 'above' (higher, not touching), 'next to' (at its side), 'near' (a short distance from it), 'in front of', 'behind' (at its back), 'between' (in the middle of two) and 'among' (inside a group of three or more)."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "between + one thing + and + another thing → The bank is between the post office and the school."
+  },
+  {
+   "n": 6,
+   "type": "example",
+   "en": "My books are in my bag."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "There is a calendar on the wall."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Arjun is waiting at the bus stop."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "The bank is between the post office and the school."
+  },
+  {
+   "n": 10,
+   "type": "tip",
+   "en": "Cities and countries take 'in': say 'in Mumbai', not 'at Mumbai'. Say 'next to the park', not 'next the park', and 'above the table', not 'above of the table'. 'Under', 'behind' and 'near' also need no 'of'."
+  },
+  {
+   "n": 11,
+   "type": "tip",
+   "en": "Say 'at home', not 'in home' or 'at the home'. For a bus, a train or a plane, say 'on': 'on the bus'. For a car or an auto, say 'in': 'in the car'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The keys are ___ the table.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "The keys lie on top of the table, touching its surface, so we use 'on'.",
+   "wrong": {
+    "A": "'in' means inside something, like in a box. The keys sit on the table's top.",
+    "C": "'at' is for a point, like at the door. For a surface, use 'on'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "There are thirty students ___ the classroom.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The students are inside the room, with walls all around them, so we use 'in'.",
+   "wrong": {
+    "B": "'on' is for a surface, like on the floor. The students are inside the room.",
+    "C": "'at' is for a point, like at the door. Inside a room, use 'in'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya lives ___ Kolkata.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "C",
+   "why": "Kolkata is a city, a big area, and we use 'in' for cities and countries: in Kolkata.",
+   "wrong": {
+    "A": "'at' is for a point, like at the bus stop. A city is a big area, so use 'in'.",
+    "B": "'on' is for a surface, like on the wall. For cities, use 'in'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun is waiting for you ___ the bus stop.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "C",
+   "why": "A bus stop is a point where people wait, so we use 'at': at the bus stop.",
+   "wrong": {
+    "A": "'in' is for inside a space, like in a room. A bus stop is a point, so use 'at'.",
+    "B": "'on' is for a surface, like on the table. For a waiting point, use 'at'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "There is a big picture of Gandhiji ___ the wall.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "The picture hangs on the wall, touching its surface, so we use 'on': on the wall.",
+   "wrong": {
+    "A": "'in the wall' would mean inside the bricks. The picture is on its surface.",
+    "C": "'at' is for a point, like at the door. A wall is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The letter B comes ___ A and C.",
+   "options": [
+    "under",
+    "between",
+    "on",
+    "next"
+   ],
+   "answer": "B",
+   "why": "B is in the middle of two letters, A and C, so we use 'between'.",
+   "wrong": {
+    "A": "'under' means below something. B sits in the middle of A and C.",
+    "C": "'on' is for a surface, like on the table. B is in the middle of two letters.",
+    "D": "'next' needs 'to' after it (next to A), and it means at one side, not in the middle."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My house is next the park.",
+    "My house is next at the park.",
+    "My house is next of the park.",
+    "My house is next to the park."
+   ],
+   "answer": "D",
+   "why": "To say 'at the side of', English always uses two words together: 'next to' the park.",
+   "wrong": {
+    "A": "'next' alone can't show a place. It needs 'to' after it: next to.",
+    "B": "'next at' is not used. The word after 'next' is always 'to'.",
+    "C": "'next of' mixes it up with 'in front of'. With 'next', use 'to'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? My uncle lives at Mumbai with his family.",
+   "options": [
+    "uncle",
+    "lives",
+    "at",
+    "family"
+   ],
+   "answer": "C",
+   "why": "Mumbai is a city, a big area, and cities take 'in': lives in Mumbai.",
+   "wrong": {
+    "A": "'uncle' is fine: he is the person who lives there. Look at the word before 'Mumbai'.",
+    "B": "'lives' is fine: uncle is one person, so it has -s. Check the word before 'Mumbai'.",
+    "D": "'family' is fine: 'with his family' says who he lives with. Look before 'Mumbai'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which means 'गेंद कुर्सी के नीचे है'?",
+   "options": [
+    "The ball is under the chair.",
+    "The ball is on the chair.",
+    "The ball is behind the chair.",
+    "The ball is in the chair."
+   ],
+   "answer": "A",
+   "why": "'Ke neeche' means below something, and English says 'under': the ball is under the chair.",
+   "wrong": {
+    "B": "'on the chair' means on top of the seat (kursi par), not below it.",
+    "C": "'behind the chair' means at its back (kursi ke peeche), not below it.",
+    "D": "'in the chair' is for a person sitting in a big chair. 'Ke neeche' is under."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "In the exam hall, Riya sat ___ Meena and Arjun.",
+   "options": [
+    "among",
+    "between",
+    "under",
+    "at"
+   ],
+   "answer": "B",
+   "why": "Riya sat in the middle of two people, Meena and Arjun, so we use 'between'.",
+   "wrong": {
+    "A": "'among' is for a group of three or more. Here there are just two people.",
+    "C": "'under' means below something. Riya sat at the same level, in the middle.",
+    "D": "'at' is for a point, like at the door. In the middle of two people, use 'between'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Our classroom is ___ the second floor.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "Floors of a building take 'on': on the ground floor, on the second floor.",
+   "wrong": {
+    "A": "Many people say 'in second floor', but English uses 'on' for floors.",
+    "C": "'at' is for a point, like at the gate. For floors, use 'on'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'स्कूल के सामने एक बड़ा पेड़ है'?",
+   "options": [
+    "There is a big tree behind the school.",
+    "There is a big tree front of the school.",
+    "There is a big tree in front of the school."
+   ],
+   "answer": "C",
+   "why": "'Ke saamne' means facing the front of something, and English says 'in front of'.",
+   "wrong": {
+    "A": "'behind' means at the back (ke peeche), the opposite of 'ke saamne'.",
+    "B": "'front of' is missing 'in'. The full phrase is 'in front of'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The fan is above of the table.",
+   "options": [
+    "fan",
+    "above",
+    "of",
+    "table"
+   ],
+   "answer": "C",
+   "why": "'Above' works alone, with no 'of' after it: the fan is above the table.",
+   "wrong": {
+    "A": "'fan' is fine: it is the thing we are talking about. Look at the word after above.",
+    "B": "'above' is right: the fan is higher than the table, not touching it. Check the next word.",
+    "D": "'table' is fine: it says what the fan is above. Check the word before it."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "I was sitting ___ the bus when Riya called me.",
+   "options": [
+    "at",
+    "on",
+    "under"
+   ],
+   "answer": "B",
+   "why": "For buses, trains and planes, we use 'on': I was sitting on the bus.",
+   "wrong": {
+    "A": "'at the bus' sounds like standing next to it. For travelling in a bus, say 'on'.",
+    "C": "'under the bus' means below it. You were travelling in it, so say 'on'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Arjun is in home now.",
+    "Arjun is at the home now.",
+    "Arjun is at home now.",
+    "Arjun is on home now."
+   ],
+   "answer": "C",
+   "why": "'Home' works like 'school' and 'work': we say 'at home', with no 'the'.",
+   "wrong": {
+    "A": "'in home' is not used. For your own house, say 'at home'.",
+    "B": "'at the home' adds 'the'. We say 'at home', without 'the'.",
+    "D": "'on' is for surfaces, like on the table. For your house, say 'at home'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The milk is ___ the fridge.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The milk is inside the fridge, with the door shut around it, so we use 'in'.",
+   "wrong": {
+    "B": "'on the fridge' means on top of it, on its surface. The milk is inside.",
+    "C": "'at' is for a point, like at the door. Inside something, use 'in'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Amma keeps the spice box ___ the shelf above the stove.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "A",
+   "why": "A shelf is a flat surface, and the spice box sits on top of it, so we say 'on' the shelf.",
+   "wrong": {
+    "B": "'at' is for a point, like at the door. A shelf is a surface, so use 'on'.",
+    "C": "'in' is for inside a closed space, like in the cupboard. A shelf is a flat surface."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Dadi is making parathas ___ the kitchen.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "The kitchen is a room, and Dadi is inside it, so we use 'in': in the kitchen.",
+   "wrong": {
+    "A": "'on' is for a surface, like on the table. A kitchen is a room, so use 'in'.",
+    "B": "'at' is for a point, like at the door. Inside a room, use 'in'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The chimney is above of the gas stove in our kitchen.",
+   "options": [
+    "chimney",
+    "above",
+    "of",
+    "kitchen"
+   ],
+   "answer": "C",
+   "why": "'Above' works alone, with no 'of' after it: the chimney is above the gas stove.",
+   "wrong": {
+    "A": "'chimney' is fine: it is the thing we are placing. Look at the word after above.",
+    "B": "'above' is right: the chimney is higher than the stove, not touching it. Check the next word.",
+    "D": "'kitchen' is fine: 'in our kitchen' uses 'in' for a room. Look at the word after above."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The sugar jar is ___ the salt jar and the tea jar.",
+   "options": [
+    "among",
+    "next",
+    "between"
+   ],
+   "answer": "C",
+   "why": "The sugar jar is in the middle of two jars, so we use 'between', joining the two with 'and'.",
+   "wrong": {
+    "A": "'among' is for a group of three or more. Here there is one jar on each side.",
+    "B": "'next' needs 'to' after it, and it means at one side, not in the middle."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The onions are down the sink.",
+    "The onions are under of the sink.",
+    "The onions are under the sink."
+   ],
+   "answer": "C",
+   "why": "'Under' means below something, and it needs no 'of' after it: under the sink.",
+   "wrong": {
+    "A": "'down the sink' means into the drain hole. To say below it, use 'under'.",
+    "B": "'under of' adds an extra 'of'. 'Under' goes straight before the thing."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Dadi sits ___ her five grandchildren in the kitchen and serves them hot rotis.",
+   "options": [
+    "between",
+    "among",
+    "at"
+   ],
+   "answer": "B",
+   "why": "Five grandchildren make a group of three or more, and Dadi is inside that group, so we use 'among'.",
+   "wrong": {
+    "A": "'between' is for the middle of two people. Here there are five grandchildren.",
+    "C": "'at' is for a point, like at the door. Inside a group, use 'among'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our new restaurant is at Pune, on the ground floor of a mall.",
+   "options": [
+    "at",
+    "on",
+    "floor",
+    "mall"
+   ],
+   "answer": "A",
+   "why": "Pune is a city, a big area, and cities take 'in': our new restaurant is in Pune.",
+   "wrong": {
+    "B": "'on' is right with floors: on the ground floor. Look at the word before Pune.",
+    "C": "'floor' is fine: it says which level. Check the word before Pune.",
+    "D": "'mall' is fine: it says which building. Look at the word before Pune."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "The new app icon is ___ the home screen.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "A screen is a flat surface we look at, so icons and pictures are on the screen.",
+   "wrong": {
+    "A": "'in' is for inside a space. Icons and pictures show on a screen.",
+    "C": "'at' is for a point, like at the door. For a screen, use 'on'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My earphones are ___ my bag.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The earphones are inside the bag, so we use 'in': in my bag.",
+   "wrong": {
+    "B": "'on my bag' means on top of it, outside. The earphones are inside.",
+    "C": "'at' is for a point, like at the gate. Inside a bag, use 'in'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "The Wi-Fi router is ___ the TV, on its left side.",
+   "options": [
+    "next",
+    "next to",
+    "among"
+   ],
+   "answer": "B",
+   "why": "The router is at the side of the TV, and that needs two words together: 'next to'.",
+   "wrong": {
+    "A": "'next' alone can't show a place. Add 'to' after it: next to.",
+    "C": "'among' is for a group of three or more. Here there is one TV."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The coding class is in the third floor.",
+    "The coding class is at the third floor.",
+    "The coding class is on the third floor."
+   ],
+   "answer": "C",
+   "why": "Floors of a building take 'on': on the ground floor, on the third floor.",
+   "wrong": {
+    "A": "Many people say 'in the third floor', but English uses 'on' for floors.",
+    "B": "'at' is for a point, like at the gate. For floors, use 'on'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Riya saved the file at the Projects folder on her laptop.",
+   "options": [
+    "saved",
+    "at",
+    "on",
+    "laptop"
+   ],
+   "answer": "B",
+   "why": "A folder holds files inside it, like a box, so we say 'in' the Projects folder.",
+   "wrong": {
+    "A": "'saved' is fine: it is the action. Look at the word before 'the Projects folder'.",
+    "C": "'on her laptop' is right: files are on a computer. Look at the word before the folder.",
+    "D": "'laptop' is fine: it says whose computer. Check the word before the folder."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The robot vacuum is stuck ___ the sofa again.",
+   "options": [
+    "under",
+    "above",
+    "among"
+   ],
+   "answer": "A",
+   "why": "The floor robot went below the sofa and can't come out, so it is stuck under the sofa.",
+   "wrong": {
+    "B": "'above' means higher than the sofa, not touching it. A floor robot gets stuck below it.",
+    "C": "'among' is for a group of three or more things. There is one sofa."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence says the drone is higher than the building, not touching it?",
+   "options": [
+    "The drone is on the building.",
+    "The drone is above the building.",
+    "The drone is in the building."
+   ],
+   "answer": "B",
+   "why": "'Above' means higher than something without touching it, like a drone in the air over a roof.",
+   "wrong": {
+    "A": "'on the building' means it has landed on the roof, touching it.",
+    "C": "'in the building' means it is inside, in one of the rooms."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "There are five people ___ this group photo on WhatsApp.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "People and things shown inside a picture are in it: in the photo, in the picture.",
+   "wrong": {
+    "B": "'on the photo' would mean something lying on top of the printed photo. People shown in it are in.",
+    "C": "'at' is for a point, like at the door. For a picture, use 'in'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Please wait ___ the reception desk until we call your name.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "B",
+   "why": "A desk where people wait or ask for help is a point, so we say 'at' the reception desk.",
+   "wrong": {
+    "A": "'in' is for inside a space. You can't be inside a desk.",
+    "C": "'on the desk' means on top of it, like papers. People wait at a desk."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The interview is ___ Bengaluru next Monday.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "A",
+   "why": "Bengaluru is a city, a big area, and cities take 'in': in Bengaluru.",
+   "wrong": {
+    "B": "'at' is for a point, like at the gate. A city is a big area, so use 'in'.",
+    "C": "'on' is for surfaces, like on the table. For cities, use 'in'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Sit ___ the panel and look at them when you speak.",
+   "options": [
+    "in front of",
+    "front of",
+    "behind"
+   ],
+   "answer": "A",
+   "why": "You face the panel when you speak, so you sit in front of them. The full phrase is 'in front of'.",
+   "wrong": {
+    "B": "'front of' is missing 'in'. The full phrase is 'in front of'.",
+    "C": "'behind the panel' means at their backs. To look at them, you need 'to' face them."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The parking is behind of the office building.",
+    "The parking is behind the office building.",
+    "The parking is back of the office building."
+   ],
+   "answer": "B",
+   "why": "'Behind' means at the back of something, and it needs no 'of' after it: behind the office building.",
+   "wrong": {
+    "A": "'behind of' adds an extra 'of'. 'Behind' goes straight before the place.",
+    "C": "'back of' is missing words. Say 'behind', or 'at' the back of."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Candidates must wait in the hall and keep their phones at their bags.",
+   "options": [
+    "wait",
+    "in",
+    "at",
+    "bags"
+   ],
+   "answer": "C",
+   "why": "The phones go inside the bags, so we say 'in' their bags, not 'at'.",
+   "wrong": {
+    "A": "'wait' is fine: after must, use the simple form. Look at the word before 'their bags'.",
+    "B": "'in the hall' is right: a hall is a room. Look at the word before 'their bags'.",
+    "D": "'bags' is fine: each candidate has one. Check the word before it."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Your name is ___ the list outside the interview room.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "A list is written on a sheet of paper, a surface, so names are on the list.",
+   "wrong": {
+    "A": "Many people say 'in the list', but names written on a sheet are on the list.",
+    "C": "'at' is for a point, like at the door. For a list, use 'on'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "In the group discussion, Imran sat ___ eight other candidates.",
+   "options": [
+    "between",
+    "next",
+    "among"
+   ],
+   "answer": "C",
+   "why": "Eight other candidates make a big group, and inside a group of three or more we use 'among'.",
+   "wrong": {
+    "A": "'between' is for the middle of two people. Here there are eight.",
+    "B": "'next' needs 'to' after it, and it means beside one person, not inside a group."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My résumé is on the table, between the two files.",
+    "My résumé is in the table, between the two files.",
+    "My résumé is on the table, among the two files.",
+    "My résumé is on the table, between of the two files."
+   ],
+   "answer": "A",
+   "why": "The résumé lies on the table's surface, and it is in the middle of two files, so 'between'.",
+   "wrong": {
+    "B": "'in the table' would mean inside the wood. Papers lie on a table.",
+    "C": "'among' is for three or more. Two files need 'between'.",
+    "D": "'between of' adds an extra 'of'. 'Between' goes straight before the things."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "There is a lot of salt ___ sea water.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The salt is mixed all through the water, inside it, so we say 'in' sea water.",
+   "wrong": {
+    "B": "'on' means on top of a surface. The salt is mixed inside the water.",
+    "C": "'at' is for a point, like at the door. The salt is inside the water, so 'in'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Neil Armstrong left his footprints ___ the Moon.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The footprints are on the Moon's surface, the ground he walked on, so we use 'on'.",
+   "wrong": {
+    "B": "'in the Moon' would mean inside it. Footprints are on its surface.",
+    "C": "'at' is for a point. The Moon's ground is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The roots of a plant are ___ the soil.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "Roots grow inside the soil, with soil all around them, so we say 'in' the soil.",
+   "wrong": {
+    "A": "'on the soil' means lying on top of the ground. Roots go inside it.",
+    "B": "'at' is for a point. Roots are inside the soil, so use 'in'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Earth is among Venus and Mars.",
+    "Earth is between of Venus and Mars.",
+    "Earth is between Venus and Mars.",
+    "Earth is between Venus or Mars."
+   ],
+   "answer": "C",
+   "why": "Earth is in the middle of two planets, so we say 'between', joining the two with 'and'.",
+   "wrong": {
+    "A": "'among' is for a group of three or more. Two planets need 'between'.",
+    "B": "'between of' adds an extra 'of'. 'Between' goes straight before the names.",
+    "D": "'Between' joins its two things with 'and', not 'or'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The weather satellite stays far ___ the Earth, in space.",
+   "options": [
+    "above",
+    "under",
+    "among"
+   ],
+   "answer": "A",
+   "why": "The satellite is much higher than the Earth and doesn't touch it, so we use 'above'.",
+   "wrong": {
+    "B": "'under' means lower than something. A satellite is high up in space.",
+    "C": "'among' is for a group of three or more things. Here there is one Earth."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Fish live at water, and birds build nests in trees.",
+   "options": [
+    "live",
+    "at",
+    "build",
+    "in"
+   ],
+   "answer": "B",
+   "why": "Fish are inside the water, with water all around them, so we say fish live in water.",
+   "wrong": {
+    "A": "'live' is fine: fish are many, so no -s. Look at the next word.",
+    "C": "'build' is fine: birds are many, so no -s. Check the word before water.",
+    "D": "'in trees' is right: nests sit among the branches. Look at the word before water."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "The North Star is almost straight ___ the North Pole.",
+   "options": [
+    "on",
+    "in",
+    "above"
+   ],
+   "answer": "C",
+   "why": "The star is high in the sky, higher than the Pole and not touching it, so we use 'above'.",
+   "wrong": {
+    "A": "'on' means touching the surface, like snow on the Pole. The star is far up.",
+    "B": "'in the North Pole' means inside that area. The star is high up in the sky."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? In the photo from space, the clouds are on the sky above the Himalayas.",
+   "options": [
+    "In",
+    "on",
+    "above",
+    "Himalayas"
+   ],
+   "answer": "B",
+   "why": "The sky is a huge open space, so clouds are in the sky, not 'on' it.",
+   "wrong": {
+    "A": "'In the photo' is right: things shown in a picture are in it. Look at the word before 'the sky'.",
+    "C": "'above' is fine: the clouds are higher than the mountains. Check the word before 'the sky'.",
+    "D": "'Himalayas' is fine: it names the mountains. Look at the word before 'the sky'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The new ball is ___ the bowler's hand.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The bowler holds the ball inside his closed hand, so we say 'in' his hand.",
+   "wrong": {
+    "B": "'on his hand' means resting on top of it, like a fly. A held ball is in it.",
+    "C": "'at' is for a point, like at the gate. For something held, use 'in'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "There is a lot of green grass ___ the pitch today.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The grass covers the top of the pitch, its surface, so it is on the pitch.",
+   "wrong": {
+    "B": "'in the pitch' would mean inside the ground. Grass grows on its surface.",
+    "C": "'at' is for a point. The pitch is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The final score is ___ the big scoreboard.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "C",
+   "why": "The numbers show on the face of the scoreboard, like a screen, so we use 'on'.",
+   "wrong": {
+    "A": "'at' is for a point, like at the gate. A board is a surface, so use 'on'.",
+    "B": "'in' is for inside a space. Numbers show on a board, so use 'on'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The new bowler stood next the captain.",
+    "The new bowler stood near of the captain.",
+    "The new bowler stood next of the captain.",
+    "The new bowler stood next to the captain."
+   ],
+   "answer": "D",
+   "why": "To say 'at' the side of someone, English uses two words together: 'next to' the captain.",
+   "wrong": {
+    "A": "'next' alone can't show a place. It needs 'to' after it.",
+    "B": "'near of' adds an extra 'of'. 'Near' goes straight before the person.",
+    "C": "'next of' is not used. After 'next', the word is to."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? This year's IPL final is at Ahmedabad, in a huge stadium.",
+   "options": [
+    "at",
+    "in",
+    "huge",
+    "stadium"
+   ],
+   "answer": "A",
+   "why": "Ahmedabad is a city, a big area, and cities take 'in': the final is in Ahmedabad.",
+   "wrong": {
+    "B": "'in a huge stadium' is fine: the match happens inside it. Look at the word before Ahmedabad.",
+    "C": "'huge' is fine: it describes the stadium. Check the word before Ahmedabad.",
+    "D": "'stadium' is fine: it names the place. Look at the word before Ahmedabad."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The wicketkeeper stands ___ the stumps.",
+   "options": [
+    "behind",
+    "in front of",
+    "under"
+   ],
+   "answer": "A",
+   "why": "The wicketkeeper stands at the back of the stumps, so we say 'behind' the stumps.",
+   "wrong": {
+    "B": "'in front of the stumps' is where the batter stands, facing the bowler.",
+    "C": "'under' means below something. The keeper stands at the back of the stumps."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Our team is ___ the top of the points table this season.",
+   "options": [
+    "in",
+    "under",
+    "at"
+   ],
+   "answer": "C",
+   "why": "The top of a list or table is a point, so we use 'at': at the top, at the bottom.",
+   "wrong": {
+    "A": "'in the top of' is not used. For the highest place in a table, say 'at' the top.",
+    "B": "'under' means below something. First place is at the top."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? During the rain break, the players waited at the dressing room, next to the umpires' room.",
+   "options": [
+    "During",
+    "waited",
+    "at",
+    "next"
+   ],
+   "answer": "C",
+   "why": "The dressing room is a room, and the players were inside it, so we say 'in' the dressing room.",
+   "wrong": {
+    "A": "'During' is fine: it says when. Check the word before 'the dressing room'.",
+    "B": "'waited' is fine: it says what they did. Look at the next word.",
+    "D": "'next to' is right: it says which side. Look at the word after waited."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The exam timetable is ___ the notice board.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "C",
+   "why": "A notice board is a flat surface, and papers are pinned on it, so we say 'on' the notice board.",
+   "wrong": {
+    "A": "'in' is for inside a space. Papers are pinned on a board's surface.",
+    "B": "'at' is for a point, like at the gate. A board is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I study ___ Pune, but my family lives in Nashik.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "C",
+   "why": "Pune is a city, and cities take 'in', just like 'in Nashik' later in the sentence.",
+   "wrong": {
+    "A": "'at' is for a point, like at the bus stop. A city is a big area, so use 'in'.",
+    "B": "'on' is for surfaces, like on the wall. For cities, use 'in'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Ananya sits ___ the front row in every lecture.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "A row is a line of seats, and you sit inside that line, so we say 'in' the front row.",
+   "wrong": {
+    "B": "'on' is for a surface, like on the desk. For a row of seats, use 'in'.",
+    "C": "'at' is for a point, like at the door. For rows, we use 'in'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? The library is in the second floor, next to the computer lab.",
+   "options": [
+    "in",
+    "second",
+    "next",
+    "lab"
+   ],
+   "answer": "A",
+   "why": "Floors of a building take 'on': the library is on the second floor.",
+   "wrong": {
+    "B": "'second' is fine: it says which floor. Look at the word before 'the second floor'.",
+    "C": "'next to' is right: it says which side. Look at the word before 'the second floor'.",
+    "D": "'lab' is fine: it names the room nearby. Check the word before 'the second floor'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "The canteen is ___ the library and the main gate.",
+   "options": [
+    "between",
+    "among",
+    "under"
+   ],
+   "answer": "A",
+   "why": "The canteen is in the middle of two places, the library and the gate, so we use 'between'.",
+   "wrong": {
+    "B": "'among' is for a group of three or more. Here there are two places.",
+    "C": "'under' means below something. The canteen is in the middle, at the same level."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The fest stage is front of the main building.",
+    "The fest stage is in front the main building.",
+    "The fest stage is in front of the main building."
+   ],
+   "answer": "C",
+   "why": "To say facing the front of a place, English uses three words together: 'in front of'.",
+   "wrong": {
+    "A": "'front of' is missing 'in'. The full phrase is 'in front of'.",
+    "B": "'in front the' is missing 'of'. The full phrase is 'in front of'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence means Rahul is in the middle of two friends?",
+   "options": [
+    "Rahul is sitting between Aman and Joseph.",
+    "Rahul is sitting among his friends.",
+    "Rahul is sitting next to Aman."
+   ],
+   "answer": "A",
+   "why": "'Between' shows the middle of exactly two people, here Aman on one side and Joseph on the other.",
+   "wrong": {
+    "B": "'among his friends' means inside a bigger group of three or more.",
+    "C": "'next to Aman' means at Aman's side, with nobody named on the other side."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? In the exam hall, my seat was among Fatima and Tenzin, near the window.",
+   "options": [
+    "In",
+    "among",
+    "near",
+    "window"
+   ],
+   "answer": "B",
+   "why": "There are two people, Fatima and Tenzin, so the seat is between them, not 'among'.",
+   "wrong": {
+    "A": "'In the exam hall' is right: a hall is a room. Look at the word before the two names.",
+    "C": "'near the window' is fine: it means a short distance from it. Check the word before Fatima.",
+    "D": "'window' is fine. Look at the word before the names Fatima and Tenzin."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Your ID card is ___ the desk drawer.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The ID card is inside the drawer, so we use 'in': in the desk drawer.",
+   "wrong": {
+    "B": "'on the drawer' means on top of it. The card is inside.",
+    "C": "'at' is for a point, like at the door. Inside a drawer, use 'in'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Shalini is not ___ work today; she is at home with a fever.",
+   "options": [
+    "at the",
+    "at",
+    "on"
+   ],
+   "answer": "B",
+   "why": "Like 'at home' and 'at school', we say 'at work', with no 'the'.",
+   "wrong": {
+    "A": "'at the work' adds 'the'. We say 'at work', just like at home.",
+    "C": "'on' is for surfaces, like on the desk. For your job place, say 'at work'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The company logo is ___ every page of the report.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "C",
+   "why": "A page is a flat surface, and the logo is printed on it, so we say 'on' every page.",
+   "wrong": {
+    "A": "Many people say 'in every page', but things printed on paper are on the page.",
+    "B": "'at' is for a point, like at the door. A page is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My office is in Gurugram, on the fourth floor.",
+    "My office is at Gurugram, on the fourth floor.",
+    "My office is in Gurugram, in the fourth floor."
+   ],
+   "answer": "A",
+   "why": "Gurugram is a city, so we use 'in'; a floor of a building takes 'on': on the fourth floor.",
+   "wrong": {
+    "B": "'at Gurugram' uses 'at' for a city. Cities take 'in'.",
+    "C": "'in the fourth floor' uses 'in' for a floor. Floors take 'on'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The manager's cabin is ___ the end of the corridor.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "A",
+   "why": "The end of a corridor is a point, so we use 'at': at the end of the corridor.",
+   "wrong": {
+    "B": "'in the end' means finally, after everything. For a place, say 'at' the end.",
+    "C": "'on' is for a surface. The end of a corridor is a point, so use 'at'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Every morning I leave my laptop on my desk and my bag behind of my chair.",
+   "options": [
+    "leave",
+    "on",
+    "behind",
+    "of"
+   ],
+   "answer": "D",
+   "why": "'Behind' needs no 'of' after it: my bag is behind my chair.",
+   "wrong": {
+    "A": "'leave' is fine for a daily habit with I. Look at the end of the sentence.",
+    "B": "'on my desk' is right: a desk is a surface. Look at the words after 'my bag'.",
+    "C": "'behind' is right: the bag is at the back of the chair. Check the next word."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Our team sits ___ the HR team and the sales team, in the middle.",
+   "options": [
+    "among",
+    "between",
+    "behind"
+   ],
+   "answer": "B",
+   "why": "'In the middle' of two teams shows between. Our team has one team on each side.",
+   "wrong": {
+    "A": "'among' is for a group of three or more. Here there are two other teams.",
+    "C": "'behind' means at the back. 'In the middle' tells us they sit between the teams."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence means Joseph is inside the building now?",
+   "options": [
+    "Joseph is at the office gate.",
+    "Joseph is near the office.",
+    "Joseph is in the office."
+   ],
+   "answer": "C",
+   "why": "'In' means inside a space, so 'in the office' tells us Joseph is inside the building.",
+   "wrong": {
+    "A": "'at the office gate' means he is at the entrance, still outside.",
+    "B": "'near the office' means a short distance from it, not inside."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The actor's name is ___ the poster in big letters.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "A poster is a flat sheet, and the name is printed on its surface, so we use 'on'.",
+   "wrong": {
+    "B": "'in' is for inside a space. Words printed on a sheet are on it.",
+    "C": "'at' is for a point, like at the door. A poster is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The singer is standing ___ the stage with her band.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "A stage is a raised floor, a surface, so performers stand on the stage.",
+   "wrong": {
+    "A": "'in the stage' would mean inside it. A stage is a surface to stand on.",
+    "C": "Many people say 'at the stage', but performers stand on the stage."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Popcorn is sold ___ the counter near the entrance.",
+   "options": [
+    "in",
+    "at",
+    "under"
+   ],
+   "answer": "B",
+   "why": "A counter is a point where we buy or ask for things, so we say 'at' the counter.",
+   "wrong": {
+    "A": "'in the counter' would mean inside it. For buying, we stand at the counter.",
+    "C": "'under the counter' means below it, hidden. Here people buy there openly."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? In the last scene, the hero is standing at the rain in front of her house.",
+   "options": [
+    "In",
+    "at",
+    "front",
+    "house"
+   ],
+   "answer": "B",
+   "why": "Rain falls all around him, so we say 'in' the rain, just like in the sun.",
+   "wrong": {
+    "A": "'In the last scene' is right: things shown in a film are in it. Look at the word before 'the rain'.",
+    "C": "'front' is right: 'in front of' means he faces her house. Check the word before 'the rain'.",
+    "D": "'house' is fine: it says where he faces. Look at the word before 'the rain'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Two famous singers also act ___ the new film.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "People who are part of a film are in the film, like people in a photo.",
+   "wrong": {
+    "A": "'on' is for surfaces, or for TV and radio (on TV). For a film, say 'in'.",
+    "B": "'at' is for a point, like at the door. For being part of a film, use 'in'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The old film is in TV tonight.",
+    "The old film is at TV tonight.",
+    "The old film is on TV tonight."
+   ],
+   "answer": "C",
+   "why": "We say 'on' TV, on the radio and 'on' the screen for things shown or played there.",
+   "wrong": {
+    "A": "Many people say 'in TV', but shows and films play on TV.",
+    "B": "'at' is for a point, like at the door. For things shown there, say 'on' TV."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "The director sits ___ the two lead actors in the poster, one on each side.",
+   "options": [
+    "among",
+    "between",
+    "next"
+   ],
+   "answer": "B",
+   "why": "'One on each side' means the director is in the middle of two actors, so we use 'between'.",
+   "wrong": {
+    "A": "'among' is for a group of three or more. Here there are two actors.",
+    "C": "'next' needs 'to' after it, and it means beside one person, not in the middle."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The heroine's photo is on the poster, and her name is under of the photo.",
+   "options": [
+    "on",
+    "under",
+    "of",
+    "name"
+   ],
+   "answer": "C",
+   "why": "'Under' goes straight before the thing, with no 'of': her name is under the photo.",
+   "wrong": {
+    "A": "'on the poster' is right: a poster is a surface. Look at the word after under.",
+    "B": "'under' is right: the name is below the photo. Check the next word.",
+    "D": "'name' is fine: it is what sits below the photo. Look at the word after under."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our hotel is ___ Manali, near the Mall Road.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "A",
+   "why": "Manali is a town, and towns and cities take 'in': in Manali.",
+   "wrong": {
+    "B": "'at' is for a point, like at the bus stop. A town is an area, so use 'in'.",
+    "C": "'on' is for surfaces, like on the wall. For towns and cities, use 'in'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "My clothes are ___ the big suitcase.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "The clothes are packed inside the suitcase, so we use 'in': in the suitcase.",
+   "wrong": {
+    "A": "'on the suitcase' means on top of it, outside. The clothes are inside.",
+    "B": "'at' is for a point, like at the door. Inside a bag or box, use 'in'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "There is a small temple ___ the hill.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "A hill is land we stand and build on, so a temple there is on the hill.",
+   "wrong": {
+    "B": "'in the hill' would mean inside it, like a cave.",
+    "C": "'at' is for a point, like at the gate. For a temple on a hill, use 'on'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meera left her water bottle at the auto, under the seat.",
+   "options": [
+    "left",
+    "at",
+    "under",
+    "seat"
+   ],
+   "answer": "B",
+   "why": "An auto is a small vehicle we sit inside, like a car, so we say 'in' the auto.",
+   "wrong": {
+    "A": "'left' is fine: it is the past form of 'leave'. Look at the word before 'the auto'.",
+    "C": "'under the seat' is right: it means below it. Look at the word before 'the auto'.",
+    "D": "'seat' is fine. Check the word before 'the auto'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Many people are standing ___ a long queue at the ticket window.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "A queue is a line of people, and you stand inside that line, so we say 'in' a queue.",
+   "wrong": {
+    "B": "'on' is for a surface. For a line of people, use 'in'.",
+    "C": "'at' is for a point. You are part of the queue, so use 'in'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Rahul is on the car, and Neha is on the bus.",
+    "Rahul is in the car, and Neha is on the bus.",
+    "Rahul is at the car, and Neha is at the bus."
+   ],
+   "answer": "B",
+   "why": "We sit in a car, a small vehicle, but on a bus, a train or a plane.",
+   "wrong": {
+    "A": "'on the car' means on its roof. For sitting inside a car, say 'in'.",
+    "C": "'at the car' means standing next to it, not travelling inside."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Our hotel is ___ the middle of the market.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "B",
+   "why": "We say 'in' the middle of an area, its centre part: in the middle of the market.",
+   "wrong": {
+    "A": "'at' is for a point, like at the end. For the centre of an area, say 'in' the middle.",
+    "C": "'on' is for a surface. For the centre of an area, use 'in' the middle."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Kerala is at the south of India.",
+    "Kerala is on the south of India.",
+    "Kerala is in the south of India."
+   ],
+   "answer": "C",
+   "why": "The south of India is a big area, and Kerala is inside it, so we use 'in'.",
+   "wrong": {
+    "A": "'at' is for a point. The south of India is a big area, so use 'in'.",
+    "B": "'on' is for a surface. For a part of a country, use 'in'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I have only fifty rupees ___ my wallet.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The money is inside the wallet, so we use 'in': in my wallet.",
+   "wrong": {
+    "B": "'on my wallet' means on top of it, outside. The money is inside.",
+    "C": "'at' is for a point, like at the counter. Inside a wallet, use 'in'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The price is written ___ the tag.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "C",
+   "why": "A tag is a small flat card, and the price is printed on it, so we say 'on' the tag.",
+   "wrong": {
+    "A": "'in' is for inside a space. Words printed on a card are on it.",
+    "B": "'at' is for a point, like at the door. A tag is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Imran is waiting ___ the ATM to take out cash.",
+   "options": [
+    "at",
+    "on",
+    "under"
+   ],
+   "answer": "A",
+   "why": "An ATM is a point where people stop to take money, so we say 'at' the ATM.",
+   "wrong": {
+    "B": "'on the ATM' means on top of the machine. People stand at it.",
+    "C": "'under the ATM' means below the machine. People wait at it."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The salary is at my bank account now.",
+    "The salary is on my bank account now.",
+    "The salary is in my bank account now."
+   ],
+   "answer": "C",
+   "why": "We think of an account as a place that holds money inside it, so money is in the account.",
+   "wrong": {
+    "A": "'at' is for a point, like at the bank's counter. Money sits in an account.",
+    "B": "'on' is for a surface. Money is kept in an account."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The vegetable shop is next the bank, on the main road.",
+   "options": [
+    "shop",
+    "next",
+    "on",
+    "road"
+   ],
+   "answer": "B",
+   "why": "'Next' needs 'to' after it to show a place: the shop is next to the bank.",
+   "wrong": {
+    "A": "'shop' is fine: it is the place we talk about. Look at the word before 'the bank'.",
+    "C": "'on the main road' is right: shops are on a road. Look at the word before 'the bank'.",
+    "D": "'road' is fine. Check the word before 'the bank'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "The total amount is shown ___ the bottom of the bill.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "B",
+   "why": "The bottom of a page or a bill is a point, so we say 'at' the bottom, like at the top.",
+   "wrong": {
+    "A": "'in the bottom' is not used for a page. Say 'at' the bottom.",
+    "C": "'on the bottom' means on the underside of a thing. For the end of a bill, say 'at'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Ours is the only sweet shop ___ all the shops in this market.",
+   "options": [
+    "between",
+    "among",
+    "at"
+   ],
+   "answer": "B",
+   "why": "'All the shops' is a big group, and inside a group of three or more we use 'among'.",
+   "wrong": {
+    "A": "'between' is for the middle of two things. Here there are many shops.",
+    "C": "'at' is for a point, like at the door. Inside a group, use 'among'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Online orders are kept at the security cabin, in front to the building.",
+   "options": [
+    "kept",
+    "at",
+    "front",
+    "to"
+   ],
+   "answer": "D",
+   "why": "The phrase is 'in front of', with 'of' at the end: in front of the building.",
+   "wrong": {
+    "A": "'kept' is fine: orders are kept there. Look at the end of the sentence.",
+    "B": "'at the security cabin' is right: it is a point where we collect things. Look after front.",
+    "C": "'front' is right inside 'in front of'. Check the small word after it."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I have a pain ___ my left knee.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "Pain is felt inside a part of the body, so we say a pain in my knee.",
+   "wrong": {
+    "B": "'on my knee' is for something on the skin, like a bandage. Pain is inside.",
+    "C": "'at' is for a point, like at the door. For pain inside the body, use 'in'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Priya has a mosquito bite ___ her arm.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "C",
+   "why": "A bite is on the skin, the outside of the arm, so we say 'on' her arm.",
+   "wrong": {
+    "A": "'in her arm' means inside it, like pain. A bite is on the skin.",
+    "B": "'at' is for a point, like at the door. For something on the skin, use 'on'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Meera does yoga ___ her mat every morning.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "A yoga mat is a flat surface, and she does yoga on top of it, so we use 'on'.",
+   "wrong": {
+    "B": "'in her mat' would mean inside it. A mat is a surface to sit and stand on.",
+    "C": "'at' is for a point, like at the door. A mat is a surface, so use 'on'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The gym is near of my house.",
+    "The gym is near my house.",
+    "The gym is nearly my house."
+   ],
+   "answer": "B",
+   "why": "'Near' means a short distance from, and it goes straight before the place: near my house.",
+   "wrong": {
+    "A": "'near of' adds an extra 'of'. 'Near' needs nothing after it.",
+    "C": "'nearly' means almost (nearly ten). For a short distance, say 'near'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Lakshmi swims ___ the pool every morning.",
+   "options": [
+    "on",
+    "in",
+    "between"
+   ],
+   "answer": "B",
+   "why": "Swimmers are inside the water of the pool, so we say she swims in the pool.",
+   "wrong": {
+    "A": "'on the pool' would mean on top of the water, like a leaf.",
+    "C": "'between' needs two things, like between two lanes. Here there is one pool."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? After the run, Harpreet sat at the grass under a big tree.",
+   "options": [
+    "sat",
+    "at",
+    "under",
+    "tree"
+   ],
+   "answer": "B",
+   "why": "Grass covers the ground's surface, so we sit on the grass.",
+   "wrong": {
+    "A": "'sat' is fine: it is the past form of 'sit'. Look at the word before 'the grass'.",
+    "C": "'under a big tree' is right: below its branches. Look at the word before 'the grass'.",
+    "D": "'tree' is fine. Check the word before 'the grass'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "The heart is ___ the two lungs, a little to the left.",
+   "options": [
+    "among",
+    "under",
+    "between"
+   ],
+   "answer": "C",
+   "why": "There are two lungs, one on each side, so the heart is between them.",
+   "wrong": {
+    "A": "'among' is for a group of three or more. There are two lungs.",
+    "B": "'under' means below them. The heart sits in the middle, at the same level."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which sentence means Tenzin is one person inside a big group of runners?",
+   "options": [
+    "Tenzin is running between two runners.",
+    "Tenzin is running among hundreds of runners.",
+    "Tenzin is running next to a runner."
+   ],
+   "answer": "B",
+   "why": "'Among' means inside a group of three or more, like hundreds of runners.",
+   "wrong": {
+    "A": "'between two runners' means in the middle of just two people.",
+    "C": "'next to a runner' means at the side of one person."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The cows are ___ the cowshed.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "A cowshed is a building, and the cows are inside it, so we use 'in'.",
+   "wrong": {
+    "B": "'on the cowshed' means on its roof. The cows are inside.",
+    "C": "'at' is for a point, like at the gate. Inside a building, use 'in'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My grandfather lives ___ a small village near Nagpur.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "B",
+   "why": "A village is an area where people live, so we say 'in' a village, like in a city.",
+   "wrong": {
+    "A": "'at' is for a point, like at the bus stop. A village is an area, so use 'in'.",
+    "C": "'on' is for surfaces, like on the wall. For a village, use 'in'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers are resting ___ the big neem tree.",
+   "options": [
+    "above",
+    "under",
+    "among"
+   ],
+   "answer": "B",
+   "why": "The farmers are below the branches of the tree, in its shade, so we say 'under' the tree.",
+   "wrong": {
+    "A": "'above the tree' means higher than it, in the air. The farmers rest below it.",
+    "C": "'among' is for a group of three or more. Here there is one tree."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The panchayat office is next the school.",
+    "The panchayat office is beside of the school.",
+    "The panchayat office is next to the school."
+   ],
+   "answer": "C",
+   "why": "To say 'at' the side of a place, we use 'next to', with 'to' after 'next'.",
+   "wrong": {
+    "A": "'next' alone can't show a place. It needs 'to' after it.",
+    "B": "'beside of' adds an extra 'of'. Beside, like next to, goes straight before the place."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Ramesh keeps the seeds ___ a big tin box.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "The seeds are inside the box, with the lid on, so we use 'in': in a tin box.",
+   "wrong": {
+    "A": "'on a box' means on top of it, outside. The seeds are inside.",
+    "B": "'at' is for a point, like at the gate. Inside a box, use 'in'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Every monsoon, there is water at the fields and on the village roads.",
+   "options": [
+    "Every",
+    "at",
+    "on",
+    "roads"
+   ],
+   "answer": "B",
+   "why": "The water fills the fields, an open area, so we say water in the fields.",
+   "wrong": {
+    "A": "'Every monsoon' is fine: it says when. Look at the word before 'the fields'.",
+    "C": "'on the village roads' is right: water lies on a road's surface. Look before 'the fields'.",
+    "D": "'roads' is fine. Check the word before 'the fields'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence means the cat is at the back of the haystack?",
+   "options": [
+    "The cat is in front of the haystack.",
+    "The cat is on the haystack.",
+    "The cat is behind the haystack."
+   ],
+   "answer": "C",
+   "why": "'Behind' means at the back of something, so the cat is at the back of the haystack.",
+   "wrong": {
+    "A": "'in front of' means at the front, the opposite of behind.",
+    "B": "'on the haystack' means sitting on top of it."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? The new tractor is parked behind the panchayat office, near of the old well.",
+   "options": [
+    "parked",
+    "behind",
+    "near",
+    "of"
+   ],
+   "answer": "D",
+   "why": "'Near' goes straight before the place, with no 'of': near the old well.",
+   "wrong": {
+    "A": "'parked' is fine: it says where the tractor was left. Look at the end of the sentence.",
+    "B": "'behind' is right: the tractor is at the back of the office. Look at the words after it.",
+    "C": "'near' is right: the tractor is a short distance from the well. Check the next word."
+   }
+  }
+ ]
+}

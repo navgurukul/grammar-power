@@ -1,0 +1,707 @@
+{
+ "title": "आने-जाने की दिशा: to, into, across, through",
+ "lesson": {
+  "1": "'to', 'into' और 'across' जैसे words बताते हैं कि कोई या कुछ कहाँ जा रहा है। जिस जगह तक जाते और पहुँचते हो, उसके लिए 'to': go to the market, walk to college. सफ़र कहाँ से शुरू हुआ और कहाँ खत्म हुआ, उसके लिए 'from ... to': from Delhi to Agra.",
+  "2": "बाहर से अंदर जाने के लिए 'into' (walk into the room), और अंदर से बाहर आने के लिए 'out of' (take the milk out of the fridge)। किसी surface के ऊपर जाने के लिए 'onto' (slide the dosa onto the plate), और surface से हटने के लिए 'off' (wipe the milk off the table)।",
+  "3": "go, walk, run के बाद to, into, out of, across, through, फिर जगह (the room, the road, the tunnel): Priya ran across the road.",
+  "4": "'Across' मतलब एक तरफ़ से दूसरी तरफ़ तक (walk across the road)। 'Through' मतलब एक तरफ़ से अंदर और दूसरी तरफ़ से बाहर (the train goes through a tunnel)। 'Along' मतलब किसी लंबी लाइन के साथ-साथ चलना, जैसे सड़क या नदी (walk along the beach)।",
+  "5": "'Up' मतलब ऊपर की तरफ़, 'down' मतलब नीचे की तरफ़ (climb up the stairs, run down the hill)। 'Past' मतलब किसी चीज़ के पास से बिना रुके निकल जाना (drive past the temple)। 'Towards' मतलब किसी चीज़ की दिशा में (walk towards the gate)।",
+  "6": "बस, ट्रेन, प्लेन के लिए get on और get off; कार और ऑटो के लिए get in और get out of: Get off the bus at Dadar.",
+  "7": "go home, reach the station, enter the room: इनके साथ to या into नहीं लगता: We reached Delhi at night.",
+  "8": "हम शाम को बीच के किनारे-किनारे चले।",
+  "9": "ट्रेन चेन्नई से बेंगलुरु जाती है।",
+  "10": "राहुल ने अपना टिफ़िन बैग से बाहर निकाला।",
+  "11": "बस एक लंबी सुरंग से होकर गुज़री।",
+  "12": "मीरा नौ बजे स्टेशन पहुँची।",
+  "13": "'go to home' या 'reach to the station' मत कहिए। 'go home', 'reach the station' और 'enter the room' कहिए। 'arrive' के साथ शहर के लिए 'in' और जगह के लिए 'at': 'arrive in Pune', 'arrive at the station'; 'arrive to' कभी नहीं।",
+  "14": "जगह के लिए 'to' लगाइए, 'till' नहीं: 'The bus goes to Pune', 'till Pune' नहीं। बस या ट्रेन से उतरने के लिए 'get down from' से बेहतर है 'get off': 'Get off the bus at Dadar.'"
+ },
+ "questions": {
+  "1": {
+   "why": "पनीर फ्रिज के अंदर से बाहर आ रहा है, इसलिए out of: take it out of the fridge.",
+   "wrong": {
+    "A": "'onto' मतलब किसी surface के ऊपर जाना। पनीर तो फ्रिज के अंदर से आ रहा है।",
+    "B": "'into' मतलब बाहर से अंदर। यहाँ पनीर बाहर आ रहा है।"
+   }
+  },
+  "2": {
+   "why": "दाल पतीले से कटोरी के अंदर जा रही है, इसलिए 'into': into the bowl.",
+   "wrong": {
+    "A": "'off' मतलब surface से हटना, जैसे off the table. दाल कटोरी के अंदर जा रही है।",
+    "C": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road."
+   }
+  },
+  "3": {
+   "why": "'Went' बताता है किसी जगह की तरफ़ जाना, इसलिए जहाँ गईं उसके लिए 'to': went to the market.",
+   "wrong": {
+    "B": "'at' बताता है चीज़ कहाँ है, कहाँ जा रही है नहीं। 'went' के बाद 'to' लगाइए।",
+    "C": "'in' बताता है चीज़ कहाँ है। कहीं जाने के लिए 'to' लगता है।"
+   }
+  },
+  "4": {
+   "why": "'go' या 'come' के बाद 'home' के साथ 'to' नहीं लगता: Rohan went home and slept.",
+   "wrong": {
+    "A": "'cooking' ठीक है: 'after cooking dinner' बताता है कब। 'went' के बाद वाला word देखिए।",
+    "B": "'went' सही है: यह 'go' का past form है। अगला word देखिए।",
+    "D": "'slept' ठीक है: यह 'sleep' का past form है। 'home' से पहले वाला word देखिए।"
+   }
+  },
+  "5": {
+   "why": "डोसा एक सपाट प्लेट के ऊपर जा रहा है, इसलिए 'onto': onto the plate.",
+   "wrong": {
+    "B": "'into' किसी गहरी चीज़ के अंदर जाने के लिए है, जैसे डिब्बा या जार। प्लेट तो सपाट है।",
+    "C": "'through' मतलब एक तरफ़ से अंदर और दूसरी तरफ़ से बाहर, जैसे through a tunnel."
+   }
+  },
+  "6": {
+   "why": "'Enter' का मतलब ही 'go into' है, इसलिए जगह सीधे उसके बाद आती है: entered the kitchen.",
+   "wrong": {
+    "A": "'entered into' में एक extra 'into' है। 'Enter' का मतलब ही अंदर जाना है।",
+    "C": "'entered to' में 'to' extra है। 'Enter' के ठीक बाद जगह आती है।"
+   }
+  },
+  "7": {
+   "why": "दूध टेबल की surface से हटाया जा रहा है, इसलिए wipe it off the table.",
+   "wrong": {
+    "B": "'out of' किसी चीज़ के अंदर से बाहर आने के लिए है, जैसे डिब्बा। टेबल एक surface है।",
+    "C": "'into' मतलब किसी चीज़ के अंदर जाना। यहाँ दूध surface से हटाया जा रहा है।"
+   }
+  },
+  "8": {
+   "why": "'Past' मतलब किसी चीज़ के पास से बिना रुके निकल जाना, तो वेटर हमारी टेबल के पास से आगे चला गया।",
+   "wrong": {
+    "A": "'walked to our table' मतलब वह हमारी टेबल तक पहुँचा और वहीं रुका।",
+    "C": "'towards our table' सिर्फ़ दिशा बताता है; यह नहीं बताता कि वह बिना रुके निकल गया।"
+   }
+  },
+  "9": {
+   "why": "'From ... to' बताता है चीज़ कहाँ से शुरू हुई और कहाँ खत्म: from your phone to your laptop.",
+   "wrong": {
+    "B": "'at' बताता है चीज़ कहाँ है, कहाँ से शुरू हुई नहीं। 'to' के साथ 'from' लगाइए।",
+    "C": "'in' बताता है चीज़ कहाँ है। शुरू वाली जगह के लिए 'from' लगता है।"
+   }
+  },
+  "10": {
+   "why": "SIM card बाहर से slot के अंदर जा रहा है, इसलिए 'into'.",
+   "wrong": {
+    "A": "'off' मतलब surface से दूर हटना। Card तो slot के अंदर जा रहा है।",
+    "B": "'onto' मतलब surface के ऊपर जाना। Slot एक खुली जगह है जिसमें चीज़ अंदर दबाते हैं।"
+   }
+  },
+  "11": {
+   "why": "डिब्बा belt की surface छोड़ रहा है, इसलिए the arm lifts it off the belt.",
+   "wrong": {
+    "B": "'out of' किसी चीज़ के अंदर से बाहर आने के लिए है, जैसे बैग। Belt एक surface है।",
+    "C": "'through' मतलब एक तरफ़ से अंदर और दूसरी तरफ़ से बाहर, जैसे through a tunnel."
+   }
+  },
+  "12": {
+   "why": "'Reach' के बाद 'to' नहीं लगता: the robot reached the gate, बिल्कुल reach Delhi की तरह।",
+   "wrong": {
+    "A": "'delivery' ठीक है: बताता है कौन-सा robot. 'reached' के बाद वाला word देखिए।",
+    "B": "'reached' सही है: यह 'reach' का past form है। अगला word देखिए।",
+    "D": "'gate' ठीक है: यह जगह है। 'the gate' से पहले वाला word देखिए।"
+   }
+  },
+  "13": {
+   "why": "Light fibre के एक सिरे से अंदर जाती है और दूसरे सिरे से बाहर आती है, इसलिए 'through'.",
+   "wrong": {
+    "B": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road. Light fibre के अंदर चलती है।",
+    "C": "'onto' मतलब surface के ऊपर जाना। Light fibre के अंदर चलती है।"
+   }
+  },
+  "14": {
+   "why": "'Down' बताता है नीचे वाले हिस्से की तरफ़ जाना, और यह सीधे जगह से पहले आता है: down the page.",
+   "wrong": {
+    "A": "'to down' में एक extra 'to' है। 'the page' से पहले 'down' को कुछ नहीं चाहिए।",
+    "C": "'down of' में एक extra 'of' है। 'Down' सीधे the page से पहले आता है।"
+   }
+  },
+  "15": {
+   "why": "'From' शुरू की जगह बताता है और 'to' आखिरी जगह: from Delhi to Chennai.",
+   "wrong": {
+    "B": "'since' समय के लिए है (since Monday), जगह के लिए नहीं। हिंदी में 'से' दोनों के लिए है, पर जगह के लिए 'from' चाहिए।",
+    "C": "'off' मतलब surface से हटना, जैसे off the table. शुरू की जगह के लिए 'from' लगाइए।"
+   }
+  },
+  "16": {
+   "why": "'Through' मतलब एक सिरे से अंदर और दूसरे सिरे से बाहर, तो drone दूसरी तरफ़ से निकल आया।",
+   "wrong": {
+    "B": "'into the tunnel' मतलब वह अंदर गया; पता नहीं बाहर निकला या नहीं।",
+    "C": "'towards the tunnel' मतलब उसकी दिशा में; हो सकता है अंदर गया ही न हो।"
+   }
+  },
+  "17": {
+   "why": "'Come' बताता है किसी जगह की तरफ़ आना, इसलिए 'to': come to our office.",
+   "wrong": {
+    "A": "'in' बताता है चीज़ कहाँ है। किसी जगह आने के लिए 'to' लगाइए।",
+    "B": "'at' बताता है चीज़ कहाँ है। 'come' के बाद जगह के साथ 'to' लगता है।"
+   }
+  },
+  "18": {
+   "why": "आप बाहर से cabin के अंदर जा रहे हैं, इसलिए 'into': go into the cabin.",
+   "wrong": {
+    "A": "'onto' मतलब surface के ऊपर जाना, जैसे onto a table. Cabin तो एक कमरा है।",
+    "C": "'off' मतलब surface से दूर हटना। आप cabin के अंदर जा रहे हैं।"
+   }
+  },
+  "19": {
+   "why": "Corridor लंबा है और आप एक सिरे से दूसरे सिरे की तरफ़ उसके साथ चलते हैं, इसलिए 'along'.",
+   "wrong": {
+    "B": "'off' मतलब surface से हटना, जैसे off the table. आप corridor की लंबाई में चल रहे हैं।",
+    "C": "'onto' मतलब surface के ऊपर जाना। आप corridor के साथ-साथ चल रहे हैं, इसलिए 'along'."
+   }
+  },
+  "20": {
+   "why": "'Arrive' के साथ 'to' कभी नहीं लगता। Building के लिए arrive at कहिए: I arrived at the company's office.",
+   "wrong": {
+    "A": "'arrived' ठीक है: यह 'arrive' का past form है। अगला word देखिए।",
+    "C": "'office' ठीक है: यह जगह है। 'arrived' के बाद वाला word देखिए।",
+    "D": "'in Pune' सही है: शहर के लिए 'in' लगता है। 'arrived' के बाद वाला word देखिए।"
+   }
+  },
+  "21": {
+   "why": "Joseph building के अंदर से बाहर आया, इसलिए 'out of'.",
+   "wrong": {
+    "B": "'off' surface या बस से उतरने के लिए है, जैसे off the bus. Building का अंदर होता है, इसलिए 'out of'.",
+    "C": "'onto' मतलब surface के ऊपर जाना। Joseph building से बाहर आया।"
+   }
+  },
+  "22": {
+   "why": "go और come के बाद 'home' के साथ 'to' नहीं लगता: go home, come home.",
+   "wrong": {
+    "A": "बहुत लोग 'go to home' कहते हैं, पर 'home' अकेला ही काफ़ी है: go home.",
+    "C": "'at home' बताता है आप कहाँ हैं। 'go' के बाद सिर्फ़ home कहिए।"
+   }
+  },
+  "23": {
+   "why": "Gate एक खुली जगह है: एक तरफ़ से अंदर और दूसरी तरफ़ से बाहर, इसलिए 'through'.",
+   "wrong": {
+    "A": "'along' मतलब लंबी लाइन के साथ चलना, जैसे सड़क। Gate से तो पार निकलते हैं।",
+    "B": "'across' मतलब किसी area की एक तरफ़ से दूसरी तरफ़, जैसे सड़क। Gate से through जाते हैं।"
+   }
+  },
+  "24": {
+   "why": "'Up' बताता है ऊपर जाना, और 'to' बताता है कहाँ रुकना है: up to the fifth floor.",
+   "wrong": {
+    "B": "'till' समय के लिए है (till 5 p.m.)। जहाँ रुकते हैं उस जगह के लिए 'to' लगाइए।",
+    "C": "'to up' में दोनों words उल्टे हैं। पहले दिशा, फिर मंज़िल: 'up to'."
+   }
+  },
+  "25": {
+   "why": "Rocket पृथ्वी के आस-पास की हवा से space के अंदर गया, इसलिए 'into': into space.",
+   "wrong": {
+    "B": "'onto' मतलब surface के ऊपर जाना। Space कोई surface नहीं है।",
+    "C": "'off' मतलब surface छोड़ना। Rocket space के अंदर जा रहा है।"
+   }
+  },
+  "26": {
+   "why": "पानी ऊँची जगह से नीची जगह की तरफ़ जाता है, इसलिए it flows down the hill.",
+   "wrong": {
+    "A": "'up' मतलब ऊँची जगह की तरफ़। पानी हमेशा नीचे की तरफ़ बहता है।",
+    "C": "'onto' मतलब surface के ऊपर जाना। पानी ढलान से नीचे बहता है।"
+   }
+  },
+  "27": {
+   "why": "नसें नली जैसी होती हैं, खून एक सिरे से अंदर और दूसरे सिरे से बाहर जाता है, इसलिए 'through'.",
+   "wrong": {
+    "A": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road. खून नसों के अंदर चलता है।",
+    "B": "'off' मतलब surface छोड़ना। खून नसों के अंदर चलता है, इसलिए 'through'."
+   }
+  },
+  "28": {
+   "why": "'Reach' के बाद कोई छोटा word नहीं लगता: sunlight reaches the Earth, बिल्कुल reach Delhi की तरह।",
+   "wrong": {
+    "A": "'reaches to' में 'to' extra है। 'Reach' के ठीक बाद जगह आती है।",
+    "C": "'reaches at' में 'at' extra है। 'Reach' के बाद कोई छोटा word नहीं चाहिए।"
+   }
+  },
+  "29": {
+   "why": "'From ... to' सफ़र की शुरुआत और अंत बताता है: from Siberia to India.",
+   "wrong": {
+    "A": "'birds' ठीक है: यही उड़ रहे हैं। 'India' से पहले वाला word देखिए।",
+    "B": "'fly' ठीक है: birds बहुत सारे हैं, इसलिए -s नहीं। 'India' से पहले वाला word देखिए।",
+    "C": "'from' सही है: बताता है सफ़र कहाँ से शुरू हुआ। 'India' से पहले वाला word देखिए।"
+   }
+  },
+  "30": {
+   "why": "Test tube गहरी और पतली होती है, तो liquid उसके अंदर जाता है: into the test tube.",
+   "wrong": {
+    "A": "'scientist' ठीक है: बताता है किसने डाला। 'the test tube' से पहले वाला word देखिए।",
+    "B": "'poured' ठीक है: यह 'pour' का past form है। 'the test tube' से पहले वाला word देखिए।",
+    "D": "'carefully' ठीक है: बताता है कैसे। 'the test tube' से पहले वाला word देखिए।"
+   }
+  },
+  "31": {
+   "why": "'Towards' मतलब किसी जगह की दिशा में, वहाँ पहुँचने से पहले। बादल केरल शुक्रवार को ही पहुँचेंगे।",
+   "wrong": {
+    "B": "'along' मतलब लंबी लाइन के साथ चलना, जैसे समुद्र का किनारा। यहाँ बादल केरल की दिशा में जा रहे हैं।",
+    "C": "'past' मतलब बिना रुके पास से निकल जाना। पर बादल केरल पहुँचेंगे।"
+   }
+  },
+  "32": {
+   "why": "'Past' मतलब किसी चीज़ के पास से बिना रुके निकल जाना, तो comet पृथ्वी के पास से आगे निकल गया।",
+   "wrong": {
+    "A": "'into the Earth' मतलब वह पृथ्वी के अंदर घुस गया, टकरा गया।",
+    "C": "'onto the Earth' मतलब वह पृथ्वी की surface पर उतर गया।"
+   }
+  },
+  "33": {
+   "why": "Players कमरे के अंदर से बाहर आए, इसलिए 'out of'.",
+   "wrong": {
+    "A": "'off' surface या बस छोड़ने के लिए है। कमरे का अंदर होता है, इसलिए 'out of'.",
+    "C": "'onto' मतलब surface के ऊपर जाना। Players कमरा छोड़ रहे हैं।"
+   }
+  },
+  "34": {
+   "why": "'Towards' मतलब किसी चीज़ की दिशा में। Fielder ball पकड़ने के लिए उसकी दिशा में भागा।",
+   "wrong": {
+    "A": "'past' मतलब बिना रुके पास से निकल जाना। उसे ball पकड़नी है, उसके पास से निकलना नहीं।",
+    "C": "'off' मतलब surface छोड़ना, जैसे off the table. वह ball की दिशा में भागता है।"
+   }
+  },
+  "35": {
+   "why": "Top row ऊपर है, तो fans ऊँची जगह की तरफ़ गए: up the stairs.",
+   "wrong": {
+    "A": "'down' मतलब नीचे की तरफ़। उनकी seats top row में हैं।",
+    "B": "'along' मतलब लंबी लाइन के साथ चलना, जैसे सड़क। सीढ़ियाँ ऊपर ले जाती हैं, इसलिए 'up'."
+   }
+  },
+  "36": {
+   "why": "बस, ट्रेन या प्लेन के लिए 'get on' और 'get off' कहते हैं: got off the team bus.",
+   "wrong": {
+    "A": "'out' के साथ 'of' चाहिए, और 'get out of' कार और ऑटो के लिए है। बस के लिए 'get off' कहिए।",
+    "C": "'got down' के बाद 'from' चाहिए। बस के लिए आम तौर पर 'get off' कहते हैं।"
+   }
+  },
+  "37": {
+   "why": "'Arrive' के साथ 'to' कभी नहीं लगता। शहर के लिए 'in': the team arrives in Mumbai.",
+   "wrong": {
+    "A": "'team' ठीक है: यह एक group है, इसलिए arrives में -s है। 'Mumbai' से पहले वाला word देखिए।",
+    "B": "'arrives' एक team के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'series' ठीक है: 'Test series' बताता है क्यों आ रहे हैं। 'Mumbai' से पहले वाला word देखिए।"
+   }
+  },
+  "38": {
+   "why": "'From' बताता है सफ़र कहाँ से शुरू हुआ और 'to' बताता है कहाँ खत्म: from Delhi to Jaipur.",
+   "wrong": {
+    "B": "'till' समय के लिए है (till 5 p.m.)। सफ़र के अंत के लिए 'to' लगाइए।",
+    "C": "'since' समय के लिए है (since Monday)। शुरू की जगह के लिए 'from' लगाइए।"
+   }
+  },
+  "39": {
+   "why": "Gap एक खुली जगह है: ball एक तरफ़ से अंदर गई और दूसरी तरफ़ से बाहर, इसलिए 'through'.",
+   "wrong": {
+    "B": "'along' मतलब लंबी लाइन के साथ चलना, जैसे सड़क। Ball एक खुली जगह से पार निकली।",
+    "C": "'onto' मतलब surface के ऊपर जाना। Gap एक खुली जगह है, इसलिए 'through'."
+   }
+  },
+  "40": {
+   "why": "'Across' मतलब एक तरफ़ से दूसरी तरफ़ तक, जैसे across a road.",
+   "wrong": {
+    "B": "'along the ground' मतलब घास पर, ज़मीन से लगकर लुढ़कना; यह एक तरफ़ से दूसरी तरफ़ नहीं बताता।",
+    "C": "'towards the ground' मतलब ज़मीन की दिशा में, जैसे नीचे गिरना।"
+   }
+  },
+  "41": {
+   "why": "'Go' बताता है किसी जगह की तरफ़ जाना, इसलिए जहाँ जाते हैं उसके लिए 'to': go to college.",
+   "wrong": {
+    "A": "'at' बताता है आप कहाँ हैं, कहाँ जा रहे हैं नहीं। 'go' के बाद 'to' लगाइए।",
+    "C": "'in' बताता है आप कहाँ हैं। 'go' के बाद जगह के साथ 'to' लगता है।"
+   }
+  },
+  "42": {
+   "why": "Notes बैग के अंदर से आए, इसलिए 'out of' her bag कहते हैं। 'Off' surface के लिए है।",
+   "wrong": {
+    "A": "'took' ठीक है: यह 'take' का past form है। 'her bag' से पहले वाला word देखिए।",
+    "B": "'notes' ठीक है: यही उसने निकाले। 'her bag' से पहले वाला word देखिए।",
+    "D": "'before' ठीक है: बताता है कब। 'her bag' से पहले वाला word देखिए।"
+   }
+  },
+  "43": {
+   "why": "Library ground floor से ऊपर है, तो हम ऊँची जगह की तरफ़ गए: up the stairs.",
+   "wrong": {
+    "A": "'down' मतलब नीचे की तरफ़। Second floor, ground floor से ऊपर है।",
+    "B": "'off' मतलब surface छोड़ना, जैसे off the table. सीढ़ियाँ ऊपर या नीचे ले जाती हैं।"
+   }
+  },
+  "44": {
+   "why": "'Enter' का मतलब ही 'go into' है, इसलिए 'into' नहीं चाहिए: the students entered the exam hall.",
+   "wrong": {
+    "A": "'students' ठीक है: यही अंदर जा रहे हैं। 'entered' के बाद वाला word देखिए।",
+    "B": "'entered' सही है: यह 'enter' का past form है। अगला word देखिए।",
+    "D": "'sharp' ठीक है: 'nine o'clock sharp' मतलब ठीक नौ बजे। 'entered' के बाद वाला word देखिए।"
+   }
+  },
+  "45": {
+   "why": "'Past' मतलब किसी के पास से बिना रुके निकल जाना, तो रवि अपने दोस्तों के पास से निकल गया।",
+   "wrong": {
+    "B": "'passed' verb 'pass' का 'past' form है (he passed the exam)। 'walked' के बाद past चाहिए।",
+    "C": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road. लोगों को cross नहीं करते।"
+   }
+  },
+  "46": {
+   "why": "ऑटो कार जैसी छोटी गाड़ी है, इसलिए 'get in' और 'get out of' कहते हैं।",
+   "wrong": {
+    "A": "'get off' बस, ट्रेन या bike के लिए है। ऑटो के लिए 'get out of' कहिए।",
+    "C": "'get down' के साथ 'from' चाहिए, और ऑटो के लिए आम तौर पर 'get out of' कहते हैं।"
+   }
+  },
+  "47": {
+   "why": "Building या campus जैसी जगह के लिए 'arrive' 'at', और शहर के लिए arrive 'in'.",
+   "wrong": {
+    "A": "'Arrive' के साथ 'to' कभी नहीं लगता। Campus जैसी जगह के लिए 'arrived at' कहिए।",
+    "C": "'till' समय के लिए है, जैसे till midnight. arrive के बाद जगह के साथ 'at' लगता है।"
+   }
+  },
+  "48": {
+   "why": "'Out of' बताता है अंदर से बाहर आना: वह library के अंदर थी, फिर बाहर आई।",
+   "wrong": {
+    "A": "'into the library' मतलब वह बाहर से अंदर गई।",
+    "B": "'towards the library' मतलब वह कहीं बाहर से उसकी दिशा में गई।"
+   }
+  },
+  "49": {
+   "why": "Report आपसे चलकर Mr Iyer तक पहुँचती है, इसलिए 'to': send it to Mr Iyer.",
+   "wrong": {
+    "A": "'in' बताता है चीज़ कहाँ है। जिसको चीज़ मिलती है, उसके लिए 'to' लगाइए।",
+    "B": "'at' बताता है चीज़ कहाँ है। जिसको चीज़ मिलती है, उसके लिए 'to' लगाइए।"
+   }
+  },
+  "50": {
+   "why": "Files बाहर से drawer के अंदर जा रही हैं, इसलिए 'into'.",
+   "wrong": {
+    "A": "'off' मतलब surface से दूर हटना। Files drawer के अंदर जा रही हैं।",
+    "C": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road."
+   }
+  },
+  "51": {
+   "why": "Tenth floor, ground floor से ऊपर है, तो lift ऊँची जगह की तरफ़ जाती है: up.",
+   "wrong": {
+    "A": "'down' मतलब नीचे की तरफ़। Tenth floor, ground floor के ऊपर है।",
+    "B": "'along' मतलब लंबी लाइन के साथ चलना, जैसे corridor. Lift ऊपर या नीचे जाती है।"
+   }
+  },
+  "52": {
+   "why": "'Reach' के ठीक बाद जगह आती है, 'to' या 'at' के बिना: reached Hyderabad.",
+   "wrong": {
+    "B": "'reached to' में 'to' extra है। 'Reach' के बाद कोई छोटा word नहीं चाहिए।",
+    "C": "'reached at' में 'at' extra है। Reach के साथ सिर्फ़ जगह कहिए।"
+   }
+  },
+  "53": {
+   "why": "वह corridor से कमरे के अंदर गया, इसलिए 'into': walked into the meeting room.",
+   "wrong": {
+    "A": "'along' मतलब लंबी लाइन के साथ चलना, जैसे corridor. वह कमरे के अंदर गया।",
+    "C": "'onto' मतलब surface के ऊपर जाना। कमरे का अंदर होता है, इसलिए 'into'."
+   }
+  },
+  "54": {
+   "why": "'Come' बताता है किसी जगह की तरफ़ आना, इसलिए जगह के साथ 'to': please come to my cabin.",
+   "wrong": {
+    "A": "'come' ठीक है: यह एक polite request है। अगला word देखिए।",
+    "C": "'after lunch' ठीक है: बताता है कब। 'come' के बाद वाला word देखिए।",
+    "D": "'bring' ठीक है: यह एक और request है। 'come' के बाद वाला word देखिए।"
+   }
+  },
+  "55": {
+   "why": "Security check एक gate या step है जिसे एक तरफ़ से दूसरी तरफ़ पार करते हैं, इसलिए we go 'through' it.",
+   "wrong": {
+    "B": "'across' मतलब किसी area की एक तरफ़ से दूसरी तरफ़, जैसे सड़क। Check से through जाते हैं।",
+    "C": "'along' मतलब लंबी लाइन के साथ चलना, जैसे नदी। Check से through जाते हैं।"
+   }
+  },
+  "56": {
+   "why": "शहर के लिए 'arrive' 'in', और जगह से पहले 'go' के साथ 'to': arrived in Mumbai, went to the office.",
+   "wrong": {
+    "A": "'arrived to' नहीं कहते। शहर के लिए 'arrive' 'in' लगता है।",
+    "C": "'at Mumbai' में शहर के लिए 'at' है, और 'went straight the office' में to छूट गया है।"
+   }
+  },
+  "57": {
+   "why": "Hero किनारे से पानी के अंदर जाता है, इसलिए he jumps into the river.",
+   "wrong": {
+    "A": "'onto' मतलब surface के ऊपर जाना। पानी पर खड़े नहीं हो सकते।",
+    "C": "'off' मतलब surface छोड़ना, जैसे jumping off a wall. वह पानी के अंदर जाता है।"
+   }
+  },
+  "58": {
+   "why": "Singer stage के ऊपर गई, जो एक ऊँची surface है, इसलिए 'onto'.",
+   "wrong": {
+    "B": "'off the stage' मतलब stage छोड़ना। पर उसने वहाँ गाना गाया, तो वह stage पर आई।",
+    "C": "'out of' किसी चीज़ के अंदर से बाहर आने के लिए है। Stage एक surface है।"
+   }
+  },
+  "59": {
+   "why": "कार छोटी है और हम उसके अंदर बैठते हैं, इसलिए we 'get into' a car (या get in)।",
+   "wrong": {
+    "A": "'off' बस, ट्रेन या bike के लिए है। कार के लिए 'get in' या 'into' कहते हैं।",
+    "B": "'onto' surface के ऊपर जाने के लिए है। कार में हम अंदर बैठते हैं।"
+   }
+  },
+  "60": {
+   "why": "'Towards' का मतलब ही 'in the direction of' है, इसलिए उसके बाद 'to' नहीं: runs towards the train.",
+   "wrong": {
+    "A": "'runs' ठीक है: hero एक इंसान है, इसलिए -s. 'towards' के बाद वाला word देखिए।",
+    "B": "'towards' सही है: वह ट्रेन की दिशा में भागता है। अगला word देखिए।",
+    "D": "'leaves' ठीक है: ट्रेन एक चीज़ है, इसलिए -s. 'towards' के बाद वाला word देखिए।"
+   }
+  },
+  "61": {
+   "why": "'From room to room' मतलब building के अंदर, एक तरफ़ से अंदर जाकर दूसरी तरफ़ तक, इसलिए 'through'.",
+   "wrong": {
+    "B": "'across' मतलब किसी खुली जगह की एक तरफ़ से दूसरी तरफ़, जैसे सड़क। Camera अंदर कमरे-कमरे जाता है।",
+    "C": "'onto' मतलब surface के ऊपर जाना। Camera हवेली के अंदर चलता है।"
+   }
+  },
+  "62": {
+   "why": "ट्रेन, बस या प्लेन के लिए 'get on' और 'get off' कहते हैं: got off the train.",
+   "wrong": {
+    "A": "'got down' के साथ 'from' चाहिए, और ट्रेन के लिए आम तौर पर 'get off' कहते हैं।",
+    "C": "'out' के साथ 'of' चाहिए, और 'get out of' कार और ऑटो के लिए है, ट्रेन के लिए नहीं।"
+   }
+  },
+  "63": {
+   "why": "नदी का किनारा पानी के साथ एक लंबी लाइन है, और वे उसके साथ चलते हैं, इसलिए 'along'.",
+   "wrong": {
+    "B": "'into' मतलब किसी चीज़ के अंदर जाना। वे किनारे पर उसके साथ-साथ नाचते हैं।",
+    "C": "'through' मतलब एक सिरे से अंदर और दूसरे से बाहर, जैसे tunnel. किनारा एक लंबी लाइन है।"
+   }
+  },
+  "64": {
+   "why": "'Down' मतलब नीचे की तरफ़ जाना, तो singer stage से नीचे floor पर आई।",
+   "wrong": {
+    "A": "'up the steps' मतलब ऊँची जगह की तरफ़ जाना।",
+    "B": "'onto the stage' मतलब stage के ऊपर जाना, जो ऊँची जगह है।"
+   }
+  },
+  "65": {
+   "why": "'Going' बताता है किसी जगह की तरफ़ जाना, इसलिए जहाँ जा रहे हैं उसके लिए 'to': going to Shimla.",
+   "wrong": {
+    "A": "'in Shimla' बताता है आप कहाँ हैं। जहाँ जा रहे हैं उसके लिए 'to' लगाइए।",
+    "C": "'at' बताता है चीज़ कहाँ है। 'going' के बाद 'to' लगाइए।"
+   }
+  },
+  "66": {
+   "why": "'To' बताता है सफ़र कहाँ खत्म होता है: the taxi took us to the airport.",
+   "wrong": {
+    "A": "'till' समय के लिए है (till 6 p.m.)। जगह के लिए 'to' लगाइए।",
+    "B": "'at' बताता है चीज़ कहाँ है, कहाँ जा रही है नहीं। 'to' लगाइए।"
+   }
+  },
+  "67": {
+   "why": "Tunnel दोनों तरफ़ से खुली होती है: ट्रेन एक सिरे से अंदर और दूसरे से बाहर जाती है, इसलिए 'through'.",
+   "wrong": {
+    "B": "'along' मतलब लंबी लाइन के साथ चलना, जैसे नदी। ट्रेन tunnel के through जाती है।",
+    "C": "'onto' मतलब surface के ऊपर जाना। ट्रेन tunnel के अंदर जाती है।"
+   }
+  },
+  "68": {
+   "why": "'On the other side' बताता है कि हम सड़क की एक तरफ़ से दूसरी तरफ़ गए, इसलिए 'across' the road.",
+   "wrong": {
+    "A": "'walked' ठीक है: यह 'walk' का past form है। 'the busy road' से पहले वाला word देखिए।",
+    "C": "'busy' ठीक है: यह सड़क के बारे में बताता है। उसके पहले वाला word देखिए।",
+    "D": "'other' ठीक है: 'the other side' ही clue है। 'walked' के बाद वाला word देखिए।"
+   }
+  },
+  "69": {
+   "why": "Coast समुद्र के साथ एक लंबी लाइन है, और वे मुंबई से गोवा तक उसके साथ-साथ गए, इसलिए 'along'.",
+   "wrong": {
+    "B": "'across' मतलब एक तरफ़ से दूसरी तरफ़। वे coast के साथ-साथ गए, इसलिए 'along'.",
+    "C": "'through' मतलब एक सिरे से अंदर और दूसरे से बाहर, जैसे tunnel. Coast एक लंबी लाइन है।"
+   }
+  },
+  "70": {
+   "why": "'Past' बताता है किसी जगह के पास से बिना रुके निकल जाना: the bus went past Haridwar.",
+   "wrong": {
+    "A": "'passed' verb 'pass' का 'past' form है (we passed Haridwar)। 'went' के बाद past लगाइए।",
+    "C": "'pass' एक verb है (pass the salt)। 'went' के बाद सही word 'past' है।"
+   }
+  },
+  "71": {
+   "why": "'To the other bank' बताता है कि boats झील की एक तरफ़ से दूसरी तरफ़ गईं, इसलिए 'across'.",
+   "wrong": {
+    "B": "'along' मतलब लंबी लाइन के साथ चलना, जैसे किनारा। Boats दूसरे किनारे तक पार गईं।",
+    "C": "'through' मतलब एक सिरे से अंदर और दूसरे से बाहर, जैसे tunnel. Boats ने झील पार की।"
+   }
+  },
+  "72": {
+   "why": "'From' शुरू की जगह बताता है, इसलिए 'from Chennai' मतलब trip चेन्नई से शुरू हुई।",
+   "wrong": {
+    "A": "'to Chennai from Kochi' मतलब trip कोच्चि से शुरू हुई और चेन्नई में खत्म हुई।",
+    "B": "'towards Chennai' मतलब चेन्नई की दिशा में; यह नहीं बताता कि शुरू कहाँ से हुई।"
+   }
+  },
+  "73": {
+   "why": "पैसे आपसे चलकर आपकी बहन तक पहुँचते हैं, इसलिए 'to': sent it to my sister.",
+   "wrong": {
+    "A": "'on' surface के लिए या apps के लिए है (on UPI)। जिसको चीज़ मिलती है, उसके लिए 'to' लगाइए।",
+    "B": "'at' बताता है चीज़ कहाँ है। जिसको पैसे मिलते हैं, उसके लिए 'to' लगाइए।"
+   }
+  },
+  "74": {
+   "why": "Card मशीन के अंदर से बाहर आता है, इसलिए we take it out of the ATM.",
+   "wrong": {
+    "A": "'into' मतलब बाहर से अंदर। Cash मिलने के बाद card बाहर आता है।",
+    "C": "'off' मतलब surface से दूर हटना। Card ATM के अंदर है, इसलिए 'out of'."
+   }
+  },
+  "75": {
+   "why": "सिक्के बाहर से गुल्लक के अंदर जाते हैं, इसलिए 'into'.",
+   "wrong": {
+    "A": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road.",
+    "B": "'off' मतलब surface से दूर हटना। सिक्के गुल्लक के अंदर जाते हैं।"
+   }
+  },
+  "76": {
+   "why": "go या come के बाद 'home' के साथ 'to' नहीं लगता: we went straight home.",
+   "wrong": {
+    "A": "'From' ठीक है: बताता है हम कहाँ से चले। 'home' से पहले वाला word देखिए।",
+    "B": "'straight' ठीक है: मतलब कहीं रुके बिना। 'home' से पहले वाला word देखिए।",
+    "D": "'with' ठीक है: बताता है हम क्या ले गए। 'home' से पहले वाला word देखिए।"
+   }
+  },
+  "77": {
+   "why": "चौथी मंज़िल का flat सड़क से ऊपर है, तो वह ऊँची जगह की तरफ़ गया: up the stairs.",
+   "wrong": {
+    "B": "'down' मतलब नीचे की तरफ़। वह सड़क से चौथी मंज़िल तक चढ़ता है।",
+    "C": "'along' मतलब लंबी लाइन के साथ चलना, जैसे सड़क। सीढ़ियाँ ऊपर या नीचे ले जाती हैं।"
+   }
+  },
+  "78": {
+   "why": "'Towards' मतलब किसी की दिशा में, और यह सीधे इंसान से पहले आता है: towards me.",
+   "wrong": {
+    "A": "'towards to' में एक extra 'to' है। 'Towards' खुद ही दिशा बताता है।",
+    "B": "'toward of' में एक extra 'of' है। 'Towards' के बाद कुछ नहीं चाहिए।"
+   }
+  },
+  "79": {
+   "why": "'From' बताता है पैसे कहाँ से चले और 'to' बताता है कहाँ पहुँचे: from your account to the shop's.",
+   "wrong": {
+    "A": "'off' मतलब surface छोड़ना, जैसे off the table. शुरू की जगह के लिए 'from' लगाइए।",
+    "C": "'since' समय के लिए है (since Monday)। हिंदी में 'से' दोनों के लिए है, पर जगह के लिए 'from' चाहिए।"
+   }
+  },
+  "80": {
+   "why": "'Into' बताता है बाहर से अंदर जाना, तो आरव दुकान के अंदर पहुँच गया।",
+   "wrong": {
+    "A": "'past the shop' मतलब वह बिना रुके या अंदर गए उसके पास से निकल गया।",
+    "B": "'towards the shop' मतलब उसकी दिशा में; शायद वह अंदर गया ही नहीं।"
+   }
+  },
+  "81": {
+   "why": "Beach लंबा है, और रोहन jog करते हुए उसके साथ-साथ चलता है, इसलिए 'along' the beach.",
+   "wrong": {
+    "B": "'onto' मतलब एक बार किसी surface के ऊपर जाना। वह beach की लंबाई में jog करता है।",
+    "C": "'out of' मतलब अंदर से बाहर। वह beach की लंबाई में jog करता है।"
+   }
+  },
+  "82": {
+   "why": "आपका flat ऊपर है, तो आप ऊँची जगह की तरफ़ जाते हैं: climb up the stairs.",
+   "wrong": {
+    "A": "'off' मतलब surface छोड़ना, जैसे off the table. सीढ़ियाँ ऊपर या नीचे ले जाती हैं।",
+    "C": "'onto' मतलब surface के ऊपर जाना। सीढ़ियाँ आपको ऊपर flat तक ले जाती हैं।"
+   }
+  },
+  "83": {
+   "why": "हवा शरीर के बाहर से आपके फेफड़ों के अंदर जाती है, इसलिए 'into'.",
+   "wrong": {
+    "A": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road.",
+    "B": "'off' मतलब surface से दूर हटना। हवा फेफड़ों के अंदर जाती है।"
+   }
+  },
+  "84": {
+   "why": "Building के लिए 'arrive' के साथ 'at': arrived at the clinic. 'Arrive' के साथ 'to' कभी नहीं लगता।",
+   "wrong": {
+    "A": "'reached to' में 'to' extra है। 'Reach' के ठीक बाद जगह आती है: reached the clinic.",
+    "C": "'arrived to' नहीं कहते। Building के लिए 'arrived at' कहिए।"
+   }
+  },
+  "85": {
+   "why": "Ball mat की surface छोड़कर floor पर गई, इसलिए it rolled off the mat.",
+   "wrong": {
+    "A": "'into' मतलब किसी चीज़ के अंदर जाना। Mat एक सपाट surface है।",
+    "C": "'out of' किसी चीज़ के अंदर से बाहर आने के लिए है, जैसे डिब्बा। Mat एक surface है।"
+   }
+  },
+  "86": {
+   "why": "ऑटो कार जैसी छोटी गाड़ी है, इसलिए 'get out of' कहते हैं: got out of the auto.",
+   "wrong": {
+    "A": "'got' ठीक है: यह 'get' का past form है। अगला word देखिए।",
+    "C": "'outside the hospital' सही है: बताता है कहाँ। 'got' के बाद वाला word देखिए।",
+    "D": "'hospital' ठीक है। 'got' के बाद वाला word देखिए।"
+   }
+  },
+  "87": {
+   "why": "Bloodstream दवाई को शरीर की नसों के अंदर ले जाता है, एक जगह से अंदर और बाकी हर जगह तक, इसलिए 'through'.",
+   "wrong": {
+    "A": "'onto' का मतलब है किसी सतह के ऊपर जाना, जैसे onto a table। दवा खून के अंदर चलती है।",
+    "C": "'across' मतलब किसी area की एक तरफ़ से दूसरी तरफ़। दवाई खून के अंदर चलती है।"
+   }
+  },
+  "88": {
+   "why": "'Up' मतलब ऊँची जगह की तरफ़ जाना, तो वे पहाड़ी के नीचे से ऊपर तक भागे।",
+   "wrong": {
+    "B": "'down the hill' मतलब ऊपर से नीचे, नीची जगह की तरफ़।",
+    "C": "'past the hill' मतलब वे बिना चढ़े उसके पास से निकल गए।"
+   }
+  },
+  "89": {
+   "why": "गायें नदी तक गईं, जहाँ वे पहुँचीं, इसलिए 'to'.",
+   "wrong": {
+    "A": "'at' बताता है चीज़ कहाँ है, कहाँ जा रही है नहीं। 'took' के बाद 'to' लगाइए।",
+    "C": "'in the river' मतलब पानी के अंदर। वह उन्हें पानी पीने के लिए नदी तक ले गया।"
+   }
+  },
+  "90": {
+   "why": "बच्चे किनारे से पानी के अंदर गए, इसलिए they jumped into the pond.",
+   "wrong": {
+    "A": "'off' मतलब surface छोड़ना, जैसे off a wall. वे पानी के अंदर गए।",
+    "B": "'onto' मतलब surface के ऊपर जाना। पानी पर खड़े नहीं हो सकते।"
+   }
+  },
+  "91": {
+   "why": "नारियल ऊपर लगते हैं, तो रामू ऊँची जगह की तरफ़ गया: up the tree.",
+   "wrong": {
+    "A": "'down' मतलब नीचे की तरफ़। नारियल तो ऊपर हैं।",
+    "C": "'off' मतलब surface छोड़ना। रामू ऊपर गया, इसलिए 'up'."
+   }
+  },
+  "92": {
+   "why": "'From ... to' सफ़र की शुरुआत और अंत बताता है: from our village to the mandi.",
+   "wrong": {
+    "A": "'drives' ठीक है: चाचा एक इंसान हैं, इसलिए -s. 'the mandi' से पहले वाला word देखिए।",
+    "B": "'from' सही है: बताता है सफ़र कहाँ से शुरू हुआ। 'the mandi' से पहले वाला word देखिए।",
+    "D": "'mandi' ठीक है: वही जगह है जहाँ वे जाते हैं। उसके पहले वाला word देखिए।"
+   }
+  },
+  "93": {
+   "why": "Pipe एक नली है: पानी एक सिरे से अंदर और दूसरे सिरे से बाहर जाता है, इसलिए 'through'.",
+   "wrong": {
+    "A": "'across' मतलब एक तरफ़ से दूसरी तरफ़, जैसे across a road. पानी pipe के अंदर चलता है।",
+    "C": "'onto' मतलब surface के ऊपर जाना। पानी pipe के अंदर चलता है।"
+   }
+  },
+  "94": {
+   "why": "Load करने में बोरे गाड़ी के ऊपर रखते हैं, और 'onto' ऊपर जाना बताता है: onto the bullock cart.",
+   "wrong": {
+    "A": "'off' मतलब surface से दूर हटना। Load करने में बोरे ऊपर रखते हैं, इसलिए 'onto'.",
+    "B": "'out of' मतलब अंदर से बाहर, जो load करने का उल्टा है।"
+   }
+  },
+  "95": {
+   "why": "'Towards' मतलब किसी जगह की दिशा में। बादल हमारी तरफ़ आ रहे हैं और जल्दी पहुँचेंगे।",
+   "wrong": {
+    "A": "'past' मतलब बिना रुके पास से निकल जाना। पर बारिश यहाँ आएगी, इसलिए 'towards'.",
+    "B": "'off' मतलब surface छोड़ना, जैसे off the table. बादल हमारी तरफ़ आ रहे हैं।"
+   }
+  },
+  "96": {
+   "why": "'Enter' का मतलब ही 'go into' है, इसलिए जगह सीधे उसके बाद आती है: entered the village.",
+   "wrong": {
+    "A": "'entered into' में एक extra 'into' है। 'Enter' का मतलब ही अंदर जाना है।",
+    "C": "'entered in' में 'in' extra है। 'Enter' के ठीक बाद जगह आती है।"
+   }
+  }
+ }
+}

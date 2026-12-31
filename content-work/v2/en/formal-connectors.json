@@ -1,0 +1,1757 @@
+{
+ "id": "formal-connectors",
+ "topic": {
+  "title": "However, Therefore, Despite",
+  "summary": "Linking ideas in emails, essays and interviews"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "'Linking words' help you join ideas in emails, essays and interviews. 'However' and 'on the other hand' show a contrast. 'Therefore' and 'as a result' show a result. 'Moreover' and 'in addition' add one more point. They often start a new sentence, with a comma after them: The bus was late. However, I reached on time."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "'Although' and 'even though' go before a full idea with its own verb, and show a surprise. 'Despite' and 'in spite of' mean the same, but they go before a noun or an '-ing' word: 'despite the rain', 'in spite of being tired'. Don't add 'but' after 'although', and never say 'despite of'."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "'Because' goes before a full idea ('because it rained'); 'because of' goes before a noun ('because of the rain'). 'So that' shows a goal, often with 'can' or 'could': I left early so that I could catch the bus. 'Whereas' compares two different facts: Trains are cheap, whereas flights are fast."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "'Unless' means 'if not': Unless you apply today, you will miss the deadline. To join two full ideas in one sentence with 'however' or 'therefore', put a semicolon before it and a comma after it: Sales rose; therefore, we hired more staff."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "First idea. + However, / Therefore, / Moreover, + second idea → The hotel was far from the beach. However, the rooms were clean."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "Although / Even though + a full idea (it was raining) → Even though it was raining, the match started on time."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "Despite / In spite of + a noun or -ing word (the rain, being tired) → Despite the rain, the farmers went to the mandi."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "My laptop is old. However, it still works well."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "The roads were flooded. As a result, schools stayed closed."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "My sister loves tea, whereas I prefer coffee."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I saved money every month so that I could buy a bicycle."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "In spite of the traffic, Priya reached the office on time."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "In Hindi we say 'haalaanki ... lekin', so it is easy to write 'Although it was late, but we went'. English uses only one: 'Although it was late, we went.'"
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Don't say 'despite of' or 'because of it was raining'. Say 'despite the rain' or 'in spite of the rain' (in spite is two words), and 'because it was raining'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The recipe looked simple. ___, it took me three hours to make.",
+   "options": [
+    "However",
+    "Therefore",
+    "Moreover"
+   ],
+   "answer": "A",
+   "why": "Three hours is not what 'simple' makes us expect, so 'However' shows the contrast.",
+   "wrong": {
+    "B": "'Therefore' shows a result. Taking three hours doesn't follow from a simple recipe.",
+    "C": "'Moreover' adds a point in the same direction. Here the second idea goes against the first."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The milk was left out all night. ___, it went sour.",
+   "options": [
+    "However",
+    "As a result",
+    "On the other hand"
+   ],
+   "answer": "B",
+   "why": "The milk went sour because it was left out, so 'As a result' brings in the result.",
+   "wrong": {
+    "A": "'However' shows a contrast. Sour milk is what we expect after a night outside.",
+    "C": "'On the other hand' brings an opposite side. Sour milk follows from leaving it out."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ the heavy rain, the dhaba was full of customers.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because"
+   ],
+   "answer": "B",
+   "why": "'The heavy rain' is a noun with no verb, and a full dhaba is a surprise, so we use 'Despite'.",
+   "wrong": {
+    "A": "'Although' needs a full idea with a verb ('Although it was raining'). Before a noun, use 'Despite'.",
+    "C": "'Because' needs a full idea with a verb, and the rain isn't why the dhaba was full."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Despite of the power cut, Amma cooked dinner for ten guests.",
+   "options": [
+    "of",
+    "power",
+    "cooked",
+    "guests"
+   ],
+   "answer": "A",
+   "why": "'Despite' never takes 'of'. Say 'despite the power cut', or 'in spite of the power cut'.",
+   "wrong": {
+    "B": "'power' is fine: 'power cut' is the problem she faced. Look at the word after 'Despite'.",
+    "C": "'cooked' is fine: it's what Amma did. Look at the first two words.",
+    "D": "'guests' is fine: ten guests are more than one. Look at the word after 'Despite'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Fresh vegetables taste better. ___, they are cheaper at the local market.",
+   "options": [
+    "In addition",
+    "On the other hand",
+    "Therefore"
+   ],
+   "answer": "A",
+   "why": "Being cheaper is one more good point after tasting better, so 'In addition' adds it.",
+   "wrong": {
+    "B": "'On the other hand' brings an opposite point. Cheaper is another good point, not an opposite.",
+    "C": "'Therefore' shows a result. Low prices aren't caused by better taste."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Although the biryani was spicy, but the children loved it.",
+    "Despite the biryani was spicy, the children loved it.",
+    "Although the biryani was spicy, the children loved it."
+   ],
+   "answer": "C",
+   "why": "'Although' takes a full idea (the biryani was spicy) and joins the two parts alone, with no 'but'.",
+   "wrong": {
+    "A": "'Although' and 'but' do the same job. In Hindi we use both, but English uses one.",
+    "B": "'Despite' can't take a full idea like 'the biryani was spicy'. Use 'although' here."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Aarav cooks dinner ___ his parents can rest after work.",
+   "options": [
+    "so that",
+    "because of",
+    "despite"
+   ],
+   "answer": "A",
+   "why": "Letting his parents rest is the goal of his cooking, and 'so that' brings in a goal, often with 'can'.",
+   "wrong": {
+    "B": "'because of' goes before a noun, not a full idea like 'his parents can rest'.",
+    "C": "'despite' shows a surprise and goes before a noun. Here we need a goal: 'so that'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correctly punctuated sentence.",
+   "options": [
+    "The oven was hot, however the cake did not rise.",
+    "The oven was hot; however, the cake did not rise.",
+    "The oven was hot however, the cake did not rise."
+   ],
+   "answer": "B",
+   "why": "When 'however' joins two full ideas in one sentence, put a semicolon before it and a comma after it.",
+   "wrong": {
+    "A": "A comma alone can't join two full ideas with 'however'. Use a semicolon before it and a comma after.",
+    "C": "Two full ideas need a semicolon before 'however'. The comma then goes after it."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "The new phone has a great camera. ___, the battery drains quickly.",
+   "options": [
+    "Moreover",
+    "However",
+    "Therefore"
+   ],
+   "answer": "B",
+   "why": "A great camera is good news and a weak battery is bad news, so 'However' shows the contrast.",
+   "wrong": {
+    "A": "'Moreover' adds another point in the same direction. A weak battery goes against the camera.",
+    "C": "'Therefore' shows a result. A good camera doesn't make the battery drain."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "The app was full of bugs. ___, many users deleted it.",
+   "options": [
+    "However",
+    "Therefore",
+    "On the other hand"
+   ],
+   "answer": "B",
+   "why": "Users deleted the app because of the bugs, so 'Therefore' brings in the result.",
+   "wrong": {
+    "A": "'However' shows a contrast. Deleting an app full of bugs is expected, not a surprise.",
+    "C": "'On the other hand' brings an opposite point. Deleting a buggy app is not an opposite."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Meera bought a laptop ___ she could learn coding at home.",
+   "options": [
+    "whereas",
+    "unless",
+    "so that"
+   ],
+   "answer": "C",
+   "why": "Learning coding is her goal, and 'so that' brings in a goal, often with 'could' or 'can'.",
+   "wrong": {
+    "A": "'whereas' compares two different facts. Here the second part is her goal.",
+    "B": "'unless' means 'if not' and sets a condition. Here we need her goal."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Inspite of the slow internet, Ravi finished his online test.",
+   "options": [
+    "Inspite",
+    "slow",
+    "finished",
+    "test"
+   ],
+   "answer": "A",
+   "why": "'In spite of' is three separate words. Writing 'Inspite' as one word is a common spelling slip.",
+   "wrong": {
+    "B": "'slow' is fine: it describes the internet. Look at the first word.",
+    "C": "'finished' is fine: it's what Ravi did. Look at the first word.",
+    "D": "'test' is fine: it's what he finished. Look at the first word."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "My old phone was slow, ___ my new one opens apps instantly.",
+   "options": [
+    "whereas",
+    "therefore",
+    "because of"
+   ],
+   "answer": "A",
+   "why": "The sentence compares two different phones, so 'whereas' joins the two opposite facts.",
+   "wrong": {
+    "B": "'therefore' shows a result. The new phone's speed isn't caused by the old one.",
+    "C": "'because of' goes before a noun and gives a reason. Here we compare two facts."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "___ the robot was expensive, the school bought one for its lab.",
+   "options": [
+    "Even though",
+    "Despite",
+    "Because of"
+   ],
+   "answer": "A",
+   "why": "'The robot was expensive' is a full idea with a verb, and buying it is a surprise, so 'Even though'.",
+   "wrong": {
+    "B": "'Despite' goes before a noun ('despite the high price'). Here a full idea follows.",
+    "C": "'Because of' goes before a noun and gives a reason. Here we need a surprise."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The website crashed because of there were too many visitors.",
+    "The website crashed because too many visitors.",
+    "The website crashed, because of so many visitors came.",
+    "The website crashed because of too many visitors."
+   ],
+   "answer": "D",
+   "why": "'Too many visitors' is a noun group with no verb, so it follows 'because of'.",
+   "wrong": {
+    "A": "'there were too many visitors' is a full idea with a verb, so use 'because', not 'because of'.",
+    "B": "'because' alone needs a full idea with a verb ('because there were too many visitors').",
+    "C": "'so many visitors came' has its own verb, so 'because of' can't go before it. Use 'because'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "The update fixed the bugs. ___, it added a dark mode.",
+   "options": [
+    "However",
+    "As a result",
+    "Moreover"
+   ],
+   "answer": "C",
+   "why": "A dark mode is one more good thing after fixing bugs, so 'Moreover' adds the point.",
+   "wrong": {
+    "A": "'However' shows a contrast. Adding a dark mode is another good point, not an opposite.",
+    "B": "'As a result' shows a result. Fixing bugs doesn't cause a dark mode."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I have no full-time work experience. ___, I have done two internships.",
+   "options": [
+    "Therefore",
+    "However",
+    "Moreover"
+   ],
+   "answer": "B",
+   "why": "Internships balance the lack of experience: a strong point against a weak one, so 'However' fits.",
+   "wrong": {
+    "A": "'Therefore' shows a result. Internships are not caused by having no experience.",
+    "C": "'Moreover' adds a point in the same direction. Internships go against 'no experience'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I speak English and Hindi. ___, I can read and write Tamil.",
+   "options": [
+    "In addition",
+    "However",
+    "Therefore"
+   ],
+   "answer": "A",
+   "why": "Tamil is one more language skill, so 'In addition' adds it to the list.",
+   "wrong": {
+    "B": "'However' shows a contrast. Knowing Tamil is another strength, not an opposite.",
+    "C": "'Therefore' shows a result. Speaking English and Hindi doesn't give you Tamil."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I was nervous ___ I had practised a lot for the interview.",
+   "options": [
+    "despite",
+    "even though",
+    "because of"
+   ],
+   "answer": "B",
+   "why": "'I had practised a lot' is a full idea, and nerves after so much practice are a surprise: 'even though'.",
+   "wrong": {
+    "A": "'despite' goes before a noun or '-ing' word ('despite practising'). Here a full idea follows.",
+    "C": "'because of' goes before a noun, and practice isn't a reason to be nervous."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Although I failed once, but I never stopped trying.",
+   "options": [
+    "failed",
+    "once",
+    "but",
+    "trying"
+   ],
+   "answer": "C",
+   "why": "'Although' already joins the two ideas and shows the contrast, so 'but' is extra. Keep only one.",
+   "wrong": {
+    "A": "'failed' is fine: it is the past form. Look at the joining words.",
+    "B": "'once' is fine: it says how many times. Look at the word after the comma.",
+    "D": "'trying' is fine after stopped. Look at the word after the comma."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I prefer teamwork, ___ my brother prefers working alone.",
+   "options": [
+    "whereas",
+    "therefore",
+    "moreover"
+   ],
+   "answer": "A",
+   "why": "The sentence compares two people who like opposite things, so 'whereas' joins the two facts.",
+   "wrong": {
+    "B": "'therefore' shows a result. My brother's choice isn't caused by mine.",
+    "C": "'moreover' adds a point in the same direction. These two facts are opposite."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Despite I had a fever, I attended the HR round.",
+    "Despite of having a fever, I attended the HR round.",
+    "In spite of I had a fever, I attended the HR round.",
+    "In spite of having a fever, I attended the HR round."
+   ],
+   "answer": "D",
+   "why": "'In spite of' goes before a noun or an '-ing' word: 'in spite of having a fever'.",
+   "wrong": {
+    "A": "'Despite' can't take a full idea like 'I had a fever'. Use 'despite having a fever'.",
+    "B": "'Despite' never takes 'of'. Say 'despite having', or 'in spite of having'.",
+    "C": "'In spite of' can't take a full idea with a verb. Use an '-ing' word: 'having'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Unless you ___ the online test, you won't be called for the interview.",
+   "options": [
+    "will clear",
+    "don't clear",
+    "clear"
+   ],
+   "answer": "C",
+   "why": "After 'unless', the future takes the present form, and 'unless' already means 'if not': 'unless you clear'.",
+   "wrong": {
+    "A": "After 'unless', don't use 'will'. Say 'unless you clear', with the present form.",
+    "B": "'Unless you don't' says 'not' twice. 'Unless' already means 'if not'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correctly punctuated sentence.",
+   "options": [
+    "I enjoy sales, moreover I am good with numbers.",
+    "I enjoy sales. Moreover I am good, with numbers.",
+    "I enjoy sales. Moreover, I am good with numbers."
+   ],
+   "answer": "C",
+   "why": "'Moreover' usually starts a new sentence and takes a comma right after it.",
+   "wrong": {
+    "A": "A comma can't join two full ideas with 'moreover'. Start a new sentence: Moreover, I am ...",
+    "B": "The comma belongs right after 'Moreover', not inside 'good with numbers'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Most metals are solid at room temperature. ___, mercury is a liquid.",
+   "options": [
+    "Moreover",
+    "Therefore",
+    "However"
+   ],
+   "answer": "C",
+   "why": "A liquid metal is different from most metals, so 'However' shows the contrast.",
+   "wrong": {
+    "A": "'Moreover' adds a similar point. A liquid metal goes against 'most metals are solid'.",
+    "B": "'Therefore' shows a result. Mercury being liquid doesn't follow from other metals being solid."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Moon has no air. ___, sound cannot travel there.",
+   "options": [
+    "As a result",
+    "However",
+    "On the other hand"
+   ],
+   "answer": "A",
+   "why": "Sound needs air to travel, so silence is the result of having no air: 'As a result'.",
+   "wrong": {
+    "B": "'However' shows a contrast. No sound is what we expect where there is no air.",
+    "C": "'On the other hand' brings an opposite side. No sound follows from having no air."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "___ the cloudy weather, the students saw part of the eclipse.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because"
+   ],
+   "answer": "B",
+   "why": "'The cloudy weather' is a noun with no verb, and seeing the eclipse is a surprise, so 'Despite'.",
+   "wrong": {
+    "A": "'Although' needs a full idea with a verb ('Although it was cloudy'). Before a noun, use 'Despite'.",
+    "C": "'Because' needs a full idea, and clouds are not a reason to see an eclipse."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The rocket launch was delayed because of the weather was bad.",
+   "options": [
+    "rocket",
+    "delayed",
+    "of",
+    "bad"
+   ],
+   "answer": "C",
+   "why": "'The weather was bad' is a full idea with a verb, so it needs 'because', not 'because of'.",
+   "wrong": {
+    "A": "'rocket' is fine: it tells us whose launch was delayed. Look at the joining words.",
+    "B": "'delayed' is fine: it says what happened to the launch. Look after 'because'.",
+    "D": "'bad' is fine: it describes the weather. Look at the word after 'because'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Mercury is the closest planet to the Sun, ___ Neptune is the farthest.",
+   "options": [
+    "whereas",
+    "therefore",
+    "so that"
+   ],
+   "answer": "A",
+   "why": "The sentence compares two planets with opposite facts, so 'whereas' joins them.",
+   "wrong": {
+    "B": "'therefore' shows a result. Neptune's place doesn't follow from Mercury's.",
+    "C": "'so that' gives a goal or purpose. Here we compare two facts."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Scientists cover the samples so that to keep dust out.",
+    "Scientists cover the samples because of dust cannot get in.",
+    "Scientists cover the samples despite dust cannot get in.",
+    "Scientists cover the samples so that dust cannot get in."
+   ],
+   "answer": "D",
+   "why": "Keeping dust out is the purpose of covering the samples, and 'so that' brings in that goal as a full idea.",
+   "wrong": {
+    "A": "'so that' needs a full idea (dust cannot get in). 'To keep' works alone, without 'so that'.",
+    "B": "'because of' goes before a noun, not a full idea. For a goal, use 'so that'.",
+    "C": "'despite' shows a surprise and goes before a noun. For a goal, use 'so that'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Solar power is clean. ___, it doesn't work well on cloudy days.",
+   "options": [
+    "As a result",
+    "In addition",
+    "On the other hand"
+   ],
+   "answer": "C",
+   "why": "Being clean is an advantage and cloudy days are a problem, so 'On the other hand' shows the other side.",
+   "wrong": {
+    "A": "'As a result' shows a result. Cloudy-day problems aren't caused by being clean.",
+    "B": "'In addition' adds another good point. Here a problem comes after an advantage."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence shows a purpose?",
+   "options": [
+    "ISRO tests each rocket many times because of safety rules.",
+    "ISRO tests each rocket many times so that it launches safely.",
+    "ISRO tests each rocket many times, although the tests are costly."
+   ],
+   "answer": "B",
+   "why": "'So that' brings in the goal of the testing, a safe launch. That is a purpose.",
+   "wrong": {
+    "A": "'because of safety rules' gives a reason from outside, not a goal the testing aims for.",
+    "C": "'although' shows a surprise about the cost. It doesn't say what the tests are for."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our team was 20 for 4 after five overs. ___, we won the match easily.",
+   "options": [
+    "However",
+    "Therefore",
+    "Moreover"
+   ],
+   "answer": "A",
+   "why": "A bad start and an easy win don't match, so 'However' shows the contrast.",
+   "wrong": {
+    "B": "'Therefore' shows a result. An easy win doesn't follow from a bad start.",
+    "C": "'Moreover' adds a point in the same direction. The win goes against the bad start."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Rain stopped play for three hours. ___, each team got only twenty overs.",
+   "options": [
+    "However",
+    "On the other hand",
+    "As a result"
+   ],
+   "answer": "C",
+   "why": "Fewer overs came from the long rain break, so 'As a result' brings in the result.",
+   "wrong": {
+    "A": "'However' shows a contrast. Fewer overs after a long rain break is expected.",
+    "B": "'On the other hand' brings an opposite side. Fewer overs follow from the rain break."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The bowler kept going ___ his sore shoulder.",
+   "options": [
+    "although",
+    "despite",
+    "because"
+   ],
+   "answer": "B",
+   "why": "'His sore shoulder' is a noun with no verb, and carrying on in pain is a surprise, so 'despite'.",
+   "wrong": {
+    "A": "'although' needs a full idea with a verb ('although his shoulder was sore').",
+    "C": "'because' needs a full idea, and a sore shoulder is not a reason to keep bowling."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Even though the pitch was green, but the spinners took five wickets.",
+   "options": [
+    "pitch",
+    "green",
+    "but",
+    "wickets"
+   ],
+   "answer": "C",
+   "why": "'Even though' already joins the two ideas and shows the surprise, so 'but' is extra.",
+   "wrong": {
+    "A": "'pitch' is fine: it's the strip where they bowl. Look at the joining words.",
+    "B": "'green' is fine: a green pitch has grass on it. Look at the word after the comma.",
+    "D": "'wickets' is fine: five wickets are more than one. Look at the joining words."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Fast bowlers like bouncy pitches, ___ spinners prefer dry, dusty ones.",
+   "options": [
+    "whereas",
+    "therefore",
+    "in addition"
+   ],
+   "answer": "A",
+   "why": "The sentence compares two kinds of bowlers with different likes, so 'whereas' joins the two facts.",
+   "wrong": {
+    "B": "'therefore' shows a result. What spinners like isn't caused by what fast bowlers like.",
+    "C": "'in addition' adds a similar point. Here the two likes are different."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The captain put a fielder on the boundary ___ the batter could not score easy fours.",
+   "options": [
+    "because of",
+    "so that",
+    "unless"
+   ],
+   "answer": "B",
+   "why": "Stopping easy fours is the captain's goal, so 'so that' brings in the purpose.",
+   "wrong": {
+    "A": "'because of' goes before a noun and gives a reason. Here a full idea shows a goal.",
+    "C": "'unless' means 'if not' and sets a condition. Here we need the captain's goal."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Despite of losing early wickets, the team scored 300.",
+    "Despite they lost early wickets, the team scored 300.",
+    "In spite losing early wickets, the team scored 300.",
+    "Despite losing early wickets, the team scored 300."
+   ],
+   "answer": "D",
+   "why": "'Despite' goes straight before a noun or an '-ing' word, with no 'of': 'despite losing'.",
+   "wrong": {
+    "A": "'Despite' never takes 'of'. Say 'despite losing', or 'in spite of losing'.",
+    "B": "'Despite' can't take a full idea like 'they lost'. Use the '-ing' word: losing.",
+    "C": "'In spite' always needs 'of' after it: 'in spite of losing'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which can replace 'Therefore'? Imran scored a century. Therefore, he was named Player of the Match.",
+   "options": [
+    "However",
+    "As a result",
+    "In addition"
+   ],
+   "answer": "B",
+   "why": "'Therefore' and 'As a result' both show that the second idea follows from the first.",
+   "wrong": {
+    "A": "'However' shows a contrast and would change the meaning. The award follows from the century.",
+    "C": "'In addition' just adds a point. It loses the link that the century earned the award."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The hostel rooms are small. ___, they are clean and bright.",
+   "options": [
+    "However",
+    "Therefore",
+    "In addition"
+   ],
+   "answer": "A",
+   "why": "Small is a weak point, while clean and bright are good points, so 'However' shows the contrast.",
+   "wrong": {
+    "B": "'Therefore' shows a result. Being small doesn't make a room clean and bright.",
+    "C": "'In addition' adds a point in the same direction. Here good points follow a weak one."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Priya studied every day. ___, she topped her class.",
+   "options": [
+    "On the other hand",
+    "As a result",
+    "However"
+   ],
+   "answer": "B",
+   "why": "Topping the class came from studying every day, so 'As a result' brings in the result.",
+   "wrong": {
+    "A": "'On the other hand' brings an opposite side. Topping the class follows from her studying.",
+    "C": "'However' shows a contrast. Topping the class after daily study is expected."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ he was ill, Imran wrote all his exams.",
+   "options": [
+    "Despite",
+    "Because of",
+    "Even though"
+   ],
+   "answer": "C",
+   "why": "'He was ill' is a full idea with a verb, and writing exams while ill is a surprise: 'Even though'.",
+   "wrong": {
+    "A": "'Despite' goes before a noun or '-ing' word ('despite being ill'). Here a full idea follows.",
+    "B": "'Because of' goes before a noun and gives a reason. Here we need a surprise."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Unless you will submit the form today, you can't get a hostel room.",
+   "options": [
+    "will",
+    "submit",
+    "form",
+    "room"
+   ],
+   "answer": "A",
+   "why": "After 'unless', the future takes the present form: 'unless you submit', not 'unless you will submit'.",
+   "wrong": {
+    "B": "'submit' is fine: it's what you need to do. Look at the word before it.",
+    "C": "'form' is fine: it's what you submit. Look at the word after you.",
+    "D": "'room' is fine: it's what you want to get. Look right after 'Unless' you."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Science students have labs every day, therefore arts students have more reading.",
+    "Science students have labs every day, moreover arts students have more reading.",
+    "Science students have labs every day, because of arts students have more reading.",
+    "Science students have labs every day, whereas arts students have more reading."
+   ],
+   "answer": "D",
+   "why": "The sentence compares two groups of students with different routines, so 'whereas' joins the two facts.",
+   "wrong": {
+    "A": "'therefore' shows a result. The arts timetable isn't caused by the science one.",
+    "B": "'moreover' adds a point in the same direction. Here two different routines are compared.",
+    "C": "'because of' goes before a noun and gives a reason. Here we compare two facts."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Ananya joined a study group ___ she could prepare better for placements.",
+   "options": [
+    "although",
+    "because of",
+    "so that"
+   ],
+   "answer": "C",
+   "why": "Preparing better is her goal, and 'so that' brings in a goal, often with 'could'.",
+   "wrong": {
+    "A": "'although' shows a surprise. Joining a group to prepare is no surprise.",
+    "B": "'because of' goes before a noun. Here a full idea with a goal follows."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correctly punctuated sentence.",
+   "options": [
+    "The library was crowded, however I found a seat near the window.",
+    "The library was crowded. However, I found a seat near the window.",
+    "The library was crowded. However I found, a seat near the window."
+   ],
+   "answer": "B",
+   "why": "'However' starts a new sentence here and takes a comma right after it.",
+   "wrong": {
+    "A": "A comma alone can't join two full ideas with 'however'. Use a full stop or a semicolon before it.",
+    "C": "The comma belongs right after 'However', not after 'I found'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which sentence uses 'unless' correctly?",
+   "options": [
+    "You can't enter the exam hall unless you don't show your ID card.",
+    "You can enter the exam hall unless you show your ID card.",
+    "You can't enter the exam hall unless you show your ID card."
+   ],
+   "answer": "C",
+   "why": "'Unless' means 'if not': you can't enter if you don't show your ID card.",
+   "wrong": {
+    "A": "'unless you don't' says 'not' twice. 'Unless' already means 'if not'.",
+    "B": "This says you can enter only when you don't show your ID. That is the opposite."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The client loved our design. ___, they rejected our price.",
+   "options": [
+    "As a result",
+    "However",
+    "In addition"
+   ],
+   "answer": "B",
+   "why": "Loving the design is good news and rejecting the price is bad news, so 'However' shows the contrast.",
+   "wrong": {
+    "A": "'As a result' shows a result. Loving the design doesn't lead to rejecting the price.",
+    "C": "'In addition' adds a point in the same direction. Here good news meets bad news."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our manager is on leave this week. ___, the meeting has been moved to Monday.",
+   "options": [
+    "Therefore",
+    "However",
+    "On the other hand"
+   ],
+   "answer": "A",
+   "why": "The meeting moved because the manager is away, so 'Therefore' brings in the result.",
+   "wrong": {
+    "B": "'However' shows a contrast. Moving a meeting while the manager is away is expected.",
+    "C": "'On the other hand' brings an opposite point. Moving the meeting is not an opposite."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please send the report by Friday. ___, attach last month's sales figures.",
+   "options": [
+    "However",
+    "As a result",
+    "In addition"
+   ],
+   "answer": "C",
+   "why": "Attaching the figures is one more task, so 'In addition' adds it to the request.",
+   "wrong": {
+    "A": "'However' shows a contrast. Attaching figures is another task, not an opposite.",
+    "B": "'As a result' shows a result. The figures aren't caused by sending the report."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The office is close to my home. Moreover, the salary is low.",
+   "options": [
+    "office",
+    "home",
+    "Moreover",
+    "salary"
+   ],
+   "answer": "C",
+   "why": "A close office is good and a low salary is bad, so we need a contrast word like 'However', not 'Moreover'.",
+   "wrong": {
+    "A": "'office' is fine: it's the place we're talking about. Look at the linking word.",
+    "B": "'home' is fine: it says what the office is close to. Look at the linking word.",
+    "D": "'salary' is fine: it's the second point. Look at the word that links the two."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I am writing to request leave because of my sister is getting married.",
+    "I am writing to request leave because my sister's wedding.",
+    "I am writing to request leave although my sister's wedding.",
+    "I am writing to request leave because of my sister's wedding."
+   ],
+   "answer": "D",
+   "why": "'My sister's wedding' is a noun with no verb of its own, so it follows 'because of'.",
+   "wrong": {
+    "A": "'my sister is getting married' is a full idea with a verb, so use 'because', not 'because of'.",
+    "B": "'because' alone needs a full idea with a verb. Before a noun like the wedding, add of.",
+    "C": "'although' shows a surprise and needs a full idea. The wedding is the reason: 'because of'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In spite of he joined last month, Karan already leads the project.",
+    "Inspite of joining last month, Karan already leads the project.",
+    "In spite joining last month, Karan already leads the project.",
+    "In spite of joining last month, Karan already leads the project."
+   ],
+   "answer": "D",
+   "why": "'In spite of' needs all three words, and then a noun or '-ing' word: 'in spite of joining'.",
+   "wrong": {
+    "A": "'In spite of' can't take a full idea like 'he joined'. Use the '-ing' word: joining.",
+    "B": "'Inspite' is two words: in spite. Keep them apart.",
+    "C": "'In spite' always needs 'of' after it: 'in spite of joining'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "We'll miss the deadline ___ we get two more developers.",
+   "options": [
+    "unless",
+    "so that",
+    "whereas"
+   ],
+   "answer": "A",
+   "why": "'Unless' means 'if not': we will miss the deadline if we don't get two more developers.",
+   "wrong": {
+    "B": "'so that' gives a goal. Getting developers is not the goal of missing the deadline.",
+    "C": "'whereas' compares two different facts. Here we need a condition: 'unless'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correctly punctuated sentence.",
+   "options": [
+    "Sales rose by 20 percent therefore; everyone got a bonus.",
+    "Sales rose by 20 percent, therefore everyone got a bonus.",
+    "Sales rose by 20 percent; therefore, everyone got a bonus."
+   ],
+   "answer": "C",
+   "why": "When 'therefore' links two full ideas in one sentence, it takes a semicolon before it and a comma after it.",
+   "wrong": {
+    "A": "The semicolon goes before 'therefore', not after it, and a comma follows 'therefore'.",
+    "B": "A comma alone can't join two full ideas with 'therefore'. Use a semicolon before it."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The film had a weak story. ___, the songs were a big hit.",
+   "options": [
+    "Therefore",
+    "However",
+    "In addition"
+   ],
+   "answer": "B",
+   "why": "A weak story is a bad point and hit songs are a good one, so 'However' shows the contrast.",
+   "wrong": {
+    "A": "'Therefore' shows a result. Hit songs don't come from a weak story.",
+    "C": "'In addition' adds a point in the same direction. Here a good point follows a bad one."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The tickets sold out in one hour. ___, the theatre added an extra show.",
+   "options": [
+    "As a result",
+    "However",
+    "On the other hand"
+   ],
+   "answer": "A",
+   "why": "The extra show was added because tickets sold out fast, so 'As a result' brings in the result.",
+   "wrong": {
+    "B": "'However' shows a contrast. Adding a show after a sell-out is expected.",
+    "C": "'On the other hand' brings an opposite side. The extra show follows from the sell-out."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Meera loves old Hindi songs, ___ her brother listens only to rap.",
+   "options": [
+    "so that",
+    "therefore",
+    "whereas"
+   ],
+   "answer": "C",
+   "why": "The sentence compares two people with different tastes, so 'whereas' joins the two facts.",
+   "wrong": {
+    "A": "'so that' gives a goal. Her brother's taste isn't the goal of her love of old songs.",
+    "B": "'therefore' shows a result. Her brother's taste isn't caused by hers."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Despite the film was long, nobody in the hall felt bored.",
+   "options": [
+    "Despite",
+    "long",
+    "nobody",
+    "bored"
+   ],
+   "answer": "A",
+   "why": "'Despite' can't take a full idea like 'the film was long'. Use 'Although', or say 'despite its length'.",
+   "wrong": {
+    "B": "'long' is fine: it describes the film. Look at the first word.",
+    "C": "'nobody' is fine: it means not one person. Look at the first word.",
+    "D": "'bored' is fine: it says how people felt. Look at the first word."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The director shot the film in Ladakh ___ the scenes would look real.",
+   "options": [
+    "despite",
+    "so that",
+    "because of"
+   ],
+   "answer": "B",
+   "why": "Real-looking scenes were the director's goal, so 'so that' brings in the purpose.",
+   "wrong": {
+    "A": "'despite' goes before a noun and shows a surprise. Here we need a goal: 'so that'.",
+    "C": "'because of' goes before a noun. Here a full idea with a goal follows."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "___ the actor is famous for comedy, he plays a serious villain in his new film.",
+   "options": [
+    "Even though",
+    "Because",
+    "Despite"
+   ],
+   "answer": "A",
+   "why": "'The actor is famous for comedy' is a full idea, and a serious role is a surprise, so 'Even though'.",
+   "wrong": {
+    "B": "'Because' would make his comedy fame the reason for the villain role. That doesn't follow.",
+    "C": "'Despite' goes before a noun or '-ing' word ('despite being famous'). Here a full idea follows."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Unless the reviews will be good, the film won't run for long.",
+    "Unless the reviews aren't good, the film won't run for long.",
+    "Unless the reviews are good, the film won't run for long."
+   ],
+   "answer": "C",
+   "why": "After 'unless', use the present form for the future, and no extra 'not': 'unless the reviews are good'.",
+   "wrong": {
+    "A": "After 'unless', don't use 'will'. Say 'unless the reviews are good'.",
+    "B": "'unless ... aren't' says 'not' twice. 'Unless' already means 'if not'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which can replace 'In addition'? The show has great actors. In addition, the music is lovely.",
+   "options": [
+    "However",
+    "Therefore",
+    "Moreover"
+   ],
+   "answer": "C",
+   "why": "'In addition' and 'Moreover' both add one more point in the same direction.",
+   "wrong": {
+    "A": "'However' shows a contrast. Lovely music isn't the opposite of great actors.",
+    "B": "'Therefore' shows a result. Lovely music isn't caused by great actors."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our flight was delayed by five hours. ___, we missed our connecting train.",
+   "options": [
+    "However",
+    "As a result",
+    "On the other hand"
+   ],
+   "answer": "B",
+   "why": "Missing the train was caused by the long delay, so 'As a result' brings in the result.",
+   "wrong": {
+    "A": "'However' shows a contrast. Missing a train after a long delay is expected.",
+    "C": "'On the other hand' brings an opposite side. The missed train follows from the delay."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The hotel was far from the beach. ___, the rooms were large and clean.",
+   "options": [
+    "However",
+    "Therefore",
+    "As a result"
+   ],
+   "answer": "A",
+   "why": "Far from the beach is a weak point and large, clean rooms are good, so 'However' shows the contrast.",
+   "wrong": {
+    "B": "'Therefore' shows a result. Clean rooms aren't caused by being far from the beach.",
+    "C": "'As a result' shows a result. Being far from the beach doesn't make rooms large."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ the long queue, we got our tickets in ten minutes.",
+   "options": [
+    "Although",
+    "Because",
+    "Despite"
+   ],
+   "answer": "C",
+   "why": "'The long queue' is a noun with no verb, and getting tickets fast is a surprise, so 'Despite'.",
+   "wrong": {
+    "A": "'Although' needs a full idea with a verb ('Although the queue was long').",
+    "B": "'Because' needs a full idea, and a long queue is not a reason to get tickets fast."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Unless we don't book today, the prices will go up.",
+   "options": [
+    "don't",
+    "book",
+    "prices",
+    "up"
+   ],
+   "answer": "A",
+   "why": "'Unless' already means 'if not', so 'don't' is extra: 'unless we book today'.",
+   "wrong": {
+    "B": "'book' is fine: it's what we need to do. Look at the word before it.",
+    "C": "'prices' is fine: it's what will go up. Look right after 'Unless' we.",
+    "D": "'up' is fine: 'go up' means rise. Look right after 'Unless' we."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Trains are cheaper, ___ flights save a lot of time.",
+   "options": [
+    "whereas",
+    "therefore",
+    "in addition"
+   ],
+   "answer": "A",
+   "why": "The sentence compares trains and flights, each with a different strong point, so 'whereas' joins them.",
+   "wrong": {
+    "B": "'therefore' shows a result. Flights saving time isn't caused by cheap trains.",
+    "C": "'in addition' adds a point about the same thing. Here two different options are compared."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We left at 5 a.m. so that to see the sunrise at Tiger Hill.",
+    "We left at 5 a.m. because of we could see the sunrise at Tiger Hill.",
+    "We left at 5 a.m. so that we could see the sunrise at Tiger Hill."
+   ],
+   "answer": "C",
+   "why": "'So that' brings in the goal as a full idea, with 'could': 'so that we could see the sunrise'.",
+   "wrong": {
+    "A": "'so that' needs a full idea (we could see). 'To see' works alone, without 'so that'.",
+    "B": "'because of' goes before a noun, not a full idea. For a goal, use 'so that'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "We booked our flight two months early; ___, the fare was much lower.",
+   "options": [
+    "therefore",
+    "however",
+    "on the other hand"
+   ],
+   "answer": "A",
+   "why": "The low fare came from booking early, so 'therefore' shows the result. After the semicolon, it takes a comma.",
+   "wrong": {
+    "B": "'however' shows a contrast. A lower fare after booking early is what we expect.",
+    "C": "'on the other hand' brings an opposite side. The lower fare follows from booking early."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Although the road was narrow, but the driver drove safely.",
+    "Despite the narrow road, the driver drove safely.",
+    "Despite the road was narrow, the driver drove safely.",
+    "In spite the narrow road, the driver drove safely."
+   ],
+   "answer": "B",
+   "why": "'The narrow road' is a noun with no verb, so 'Despite' can go straight before it.",
+   "wrong": {
+    "A": "'Although' and 'but' do the same job. In English, use only one of them.",
+    "C": "'Despite' can't take a full idea like 'the road was narrow'. Use 'although' for that.",
+    "D": "'In spite' always needs 'of' after it: 'in spite of the narrow road'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Onions were cheap last month. ___, this month they cost double.",
+   "options": [
+    "Moreover",
+    "However",
+    "Therefore"
+   ],
+   "answer": "B",
+   "why": "Cheap last month and double the price now don't match, so 'However' shows the contrast.",
+   "wrong": {
+    "A": "'Moreover' adds a point in the same direction. A higher price goes against 'cheap'.",
+    "C": "'Therefore' shows a result. Higher prices don't come from being cheap last month."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Riya saved part of her salary every month. ___, she bought a scooter without a loan.",
+   "options": [
+    "As a result",
+    "However",
+    "On the other hand"
+   ],
+   "answer": "A",
+   "why": "Buying the scooter without a loan came from her saving, so 'As a result' brings in the result.",
+   "wrong": {
+    "B": "'However' shows a contrast. Buying a scooter after saving is expected.",
+    "C": "'On the other hand' brings an opposite side. The scooter follows from her saving."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This shop gives free delivery. ___, it offers ten percent off your first order.",
+   "options": [
+    "However",
+    "Therefore",
+    "In addition"
+   ],
+   "answer": "C",
+   "why": "A discount is one more good offer after free delivery, so 'In addition' adds it.",
+   "wrong": {
+    "A": "'However' shows a contrast. A discount is another good point, not an opposite.",
+    "B": "'Therefore' shows a result. A discount isn't caused by free delivery."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Many shops closed early because of it was Diwali.",
+   "options": [
+    "shops",
+    "early",
+    "of",
+    "Diwali"
+   ],
+   "answer": "C",
+   "why": "'It was Diwali' is a full idea with a verb, so we use 'because' without 'of'.",
+   "wrong": {
+    "A": "'shops' is fine: more than one shop closed. Look at the joining words.",
+    "B": "'early' is fine: it says when they closed. Look at the words after it.",
+    "D": "'Diwali' is fine: it's the reason for closing. Look at the word before 'it'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Cash payments are slow, ___ UPI payments take a few seconds.",
+   "options": [
+    "so that",
+    "whereas",
+    "therefore"
+   ],
+   "answer": "B",
+   "why": "The sentence compares two ways to pay with different speeds, so 'whereas' joins the two facts.",
+   "wrong": {
+    "A": "'so that' gives a goal. Fast UPI isn't the goal of slow cash payments.",
+    "C": "'therefore' shows a result. UPI's speed isn't caused by cash being slow."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Aarav keeps a budget ___ he doesn't run out of money before payday.",
+   "options": [
+    "so that",
+    "despite",
+    "whereas"
+   ],
+   "answer": "A",
+   "why": "Not running out of money is his goal, so 'so that' brings in the purpose.",
+   "wrong": {
+    "B": "'despite' goes before a noun and shows a surprise. Here we need a goal.",
+    "C": "'whereas' compares two different facts. Here the second part is his goal."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Even though the phone was on sale, but it was still too expensive for me.",
+    "Even though of the sale, the phone was still too expensive for me.",
+    "Despite the phone was on sale, it was still too expensive for me.",
+    "Even though the phone was on sale, it was still too expensive for me."
+   ],
+   "answer": "D",
+   "why": "'Even though' takes a full idea (the phone was on sale) and joins the two parts alone.",
+   "wrong": {
+    "A": "'Even though' and 'but' do the same job. In English, use only one.",
+    "B": "'Even though' never takes 'of'. Before a noun like the sale, use 'despite'.",
+    "C": "'Despite' can't take a full idea like 'the phone was on sale'. Use 'even though' here."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which sentence shows a contrast?",
+   "options": [
+    "Rent in the city is high; therefore, many people share flats.",
+    "Rent in the city is high; moreover, food is expensive.",
+    "Rent in the city is high; however, salaries are also higher."
+   ],
+   "answer": "C",
+   "why": "'However' sets a good point (higher salaries) against a bad one (high rent): that's a contrast.",
+   "wrong": {
+    "A": "'therefore' shows a result: people share flats because rent is high.",
+    "B": "'moreover' adds another point in the same direction: two high costs."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Running is good for your heart. ___, it helps you sleep better.",
+   "options": [
+    "However",
+    "Moreover",
+    "Therefore"
+   ],
+   "answer": "B",
+   "why": "Better sleep is one more benefit of running, so 'Moreover' adds the point.",
+   "wrong": {
+    "A": "'However' shows a contrast. Better sleep is another good point, not an opposite.",
+    "C": "'Therefore' shows a result. Better sleep isn't caused by a healthy heart."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Harpreet did yoga every day. ___, her back pain went away.",
+   "options": [
+    "As a result",
+    "However",
+    "On the other hand"
+   ],
+   "answer": "A",
+   "why": "Her back pain went away because of daily yoga, so 'As a result' brings in the result.",
+   "wrong": {
+    "B": "'However' shows a contrast. Pain going away after yoga is what we hope for.",
+    "C": "'On the other hand' brings an opposite side. Her pain going away follows from the yoga."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ being tired, Kavya finished her 5 km run.",
+   "options": [
+    "Although",
+    "Because",
+    "Despite"
+   ],
+   "answer": "C",
+   "why": "'Being tired' is an '-ing' word, and finishing anyway is a surprise, so 'Despite' fits.",
+   "wrong": {
+    "A": "'Although' needs a full idea with a verb ('Although she was tired').",
+    "B": "'Because' needs a full idea, and being tired isn't a reason to finish a run."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Although Imran eats healthy food, but he rarely exercises.",
+   "options": [
+    "eats",
+    "but",
+    "healthy",
+    "rarely"
+   ],
+   "answer": "B",
+   "why": "'Although' already joins the two ideas and shows the contrast, so 'but' is extra. Keep only one.",
+   "wrong": {
+    "A": "'eats' is fine: Imran is one person, so eats has -s. Look at the joining words.",
+    "C": "'healthy' is fine: it describes his food. Look at the word after the comma.",
+    "D": "'rarely' is fine: it means not often. Look at the word after the comma."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Some people feel fresh after six hours of sleep, ___ others need eight.",
+   "options": [
+    "therefore",
+    "whereas",
+    "so that"
+   ],
+   "answer": "B",
+   "why": "The sentence compares two groups with different sleep needs, so 'whereas' joins the two facts.",
+   "wrong": {
+    "A": "'therefore' shows a result. Others needing eight hours isn't caused by the first group.",
+    "C": "'so that' gives a goal. Needing eight hours isn't a goal here."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You won't build stamina unless you don't exercise regularly.",
+    "You won't build stamina unless you will exercise regularly.",
+    "You will build stamina unless you exercise regularly.",
+    "You won't build stamina unless you exercise regularly."
+   ],
+   "answer": "D",
+   "why": "'Unless' means 'if not': you won't build stamina if you don't exercise regularly.",
+   "wrong": {
+    "A": "'unless you don't' says 'not' twice. 'Unless' already means 'if not'.",
+    "B": "After 'unless', don't use 'will'. Say 'unless you exercise', with the present form.",
+    "C": "This says exercising stops you building stamina. That is the opposite of the truth."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correctly punctuated sentence.",
+   "options": [
+    "The clinic was crowded; however, the doctor saw us quickly.",
+    "The clinic was crowded, however, the doctor saw us quickly.",
+    "The clinic was crowded however the doctor saw us quickly."
+   ],
+   "answer": "A",
+   "why": "When 'however' links two full ideas in one sentence, put a semicolon before it and a comma after it.",
+   "wrong": {
+    "B": "Commas alone can't join two full ideas with 'however'. Put a semicolon before 'however'.",
+    "C": "Two full ideas need a semicolon before 'however' and a comma after it."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which can replace 'Despite'? Despite the pain, Joseph finished the marathon.",
+   "options": [
+    "Although",
+    "Because of",
+    "In spite of"
+   ],
+   "answer": "C",
+   "why": "'Despite' and 'In spite of' mean the same, and both go before a noun like 'the pain'.",
+   "wrong": {
+    "A": "'Although' has a similar meaning, but it needs a full idea with a verb ('Although he was in pain').",
+    "B": "'Because of' gives a reason. The pain was not why he finished."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The rains came on time this year. ___, the rice harvest was very good.",
+   "options": [
+    "However",
+    "As a result",
+    "On the other hand"
+   ],
+   "answer": "B",
+   "why": "The good harvest came from timely rain, so 'As a result' brings in the result.",
+   "wrong": {
+    "A": "'However' shows a contrast. A good harvest after timely rain is expected.",
+    "C": "'On the other hand' brings an opposite side. The harvest follows from the rain."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Tractors save time. ___, they cost a lot to buy and repair.",
+   "options": [
+    "However",
+    "Therefore",
+    "Moreover"
+   ],
+   "answer": "A",
+   "why": "Saving time is an advantage and the high cost is a problem, so 'However' shows the contrast.",
+   "wrong": {
+    "B": "'Therefore' shows a result. High costs aren't caused by saving time.",
+    "C": "'Moreover' adds another point in the same direction. Here a problem follows an advantage."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmers went to the mandi ___ the heavy rain.",
+   "options": [
+    "although",
+    "because",
+    "despite"
+   ],
+   "answer": "C",
+   "why": "'The heavy rain' is a noun with no verb, and going out in it is a surprise, so 'despite'.",
+   "wrong": {
+    "A": "'although' needs a full idea with a verb ('although it was raining heavily').",
+    "B": "'because' needs a full idea, and heavy rain is not a reason to go to the mandi."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Despite of the dry season, the well still had water.",
+   "options": [
+    "dry",
+    "of",
+    "still",
+    "water"
+   ],
+   "answer": "B",
+   "why": "'Despite' never takes 'of'. Say 'despite the dry season', or 'in spite of the dry season'.",
+   "wrong": {
+    "A": "'dry' is fine: it describes the season. Look at the word after 'Despite'.",
+    "C": "'still' is fine: it shows the surprise. Look at the word after 'Despite'.",
+    "D": "'water' is fine: it's what the well had. Look at the word after 'Despite'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Wheat grows in winter, ___ rice needs the summer rains.",
+   "options": [
+    "therefore",
+    "in addition",
+    "whereas"
+   ],
+   "answer": "C",
+   "why": "The sentence compares two crops that grow in different seasons, so 'whereas' joins the two facts.",
+   "wrong": {
+    "A": "'therefore' shows a result. Rice needing rain isn't caused by wheat growing in winter.",
+    "B": "'in addition' adds a similar point. Here the two crops are different."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Lakshmi built a small tank ___ she could store rainwater for her vegetables.",
+   "options": [
+    "because of",
+    "so that",
+    "unless"
+   ],
+   "answer": "B",
+   "why": "Storing rainwater is her goal, and 'so that' brings in a goal, often with 'could'.",
+   "wrong": {
+    "A": "'because of' goes before a noun. Here a full idea with a goal follows.",
+    "C": "'unless' means 'if not' and sets a condition. Here we need her goal."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The panchayat meeting was put off because the harvest.",
+    "The panchayat meeting was put off because of the harvest was on.",
+    "The panchayat meeting was put off because of the harvest."
+   ],
+   "answer": "C",
+   "why": "'The harvest' is a noun with no verb of its own, so 'because of' goes before it.",
+   "wrong": {
+    "A": "'because' alone needs a full idea with a verb ('because the harvest was on').",
+    "B": "'because of' can't take a full idea with a verb. Use 'because' before 'the harvest was on'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which can replace 'Although'? Although the soil is poor, the farmers grow good millet.",
+   "options": [
+    "Despite",
+    "Because",
+    "Even though"
+   ],
+   "answer": "C",
+   "why": "'Although' and 'Even though' both take a full idea and show a surprise: poor soil, good millet.",
+   "wrong": {
+    "A": "'Despite' needs a noun or '-ing' word, not a full idea like 'the soil is poor'.",
+    "B": "'Because' gives a reason. Poor soil isn't why the millet is good."
+   }
+  }
+ ]
+}

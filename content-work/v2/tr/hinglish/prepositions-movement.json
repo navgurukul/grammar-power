@@ -1,0 +1,707 @@
+{
+ "title": "To, Into, Across, Through: kidhar jaana hai?",
+ "lesson": {
+  "1": "'to', 'into' aur 'across' jaise words batate hain ki koi ya kuch kahan ja raha hai. Jis jagah tak jaate aur pahunchte ho, uske liye 'to': go to the market, walk to college. Safar kahan se shuru hua aur kahan khatam hua, uske liye 'from ... to': from Delhi to Agra.",
+  "2": "Bahar se andar jaane ke liye 'into' (walk into the room), aur andar se bahar aane ke liye 'out of' (take the milk out of the fridge). Kisi surface ke upar jaane ke liye 'onto' (slide the dosa onto the plate), aur surface se hatne ke liye 'off' (wipe the milk off the table).",
+  "3": "go, walk, run ke baad to, into, out of, across, through, phir jagah (the room, the road, the tunnel): Priya ran across the road.",
+  "4": "'Across' matlab ek side se doosri side tak (walk across the road). 'Through' matlab ek taraf se andar aur doosri taraf se bahar (the train goes through a tunnel). 'Along' matlab kisi lambi line ke saath-saath chalna, jaise sadak ya nadi (walk along the beach).",
+  "5": "'Up' matlab upar ki taraf, 'down' matlab neeche ki taraf (climb up the stairs, run down the hill). 'Past' matlab kisi cheez ke paas se bina ruke nikal jaana (drive past the temple). 'Towards' matlab kisi cheez ki disha mein (walk towards the gate).",
+  "6": "Bus, train, plane ke liye get on aur get off; car aur auto ke liye get in aur get out of: Get off the bus at Dadar.",
+  "7": "go home, reach the station, enter the room: inke saath to ya into nahin lagta: We reached Delhi at night.",
+  "8": "Hum shaam ko beach ke kinare-kinare chale.",
+  "9": "Train Chennai se Bengaluru jaati hai.",
+  "10": "Rahul ne apna tiffin bag se bahar nikala.",
+  "11": "Bus ek lambi surang se hokar guzri.",
+  "12": "Meera nau baje station pahunchi.",
+  "13": "'go to home' ya 'reach to the station' mat bolo. 'go home', 'reach the station' aur 'enter the room' bolo. 'arrive' ke saath shehar ke liye 'in' aur jagah ke liye 'at': 'arrive in Pune', 'arrive at the station'; 'arrive to' kabhi nahin.",
+  "14": "Jagah ke liye 'to' lagao, 'till' nahin: 'The bus goes to Pune', 'till Pune' nahin. Bus ya train se utarne ke liye 'get down from' se better hai 'get off': 'Get off the bus at Dadar.'"
+ },
+ "questions": {
+  "1": {
+   "why": "Paneer fridge ke andar se bahar aa raha hai, isliye out of: take it out of the fridge.",
+   "wrong": {
+    "A": "'onto' matlab kisi surface ke upar jaana. Paneer toh fridge ke andar se aa raha hai.",
+    "B": "'into' matlab bahar se andar. Yahan paneer bahar aa raha hai."
+   }
+  },
+  "2": {
+   "why": "Dal pateele se bowl ke andar ja rahi hai, isliye 'into': into the bowl.",
+   "wrong": {
+    "A": "'off' matlab surface se hatna, jaise off the table. Dal bowl ke andar ja rahi hai.",
+    "C": "'across' matlab ek side se doosri side, jaise across a road."
+   }
+  },
+  "3": {
+   "why": "'Went' batata hai kisi jagah ki taraf jaana, isliye jahan gayi uske liye 'to': went to the market.",
+   "wrong": {
+    "B": "'at' batata hai cheez kahan hai, kahan ja rahi hai nahin. 'went' ke baad 'to' lagao.",
+    "C": "'in' batata hai cheez kahan hai. Kahin jaane ke liye 'to' lagta hai."
+   }
+  },
+  "4": {
+   "why": "'go' ya 'come' ke baad 'home' ke saath 'to' nahin lagta: Rohan went home and slept.",
+   "wrong": {
+    "A": "'cooking' theek hai: 'after cooking dinner' batata hai kab. 'went' ke baad wala word dekho.",
+    "B": "'went' sahi hai: yeh 'go' ka past form hai. Agla word dekho.",
+    "D": "'slept' theek hai: yeh 'sleep' ka past form hai. 'home' se pehle wala word dekho."
+   }
+  },
+  "5": {
+   "why": "Dosa ek flat plate ke upar ja raha hai, isliye 'onto': onto the plate.",
+   "wrong": {
+    "B": "'into' kisi gehri cheez ke andar jaane ke liye hai, jaise box ya jar. Plate toh flat hai.",
+    "C": "'through' matlab ek taraf se andar aur doosri taraf se bahar, jaise through a tunnel."
+   }
+  },
+  "6": {
+   "why": "'Enter' ka matlab hi 'go into' hai, isliye jagah seedha uske baad aati hai: entered the kitchen.",
+   "wrong": {
+    "A": "'entered into' mein ek extra 'into' hai. 'Enter' ka matlab hi andar jaana hai.",
+    "C": "'entered to' mein 'to' extra hai. 'Enter' ke turant baad jagah aati hai."
+   }
+  },
+  "7": {
+   "why": "Doodh table ki surface se hataya ja raha hai, isliye wipe it off the table.",
+   "wrong": {
+    "B": "'out of' kisi cheez ke andar se bahar aane ke liye hai, jaise box. Table ek surface hai.",
+    "C": "'into' matlab kisi cheez ke andar jaana. Yahan doodh surface se hataya ja raha hai."
+   }
+  },
+  "8": {
+   "why": "'Past' matlab kisi cheez ke paas se bina ruke nikal jaana, toh waiter hamari table ke paas se aage chala gaya.",
+   "wrong": {
+    "A": "'walked to our table' matlab woh hamari table tak pahuncha aur wahin ruka.",
+    "C": "'towards our table' sirf disha batata hai; yeh nahin batata ki woh bina ruke nikal gaya."
+   }
+  },
+  "9": {
+   "why": "'From ... to' batata hai cheez kahan se shuru hui aur kahan khatam: from your phone to your laptop.",
+   "wrong": {
+    "B": "'at' batata hai cheez kahan hai, kahan se shuru hui nahin. 'to' ke saath 'from' lagao.",
+    "C": "'in' batata hai cheez kahan hai. Shuru wali jagah ke liye 'from' lagta hai."
+   }
+  },
+  "10": {
+   "why": "SIM card bahar se slot ke andar ja raha hai, isliye 'into'.",
+   "wrong": {
+    "A": "'off' matlab surface se door hatna. Card toh slot ke andar ja raha hai.",
+    "B": "'onto' matlab surface ke upar jaana. Slot ek khuli jagah hai jismein cheez andar dabate hain."
+   }
+  },
+  "11": {
+   "why": "Box belt ki surface chhod raha hai, isliye the arm lifts it off the belt.",
+   "wrong": {
+    "B": "'out of' kisi cheez ke andar se bahar aane ke liye hai, jaise bag. Belt ek surface hai.",
+    "C": "'through' matlab ek taraf se andar aur doosri taraf se bahar, jaise through a tunnel."
+   }
+  },
+  "12": {
+   "why": "'Reach' ke baad 'to' nahin lagta: the robot reached the gate, bilkul reach Delhi ki tarah.",
+   "wrong": {
+    "A": "'delivery' theek hai: batata hai kaun sa robot. 'reached' ke baad wala word dekho.",
+    "B": "'reached' sahi hai: yeh 'reach' ka past form hai. Agla word dekho.",
+    "D": "'gate' theek hai: yeh jagah hai. 'the gate' se pehle wala word dekho."
+   }
+  },
+  "13": {
+   "why": "Light fibre ke ek end se andar jaati hai aur doosre end se bahar aati hai, isliye 'through'.",
+   "wrong": {
+    "B": "'across' matlab ek side se doosri side, jaise across a road. Light fibre ke andar chalti hai.",
+    "C": "'onto' matlab surface ke upar jaana. Light fibre ke andar chalti hai."
+   }
+  },
+  "14": {
+   "why": "'Down' batata hai neeche wale hisse ki taraf jaana, aur yeh seedha jagah se pehle aata hai: down the page.",
+   "wrong": {
+    "A": "'to down' mein ek extra 'to' hai. 'the page' se pehle 'down' ko kuch nahin chahiye.",
+    "C": "'down of' mein ek extra 'of' hai. 'Down' seedha the page se pehle aata hai."
+   }
+  },
+  "15": {
+   "why": "'From' shuru ki jagah batata hai aur 'to' aakhri jagah: from Delhi to Chennai.",
+   "wrong": {
+    "B": "'since' time ke liye hai (since Monday), jagah ke liye nahin. Hindi mein 'se' dono ke liye hai, par jagah ke liye 'from' chahiye.",
+    "C": "'off' matlab surface se hatna, jaise off the table. Shuru ki jagah ke liye 'from' lagao."
+   }
+  },
+  "16": {
+   "why": "'Through' matlab ek end se andar aur doosre end se bahar, toh drone doosri taraf se nikal aaya.",
+   "wrong": {
+    "B": "'into the tunnel' matlab woh andar gaya; pata nahin bahar nikla ya nahin.",
+    "C": "'towards the tunnel' matlab uski disha mein; ho sakta hai andar gaya hi na ho."
+   }
+  },
+  "17": {
+   "why": "'Come' batata hai kisi jagah ki taraf aana, isliye 'to': come to our office.",
+   "wrong": {
+    "A": "'in' batata hai cheez kahan hai. Kisi jagah aane ke liye 'to' lagao.",
+    "B": "'at' batata hai cheez kahan hai. 'come' ke baad jagah ke saath 'to' lagta hai."
+   }
+  },
+  "18": {
+   "why": "Tum bahar se cabin ke andar ja rahe ho, isliye 'into': go into the cabin.",
+   "wrong": {
+    "A": "'onto' matlab surface ke upar jaana, jaise onto a table. Cabin toh ek kamra hai.",
+    "C": "'off' matlab surface se door hatna. Tum cabin ke andar ja rahe ho."
+   }
+  },
+  "19": {
+   "why": "Corridor lamba hai aur tum ek end se doosre end ki taraf uske saath chalte ho, isliye 'along'.",
+   "wrong": {
+    "B": "'off' matlab surface se hatna, jaise off the table. Tum corridor ki lambai mein chal rahe ho.",
+    "C": "'onto' matlab surface ke upar jaana. Tum corridor ke saath-saath chal rahe ho, isliye 'along'."
+   }
+  },
+  "20": {
+   "why": "'Arrive' ke saath 'to' kabhi nahin lagta. Building ke liye arrive at bolo: I arrived at the company's office.",
+   "wrong": {
+    "A": "'arrived' theek hai: yeh 'arrive' ka past form hai. Agla word dekho.",
+    "C": "'office' theek hai: yeh jagah hai. 'arrived' ke baad wala word dekho.",
+    "D": "'in Pune' sahi hai: shehar ke liye 'in' lagta hai. 'arrived' ke baad wala word dekho."
+   }
+  },
+  "21": {
+   "why": "Joseph building ke andar se bahar aaya, isliye 'out of'.",
+   "wrong": {
+    "B": "'off' surface ya bus se utarne ke liye hai, jaise off the bus. Building ka andar hota hai, isliye 'out of'.",
+    "C": "'onto' matlab surface ke upar jaana. Joseph building se bahar aaya."
+   }
+  },
+  "22": {
+   "why": "go aur come ke baad 'home' ke saath 'to' nahin lagta: go home, come home.",
+   "wrong": {
+    "A": "Bahut log 'go to home' bolte hain, par 'home' akela hi kaafi hai: go home.",
+    "C": "'at home' batata hai tum kahan ho. 'go' ke baad sirf home bolo."
+   }
+  },
+  "23": {
+   "why": "Gate ek khuli jagah hai: ek taraf se andar aur doosri taraf se bahar, isliye 'through'.",
+   "wrong": {
+    "A": "'along' matlab lambi line ke saath chalna, jaise sadak. Gate se toh paar nikalte hain.",
+    "B": "'across' matlab kisi area ki ek side se doosri side, jaise sadak. Gate se through jaate hain."
+   }
+  },
+  "24": {
+   "why": "'Up' batata hai upar jaana, aur 'to' batata hai kahan rukna hai: up to the fifth floor.",
+   "wrong": {
+    "B": "'till' time ke liye hai (till 5 p.m.). Jahan rukte ho us jagah ke liye 'to' lagao.",
+    "C": "'to up' mein dono words ulte hain. Pehle disha, phir manzil: 'up to'."
+   }
+  },
+  "25": {
+   "why": "Rocket Earth ke aas-paas ki hawa se space ke andar gaya, isliye 'into': into space.",
+   "wrong": {
+    "B": "'onto' matlab surface ke upar jaana. Space koi surface nahin hai.",
+    "C": "'off' matlab surface chhodna. Rocket space ke andar ja raha hai."
+   }
+  },
+  "26": {
+   "why": "Paani oonchi jagah se neechi jagah ki taraf jaata hai, isliye it flows down the hill.",
+   "wrong": {
+    "A": "'up' matlab oonchi jagah ki taraf. Paani hamesha neeche ki taraf behta hai.",
+    "C": "'onto' matlab surface ke upar jaana. Paani dhalaan se neeche behta hai."
+   }
+  },
+  "27": {
+   "why": "Veins nali jaisi hoti hain, khoon ek end se andar aur doosre end se bahar jaata hai, isliye 'through'.",
+   "wrong": {
+    "A": "'across' matlab ek side se doosri side, jaise across a road. Khoon veins ke andar chalta hai.",
+    "B": "'off' matlab surface chhodna. Khoon veins ke andar chalta hai, isliye 'through'."
+   }
+  },
+  "28": {
+   "why": "'Reach' ke baad koi chhota word nahin lagta: sunlight reaches the Earth, bilkul reach Delhi ki tarah.",
+   "wrong": {
+    "A": "'reaches to' mein 'to' extra hai. 'Reach' ke turant baad jagah aati hai.",
+    "C": "'reaches at' mein 'at' extra hai. 'Reach' ke baad koi chhota word nahin chahiye."
+   }
+  },
+  "29": {
+   "why": "'From ... to' safar ki shuruaat aur ant batata hai: from Siberia to India.",
+   "wrong": {
+    "A": "'birds' theek hai: yahi ud rahe hain. 'India' se pehle wala word dekho.",
+    "B": "'fly' theek hai: birds bahut saare hain, isliye -s nahin. 'India' se pehle wala word dekho.",
+    "C": "'from' sahi hai: batata hai safar kahan se shuru hua. 'India' se pehle wala word dekho."
+   }
+  },
+  "30": {
+   "why": "Test tube gehri aur patli hoti hai, toh liquid uske andar jaata hai: into the test tube.",
+   "wrong": {
+    "A": "'scientist' theek hai: batata hai kisne daala. 'the test tube' se pehle wala word dekho.",
+    "B": "'poured' theek hai: yeh 'pour' ka past form hai. 'the test tube' se pehle wala word dekho.",
+    "D": "'carefully' theek hai: batata hai kaise. 'the test tube' se pehle wala word dekho."
+   }
+  },
+  "31": {
+   "why": "'Towards' matlab kisi jagah ki disha mein, wahan pahunchne se pehle. Baadal Kerala Friday ko hi pahunchenge.",
+   "wrong": {
+    "B": "'along' matlab lambi line ke saath chalna, jaise coast. Yahan baadal Kerala ki disha mein ja rahe hain.",
+    "C": "'past' matlab bina ruke paas se nikal jaana. Par baadal Kerala pahunchenge."
+   }
+  },
+  "32": {
+   "why": "'Past' matlab kisi cheez ke paas se bina ruke nikal jaana, toh comet Earth ke paas se aage nikal gaya.",
+   "wrong": {
+    "A": "'into the Earth' matlab woh Earth ke andar ghus gaya, takra gaya.",
+    "C": "'onto the Earth' matlab woh Earth ki surface par utar gaya."
+   }
+  },
+  "33": {
+   "why": "Players kamre ke andar se bahar aaye, isliye 'out of'.",
+   "wrong": {
+    "A": "'off' surface ya bus chhodne ke liye hai. Kamre ka andar hota hai, isliye 'out of'.",
+    "C": "'onto' matlab surface ke upar jaana. Players kamra chhod rahe hain."
+   }
+  },
+  "34": {
+   "why": "'Towards' matlab kisi cheez ki disha mein. Fielder ball pakadne ke liye uski disha mein bhaaga.",
+   "wrong": {
+    "A": "'past' matlab bina ruke paas se nikal jaana. Use ball pakadni hai, uske paas se nikalna nahin.",
+    "C": "'off' matlab surface chhodna, jaise off the table. Woh ball ki disha mein bhaagta hai."
+   }
+  },
+  "35": {
+   "why": "Top row upar hai, toh fans oonchi jagah ki taraf gaye: up the stairs.",
+   "wrong": {
+    "A": "'down' matlab neeche ki taraf. Unki seats top row mein hain.",
+    "B": "'along' matlab lambi line ke saath chalna, jaise sadak. Seedhiyan upar le jaati hain, isliye 'up'."
+   }
+  },
+  "36": {
+   "why": "Bus, train ya plane ke liye 'get on' aur 'get off' bolte hain: got off the team bus.",
+   "wrong": {
+    "A": "'out' ke saath 'of' chahiye, aur 'get out of' car aur auto ke liye hai. Bus ke liye 'get off' bolo.",
+    "C": "'got down' ke baad 'from' chahiye. Bus ke liye aam taur par 'get off' bolte hain."
+   }
+  },
+  "37": {
+   "why": "'Arrive' ke saath 'to' kabhi nahin lagta. Shehar ke liye 'in': the team arrives in Mumbai.",
+   "wrong": {
+    "A": "'team' theek hai: yeh ek group hai, isliye arrives mein -s hai. 'Mumbai' se pehle wala word dekho.",
+    "B": "'arrives' ek team ke liye sahi hai. Uske baad wala word dekho.",
+    "D": "'series' theek hai: 'Test series' batata hai kyun aa rahe hain. 'Mumbai' se pehle wala word dekho."
+   }
+  },
+  "38": {
+   "why": "'From' batata hai safar kahan se shuru hua aur 'to' batata hai kahan khatam: from Delhi to Jaipur.",
+   "wrong": {
+    "B": "'till' time ke liye hai (till 5 p.m.). Safar ke ant ke liye 'to' lagao.",
+    "C": "'since' time ke liye hai (since Monday). Shuru ki jagah ke liye 'from' lagao."
+   }
+  },
+  "39": {
+   "why": "Gap ek khuli jagah hai: ball ek taraf se andar gayi aur doosri taraf se bahar, isliye 'through'.",
+   "wrong": {
+    "B": "'along' matlab lambi line ke saath chalna, jaise sadak. Ball ek khuli jagah se paar nikli.",
+    "C": "'onto' matlab surface ke upar jaana. Gap ek khuli jagah hai, isliye 'through'."
+   }
+  },
+  "40": {
+   "why": "'Across' matlab ek side se doosri side tak, jaise across a road.",
+   "wrong": {
+    "B": "'along the ground' matlab ghaas par, zameen se lagkar ludhakna; yeh ek side se doosri side nahin batata.",
+    "C": "'towards the ground' matlab zameen ki disha mein, jaise neeche girna."
+   }
+  },
+  "41": {
+   "why": "'Go' batata hai kisi jagah ki taraf jaana, isliye jahan jaate ho uske liye 'to': go to college.",
+   "wrong": {
+    "A": "'at' batata hai tum kahan ho, kahan ja rahe ho nahin. 'go' ke baad 'to' lagao.",
+    "C": "'in' batata hai tum kahan ho. 'go' ke baad jagah ke saath 'to' lagta hai."
+   }
+  },
+  "42": {
+   "why": "Notes bag ke andar se aaye, isliye 'out of' her bag bolte hain. 'Off' surface ke liye hai.",
+   "wrong": {
+    "A": "'took' theek hai: yeh 'take' ka past form hai. 'her bag' se pehle wala word dekho.",
+    "B": "'notes' theek hai: yahi usne nikale. 'her bag' se pehle wala word dekho.",
+    "D": "'before' theek hai: batata hai kab. 'her bag' se pehle wala word dekho."
+   }
+  },
+  "43": {
+   "why": "Library ground floor se upar hai, toh hum oonchi jagah ki taraf gaye: up the stairs.",
+   "wrong": {
+    "A": "'down' matlab neeche ki taraf. Second floor ground floor se upar hai.",
+    "B": "'off' matlab surface chhodna, jaise off the table. Seedhiyan upar ya neeche le jaati hain."
+   }
+  },
+  "44": {
+   "why": "'Enter' ka matlab hi 'go into' hai, isliye 'into' nahin chahiye: the students entered the exam hall.",
+   "wrong": {
+    "A": "'students' theek hai: yahi andar ja rahe hain. 'entered' ke baad wala word dekho.",
+    "B": "'entered' sahi hai: yeh 'enter' ka past form hai. Agla word dekho.",
+    "D": "'sharp' theek hai: 'nine o'clock sharp' matlab theek nau baje. 'entered' ke baad wala word dekho."
+   }
+  },
+  "45": {
+   "why": "'Past' matlab kisi ke paas se bina ruke nikal jaana, toh Ravi apne doston ke paas se nikal gaya.",
+   "wrong": {
+    "B": "'passed' verb 'pass' ka 'past' form hai (he passed the exam). 'walked' ke baad past chahiye.",
+    "C": "'across' matlab ek side se doosri side, jaise across a road. Logon ko cross nahin karte."
+   }
+  },
+  "46": {
+   "why": "Auto car jaisi chhoti gaadi hai, isliye 'get in' aur 'get out of' bolte hain.",
+   "wrong": {
+    "A": "'get off' bus, train ya bike ke liye hai. Auto ke liye 'get out of' bolo.",
+    "C": "'get down' ke saath 'from' chahiye, aur auto ke liye aam taur par 'get out of' bolte hain."
+   }
+  },
+  "47": {
+   "why": "Building ya campus jaisi jagah ke liye 'arrive' 'at', aur shehar ke liye arrive 'in'.",
+   "wrong": {
+    "A": "'Arrive' ke saath 'to' kabhi nahin lagta. Campus jaisi jagah ke liye 'arrived at' bolo.",
+    "C": "'till' time ke liye hai, jaise till midnight. arrive ke baad jagah ke saath 'at' lagta hai."
+   }
+  },
+  "48": {
+   "why": "'Out of' batata hai andar se bahar aana: woh library ke andar thi, phir bahar aayi.",
+   "wrong": {
+    "A": "'into the library' matlab woh bahar se andar gayi.",
+    "B": "'towards the library' matlab woh kahin bahar se uski disha mein gayi."
+   }
+  },
+  "49": {
+   "why": "Report tumse chalkar Mr Iyer tak pahunchti hai, isliye 'to': send it to Mr Iyer.",
+   "wrong": {
+    "A": "'in' batata hai cheez kahan hai. Jisko cheez milti hai, uske liye 'to' lagao.",
+    "B": "'at' batata hai cheez kahan hai. Jisko cheez milti hai, uske liye 'to' lagao."
+   }
+  },
+  "50": {
+   "why": "Files bahar se drawer ke andar ja rahi hain, isliye 'into'.",
+   "wrong": {
+    "A": "'off' matlab surface se door hatna. Files drawer ke andar ja rahi hain.",
+    "C": "'across' matlab ek side se doosri side, jaise across a road."
+   }
+  },
+  "51": {
+   "why": "Tenth floor ground floor se upar hai, toh lift oonchi jagah ki taraf jaati hai: up.",
+   "wrong": {
+    "A": "'down' matlab neeche ki taraf. Tenth floor ground floor ke upar hai.",
+    "B": "'along' matlab lambi line ke saath chalna, jaise corridor. Lift upar ya neeche jaati hai."
+   }
+  },
+  "52": {
+   "why": "'Reach' ke turant baad jagah aati hai, 'to' ya 'at' ke bina: reached Hyderabad.",
+   "wrong": {
+    "B": "'reached to' mein 'to' extra hai. 'Reach' ke baad koi chhota word nahin chahiye.",
+    "C": "'reached at' mein 'at' extra hai. Reach ke saath sirf jagah bolo."
+   }
+  },
+  "53": {
+   "why": "Woh corridor se kamre ke andar gaya, isliye 'into': walked into the meeting room.",
+   "wrong": {
+    "A": "'along' matlab lambi line ke saath chalna, jaise corridor. Woh kamre ke andar gaya.",
+    "C": "'onto' matlab surface ke upar jaana. Kamre ka andar hota hai, isliye 'into'."
+   }
+  },
+  "54": {
+   "why": "'Come' batata hai kisi jagah ki taraf aana, isliye jagah ke saath 'to': please come to my cabin.",
+   "wrong": {
+    "A": "'come' theek hai: yeh ek polite request hai. Agla word dekho.",
+    "C": "'after lunch' theek hai: batata hai kab. 'come' ke baad wala word dekho.",
+    "D": "'bring' theek hai: yeh ek aur request hai. 'come' ke baad wala word dekho."
+   }
+  },
+  "55": {
+   "why": "Security check ek gate ya step hai jise ek side se doosri side paar karte hain, isliye we go 'through' it.",
+   "wrong": {
+    "B": "'across' matlab kisi area ki ek side se doosri side, jaise sadak. Check se through jaate hain.",
+    "C": "'along' matlab lambi line ke saath chalna, jaise nadi. Check se through jaate hain."
+   }
+  },
+  "56": {
+   "why": "Shehar ke liye 'arrive' 'in', aur jagah se pehle 'go' ke saath 'to': arrived in Mumbai, went to the office.",
+   "wrong": {
+    "A": "'arrived to' nahin bolte. Shehar ke liye 'arrive' 'in' lagta hai.",
+    "C": "'at Mumbai' mein shehar ke liye 'at' hai, aur 'went straight the office' mein to chhoot gaya hai."
+   }
+  },
+  "57": {
+   "why": "Hero kinare se paani ke andar jaata hai, isliye he jumps into the river.",
+   "wrong": {
+    "A": "'onto' matlab surface ke upar jaana. Paani par khade nahin ho sakte.",
+    "C": "'off' matlab surface chhodna, jaise jumping off a wall. Woh paani ke andar jaata hai."
+   }
+  },
+  "58": {
+   "why": "Singer stage ke upar gayi, jo ek oonchi surface hai, isliye 'onto'.",
+   "wrong": {
+    "B": "'off the stage' matlab stage chhodna. Par usne wahan gaana gaaya, toh woh stage par aayi.",
+    "C": "'out of' kisi cheez ke andar se bahar aane ke liye hai. Stage ek surface hai."
+   }
+  },
+  "59": {
+   "why": "Car chhoti hai aur hum uske andar baithte hain, isliye we 'get into' a car (ya get in).",
+   "wrong": {
+    "A": "'off' bus, train ya bike ke liye hai. Car ke liye 'get in' ya 'into' bolte hain.",
+    "B": "'onto' surface ke upar jaane ke liye hai. Car mein hum andar baithte hain."
+   }
+  },
+  "60": {
+   "why": "'Towards' ka matlab hi 'in the direction of' hai, isliye uske baad 'to' nahin: runs towards the train.",
+   "wrong": {
+    "A": "'runs' theek hai: hero ek insaan hai, isliye -s. 'towards' ke baad wala word dekho.",
+    "B": "'towards' sahi hai: woh train ki disha mein bhaagta hai. Agla word dekho.",
+    "D": "'leaves' theek hai: train ek cheez hai, isliye -s. 'towards' ke baad wala word dekho."
+   }
+  },
+  "61": {
+   "why": "'From room to room' matlab building ke andar, ek taraf se andar jaakar doosri taraf tak, isliye 'through'.",
+   "wrong": {
+    "B": "'across' matlab kisi khuli jagah ki ek side se doosri side, jaise sadak. Camera andar kamra-kamra jaata hai.",
+    "C": "'onto' matlab surface ke upar jaana. Camera haveli ke andar chalta hai."
+   }
+  },
+  "62": {
+   "why": "Train, bus ya plane ke liye 'get on' aur 'get off' bolte hain: got off the train.",
+   "wrong": {
+    "A": "'got down' ke saath 'from' chahiye, aur train ke liye aam taur par 'get off' bolte hain.",
+    "C": "'out' ke saath 'of' chahiye, aur 'get out of' car aur auto ke liye hai, train ke liye nahin."
+   }
+  },
+  "63": {
+   "why": "Nadi ka kinara paani ke saath ek lambi line hai, aur woh uske saath chalte hain, isliye 'along'.",
+   "wrong": {
+    "B": "'into' matlab kisi cheez ke andar jaana. Woh kinare par uske saath-saath naachte hain.",
+    "C": "'through' matlab ek end se andar aur doosre se bahar, jaise tunnel. Kinara ek lambi line hai."
+   }
+  },
+  "64": {
+   "why": "'Down' matlab neeche ki taraf jaana, toh singer stage se neeche floor par aayi.",
+   "wrong": {
+    "A": "'up the steps' matlab oonchi jagah ki taraf jaana.",
+    "B": "'onto the stage' matlab stage ke upar jaana, jo oonchi jagah hai."
+   }
+  },
+  "65": {
+   "why": "'Going' batata hai kisi jagah ki taraf jaana, isliye jahan ja rahe ho uske liye 'to': going to Shimla.",
+   "wrong": {
+    "A": "'in Shimla' batata hai tum kahan ho. Jahan ja rahe ho uske liye 'to' lagao.",
+    "C": "'at' batata hai cheez kahan hai. 'going' ke baad 'to' lagao."
+   }
+  },
+  "66": {
+   "why": "'To' batata hai safar kahan khatam hota hai: the taxi took us to the airport.",
+   "wrong": {
+    "A": "'till' time ke liye hai (till 6 p.m.). Jagah ke liye 'to' lagao.",
+    "B": "'at' batata hai cheez kahan hai, kahan ja rahi hai nahin. 'to' lagao."
+   }
+  },
+  "67": {
+   "why": "Tunnel dono taraf se khuli hoti hai: train ek end se andar aur doosre se bahar jaati hai, isliye 'through'.",
+   "wrong": {
+    "B": "'along' matlab lambi line ke saath chalna, jaise nadi. Train tunnel ke through jaati hai.",
+    "C": "'onto' matlab surface ke upar jaana. Train tunnel ke andar jaati hai."
+   }
+  },
+  "68": {
+   "why": "'On the other side' batata hai ki hum sadak ki ek side se doosri side gaye, isliye 'across' the road.",
+   "wrong": {
+    "A": "'walked' theek hai: yeh 'walk' ka past form hai. 'the busy road' se pehle wala word dekho.",
+    "C": "'busy' theek hai: yeh sadak ke baare mein batata hai. Uske pehle wala word dekho.",
+    "D": "'other' theek hai: 'the other side' hi clue hai. 'walked' ke baad wala word dekho."
+   }
+  },
+  "69": {
+   "why": "Coast samundar ke saath ek lambi line hai, aur woh Mumbai se Goa tak uske saath-saath gaye, isliye 'along'.",
+   "wrong": {
+    "B": "'across' matlab ek side se doosri side. Woh coast ke saath-saath gaye, isliye 'along'.",
+    "C": "'through' matlab ek end se andar aur doosre se bahar, jaise tunnel. Coast ek lambi line hai."
+   }
+  },
+  "70": {
+   "why": "'Past' batata hai kisi jagah ke paas se bina ruke nikal jaana: the bus went past Haridwar.",
+   "wrong": {
+    "A": "'passed' verb 'pass' ka 'past' form hai (we passed Haridwar). 'went' ke baad past lagao.",
+    "C": "'pass' ek verb hai (pass the salt). 'went' ke baad sahi word 'past' hai."
+   }
+  },
+  "71": {
+   "why": "'To the other bank' batata hai ki boats jheel ki ek side se doosri side gayi, isliye 'across'.",
+   "wrong": {
+    "B": "'along' matlab lambi line ke saath chalna, jaise kinara. Boats doosre kinare tak paar gayi.",
+    "C": "'through' matlab ek end se andar aur doosre se bahar, jaise tunnel. Boats ne jheel paar ki."
+   }
+  },
+  "72": {
+   "why": "'From' shuru ki jagah batata hai, isliye 'from Chennai' matlab trip Chennai se shuru hui.",
+   "wrong": {
+    "A": "'to Chennai from Kochi' matlab trip Kochi se shuru hui aur Chennai mein khatam hui.",
+    "B": "'towards Chennai' matlab Chennai ki disha mein; yeh nahin batata ki shuru kahan se hui."
+   }
+  },
+  "73": {
+   "why": "Paise tumse chalkar tumhari behen tak pahunchte hain, isliye 'to': sent it to my sister.",
+   "wrong": {
+    "A": "'on' surface ke liye ya apps ke liye hai (on UPI). Jisko cheez milti hai, uske liye 'to' lagao.",
+    "B": "'at' batata hai cheez kahan hai. Jisko paise milte hain, uske liye 'to' lagao."
+   }
+  },
+  "74": {
+   "why": "Card machine ke andar se bahar aata hai, isliye we take it out of the ATM.",
+   "wrong": {
+    "A": "'into' matlab bahar se andar. Cash milne ke baad card bahar aata hai.",
+    "C": "'off' matlab surface se door hatna. Card ATM ke andar hai, isliye 'out of'."
+   }
+  },
+  "75": {
+   "why": "Sikke bahar se gullak ke andar jaate hain, isliye 'into'.",
+   "wrong": {
+    "A": "'across' matlab ek side se doosri side, jaise across a road.",
+    "B": "'off' matlab surface se door hatna. Sikke gullak ke andar jaate hain."
+   }
+  },
+  "76": {
+   "why": "go ya come ke baad 'home' ke saath 'to' nahin lagta: we went straight home.",
+   "wrong": {
+    "A": "'From' theek hai: batata hai hum kahan se chale. 'home' se pehle wala word dekho.",
+    "B": "'straight' theek hai: matlab kahin ruke bina. 'home' se pehle wala word dekho.",
+    "D": "'with' theek hai: batata hai hum kya le gaye. 'home' se pehle wala word dekho."
+   }
+  },
+  "77": {
+   "why": "Fourth floor ka flat sadak se upar hai, toh woh oonchi jagah ki taraf gaya: up the stairs.",
+   "wrong": {
+    "B": "'down' matlab neeche ki taraf. Woh sadak se fourth floor tak chadhta hai.",
+    "C": "'along' matlab lambi line ke saath chalna, jaise sadak. Seedhiyan upar ya neeche le jaati hain."
+   }
+  },
+  "78": {
+   "why": "'Towards' matlab kisi ki disha mein, aur yeh seedha insaan se pehle aata hai: towards me.",
+   "wrong": {
+    "A": "'towards to' mein ek extra 'to' hai. 'Towards' khud hi disha batata hai.",
+    "B": "'toward of' mein ek extra 'of' hai. 'Towards' ke baad kuch nahin chahiye."
+   }
+  },
+  "79": {
+   "why": "'From' batata hai paise kahan se chale aur 'to' batata hai kahan pahunche: from your account to the shop's.",
+   "wrong": {
+    "A": "'off' matlab surface chhodna, jaise off the table. Shuru ki jagah ke liye 'from' lagao.",
+    "C": "'since' time ke liye hai (since Monday). Hindi mein 'se' dono ke liye hai, par jagah ke liye 'from' chahiye."
+   }
+  },
+  "80": {
+   "why": "'Into' batata hai bahar se andar jaana, toh Aarav shop ke andar pahunch gaya.",
+   "wrong": {
+    "A": "'past the shop' matlab woh bina ruke ya andar gaye uske paas se nikal gaya.",
+    "B": "'towards the shop' matlab uski disha mein; shayad woh andar gaya hi nahin."
+   }
+  },
+  "81": {
+   "why": "Beach lamba hai, aur Rohan jog karte hue uske saath-saath chalta hai, isliye 'along' the beach.",
+   "wrong": {
+    "B": "'onto' matlab ek baar kisi surface ke upar jaana. Woh beach ki lambai mein jog karta hai.",
+    "C": "'out of' matlab andar se bahar. Woh beach ki lambai mein jog karta hai."
+   }
+  },
+  "82": {
+   "why": "Tumhara flat upar hai, toh tum oonchi jagah ki taraf jaate ho: climb up the stairs.",
+   "wrong": {
+    "A": "'off' matlab surface chhodna, jaise off the table. Seedhiyan upar ya neeche le jaati hain.",
+    "C": "'onto' matlab surface ke upar jaana. Seedhiyan tumhe upar flat tak le jaati hain."
+   }
+  },
+  "83": {
+   "why": "Hawa body ke bahar se tumhare lungs ke andar jaati hai, isliye 'into'.",
+   "wrong": {
+    "A": "'across' matlab ek side se doosri side, jaise across a road.",
+    "B": "'off' matlab surface se door hatna. Hawa lungs ke andar jaati hai."
+   }
+  },
+  "84": {
+   "why": "Building ke liye 'arrive' ke saath 'at': arrived at the clinic. 'Arrive' ke saath 'to' kabhi nahin lagta.",
+   "wrong": {
+    "A": "'reached to' mein 'to' extra hai. 'Reach' ke turant baad jagah aati hai: reached the clinic.",
+    "C": "'arrived to' nahin bolte. Building ke liye 'arrived at' bolo."
+   }
+  },
+  "85": {
+   "why": "Ball mat ki surface chhodkar floor par gayi, isliye it rolled off the mat.",
+   "wrong": {
+    "A": "'into' matlab kisi cheez ke andar jaana. Mat ek flat surface hai.",
+    "C": "'out of' kisi cheez ke andar se bahar aane ke liye hai, jaise box. Mat ek surface hai."
+   }
+  },
+  "86": {
+   "why": "Auto car jaisi chhoti gaadi hai, isliye 'get out of' bolte hain: got out of the auto.",
+   "wrong": {
+    "A": "'got' theek hai: yeh 'get' ka past form hai. Agla word dekho.",
+    "C": "'outside the hospital' sahi hai: batata hai kahan. 'got' ke baad wala word dekho.",
+    "D": "'hospital' theek hai. 'got' ke baad wala word dekho."
+   }
+  },
+  "87": {
+   "why": "Bloodstream dawai ko body ki naso ke andar le jaata hai, ek jagah se andar aur baaki har jagah tak, isliye 'through'.",
+   "wrong": {
+    "A": "'onto' ka matlab hai kisi surface ke upar jaana, jaise onto a table. Medicine khoon ke andar chalti hai.",
+    "C": "'across' matlab kisi area ki ek side se doosri side. Dawai khoon ke andar chalti hai."
+   }
+  },
+  "88": {
+   "why": "'Up' matlab oonchi jagah ki taraf jaana, toh woh pahadi ke neeche se upar tak bhaage.",
+   "wrong": {
+    "B": "'down the hill' matlab upar se neeche, neechi jagah ki taraf.",
+    "C": "'past the hill' matlab woh bina chadhe uske paas se nikal gaye."
+   }
+  },
+  "89": {
+   "why": "Gaayein nadi tak gayi, jahan woh pahunchi, isliye 'to'.",
+   "wrong": {
+    "A": "'at' batata hai cheez kahan hai, kahan ja rahi hai nahin. 'took' ke baad 'to' lagao.",
+    "C": "'in the river' matlab paani ke andar. Woh unhe paani peene ke liye nadi tak le gaya."
+   }
+  },
+  "90": {
+   "why": "Bachche kinare se paani ke andar gaye, isliye they jumped into the pond.",
+   "wrong": {
+    "A": "'off' matlab surface chhodna, jaise off a wall. Woh paani ke andar gaye.",
+    "B": "'onto' matlab surface ke upar jaana. Paani par khade nahin ho sakte."
+   }
+  },
+  "91": {
+   "why": "Nariyal upar lagte hain, toh Ramu oonchi jagah ki taraf gaya: up the tree.",
+   "wrong": {
+    "A": "'down' matlab neeche ki taraf. Nariyal toh upar hain.",
+    "C": "'off' matlab surface chhodna. Ramu upar gaya, isliye 'up'."
+   }
+  },
+  "92": {
+   "why": "'From ... to' safar ki shuruaat aur ant batata hai: from our village to the mandi.",
+   "wrong": {
+    "A": "'drives' theek hai: uncle ek insaan hain, isliye -s. 'the mandi' se pehle wala word dekho.",
+    "B": "'from' sahi hai: batata hai safar kahan se shuru hua. 'the mandi' se pehle wala word dekho.",
+    "D": "'mandi' theek hai: wahi jagah hai jahan woh jaate hain. Uske pehle wala word dekho."
+   }
+  },
+  "93": {
+   "why": "Pipe ek nali hai: paani ek end se andar aur doosre end se bahar jaata hai, isliye 'through'.",
+   "wrong": {
+    "A": "'across' matlab ek side se doosri side, jaise across a road. Paani pipe ke andar chalta hai.",
+    "C": "'onto' matlab surface ke upar jaana. Paani pipe ke andar chalta hai."
+   }
+  },
+  "94": {
+   "why": "Load karne mein bore gaadi ke upar rakhte hain, aur 'onto' upar jaana batata hai: onto the bullock cart.",
+   "wrong": {
+    "A": "'off' matlab surface se door hatna. Load karne mein bore upar rakhte hain, isliye 'onto'.",
+    "B": "'out of' matlab andar se bahar, jo load karne ka ulta hai."
+   }
+  },
+  "95": {
+   "why": "'Towards' matlab kisi jagah ki disha mein. Baadal hamari taraf aa rahe hain aur jaldi pahunchenge.",
+   "wrong": {
+    "A": "'past' matlab bina ruke paas se nikal jaana. Par baarish yahan aayegi, isliye 'towards'.",
+    "B": "'off' matlab surface chhodna, jaise off the table. Baadal hamari taraf aa rahe hain."
+   }
+  },
+  "96": {
+   "why": "'Enter' ka matlab hi 'go into' hai, isliye jagah seedha uske baad aati hai: entered the village.",
+   "wrong": {
+    "A": "'entered into' mein ek extra 'into' hai. 'Enter' ka matlab hi andar jaana hai.",
+    "C": "'entered in' mein 'in' extra hai. 'Enter' ke turant baad jagah aati hai."
+   }
+  }
+ }
+}

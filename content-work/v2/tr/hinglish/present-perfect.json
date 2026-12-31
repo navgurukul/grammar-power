@@ -1,0 +1,847 @@
+{
+ "title": "Present Perfect: abhi-abhi hua hai",
+ "lesson": {
+  "1": "Present perfect tab lagate hain jab koi kaam abhi se pehle hua aur uska asar abhi bhi hai, par hum yeh nahi batate ki kab hua. Riya has finished her homework (isliye woh ab free hai). I have lost my phone (isliye phone abhi mere paas nahi hai). Zindagi ke experience ke liye bhi: I have seen the sea.",
+  "2": "'have' (I, you, we, they) ya 'has' (he, she, it, ek insaan) bolo, phir verb ka third form, jo 'have' ke baad aata hai: 'finished', 'played', 'seen'. Kai common verbs ka third form alag hota hai: 'go' se 'gone', 'eat' se 'eaten', 'write' se 'written', 'buy' se 'bought', 'know' se 'known'.",
+  "3": "I, you, we, they ke saath have, phir finished, eaten, seen jaisa third form: We have seen this film.",
+  "4": "he, she, it ya Riya jaise ek insaan ke saath has, phir finished, eaten, seen: Riya has finished her homework.",
+  "5": "'not' ke liye haven't ya hasn't, aur sawaal ke liye Have ya Has se shuru karo, phir called, started, been jaisa third form: Has the exam started yet?",
+  "6": "'Just' (abhi-abhi), 'already' (soch se pehle hi) aur 'never' 'have' aur third form ke beech mein aate hain: I have just made chai. 'Yet' sawaal aur 'not' wale sentence ke end mein aata hai: Has the bus come yet? Zindagi ke experience ke baare mein poochne ke liye 'ever' lagao: Have you ever been to Goa?",
+  "7": "Jo baat past mein shuru hui aur abhi bhi sach hai, uske saath 'for' aur kitna time ('for three years'), ya 'since' aur shuru hone ka time ('since 2018') lagao. Par khatam ho chuke time ke saath ('yesterday', 'last week', 'in 2020', 'two days ago') 'have' hata do aur past form lagao: I met him yesterday.",
+  "8": "Riya ne apna homework poora kar liya hai.",
+  "9": "Hum 2015 se Pune mein reh rahe hain.",
+  "10": "Arjun ne abhi tak mujhe phone nahi kiya hai.",
+  "11": "Maine abhi-abhi chai banayi hai.",
+  "12": "Kya tum kabhi Shimla gaye ho?",
+  "13": "'yesterday' ya 'last year' jaise khatam ho chuke time ke saath present perfect mat lagao. Hindi ka 'maine dekha hai' isey theek dikhata hai, par 'I saw him yesterday' bolo, 'I have seen him yesterday' nahi.",
+  "14": "Hindi mein 'se' 'since' aur 'for' dono ka kaam karta hai. 'for two years' (kitna time) aur 'since 2022' (shuru hone ka time) bolo, aur 'have' lagao: 'I have lived here for two years', 'I am living here since two years' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "'So now she can watch TV' abhi ka result dikhata hai. Riya she hai, isliye 'has' aur third form: 'has finished'.",
+   "wrong": {
+    "A": "'have' I, you, we, they ke liye hai. Riya ek insaan hai, isliye 'has' lagao.",
+    "B": "'finishing' se pehle 'is' chahiye aur iska matlab hai abhi chal raha hai. Homework toh ho chuka hai.",
+    "D": "'has' ke baad verb ka third form aata hai: 'finished', 'finish' nahi."
+   }
+  },
+  "2": {
+   "why": "2018 shuru hone ka time hai, aur hum abhi bhi wahan rehte hain, isliye 'since': 'since 2018'.",
+   "wrong": {
+    "B": "'for' kitne time ke saath aata hai ('for six years'). 2018 shuru hone ka time hai.",
+    "C": "'from' ke saath end point bhi chahiye ('from 2018 to 2020'). Abhi tak ke liye 'since' lagao.",
+    "D": "'in 2018' ek khatam ho chuka time hai, jo lived ke saath jaata hai, 'have lived' ke saath nahi."
+   }
+  },
+  "3": {
+   "why": "'Three years' kitna time hai, woh batata hai, isliye 'for': 'for three years'.",
+   "wrong": {
+    "A": "Hindi mein 'se' dono ka kaam karta hai, par 'since' ko shuru hone ka time chahiye, jaise 'since 2021'.",
+    "C": "'from three years' Hindi ke 'teen saal se' ki copy hai. Kitne time ke saath 'for' lagao."
+   }
+  },
+  "4": {
+   "why": "'not' wale sentence mein 'not up to now' (abhi tak nahi) end mein 'yet' se bolte hain: 'haven't finished yet'.",
+   "wrong": {
+    "B": "'already' matlab soch se pehle, aur yeh positive sentence mein aata hai: I have already finished.",
+    "C": "'just' matlab abhi-abhi, aur yeh third form se pehle aata hai: I have just finished.",
+    "D": "'since' ke baad shuru hone ka time chahiye ('since Monday'). Yahan uske baad kuch nahi hai."
+   }
+  },
+  "5": {
+   "why": "'Look!' batata hai ki yeh abhi-abhi hua, isliye 'has' aur third form ke beech 'just': 'has just left'.",
+   "wrong": {
+    "A": "'yet' sawaal aur 'not' wale sentence ke end mein aata hai, yahan beech mein nahi.",
+    "B": "'ever' zindagi ke experience wale sawaal ke liye hai: Have you ever been to Goa?",
+    "D": "'since' ke baad shuru hone ka time chahiye, jaise 'since 9 a.m.'"
+   }
+  },
+  "6": {
+   "why": "Yeh uski abhi tak ki poori zindagi ki baat hai. she ke saath present perfect mein 'has' aata hai: 'has never been'.",
+   "wrong": {
+    "A": "'have' I, you, we, they ke liye hai. She ek insaan hai, isliye 'has' lagao.",
+    "B": "'is' yahan 'been' ke saath nahi jaata. Zindagi ke experience ke liye 'has' never been bolo.",
+    "C": "'was' yahan 'been' ke saath nahi jaata. Abhi tak ki poori zindagi ke liye 'has' never been bolo."
+   }
+  },
+  "7": {
+   "why": "'have' ke baad third form aata hai. 'Buy' ka third form alag hai: 'bought'.",
+   "wrong": {
+    "B": "'buy' simple form hai. 'have' ke baad third form lagao: 'bought'.",
+    "C": "'buyed' mein '-ed' laga diya, par 'buy' alag hai: 'buy', 'bought', 'bought'.",
+    "D": "'buying' se pehle 'are' chahiye ('are buying'). 'have' ke baad 'bought' lagao."
+   }
+  },
+  "8": {
+   "why": "'Yesterday' khatam ho chuka time hai, isliye sirf past form, bina 'have': 'saw'.",
+   "wrong": {
+    "A": "'have seen' yesterday jaise khatam ho chuke time ke saath nahi jaata. Hindi ka 'dekha hai' isey theek dikhata hai.",
+    "B": "'have saw' do forms mila deta hai. Aur yesterday khatam ho chuka time hai, isliye 'have' hatao.",
+    "D": "'seen' akela nahi aa sakta; use 'have' chahiye. Yesterday ke liye past form lagao: 'saw'."
+   }
+  },
+  "9": {
+   "why": "'Five years' abhi tak kitna time hua, woh batata hai, isliye 'has lived' aur 'for': 'for five years'.",
+   "wrong": {
+    "A": "'since' ko shuru hone ka time chahiye ('since 2020'). 'Five years' kitna time hai, isliye 'for'.",
+    "B": "'lives' aaj ki aadat aur facts ke liye hai. Abhi tak ke time ke liye 'has lived' aur 'for' lagao.",
+    "C": "'is living since' Hindi ke 'rah rahi hai' ki copy hai. Abhi tak ke time ke liye 'has lived' aur 'for' lagao."
+   }
+  },
+  "10": {
+   "why": "Priya ek insaan (she) hai, isliye present perfect mein 'has' chahiye, 'have' nahi: 'has already eaten'.",
+   "wrong": {
+    "A": "'Priya' theek hai: usi ne khana khaya. Uske naam ke baad wala word dekho.",
+    "C": "'already' theek hai aur sahi jagah, eaten se pehle hai. 'have' check karo.",
+    "D": "'lunch' theek hai: yahi usne khaya. 'Priya' ke baad wala word dekho."
+   }
+  },
+  "11": {
+   "why": "'have' ke baad verb ka third form aata hai. 'Know': 'know', 'knew', 'known', isliye: 'have known'.",
+   "wrong": {
+    "A": "'We' theek hai: yeh batata hai kaun. 'have' ke baad wala verb dekho.",
+    "B": "'have' we ke liye sahi hai. Dikkat uske baad wale word mein hai.",
+    "D": "'since' theek hai: 2010 shuru hone ka time hai. 'have' ke baad wala verb dekho."
+   }
+  },
+  "12": {
+   "why": "'Ten years' kitna time hai, isliye 'for' chahiye, 'since' nahi: 'for ten years'.",
+   "wrong": {
+    "A": "'have' I ke liye sahi hai, aur abhi tak ka time dikhata hai. Time wala word dekho.",
+    "B": "'been' 'be' ka third form hai, isliye 'have been a teacher' theek hai. 'since' check karo.",
+    "C": "'teacher' theek hai: yeh job hai. 'ten years' se pehle wala word dekho."
+   }
+  },
+  "13": {
+   "why": "'Abhi-abhi' matlab thodi der pehle, yaani just, jo 'have' aur third form ke beech aata hai: 'have just eaten'.",
+   "wrong": {
+    "A": "'already' matlab soch se pehle (pehle hi), thodi der pehle (abhi-abhi) nahi.",
+    "C": "'am eating' matlab khana abhi chal raha hai. 'Khaya hai' matlab ho chuka hai.",
+    "D": "'I just eat' aadat jaisa lagta hai, abhi-abhi khatam hua kaam nahi."
+   }
+  },
+  "14": {
+   "why": "'Kabhi gaye ho' abhi tak ki zindagi ka experience poochta hai, isliye 'Have' you ever aur third form: 'been'.",
+   "wrong": {
+    "A": "'Did you go' past ke ek time ke baare mein poochta hai aur ismein 'ever' (kabhi) nahi hai.",
+    "B": "'Are you ever going' future ke baare mein poochta hai, abhi tak ki zindagi ke baare mein nahi.",
+    "D": "'went' past form hai. 'have' ke baad third form lagao: 'been'."
+   }
+  },
+  "15": {
+   "why": "Poochne ke liye 'Has' ko the exam se pehle rakho, phir third form: 'started'. 'Yet' end mein aata hai.",
+   "wrong": {
+    "B": "'Did ... started' mein past do baar hai. 'did' ke baad verb simple rehta hai.",
+    "C": "'has' ke baad verb ka third form aata hai: 'started', 'start' nahi.",
+    "D": "Sawaal mein jiske baare mein poochte hain, woh 'Has' ke turant baad, 'started' se pehle aata hai."
+   }
+  },
+  "16": {
+   "why": "'So we can eat now' abhi ka result dikhata hai. Mummy she hai, isliye 'has' aur third form: 'has cooked'.",
+   "wrong": {
+    "A": "'have' I, you, we, they ke liye hai. Mummy ek insaan hai, isliye 'has' lagao.",
+    "C": "'has' ke baad verb ka third form aata hai: 'cooked', 'cook' nahi."
+   }
+  },
+  "17": {
+   "why": "'have' ke baad third form aata hai. 'Eat': 'eat', 'ate', 'eaten', isliye: 'have eaten'.",
+   "wrong": {
+    "B": "'ate' past form hai, jo akela aata hai (I ate). 'have' ke baad 'eaten' lagao.",
+    "C": "'eat' simple form hai. 'have' ke baad third form lagao: 'eaten'."
+   }
+  },
+  "18": {
+   "why": "'Oh no!' batata hai ki yeh abhi-abhi hua, isliye 'has' aur third form ke beech 'just': 'has just boiled'.",
+   "wrong": {
+    "A": "'yet' sawaal aur 'not' wale sentence ke end mein aata hai, yahan 'has' ke baad nahi.",
+    "B": "'ever' zindagi ke experience wale sawaal ke liye hai, jaise Have you ever made biryani?"
+   }
+  },
+  "19": {
+   "why": "Imran ek insaan (he) hai, isliye present perfect mein 'has' chahiye, 'have' nahi: 'has never tasted'.",
+   "wrong": {
+    "A": "'Imran' theek hai: yahi woh insaan hai. Uske naam ke baad wala word dekho.",
+    "C": "'never' theek hai aur sahi jagah, 'tasted' se pehle hai. 'have' check karo.",
+    "D": "'tasted' 'has' ke baad sahi third form hai. 'never' se pehle wala word dekho."
+   }
+  },
+  "20": {
+   "why": "2019 shuru hone ka time hai, aur dhaba abhi bhi chal raha hai, isliye 'since': 'since 2019'.",
+   "wrong": {
+    "B": "'for' kitne time ke saath aata hai ('for five years'). 2019 shuru hone ka time hai.",
+    "C": "'from' ke saath end point bhi chahiye ('from 2019 to 2022'). Abhi tak ke liye 'since' lagao."
+   }
+  },
+  "21": {
+   "why": "'Last Sunday' khatam ho chuka time hai, isliye sirf past form, bina 'have': 'made'.",
+   "wrong": {
+    "A": "'have made' last Sunday jaise khatam ho chuke time ke saath nahi jaata. have hatao.",
+    "B": "'have make' mein third form nahi hai, aur last Sunday ke saath 'have' chahiye hi nahi.",
+    "D": "'am made' tumhara kiya hua kaam nahi dikhata. Last Sunday ke liye made bolo."
+   }
+  },
+  "22": {
+   "why": "'Has just baked' matlab baking abhi-abhi khatam hui, isliye result, yaani cake, abhi ready hai.",
+   "wrong": {
+    "A": "'is baking' matlab baking abhi chal rahi hai, isliye cake abhi ready nahi hai.",
+    "B": "'was baking' batata hai ki past mein kisi time woh kya kar rahi thi, abhi ka result nahi.",
+    "C": "'bakes cakes' aadat ki baat hai, abhi ready cake ki nahi."
+   }
+  },
+  "23": {
+   "why": "'not' wale sentence mein 'not up to now' ke liye end mein 'yet' chahiye, 'already' nahi: 'hasn't washed the dishes yet'.",
+   "wrong": {
+    "A": "'brother' theek hai: yahi woh insaan hai. End mein time wala word dekho.",
+    "B": "'hasn't' my brother, yaani ek insaan, ke liye sahi hai. End wala word check karo.",
+    "C": "'washed' 'hasn't' ke baad sahi third form hai. 'already' ko dekho."
+   }
+  },
+  "24": {
+   "why": "'Can you call it' abhi ki problem dikhata hai. I ke saath 'have' aur third form: 'have lost'.",
+   "wrong": {
+    "B": "'has' he, she, it ya ek insaan ke liye hai. I ke saath 'have' lagao.",
+    "C": "'have' ke baad verb ka third form aata hai: 'lost', 'lose' nahi."
+   }
+  },
+  "25": {
+   "why": "Arjun ek insaan (he) hai, isliye present perfect mein 'has': 'has downloaded'.",
+   "wrong": {
+    "A": "'have' I, you, we, they ke liye hai. Arjun he hai, isliye 'has' lagao.",
+    "C": "'is downloaded' ka matlab hoga Arjun ke saath kuch kiya gaya. Uske kaam ke liye 'has' lagao."
+   }
+  },
+  "26": {
+   "why": "'has' ke baad third form aata hai. 'Write': 'write', 'wrote', 'written', isliye: 'has written'.",
+   "wrong": {
+    "B": "'wrote' past form hai, jo akela aata hai. 'has' ke baad 'written' lagao.",
+    "C": "'write' simple form hai. 'has' ke baad third form lagao: 'written'."
+   }
+  },
+  "27": {
+   "why": "'not' wale sentence mein 'not up to now' end mein 'yet' se bolte hain: 'hasn't finished yet'.",
+   "wrong": {
+    "A": "'already' matlab soch se pehle, aur yeh positive sentence mein aata hai, 'hasn't' ke saath nahi.",
+    "C": "'never' mein pehle se not hai, isliye 'hasn't' ke saath sentence do baar 'not' bolta hai."
+   }
+  },
+  "28": {
+   "why": "'has' ke baad third form aata hai. 'Forget': 'forget', 'forgot', 'forgotten', isliye: 'has forgotten'.",
+   "wrong": {
+    "A": "'sister' theek hai: yahi woh insaan hai. 'has' ke baad wala verb dekho.",
+    "B": "'has' my sister, yaani ek insaan, ke liye sahi hai. Uske baad wala word check karo.",
+    "D": "'password' theek hai: yahi woh bhool gayi. 'has' ke baad wala verb dekho."
+   }
+  },
+  "29": {
+   "why": "'Three years' abhi tak kitna time hua, woh batata hai, isliye 'have used' aur 'for': 'for three years'.",
+   "wrong": {
+    "A": "'since' ko shuru hone ka time chahiye ('since 2022'). 'Three years' kitna time hai, isliye 'for'.",
+    "B": "'use' aaj ki aadat ke liye hai. Abhi tak ke time ke liye 'have used' aur 'for' lagao.",
+    "D": "'are using since' Hindi ke 'use kar rahe hain' ki copy hai. Abhi tak ke time ke liye 'have used' aur 'for' chahiye."
+   }
+  },
+  "30": {
+   "why": "'Have you ever' zindagi mein abhi tak kabhi bhi ke baare mein poochta hai, yahi life experience hai.",
+   "wrong": {
+    "A": "'Are you using ... now' isi pal ke baare mein poochta hai, poori zindagi ke baare mein nahi.",
+    "B": "'Did you use ... yesterday' ek khatam ho chuke time ke baare mein poochta hai, poori zindagi ke nahi.",
+    "C": "'Do you use ... every day' aadat ke baare mein poochta hai, experience ke baare mein nahi."
+   }
+  },
+  "31": {
+   "why": "'Since I dropped it' shuru hone ka time deta hai, aur problem abhi bhi hai, isliye 'hasn't worked'.",
+   "wrong": {
+    "B": "'isn't working since' Hindi ke 'nahi chal raha' ki copy hai. 'since' ke saath 'hasn't worked' lagao.",
+    "C": "'didn't work' sirf past ki baat hai, par 'since' abhi tak chalta hai."
+   }
+  },
+  "32": {
+   "why": "'And now' batata hai ki result abhi matter karta hai. I ke saath present perfect mein 'have': 'have completed'.",
+   "wrong": {
+    "B": "'has' he, she, it ya ek insaan ke liye hai. I ke saath 'have' lagao.",
+    "C": "'am completed' tumhara kiya hua kaam nahi dikhata. 'have' aur third form lagao."
+   }
+  },
+  "33": {
+   "why": "'This week' abhi khatam nahi hua. 'has' ke baad third form aata hai. 'Give': 'give', 'gave', 'given': 'has given'.",
+   "wrong": {
+    "B": "'give' simple form hai. 'has' ke baad third form lagao: 'given'.",
+    "C": "'gave' past form hai, jo akela aata hai. 'has' ke baad 'given' lagao."
+   }
+  },
+  "34": {
+   "why": "'Since 2021' abhi tak chalta hai. Joseph ek insaan (he) hai, isliye present perfect mein 'has': 'has worked'.",
+   "wrong": {
+    "A": "'is worked' uska kiya hua kaam nahi dikhata. Abhi tak ke time ke liye 'has worked' lagao.",
+    "B": "'have' I, you, we, they ke liye hai. Joseph he hai, isliye 'has' lagao."
+   }
+  },
+  "35": {
+   "why": "'have' ke baad verb ka third form aata hai: learnt ya learned, 'learn' nahi.",
+   "wrong": {
+    "A": "'have' I ke liye sahi hai. Uske baad wala verb dekho.",
+    "C": "'lot' theek hai: 'a lot' matlab bahut. 'have' ke baad wala verb check karo.",
+    "D": "'internship' theek hai: yeh batata hai kahan seekha. 'have' ke baad wala verb dekho."
+   }
+  },
+  "36": {
+   "why": "'Last March' shuru hone ka time hai, aur tum abhi bhi team sambhalte ho, isliye 'since': 'since last March'.",
+   "wrong": {
+    "A": "'for' kitne time ke saath aata hai ('for eight months'). Last March shuru hone ka time hai.",
+    "C": "'from' ke saath end point bhi chahiye ('from March to June'). Abhi tak ke liye 'since' lagao."
+   }
+  },
+  "37": {
+   "why": "HR manager ek insaan hai, isliye 'has', phir third form: 'has already called'.",
+   "wrong": {
+    "A": "'has' ke baad verb ka third form aata hai: 'called', 'call' nahi.",
+    "B": "'have' I, you, we, they ke liye hai. HR manager ek insaan hai, isliye 'has' lagao.",
+    "C": "'is ... called' manager ka kiya hua kaam nahi dikhata. 'has called' lagao."
+   }
+  },
+  "38": {
+   "why": "'In 2023' khatam ho chuka time hai, isliye 'have' hatao aur sirf past form lagao: I completed.",
+   "wrong": {
+    "B": "'completed' khatam hue kaam ke liye sahi form hai. Dikkat uske pehle wale word mein hai.",
+    "C": "'degree' theek hai: yahi tumne poori ki. 'completed' se pehle wala word dekho.",
+    "D": "'at' theek hai: yeh batata hai kahan. 'in 2023' dhyan mein rakhkar 'completed' se pehle wala word check karo."
+   }
+  },
+  "39": {
+   "why": "Short answer mein wahi word aata hai jisse sawaal shuru hota hai. 'Have you...?' ka jawab 'Yes, I have.'",
+   "wrong": {
+    "A": "'did' Did wale sawaal ka jawab hai (Did you lead...?). Yeh sawaal 'Have' se shuru hota hai.",
+    "B": "'am' Are wale sawaal ka jawab hai (Are you...?). Yeh sawaal 'Have' se shuru hota hai."
+   }
+  },
+  "40": {
+   "why": "'Scientists' matlab ek se zyada log (they), isliye present perfect mein 'have': 'have found'.",
+   "wrong": {
+    "A": "'has' ek insaan ya cheez ke liye hai. Scientists kai log hain, isliye 'have' lagao.",
+    "C": "'are found' ka matlab hoga kisi ne scientists ko dhoondha. Unke kaam ke liye 'have' lagao."
+   }
+  },
+  "41": {
+   "why": "'has' ke baad third form aata hai. 'Grow': 'grow', 'grew', 'grown', isliye: 'has grown'.",
+   "wrong": {
+    "A": "'grow' simple form hai. 'has' ke baad third form lagao: 'grown'.",
+    "B": "'grew' past form hai, jo akela aata hai. 'has' ke baad 'grown' lagao."
+   }
+  },
+  "42": {
+   "why": "Yeh zindagi ke experience ke baare mein poochta hai, isliye 'ever' you aur third form ke beech aata hai: Have you ever seen.",
+   "wrong": {
+    "B": "'yet' sawaal ke end mein aata hai aur us cheez ke baare mein poochta hai jiska hum intezaar kar rahe hain.",
+    "C": "'already' zindagi ke experience ke baare mein nahi poochta. 'Zindagi mein kabhi bhi' ke liye 'ever' lagao."
+   }
+  },
+  "43": {
+   "why": "Our science teacher ek insaan hai, isliye present perfect mein 'has' chahiye, 'have' nahi: 'has shown'.",
+   "wrong": {
+    "A": "'teacher' theek hai: unhone hi dikhaya. Uske baad wala word dekho.",
+    "C": "'shown' 'show' ka sahi third form hai. Uske pehle wala word check karo.",
+    "D": "'rainbow' theek hai: yahi unhone samjhaya. 'teacher' ke baad wala word dekho."
+   }
+  },
+  "44": {
+   "why": "'Since the start of June' abhi tak chalta hai, isliye 'hasn't' aur third form: 'hasn't rained'.",
+   "wrong": {
+    "B": "'didn't' ke saath simple form (didn't rain) aur khatam ho chuka time chahiye. Since June abhi tak chalta hai.",
+    "C": "'doesn't' ke saath simple form (doesn't rain) aata hai aur yeh aadat ke liye hai. 'since' ke saath 'hasn't rained' chahiye."
+   }
+  },
+  "45": {
+   "why": "Ravi ek insaan hai, isliye 'has', phir 'do' ka third form: 'done'.",
+   "wrong": {
+    "A": "'did' past form hai, jo akela aata hai. 'has' ke baad done lagao.",
+    "C": "'have' I, you, we, they ke liye hai. Ravi ek insaan hai, isliye 'has' lagao.",
+    "D": "'do' simple form hai. 'has' ke baad third form lagao: 'done'."
+   }
+  },
+  "46": {
+   "why": "'In August 2023' khatam ho chuka time hai, isliye sirf past form, bina 'has': 'landed'.",
+   "wrong": {
+    "B": "'has landed' August 2023 jaise khatam ho chuke time ke saath nahi jaata. has hatao.",
+    "C": "'has land' mein third form nahi hai, aur khatam ho chuke time ke saath 'has' chahiye hi nahi."
+   }
+  },
+  "47": {
+   "why": "'Has worked ... for ten years' past ko abhi se jodta hai, isliye woh abhi bhi wahan kaam karte hain.",
+   "wrong": {
+    "A": "'worked ... for ten years' khatam ho chuke time ki baat hai. Woh das saal khatam ho gaye.",
+    "B": "'worked ... in 2010' past ke ek khatam ho chuke time ki baat hai."
+   }
+  },
+  "48": {
+   "why": "Harpreet ek insaan hai, aur yeh season abhi khatam nahi hua, isliye present perfect mein 'has': 'has scored'.",
+   "wrong": {
+    "B": "'have' I, you, we, they ke liye hai. Harpreet ek insaan hai, isliye 'has' lagao.",
+    "C": "'is scored' ka matlab hoga kisi ne Harpreet ko score kiya. Harpreet ke kaam ke liye 'has' lagao."
+   }
+  },
+  "49": {
+   "why": "'So far' matlab abhi tak. 'have' ke baad third form aata hai: 'bowled'.",
+   "wrong": {
+    "B": "'bowl' simple form hai. 'have' ke baad third form lagao: 'bowled'.",
+    "C": "'bowling' se pehle 'are' chahiye. 'have' ke baad third form lagao: 'bowled'."
+   }
+  },
+  "50": {
+   "why": "'Hit' ek alag verb hai: 'hit', 'hit', 'hit'. 'has' ke baad bhi third form hit hi hai.",
+   "wrong": {
+    "A": "'hitted' mein '-ed' laga diya, par 'hit' kabhi nahi badalta: 'hit', 'hit', hit.",
+    "B": "'hitting' se pehle 'is' chahiye. 'has' ke baad third form lagao: 'hit'."
+   }
+  },
+  "51": {
+   "why": "'have' ke baad third form aata hai, past form 'went' nahi: have never been (ya gone) to a match.",
+   "wrong": {
+    "A": "'have' I aur zindagi ke experience ke liye sahi hai. 'never' ke baad wala verb dekho.",
+    "B": "'never' theek hai: iska matlab hai kabhi nahi. Uske baad wala word check karo.",
+    "D": "'match' theek hai: yeh batata hai kahan gaye. 'never' ke baad wala verb dekho."
+   }
+  },
+  "52": {
+   "why": "January shuru hone ka time hai, aur haar ka silsila abhi bhi chal raha hai, isliye 'since': 'since January'.",
+   "wrong": {
+    "A": "'for' kitne time ke saath aata hai ('for two months'). January shuru hone ka time hai.",
+    "C": "'from' ke saath end point bhi chahiye ('from January to March'). Abhi tak ke liye 'since' lagao."
+   }
+  },
+  "53": {
+   "why": "'In 2011' khatam ho chuka time hai, isliye sirf past form, bina 'has': India won.",
+   "wrong": {
+    "A": "'has won' 2011 jaise khatam ho chuke time ke saath nahi jaata. has hatao.",
+    "B": "'have' ke baad 'win' ki jagah 'won' hona chahiye, aur 2011 khatam ho chuka time hai, isliye 'have' chahiye hi nahi.",
+    "C": "'is won' India ka kiya hua kaam nahi dikhata. 2011 ke liye won bolo."
+   }
+  },
+  "54": {
+   "why": "'Have' you ke baad third form aata hai. 'See': 'see', 'saw', 'seen', isliye: Have you ever seen.",
+   "wrong": {
+    "A": "'Have' zindagi ke experience wala sawaal shuru karne ke liye sahi hai. Verb dekho.",
+    "B": "'ever' theek hai: matlab zindagi mein kabhi bhi. Uske baad wala word check karo.",
+    "D": "'match' theek hai: yahi tumne dekha. 'ever' ke baad wala verb dekho."
+   }
+  },
+  "55": {
+   "why": "'Since he was nineteen' past se abhi tak chalta hai, isliye 'has been': 'has been in the team'.",
+   "wrong": {
+    "A": "'is ... since' Hindi ke 'team mein hai' ki copy hai. 'since' ke saath 'has been' lagao.",
+    "C": "'was' sirf past ki baat hai, par 'since' he was nineteen aaj tak chalta hai."
+   }
+  },
+  "56": {
+   "why": "'So we can go' abhi ka result dikhata hai. we ke saath present perfect mein 'have': 'have finished'.",
+   "wrong": {
+    "A": "'has' he, she, it ya ek insaan ke liye hai. we ke saath 'have' lagao.",
+    "C": "'had finished' past ke kisi aur time se pehle ke liye hai. Yahan result abhi matter karta hai."
+   }
+  },
+  "57": {
+   "why": "'has' ke baad third form aata hai. 'Tell': 'tell', 'told', 'told', isliye: 'has told'.",
+   "wrong": {
+    "B": "'tell' simple form hai. 'has' ke baad third form lagao: 'told'.",
+    "C": "'telled' mein '-ed' laga diya, par 'tell' alag hai: 'tell', 'told', 'told'."
+   }
+  },
+  "58": {
+   "why": "Monday shuru hone ka time hai, aur tumne abhi tak use nahi dekha, isliye 'since': 'since Monday'.",
+   "wrong": {
+    "B": "'for' kitne time ke saath aata hai ('for three days'). Monday shuru hone ka time hai.",
+    "C": "'from' ke saath end point bhi chahiye ('from Monday to Friday'). Abhi tak ke liye 'since' lagao."
+   }
+  },
+  "59": {
+   "why": "'The results' matlab ek se zyada (they), isliye 'have', 'has' nahi: 'have just come out'.",
+   "wrong": {
+    "A": "'results' theek hai: yeh batata hai kya aaya. Uske baad wala word dekho.",
+    "C": "'just' theek hai aur sahi jagah, third form se pehle hai. 'has' check karo.",
+    "D": "'out' theek hai: 'come out' matlab saamne aana. 'results' ke baad wala word dekho."
+   }
+  },
+  "60": {
+   "why": "Poochne ke liye 'Have' se shuru karo, phir you, phir third form: 'submitted'. 'Yet' end mein aata hai.",
+   "wrong": {
+    "A": "'Did ... submitted' mein past do baar hai. 'did' ke baad verb simple rehta hai.",
+    "B": "'have' ke baad verb ka third form aata hai: 'submitted', 'submit' nahi.",
+    "D": "Hindi sawaal mein order wahi rehta hai, par English mein 'Have' you se pehle aata hai."
+   }
+  },
+  "61": {
+   "why": "'For two years now' past se aaj tak chalta hai, isliye 'has lived' lagao.",
+   "wrong": {
+    "A": "'lives' aaj ki aadat aur facts ke liye hai. Abhi tak ke time ke liye 'has lived' lagao.",
+    "B": "'is living for' Hindi ke 'reh raha hai' ki copy hai. Abhi tak ke time ke liye 'has lived' chahiye."
+   }
+  },
+  "62": {
+   "why": "'Yesterday' khatam ho chuka time hai, isliye sirf past form: 'lost'. 'Hasn't found it yet' abhi ki baat hai.",
+   "wrong": {
+    "B": "'has lost' yesterday jaise khatam ho chuke time ke saath nahi jaata. has hatao.",
+    "C": "'have' I, you, we, they ke liye hai, aur yesterday ke saath 'have' chahiye hi nahi."
+   }
+  },
+  "63": {
+   "why": "'has' ke baad third form aata hai. 'Write': 'write', 'wrote', 'written', isliye: 'has already written'.",
+   "wrong": {
+    "A": "'class' theek hai: yahi group hai jisne tests diye. Verb dekho.",
+    "B": "'already' theek hai aur sahi jagah, third form se pehle hai. 'wrote' check karo.",
+    "D": "'month' theek hai: yeh mahina abhi khatam nahi hua. 'already' ke baad wala verb dekho."
+   }
+  },
+  "64": {
+   "why": "I ke saath present perfect mein 'have', phir third form: 'have sent'.",
+   "wrong": {
+    "A": "'has' he, she, it ya ek insaan ke liye hai. I ke saath 'have' lagao.",
+    "C": "'am sent' ka matlab hoga kisi ne tumhe bheja. Tumhare kaam ke liye 'have sent' lagao."
+   }
+  },
+  "65": {
+   "why": "'has' ke baad verb ka third form aata hai: 'has moved'.",
+   "wrong": {
+    "B": "'move' simple form hai. 'has' ke baad third form lagao: 'moved'.",
+    "C": "'moving' se pehle 'is' chahiye. 'has' ke baad third form lagao: 'moved'."
+   }
+  },
+  "66": {
+   "why": "'Ten years' kitna time hai, woh batata hai, isliye 'for': 'for ten years'.",
+   "wrong": {
+    "A": "Hindi mein 'se' dono ka kaam karta hai, par 'since' ko shuru hone ka time chahiye, jaise 'since 2015'.",
+    "C": "'from ten years' Hindi ke 'das saal se' ki copy hai. Kitne time ke saath 'for' lagao."
+   }
+  },
+  "67": {
+   "why": "'Two days' kitna time hai, isliye 'for' chahiye, 'since' nahi: 'for two days'.",
+   "wrong": {
+    "A": "'client' theek hai: usi ne reply nahi kiya. Time wala word dekho.",
+    "B": "'hasn't' client, yaani ek insaan, ke liye sahi hai. 'two days' se pehle wala word check karo.",
+    "C": "'replied' 'hasn't' ke baad sahi third form hai. 'since' ko dekho."
+   }
+  },
+  "68": {
+   "why": "you ke baad verb finished hai, jo third form hai, isliye sawaal 'Have' se shuru hota hai.",
+   "wrong": {
+    "A": "'Did' ke baad simple form aata hai (Did you finish?). Yahan verb finished hai.",
+    "C": "'Are' yahan finished aur the slides ke saath nahi jaata. 'Have' se poocho."
+   }
+  },
+  "69": {
+   "why": "Team leader ek insaan hai, isliye 'has' aur 'go' ka third form: 'has gone'.",
+   "wrong": {
+    "A": "'went' past form hai, jo akela aata hai. 'has' ke baad gone lagao.",
+    "B": "'have' I, you, we, they ke liye hai. Team leader ek insaan hai, isliye 'has' lagao.",
+    "D": "'gone' akela nahi aa sakta; uske pehle 'has' chahiye."
+   }
+  },
+  "70": {
+   "why": "'Last year' khatam ho chuka time hai, isliye 'have' hatao aur sirf past form lagao: I joined.",
+   "wrong": {
+    "B": "'joined' khatam hue kaam ke liye sahi form hai. Dikkat uske pehle wale word mein hai.",
+    "C": "'company' theek hai: yeh batata hai tum kahan kaam karte ho. 'joined' se pehle wala word dekho.",
+    "D": "'trainee' theek hai: yeh tumhari pehli job batata hai. 'last year' aur 'joined' se pehle wala word dekho."
+   }
+  },
+  "71": {
+   "why": "'I've just written it' matlab likhna abhi-abhi khatam hua, isliye report abhi ready hai.",
+   "wrong": {
+    "A": "'I'm writing it now' matlab kaam abhi chal raha hai, isliye report ready nahi hai.",
+    "B": "'I write it every week' aadat ki baat hai, abhi ready hai ya nahi, yeh nahi batata."
+   }
+  },
+  "72": {
+   "why": "we ke saath present perfect mein 'have', phir third form: 'have watched'.",
+   "wrong": {
+    "B": "'has' he, she, it ya ek insaan ke liye hai. we ke saath 'have' lagao.",
+    "C": "'are watched' ka matlab hoga kisi ne humein dekha. Humare kaam ke liye 'have' lagao."
+   }
+  },
+  "73": {
+   "why": "Yeh zindagi ke experience ke baare mein poochta hai, isliye 'ever' third form se pehle aata hai: Have you ever heard.",
+   "wrong": {
+    "A": "'yet' sawaal ke end mein aata hai, heard se pehle nahi.",
+    "C": "'since' ke baad shuru hone ka time chahiye, jaise 'since 2020'."
+   }
+  },
+  "74": {
+   "why": "'has' ke baad third form aata hai. 'Make': 'make', 'made', 'made', isliye: 'has made'.",
+   "wrong": {
+    "B": "'make' simple form hai. 'has' ke baad third form lagao: 'made'.",
+    "C": "'making' se pehle 'is' chahiye. 'has' ke baad third form lagao: 'made'."
+   }
+  },
+  "75": {
+   "why": "My cousin ek insaan hai, isliye present perfect mein 'has' chahiye, 'have' nahi: 'has seen'.",
+   "wrong": {
+    "A": "'cousin' theek hai: yeh batata hai kaun. Uske baad wala word dekho.",
+    "C": "'seen' 'see' ka sahi third form hai. Uske pehle wala word check karo.",
+    "D": "'year' theek hai: yeh saal abhi khatam nahi hua. 'cousin' ke baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "'Since Friday' past se abhi tak chalta hai, isliye 'has' aur third form: 'has crossed'.",
+   "wrong": {
+    "B": "'crossed' sirf past ki baat hai, par 'since' Friday aaj tak chalta hai.",
+    "C": "'crosses' aadat aur facts ke liye hai. 'since' ke saath 'has crossed' lagao."
+   }
+  },
+  "77": {
+   "why": "'haven't' ke saath third form 'watched' lagao, aur 'yet' bilkul end mein rakho.",
+   "wrong": {
+    "A": "'didn't watched' mein past do baar hai. 'didn't' ke baad verb simple rehta hai.",
+    "B": "'haven't' ke baad verb ka third form aata hai: 'watched', 'watch' nahi.",
+    "C": "'yet' sentence ke bilkul end mein aata hai, beech mein nahi."
+   }
+  },
+  "78": {
+   "why": "'On Sunday' khatam ho chuka time deta hai, isliye past form 'saw' lagta hai, bina 'have'.",
+   "wrong": {
+    "A": "'have seen many' abhi tak ke experience ki baat hai, koi exact time nahi.",
+    "B": "'have just seen' matlab abhi-abhi, par yeh time ka naam nahi batata."
+   }
+  },
+  "79": {
+   "why": "'has' ke baad third form aata hai. 'Sing': 'sing', 'sang', 'sung', isliye: 'has sung'.",
+   "wrong": {
+    "A": "'has' Kavya aur 'so far' ke liye sahi hai. Uske baad wala verb dekho.",
+    "C": "'songs' theek hai: yahi usne gaaye. 'has' ke baad wala verb check karo.",
+    "D": "'far' theek hai: 'so far' matlab abhi tak. 'has' ke baad wala verb dekho."
+   }
+  },
+  "80": {
+   "why": "Yeh unki abhi tak ki poori zindagi ki baat hai. My parents do log (they) hain, isliye 'have' lagao.",
+   "wrong": {
+    "B": "'has' ek insaan ke liye hai. My parents do hain, isliye 'have' lagao.",
+    "C": "'are never travelled' unka kiya hua kaam nahi dikhata. 'have' aur third form lagao."
+   }
+  },
+  "81": {
+   "why": "'Hurry!' batata hai ki yeh abhi-abhi hua, isliye 'has' aur third form ke beech 'just': 'has just arrived'.",
+   "wrong": {
+    "B": "'yet' sawaal aur 'not' wale sentence ke end mein aata hai, yahan 'has' ke baad nahi.",
+    "C": "'ever' zindagi ke experience wale sawaal ke liye hai: Have you ever been to Chennai?"
+   }
+  },
+  "82": {
+   "why": "'have' ke baad verb ka third form aata hai: 'have packed'.",
+   "wrong": {
+    "A": "'pack' simple form hai. 'have' ke baad third form lagao: 'packed'.",
+    "B": "'packing' se pehle 'are' chahiye. 'have' ke baad third form lagao: 'packed'."
+   }
+  },
+  "83": {
+   "why": "'Have' you ke baad third form aata hai. 'Be': 'be', 'was', 'been', isliye: Have you ever been.",
+   "wrong": {
+    "A": "'Have' zindagi ke experience wala sawaal shuru karne ke liye sahi hai. Verb dekho.",
+    "B": "'ever' theek hai: matlab zindagi mein kabhi bhi. Uske baad wala word check karo.",
+    "D": "'winter' theek hai: yeh batata hai kab. 'ever' ke baad wala verb dekho."
+   }
+  },
+  "84": {
+   "why": "'Yet' aur 'still waiting' batate hain 'not up to now' (abhi tak nahi), isliye 'hasn't' aur third form: 'hasn't come'.",
+   "wrong": {
+    "A": "'isn't come' do forms mila deta hai. 'Abhi tak nahi' ke liye 'hasn't come' lagao.",
+    "C": "'doesn't come' aadat ke liye hai. Yahan matlab hai bus abhi tak nahi aayi."
+   }
+  },
+  "85": {
+   "why": "'Two years ago' khatam ho chuka time hai, isliye sirf past form, bina 'have': 'visited'.",
+   "wrong": {
+    "A": "'have visited' 'ago' ke saath nahi jaata, kyunki woh khatam ho chuka time hai. have hatao.",
+    "B": "'have visit' mein third form nahi hai, aur 'ago' ke saath 'have' chahiye hi nahi.",
+    "C": "'am visited' tumhara kiya hua kaam nahi dikhata. 'two years ago' ke liye 'visited' bolo."
+   }
+  },
+  "86": {
+   "why": "'So far' matlab abhi tak, aur verb visited third form hai, isliye sawaal mein 'have' chahiye.",
+   "wrong": {
+    "A": "'did' ke baad simple form aata hai (did you visit). Yahan verb visited hai.",
+    "B": "'are' yahan visited ke saath nahi jaata. 'So far' ke liye 'have' se poocho."
+   }
+  },
+  "87": {
+   "why": "Meera and Joseph do log (they) hain, isliye 'have', 'has' nahi: 'have already booked'.",
+   "wrong": {
+    "A": "'Meera' theek hai: woh travellers mein se ek hai. 'Joseph' ke baad wala word dekho.",
+    "C": "'already' theek hai aur sahi jagah, 'booked' se pehle hai. 'has' check karo.",
+    "D": "'booked' sahi third form hai. 'already' se pehle wala word dekho."
+   }
+  },
+  "88": {
+   "why": "'This month' abhi khatam nahi hua. I ke saath present perfect mein 'have', phir third form: 'have saved'.",
+   "wrong": {
+    "A": "'has' he, she, it ya ek insaan ke liye hai. I ke saath 'have' lagao.",
+    "C": "'am saved' tumhara kiya hua kaam nahi dikhata. 'have' aur third form lagao."
+   }
+  },
+  "89": {
+   "why": "'has' ke baad third form aata hai. 'Pay' alag hai: pay, paid, paid, isliye: 'has paid'.",
+   "wrong": {
+    "B": "'payed' mein '-ed' laga diya, par 'pay' alag hai: 'pay', 'paid', 'paid'.",
+    "C": "'pay' simple form hai. 'has' ke baad third form lagao: 'paid'."
+   }
+  },
+  "90": {
+   "why": "End mein 'Yet' batata hai 'not up to now' (abhi tak nahi), isliye 'hasn't' aur third form: 'hasn't arrived'.",
+   "wrong": {
+    "A": "'didn't' ke baad simple form aata hai (didn't arrive). Yahan verb arrived hai.",
+    "C": "'isn't arrived' do forms mila deta hai. 'Abhi tak nahi' ke liye 'hasn't' lagao."
+   }
+  },
+  "91": {
+   "why": "'Prices' matlab ek se zyada (they), isliye 'have', 'has' nahi: 'have gone up'.",
+   "wrong": {
+    "A": "'Prices' theek hai: yeh batata hai kya badha. 'gone' se pehle wala word dekho.",
+    "C": "'gone' 'go' ka sahi third form hai. Uske pehle wala word check karo.",
+    "D": "'since' theek hai: last week shuru hone ka time hai. 'gone' se pehle wala word dekho."
+   }
+  },
+  "92": {
+   "why": "'Ten years' kitna time hai, woh batata hai, isliye 'for': 'for ten years'.",
+   "wrong": {
+    "A": "Hindi mein 'se' dono ka kaam karta hai, par 'since' ko shuru hone ka time chahiye, jaise 'since 2014'.",
+    "B": "'from ten years' Hindi ke 'das saal se' ki copy hai. Kitne time ke saath 'for' lagao."
+   }
+  },
+  "93": {
+   "why": "Rahul ek insaan hai, isliye 'has'. 'Spend': 'spend', 'spent', 'spent', isliye: 'has spent'.",
+   "wrong": {
+    "A": "'has' ke baad verb ka third form aata hai: 'spent', 'spend' nahi.",
+    "B": "'have' I, you, we, they ke liye hai. Rahul ek insaan hai, isliye 'has' lagao.",
+    "C": "'spended' mein '-ed' laga diya, par 'spend' alag hai: 'spend', 'spent', 'spent'."
+   }
+  },
+  "94": {
+   "why": "'Has sold' khatam hua kaam dikhata hai jiska result abhi hai: phone ab kisi aur ka hai.",
+   "wrong": {
+    "A": "'is selling' matlab bechna abhi chal raha hai, isliye phone shayad abhi bhi uske paas hai.",
+    "C": "'wants to sell' matlab phone abhi uske paas hai aur woh use bechna chahti hai."
+   }
+  },
+  "95": {
+   "why": "'Yesterday' khatam ho chuka time hai, isliye sirf past form, bina 'have': 'checked'.",
+   "wrong": {
+    "B": "'have checked' yesterday jaise khatam ho chuke time ke saath nahi jaata. have hatao.",
+    "C": "'has' he, she, it ke liye hai, aur yesterday ke saath 'has' chahiye hi nahi."
+   }
+  },
+  "96": {
+   "why": "Grandpa ek insaan (he) hain, isliye present perfect mein 'has': 'has started'.",
+   "wrong": {
+    "B": "'have' I, you, we, they ke liye hai. Grandpa ek insaan hain, isliye 'has' lagao.",
+    "C": "'is started' Grandpa ka kiya hua kaam nahi dikhata. 'has' aur third form lagao."
+   }
+  },
+  "97": {
+   "why": "'have' ke baad third form aata hai. 'Drink': 'drink', 'drank', 'drunk', isliye: 'have drunk'.",
+   "wrong": {
+    "A": "'drank' past form hai, jo akela aata hai. 'have' ke baad 'drunk' lagao.",
+    "C": "'drink' simple form hai. 'have' ke baad third form lagao: 'drunk'."
+   }
+  },
+  "98": {
+   "why": "7 a.m. shuru hone ka time hai, aur woh abhi bhi wahan hai, isliye 'since': 'since 7 a.m.'",
+   "wrong": {
+    "A": "'for' kitne time ke saath aata hai ('for two hours'). 7 a.m. shuru hone ka time hai.",
+    "C": "'from' ke saath end point bhi chahiye ('from 7 to 9'). Abhi tak ke liye 'since' lagao."
+   }
+  },
+  "99": {
+   "why": "'has' ke baad third form aata hai. 'Give': 'give', 'gave', 'given', isliye: 'has given'.",
+   "wrong": {
+    "A": "'doctor' theek hai: unhone hi tablets di. Verb dekho.",
+    "B": "'has' doctor, yaani ek insaan, ke liye sahi hai. Uske baad wala word check karo.",
+    "D": "'tablets' theek hai: yahi tumhe mila. 'has' ke baad wala verb dekho."
+   }
+  },
+  "100": {
+   "why": "'In years' matlab abhi tak, aur verb felt third form hai, isliye 'haven't' lagao: 'haven't felt'.",
+   "wrong": {
+    "A": "'didn't' ke baad simple form aata hai (didn't feel). Yahan verb felt hai.",
+    "B": "'don't' ke baad simple form aata hai (don't feel). Yahan verb felt hai."
+   }
+  },
+  "101": {
+   "why": "'Run' alag hai: 'run', 'ran', 'run'. 'has' ke baad third form run hai: 'has run'.",
+   "wrong": {
+    "B": "'ran' past form hai, jo akela aata hai. 'has' ke baad run lagao.",
+    "C": "'have' I, you, we, they ke liye hai. She ek insaan hai, isliye 'has' lagao.",
+    "D": "'has running' nahi chalta. 'has' ke baad third form lagao: 'run'."
+   }
+  },
+  "102": {
+   "why": "'Three days' kitna time hai, isliye 'for' chahiye, 'since' nahi: 'for three days'.",
+   "wrong": {
+    "A": "'have' I aur abhi tak ke time ke liye sahi hai. Time wala word dekho.",
+    "B": "'had' 'have' ka third form hai, isliye 'have had' theek hai. 'since' check karo.",
+    "C": "'fever' theek hai: yahi tumhe hai. 'three days' se pehle wala word dekho."
+   }
+  },
+  "103": {
+   "why": "'Since she joined' past se abhi tak chalta hai, isliye 'hasn't' aur third form: 'hasn't eaten'.",
+   "wrong": {
+    "A": "'didn't eat' sirf past ki baat hai, par 'since' she joined abhi tak chalta hai.",
+    "C": "'doesn't eat' aaj ki aadat ke liye hai. 'since' ke saath 'hasn't eaten' lagao."
+   }
+  },
+  "104": {
+   "why": "The farmers ek se zyada (they) hain, isliye 'have', phir third form: 'have sown'.",
+   "wrong": {
+    "B": "'has' ek insaan ya cheez ke liye hai. Farmers kai hain, isliye 'have' lagao.",
+    "C": "'are sown' ka matlab hoga kisi ne farmers ko boya. Unke kaam ke liye 'have' lagao."
+   }
+  },
+  "105": {
+   "why": "'Come' alag hai: 'come', 'came', 'come'. 'has' ke baad third form come hai: 'has come'.",
+   "wrong": {
+    "A": "'came' past form hai, jo akela aata hai. 'has' ke baad 'come' lagao.",
+    "C": "'coming' se pehle 'is' chahiye. 'has' ke baad third form lagao: 'come'."
+   }
+  },
+  "106": {
+   "why": "Our cow ek jaanwar (it) hai, isliye 'has', phir third form: 'has given'.",
+   "wrong": {
+    "A": "'have' I, you, we, they ke liye hai. Our cow it hai, isliye 'has' lagao.",
+    "B": "'is given' ka matlab hoga kisi ne gaay ko diya. Gaay ke kaam ke liye 'has' lagao."
+   }
+  },
+  "107": {
+   "why": "'Last month' khatam ho chuka time hai, isliye 'has' hatao aur sirf past form lagao: Ramesh bought.",
+   "wrong": {
+    "A": "'Ramesh' theek hai: usi ne khareeda. Uske naam ke baad wala word dekho.",
+    "C": "'bought' khatam hue kaam ke liye sahi form hai. Dikkat uske pehle wale word mein hai.",
+    "D": "'tractor' theek hai: yahi usne khareeda. 'last month' aur 'Ramesh' ke baad wala word dekho."
+   }
+  },
+  "108": {
+   "why": "'Since July' past se abhi tak chalta hai, isliye 'has been': There has been no rain.",
+   "wrong": {
+    "A": "'was' sirf past ki baat hai, par 'since' July aaj tak chalta hai.",
+    "B": "'is ... since' Hindi ki copy hai. 'since' ke saath 'has been' lagao."
+   }
+  },
+  "109": {
+   "why": "Sarpanch ek insaan hai, isliye 'has', phir third form: 'has already fixed'.",
+   "wrong": {
+    "B": "'has' ke baad verb ka third form aata hai: 'fixed', 'fix' nahi.",
+    "C": "'have' I, you, we, they ke liye hai. Sarpanch ek insaan hai, isliye 'has' lagao.",
+    "D": "'is ... fixed' sarpanch ka kiya hua kaam nahi dikhata. 'has fixed' lagao."
+   }
+  },
+  "110": {
+   "why": "'Five years' kitna time hai, isliye 'for' chahiye, 'since' nahi: 'for five years'.",
+   "wrong": {
+    "A": "'uncle' theek hai: bakriyan unki hain. Time wala word dekho.",
+    "B": "'kept' 'keep' ka sahi third form hai. 'five years' se pehle wala word check karo.",
+    "C": "'goats' theek hai: yahi woh paalte hain. 'since' ko dekho."
+   }
+  },
+  "111": {
+   "why": "End mein 'Yet' poochta hai ki jis cheez ka intezaar hai, woh abhi tak hui ya nahi.",
+   "wrong": {
+    "A": "'Have you ever' zindagi ke experience ke baare mein poochta hai, intezaar wali cheez ke baare mein nahi.",
+    "C": "'Did ... last May' past ke ek khatam ho chuke time ke baare mein poochta hai."
+   }
+  }
+ }
+}

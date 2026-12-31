@@ -1,0 +1,722 @@
+{
+ "title": "Instructions और Requests: करो, मत करो, चलो",
+ "lesson": {
+  "1": "किसी को कुछ करने को कहना हो (order, instruction, रास्ता बताना या सलाह), तो सीधे verb के simple form से शुरू कीजिए: Open the window. Add salt. Sit down. Verb से पहले न 'you' आता है, न 'to'।",
+  "2": "open, add, sit, wait जैसा verb का simple form, उससे पहले कुछ नहीं: Add a pinch of salt.",
+  "3": "किसी को कुछ न करने को कहना हो, तो verb के simple form से पहले 'don't' लगाइए: Don't touch. Don't run. अकेले 'not' या 'no' से यह काम नहीं होता। 'be' के साथ बोलिए Be careful और Don't be late.",
+  "4": "Don't या Please don't के बाद touch, run, be late जैसा simple verb: Please don't touch the hot pan.",
+  "5": "Instruction को polite बनाने के लिए 'please' लगाइए। यह शुरू में भी आ सकता है और आख़िर में भी: Please sit down. Sit down, 'please'. Please don't shout. please के बाद verb simple ही रहता है।",
+  "6": "आप और बाकी लोग मिलकर कुछ करें, यह सुझाव देना हो तो 'Let's' और verb का simple form बोलिए: Let's go. Let's eat. कुछ न करने का सुझाव हो तो 'Let's not' बोलिए: Let's not wait.",
+  "7": "Let's या Let's not के बाद go, eat, wait जैसा simple verb: Let's not take the bus today.",
+  "8": "कृपया यहाँ दो मिनट रुकिए।",
+  "9": "जाने से पहले पंखा बंद कर देना।",
+  "10": "क्लास में अपना फ़ोन इस्तेमाल मत करो।",
+  "11": "सीढ़ियों पर ध्यान से चलना।",
+  "12": "चलो कैंटीन चलते हैं।",
+  "13": "'don't', 'please' या 'let's' के बाद 'to' या '-ing' मत लगाइए। 'Don't run', 'Please sit', 'Let's go' बोलिए, 'Don't to run', 'Please to sit', 'Let's to go' या 'Let's going' नहीं।",
+  "14": "हिंदी में हम अक्सर व्यक्ति से शुरू करते हैं (आप बैठिए), पर English instruction verb से शुरू होता है। 'Please sit down' बोलिए, 'Please you sit down' नहीं। 'not' के लिए 'Let's not' बोलिए, 'Let's don't' कभी नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "यह एक instruction है, इसलिए यह verb के simple form से शुरू होता है: Cut the onions.",
+   "wrong": {
+    "B": "'Cuts' में '-s' है, जो 'he', 'she' या 'it' के लिए होता है। Instruction में simple form आता है: 'Cut'.",
+    "C": "'Cutting' '-ing' form है। Instruction simple form से शुरू होता है: 'Cut'."
+   }
+  },
+  "2": {
+   "why": "यहाँ किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't touch.",
+   "wrong": {
+    "B": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't touch.",
+    "C": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।"
+   }
+  },
+  "3": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, और कुछ नहीं: Please stir.",
+   "wrong": {
+    "A": "'to stir' में 'to' जुड़ा है, पर 'please' के बाद verb सीधा आता है: Please stir.",
+    "B": "'stirring' '-ing' form है। 'please' के बाद simple form लगाइए: 'stir'."
+   }
+  },
+  "4": {
+   "why": "'Let's' मतलब हम सब मिलकर, और इसके बाद verb का simple form आता है: Let's make.",
+   "wrong": {
+    "A": "'Let's' के बाद 'to' नहीं आता। Verb सीधा आता है: Let's make.",
+    "B": "'making' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'make'."
+   }
+  },
+  "5": {
+   "why": "'don't' के बाद verb का simple form सीधा आता है, बीच में 'to' नहीं: Don't add.",
+   "wrong": {
+    "A": "'Don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला शब्द देखिए।",
+    "C": "'add' 'don't' के बाद सही form है। दिक्कत इसके पहले वाले extra शब्द में है।",
+    "D": "'salt' ठीक है: यही तो डाल रहे हैं। 'Don't' के ठीक बाद वाला शब्द देखिए।"
+   }
+  },
+  "6": {
+   "why": "यह 'careful' के साथ instruction है, इसलिए 'be' के simple form से शुरू होता है: Be careful.",
+   "wrong": {
+    "A": "'Are' 'You are careful' जैसे statement के लिए है। Instruction 'Be' से शुरू होता है।",
+    "B": "'Being' '-ing' form है। Instruction simple form से शुरू होता है: 'Be'."
+   }
+  },
+  "7": {
+   "why": "मिलकर कुछ न करने का सुझाव देना हो तो 'Let's' के ठीक बाद 'not' लगाइए: Let's not order.",
+   "wrong": {
+    "A": "'Let's don't' में दो रूप मिल गए हैं। 'not' वाले सुझाव के लिए 'Let's not' बोलिए।",
+    "B": "'no' से verb 'not' वाला नहीं बनता। 'Let's' के बाद 'not' लगाइए: Let's not order.",
+    "C": "'Not' 'Let's' से पहले नहीं आ सकता। इसे बाद में रखिए: Let's not order."
+   }
+  },
+  "8": {
+   "why": "'Please' से request polite बनती है, और उसके बाद verb simple रहता है: Please give.",
+   "wrong": {
+    "A": "'You give' statement या रूखा order लगता है। 'Please' और verb से शुरू कीजिए।",
+    "B": "'Gives' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Request में simple form आता है: 'give'."
+   }
+  },
+  "9": {
+   "why": "यह instruction है, इसलिए verb के simple form से शुरू होता है: Switch off.",
+   "wrong": {
+    "A": "'Switches' में '-es' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Switching' '-ing' form है। Instruction simple form से शुरू होता है: 'Switch'."
+   }
+  },
+  "10": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't share.",
+   "wrong": {
+    "A": "'No' से verb 'not' वाला नहीं बनता। Verb से पहले 'don't' लगाइए: Don't share.",
+    "B": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।"
+   }
+  },
+  "11": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please restart.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह instruction को polite बनाता है। इसके बाद वाला verb देखिए।",
+    "C": "'laptop' ठीक है: इसी को restart करना है। 'Please' के बाद वाला verb देखिए।",
+    "D": "'now' ठीक है: यह बताता है कब। 'Please' के बाद वाला verb देखिए।"
+   }
+  },
+  "12": {
+   "why": "'please' के बाद verb अपने simple form में आता है, उससे पहले कुछ नहीं: Please wait.",
+   "wrong": {
+    "B": "'to wait' में 'to' जुड़ा है, पर 'please' के बाद verb सीधा आता है: Please wait.",
+    "C": "'waiting' '-ing' form है। 'please' के बाद simple form लगाइए: 'wait'."
+   }
+  },
+  "13": {
+   "why": "किसी को कुछ न करने को कहने के लिए verb के simple form से पहले 'don't' लगाइए: Don't click.",
+   "wrong": {
+    "A": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't click.",
+    "B": "'clicking' '-ing' form है। 'don't' के बाद simple form लगाइए: 'click'."
+   }
+  },
+  "14": {
+   "why": "'Let's' से हम सब के लिए सुझाव बनता है, और उसके बाद verb का simple form आता है: Let's build.",
+   "wrong": {
+    "B": "'building' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'build'.",
+    "C": "'to build' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's build."
+   }
+  },
+  "15": {
+   "why": "मिलकर कुछ न करने का सुझाव देना हो तो 'Let's not' बोलते हैं, 'Let's don't' कभी नहीं: Let's not use AI.",
+   "wrong": {
+    "A": "'Let's' ठीक है: यह हम सब के लिए सुझाव है। अगला शब्द देखिए।",
+    "C": "'use' 'Let's not' के बाद सही simple form है। इसके पहले वाला शब्द देखिए।",
+    "D": "'whole' ठीक है: मतलब पूरा project. 'Let's' के बाद वाला शब्द देखिए।"
+   }
+  },
+  "16": {
+   "why": "'Please' आख़िर में भी आ सकता है, और instruction verb के simple form से शुरू होता है: 'Type'.",
+   "wrong": {
+    "A": "'you' की ज़रूरत नहीं। 'please' के बाद verb सीधा आता है: Please type.",
+    "B": "'please' के बाद 'to' नहीं आता। Verb सीधा आता है: Please type.",
+    "C": "'typing' '-ing' form है। 'please' के बाद simple form लगाइए: 'type'."
+   }
+  },
+  "17": {
+   "why": "यह interview के लिए सलाह है, इसलिए verb के simple form से शुरू होती है: 'Greet'.",
+   "wrong": {
+    "A": "'Greets' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "B": "'Greeting' '-ing' form है। ऐसी सलाह simple form से शुरू होती है: 'Greet'."
+   }
+  },
+  "18": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए 'be' से पहले 'don't' लगता है: Don't be late.",
+   "wrong": {
+    "B": "अकेला 'Not' instruction शुरू नहीं कर सकता। 'Don't be late' बोलिए।",
+    "C": "'No' से verb 'not' वाला नहीं बनता। 'be' से पहले 'don't' लगाइए: Don't be late."
+   }
+  },
+  "19": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please take.",
+   "wrong": {
+    "B": "'takes' में '-s' है, जो 'he', 'she' या 'it' के लिए है। 'please' के बाद 'take' लगाइए।",
+    "C": "'to take' में 'to' जुड़ा है, पर 'please' के बाद verb सीधा आता है: Please take."
+   }
+  },
+  "20": {
+   "why": "'don't' के बाद verb simple form में ही रहता है: Don't worry.",
+   "wrong": {
+    "A": "'Don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला verb देखिए।",
+    "C": "'group' ठीक है: यह बताता है कैसी discussion. 'Don't' के बाद वाला verb देखिए।",
+    "D": "'discussion' ठीक है: यही वह round है जिसकी फ़िक्र है। 'Don't' के बाद वाला verb देखिए।"
+   }
+  },
+  "21": {
+   "why": "'Nervous' verb नहीं है, इसलिए 'be' चाहिए: Don't be nervous.",
+   "wrong": {
+    "A": "'nervous' verb नहीं है, इसलिए अकेला 'don't' इसके साथ नहीं आता। 'be' जोड़िए: Don't be nervous.",
+    "C": "अकेला 'Not' instruction शुरू नहीं कर सकता। 'be' से पहले 'don't' लगाइए: Don't be nervous."
+   }
+  },
+  "22": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's practise.",
+   "wrong": {
+    "A": "'practising' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'practise'.",
+    "B": "'to practise' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's practise."
+   }
+  },
+  "23": {
+   "why": "'Please' instruction को polite बनाता है। 'Please sit down' भी बैठने को ही कहता है, पर प्यार से।",
+   "wrong": {
+    "B": "'Please sit down' full stop पर ख़त्म होता है और कुछ करने को कहता है। यह सवाल नहीं है।",
+    "C": "'sit' simple form है, इसलिए पहले कुछ नहीं हुआ। यह अभी बैठने को कहता है।"
+   }
+  },
+  "24": {
+   "why": "'don't' के बाद verb simple रहता है, बिना '-s': Don't forget.",
+   "wrong": {
+    "A": "'Don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला verb देखिए।",
+    "C": "'to' यहाँ ठीक है: 'forget to bring' एक आम जोड़ी है। 'Don't' के बाद वाला शब्द देखिए।",
+    "D": "'bring' 'to' के बाद ठीक है। 'Don't' के ठीक बाद वाला verb देखिए।"
+   }
+  },
+  "25": {
+   "why": "यह experiment का एक step है, इसलिए verb के simple form से शुरू होता है: 'Heat'.",
+   "wrong": {
+    "B": "'Heats' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Heating' '-ing' form है। Instruction simple form से शुरू होता है: 'Heat'."
+   }
+  },
+  "26": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't look.",
+   "wrong": {
+    "A": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।",
+    "B": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't look."
+   }
+  },
+  "27": {
+   "why": "'please' के बाद instruction में verb का simple form आता है: Please wear.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह instruction को polite बनाता है। इसके बाद वाला verb देखिए।",
+    "C": "'safety' ठीक है: यह बताता है कैसे glasses. 'Please' के बाद वाला verb देखिए।",
+    "D": "'lab' ठीक है: यह बताता है कहाँ। 'Please' के बाद वाला verb देखिए।"
+   }
+  },
+  "28": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's measure.",
+   "wrong": {
+    "B": "'measuring' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'measure'.",
+    "C": "'to measure' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's measure."
+   }
+  },
+  "29": {
+   "why": "किसी को कुछ न करने को कहने के लिए verb के simple form से पहले 'don't' लगाइए: Don't mix.",
+   "wrong": {
+    "A": "'No' से verb 'not' वाला नहीं बनता। Verb से पहले 'don't' लगाइए: Don't mix.",
+    "B": "'mixing' '-ing' form है। 'don't' के बाद simple form लगाइए: 'mix'."
+   }
+  },
+  "30": {
+   "why": "यह 'quiet' के साथ instruction है, इसलिए 'be' के simple form से शुरू होता है: Be quiet.",
+   "wrong": {
+    "A": "'Are' 'You are quiet' जैसे statement के लिए है। Instruction 'Be' से शुरू होता है।",
+    "C": "'Being' '-ing' form है। Instruction simple form से शुरू होता है: 'Be'."
+   }
+  },
+  "31": {
+   "why": "'Careful' verb नहीं है, इसलिए 'please' के बाद 'be' चाहिए: Please be careful.",
+   "wrong": {
+    "B": "'careful' verb नहीं है, इसलिए यह अकेला 'please' के बाद नहीं आ सकता। 'be' जोड़िए: Please be careful.",
+    "C": "'are' 'You are careful' जैसे statement के लिए है। Instruction में 'be' आता है।"
+   }
+  },
+  "32": {
+   "why": "Instruction verb के simple form से शुरू होता है और उससे पहले कोई व्यक्ति नहीं होता: Boil the water.",
+   "wrong": {
+    "B": "'Water boils' एक fact बताता है जो हमेशा सच है। यह किसी को कुछ करने को नहीं कहता।",
+    "C": "'is boiling' बताता है कि अभी क्या हो रहा है। यह किसी को कुछ करने को नहीं कहता।"
+   }
+  },
+  "33": {
+   "why": "यह batsman के लिए सलाह है, इसलिए verb के simple form से शुरू होती है: 'Keep'.",
+   "wrong": {
+    "A": "'Keeps' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Keeping' '-ing' form है। ऐसी सलाह simple form से शुरू होती है: 'Keep'."
+   }
+  },
+  "34": {
+   "why": "Players को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't hit.",
+   "wrong": {
+    "B": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't hit.",
+    "C": "'No' से verb 'not' वाला नहीं बनता। Verb से पहले 'don't' लगाइए: Don't hit."
+   }
+  },
+  "35": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's play.",
+   "wrong": {
+    "A": "'to play' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's play.",
+    "B": "'playing' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'play'."
+   }
+  },
+  "36": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please bowl.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह instruction को polite बनाता है। इसके बाद वाला verb देखिए।",
+    "C": "'slowly' ठीक है: यह बताता है कैसे bowl करना है। 'Please' के बाद वाला verb देखिए।",
+    "D": "'kids' ठीक है: यह बताता है किसे bowl करना है। 'Please' के बाद वाला verb देखिए।"
+   }
+  },
+  "37": {
+   "why": "Instruction सीधे verb के simple form से शुरू होता है, उससे पहले कोई व्यक्ति नहीं: 'Wear'.",
+   "wrong": {
+    "B": "'You wears' में व्यक्ति भी जुड़ा है और '-s' भी। Instruction simple form से शुरू होता है: 'Wear'.",
+    "C": "'Wearing' '-ing' form है, इसलिए यह पूरा instruction नहीं बनता। 'Wear' से शुरू कीजिए।"
+   }
+  },
+  "38": {
+   "why": "'don't' के बाद verb simple form में ही रहता है: Don't argue.",
+   "wrong": {
+    "A": "'argues' में '-s' है, जो 'he', 'she' या 'it' के लिए है। 'don't' के बाद 'argue' लगाइए।",
+    "B": "'arguing' '-ing' form है। 'don't' के बाद simple form लगाइए: 'argue'."
+   }
+  },
+  "39": {
+   "why": "'Let's not' के बाद verb का simple form सीधा आता है, बीच में 'to' नहीं: Let's not lose.",
+   "wrong": {
+    "A": "'Let's' ठीक है: यह पूरी team के लिए सुझाव है। 'not' के बाद देखिए।",
+    "B": "'not' वाले सुझाव के लिए 'Let's' के बाद 'not' सही है। अगला शब्द देखिए।",
+    "D": "'hope' ठीक है: यही चीज़ हम नहीं खोना चाहते। 'lose' से पहले वाला शब्द देखिए।"
+   }
+  },
+  "40": {
+   "why": "'Let's' मतलब आप और मैं मिलकर, इसलिए इसमें players के साथ coach भी शामिल है: Let's run.",
+   "wrong": {
+    "B": "'Run three rounds' सिर्फ़ players को दौड़ने को कहता है। Coach इसमें शामिल नहीं है।",
+    "C": "'Don't run' players को न दौड़ने को कहता है, तो कोई भी rounds नहीं दौड़ेगा।"
+   }
+  },
+  "41": {
+   "why": "यह instruction है, इसलिए verb के simple form से शुरू होता है: 'Show'.",
+   "wrong": {
+    "B": "'Shows' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Showing' '-ing' form है। Instruction simple form से शुरू होता है: 'Show'."
+   }
+  },
+  "42": {
+   "why": "Students को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't use.",
+   "wrong": {
+    "A": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।",
+    "B": "'No' से verb 'not' वाला नहीं बनता। Verb से पहले 'don't' लगाइए: Don't use."
+   }
+  },
+  "43": {
+   "why": "'please' के बाद instruction में verb का simple form आता है: Please sit.",
+   "wrong": {
+    "B": "'please' के बाद 'to' नहीं आता। Verb सीधा आता है: Please sit.",
+    "C": "'sitting' '-ing' form है। 'please' के बाद simple form लगाइए: 'sit'."
+   }
+  },
+  "44": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's meet.",
+   "wrong": {
+    "A": "'meeting' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'meet'.",
+    "C": "'to meet' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's meet."
+   }
+  },
+  "45": {
+   "why": "किसी को कुछ न करने को कहना हो तो 'Don't' से शुरू कीजिए, 'Not' से नहीं: Don't make noise.",
+   "wrong": {
+    "B": "'make' instruction के लिए सही simple form है। इसके पहले वाला शब्द देखिए।",
+    "C": "'noise' ठीक है: यही चीज़ नहीं करनी है। पहला शब्द देखिए।",
+    "D": "'hostel' ठीक है: यह बताता है कहाँ। Sentence का पहला शब्द देखिए।"
+   }
+  },
+  "46": {
+   "why": "'Late' verb नहीं है, इसलिए 'be' चाहिए, और 'don't' 'be' से पहले आता है: Don't be late.",
+   "wrong": {
+    "B": "'Don't' के बाद verb चाहिए, और 'late' verb नहीं है। 'be' जोड़िए: Don't be late.",
+    "C": "अकेला 'Not' instruction शुरू नहीं कर सकता। 'be' से पहले 'don't' लगाइए: Don't be late."
+   }
+  },
+  "47": {
+   "why": "Polite तरीके से 'not' वाला instruction: पहले 'please', फिर 'don't', फिर verb का simple form: Please don't copy.",
+   "wrong": {
+    "A": "अकेले 'not' से instruction नहीं बनता। 'please' के बाद 'don't' लगाइए: Please don't copy.",
+    "B": "'doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'don't' आता है।",
+    "C": "'don't' के बाद 'to' नहीं आता। Verb सीधा आता है: 'don't copy'."
+   }
+  },
+  "48": {
+   "why": "'Let's' मतलब 'let us', इसलिए यह बोलने वाले और सुनने वाले, दोनों के लिए सुझाव है।",
+   "wrong": {
+    "A": "'Let's' में बोलने वाला भी शामिल है, इसलिए आपका दोस्त भी आपके साथ पढ़ेगा।",
+    "B": "'Let's' में आप शामिल हैं, पर बोलने वाला भी। आपका दोस्त आपके साथ पढ़ेगा।"
+   }
+  },
+  "49": {
+   "why": "यह office का instruction है, इसलिए verb के simple form से शुरू होता है: 'Send'.",
+   "wrong": {
+    "B": "'Sends' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Sending' '-ing' form है। Instruction simple form से शुरू होता है: 'Send'."
+   }
+  },
+  "50": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please lock.",
+   "wrong": {
+    "A": "'locks' में '-s' है, जो 'he', 'she' या 'it' के लिए है। 'please' के बाद 'lock' लगाइए।",
+    "B": "'to lock' में 'to' जुड़ा है, पर 'please' के बाद verb सीधा आता है: Please lock."
+   }
+  },
+  "51": {
+   "why": "'don't' के बाद verb simple form में रहता है, '-ing' form में नहीं: Don't forget.",
+   "wrong": {
+    "A": "'Don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला verb देखिए।",
+    "C": "'mark' 'to' के बाद ठीक है: 'to mark'. 'Don't' के ठीक बाद वाला verb देखिए।",
+    "D": "'attendance' ठीक है: यही mark करनी है। 'Don't' के बाद वाला verb देखिए।"
+   }
+  },
+  "52": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's start.",
+   "wrong": {
+    "A": "'starting' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'start'.",
+    "C": "'starts' में '-s' है, और 'Let's' में apostrophe चाहिए। 'Let's start' बोलिए।"
+   }
+  },
+  "53": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't reply.",
+   "wrong": {
+    "B": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।",
+    "C": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't reply."
+   }
+  },
+  "54": {
+   "why": "'Patient' verb नहीं है, इसलिए 'please' के बाद 'be' चाहिए: Please be patient.",
+   "wrong": {
+    "A": "'is' 'He is patient' जैसे statement के लिए है। Instruction में 'be' आता है।",
+    "B": "'are' 'You are patient' जैसे statement के लिए है। Instruction में 'be' आता है।"
+   }
+  },
+  "55": {
+   "why": "'please' के बाद भी instruction verb से ही शुरू होता है। इसमें 'you' नहीं होता: Please check the file.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह instruction को polite बनाता है। इसके बाद वाला शब्द देखिए।",
+    "C": "'check' instruction के लिए सही simple form है। इसके पहले वाला शब्द देखिए।",
+    "D": "'send' ठीक है: यह दूसरा instruction है। 'Please' के बाद वाला शब्द देखिए।"
+   }
+  },
+  "56": {
+   "why": "दोनों हिस्से किसी को कुछ न करने को कहते हैं: 'don't be late', फिर 'don't forget', simple form के साथ।",
+   "wrong": {
+    "A": "'late' verb नहीं है, इसलिए 'be' चाहिए: Don't be late.",
+    "B": "'forgot' past form है। 'don't' के बाद simple form लगाइए: 'forget'.",
+    "D": "अकेला 'Not' instruction शुरू नहीं कर सकता। 'be' से पहले 'don't' लगाइए: Don't be late."
+   }
+  },
+  "57": {
+   "why": "यह audience के लिए instruction है, इसलिए verb के simple form से शुरू होता है: 'Put'.",
+   "wrong": {
+    "A": "'Puts' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "B": "'Putting' '-ing' form है। Instruction simple form से शुरू होता है: 'Put'."
+   }
+  },
+  "58": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't tell.",
+   "wrong": {
+    "B": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।",
+    "C": "'No' से verb 'not' वाला नहीं बनता। Verb से पहले 'don't' लगाइए: Don't tell."
+   }
+  },
+  "59": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's watch.",
+   "wrong": {
+    "A": "'watching' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'watch'.",
+    "B": "'to watch' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's watch."
+   }
+  },
+  "60": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please turn up.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह request को polite बनाता है। इसके बाद वाला verb देखिए।",
+    "C": "'volume' ठीक है: इसी को turn up करना है। 'Please' के बाद वाला verb देखिए।",
+    "D": "'song' ठीक है: यह बताता है कौन-सा music. 'Please' के बाद वाला verb देखिए।"
+   }
+  },
+  "61": {
+   "why": "किसी को कुछ न करने को कहने के लिए verb के simple form से पहले 'don't' लगाइए: Don't talk.",
+   "wrong": {
+    "B": "'don't' के बाद 'to' नहीं आता। Verb सीधा आता है: Don't talk.",
+    "C": "'Not talking' में 'don't' नहीं है और '-ing' form है। 'Don't talk' बोलिए।"
+   }
+  },
+  "62": {
+   "why": "मिलकर कुछ न करने का सुझाव देना हो तो 'Let's' के ठीक बाद 'not' लगाइए: Let's not watch.",
+   "wrong": {
+    "A": "'Let's don't' में दो रूप मिल गए हैं। 'not' वाले सुझाव के लिए 'Let's not' बोलिए।",
+    "C": "'no' से verb 'not' वाला नहीं बनता। 'Let's' के बाद 'not' लगाइए: Let's not watch."
+   }
+  },
+  "63": {
+   "why": "'don't' के बाद verb simple form में रहता है, '-ing' form में नहीं: Please don't play.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह request को polite बनाता है। 'don't' के बाद वाला verb देखिए।",
+    "B": "'don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला verb देखिए।",
+    "D": "'music' ठीक है: यही बजाना है। 'don't' के बाद वाला verb देखिए।"
+   }
+  },
+  "64": {
+   "why": "Polite तरीके से 'not' वाला instruction: पहले 'please', फिर 'don't', फिर verb का simple form: Please don't spoil.",
+   "wrong": {
+    "A": "अकेले 'not' से instruction नहीं बनता। 'please' के बाद 'don't' लगाइए: Please don't spoil.",
+    "B": "'spoils' में '-s' है। 'don't' के बाद verb simple रहता है: 'spoil'.",
+    "C": "'you' की ज़रूरत नहीं। 'please' के बाद सीधे 'don't' लगाइए: Please don't spoil."
+   }
+  },
+  "65": {
+   "why": "यह यात्रियों के लिए instruction है, इसलिए verb के simple form से शुरू होता है: 'Check'.",
+   "wrong": {
+    "B": "'Checks' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Checking' '-ing' form है। Instruction simple form से शुरू होता है: 'Check'."
+   }
+  },
+  "66": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't lean.",
+   "wrong": {
+    "B": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't lean.",
+    "C": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।"
+   }
+  },
+  "67": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please keep.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह instruction को polite बनाता है। इसके बाद वाला verb देखिए।",
+    "C": "'bags' ठीक है: यही रखने हैं। 'Please' के बाद वाला verb देखिए।",
+    "D": "'seat' ठीक है: यह बताता है कहाँ। 'Please' के बाद वाला verb देखिए।"
+   }
+  },
+  "68": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's take.",
+   "wrong": {
+    "A": "'taking' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'take'.",
+    "B": "'to take' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's take."
+   }
+  },
+  "69": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, उससे पहले कुछ नहीं: Please stand.",
+   "wrong": {
+    "A": "'please' के बाद 'to' नहीं आता। Verb सीधा आता है: Please stand.",
+    "C": "'you' की ज़रूरत नहीं। Instruction verb से शुरू होता है: Please stand."
+   }
+  },
+  "70": {
+   "why": "यह 'careful' के साथ instruction है, इसलिए 'be' के simple form से शुरू होता है: Be careful.",
+   "wrong": {
+    "B": "'Are' 'You are careful' जैसे statement के लिए है। Instruction 'Be' से शुरू होता है।",
+    "C": "'Being' '-ing' form है। Instruction simple form से शुरू होता है: 'Be'."
+   }
+  },
+  "71": {
+   "why": "'The train leaves at six' timetable का एक fact बताता है। यह किसी को कुछ करने को नहीं कहता।",
+   "wrong": {
+    "A": "Sentence 'Show' से शुरू होता है, इसलिए यह किसी को कुछ करने को कहता है। यह instruction है।",
+    "B": "'Don't feed' किसी को कुछ न करने को कहता है। यह instruction है।"
+   }
+  },
+  "72": {
+   "why": "मिलकर कुछ न करने का सुझाव देना हो तो 'Let's not' और verb का simple form बोलिए: Let's not take.",
+   "wrong": {
+    "A": "'Let's don't' में दो रूप मिल गए हैं। 'not' वाले सुझाव के लिए 'Let's not' बोलिए।",
+    "B": "'taking' '-ing' form है। 'Let's not' के बाद simple form लगाइए: 'take'.",
+    "D": "'Not' 'Let's' से पहले नहीं आ सकता। इसे बाद में रखिए: Let's not take."
+   }
+  },
+  "73": {
+   "why": "यह खरीदारी करने वालों के लिए सलाह है, इसलिए verb के simple form से शुरू होती है: 'Check'.",
+   "wrong": {
+    "B": "'Checked' past form है। Instruction में simple form आता है: 'Check'.",
+    "C": "'Checking' '-ing' form है। Instruction simple form से शुरू होता है: 'Check'."
+   }
+  },
+  "74": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't spend.",
+   "wrong": {
+    "B": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।",
+    "C": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't spend."
+   }
+  },
+  "75": {
+   "why": "'please' के बाद instruction में verb का simple form आता है: Please pay.",
+   "wrong": {
+    "A": "'please' के बाद 'to' नहीं आता। Verb सीधा आता है: Please pay.",
+    "B": "'paying' '-ing' form है। 'please' के बाद simple form लगाइए: 'pay'."
+   }
+  },
+  "76": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's save.",
+   "wrong": {
+    "B": "'saving' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'save'.",
+    "C": "'to save' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's save."
+   }
+  },
+  "77": {
+   "why": "किसी को कुछ न करने को कहना हो तो 'Don't' से शुरू कीजिए, 'Not' से नहीं: Don't share your PIN.",
+   "wrong": {
+    "B": "'share' instruction के लिए सही simple form है। इसके पहले वाला शब्द देखिए।",
+    "C": "'PIN' ठीक है: यही चीज़ share नहीं करनी है। पहला शब्द देखिए।",
+    "D": "'anyone' ठीक है: मतलब किसी को भी नहीं। Sentence का पहला शब्द देखिए।"
+   }
+  },
+  "78": {
+   "why": "'Ready' verb नहीं है, इसलिए 'please' के बाद 'be' चाहिए: Please be ready.",
+   "wrong": {
+    "A": "'are' 'You are ready' जैसे statement के लिए है। Instruction में 'be' आता है।",
+    "B": "'is' 'He is ready' जैसे statement के लिए है। Instruction में 'be' आता है।"
+   }
+  },
+  "79": {
+   "why": "'Let's' के बाद verb का simple form सीधा आता है, बीच में 'to' नहीं: Let's compare.",
+   "wrong": {
+    "A": "'Let's' ठीक है: यह हम सब के लिए सुझाव है। अगला शब्द देखिए।",
+    "C": "'compare' 'Let's' के बाद सही simple form है। दिक्कत इसके पहले वाले शब्द में है।",
+    "D": "'prices' ठीक है: इन्हीं को compare करना है। 'Let's' के बाद वाला शब्द देखिए।"
+   }
+  },
+  "80": {
+   "why": "दोनों हिस्से instruction हैं: 'don't waste', फिर 'save', दोनों में verb का simple form।",
+   "wrong": {
+    "A": "'wasting' '-ing' form है। 'don't' के बाद simple form लगाइए: 'waste'.",
+    "B": "'saves' में '-s' है। दूसरे instruction में भी simple form आता है: 'save'.",
+    "C": "'No' से verb 'not' वाला नहीं बनता। 'Don't' से शुरू कीजिए: Don't waste money."
+   }
+  },
+  "81": {
+   "why": "यह सेहत की सलाह है, इसलिए verb के simple form से शुरू होती है: 'Drink'.",
+   "wrong": {
+    "B": "'Drinks' में '-s' है, जो 'he', 'she' या 'it' के लिए है। ऐसी सलाह में simple form आता है।",
+    "C": "'Drinking' '-ing' form है। Instruction simple form से शुरू होता है: 'Drink'."
+   }
+  },
+  "82": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't skip.",
+   "wrong": {
+    "A": "'No' से verb 'not' वाला नहीं बनता। Verb से पहले 'don't' लगाइए: Don't skip.",
+    "C": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।"
+   }
+  },
+  "83": {
+   "why": "'please' के बाद instruction में verb का simple form आता है, बिना '-s': Please sleep.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह सलाह को polite बनाता है। इसके बाद वाला verb देखिए।",
+    "C": "'least' ठीक है: 'at least' मतलब इससे कम नहीं। 'Please' के बाद वाला verb देखिए।",
+    "D": "'hours' ठीक है: यह बताता है कितनी देर। 'Please' के बाद वाला verb देखिए।"
+   }
+  },
+  "84": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's go.",
+   "wrong": {
+    "A": "'going' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'go'.",
+    "B": "'to go' में 'to' जुड़ा है, पर 'Let's' के बाद verb सीधा आता है: Let's go."
+   }
+  },
+  "85": {
+   "why": "'Afraid' verb नहीं है, इसलिए 'be' चाहिए, और 'don't' 'be' से पहले आता है: Don't be afraid.",
+   "wrong": {
+    "B": "'afraid' verb नहीं है, इसलिए अकेला 'don't' इसके साथ नहीं आता। 'be' जोड़िए: Don't be afraid.",
+    "C": "'are' 'don't' के बाद नहीं आता। Instruction में 'be' लगाइए: Don't be afraid."
+   }
+  },
+  "86": {
+   "why": "यह सलाह है, इसलिए verb के simple form से शुरू होती है, उससे पहले कुछ नहीं: 'Keep'.",
+   "wrong": {
+    "B": "'To keep' में 'to' जुड़ा है। Instruction सीधे verb से शुरू होता है: 'Keep'.",
+    "C": "'Keeping' '-ing' form है। Instruction simple form से शुरू होता है: 'Keep'."
+   }
+  },
+  "87": {
+   "why": "मिलकर कुछ न करने का सुझाव देना हो तो 'Let's not' और verb का simple form बोलिए: Let's not eat.",
+   "wrong": {
+    "A": "'Let's don't' में दो रूप मिल गए हैं। 'not' वाले सुझाव के लिए 'Let's not' बोलिए।",
+    "B": "'eating' '-ing' form है। 'Let's not' के बाद simple form लगाइए: 'eat'.",
+    "C": "'no' से verb 'not' वाला नहीं बनता। 'Let's' के बाद 'not' लगाइए: Let's not eat."
+   }
+  },
+  "88": {
+   "why": "'don't' के बाद verb simple रहता है, बिना '-s': Please don't eat.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह सलाह को polite बनाता है। 'don't' के बाद वाला verb देखिए।",
+    "B": "'don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला verb देखिए।",
+    "D": "'sugar' ठीक है: यही चीज़ नहीं खानी है। 'don't' के बाद वाला verb देखिए।"
+   }
+  },
+  "89": {
+   "why": "यह instruction है, इसलिए verb के simple form से शुरू होता है: Feed the cows.",
+   "wrong": {
+    "B": "'Feeds' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction में simple form आता है।",
+    "C": "'Feeding' '-ing' form है। Instruction simple form से शुरू होता है: 'Feed'."
+   }
+  },
+  "90": {
+   "why": "किसी को कुछ न करने को कह रहे हैं, इसलिए verb से पहले 'don't' लगता है: Don't cut.",
+   "wrong": {
+    "A": "'Doesn't' 'he', 'she' या 'it' वाले statement के लिए है। Instruction में 'Don't' आता है।",
+    "B": "अकेला 'Not' instruction शुरू नहीं कर सकता। Verb से पहले 'don't' लगाइए: Don't cut."
+   }
+  },
+  "91": {
+   "why": "'Let's' मतलब हम सब मिलकर, और उसके बाद verb का simple form आता है: Let's go.",
+   "wrong": {
+    "A": "'going' '-ing' form है। 'Let's' के बाद simple form लगाइए: 'go'.",
+    "C": "'Let's' के बाद 'to' नहीं आता। Verb सीधा आता है: Let's go."
+   }
+  },
+  "92": {
+   "why": "Verb से पहले 'Don't' किसी को वह काम न करने को कहता है: Don't water the plants.",
+   "wrong": {
+    "B": "'Please water' प्यार से काम करने को कहता है। इसमें 'don't' नहीं है।",
+    "C": "'Let's water' मिलकर काम करने का सुझाव है। इसमें 'not' नहीं है।"
+   }
+  },
+  "93": {
+   "why": "'don't' के बाद verb का simple form सीधा आता है, बीच में 'to' नहीं: Don't burn.",
+   "wrong": {
+    "A": "'Don't' किसी को कुछ न करने को कहने के लिए सही है। इसके बाद वाला शब्द देखिए।",
+    "C": "'burn' 'don't' के बाद सही form है। दिक्कत इसके पहले वाले extra शब्द में है।",
+    "D": "'field' ठीक है: यह बताता है कहाँ। 'Don't' के ठीक बाद वाला शब्द देखिए।"
+   }
+  },
+  "94": {
+   "why": "'Ready' verb नहीं है, इसलिए instruction 'be' के simple form से शुरू होता है: Be ready.",
+   "wrong": {
+    "A": "'Are' 'You are ready' जैसे statement के लिए है। Instruction 'Be' से शुरू होता है।",
+    "B": "'Being' '-ing' form है। Instruction simple form से शुरू होता है: 'Be'."
+   }
+  },
+  "95": {
+   "why": "'please' के बाद भी instruction verb से ही शुरू होता है। इसमें 'you' नहीं होता: Please close the gate.",
+   "wrong": {
+    "A": "'Please' ठीक है: यह instruction को polite बनाता है। इसके बाद वाला शब्द देखिए।",
+    "C": "'close' instruction के लिए सही simple form है। इसके पहले वाला शब्द देखिए।",
+    "D": "'goats' ठीक है: यही बाहर निकल जाएँगी। 'Please' के बाद वाला शब्द देखिए।"
+   }
+  },
+  "96": {
+   "why": "दोनों हिस्से instruction हैं: 'close', फिर 'don't let', दोनों में verb का simple form।",
+   "wrong": {
+    "A": "'lets' में '-s' है। 'don't' के बाद verb simple रहता है: 'let'.",
+    "B": "'Closes' में '-s' है, जो 'he', 'she' या 'it' के लिए है। Instruction 'Close' से शुरू होता है।",
+    "D": "'no' से verb 'not' वाला नहीं बनता। 'don't let' बोलिए।"
+   }
+  }
+ }
+}

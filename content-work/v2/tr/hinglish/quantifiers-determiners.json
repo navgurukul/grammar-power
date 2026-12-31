@@ -1,0 +1,709 @@
+{
+ "title": "Each, Every, Either, Neither: ginti ko theek-theek kehna",
+ "lesson": {
+  "1": "'Each' aur 'every' dono ka matlab hai sab, ek-ek karke, aur dono ke baad ek cheez wala word aata hai: 'each student', 'every day'. Each do ya zyaada ke liye hai, jab ek-ek ko alag dekhte hain: a bangle on 'each' wrist. 'Every' teen ya zyaada ke liye, poore group ki tarah: Every seat was full. Every se yeh bhi batate hain ki kitni baar: 'every two weeks'.",
+  "2": "'of' + 'the', 'my', 'these' ya 'them' se pehle 'each of', 'every one of', 'none of', 'neither of' ya 'either of' bolo: 'each of the students', 'every one of my friends'. 'Every of' kabhi mat bolo. Dhyaan se likhi English mein inke saath ek wala verb aata hai: Each of the students has a book. Noun se pehle 'no' lagao ('no money'); noun na ho to 'none' (I have none).",
+  "3": "each of, every one of, neither of ke baad the, my, these, phir students, friends ya them, aur verb ek wala: Each of my friends has a bike.",
+  "4": "'Both' do ke liye hai, dono saath mein: Both (of) my sisters are teachers. Kuch jode saath chalte hain: 'both ... and', 'either ... or' (do mein se ek), 'neither ... nor' (na yeh, na woh). Do logon ki baat 'not' wale sentence mein ho to 'neither' lagao: Neither of them is coming.",
+  "5": "Riya, Arjun jaise do naam jodne ho to both ... and, either ... or ya neither ... nor: Neither Riya nor Arjun knows the answer.",
+  "6": "'most people' ya 'most of the people' bolo, 'most of people' kabhi nahi. 'all day' ya 'the whole day' bolo, 'all the people', 'the whole village'. 'Few' ka matlab hai not many, ek udaas ya negative baat (Few people came); 'a few' ka matlab hai kuch, ek khushi wali baat (A few friends came). 'Little' aur 'a little' bhi aise hi chalte hain.",
+  "7": "Har player ko nayi jersey milti hai.",
+  "8": "Hall ki har seat bhari hui thi.",
+  "9": "Mere dono bhaiyon mein se kisi ko bhi teekha khaana pasand nahi hai.",
+  "10": "Meera aur Imran dono exam mein pass ho gaye.",
+  "11": "Mere zyaadatar dost Pune mein rehte hain.",
+  "12": "'every of' ya 'each students' mat bolo. 'every one of the students' ya 'each student' bolo. Aur jode mat milao: 'either ... or' aur 'neither ... nor' bolo, 'either ... nor' nahi.",
+  "13": "Do logon ki baat 'not' wale sentence mein ho to 'neither' lagao. 'Neither of them is coming' bolo, 'Both of them are not coming' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "'Every' ke saath ek cheez wala word aata hai: on 'every' roti she makes, saari rotiyan, ek ke baad ek.",
+   "wrong": {
+    "A": "'puts' theek hai: mummy ek insaan hain, aur yeh roz ki aadat hai. 'Every' ke baad wala word dekho.",
+    "B": "'spoon' theek hai: one spoon of ghee. 'Every' ke baad wala word dekho.",
+    "C": "'every' theek hai: matlab saari rotiyan, ek-ek karke. Agla word dekho."
+   }
+  },
+  "2": {
+   "why": "Cooks sirf do hain, aur hum ek-ek ko dekh rahe hain, isliye 'each'. 'Every' teen ya zyaada ke liye hai.",
+   "wrong": {
+    "B": "'every' teen ya zyaada ke liye hai. Sirf do cooks hain, to 'each' bolo.",
+    "C": "'both' ke baad ek se zyaada wala word aata hai ('both cooks'), aur matlab dono saath mein, ek-ek karke nahi."
+   }
+  },
+  "3": {
+   "why": "Recipe kuch drops daalne ko keh rahi hai, thodi ginti, positive tareeke se, isliye: 'a few drops'.",
+   "wrong": {
+    "A": "'a little' un cheezon ke liye hai jo gin nahi sakte. Drops gin sakte hain, to: 'a few'.",
+    "B": "'few' akela matlab 'not many', ek negative baat. Recipe to kuch daalne ko keh rahi hai."
+   }
+  },
+  "4": {
+   "why": "'Every' seedha 'of' se pehle nahi aata. 'every one of the dishes' bolo, ya 'each of the dishes'.",
+   "wrong": {
+    "B": "'dishes' theek hai: 'of the' ke baad ek se zyaada chahiye. Pehla word dekho.",
+    "C": "'dhaba' theek hai: yeh jagah hai. 'of' se pehle wala word dekho.",
+    "D": "'cooked' theek hai: is cooked ek-ek dish ke saath fit hai. Pehla word dekho."
+   }
+  },
+  "5": {
+   "why": "'Both' ke saath 'and' aata hai: 'both the rice and the dal'. Do cheezein saath mein, isliye verb 'are'.",
+   "wrong": {
+    "A": "'Both' ka jodi 'and' hai, 'as well as' nahi. 'both the rice and the dal' bolo.",
+    "B": "'The both' nahi bolte. 'Both' se shuru karo: 'both the rice and the dal'."
+   }
+  },
+  "6": {
+   "why": "'the spices' se pehle 'of' chahiye: 'most of the spices'. 'the' na ho to 'most spices' bolte.",
+   "wrong": {
+    "A": "'The most' compare karne ke liye hai ('the most spicy'). 'Lagbhag sab' ke liye 'most of' bolo.",
+    "C": "'Most' seedha 'the' se pehle nahi aata. 'most of the spices' bolo, ya sirf 'most' spices."
+   }
+  },
+  "7": {
+   "why": "Village ek jagah hai, aur hum uska har hissa keh rahe hain, isliye 'the whole village'.",
+   "wrong": {
+    "B": "'whole' se pehle 'the' chahiye: 'the whole village'.",
+    "C": "'all' village jaise ek jagah wale word se seedha pehle nahi aata. 'the whole village' bolo."
+   }
+  },
+  "8": {
+   "why": "Do logon ki baat 'not' wale sentence mein ho to 'neither': Neither of the guests is eating sweets.",
+   "wrong": {
+    "A": "'Both ... are not' ka matlab 'dono nahi, sirf ek' bhi lag sakta hai. Do log mana karein to 'neither'.",
+    "B": "'Either ... not' se saaf nahi hota ki dono ki baat hai. Do log mana karein to 'neither'."
+   }
+  },
+  "9": {
+   "why": "'Student' ek wala word hai, aur hum ek-ek ki baat kar rahe hain, isliye: 'each student'.",
+   "wrong": {
+    "A": "'All' ke baad ek se zyaada wala word chahiye: 'all the students'. student ke saath 'each' bolo.",
+    "C": "'Both' do ke liye hai, ek se zyaada wale word ke saath. Class mein bahut students hain."
+   }
+  },
+  "10": {
+   "why": "'Night' ek wala word hai, aur yeh baar-baar hota hai, isliye: 'every night'.",
+   "wrong": {
+    "B": "'each of' ke baad 'the', 'my' ya 'these' aur ek se zyaada wala word chahiye ('each of the nights').",
+    "C": "'every of' kabhi nahi bolte. Bas 'every night' bolo."
+   }
+  },
+  "11": {
+   "why": "'Each' ke saath ek wala word aata hai, aur verb has bhi ek wala hai, isliye: Each student in the AI course has a login.",
+   "wrong": {
+    "A": "'Each' theek hai: matlab ek-ek karke, aur has iske saath fit hai. Agla word dekho.",
+    "C": "'course' theek hai: yahan woh padhte hain. 'Each' ke baad wala word dekho.",
+    "D": "'login' theek hai: yeh har ek ke paas hai. 'Each' ke baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "Group ki har ek cheez ke liye 'every one of' bolo: 'every one of the forty links'.",
+   "wrong": {
+    "A": "'everyone' ka matlab hai saare log. Links cheezein hain, to 'every one of' bolo.",
+    "B": "'every' seedha 'of' se pehle nahi aata. 'every one of the links' bolo."
+   }
+  },
+  "13": {
+   "why": "'of them' se pehle 'none' lagate hain: 'none of them' worked matlab ek bhi charger nahi chala.",
+   "wrong": {
+    "A": "'tried' theek hai: worked ki tarah past hai. 'of' se pehle wala word dekho.",
+    "B": "'three' theek hai: batata hai kitne chargers. 'of' se pehle wala word dekho.",
+    "D": "'worked' theek hai: tried ki tarah past hai. 'of' se pehle wala word dekho."
+   }
+  },
+  "14": {
+   "why": "'Either' ke saath 'or' aata hai, matlab do mein se ek: Either you or I can fix this bug.",
+   "wrong": {
+    "B": "'nor' 'neither' ke saath aata hai, 'either' ke saath nahi. 'either' ... or bolo.",
+    "C": "'and' dono logon ko saath jodta hai. 'either' ke saath or lagao: do mein se ek."
+   }
+  },
+  "15": {
+   "why": "'So most don't know' ek negative baat dikhata hai: bahut kam log padhte hain. Woh hai 'few', bina 'a' ke.",
+   "wrong": {
+    "A": "'A few' ka matlab kuch, ek positive baat. Sentence keh raha hai lagbhag koi nahi padhta, to: 'few'.",
+    "B": "'A little' un cheezon ke liye hai jo gin nahi sakte. People gine jaate hain, aur baat negative hai: 'few'."
+   }
+  },
+  "16": {
+   "why": "'Each of' matlab ek-ek phone, isliye verb ek wala: has.",
+   "wrong": {
+    "A": "'have' ek se zyaada ke liye hai. 'Each of the phones' matlab ek-ek karke, to: has.",
+    "C": "'having' akela main verb nahi ban sakta. 'Each of' ke saath ek wala verb: has."
+   }
+  },
+  "17": {
+   "why": "'Each' ke saath ek wala word aata hai: each candidate, ek-ek karke.",
+   "wrong": {
+    "A": "'each candidates' mein ek aur bahut mix ho gaye. 'each' ke baad ek wala word: 'each candidate'.",
+    "C": "'each of' ke baad 'the' ya 'my' aur ek se zyaada wala word chahiye: 'each of the candidates'."
+   }
+  },
+  "18": {
+   "why": "Mere parents do log hain, saath mein, isliye 'both my parents'. Verb are do ke saath fit hai.",
+   "wrong": {
+    "A": "'Each' seedha 'my' se pehle nahi aata. 'each of my parents' bolo, is ke saath, ya 'both' my parents.",
+    "C": "'Every' seedha 'my' se pehle nahi aata, aur yeh teen ya zyaada ke liye hai. Do ke liye 'both' bolo."
+   }
+  },
+  "19": {
+   "why": "Aam taur par 'nearly all companies' (lagbhag saari companies) ke liye 'most companies' bolo, bina 'of' aur bina 'the'.",
+   "wrong": {
+    "A": "'Most of' ke baad 'the', 'my' ya 'these' chahiye ('most of the companies'). Yahan bas 'most' bolo.",
+    "B": "'The most' compare karne ke liye hai ('the most famous'). 'Lagbhag sab' ke liye bas 'most' bolo."
+   }
+  },
+  "20": {
+   "why": "'Every' ke saath ek wala word aata hai: Every candidate must bring two copies.",
+   "wrong": {
+    "A": "'Every' theek hai: matlab sab, ek-ek karke. Agla word dekho.",
+    "C": "'bring' must ke baad theek hai. 'Every' ke baad wala word dekho.",
+    "D": "'copies' theek hai: two ek se zyaada hai. 'Every' ke baad wala word dekho."
+   }
+  },
+  "21": {
+   "why": "Aap ek date pe join karoge ya doosri pe, isliye 'either of the two dates'.",
+   "wrong": {
+    "B": "'both' matlab dono saath mein, par do dates pe join nahi kar sakte. Ek chunna hai: 'either'.",
+    "C": "'every' seedha 'of' se pehle nahi aata, aur teen ya zyaada ke liye hai. Do mein se ek ke liye 'either'."
+   }
+  },
+  "22": {
+   "why": "'Neither' ke saath 'nor' aata hai, aur 'neither' mein pehle se 'not' hai, to doosra not wala word nahi: Neither ... nor ... has.",
+   "wrong": {
+    "A": "'or' 'either' ke saath aata hai. Dhyaan se likhi English mein 'neither' ke saath 'nor'.",
+    "B": "'no' ek doosra 'not' hai. 'Neither' pehle se not bol raha hai, to 'no' hata do."
+   }
+  },
+  "23": {
+   "why": "Poore hafte ke har hisse ke liye 'the whole' week bolo (ya 'all week', bina the ke).",
+   "wrong": {
+    "A": "'all the week' nahi bolte. 'all week' bolo, ya 'the whole week'.",
+    "C": "'whole' se pehle 'the' chahiye: 'the whole week'."
+   }
+  },
+  "24": {
+   "why": "'Few', bina 'a' ke, matlab 'not many', ek negative baat, isliye matlab hai lagbhag kisi ne round clear nahi kiya.",
+   "wrong": {
+    "B": "'A few' matlab kuch, ek positive baat: thode logon ne clear kiya.",
+    "C": "'A little' un cheezon ke liye hai jo gin nahi sakte. Candidates gine jaate hain, to 'few' ya 'a few'."
+   }
+  },
+  "25": {
+   "why": "Aankhein sirf do hain, ek-ek karke dekhi ja rahi hain, isliye 'each': 'each eye sends its own picture'.",
+   "wrong": {
+    "A": "'two' theek hai: hamari do aankhein hain. Sirf do hain, isliye eye se pehle wala word dekho.",
+    "C": "'sends' theek hai: ek-ek aankh, isliye '-s'. 'eye' se pehle wala word dekho.",
+    "D": "'brain' theek hai: picture wahin jaati hai. 'eye' se pehle wala word dekho."
+   }
+  },
+  "26": {
+   "why": "Kitni baar hota hai, yeh batane ke liye number ke saath 'every' lagao: 'every 24 hours'.",
+   "wrong": {
+    "A": "'all 24 hours' matlab poora time, kitni baar nahi. 'every 24 hours' bolo.",
+    "B": "'each of' ke baad 'the', 'my' ya 'these' chahiye. Kitni baar ke liye 'every 24 hours' bolo."
+   }
+  },
+  "27": {
+   "why": "'Every' ke saath ek wala word aata hai, aur goes bhi ek ke liye hai: Every planet in our solar system goes around the Sun.",
+   "wrong": {
+    "A": "'Every' theek hai: matlab sab, ek-ek karke. Agla word dekho.",
+    "C": "'solar' theek hai: solar system matlab Sun aur uske planets. 'Every' ke baad wala word dekho.",
+    "D": "'goes' ek-ek planet ke liye theek hai. 'Every' ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "Seeds ko dono cheezein saath mein chahiye, aur jodi 'and' wali hai, isliye: Both water and air.",
+   "wrong": {
+    "B": "'Either' ka jodi 'or' hai, aur matlab do mein se sirf ek. Seeds ko dono chahiye.",
+    "C": "'Neither' ka jodi 'nor' hai, matlab na yeh na woh. Seeds ko to yeh chahiye."
+   }
+  },
+  "29": {
+   "why": "'of them' se pehle 'none' lagate hain: 'none of them' floated matlab ek bhi nail nahi tairi.",
+   "wrong": {
+    "A": "'no' ke turant baad noun chahiye ('no nail floated'). of se pehle 'none' bolo.",
+    "B": "'nothing' aam cheezon ke liye hai, aur 'of them' se pehle nahi aata. 'none' bolo."
+   }
+  },
+  "30": {
+   "why": "'the bigger part of it' (iska bada hissa) kehne ke liye 'most of' bolo: 'most of the Earth's surface'.",
+   "wrong": {
+    "A": "'Almost' 'of' se pehle nahi aata. 'most of' bolo, ya almost 'all of'.",
+    "C": "'The most' compare karne ke liye hai ('the most common gas'). 'Bada hissa' ke liye 'most of' bolo."
+   }
+  },
+  "31": {
+   "why": "'Little', bina 'a' ke, matlab 'not much', ek negative baat, isliye plant ko lagbhag paani nahi mila.",
+   "wrong": {
+    "B": "'a little' matlab kuch, ek positive baat: plant ko thoda paani mila.",
+    "C": "'a few' gini jaane wali cheezon ke liye hai. Paani gin nahi sakte, to 'little' ya 'a little'."
+   }
+  },
+  "32": {
+   "why": "Formal writing mein 'neither of' matlab na yeh na woh, isliye verb ek wala: contains.",
+   "wrong": {
+    "A": "'contain' roz ki baatcheet mein sunte hain, par formal report mein ek wala verb: contains.",
+    "B": "'containing' akela main verb nahi ban sakta. 'Neither of' ke saath yahan contains."
+   }
+  },
+  "33": {
+   "why": "'Player' ek wala word hai, aur hum poori team ki baat kar rahe hain, ek-ek karke, isliye: 'every player'.",
+   "wrong": {
+    "A": "'All' ke baad ek se zyaada wala word chahiye: 'all the players'. player ke saath 'every' bolo.",
+    "B": "'Both' do ke liye hai, ek se zyaada wale word ke saath. Team mein gyaarah ya zyaada players hote hain."
+   }
+  },
+  "34": {
+   "why": "Batter ke do pair hain, ek-ek karke dekhe ja rahe hain, isliye 'each'. 'Every' teen ya zyaada ke liye hai.",
+   "wrong": {
+    "A": "'every' teen ya zyaada ke liye hai. Do legs ke saath 'each' bolo.",
+    "C": "'all' ke baad ek se zyaada wala word chahiye, aur do ke liye 'both legs' kehte. Yahan: 'each leg'."
+   }
+  },
+  "35": {
+   "why": "Draw mein na yeh team jeeti na woh, isliye 'neither team won'.",
+   "wrong": {
+    "A": "'either team won' ka matlab hota do mein se ek jeeti. Draw mein koi nahi jeeta.",
+    "C": "'both' ke baad teams chahiye, ek se zyaada, aur dono match nahi jeet sakti. 'neither team' bolo."
+   }
+  },
+  "36": {
+   "why": "Coach pareshaan hai kyunki dono mein se ek bhi nahi khel raha, isliye 'neither of our two openers'.",
+   "wrong": {
+    "B": "'Both of' ke saath are aata, aur matlab hota dono khel rahe hain. Isse coach pareshaan nahi hota.",
+    "C": "'Either' matlab yeh ya woh. Coach isliye pareshaan hai kyunki ek bhi nahi khel raha."
+   }
+  },
+  "37": {
+   "why": "Poore din ke liye, subah se shaam tak, 'all day' bolo (ya 'the whole' day).",
+   "wrong": {
+    "A": "'all the day' nahi bolte. 'all day' bolo, ya 'the whole day'.",
+    "C": "'whole' se pehle 'the' chahiye: 'the whole day'."
+   }
+  },
+  "38": {
+   "why": "'Either' ke saath 'or' aata hai, matlab do mein se ek: Either Rohan or Dev will open.",
+   "wrong": {
+    "A": "'nor' 'neither' ke saath aata hai, 'either' ke saath nahi. 'either' ... or bolo.",
+    "B": "'or' 'either' ke saath aata hai. Dhyaan se likhi English mein 'neither' ke saath 'nor'."
+   }
+  },
+  "39": {
+   "why": "'of the players' se pehle 'every one of' bolte hain: har ek player, ek-ek karke.",
+   "wrong": {
+    "A": "'Everyone' sab logon ke liye ek word hai, aur 'of' se pehle nahi aata. 'every one of' bolo.",
+    "C": "'Every' seedha 'of' se pehle nahi aata. 'every one of the players' bolo."
+   }
+  },
+  "40": {
+   "why": "'A few' matlab kuch, ek positive baat, isliye matlab hai usne kuch achhe overs daale.",
+   "wrong": {
+    "A": "'a little' un cheezon ke liye hai jo gin nahi sakte. Overs gine jaate hain, to 'few' ya 'a few'.",
+    "B": "'few' akela matlab 'not many', ek negative baat. Yeh buri khabar hai, achhi nahi."
+   }
+  },
+  "41": {
+   "why": "'of the students' se pehle 'each of' bol sakte hain, aur verb has ek ke liye hai: 'each of the students has'.",
+   "wrong": {
+    "B": "'Every' seedha 'of' se pehle nahi aata. 'every one of' bolo, ya 'each of'.",
+    "C": "'All of the students' ke saath have chahiye, ek se zyaada wala verb. has ke saath 'each of' bolo."
+   }
+  },
+  "42": {
+   "why": "my se pehle 'of' chahiye: 'most of my classmates'.",
+   "wrong": {
+    "A": "'Most' seedha 'my' se pehle nahi aata. 'most of my classmates' bolo.",
+    "C": "'The most' compare karne ke liye hai ('the most hard-working'). 'Lagbhag sab' ke liye 'most of' bolo."
+   }
+  },
+  "43": {
+   "why": "'Room' ek wala word hai, aur hum saare rooms ki baat kar rahe hain, ek-ek karke, isliye: 'every room'.",
+   "wrong": {
+    "A": "'all' ke baad ek se zyaada wala word chahiye: 'all the rooms'. room ke saath 'every' bolo.",
+    "B": "'both' do ke liye hai, ek se zyaada wale word ke saath. Hostel mein bahut rooms hain."
+   }
+  },
+  "44": {
+   "why": "'of the students' se pehle 'every one' bolte hain, do alag words mein: Every one of the students must carry an ID card.",
+   "wrong": {
+    "B": "'students' theek hai: 'of the' ke baad ek se zyaada chahiye. Pehla word dekho.",
+    "C": "'carry' must ke baad theek hai. Pehla word dekho.",
+    "D": "'card' theek hai: yahi saath rakhna hai. Pehla word dekho."
+   }
+  },
+  "45": {
+   "why": "'of them' se pehle 'none' lagate hain: 'none of them' had any matlab kisi bhi senior ke paas notes nahi the.",
+   "wrong": {
+    "A": "'nobody' 'of them' se pehle nahi aata. 'none of them' bolo.",
+    "C": "'no' ke turant baad noun chahiye ('no senior'). of se pehle 'none' bolo."
+   }
+  },
+  "46": {
+   "why": "Do log saath mein hon to 'both of us' bolo, 'both' se pehle kuch nahi.",
+   "wrong": {
+    "A": "'The both' standard English mein nahi bolte. 'both of us' bolo.",
+    "B": "'All' teen ya zyaada ke liye hai, aur 'both' do ke liye. Sirf 'both': 'both of us'."
+   }
+  },
+  "47": {
+   "why": "'Don't worry' ek positive baat dikhata hai: aapke paas kuch din bache hain. Woh hai 'a few' days.",
+   "wrong": {
+    "A": "'few' akela matlab 'not many', ek fikr wali baat. 'Don't worry' ke baad 'a few' bolo.",
+    "C": "'a little' un cheezon ke liye hai jo gin nahi sakte. Days gine jaate hain, to: 'a few'."
+   }
+  },
+  "48": {
+   "why": "Hostel ek jagah hai, aur hum uske har hisse ke sab logon ki baat kar rahe hain, isliye: 'the whole hostel'.",
+   "wrong": {
+    "A": "'Whole' se pehle 'the' chahiye: 'the whole hostel'.",
+    "B": "'The all' nahi bolte. 'the whole hostel' bolo."
+   }
+  },
+  "49": {
+   "why": "'Every' ke saath ek wala word aata hai: 'every' email, saare, ek-ek karke.",
+   "wrong": {
+    "A": "'every emails' mein ek aur bahut mix ho gaye. 'every' ke baad ek wala word: 'every email'.",
+    "B": "'all' ke baad ek se zyaada wala word chahiye: 'all emails'. email ke saath 'every' bolo."
+   }
+  },
+  "50": {
+   "why": "Aap dono din kaam karoge, aur jodi 'and' wali hai, isliye: 'both Saturday and Sunday'.",
+   "wrong": {
+    "A": "'either' ka jodi 'or' hai, aur matlab do mein se sirf ek din. Yahan jodi 'and' wali hai.",
+    "C": "'neither' ka jodi 'nor' hai, matlab na yeh din na woh."
+   }
+  },
+  "51": {
+   "why": "meetings jaise noun se pehle 'no' lagao: There are no meetings today. None akela aata hai ya of se pehle.",
+   "wrong": {
+    "A": "'are' theek hai: meetings ek se zyaada hain. Uske baad wala word dekho.",
+    "C": "'meetings' theek hai: ek se zyaada, are ke saath. Isse pehle wala word dekho.",
+    "D": "'report' theek hai: yahi mujhe khatam karna hai. 'meetings' se pehle wala word dekho."
+   }
+  },
+  "52": {
+   "why": "'each of my' ke baad ek se zyaada wala word chahiye: Each of my colleagues brings lunch from home.",
+   "wrong": {
+    "A": "'Each' theek hai: matlab ek-ek karke. 'my' ke baad wala word dekho.",
+    "C": "'brings' theek hai: 'each of' ke saath ek wala verb aata hai. Isse pehle wala word dekho.",
+    "D": "'lunch' theek hai: yahi woh laate hain. 'my' ke baad wala word dekho."
+   }
+  },
+  "53": {
+   "why": "Poori subah ke har hisse ke liye 'the whole' morning bolo (ya 'all morning', bina of ke).",
+   "wrong": {
+    "B": "'all of' ke baad 'the', 'my' ya 'these' chahiye. 'all morning' bolo, ya 'the whole morning'.",
+    "C": "'whole' se pehle 'the' chahiye: 'the whole morning'."
+   }
+  },
+  "54": {
+   "why": "'of us' se pehle 'every one' bolte hain, do alag words mein: Every one of us got a bonus.",
+   "wrong": {
+    "A": "'Everyone' sab logon ke liye ek word hai, aur 'of' se pehle nahi aata. 'every one of us' bolo.",
+    "B": "'Every' seedha 'of' se pehle nahi aata. 'every one of us' bolo."
+   }
+  },
+  "55": {
+   "why": "'neither' ... 'nor' mein verb paas wale se milta hai: 'the' team members, ek se zyaada, isliye: are.",
+   "wrong": {
+    "A": "'is' ek ke liye hai, jaise the manager. Par paas wala hai the team members: are.",
+    "C": "'was' ek ke liye hai, aur past mein. Paas wala the team members hai, aur baat abhi ki hai: are."
+   }
+  },
+  "56": {
+   "why": "'nearly all the people' (lagbhag saare log) ke liye 'most people' bolo, bina 'of' aur bina 'the'.",
+   "wrong": {
+    "B": "'The most' compare karne ke liye hai ('the most popular day'). 'Lagbhag sab' ke liye 'most' bolo.",
+    "C": "'Most of' ke baad 'the', 'my' ya 'these' chahiye ('most of the people'). Yahan bas 'most' bolo."
+   }
+  },
+  "57": {
+   "why": "'Song' ek wala word hai, aur hum saare gaanon ki baat kar rahe hain, ek-ek karke, isliye: 'every song'.",
+   "wrong": {
+    "A": "'All' ke baad ek se zyaada wala word aur are chahiye: 'all the songs are hits'. song ke saath 'every' bolo.",
+    "C": "'Both' do ke liye hai, ek se zyaada wale word ke saath. Film mein bahut gaane hain."
+   }
+  },
+  "58": {
+   "why": "'Neither of' matlab na yeh na woh, isliye 'I liked neither' kehta hai ki dono mein se koi film pasand nahi aayi.",
+   "wrong": {
+    "B": "'either' ka matlab 'dono mein se ek bhi nahi' tabhi hota hai jab not ho ('I didn't like either').",
+    "C": "'both' matlab dono films pasand aayi. Yeh to ulta hai."
+   }
+  },
+  "59": {
+   "why": "Gaana ek cheez hai, aur usne uska har hissa gaaya, isliye: 'the whole song'.",
+   "wrong": {
+    "B": "'all' song jaise ek cheez wale word se seedha pehle nahi aata. 'the whole song' bolo.",
+    "C": "'whole' se pehle 'the' chahiye: 'the whole song'."
+   }
+  },
+  "60": {
+   "why": "'Each of' matlab ek-ek gaana, isliye verb ek wala: Each of the songs has a dance.",
+   "wrong": {
+    "A": "'Each' theek hai: matlab gaane ek-ek karke. Verb dekho.",
+    "B": "'songs' theek hai: 'each of the' ke baad ek se zyaada chahiye. Verb dekho.",
+    "D": "'dance' theek hai: yahi har gaane mein hai. Isse pehle wala verb dekho."
+   }
+  },
+  "61": {
+   "why": "'Both' ke saath 'and' aata hai: 'both funny and moving'. Film mein dono baatein saath mein hain.",
+   "wrong": {
+    "A": "'Both' ka jodi 'and' hai, 'as well as' nahi. 'both funny and moving' bolo.",
+    "C": "'either' ka jodi 'or' hai, aur matlab do mein se sirf ek. Yahan jodi 'and' wali hai."
+   }
+  },
+  "62": {
+   "why": "Kitni baar hota hai, yeh batane ke liye number ke saath 'every' lagao: 'every two weeks'.",
+   "wrong": {
+    "B": "'each of' ke baad 'the', 'my' ya 'these' chahiye. Kitni baar ke liye 'every two weeks' bolo.",
+    "C": "'all two weeks' nahi bolte. Kitni baar ke liye 'every two weeks' bolo."
+   }
+  },
+  "63": {
+   "why": "India jaise naam se pehle 'the whole of' India bolo (ya 'all of' India).",
+   "wrong": {
+    "A": "'The whole' seedha India jaise naam se pehle nahi aata. 'the whole of India' bolo.",
+    "B": "'Whole India' Indian English mein bahut chalta hai, par standard English mein 'the whole of' India."
+   }
+  },
+  "64": {
+   "why": "Formal writing mein 'neither of' matlab na yeh na woh, isliye verb ek wala: is.",
+   "wrong": {
+    "A": "'are' roz ki baatcheet mein sunte hain, par formal review mein ek wala verb: is.",
+    "C": "'be' yahan main verb nahi ban sakta. 'Neither of' ke saath is."
+   }
+  },
+  "65": {
+   "why": "Aapke do haath hain, ek-ek karke dekhe ja rahe hain, isliye 'each'. 'Every' teen ya zyaada ke liye hai.",
+   "wrong": {
+    "A": "'every' teen ya zyaada ke liye hai. Do haathon ke saath 'each' bolo.",
+    "C": "'all' ke baad ek se zyaada wala word chahiye, aur do ke liye 'both hands' kehte. Yahan: 'each hand'."
+   }
+  },
+  "66": {
+   "why": "'Station' ek wala word hai, aur hum saare stations ki baat kar rahe hain, ek-ek karke, isliye: 'every small station'.",
+   "wrong": {
+    "B": "'all' ke baad ek se zyaada wala word chahiye: 'all the small stations'. station ke saath 'every' bolo.",
+    "C": "'both' do ke liye hai, ek se zyaada wale word ke saath. Train bahut stations pe rukti hai."
+   }
+  },
+  "67": {
+   "why": "Aap do mein se ek chun sakte ho, aur jodi 'or' wali hai, isliye: 'either the bus or the train'.",
+   "wrong": {
+    "A": "'both' ka jodi 'and' hai, or nahi. Aur aap sirf ek hi loge: 'either'.",
+    "B": "'neither' ka jodi 'nor' hai, matlab aap koi bhi nahi le sakte. Yahan yeh baat nahi hai."
+   }
+  },
+  "68": {
+   "why": "'Every' ke saath ek wala word aata hai: 'every day it rained'.",
+   "wrong": {
+    "A": "'stayed' theek hai: rained ki tarah past hai. 'every' ke baad wala word dekho.",
+    "B": "'week' theek hai: for a week batata hai kitne time tak. 'every' ke baad wala word dekho.",
+    "C": "'every' theek hai: matlab hafte ka har ek din. Agla word dekho."
+   }
+  },
+  "69": {
+   "why": "Iske baad koi noun nahi hai, isliye 'none' lagate hain: there were 'none' left matlab ek bhi seat nahi.",
+   "wrong": {
+    "A": "'wanted' theek hai: were ki tarah past hai. End ke paas dekho.",
+    "B": "'window' theek hai: a window seat. 'left' se pehle wala word dekho.",
+    "D": "'left' theek hai: matlab abhi bacha hua. Isse pehle wala word dekho."
+   }
+  },
+  "70": {
+   "why": "Aam taur par 'nearly all tourists' (lagbhag saare tourists) ke liye 'most tourists' bolo, bina 'of' aur bina 'the'.",
+   "wrong": {
+    "A": "'Most of' ke baad 'the', 'my' ya 'these' chahiye ('most of the tourists'). Yahan bas 'most' bolo.",
+    "C": "'The most' compare karne ke liye hai ('the most crowded'). 'Lagbhag sab' ke liye bas 'most' bolo."
+   }
+  },
+  "71": {
+   "why": "'A little' matlab kuch, ek positive baat, isliye matlab hai abhi snack ke liye paise hain.",
+   "wrong": {
+    "A": "'little' akela matlab 'not much', ek fikr wali baat: lagbhag koi paisa nahi bacha.",
+    "B": "'a few' gini jaane wali cheezon ke liye hai. Money ek maatra hai, to: 'a little'."
+   }
+  },
+  "72": {
+   "why": "'neither' ... 'nor' mein verb paas wale se milta hai: my sister, ek insaan, isliye: has.",
+   "wrong": {
+    "A": "'have' my parents ke saath fit hai, par paas wali hai my sister, ek insaan: has.",
+    "C": "'having' yahan main verb nahi ban sakta. Paas wali my sister ke saath has."
+   }
+  },
+  "73": {
+   "why": "'Day' ek wala word hai, aur yeh baar-baar hota hai, isliye: 'every day'.",
+   "wrong": {
+    "B": "'all day' matlab subah se raat tak, har din dobara nahi. 'every day' bolo.",
+    "C": "'both' do ke liye hai, ek se zyaada wale word ke saath. Yahan har ek din ki baat hai."
+   }
+  },
+  "74": {
+   "why": "cash jaise noun se pehle 'no' lagao: I have no cash matlab mere paas bilkul nahi hai.",
+   "wrong": {
+    "A": "'none' akela aata hai ('I have none') ya 'of' se pehle. Noun se pehle 'no' bolo.",
+    "C": "'not' seedha cash jaise noun se pehle nahi aata. 'no cash' bolo, ya not any cash."
+   }
+  },
+  "75": {
+   "why": "Do behenein saath mein hain, to 'both' aur ek se zyaada wala verb: Both my sisters have.",
+   "wrong": {
+    "A": "'has' ek insaan ke liye hai. 'Both' my sisters do log hain, to: have.",
+    "C": "'The both' nahi bolte. 'Both' se shuru karo: Both my sisters."
+   }
+  },
+  "76": {
+   "why": "'Most of' ke baad 'the', 'my' ya 'these' chahiye. Sirf people ho to 'of' hata do: Most people in my building...",
+   "wrong": {
+    "A": "'Most' theek hai: matlab lagbhag sab. Iske turant baad wala word dekho.",
+    "C": "'people' theek hai: matlab ek se zyaada log. Isse pehle wala word dekho.",
+    "D": "'online' theek hai: batata hai kaise pay karte hain. Shuru ke paas dekho."
+   }
+  },
+  "77": {
+   "why": "'Whole' my ke baad aata hai, adjective ki tarah: my 'whole' salary (ya all my salary).",
+   "wrong": {
+    "B": "'whole my' mein words ulte hain. My pehle aata hai: my 'whole' salary.",
+    "C": "'the' aur 'my' dono salary se pehle nahi aa sakte. my 'whole' salary bolo."
+   }
+  },
+  "78": {
+   "why": "Jodi 'nor' wali hai, aur shop na cash leti hai na card, isliye: 'neither cash nor cards'.",
+   "wrong": {
+    "A": "'either' ka jodi 'or' hai. 'nor' ke saath pehla word 'neither' hona chahiye.",
+    "B": "'both' ka jodi 'and' hai, aur matlab hota shop dono leti hai. Yahan koi nahi leti."
+   }
+  },
+  "79": {
+   "why": "'So high that' ek negative nateeja dikhata hai: bahut kam log khareed paaye. Woh hai 'few', bina 'a' ke.",
+   "wrong": {
+    "B": "'a few' matlab kuch, ek positive baat. Mehenge daam ka nateeja negative hai: 'few'.",
+    "C": "'a little' un cheezon ke liye hai jo gin nahi sakte. People gine jaate hain, to 'few' ya 'a few'."
+   }
+  },
+  "80": {
+   "why": "Do shops hain, ek-ek karke, isliye 'each of' bolte hain. 'Every' aur all teen ya zyaada ke liye hain.",
+   "wrong": {
+    "A": "'Every' seedha 'of' se pehle nahi aata, aur teen ya zyaada ke liye hai. 'each of' bolo.",
+    "B": "'All' teen ya zyaada ke liye hai. Do shops ko ek-ek karke dekhna ho to 'each of' bolo."
+   }
+  },
+  "81": {
+   "why": "'Morning' ek wala word hai, aur yeh roz ki aadat hai, isliye: 'every morning'.",
+   "wrong": {
+    "A": "'all morning' matlab subah se dopahar tak, har din dobara nahi. 'every morning' bolo.",
+    "C": "'both' do ke liye hai, ek se zyaada wale word ke saath. Yahan har ek subah ki baat hai."
+   }
+  },
+  "82": {
+   "why": "Body ki do sides hain, ek-ek karke, isliye 'each'. 'Every' teen ya zyaada ke liye hai.",
+   "wrong": {
+    "B": "'every' teen ya zyaada ke liye hai. Do sides ke saath 'each' bolo.",
+    "C": "'all' ke baad ek se zyaada wala word chahiye, aur do ke liye 'both sides' kehte. Yahan: 'each side'."
+   }
+  },
+  "83": {
+   "why": "'Neither' ke saath 'nor' aata hai: woh na smoke karte hain, na drink.",
+   "wrong": {
+    "A": "'or' 'either' ke saath aata hai. Dhyaan se likhi English mein 'neither' ke saath 'nor'.",
+    "B": "'nor' 'neither' ke saath aata hai, 'either' ke saath nahi. 'neither' ... 'nor' bolo."
+   }
+  },
+  "84": {
+   "why": "Poore din ke liye 'all day' bolte hain (ya 'the whole' day), all ke baad 'the' nahi.",
+   "wrong": {
+    "A": "'felt' theek hai: yesterday ki tarah past hai. Sentence ka end dekho.",
+    "B": "'stayed' theek hai: yesterday ki tarah past hai. 'bed' ke baad wale words dekho.",
+    "C": "'bed' theek hai: in bed batata hai kahan. Iske baad wale words dekho."
+   }
+  },
+  "85": {
+   "why": "Blank ke baad koi noun nahi hai, isliye 'none' lagate hain: there was 'none' matlab bilkul fruit nahi tha.",
+   "wrong": {
+    "A": "'no' ke turant baad noun chahiye ('no fruit'). Noun na ho to 'none' bolo.",
+    "C": "'not' fruit ki jagah nahi aa sakta. 'none' bolo, ya not any."
+   }
+  },
+  "86": {
+   "why": "'Both' ke saath 'and' aata hai: 'both the body and the mind'. Dono cheezein saath mein.",
+   "wrong": {
+    "B": "'Both' ka jodi 'and' hai, 'as well as' nahi. 'both the body and the mind' bolo.",
+    "C": "'the both' nahi bolte. 'both the body and the mind' bolo."
+   }
+  },
+  "87": {
+   "why": "'Few', bina 'a' ke, matlab 'not many', ek negative baat, isliye matlab hai lagbhag koi junk food nahi khaata.",
+   "wrong": {
+    "A": "'A few' matlab kuch, ek positive baat: thode log khaate hain.",
+    "B": "'A little' un cheezon ke liye hai jo gin nahi sakte. People gine jaate hain, to 'few' ya 'a few'."
+   }
+  },
+  "88": {
+   "why": "'Each of' matlab ek-ek exercise, isliye verb ek wala: works.",
+   "wrong": {
+    "A": "'work' ek se zyaada ke liye hai. 'Each of the exercises' matlab ek-ek karke: works.",
+    "C": "'working' akela main verb nahi ban sakta. 'Each of' ke saath ek wala verb: works."
+   }
+  },
+  "89": {
+   "why": "Farmer aur has ek ke liye hain, isliye 'every' chahiye: Every farmer in our village has a Kisan credit card.",
+   "wrong": {
+    "B": "'farmer' has ke saath fit hai, ek-ek insaan. Isse pehle wala word dekho.",
+    "C": "'village' theek hai: batata hai farmers kahan rehte hain. Pehla word dekho.",
+    "D": "'card' theek hai: yahi har farmer ke paas hai. Pehla word dekho."
+   }
+  },
+  "90": {
+   "why": "Gaadi ki do sides hain, ek-ek karke dekhi ja rahi hain, isliye 'each'. 'Every' teen ya zyaada ke liye hai.",
+   "wrong": {
+    "A": "'every' teen ya zyaada ke liye hai. Do sides ke saath 'each' bolo.",
+    "B": "'all' ke baad ek se zyaada wala word chahiye, aur do ke liye 'both sides' kehte. Yahan: 'each side'."
+   }
+  },
+  "91": {
+   "why": "rain jaise noun se pehle 'no' lagao: there was no rain matlab bilkul baarish nahi.",
+   "wrong": {
+    "A": "'none' akela aata hai ya 'of' se pehle. rain jaise noun se pehle 'no' bolo.",
+    "C": "'not' yahan seedha rain se pehle nahi aata. 'no rain' bolo, ya not any rain."
+   }
+  },
+  "92": {
+   "why": "'Whole' ek cheez ke liye hai ('the whole village'). people jaise ek se zyaada ke liye 'all' bolo: All the people came.",
+   "wrong": {
+    "B": "'people' theek hai: matlab ek se zyaada log. Isse pehle wala word dekho.",
+    "C": "'village' theek hai: batata hai kaun se log. 'people' se pehle wala word dekho.",
+    "D": "'fair' theek hai: yahin woh gaye. 'people' se pehle wala word dekho."
+   }
+  },
+  "93": {
+   "why": "Aap dono fasal saath mein ugaate ho, aur jodi 'and' wali hai, isliye: 'both rice and wheat'.",
+   "wrong": {
+    "A": "'either' ka jodi 'or' hai, aur matlab do mein se sirf ek. Yahan jodi 'and' wali hai.",
+    "B": "'as well as' 'and' wali jodi shuru nahi karta. 'both rice and wheat' bolo."
+   }
+  },
+  "94": {
+   "why": "'Most of' ke baad 'the', 'my' ya 'these' chahiye: 'most of the farmers'. (Ya bas: 'most' farmers.)",
+   "wrong": {
+    "A": "'Most of farmers' mein the nahi hai. 'most of the farmers' bolo, ya 'most farmers'.",
+    "C": "'The most' compare karne ke liye hai ('the most sugarcane'). 'Lagbhag sab' ke liye 'most of the' bolo."
+   }
+  },
+  "95": {
+   "why": "Har ek gaay, ek-ek karke, yeh kehne ke liye 'every one of our twelve cows' bolo.",
+   "wrong": {
+    "A": "'all one' nahi bolte. 'all twelve cows' bolo, ya 'every one of them'.",
+    "B": "'each of one' nahi bolte. 'every one of' bolo, ya 'each one of'."
+   }
+  },
+  "96": {
+   "why": "'Little', bina 'a' ke, matlab 'not much', ek fikr wali baat, isliye matlab hai lagbhag paani nahi hai.",
+   "wrong": {
+    "A": "'a little' matlab kuch, thodi ummeed wali baat: abhi bhi thoda paani hai.",
+    "C": "'a few' gini jaane wali cheezon ke liye hai. Paani ek maatra hai, to 'little' ya 'a little'."
+   }
+  }
+ }
+}

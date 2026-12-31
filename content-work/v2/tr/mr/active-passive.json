@@ -1,0 +1,856 @@
+{
+ "title": "Active आणि Passive Voice",
+ "lesson": {
+  "1": "काय झालं हे कोणी केलं यापेक्षा जास्त महत्त्वाचं असेल, किंवा कोणी केलं ते माहीत नसेल, तेव्हा passive वापरतात. 'The police caught the thief' मध्ये police आधी येतात. 'The thief was caught' मध्ये चोर आधी येतो आणि त्याच्या बाबतीत काय झालं ते कळतं.",
+  "2": "Passive बनवायला ज्या गोष्टीवर काम झालं तिच्यापासून सुरुवात करा. मग 'be' चं एखादं रूप आणि verb ची third form लावा ('made', 'written', 'built', 'cleaned'). Be वेळ बघून निवडा: आत्तासाठी आणि सवयींसाठी 'is' / 'are', past साठी 'was' / 'were', future साठी 'will be'.",
+  "3": "आधी गोष्ट (tea, these phones, the bridge), मग is / are / was / were, मग grown, made, built सारखी third form: Tea is grown in Assam.",
+  "4": "बाकीच्या वेळांसाठी फक्त 'be' चा भाग बदलतो, third form कधीच नाही: 'is being built' (काम आत्ता चालू आहे), 'has been finished' (काम आता झालं आहे), 'will be announced' (नंतर). 'Can', 'must' किंवा 'should' नंतर 'be' लावा: 'must be filled', 'can be used'.",
+  "5": "is being / has been / will be / must be नंतर cleaned, finished, sent सारखी third form: The results will be announced next week.",
+  "6": "कोणी केलं ते सांगायचं असेल तर 'by' आणि ती व्यक्ती जोडा: The letter 'was' written 'by' Riya. करणारा माहीत नसेल किंवा महत्त्वाचा नसेल तर by काढून टाका: My phone was stolen. प्रश्नासाठी 'is', was, 'has' किंवा 'will' आधी लावा: Was the match cancelled?",
+  "7": "प्रश्नात आधी Was / Were / Is / Are, मग the match, the tickets, मग cancelled, sold, booked: Were the tickets booked online?",
+  "8": "पोलिसांनी चोराला पकडलं. → चोर पोलिसांकडून पकडला गेला.",
+  "9": "ते नवीन मेट्रो लाइन बांधतायत. → नवीन मेट्रो लाइन बांधली जातेय.",
+  "10": "अर्जुनने काम पूर्ण केलं आहे. → काम अर्जुनकडून पूर्ण केलं गेलं आहे.",
+  "11": "हा फॉर्म निळ्या पेननेच भरायचा आहे.",
+  "12": "Be नंतर नेहमी third form वापरा: 'was written', 'was wrote' नाही; 'is made', 'is make' नाही. आणि be गोष्टीप्रमाणे जुळवा: 'The windows were cleaned', 'The windows was cleaned' नाही.",
+  "13": "करणारा महत्त्वाचा नसेल तेव्हा 'by them', 'by people' किंवा 'by someone' जोडू नका. 'English is spoken in many countries' म्हणा, 'English is spoken by people in many countries' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "मंदिर काही बांधत नाही; लोकांनी ते बांधलं. 1850 past आहे, म्हणून 'was built' म्हणतो.",
+   "wrong": {
+    "A": "'built' एकटं मंदिरालाच बांधणारा बनवतं. लोकांनी बांधलं, म्हणून 'was' जोडा: 'was built'.",
+    "C": "'has build' दोन रूपं मिसळतं. मंदिराने काही बांधलं नाही, आणि 1850 साठी 'was built' हवं.",
+    "D": "'is building' म्हणजे मंदिर आत्ता काहीतरी बांधतंय. लोकांनी ते 1850 मध्ये बांधलं."
+   }
+  },
+  "2": {
+   "why": "English स्वतः बोलत नाही; लोक ती बोलतात. ही आत्ताची गोष्ट आहे, म्हणून 'is' आणि third form: 'is spoken'.",
+   "wrong": {
+    "B": "'speaks' English लाच बोलणारी बनवतं. लोक English बोलतात, म्हणून 'is spoken'.",
+    "C": "'is speaking' म्हणजे English आत्ता बोलतेय. भाषा लोकांकडून बोलली जाते.",
+    "D": "'spoke' past आहे, आणि English लाच बोलणारी बनवतं. आत्ताच्या fact साठी 'is spoken'."
+   }
+  },
+  "3": {
+   "why": "'Cooks' आत्ताची किंवा सवयीची गोष्ट आहे, म्हणून passive मध्ये 'is' आणि third form: Dinner is cooked by Riya.",
+   "wrong": {
+    "A": "'was cooked' past मध्ये नेतं. 'Riya cooks' आत्ताची गोष्ट आहे, म्हणून 'is'.",
+    "B": "'is cooking' म्हणजे dinner स्वतः स्वयंपाक करतंय. Third form वापरा: 'is cooked'.",
+    "D": "Is शिवाय 'Dinner cooked' dinner लाच cook बनवतं. 'Cooked' आधी 'is' लावा."
+   }
+  },
+  "4": {
+   "why": "'The letters' एकापेक्षा जास्त आहेत, आणि 'every morning' सवय आहे, म्हणून 'are delivered'.",
+   "wrong": {
+    "A": "'is' एका गोष्टीसाठी असतो. Letters एकापेक्षा जास्त आहेत, म्हणून 'are'.",
+    "C": "'delivered' एकटं letters नाच deliver करणारे बनवतं. 'Are' जोडा: 'are delivered'.",
+    "D": "'are delivering' म्हणजे letters काहीतरी deliver करतायत. Postman त्यांना deliver करतो."
+   }
+  },
+  "5": {
+   "why": "'Caught' past मधलं पूर्ण झालेलं काम आहे, म्हणून passive मध्ये 'was' आणि third form: The thief was caught.",
+   "wrong": {
+    "A": "'is caught' आत्ताची गोष्ट आहे. पोलिसांनी त्याला past मध्ये पकडलं, म्हणून 'was'.",
+    "B": "'has caught' म्हणजे चोराने कोणालातरी पकडलं. पोलिसांनी त्याला पकडलं, म्हणून 'was caught'.",
+    "C": "'was catching' म्हणजे चोर काहीतरी पकडत होता. Third form वापरा: 'was caught'."
+   }
+  },
+  "6": {
+   "why": "'These days' दाखवतो की काम अजून चालू आहे, म्हणून 'being' लावा: 'is being built'.",
+   "wrong": {
+    "B": "'is built' facts आणि सवयींसाठी असतो, सध्या चालू असलेल्या कामासाठी नाही. 'Being' जोडा.",
+    "C": "'has built' म्हणजे flyover ने काहीतरी बांधलं. Flyover कामगार बांधतात.",
+    "D": "'was building' past आहे, आणि flyover लाच बांधणारा बनवतं. 'Is being built' म्हणा."
+   }
+  },
+  "7": {
+   "why": "'The windows' एकापेक्षा जास्त आहेत, म्हणून past मध्ये 'be' चा word 'were' असेल: 'were cleaned'.",
+   "wrong": {
+    "A": "'The' बरोबर आहे: तो 'windows' कडे बोट दाखवतो. Windows नंतर लगेच येणारा word बघा.",
+    "C": "'cleaned' 'be' नंतरची योग्य third form आहे. त्याच्या आधीचा word बघा.",
+    "D": "'yesterday' बरोबर आहे: तो past दाखवतो. 'Was' बघा, कारण windows एकापेक्षा जास्त आहेत."
+   }
+  },
+  "8": {
+   "why": "'Has finished' म्हणजे काम आता झालं आहे, म्हणून passive मध्ये 'has' ठेवा आणि 'been' जोडा: 'has been finished'.",
+   "wrong": {
+    "A": "'Been' शिवाय 'has finished' project लाच finish करणारा बनवतं. Been जोडा.",
+    "C": "'had been' हे आणखी मागे past मध्ये नेतं. 'Has finished' आत्ताची गोष्ट आहे.",
+    "D": "'is finished' मध्ये 'has' चा अर्थ, 'आत्तापर्यंत झालं', हरवतो. Has ठेवा आणि 'been' जोडा."
+   }
+  },
+  "9": {
+   "why": "'Next week' future आहे, आणि results कोणीतरी announce करतं, म्हणून 'will be announced'.",
+   "wrong": {
+    "A": "'will announce' म्हणजे results काहीतरी announce करतील. ते announce केले जातात, म्हणून 'be' जोडा.",
+    "B": "'Will' नंतर simple form 'be' येतं, 'been' नाही: 'will be announced'.",
+    "D": "'are announcing' results नाच announce करणारे बनवतं. ते दुसरं कोणीतरी announce करतं."
+   }
+  },
+  "10": {
+   "why": "'Are painting' आत्ता चालू आहे, म्हणून passive आहे 'is being painted'. 'By them' ची गरज नाही.",
+   "wrong": {
+    "A": "'is painted' facts आणि सवयींसाठी असतो. Painting आत्ता चालू आहे, म्हणून 'being' जोडा.",
+    "C": "'was being painted' past मध्ये नेतं. 'Are painting' आत्ताची गोष्ट आहे.",
+    "D": "'has been painting' म्हणजे घर स्वतः paint करतंय. 'Being painted' वापरा."
+   }
+  },
+  "11": {
+   "why": "Passive sentence मध्ये 'was' नंतर verb ची third form येते: 'was watched' by millions.",
+   "wrong": {
+    "A": "'match' बरोबर आहे: हीच गोष्ट पाहिली गेली. 'Was' नंतरचं verb बघा.",
+    "B": "'was' बरोबर आहे: match एक गोष्ट आहे, आणि past मध्ये. त्यानंतरचं verb बघा.",
+    "D": "'millions' बरोबर आहे: कोणी पाहिलं ते सांगतो. 'Was' नंतरचं verb बघा."
+   }
+  },
+  "12": {
+   "why": "Form काही भरत नाही; कोणीतरी तो भरतं. 'Must' नंतर 'be' आणि third form लावा: 'must be filled'.",
+   "wrong": {
+    "A": "'must fill' म्हणजे form ला काहीतरी भरायचं आहे. Form दुसरं कोणीतरी भरतं.",
+    "B": "'Must' नंतर simple form 'be' येतं, 'been' नाही: 'must be filled'.",
+    "C": "'must filled' मध्ये 'be' नाही. 'Must' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "13": {
+   "why": "'Was cut' past मधलं एक पूर्ण झालेलं काम आहे, म्हणून active पण past मध्ये: Meera cut the cake.",
+   "wrong": {
+    "B": "'cuts' सवयीसाठी किंवा आत्तासाठी असतो. 'Was cut' past आहे, म्हणून 'cut'.",
+    "C": "'has cut' म्हणजे आत्तापर्यंत झालं. 'Was cut' साधा past आहे, म्हणून 'cut'.",
+    "D": "'was cutting' म्हणजे ती कापत होती, मध्येच होती. 'Was cut' एक पूर्ण काम आहे."
+   }
+  },
+  "14": {
+   "why": "'Yesterday' past आहे, म्हणून 'was' आणि third form 'stolen'. चोर माहीत नाही, म्हणून 'by' नाही.",
+   "wrong": {
+    "A": "'stole' past form आहे. Was नंतर third form वापरा: 'stolen'.",
+    "B": "'My phone stolen' मध्ये 'was' नाही. 'Stolen' आधी was लावा.",
+    "C": "'is' आत्तासाठी असतो. 'Yesterday' past आहे, म्हणून 'was'."
+   }
+  },
+  "15": {
+   "why": "Who चं 'by whom' होतं, आणि प्रश्नात 'was' poem च्या आधी येतो: By whom was this poem written?",
+   "wrong": {
+    "A": "यात 'by' नाही. Poet ने लिहिली, म्हणून प्रश्नात 'by whom' हवं.",
+    "C": "प्रश्नात 'was' 'this poem' च्या आधी येतो, नंतर नाही.",
+    "D": "'wrote' past form आहे. 'Was' नंतर third form वापरा: 'written'."
+   }
+  },
+  "16": {
+   "why": "इडल्या काही बनवत नाहीत; लोक त्या बनवतात. हा खूप इडल्यांबद्दलचा general fact आहे, म्हणून 'are made'.",
+   "wrong": {
+    "A": "'make' म्हणतं की idlis बनवण्याचं काम करतात. इडल्या काही बनवत नाहीत; लोक त्या बनवतात.",
+    "C": "'are making' म्हणजे idlis आत्ता काहीतरी बनवतायत. इडल्या लोक बनवतात."
+   }
+  },
+  "17": {
+   "why": "'Yesterday morning' past आहे, आणि vegetables एकापेक्षा जास्त आहेत, म्हणून 'were cut'.",
+   "wrong": {
+    "B": "'are cut' आत्तासाठी किंवा सवयीसाठी असतो. 'Yesterday morning' past आहे, म्हणून 'were'.",
+    "C": "'was' एका गोष्टीसाठी असतो. Vegetables एकापेक्षा जास्त आहेत, म्हणून 'were'."
+   }
+  },
+  "18": {
+   "why": "चहा काही बनवत नाही; लोक तो बनवतात, आणि खूप घरांत ही सवय आहे, म्हणून 'is made'.",
+   "wrong": {
+    "A": "'is making' म्हणजे चहा काहीतरी बनवतोय. चहा लोक बनवतात.",
+    "B": "'Tea made' मध्ये 'is' नाही. Passive sentence मध्ये third form आधी 'is' लावा."
+   }
+  },
+  "19": {
+   "why": "Passive sentence मध्ये 'was' नंतर verb ची third form येते: 'was cooked' by Imran's uncle.",
+   "wrong": {
+    "B": "'Imran's' बरोबर आहे: कोणाचे uncle ते सांगतो. 'Was' नंतरचं verb बघा.",
+    "C": "'uncle' बरोबर आहे: 'by' नंतर तेच cook आहेत. 'Was' नंतरचं verb बघा.",
+    "D": "'wedding' बरोबर आहे: biryani कशासाठी होती ते सांगतो. Verb बघा."
+   }
+  },
+  "20": {
+   "why": "'Right now' दाखवतो की काम चालू आहे, म्हणून 'is being' आणि third form: 'is being baked'.",
+   "wrong": {
+    "A": "'is baked' facts आणि सवयींसाठी असतो. 'Right now' बरोबर 'being' हवं: 'is being baked'.",
+    "B": "'has baked' म्हणतं pizza ने काहीतरी bake केलं. Pizza cook bake करतो."
+   }
+  },
+  "21": {
+   "why": "Cake आता संपला आहे, आणि कोणीतरी तो खाल्ला, म्हणून 'has been' आणि third form: 'has been eaten'.",
+   "wrong": {
+    "A": "'has eaten' म्हणतं cake ने काहीतरी खाल्लं. Been जोडा: 'has been eaten'.",
+    "B": "'ate' past form आहे. 'Been' नंतर third form वापरा: 'eaten'.",
+    "C": "'have' एकापेक्षा जास्तसाठी असतो. Cake एक गोष्ट आहे, म्हणून 'has'."
+   }
+  },
+  "22": {
+   "why": "'Makes every summer' आत्ताची सवय आहे, म्हणून passive मध्ये 'is' आणि third form: 'is made'.",
+   "wrong": {
+    "A": "'was made' past मध्ये नेतं. 'Makes every summer' आत्ताची सवय आहे, म्हणून 'is'.",
+    "C": "'is making' म्हणजे लोणचं काहीतरी बनवतंय. Third form वापरा: 'is made'.",
+    "D": "Is शिवाय sentence मध्ये नीट verb च नाही. 'Made' आधी 'is' लावा."
+   }
+  },
+  "23": {
+   "why": "राजमा कोणीतरी भिजवतं, म्हणून 'should' नंतर 'be' आणि third form: 'should be soaked'.",
+   "wrong": {
+    "A": "'should soaked' मध्ये 'be' नाही. 'Should' नंतर third form आधी 'be' लावा.",
+    "B": "'soak' simple form आहे. 'Should be' नंतर third form वापरा: 'soaked'.",
+    "D": "'Should' नंतर simple form 'be' येतं, 'been' नाही: 'should be soaked'."
+   }
+  },
+  "24": {
+   "why": "Payments लोक करतात, millions एकापेक्षा जास्त आहेत, आणि 'every day' सवय आहे, म्हणून 'are made'.",
+   "wrong": {
+    "A": "'make' म्हणतं payments काहीतरी करतात. Payments लोक करतात, म्हणून 'are made'.",
+    "C": "'is' एका गोष्टीसाठी असतो. Millions of payments एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "25": {
+   "why": "'Last year' past आहे, आणि phone ने काही बनवलं नाही, म्हणून 'was' आणि third form: 'was made'.",
+   "wrong": {
+    "B": "'is made' आत्तासाठी असतो. 'Last year' past आहे, म्हणून 'was'.",
+    "C": "'This phone made' म्हणतं phone ने काहीतरी बनवलं. Factory ने तो बनवला, म्हणून 'was' जोडा."
+   }
+  },
+  "26": {
+   "why": "'Last night' past आहे, आणि दुसऱ्या कोणीतरी माझ्या account ला हे केलं, म्हणून 'was hacked'.",
+   "wrong": {
+    "A": "'My account hacked' म्हणतं account ने hacking केलं. कोणीतरी तो hack केला, म्हणून 'was' जोडा.",
+    "B": "'is hacked' आत्तासाठी असतो. 'Last night' past आहे, म्हणून 'was'."
+   }
+  },
+  "27": {
+   "why": "'Will be' नंतर verb ची third form येते, कारण update कोणीतरी install करतं: 'will be installed'.",
+   "wrong": {
+    "A": "'update' बरोबर आहे: हीच गोष्ट install होणार आहे. 'Be' नंतरचं verb बघा.",
+    "B": "'will' बरोबर आहे: 'tonight' future मध्ये आहे. 'Be' नंतरचं verb बघा.",
+    "C": "'be' 'will' नंतर बरोबर आहे. त्यानंतर येणारं verb बघा."
+   }
+  },
+  "28": {
+   "why": "Photos एकापेक्षा जास्त आहेत, आणि आत्तापर्यंत कोणी ते delete केले नाहीत, म्हणून 'haven't been deleted'.",
+   "wrong": {
+    "A": "'haven't deleted' म्हणतं photos नी काही delete केलं नाही. Been जोडा: 'haven't been deleted'.",
+    "C": "'hasn't' एका गोष्टीसाठी असतो. Your photos एकापेक्षा जास्त आहेत, म्हणून 'haven't'."
+   }
+  },
+  "29": {
+   "why": "Passive मध्ये ज्या गोष्टीवर काम होतं ती आधी येते, मग 'is' आणि third form: The floor is cleaned.",
+   "wrong": {
+    "B": "इथे robot, म्हणजे करणारा, आधी येतो. ही active form आहे.",
+    "C": "'is cleaning' मध्ये robot आत्ता काम करतोय. हे active आहे, passive नाही."
+   }
+  },
+  "30": {
+   "why": "हा past passive चा प्रश्न आहे, म्हणून 'was' 'the first computer' च्या आधी, मग third form: 'made'.",
+   "wrong": {
+    "B": "प्रश्नात 'was' 'the first computer' च्या आधी येतो, नंतर नाही.",
+    "C": "'make' simple form आहे. 'Was' नंतर third form वापरा: 'made'.",
+    "D": "'did' passive बरोबर चालत नाही. 'Was' आणि third form वापरा: 'was made'."
+   }
+  },
+  "31": {
+   "why": "OTP कोणीतरी share करतं; OTP स्वतः काही share करत नाही. 'Must not' नंतर 'be' आणि third form: 'be shared'.",
+   "wrong": {
+    "A": "'must not share' म्हणतं OTP काहीतरी share करतो. OTP तुम्ही share करता, म्हणून 'be' जोडा.",
+    "C": "'Must not' नंतर simple form 'be' येतं, 'been' नाही: 'must not be shared'.",
+    "D": "'must not shared' मध्ये 'be' नाही. 'Must not' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "32": {
+   "why": "जन्म तुमच्या बाबतीत झाला, past मध्ये, म्हणून नेहमी 'was born' म्हणतो.",
+   "wrong": {
+    "B": "'am born' आत्तासाठी असतो. तुमचा जन्म past मध्ये झाला, म्हणून 'was born'.",
+    "C": "'I born' मध्ये 'be' चा word नाही. जन्म तुमच्या बाबतीत झाला, म्हणून 'was born'."
+   }
+  },
+  "33": {
+   "why": "Company candidates ना सांगते; candidates सांगत नाहीत. ते एकापेक्षा जास्त आहेत, म्हणून 'are asked'.",
+   "wrong": {
+    "A": "'ask' म्हणतं candidates विचारतायत. Company त्यांना सांगते, म्हणून 'are asked'.",
+    "B": "'are asking' म्हणजे candidates कोणालातरी विचारतायत. इथे कोणीतरी त्यांना सांगतंय."
+   }
+  },
+  "34": {
+   "why": "'Next Monday' future आहे, आणि results कोणीतरी पाठवतं, म्हणून 'will be' आणि third form: sent.",
+   "wrong": {
+    "A": "'will send' म्हणतं results काहीतरी पाठवतील. ते कोणीतरी पाठवतं, म्हणून 'be' जोडा.",
+    "C": "'will sent' मध्ये 'be' नाही. 'Will' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "35": {
+   "why": "Company ने तुम्हाला select केलं, म्हणून 'was' नंतर verb ची third form येते: 'was selected'.",
+   "wrong": {
+    "A": "'was' बरोबर आहे: तुम्ही एक व्यक्ती आहात, आणि 'last week' past आहे. पुढचं verb बघा.",
+    "C": "'final' बरोबर आहे: कोणता round ते सांगतो. 'Was' नंतरचं verb बघा.",
+    "D": "'week' बरोबर आहे: 'last week' past दाखवतो. 'Was' नंतरचं verb बघा."
+   }
+  },
+  "36": {
+   "why": "Group discussions एकापेक्षा जास्त आहेत, आणि company त्या नेहमी घेते, म्हणून 'are conducted'.",
+   "wrong": {
+    "B": "'conduct' म्हणतं discussions स्वतः conduct करतात. Company त्या conduct करते.",
+    "C": "'is' एका गोष्टीसाठी असतो. Group discussions एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "37": {
+   "why": "Company ने त्यांना बोलावलं, काम आता झालं आहे, आणि ten people एकापेक्षा जास्त आहेत, म्हणून 'have been called'.",
+   "wrong": {
+    "B": "'have called' म्हणजे दहा लोकांनी कोणालातरी phone केला. Been जोडा: 'have been called'.",
+    "C": "'has' एका व्यक्तीसाठी असतो. Ten people एकापेक्षा जास्त आहेत, म्हणून 'have'.",
+    "D": "'call' simple form आहे. 'Been' नंतर third form वापरा: 'called'."
+   }
+  },
+  "38": {
+   "why": "'Will interview' future आहे, म्हणून passive मध्ये 'will be' आणि third form: 'will be interviewed'.",
+   "wrong": {
+    "A": "'will interview' म्हणतं interview तुम्ही घ्याल. Be जोडा: 'will be interviewed'.",
+    "B": "'interview' simple form आहे. 'Will be' नंतर third form वापरा: 'interviewed'.",
+    "D": "'Will' नंतर simple form 'be' येतं, 'been' नाही: 'will be interviewed'."
+   }
+  },
+  "39": {
+   "why": "'My résumé' एक गोष्ट आहे, म्हणून past मध्ये 'be' चा word 'was' असेल: My résumé was checked.",
+   "wrong": {
+    "B": "'checked' 'be' नंतरची योग्य third form आहे. त्याच्या आधीचा word बघा.",
+    "C": "'people' बरोबर आहे: त्यांनी check केलं. 'Résumé' नंतरचा 'be' word बघा.",
+    "D": "'sent' बरोबर आहे: तो send चा past आहे. 'Résumé' नंतरचा 'be' word बघा."
+   }
+  },
+  "40": {
+   "why": "Launch ISRO ने केलं, आणि July 2023 past आहे, म्हणून 'was' आणि third form: 'was launched'.",
+   "wrong": {
+    "A": "'Chandrayaan-3 launched' spacecraft लाच launch करणारं बनवतं. ISRO ने launch केलं, म्हणून 'was' जोडा.",
+    "C": "'is launched' आत्तासाठी किंवा सवयीसाठी असतो. July 2023 past आहे, म्हणून 'was'."
+   }
+  },
+  "41": {
+   "why": "Oxygen झाडं बनवतात; oxygen काही बनवत नाही. हा fact आहे, आणि oxygen एक गोष्ट ('it') आहे, म्हणून 'is produced'.",
+   "wrong": {
+    "A": "'produces' oxygen लाच बनवणारा बनवतं. झाडं oxygen बनवतात, म्हणून 'is produced'.",
+    "B": "'are' एकापेक्षा जास्त गोष्टींसाठी असतो. Oxygen एक गोष्ट ('it') आहे, म्हणून 'is'."
+   }
+  },
+  "42": {
+   "why": "Bell ने telephone खूप पूर्वी शोधला, आणि telephone आधी येतो, म्हणून 'was invented'.",
+   "wrong": {
+    "B": "'The telephone invented' telephone लाच inventor बनवतं. 'Was' जोडा: 'was invented'.",
+    "C": "'is invented' आत्तासाठी असतो. Telephone खूप पूर्वी शोधला गेला, म्हणून 'was'."
+   }
+  },
+  "43": {
+   "why": "पाणी कोणीतरी उकळतं, म्हणून 'is' नंतर verb ची third form येते: the water 'is boiled'.",
+   "wrong": {
+    "A": "'lab' बरोबर आहे: कुठे ते सांगतो. 'Is' नंतरचं verb बघा.",
+    "B": "'water' बरोबर आहे: तेच उकळलं जातंय. 'Is' नंतरचं verb बघा.",
+    "D": "'germs' बरोबर आहे: तेच मारले जातात. 'Is' नंतरचं verb बघा."
+   }
+  },
+  "44": {
+   "why": "'At the moment' दाखवतो की testing आत्ता चालू आहे, म्हणून 'is being' आणि third form: 'is being tested'.",
+   "wrong": {
+    "A": "'is tested' facts आणि सवयींसाठी असतो. 'At the moment' बरोबर 'being' हवं: 'is being tested'.",
+    "C": "'has tested' म्हणतं vaccine ने काहीतरी test केलं. Vaccine scientists test करतात."
+   }
+  },
+  "45": {
+   "why": "'Was done' past मधलं पूर्ण झालेलं काम आहे, म्हणून active पण past मध्ये: Class 10 students did it.",
+   "wrong": {
+    "A": "'do' सवयीसाठी किंवा आत्तासाठी असतो. 'Was done' past आहे, म्हणून 'did'.",
+    "B": "'have done' म्हणजे आत्तापर्यंत झालं. 'Was done' साधा past आहे, म्हणून 'did'."
+   }
+  },
+  "46": {
+   "why": "Scientists नी frogs शोधले, frogs एकापेक्षा जास्त आहेत, आणि हे आत्तापर्यंतचं आहे, म्हणून 'have been found'.",
+   "wrong": {
+    "A": "'has' एका गोष्टीसाठी असतो. Many kinds of frogs एकापेक्षा जास्त आहेत, म्हणून 'have'.",
+    "B": "'have found' म्हणतं frogs नी काहीतरी शोधलं. Scientists नी त्यांना शोधलं, म्हणून 'been' जोडा.",
+    "C": "'find' simple form आहे. 'Been' नंतर third form वापरा: 'found'."
+   }
+  },
+  "47": {
+   "why": "Samples चा अभ्यास scientists करतात, म्हणून 'can' नंतर 'be' आणि third form: 'can be studied'.",
+   "wrong": {
+    "A": "'can study' म्हणतं samples अभ्यास करतात. Scientists त्यांचा अभ्यास करतात, म्हणून 'be' जोडा.",
+    "B": "'Can' नंतर simple form 'be' येतं, 'been' नाही: 'can be studied'.",
+    "C": "'can studied' मध्ये 'be' नाही. 'Can' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "48": {
+   "why": "'Yesterday' past आहे, आणि officials नी match cancel केली, म्हणून 'was cancelled'.",
+   "wrong": {
+    "B": "'The match cancelled' match लाच cancel करणारी बनवतं. कोणीतरी ती cancel केली, म्हणून 'was' जोडा.",
+    "C": "'is cancelled' आत्तासाठी असतो. 'Yesterday' past आहे, म्हणून 'was'."
+   }
+  },
+  "49": {
+   "why": "लोक IPL बघतात, IPL एक गोष्ट आहे, आणि 'every year' सवय आहे, म्हणून 'is watched'.",
+   "wrong": {
+    "A": "'watches' IPL लाच बघणारं बनवतं. लोक IPL बघतात, म्हणून 'is watched'.",
+    "B": "'are' एकापेक्षा जास्त गोष्टींसाठी असतो. IPL एक गोष्ट आहे, म्हणून 'is'."
+   }
+  },
+  "50": {
+   "why": "कोणीतरी आमच्या captain ला award दिलं, आणि 'the last game' past आहे, म्हणून 'was named'.",
+   "wrong": {
+    "A": "'Our captain named' म्हणतं captain ने कोणालातरी नाव दिलं. कोणीतरी त्याला निवडलं, म्हणून 'was' जोडा.",
+    "C": "'is named' आत्तासाठी असतो. 'The last game' past मध्ये आहे, म्हणून 'was'."
+   }
+  },
+  "51": {
+   "why": "'Three wickets' एकापेक्षा जास्त आहेत, म्हणून past मध्ये 'be' चा word 'were' असेल: 'were taken'.",
+   "wrong": {
+    "A": "'Three' बरोबर आहे: किती 'wickets' ते सांगतो. Wickets नंतरचा 'be' word बघा.",
+    "B": "'wickets' बरोबर आहे: त्याच spinner ने घेतल्या. त्यानंतरचा 'be' word बघा.",
+    "D": "'spell' बरोबर आहे: कधी ते सांगतो. 'Wickets' नंतरचा 'be' word बघा."
+   }
+  },
+  "52": {
+   "why": "'Now' दाखवतो की काम अजून चालू आहे, म्हणून 'is being' आणि third form: 'is being built'.",
+   "wrong": {
+    "B": "'is built' facts आणि सवयींसाठी असतो. काम आत्ता चालू आहे, म्हणून 'being' जोडा.",
+    "C": "'The new stadium built' stadium लाच बांधणारं बनवतं. Stadium कामगार बांधतात."
+   }
+  },
+  "53": {
+   "why": "हे future आहे, आणि trophy कोणीतरी देतं, म्हणून 'will be' आणि third form: given.",
+   "wrong": {
+    "A": "'will given' मध्ये 'be' नाही. 'Will' नंतर third form आधी 'be' लावा.",
+    "C": "'give' simple form आहे. 'Will be' नंतर third form वापरा: 'given'.",
+    "D": "'gave' past form आहे. 'Will be' नंतर third form वापरा: 'given'."
+   }
+  },
+  "54": {
+   "why": "Officials नी त्याला ban केलं, हे आत्ताही खरं आहे, आणि captain एक व्यक्ती आहे, म्हणून 'has been banned'.",
+   "wrong": {
+    "B": "'has banned' म्हणतं captain ने कोणालातरी ban केलं. कोणीतरी त्याला ban केलं, म्हणून 'been' जोडा.",
+    "C": "'have' एकापेक्षा जास्तसाठी असतो. Captain एक व्यक्ती आहे, म्हणून 'has'.",
+    "D": "'ban' simple form आहे. 'Been' नंतर third form वापरा: 'banned'."
+   }
+  },
+  "55": {
+   "why": "'Dropped' past मधलं पूर्ण झालेलं काम आहे, म्हणून passive मध्ये 'was' आणि third form: 'was dropped'.",
+   "wrong": {
+    "A": "Was शिवाय sentence मध्ये नीट verb च नाही. 'Dropped' आधी 'was' लावा.",
+    "B": "'is dropped' आत्तासाठी असतो. Active मध्ये 'dropped' past आहे, म्हणून 'was'.",
+    "D": "'drop' simple form आहे. 'Was' नंतर third form वापरा: 'dropped'."
+   }
+  },
+  "56": {
+   "why": "'Tomorrow' future आहे, आणि results college upload करतं, म्हणून 'will be uploaded'.",
+   "wrong": {
+    "A": "'will upload' म्हणतं results काहीतरी upload करतील. College ते upload करतं, म्हणून 'be' जोडा.",
+    "B": "'uploaded' एकटं past आहे आणि results नाच करणारे बनवतं. 'Tomorrow' साठी 'will be uploaded'."
+   }
+  },
+  "57": {
+   "why": "Rooms कोणीतरी साफ करतं, rooms एकापेक्षा जास्त आहेत, आणि 'every Saturday' सवय आहे, म्हणून 'are cleaned'.",
+   "wrong": {
+    "A": "'clean' म्हणतं rooms स्वतः साफसफाई करतात. Rooms कोणीतरी साफ करतं, म्हणून 'are cleaned'.",
+    "C": "'is' एका गोष्टीसाठी असतो. Hostel rooms एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "58": {
+   "why": "'Last year' past आहे, आणि काम student council ने केलं, म्हणून 'was organised'.",
+   "wrong": {
+    "A": "'The fest organised' fest लाच organiser बनवतं. Council ने organise केलं, म्हणून 'was' जोडा.",
+    "C": "'is organised' आत्तासाठी किंवा सवयीसाठी असतो. 'Last year' past आहे, म्हणून 'was'."
+   }
+  },
+  "59": {
+   "why": "Wi-Fi college देतं, म्हणून 'is' नंतर verb ची third form येते: 'is given'.",
+   "wrong": {
+    "A": "'Free' बरोबर आहे: Wi-Fi ला पैसे लागत नाहीत ते सांगतो. 'Is' नंतरचं verb बघा.",
+    "B": "'Wi-Fi' बरोबर आहे: हीच गोष्ट दिली जाते. 'Is' नंतरचं verb बघा.",
+    "C": "'is' बरोबर आहे: Wi-Fi एक गोष्ट आहे, आणि ही आत्ताची गोष्ट आहे. त्यानंतरचं verb बघा."
+   }
+  },
+  "60": {
+   "why": "Canteen बंद आहे कारण काम आत्ता चालू आहे, म्हणून 'is being' आणि third form: 'is being painted'.",
+   "wrong": {
+    "A": "'is painted' facts आणि सवयींसाठी असतो. काम आज चालू आहे, म्हणून 'being' जोडा.",
+    "B": "'It painted' canteen लाच painter बनवतं. Painters ते paint करतात, म्हणून 'is being painted'."
+   }
+  },
+  "61": {
+   "why": "Past passive चा प्रश्न विचारायला आधी 'was', मग project, मग third form: 'chosen'.",
+   "wrong": {
+    "A": "'choose' simple form आहे. 'Was' नंतर third form वापरा: 'chosen'.",
+    "B": "'did' ने passive प्रश्न बनत नाही. 'Was' आणि third form वापरा: Was ... chosen?",
+    "D": "'were' एकापेक्षा जास्तसाठी असतो. Your project एक गोष्ट आहे, म्हणून 'was'."
+   }
+  },
+  "62": {
+   "why": "Phones students वापरतात; phones काही वापरत नाहीत. 'Must not' नंतर 'be' आणि third form: 'must not be used'.",
+   "wrong": {
+    "B": "'must not use' म्हणतं phones काहीतरी वापरणार नाहीत. Students phones वापरतात, म्हणून 'be' जोडा.",
+    "C": "'Must not' नंतर simple form 'be' येतं, 'been' नाही: 'must not be used'.",
+    "D": "'must not used' मध्ये 'be' नाही. 'Must not' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "63": {
+   "why": "'Have been' नंतर verb ची third form येते, past form नाही: 'have been given'.",
+   "wrong": {
+    "A": "'been' 'have' नंतर बरोबर आहे. त्यानंतर येणारं verb बघा.",
+    "C": "'winners' बरोबर आहे: त्यांना prizes मिळाली. 'Been' नंतरचं verb बघा.",
+    "D": "'quiz' बरोबर आहे: कोणते winners ते सांगतो. 'Been' नंतरचं verb बघा."
+   }
+  },
+  "64": {
+   "why": "'Yesterday' past आहे, पाठवण्याचं काम Priya ने केलं, आणि emails एकापेक्षा जास्त आहेत, म्हणून 'were sent'.",
+   "wrong": {
+    "B": "'all the client emails sent' मध्ये 'be' चा word नाही. Priya ने पाठवले, म्हणून 'were sent'.",
+    "C": "'was' एका गोष्टीसाठी असतो. सगळे emails एकापेक्षा जास्त आहेत, म्हणून 'were'."
+   }
+  },
+  "65": {
+   "why": "Salaries company देते, salaries एकापेक्षा जास्त आहेत, आणि हे दर महिन्याला होतं, म्हणून 'are paid'.",
+   "wrong": {
+    "A": "'pay' म्हणतं salaries स्वतः payment करतात. Company त्या देते, म्हणून 'are paid'.",
+    "B": "'is' एका गोष्टीसाठी असतो. Salaries एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' past आहे, आणि कोणीतरी meeting पुढे ढकलली, म्हणून 'was postponed'.",
+   "wrong": {
+    "A": "'The meeting postponed' meeting लाच करणारी बनवतं. कोणीतरी ती postpone केली, म्हणून 'was' जोडा.",
+    "C": "'is postponed' आत्तासाठी असतो. 'Yesterday' past आहे, म्हणून 'was'."
+   }
+  },
+  "67": {
+   "why": "'Will be' नंतर verb ची third form येते, कारण report कोणीतरी finish करतं: 'will be finished'.",
+   "wrong": {
+    "A": "'report' बरोबर आहे: हीच गोष्ट finish होणार आहे. 'Be' नंतरचं verb बघा.",
+    "B": "'will' बरोबर आहे: Monday evening future मध्ये आहे. 'Be' नंतरचं verb बघा.",
+    "C": "'be' 'will' नंतर बरोबर आहे. त्यानंतर येणारं verb बघा."
+   }
+  },
+  "68": {
+   "why": "'This week' दाखवतो की हे आत्ता चालू आहे, laptops एकापेक्षा जास्त आहेत, आणि कोणीतरी ते देतं: 'are being given'.",
+   "wrong": {
+    "B": "'are giving' म्हणतं laptops काहीतरी देतायत. Company ते देते, म्हणून 'being' जोडा.",
+    "C": "'is' एका गोष्टीसाठी असतो. New laptops एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "69": {
+   "why": "Passive मध्ये 'by' आणि करणारा काढून टाकता येतो. 'The office was cleaned' फक्त काय झालं ते सांगतं.",
+   "wrong": {
+    "A": "इथे Ramesh करणारा म्हणून आधी येतो, त्यामुळे कोणी साफ केलं ते कळतं.",
+    "C": "'by Ramesh' कोणी साफ केलं ते सांगतो. या sentence मध्ये करणाऱ्याचं नाव आहे."
+   }
+  },
+  "70": {
+   "why": "'Yet' म्हणजे आत्तापर्यंत, आणि आत्तापर्यंत कोणी team ला सांगितलं नाही, म्हणून 'hasn't been' आणि third form: told.",
+   "wrong": {
+    "A": "'hasn't told' म्हणतं team ने कोणाला सांगितलं नाही. Been जोडा: 'hasn't been told'.",
+    "C": "'tell' simple form आहे. 'Been' नंतर third form वापरा: 'told'.",
+    "D": "'didn't' been बरोबर चालत नाही. 'yet' बरोबर 'hasn't been told' म्हणा."
+   }
+  },
+  "71": {
+   "why": "Leave applications लोक पाठवतात; applications काही पाठवत नाहीत. 'Should' नंतर 'be' आणि third form: 'be sent'.",
+   "wrong": {
+    "A": "'should send' म्हणतं applications काहीतरी पाठवतात. लोक त्या पाठवतात, म्हणून 'be' जोडा.",
+    "B": "'Should' नंतर simple form 'be' येतं, 'been' नाही: 'should be sent'.",
+    "C": "'should sent' मध्ये 'be' नाही. 'Should' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "72": {
+   "why": "Film काही बनवत नाही; लोक ती बनवतात. 1975 past आहे, म्हणून 'was made'.",
+   "wrong": {
+    "A": "'Sholay made' म्हणतं film ने काहीतरी बनवलं. Film लोक बनवतात, म्हणून 'was' जोडा.",
+    "B": "'is made' आत्तासाठी असतो. 1975 past आहे, म्हणून 'was'."
+   }
+  },
+  "73": {
+   "why": "Films लोक dub करतात, many films एकापेक्षा जास्त आहेत, आणि 'every year' सवय आहे, म्हणून 'are dubbed'.",
+   "wrong": {
+    "B": "'dub' म्हणतं films स्वतः dubbing करतात. Films लोक dub करतात, म्हणून 'are dubbed'.",
+    "C": "'is' एका गोष्टीसाठी असतो. Many films एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "74": {
+   "why": "लोकांनी film पाहिली, आणि पहिला आठवडा past मध्ये आहे, म्हणून 'was' आणि third form: 'was seen'.",
+   "wrong": {
+    "A": "'saw' film लाच बघणारी बनवतं. लोकांनी film पाहिली, म्हणून 'was seen'.",
+    "B": "'is seen' आत्तासाठी किंवा सवयीसाठी असतो. पहिला आठवडा संपला आहे, म्हणून 'was'."
+   }
+  },
+  "75": {
+   "why": "Subject 'the songs' आहे, एकापेक्षा जास्त, म्हणून past मध्ये 'be' चा word 'were' असेल: 'were sung'.",
+   "wrong": {
+    "A": "'songs' बरोबर आहे: तीच गायली गेली. 'Film' नंतरचा 'be' word बघा.",
+    "B": "'film' बरोबर आहे: कोणाची songs ते सांगतो. त्याच्या लगेच नंतरचा 'be' word बघा.",
+    "D": "'sung' ही sing ची योग्य third form आहे. त्याच्या आधीचा 'be' word बघा."
+   }
+  },
+  "76": {
+   "why": "'At the moment' दाखवतो की shooting आत्ता चालू आहे, म्हणून 'is being' आणि third form: 'is being shot'.",
+   "wrong": {
+    "B": "'is shot' facts आणि सवयींसाठी असतो. 'At the moment' बरोबर 'being' हवं: 'is being shot'.",
+    "C": "'has shot' म्हणतं series ने काहीतरी shoot केलं. Series crew shoot करतो."
+   }
+  },
+  "77": {
+   "why": "'This year' अजून संपलं नाही, award judges नी दिलं, आणि award एक गोष्ट आहे, म्हणून 'has been given'.",
+   "wrong": {
+    "A": "'has given' म्हणतं award ने काहीतरी दिलं. Been जोडा: 'has been given'.",
+    "B": "'have' एकापेक्षा जास्तसाठी असतो. Award एक गोष्ट आहे, म्हणून 'has'.",
+    "D": "'gave' past form आहे. 'Been' नंतर third form वापरा: 'given'."
+   }
+  },
+  "78": {
+   "why": "Passive मध्ये future चा प्रश्न 'Will' ने सुरू होतो, मग 'the film', मग 'be' आणि third form: 'be shown'.",
+   "wrong": {
+    "A": "'Will the film shown' मध्ये 'be' नाही. 'Will' आणि 'the film' नंतर 'be' लावा.",
+    "C": "'show' simple form आहे. 'Be' नंतर third form वापरा: 'shown'.",
+    "D": "'Is' आणि 'be' एकत्र येत नाहीत. Future साठी 'Will' ने सुरुवात करा."
+   }
+  },
+  "79": {
+   "why": "Passive sentence मध्ये 'was' नंतर third form येते, past form नाही: 'was written'.",
+   "wrong": {
+    "B": "'college' बरोबर आहे: तो friends बद्दल सांगतो. 'Was' नंतरचं verb बघा.",
+    "C": "'friends' बरोबर आहे: 'by' नंतर तेच writers आहेत. 'Was' नंतरचं verb बघा.",
+    "D": "'Pune' बरोबर आहे: friends कुठले आहेत ते सांगतो. 'Was' नंतरचं verb बघा."
+   }
+  },
+  "80": {
+   "why": "'Last week' past आहे, tickets कोणीतरी book केली, आणि tickets एकापेक्षा जास्त आहेत, म्हणून 'were booked'.",
+   "wrong": {
+    "A": "'Our tickets booked' tickets नाच book करणारी बनवतं. कोणीतरी ती book केली, म्हणून 'were' जोडा.",
+    "C": "'was' एका गोष्टीसाठी असतो. आमची tickets एकापेक्षा जास्त आहेत, म्हणून 'were'."
+   }
+  },
+  "81": {
+   "why": "लोक Taj Mahal बघायला येतात, ते एक ठिकाण आहे, आणि 'every day' सवय आहे, म्हणून 'is visited'.",
+   "wrong": {
+    "B": "'visits' Taj Mahal लाच फिरायला जाणारं बनवतं. लोक ते बघायला येतात, म्हणून 'is visited'.",
+    "C": "'are' एकापेक्षा जास्तसाठी असतो. Taj Mahal एक ठिकाण आहे, म्हणून 'is'."
+   }
+  },
+  "82": {
+   "why": "'Tomorrow' future आहे, आणि bags security check करते, म्हणून 'will be' आणि third form: checked.",
+   "wrong": {
+    "A": "'will check' म्हणतं bags काहीतरी check करतील. Security bags check करते, म्हणून 'be' जोडा.",
+    "C": "'will checked' मध्ये 'be' नाही. 'Will' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "83": {
+   "why": "Subject 'the road' आहे, एक गोष्ट, म्हणून past मध्ये 'be' चा word 'was' असेल: The road was closed.",
+   "wrong": {
+    "A": "'road' बरोबर आहे: हीच गोष्ट बंद झाली. 'Manali' नंतरचा 'be' word बघा.",
+    "C": "'closed' 'be' नंतरची योग्य third form आहे. त्याच्या आधीचा word बघा.",
+    "D": "'snow' बरोबर आहे: कारण सांगतो. 'Manali' नंतरचा 'be' word बघा."
+   }
+  },
+  "84": {
+   "why": "'Right now' दाखवतो की काम चालू आहे, म्हणून 'is being' आणि third form: 'is being repaired'.",
+   "wrong": {
+    "A": "'is repaired' facts आणि सवयींसाठी असतो. 'Right now' बरोबर 'being' हवं: 'is being repaired'.",
+    "B": "'has repaired' म्हणतं track ने काहीतरी repair केलं. Track कामगार repair करतात."
+   }
+  },
+  "85": {
+   "why": "'Built' past आहे, म्हणून passive मध्ये 'was' आणि third form. 'By them' ची गरज नाही.",
+   "wrong": {
+    "A": "'Was' शिवाय 'This fort built' किल्ल्यालाच बांधणारा बनवतं. Was जोडा.",
+    "B": "'is built' आत्तासाठी असतो. 16th century past आहे, म्हणून 'was'.",
+    "C": "'build' simple form आहे. 'Was' नंतर third form वापरा: 'built'."
+   }
+  },
+  "86": {
+   "why": "'Yet' आत्तापर्यंतबद्दल विचारतो, म्हणून 'Has' ने सुरुवात करा, मग 'your seat', मग 'been' आणि third form: 'confirmed'.",
+   "wrong": {
+    "B": "'Has your seat confirmed' seat लाच confirm करणारी बनवतं. 'Been' जोडा.",
+    "C": "'Have' एकापेक्षा जास्तसाठी असतो. Your seat एक गोष्ट आहे, म्हणून 'Has'.",
+    "D": "'Is' आणि 'been' एकत्र येत नाहीत. 'yet' बरोबर 'Has' ने विचारा."
+   }
+  },
+  "87": {
+   "why": "Seat belts लोक लावतात, म्हणून 'must' नंतर 'be' आणि wear ची third form: 'be worn'.",
+   "wrong": {
+    "A": "'must wear' म्हणतं seat belts काहीतरी घालतील. Belts लोक लावतात, म्हणून 'be' जोडा.",
+    "B": "'must worn' मध्ये 'be' नाही. 'Must' नंतर third form आधी 'be' लावा.",
+    "C": "'wear' simple form आहे. 'Must be' नंतर third form वापरा: 'worn'."
+   }
+  },
+  "88": {
+   "why": "भाज्या शेतकरी आणतात, भाज्या एकापेक्षा जास्त आहेत, आणि हे रोज सकाळी होतं: 'are brought'.",
+   "wrong": {
+    "B": "'bring' म्हणतं भाज्या स्वतः आणण्याचं काम करतात. शेतकरी त्या आणतात, म्हणून 'are brought'.",
+    "C": "'is' एका गोष्टीसाठी असतो. Fresh vegetables एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "89": {
+   "why": "'Reached' दाखवतो की हे past आहे, आणि order मी place केली, म्हणून 'was' आणि third form: 'was placed'.",
+   "wrong": {
+    "A": "'My order placed' order लाच करणारी बनवतं. मी place केली, म्हणून 'was' जोडा.",
+    "B": "'is placed' आत्तासाठी असतो. इथे Monday past मध्ये आहे, म्हणून 'was'."
+   }
+  },
+  "90": {
+   "why": "एक family आत्ता दुकान चालवते, आणि दुकान एक जागा आहे, म्हणून 'is' आणि 'run' ची third form: 'is run'.",
+   "wrong": {
+    "A": "'runs' दुकानालाच काहीतरी चालवणारं बनवतं. एक family ते चालवते, म्हणून 'is run'.",
+    "C": "'are' एकापेक्षा जास्तसाठी असतो. हे दुकान एक जागा आहे, म्हणून 'is'."
+   }
+  },
+  "91": {
+   "why": "Passive sentence मध्ये 'was' नंतर verb ची third form येते: 'was sent'.",
+   "wrong": {
+    "B": "'brother's' बरोबर आहे: कोणाचं account ते सांगतो. 'Was' नंतरचं verb बघा.",
+    "C": "'account' बरोबर आहे: पैसे कुठे गेले ते सांगतो. 'Was' नंतरचं verb बघा.",
+    "D": "'UPI' बरोबर आहे: पैसे कसे गेले ते सांगतो. 'Was' नंतरचं verb बघा."
+   }
+  },
+  "92": {
+   "why": "'Within five days' future आहे, आणि refund दुकान पाठवतं, म्हणून 'will be sent'.",
+   "wrong": {
+    "B": "'will send' म्हणतं refund काहीतरी पाठवेल. दुकान तो पाठवतं, म्हणून 'be' जोडा.",
+    "C": "'send' simple form आहे. 'Will be' नंतर third form वापरा: 'sent'."
+   }
+  },
+  "93": {
+   "why": "Prices दुकानांनी कमी केल्या, prices एकापेक्षा जास्त आहेत, आणि 'this week' अजून संपला नाही, म्हणून 'have been cut'.",
+   "wrong": {
+    "A": "'has' एका गोष्टीसाठी असतो. Prices एकापेक्षा जास्त आहेत, म्हणून 'have'.",
+    "B": "'have cut' म्हणतं prices नी काहीतरी कापलं. दुकानांनी prices कमी केल्या, म्हणून 'been' जोडा.",
+    "D": "'cut' ची third form पण 'cut' च राहते. 'cutted' असा word नाही."
+   }
+  },
+  "94": {
+   "why": "नाणी लोक वापरतात; नाणी काही वापरत नाहीत. 'Can' नंतर 'be' आणि third form: 'can no longer be used'.",
+   "wrong": {
+    "A": "'can no longer use' म्हणतं नाणं काहीतरी वापरतं. लोक नाणी वापरतात, म्हणून 'be' जोडा.",
+    "C": "'Can' नंतर simple form 'be' येतं, 'been' नाही: 'can be used'.",
+    "D": "'can no longer used' मध्ये 'be' नाही. 'Can' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "95": {
+   "why": "'Is paid' आत्ताची सवय आहे, आणि company एक आहे, म्हणून active form आहे 'pays'.",
+   "wrong": {
+    "A": "'paid' past आहे. 'Is paid' आत्ताच्या सवयीबद्दल आहे, म्हणून 'pays'.",
+    "B": "'is paying' म्हणजे आत्ता या क्षणी. 'Every month' सवय आहे, म्हणून 'pays'."
+   }
+  },
+  "96": {
+   "why": "Yoga लोक करतात; yoga स्वतः काही करत नाही. हे आत्ता खरं आहे, म्हणून 'is practised'.",
+   "wrong": {
+    "A": "'practises' yoga लाच practice करणारा बनवतं. लोक yoga करतात, म्हणून 'is practised'.",
+    "C": "'are' एकापेक्षा जास्तसाठी असतो. Yoga एक गोष्ट आहे, म्हणून 'is'."
+   }
+  },
+  "97": {
+   "why": "'Last night' past आहे, आणि त्यांना दुसरं कोणीतरी घेऊन गेलं, म्हणून 'was' आणि third form: 'was taken'.",
+   "wrong": {
+    "B": "'took' आजोबांनाच कोणालातरी घेऊन जाणारे बनवतं. कोणीतरी त्यांना नेलं, म्हणून 'was taken'.",
+    "C": "'is taken' आत्तासाठी किंवा सवयीसाठी असतो. 'Last night' past आहे, म्हणून 'was'."
+   }
+  },
+  "98": {
+   "why": "'Tomorrow morning' future आहे, आणि report lab देते, म्हणून 'will be given'.",
+   "wrong": {
+    "A": "'will give' म्हणतं report काहीतरी देईल. Lab तो देते, म्हणून 'be' जोडा.",
+    "C": "'will given' मध्ये 'be' नाही. 'Will' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "99": {
+   "why": "'Should be' नंतर verb ची third form येते, कारण लोक ते खातात: 'should be eaten'.",
+   "wrong": {
+    "A": "'Fruits' बरोबर आहे: fruits आणि vegetables च खाल्ले जातात. 'Be' नंतरचं verb बघा.",
+    "B": "'vegetables' बरोबर आहे: त्याच खायला हव्यात. 'Be' नंतरचं verb बघा.",
+    "C": "'should' बरोबर आहे: तो सल्ला देतो. 'Should be' नंतरचं verb बघा."
+   }
+  },
+  "100": {
+   "why": "'Right now' दाखवतो की हे चालू आहे, आणि check-ups एकापेक्षा जास्त आहेत, म्हणून 'are being done'.",
+   "wrong": {
+    "A": "'are done' facts आणि सवयींसाठी असतो. 'Right now' बरोबर 'being' हवं: 'are being done'.",
+    "B": "'are doing' म्हणतं check-ups काहीतरी करतायत. Check-ups doctors करतात."
+   }
+  },
+  "101": {
+   "why": "Doctor ने patient ला घरी पाठवलं, हे आत्ताचं आहे, आणि patient एक व्यक्ती आहे: 'has been sent'.",
+   "wrong": {
+    "B": "'has sent' म्हणतं patient ने काहीतरी पाठवलं. Been जोडा: 'has been sent'.",
+    "C": "'have' एकापेक्षा जास्तसाठी असतो. Patient एक व्यक्ती आहे, म्हणून 'has'.",
+    "D": "'send' simple form आहे. 'Been' नंतर third form वापरा: 'sent'."
+   }
+  },
+  "102": {
+   "why": "'Has checked' म्हणजे आत्तापर्यंत झालं, म्हणून passive मध्ये 'has' ठेवा आणि 'been' जोडा: 'has been checked'.",
+   "wrong": {
+    "A": "'has checked' म्हणतं X-ray ने काहीतरी check केलं. Been जोडा: 'has been checked'.",
+    "B": "'was being checked' past आहे, काम चालू असतानाचं. 'Has checked' आता झालं आहे.",
+    "C": "'is checked' मध्ये 'has' चा अर्थ, 'आत्तापर्यंत झालं', हरवतो. Has ठेवा आणि 'been' जोडा."
+   }
+  },
+  "103": {
+   "why": "'Equipment' ला plural नसतं आणि ते एका गोष्टीसारखं (it) चालतं, म्हणून 'be' चा word 'is' असेल: The equipment is cleaned.",
+   "wrong": {
+    "A": "'equipment' बरोबर आहे, पण त्याला plural नसतं. त्यानंतरचा 'be' word बघा.",
+    "C": "'cleaned' 'be' नंतरची योग्य third form आहे. त्याच्या आधीचा word बघा.",
+    "D": "'class' बरोबर आहे: 'every class' सवय दाखवतो. 'Be' चा word बघा."
+   }
+  },
+  "104": {
+   "why": "गायींचं दूध माझे uncle काढतात, cows एकापेक्षा जास्त आहेत, आणि 'twice a day' सवय आहे, म्हणून 'are milked'.",
+   "wrong": {
+    "B": "'milk' म्हणतं गायी स्वतः दूध काढतात. Uncle त्यांचं दूध काढतात, म्हणून 'are milked'.",
+    "C": "'is' एका गोष्टीसाठी असतो. Cows एकापेक्षा जास्त आहेत, म्हणून 'are'."
+   }
+  },
+  "105": {
+   "why": "1980 past आहे, आणि खणण्याचं काम गावकऱ्यांनी केलं, म्हणून 'was' आणि 'dig' ची third form: 'dug'.",
+   "wrong": {
+    "A": "'This well dug' विहिरीलाच खणणारी बनवतं. गावकऱ्यांनी खणली, म्हणून 'was' जोडा.",
+    "B": "'is dug' आत्तासाठी असतो. 1980 past आहे, म्हणून 'was'."
+   }
+  },
+  "106": {
+   "why": "'Tomorrow' future आहे, आणि पीक कोणीतरी घेऊन जातं, म्हणून 'will be' आणि third form: 'taken'.",
+   "wrong": {
+    "A": "'will take' म्हणतं पीक काहीतरी घेऊन जाईल. शेतकरी पीक घेऊन जातात, म्हणून 'be' जोडा.",
+    "C": "'will taken' मध्ये 'be' नाही. 'Will' नंतर third form आधी 'be' लावा."
+   }
+  },
+  "107": {
+   "why": "'Cut' बदलत नाही: त्याचा past आणि third form दोन्ही 'cut' आहेत. म्हणून 'was cut' म्हणतो, 'cutted' कधीच नाही.",
+   "wrong": {
+    "A": "'wheat' बरोबर आहे: हेच पीक कापलं गेलं. 'Was' नंतरचं verb बघा.",
+    "B": "'was' बरोबर आहे: wheat एक गोष्ट आहे, past मध्ये. त्यानंतरचं verb बघा.",
+    "D": "'machine' बरोबर आहे: तिनेच कापलं. 'Was' नंतरचं verb बघा."
+   }
+  },
+  "108": {
+   "why": "'This month' दाखवतो की काम अजून चालू आहे, म्हणून 'is being' आणि third form: 'is being laid'.",
+   "wrong": {
+    "A": "'is laid' facts आणि सवयींसाठी असतो. काम या महिन्यात चालू आहे, म्हणून 'being' जोडा.",
+    "B": "'has laid' म्हणतं pipeline ने काहीतरी टाकलं. Pipeline कामगार टाकतात."
+   }
+  },
+  "109": {
+   "why": "जत्रा गाव भरवतं, ती एक event आहे, आणि 'every year' सवय आहे, म्हणून 'is held'.",
+   "wrong": {
+    "B": "'holds' जत्रेलाच जत्रा भरवणारी बनवतं. गाव जत्रा भरवतं, म्हणून 'is held'.",
+    "C": "'hold' simple form आहे. 'Is' नंतर third form वापरा: 'held'.",
+    "D": "'are' एकापेक्षा जास्तसाठी असतो. जत्रा एक event आहे, म्हणून 'is'."
+   }
+  },
+  "110": {
+   "why": "'Has repaired' म्हणजे आत्तापर्यंत झालं, म्हणून passive मध्ये 'has' ठेवा आणि 'been' जोडा: 'has been repaired'.",
+   "wrong": {
+    "A": "'has repaired' म्हणतं building ने काहीतरी repair केलं. Been जोडा: 'has been repaired'.",
+    "C": "'was repairing' building लाच repair करणारी बनवतं, past मध्ये. 'Has been repaired' वापरा.",
+    "D": "'have' एकापेक्षा जास्तसाठी असतो. Building एक गोष्ट आहे, म्हणून 'has'."
+   }
+  },
+  "111": {
+   "why": "Tractors शेतकरी भाड्याने घेतात; tractors काही घेत नाहीत. 'Can' नंतर 'be' आणि third form: 'be hired'.",
+   "wrong": {
+    "A": "'can hire' म्हणतं tractors काहीतरी भाड्याने घेतात. शेतकरी tractors घेतात, म्हणून 'be' जोडा.",
+    "B": "'Can' नंतर simple form 'be' येतं, 'been' नाही: 'can be hired'.",
+    "D": "'can hired' मध्ये 'be' नाही. 'Can' नंतर third form आधी 'be' लावा."
+   }
+  }
+ }
+}

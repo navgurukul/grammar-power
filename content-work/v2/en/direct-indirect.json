@@ -1,0 +1,2072 @@
+{
+ "id": "direct-indirect",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Direct speech gives someone's exact words inside quotation marks: Riya said, 'I am tired.' Indirect (reported) speech tells what they said in your own sentence, with no quotation marks: Riya said that she was tired."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "When you report with 'said', 'told' or 'asked', the action word usually moves one step back into the past: 'am' and 'is' become 'was', 'are' becomes 'were', 'like' becomes 'liked', 'will' becomes 'would', 'can' becomes 'could'. 'Bought' and 'have bought' become 'had bought'. With 'says', nothing moves back: She says she is busy."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "said that / told me that + he, she, they + was, were, liked, would, could, had bought → Arjun said that he would come the next day."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "Change the person words and time words to fit the reporter: 'I' becomes 'he' or 'she', 'my' becomes 'his' or 'her', 'you' can become 'I'. 'Now' becomes 'then', 'today' becomes 'that day', 'tomorrow' becomes 'the next day', 'yesterday' becomes 'the day before', 'last month' becomes 'the previous month'."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "To report a question, use 'asked'. Add 'if' or 'whether' for a yes/no question, or keep the question word ('where', 'what', 'why'). Then use normal order, with no 'do', 'does' or 'did': She asked me where I lived. To report an order or request, use 'told' or 'asked', the person, then 'to' or 'not to': He told us to wait."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "asked me + if / whether / where / what + I was, he lived, they had eaten → Mother asked me where I was going."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "told / asked + me, us, him + to / not to + open, wait, talk → The teacher told us not to talk."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Riya said that she was tired."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Arjun said that he would come the next day."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Mother asked me if I had eaten."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "The auto driver asked us where we wanted to go."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "The teacher told us to open our books."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "'Tell' needs a person after it; 'say' doesn't. Say 'She told me that...' or 'She said that...', not 'She told that...' or 'She said me...'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Don't keep the question order in a report. Say 'He asked where I was going', not 'He asked where was I going'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun said, 'I am hungry now.' → Arjun said that he ___ hungry then.",
+   "options": [
+    "is",
+    "was",
+    "were",
+    "has"
+   ],
+   "answer": "B",
+   "why": "'Said' is in the past and 'now' became 'then', so 'am' moves back to 'was': he was hungry then.",
+   "wrong": {
+    "A": "'is' keeps the present, but 'said' and then put the report in the past. 'Am' becomes 'was'.",
+    "C": "'were' is for you, we, they. He is one person, so 'am' becomes 'was'.",
+    "D": "'has' is not a form of am. To move am back, use 'was'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Riya ___ me that she was busy.",
+   "options": [
+    "said",
+    "talked",
+    "told",
+    "spoke"
+   ],
+   "answer": "C",
+   "why": "A person (me) comes right after the blank, and 'tell' is the word that takes a person: 'told me'.",
+   "wrong": {
+    "A": "'said' doesn't take a person straight after it. Say 'said' that, or 'told' me that.",
+    "B": "'talked' needs 'to' or with before a person ('talked to me'), and it doesn't report news.",
+    "D": "'spoke' needs 'to' before a person ('spoke to me'). To report her words, use 'told' me."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the indirect speech: Meera said, 'I like mangoes.'",
+   "options": [
+    "Meera said that I liked mangoes.",
+    "Meera told that she liked mangoes.",
+    "Meera said that she liked mangoes.",
+    "Meera said that she was liking mangoes."
+   ],
+   "answer": "C",
+   "why": "Meera is talking about herself, so 'I' becomes 'she', and 'said' moves 'like' back to 'liked'.",
+   "wrong": {
+    "A": "'I' would mean the reporter likes mangoes. Meera was talking about herself: she.",
+    "B": "'told' needs a person after it ('told me'). Without a person, use 'said'.",
+    "D": "'was liking' isn't used for likes and dislikes. Like moves back to liked."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The teacher told us ___ our books.",
+   "options": [
+    "open",
+    "opening",
+    "opened",
+    "to open"
+   ],
+   "answer": "D",
+   "why": "An order is reported with 'told', the person (us), then to and the simple form: 'to open'.",
+   "wrong": {
+    "A": "'open' without 'to' can't follow 'told' us. Orders need 'to': 'told us to open'.",
+    "B": "'opening' doesn't fit after 'told' us. An order needs 'to' and the simple form.",
+    "C": "'opened' is the past form. After 'told' us, an order needs 'to' and the simple form."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the indirect speech: Arjun said, 'I will come tomorrow.'",
+   "options": [
+    "Arjun told that he would come the next day.",
+    "Arjun said that I would come the next day.",
+    "Arjun said that he would came the next day.",
+    "Arjun said that he would come the next day."
+   ],
+   "answer": "D",
+   "why": "'Will' moves back to 'would', 'I' becomes 'he', and 'tomorrow' becomes 'the next day'. After 'would', use come.",
+   "wrong": {
+    "A": "'told' needs a person after it ('told me'). Without a person, use 'said'.",
+    "B": "'I' would mean the reporter is coming. Arjun was talking about himself: he.",
+    "C": "After 'would', the action word stays simple: 'would come', not 'would came'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Rahul told that he was going to the market.",
+   "options": [
+    "Rahul",
+    "told",
+    "was",
+    "going"
+   ],
+   "answer": "B",
+   "why": "'Told' needs a person straight after it. With no person here, use 'said': Rahul said that...",
+   "wrong": {
+    "A": "'Rahul' is fine: he is the one who spoke. Look at the reporting word after him.",
+    "C": "'was' is right: is going moved back to 'was going'. Check the word after Rahul.",
+    "D": "'going' is fine with was. Look at the reporting word: it needs a person."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: Mother asked me, 'Have you eaten?'",
+   "options": [
+    "Mother asked me if I had eaten.",
+    "Mother asked me have I eaten.",
+    "Mother asked me if had I eaten.",
+    "Mother said me if I had eaten."
+   ],
+   "answer": "A",
+   "why": "A yes/no question is reported with 'if', then normal order: 'if I had eaten'. 'Have eaten' moves back to 'had eaten'.",
+   "wrong": {
+    "B": "'have I eaten' keeps the question order and the present. Use 'if', then 'I had eaten'.",
+    "C": "'if had I' keeps the question order. After 'if', put the person first: 'if I had'.",
+    "D": "'said me' doesn't work: said takes no person, and a question needs asked."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The doctor asked Arjun, 'Where do you live?'",
+   "options": [
+    "The doctor asked Arjun where did he live.",
+    "The doctor asked Arjun where he lived.",
+    "The doctor asked Arjun where does he live.",
+    "The doctor asked Arjun where he did live."
+   ],
+   "answer": "B",
+   "why": "A reported question has normal order and drops 'do', 'does', 'did': 'where he lived', not 'where did he live'.",
+   "wrong": {
+    "A": "'did he live' keeps the question order. In a report, say 'where he lived'.",
+    "C": "'does he live' keeps the question and the present. Use 'where he lived'.",
+    "D": "'he did live' sounds like he is insisting. Just move live back: he lived."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Riya said, 'I can swim today.' → Riya said that she ___ swim that day.",
+   "options": [
+    "can",
+    "will",
+    "may",
+    "could"
+   ],
+   "answer": "D",
+   "why": "'Said' is past and 'today' became 'that day', so 'can' moves back to 'could'.",
+   "wrong": {
+    "A": "'can' stays in the present, but 'said' and 'that day' put the report in the past. Use 'could'.",
+    "B": "'will' talks about the future, not ability. 'Can' moves back to 'could'.",
+    "C": "'may' talks about permission or chance, not ability. 'Can' moves back to 'could'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The teacher said to us, 'Don't talk.' → The teacher told us ___.",
+   "options": [
+    "not talk",
+    "don't talk",
+    "not to talk",
+    "to not talking"
+   ],
+   "answer": "C",
+   "why": "A 'don't' order is reported with 'not to' and the simple form: told us not to talk.",
+   "wrong": {
+    "A": "'not talk' is missing to. After 'told' us, say 'not to talk'.",
+    "B": "'don't talk' keeps the teacher's exact words. In a report, use 'not to talk'.",
+    "D": "After 'to', use the simple form (talk), not the -ing form. Put not first: 'not to talk'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the indirect speech: Arjun said to Riya, 'Are you coming to the party?'",
+   "options": [
+    "Arjun asked Riya was she coming to the party.",
+    "Arjun said Riya if she was coming to the party.",
+    "Arjun asked Riya if she was coming to the party.",
+    "Arjun asked Riya that was she coming to the party."
+   ],
+   "answer": "C",
+   "why": "A question is reported with 'asked', then if, then normal order: 'if she was coming'.",
+   "wrong": {
+    "A": "'was she coming' keeps the question order. Add 'if' and say 'she was coming'.",
+    "B": "'said Riya' doesn't work: said takes no person, and a question needs asked.",
+    "D": "'that' is for statements. A yes/no question needs 'if', then 'she was coming'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the direct speech: Meera said that she had finished her homework.",
+   "options": [
+    "Meera said, 'She has finished her homework.'",
+    "Meera said, 'I have finished my homework.'",
+    "Meera said, 'I finish my homework.'",
+    "Meera said, 'I will finish my homework.'"
+   ],
+   "answer": "B",
+   "why": "In Meera's own words she says 'I' and 'my', and 'had finished' comes from 'have finished'.",
+   "wrong": {
+    "A": "'She' would mean Meera is talking about another girl. In her own words, Meera says 'I'.",
+    "C": "'finish' talks about a habit. 'Had finished' comes from 'have finished', a finished action.",
+    "D": "'will finish' is the future, but 'had finished' shows it was already done."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'माँ ने मुझसे पूछा कि मैं कहाँ जा रहा हूँ।'?",
+   "options": [
+    "Mother asked me where was I going.",
+    "Mother told me where I was going.",
+    "Mother asked me that where I was going.",
+    "Mother asked me where I was going."
+   ],
+   "answer": "D",
+   "why": "'Poochha' means 'asked', and 'kahan' means where. After where, keep normal order: 'where I was going'.",
+   "wrong": {
+    "A": "'was I going' keeps the question order. In a report, say 'where I was going'.",
+    "B": "'told' doesn't report a question. 'Poochha' means 'asked'.",
+    "C": "'that' doesn't go before a question word. Just say 'asked' me where."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The teacher asked us that we had done our homework.",
+   "options": [
+    "asked",
+    "that",
+    "had",
+    "done"
+   ],
+   "answer": "B",
+   "why": "This reports a yes/no question, so it needs 'if' or 'whether', not 'that': asked us if we 'had done' it.",
+   "wrong": {
+    "A": "'asked' is right for a question. Look at the word after us.",
+    "C": "'had' is right: 'have done' moved back to 'had done'. Check the word after us.",
+    "D": "'done' is fine after 'had'. Look at the linking word after 'asked' us."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the indirect speech: Ravi said, 'I bought a new bike last month.'",
+   "options": [
+    "Ravi said that he had bought a new bike the previous month.",
+    "Ravi said that he has bought a new bike the previous month.",
+    "Ravi said that I had bought a new bike the previous month.",
+    "Ravi said that he had buy a new bike the previous month."
+   ],
+   "answer": "A",
+   "why": "Something already past moves further back: bought becomes 'had bought', and last month becomes the previous month.",
+   "wrong": {
+    "B": "'has bought' doesn't go with a past report or a finished time. Use 'had bought'.",
+    "C": "'I' would mean the reporter bought it. Ravi was talking about himself: he.",
+    "D": "After 'had', use the third form: 'had bought', not 'had buy'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Dadi said, 'The dal is ready now.' → Dadi said that the dal ___ ready then.",
+   "options": [
+    "is",
+    "were",
+    "was"
+   ],
+   "answer": "C",
+   "why": "'Said' is in the past and 'now' became 'then', so 'is' moves back to 'was': the dal was ready.",
+   "wrong": {
+    "A": "'is' keeps the present, but 'said' and then put the report in the past. Use 'was'.",
+    "B": "'were' is for more than one. The dal is one thing, so 'is' becomes 'was'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The chef ___ us that the biryani needed two more minutes.",
+   "options": [
+    "said",
+    "told",
+    "talked"
+   ],
+   "answer": "B",
+   "why": "A person (us) comes right after the blank, and 'tell' is the word that takes a person: 'told us'.",
+   "wrong": {
+    "A": "'said' doesn't take a person straight after it. Use 'said' that, or 'told' us that.",
+    "C": "'talked' needs 'to' or with before a person, and it doesn't report news."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Mummy told me ___ the gas after cooking.",
+   "options": [
+    "to switch off",
+    "switch off",
+    "switching off"
+   ],
+   "answer": "A",
+   "why": "An instruction is reported with 'told', the person (me), then to and the simple form: 'to switch off'.",
+   "wrong": {
+    "B": "'switch off' without 'to' can't follow 'told' me. Add 'to': told me to switch off.",
+    "C": "'switching off' doesn't fit after 'told' me. An instruction needs 'to' and the simple form."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: Priya said, 'I am making poha.'",
+   "options": [
+    "Priya said that she was making poha.",
+    "Priya said that I was making poha.",
+    "Priya told that she was making poha.",
+    "Priya said that she were making poha."
+   ],
+   "answer": "A",
+   "why": "Priya talks about herself, so 'I' becomes 'she', and 'am making' moves back to 'was making'.",
+   "wrong": {
+    "B": "'I' would mean the reporter was cooking. Priya was talking about herself: she.",
+    "C": "'told' needs a person after it ('told me'). Without a person, use 'said'.",
+    "D": "'were' is for you, we, they. She is one person, so 'am' becomes 'was'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Amma told me to added more jaggery to the kheer.",
+   "options": [
+    "Amma",
+    "told",
+    "added",
+    "kheer"
+   ],
+   "answer": "C",
+   "why": "After 'to', the action word stays in its simple form, whatever the time: 'told me to add'.",
+   "wrong": {
+    "A": "'Amma' is fine: she gave the instruction. Look at the action word after 'to'.",
+    "B": "'told' is right: a person (me) comes after it. Check the word after 'to'.",
+    "D": "'kheer' is fine: it is the dish she was making. Look at the word after 'to'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The waiter asked us, 'What do you want to order?'",
+   "options": [
+    "The waiter asked us what did we want to order.",
+    "The waiter asked us what do we want to order.",
+    "The waiter asked us that what we wanted to order.",
+    "The waiter asked us what we wanted to order."
+   ],
+   "answer": "D",
+   "why": "A reported question keeps normal order and drops 'do': 'what we wanted'. Want moves back to wanted.",
+   "wrong": {
+    "A": "'did we want' keeps the question order. In a report, drop 'did': 'what we wanted'.",
+    "B": "'do we want' keeps the question order. In a report, say 'what we wanted'.",
+    "C": "'that' doesn't go before a question word. Just say 'asked' us what."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? The cook told us don't open the pressure cooker too early.",
+   "options": [
+    "told",
+    "don't",
+    "open",
+    "early"
+   ],
+   "answer": "B",
+   "why": "A 'don't' instruction is reported with 'not to': told us not to open the pressure cooker.",
+   "wrong": {
+    "A": "'told' is right: it has a person after it (us). Look at the word after us.",
+    "C": "'open' is fine in its simple form. The problem is the word before it.",
+    "D": "'early' is fine: it says when. Check the word right after 'told' us."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Meera said, 'I have already cut the onions.' → Meera said that she ___ already cut the onions.",
+   "options": [
+    "have",
+    "had",
+    "was"
+   ],
+   "answer": "B",
+   "why": "'Have cut' moves one step back after 'said': 'had cut'. Meera is she, so the report says she 'had cut'.",
+   "wrong": {
+    "A": "'have' doesn't go with she, and 'said' moves it back. 'Have cut' becomes 'had cut'.",
+    "C": "'was' can't sit before cut here. 'Have cut' moves one step back to 'had cut'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Tenzin said, 'I can fix your phone today.' → Tenzin said that he ___ fix my phone that day.",
+   "options": [
+    "could",
+    "can",
+    "will"
+   ],
+   "answer": "A",
+   "why": "'Said' is past and 'today' became 'that day', so 'can' moves back to 'could'.",
+   "wrong": {
+    "B": "'can' keeps the present, but 'said' and 'that day' put the report in the past. Use 'could'.",
+    "C": "'will' talks about the future, not ability. 'Can' moves back to 'could'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Imran ___ that the new app was free.",
+   "options": [
+    "told",
+    "spoke",
+    "said"
+   ],
+   "answer": "C",
+   "why": "No person comes after the blank, only that, so we use 'said': Imran said that the app was free.",
+   "wrong": {
+    "A": "'told' needs a person after it ('told me that'). Here there is none, so use 'said'.",
+    "B": "'spoke' doesn't report someone's words with 'that'. Use 'said' that."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Riya said, 'I am on a video call now.' → Riya said that she ___ on a video call then.",
+   "options": [
+    "is",
+    "am",
+    "was"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'now' became 'then', so 'am' moves back to 'was': she was on a video call.",
+   "wrong": {
+    "A": "'is' keeps the present, but 'said' and then put the report in the past. Use 'was'.",
+    "B": "'am' goes only with I. In the report, Riya is she, and 'am' becomes 'was'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meera asked me if I can send her the app link that evening.",
+   "options": [
+    "Meera",
+    "asked",
+    "can",
+    "evening"
+   ],
+   "answer": "C",
+   "why": "'Asked' is past and 'that evening' looks back from then, so 'can' moves back to 'could': 'if I could send'.",
+   "wrong": {
+    "A": "'Meera' is fine: she is the one who asked. Look at the action words after 'if'.",
+    "B": "'asked' is right for a yes/no question with 'if'. Check the word after I.",
+    "D": "'evening' is fine: 'that evening' is the reported time. Look at the word after I."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My brother asked me where I kept the charger.",
+    "My brother asked me where did I keep the charger.",
+    "My brother asked me where do I keep the charger.",
+    "My brother said me where I kept the charger."
+   ],
+   "answer": "A",
+   "why": "A reported question has normal order with no 'do' or 'did': 'where I kept'. 'Asked' is the word for questions.",
+   "wrong": {
+    "B": "'did I keep' keeps the question order. In a report, say 'where I kept'.",
+    "C": "'do I keep' is the question order. In a report, drop 'do': 'where I kept'.",
+    "D": "'said me' doesn't work: said takes no person, and a question needs asked."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "The trainer told us ___ share our passwords with anyone.",
+   "options": [
+    "not to",
+    "don't",
+    "no"
+   ],
+   "answer": "A",
+   "why": "A 'don't' instruction is reported with 'not to' and the simple form: told us not to share.",
+   "wrong": {
+    "B": "'don't' keeps the trainer's exact words. In a report, use 'not to'.",
+    "C": "'no' can't make an action negative here. After 'told' us, say 'not to share'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "The app says that your order ___ on its way right now.",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": "B",
+   "why": "'Says' is in the present, so nothing moves back. 'Right now' also needs the present: is.",
+   "wrong": {
+    "A": "'was' moves back to the past, but 'says' is present and 'right now' is 'now'. Keep 'is'.",
+    "C": "'were' is for more than one, and it is past. Your order is one thing: is."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Aarav said that he will update the software the next day.",
+   "options": [
+    "said",
+    "will",
+    "software",
+    "next"
+   ],
+   "answer": "B",
+   "why": "'Said' is past and 'the next day' looks back from then, so 'will' moves back to 'would': he would update.",
+   "wrong": {
+    "A": "'said' is right: no person follows it. Look at the word before update.",
+    "C": "'software' is fine: it is what he would update. Check the word after he.",
+    "D": "'next' is fine: tomorrow becomes 'the next day' in a report. Look at the word after he."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR manager ___ me that I was selected.",
+   "options": [
+    "told",
+    "said",
+    "asked"
+   ],
+   "answer": "A",
+   "why": "A person (me) comes right after the blank, so we use 'told': told me that I was selected.",
+   "wrong": {
+    "B": "'said' doesn't take a person straight after it. Say 'said' that, or 'told' me that.",
+    "C": "'asked' reports a question, but this is news. For news to a person, use 'told'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The recruiter said, 'We are hiring ten freshers this year.' → She said that they ___ hiring freshers that year.",
+   "options": [
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'this year' became 'that year', so 'are' moves back to 'were': they were hiring.",
+   "wrong": {
+    "A": "'are' keeps the present, but 'said' and 'that year' put the report in the past. Use 'were'.",
+    "B": "'was' is for one person or thing. They means more than one, so use 'were'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The receptionist asked me ___ in the waiting room.",
+   "options": [
+    "wait",
+    "to wait",
+    "waiting"
+   ],
+   "answer": "B",
+   "why": "A request is reported with 'asked', the person (me), then to and the simple form: 'to wait'.",
+   "wrong": {
+    "A": "'wait' without 'to' can't follow 'asked' me. Add 'to': 'asked me to wait'.",
+    "C": "'waiting' doesn't fit after 'asked' me. A request needs 'to' and the simple form."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The interviewer asked me, 'Why do you want the job?'",
+   "options": [
+    "The interviewer asked me why I wanted the job.",
+    "The interviewer asked me why did I want the job.",
+    "The interviewer asked me why do I want the job.",
+    "The interviewer told me why I wanted the job."
+   ],
+   "answer": "A",
+   "why": "A reported question keeps normal order with no 'do' or 'did': 'why I wanted'. Want moves back to wanted.",
+   "wrong": {
+    "B": "'did I want' keeps the question order. In a report, say 'why I wanted'.",
+    "C": "'do I want' is still the question order. In a report, drop 'do': 'why I wanted'.",
+    "D": "'told me why' would mean she explained the reason to me. A question needs 'asked'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Kavya said, 'I will send my résumé tomorrow.' → She said that she would send ___ résumé the next day.",
+   "options": [
+    "her",
+    "my",
+    "his"
+   ],
+   "answer": "A",
+   "why": "In the report, Kavya is she, so 'my' becomes 'her': she would send her résumé.",
+   "wrong": {
+    "B": "'my' would mean the reporter's résumé. Kavya was talking about her own: her.",
+    "C": "'his' is for a man or boy. Kavya is a woman, so use her."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Sneha said me that the interview was at ten.",
+   "options": [
+    "Sneha",
+    "said",
+    "interview",
+    "ten"
+   ],
+   "answer": "B",
+   "why": "'Said' doesn't take a person straight after it. With me, use 'told': Sneha told me that...",
+   "wrong": {
+    "A": "'Sneha' is fine: she is the one who spoke. Look at the word after her.",
+    "C": "'interview' is fine: it is what she talked about. Check the word before me.",
+    "D": "'ten' is fine: it gives the time. Look at the reporting word before me."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Joseph said, 'I worked at a call centre for two years.' → He said that he ___ there for two years.",
+   "options": [
+    "has worked",
+    "had worked",
+    "have worked"
+   ],
+   "answer": "B",
+   "why": "Something already past moves one step further back after 'said': 'worked becomes had worked'.",
+   "wrong": {
+    "A": "'has worked' doesn't fit a past report. A past action moves back to 'had worked'.",
+    "C": "'have worked' doesn't go with he, and 'said' moves it back. Use 'had worked'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which sentence reports this correctly? The HR manager said to me, 'Bring your documents.'",
+   "options": [
+    "The HR manager told me bring your documents.",
+    "The HR manager said me to bring my documents.",
+    "The HR manager told me that bring my documents.",
+    "The HR manager told me to bring my documents."
+   ],
+   "answer": "D",
+   "why": "An instruction is reported with 'told', the person, then to: 'told me to bring'. Your becomes 'my'.",
+   "wrong": {
+    "A": "'bring your' is missing to, and your should become 'my', because I am reporting.",
+    "B": "'said me' doesn't work: said takes no person. Use 'told' me to.",
+    "C": "'that bring' doesn't work for an instruction. Use 'to': 'told me to bring'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Our teacher ___ that the Moon has no light of its own.",
+   "options": [
+    "told",
+    "talked",
+    "said"
+   ],
+   "answer": "C",
+   "why": "No person comes after the blank, only that, so we use 'said'. A fact that is always true can stay in the present.",
+   "wrong": {
+    "A": "'told' needs a person after it ('told us that'). Here there is none, so use 'said'.",
+    "B": "'talked' doesn't report someone's words with 'that'. Use 'said' that."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Ananya said, 'The experiment is working now.' → Ananya said that the experiment ___ working then.",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": "A",
+   "why": "'Said' is past and 'now' became 'then', so 'is working' moves back to 'was working'.",
+   "wrong": {
+    "B": "'is' keeps the present, but 'said' and then put the report in the past. Use 'was'.",
+    "C": "'were' is for more than one. The experiment is one thing, so use 'was'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The lab assistant told us ___ the chemicals.",
+   "options": [
+    "don't touch",
+    "not to touch",
+    "not touching"
+   ],
+   "answer": "B",
+   "why": "A 'don't' instruction is reported with 'not to' and the simple form: told us not to touch.",
+   "wrong": {
+    "A": "'don't touch' keeps the exact words. In a report, use 'not to touch'.",
+    "C": "'not touching' doesn't fit after 'told' us. Use 'not to and' the simple form."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "The scientist asked the students ___ they had seen a comet.",
+   "options": [
+    "that",
+    "what",
+    "whether"
+   ],
+   "answer": "C",
+   "why": "This reports a yes/no question, so it needs 'whether' (or if) before they 'had seen'.",
+   "wrong": {
+    "A": "'that' is for reporting statements. A yes/no question needs 'whether' or if.",
+    "B": "'what' would ask for a thing, but this question has a yes or no answer. Use 'whether'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The ISRO scientist said that the rocket would launch the next morning.",
+    "The ISRO scientist said that the rocket will launch the next morning.",
+    "The ISRO scientist told that the rocket would launch the next morning.",
+    "The ISRO scientist said that the rocket would launched the next morning."
+   ],
+   "answer": "A",
+   "why": "'Said' is past and 'the next morning' looks back from then, so 'will' becomes 'would', then the simple form: 'launch'.",
+   "wrong": {
+    "B": "'will' looks forward from 'now', but 'the next morning' shows a report about the past. Use 'would'.",
+    "C": "'told' needs a person after it ('told us'). Without one, use 'said'.",
+    "D": "After 'would', the action word stays simple: 'would launch', not 'would launched'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Imran said, 'I saw the eclipse yesterday.' → Imran said that he had seen the eclipse ___.",
+   "options": [
+    "the day before",
+    "the next day",
+    "tomorrow"
+   ],
+   "answer": "A",
+   "why": "'Had seen' points to a time before he 'spoke', so 'yesterday' becomes 'the day before'.",
+   "wrong": {
+    "B": "'the next day' comes from 'tomorrow', but Imran said 'yesterday'.",
+    "C": "'tomorrow' is the future, but 'had seen' is about the past. 'Yesterday' becomes 'the day before'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? Tenzin asked the teacher where do the stars go in the day.",
+   "options": [
+    "Tenzin",
+    "asked",
+    "do",
+    "stars"
+   ],
+   "answer": "C",
+   "why": "A reported question has normal order with no 'do': asked where the stars go in the day.",
+   "wrong": {
+    "A": "'Tenzin' is fine: he is the one who asked. Look inside the question part.",
+    "B": "'asked' is right for a question. Check the word after where.",
+    "D": "'stars' is fine: more than one star. Look at the word right after where."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "The scientist said, 'We have found water on the Moon.' → She said that they ___ water on the Moon.",
+   "options": [
+    "has found",
+    "had found",
+    "had find"
+   ],
+   "answer": "B",
+   "why": "'Said' is past, so we 'have found' moves one step back: they 'had found' water on the Moon.",
+   "wrong": {
+    "A": "'has' is for he, she, it, and it stays in the present. After 'said', use 'had found'.",
+    "C": "After 'had', use the third form: 'had found', not 'had find'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The coach ___ us that the match would start at nine.",
+   "options": [
+    "said",
+    "spoke",
+    "told"
+   ],
+   "answer": "C",
+   "why": "A person (us) comes right after the blank, so we use 'told': told us that the match would start.",
+   "wrong": {
+    "A": "'said' doesn't take a person straight after it. Use 'said' that, or 'told' us that.",
+    "B": "'spoke' needs 'to' before a person and doesn't report words with 'that'. Use 'told' us."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The bowler said, 'I am tired after ten overs today.' → He said that he ___ tired after ten overs that day.",
+   "options": [
+    "is",
+    "were",
+    "was"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'today' became 'that day', so 'am' moves back to 'was': he was tired.",
+   "wrong": {
+    "A": "'is' keeps the present, but 'said' and 'that day' put the report in the past. Use 'was'.",
+    "B": "'were' is for you, we, they. The bowler is one person, so 'am' becomes 'was'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The captain told the fielders ___ closer.",
+   "options": [
+    "move",
+    "to move",
+    "moving"
+   ],
+   "answer": "B",
+   "why": "An instruction is reported with 'told', the people (the fielders), then to and the simple form: 'to move'.",
+   "wrong": {
+    "A": "'move' without 'to' can't follow 'told' the fielders. Add 'to': 'to move'.",
+    "C": "'moving' doesn't fit after 'told' the fielders. Use 'to' and the simple form."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The reporter asked the captain, 'Why did you bowl first?'",
+   "options": [
+    "The reporter asked the captain why did he bowl first.",
+    "The reporter asked the captain why he did bowl first.",
+    "The reporter asked the captain that why he had bowled first.",
+    "The reporter asked the captain why he had bowled first."
+   ],
+   "answer": "D",
+   "why": "A reported question has normal order with no 'did'. Bowled moves back to 'had bowled': 'why he had bowled'.",
+   "wrong": {
+    "A": "'did he bowl' keeps the question order. In a report, say 'why he had bowled'.",
+    "B": "'he did bowl' sounds like insisting. Drop did and move back: he 'had bowled'.",
+    "C": "'that' doesn't go before a question word. Just say 'asked' the captain why."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The captain told the bowlers don't bowl short balls.",
+   "options": [
+    "captain",
+    "told",
+    "don't",
+    "short"
+   ],
+   "answer": "C",
+   "why": "A 'don't' instruction is reported with 'not to': told the bowlers not to bowl short balls.",
+   "wrong": {
+    "A": "'captain' is fine: he gave the instruction. Look at the word after bowlers.",
+    "B": "'told' is right: people (the bowlers) come after it. Check the word after bowlers.",
+    "D": "'short' is fine: it says which balls. Look at the word after bowlers."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The selector told that Arjun would play in the next match.",
+   "options": [
+    "selector",
+    "told",
+    "would",
+    "next"
+   ],
+   "answer": "B",
+   "why": "'Told' needs a person after it. With no person here, use 'said': The selector said that...",
+   "wrong": {
+    "A": "'selector' is fine: he is the one who spoke. Look at the reporting word.",
+    "C": "'would' is right: will moves back after a past report. Check the word before 'that'.",
+    "D": "'next' is fine: it tells which match. Look at the reporting word."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Our captain says that the pitch ___ dry today.",
+   "options": [
+    "is",
+    "was",
+    "were"
+   ],
+   "answer": "A",
+   "why": "'Says' is in the present, so nothing moves back, and 'today' is still 'today': the pitch is dry.",
+   "wrong": {
+    "B": "'was' moves back to the past, but 'says' is present and 'today' is 'now'. Keep 'is'.",
+    "C": "'were' is for more than one and 'is' past. The pitch is one thing: is."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the indirect speech: The coach said to Meera, 'Are you ready to bat?'",
+   "options": [
+    "The coach asked Meera if she was ready to bat.",
+    "The coach asked Meera was she ready to bat.",
+    "The coach said Meera if she was ready to bat.",
+    "The coach asked Meera that she was ready to bat."
+   ],
+   "answer": "A",
+   "why": "A question is reported with 'asked', then if, then normal order: if she was ready to bat.",
+   "wrong": {
+    "B": "'was she ready' keeps the question order. Add 'if' and say 'she was ready'.",
+    "C": "'said Meera' doesn't work: said takes no person, and a question needs asked.",
+    "D": "'that' is for statements. A yes/no question needs 'if', then 'she was ready'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "My roommate said, 'I have an exam today.' → She said that she ___ an exam that day.",
+   "options": [
+    "has",
+    "have",
+    "had"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'today' became 'that day', so 'have' moves back to 'had': she had an exam.",
+   "wrong": {
+    "A": "'has' keeps the present, but 'said' and 'that day' put the report in the past. Use 'had'.",
+    "B": "'have' goes with I, you, we, they, and it is present. In the report, use 'had'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Our professor ___ that the results were out.",
+   "options": [
+    "said",
+    "told",
+    "asked"
+   ],
+   "answer": "A",
+   "why": "No person comes after the blank, only that, so we use 'said': Our professor said that...",
+   "wrong": {
+    "B": "'told' needs a person after it ('told us that'). Here there is none, so use 'said'.",
+    "C": "'asked' reports a question, but this is news. For news with no person, use 'said'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? Our professor said us that the exam was postponed.",
+   "options": [
+    "professor",
+    "said",
+    "exam",
+    "postponed"
+   ],
+   "answer": "B",
+   "why": "'Said' doesn't take a person straight after it. With us, use 'told': Our professor told us that...",
+   "wrong": {
+    "A": "'professor' is fine: he gave the news. Look at the reporting word after him.",
+    "C": "'exam' is fine: it is what he talked about. Check the word before us.",
+    "D": "'postponed' is fine: it means the exam was moved later. Look at the word before us."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: Priya asked me, 'Did you finish the assignment?'",
+   "options": [
+    "Priya asked me did I finish the assignment.",
+    "Priya asked me if had I finished the assignment.",
+    "Priya asked me that I had finished the assignment.",
+    "Priya asked me if I had finished the assignment."
+   ],
+   "answer": "D",
+   "why": "A yes/no question is reported with 'if' and normal order. Did finish moves back to 'had finished'.",
+   "wrong": {
+    "A": "'did I finish' keeps the question order. Use 'if', then 'I had finished'.",
+    "B": "'if had I' keeps the question order. After 'if', put the person first: 'if I had'.",
+    "C": "'that' is for statements. A yes/no question needs 'if'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "The new student asked me where ___.",
+   "options": [
+    "was the canteen",
+    "the canteen was",
+    "is the canteen"
+   ],
+   "answer": "B",
+   "why": "A reported question uses normal order, the place first and then was: 'where the canteen was'.",
+   "wrong": {
+    "A": "'was the canteen' keeps the question order. In a report, put the canteen first.",
+    "C": "'is the canteen' is the question order. In a report, say 'where the canteen was'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ravi said that he can't come to the fest the next day.",
+   "options": [
+    "Ravi",
+    "said",
+    "can't",
+    "fest"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'the next day' looks back from then, so 'can't' moves back to 'couldn't'.",
+   "wrong": {
+    "A": "'Ravi' is fine: he is the one who spoke. Look at the action word after he.",
+    "B": "'said' is right: no person follows it. Check the word after he.",
+    "D": "'fest' is fine: it is where he couldn't go. Look at the word after he."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the indirect speech: Fatima said to me, 'Please lend me your notes.'",
+   "options": [
+    "Fatima said me to lend her my notes.",
+    "Fatima asked me please lend her my notes.",
+    "Fatima asked me to lend me my notes.",
+    "Fatima asked me to lend her my notes."
+   ],
+   "answer": "D",
+   "why": "A request with 'please' is reported with 'asked', the person, then to. Fatima's me becomes 'her', and 'your' becomes 'my'.",
+   "wrong": {
+    "A": "'said me' doesn't work: said takes no person. A request uses 'asked' me to.",
+    "B": "'please' drops out in a report, and a request needs 'to': 'asked me to lend'.",
+    "C": "'lend me' would mean lending to yourself. Fatima wanted the notes, so say lend her."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Arjun told me that he has lost his ID card the day before.",
+    "Arjun told me that he had lost his ID card the day before.",
+    "Arjun told that he had lost his ID card the day before.",
+    "Arjun told me that he had lose his ID card the day before."
+   ],
+   "answer": "B",
+   "why": "'Told' has a person (me), lost moves back to 'had lost', and 'yesterday' has become 'the day before'.",
+   "wrong": {
+    "A": "'has lost' doesn't fit a past report or a finished time like the day before. Use 'had lost'.",
+    "C": "'told' needs a person after it ('told me'). Without one, use 'said'.",
+    "D": "After 'had', use the third form: 'had lost', not 'had lose'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "My manager said, 'The meeting is at 3 today.' → She said that the meeting ___ at 3 that day.",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": "A",
+   "why": "'Said' is past and 'today' became 'that day', so 'is' moves back to 'was': the meeting was at 3.",
+   "wrong": {
+    "B": "'is' keeps the present, but 'said' and 'that day' put the report in the past. Use 'was'.",
+    "C": "'were' is for more than one. The meeting is one thing, so 'is' becomes 'was'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Neha ___ her boss that she needed two days' leave.",
+   "options": [
+    "said",
+    "asked",
+    "told"
+   ],
+   "answer": "C",
+   "why": "A person (her boss) comes right after the blank, so we use 'told': told her boss that...",
+   "wrong": {
+    "A": "'said' doesn't take a person straight after it. Use 'said' to her boss, or 'told' her boss.",
+    "B": "'asked' is for questions and requests, not for giving news with 'that'. Use 'told'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? The team leader asked us to sending the report by Friday.",
+   "options": [
+    "leader",
+    "asked",
+    "sending",
+    "Friday"
+   ],
+   "answer": "C",
+   "why": "After 'to', the action word stays in its simple form: asked us to send the report.",
+   "wrong": {
+    "A": "'leader' is fine: the team leader made the request. Look at the word after 'to'.",
+    "B": "'asked' is right for a request with 'to'. Check the word after 'to'.",
+    "D": "'Friday' is fine: it gives the deadline. Look at the action word after 'to'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The email says that the office ___ closed tomorrow.",
+   "options": [
+    "would be",
+    "will be",
+    "was"
+   ],
+   "answer": "B",
+   "why": "'Says' is in the present, so nothing moves back. 'Tomorrow' is still in the future: 'will be'.",
+   "wrong": {
+    "A": "'would' is for a past report with 'said'. With 'says', keep 'will'.",
+    "C": "'was' is past, but 'tomorrow' is in the future. With 'says', keep 'will' be."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: My boss asked me, 'When will you finish the slides?'",
+   "options": [
+    "My boss asked me when I would finish the slides.",
+    "My boss asked me when would I finish the slides.",
+    "My boss asked me when will I finish the slides.",
+    "My boss told me when I would finish the slides."
+   ],
+   "answer": "A",
+   "why": "A reported question has normal order, the person before would: 'when I would finish'. 'Will' moves back to 'would'.",
+   "wrong": {
+    "B": "'would I finish' keeps the question order. In a report, say 'when I would finish'.",
+    "C": "'will I finish' keeps the question order and the present. Say 'when I would finish'.",
+    "D": "'told me when' would mean he gave me the date. A question needs 'asked'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Priya asked me that I had sent the invoice or not.",
+   "options": [
+    "Priya",
+    "asked",
+    "that",
+    "invoice"
+   ],
+   "answer": "C",
+   "why": "'Or not' shows a yes/no question, so it needs 'whether', not 'that': asked me whether I had sent it.",
+   "wrong": {
+    "A": "'Priya' is fine: she is the one who asked. Look at the word after me.",
+    "B": "'asked' is right: 'or not' shows a question. Check the word after me.",
+    "D": "'invoice' is fine: it is what she asked about. Look at the word after me."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "The client said, 'We haven't received the payment.' → The client said that they ___ received the payment.",
+   "options": [
+    "hasn't",
+    "didn't",
+    "hadn't"
+   ],
+   "answer": "C",
+   "why": "'Said' is past, so 'haven't received' moves back to 'hadn't received'.",
+   "wrong": {
+    "A": "'hasn't' is for he, she, it, and it stays in the present. After 'said', use 'hadn't'.",
+    "B": "'didn't received' marks the past twice. Here 'haven't received' moves back to 'hadn't received'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sentence reports this correctly? Ms Rao said to the team, 'Don't leave before six.'",
+   "options": [
+    "Ms Rao told the team don't leave before six.",
+    "Ms Rao told the team not to leave before six.",
+    "Ms Rao said the team not to leave before six.",
+    "Ms Rao told the team to not leaving before six."
+   ],
+   "answer": "B",
+   "why": "A 'don't' instruction is reported with 'told', the people, then 'not to': told the team not to leave.",
+   "wrong": {
+    "A": "'don't leave' keeps her exact words. In a report, use 'not to leave'.",
+    "C": "'said the team' doesn't work: said takes no person. Use 'told' the team.",
+    "D": "After 'to', use the simple form (leave), not the -ing form. Put not first: 'not to leave'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The actor said, 'I am very nervous today.' → The actor said that he ___ very nervous that day.",
+   "options": [
+    "is",
+    "was",
+    "am"
+   ],
+   "answer": "B",
+   "why": "'Said' is past and 'today' became 'that day', so 'am' moves back to 'was': he was nervous.",
+   "wrong": {
+    "A": "'is' keeps the present, but 'said' and 'that day' put the report in the past. Use 'was'.",
+    "C": "'am' goes only with I. In the report, the actor is he, and 'am' becomes 'was'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Ananya ___ that the film was too long.",
+   "options": [
+    "said",
+    "told",
+    "talked"
+   ],
+   "answer": "A",
+   "why": "No person comes after the blank, only that, so we use 'said': Ananya said that the film was too long.",
+   "wrong": {
+    "B": "'told' needs a person after it ('told me that'). Here there is none, so use 'said'.",
+    "C": "'talked' doesn't report someone's words with 'that'. Use 'said' that."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The director told the actors ___ their lines again.",
+   "options": [
+    "practise",
+    "practising",
+    "to practise"
+   ],
+   "answer": "C",
+   "why": "An instruction is reported with 'told', the people (the actors), then to and the simple form: 'to practise'.",
+   "wrong": {
+    "A": "'practise' without 'to' can't follow 'told' the actors. Add 'to': 'to practise'.",
+    "B": "'practising' doesn't fit after 'told' the actors. Use 'to' and the simple form."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My friend asked me ___ I had watched the new web series.",
+   "options": [
+    "whether",
+    "that",
+    "which"
+   ],
+   "answer": "A",
+   "why": "This reports a yes/no question, so it needs 'whether' (or if) before I 'had watched'.",
+   "wrong": {
+    "B": "'that' is for reporting statements. A yes/no question needs 'whether' or if.",
+    "C": "'which' would ask me to choose one, but this question has a yes or no answer. Use 'whether'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The singer said, 'I will sing my new song tonight.'",
+   "options": [
+    "The singer said that I would sing my new song that night.",
+    "The singer told that she would sing her new song that night.",
+    "The singer said that she would sang her new song that night.",
+    "The singer said that she would sing her new song that night."
+   ],
+   "answer": "D",
+   "why": "'Will' becomes 'would', I and 'my' become 'she' and her, and 'tonight' becomes 'that night'.",
+   "wrong": {
+    "A": "'I' and 'my' would mean the reporter is singing. The singer was talking about herself.",
+    "B": "'told' needs a person after it ('told us'). Without one, use 'said'.",
+    "C": "After 'would', the action word stays simple: 'would sing', not 'would sang'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Sana told me that she can't come to the movie that evening.",
+   "options": [
+    "Sana",
+    "told",
+    "can't",
+    "evening"
+   ],
+   "answer": "C",
+   "why": "'Told' is past and 'that evening' looks back from then, so 'can't' moves back to 'couldn't'.",
+   "wrong": {
+    "A": "'Sana' is fine: she is the one who spoke. Look at the word after she.",
+    "B": "'told' is right: a person (me) comes after it. Check the word after she.",
+    "D": "'evening' is fine: 'that evening' is the reported time. Look at the word after she."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the direct speech: Kiran said that she had seen the film twice.",
+   "options": [
+    "Kiran said, 'I have seen the film twice.'",
+    "Kiran said, 'She has seen the film twice.'",
+    "Kiran said, 'I had see the film twice.'",
+    "Kiran said, 'I will see the film twice.'"
+   ],
+   "answer": "A",
+   "why": "In her own words Kiran says 'I', and 'had seen' in the report comes from 'have seen'.",
+   "wrong": {
+    "B": "'She' would mean Kiran is talking about someone else. In her own words she says 'I'.",
+    "C": "'had see' uses the simple form after 'had'. Her own words were 'I have seen'.",
+    "D": "'will see' is the future, but 'had seen' shows it already happened."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence reports a question?",
+   "options": [
+    "Imran said that the show was boring.",
+    "Imran asked us if the show was boring.",
+    "Imran told us to watch the show."
+   ],
+   "answer": "B",
+   "why": "'Asked' with 'if' reports a yes/no question: Imran wanted to know whether the show was boring.",
+   "wrong": {
+    "A": "'said that' reports a statement: Imran gave his opinion, he didn't ask.",
+    "C": "'told us to' reports an instruction: Imran wanted us to do something."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The TC said, 'Your ticket is not valid today.' → The TC said that my ticket ___ not valid that day.",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": "A",
+   "why": "'Said' is past and 'today' became 'that day', so 'is' moves back to 'was': my ticket was not valid.",
+   "wrong": {
+    "B": "'is' keeps the present, but 'said' and 'that day' put the report in the past. Use 'was'.",
+    "C": "'were' is for more than one. My ticket is one thing, so 'is' becomes 'was'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The hotel manager ___ us that breakfast was free.",
+   "options": [
+    "said",
+    "told",
+    "spoke"
+   ],
+   "answer": "B",
+   "why": "A person (us) comes right after the blank, so we use 'told': told us that breakfast was free.",
+   "wrong": {
+    "A": "'said' doesn't take a person straight after it. Use 'said' that, or 'told' us that.",
+    "C": "'spoke' needs 'to' before a person and doesn't report words with 'that'. Use 'told' us."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The driver asked us ___ our seat belts.",
+   "options": [
+    "wear",
+    "wearing",
+    "to wear"
+   ],
+   "answer": "C",
+   "why": "A request is reported with 'asked', the people (us), then to and the simple form: 'to wear'.",
+   "wrong": {
+    "A": "'wear' without 'to' can't follow 'asked' us. Add 'to': 'asked us to wear'.",
+    "B": "'wearing' doesn't fit after 'asked' us. A request needs 'to' and the simple form."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "A tourist asked me how far ___.",
+   "options": [
+    "was the station",
+    "is the station",
+    "the station was"
+   ],
+   "answer": "C",
+   "why": "A reported question uses normal order, the place first and then was: how far the station was.",
+   "wrong": {
+    "A": "'was the station' keeps the question order. In a report, put the station first.",
+    "B": "'is the station' is the question order. In a report, say 'how far the station was'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: Father said, 'We will leave for Manali tomorrow.'",
+   "options": [
+    "Father said that we will leave for Manali the next day.",
+    "Father said that we would leave for Manali the next day.",
+    "Father told that we would leave for Manali the next day.",
+    "Father said that we would left for Manali the next day."
+   ],
+   "answer": "B",
+   "why": "'Will' moves back to 'would', then the simple form leave, and 'tomorrow' becomes 'the next day'.",
+   "wrong": {
+    "A": "'will' looks forward from 'now', but 'the next day' shows a report about the past. Use 'would'.",
+    "C": "'told' needs a person after it ('told us'). Without one, use 'said'.",
+    "D": "After 'would', the action word stays simple: 'would leave', not 'would left'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? The guide told us not to touched the old paintings.",
+   "options": [
+    "guide",
+    "told",
+    "not",
+    "touched"
+   ],
+   "answer": "D",
+   "why": "After 'not to', the action word stays in its simple form: told us not to touch.",
+   "wrong": {
+    "A": "'guide' is fine: he gave the instruction. Look at the action word after 'to'.",
+    "B": "'told' is right: it has a person after it (us). Check the word after 'to'.",
+    "C": "'not to' is right for a 'don't' instruction. Look at the word after it."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "The airline staff asked Joseph ___ any liquids in his bag.",
+   "options": [
+    "had he",
+    "whether he had",
+    "did he have"
+   ],
+   "answer": "B",
+   "why": "A reported yes/no question uses 'whether' or if, then normal order: whether he had any liquids.",
+   "wrong": {
+    "A": "'had he' keeps the question order. Start with 'whether', then 'he had'.",
+    "C": "'did he have' is the question order. In a report, say 'whether he had'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which is the direct speech? The ticket clerk told me that the train was running late.",
+   "options": [
+    "The ticket clerk said to me, 'The train is running late.'",
+    "The ticket clerk said to me, 'The train will be running late.'",
+    "The ticket clerk asked me, 'Is the train running late?'"
+   ],
+   "answer": "A",
+   "why": "'Was running' in the report comes from 'is running' in his own words, and 'told' me becomes 'said' to me.",
+   "wrong": {
+    "B": "'will be running' is the future. 'Was running' in the report comes from 'is running'.",
+    "C": "'asked' and a question mark mean he 'asked'. The report 'says' he 'told' me, a statement."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The shopkeeper said, 'The offer ends today.' → He said that the offer ___ that day.",
+   "options": [
+    "ends",
+    "ended",
+    "ending"
+   ],
+   "answer": "B",
+   "why": "'Said' is past and 'today' became 'that day', so ends moves back to ended.",
+   "wrong": {
+    "A": "'ends' keeps the present, but 'said' and 'that day' put the report in the past. Use ended.",
+    "C": "'ending' needs was before it. Alone it can't be the action word."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My sister ___ that she had saved ₹2,000 for Diwali.",
+   "options": [
+    "said",
+    "told",
+    "talked"
+   ],
+   "answer": "A",
+   "why": "No person comes after the blank, only that, so we use 'said': My sister said that...",
+   "wrong": {
+    "B": "'told' needs a person after it ('told me that'). Here there is none, so use 'said'.",
+    "C": "'talked' doesn't report someone's words with 'that'. Use 'said' that."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Papa told me ___ money on junk food.",
+   "options": [
+    "don't waste",
+    "not wasting",
+    "not to waste"
+   ],
+   "answer": "C",
+   "why": "A 'don't' instruction is reported with 'not to' and the simple form: told me not to waste.",
+   "wrong": {
+    "A": "'don't waste' keeps Papa's exact words. In a report, use 'not to waste'.",
+    "B": "'not wasting' doesn't fit after 'told' me. Use 'not to and' the simple form."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: Ravi asked the seller, 'How much does this bag cost?'",
+   "options": [
+    "Ravi asked the seller how much that bag cost.",
+    "Ravi asked the seller how much did that bag cost.",
+    "Ravi asked the seller how much does that bag cost.",
+    "Ravi asked the seller that how much that bag cost."
+   ],
+   "answer": "A",
+   "why": "A reported question drops 'does' and uses normal order: how much that bag cost. This becomes that.",
+   "wrong": {
+    "B": "'did that bag cost' keeps the question order. In a report, drop 'did': how much that bag cost.",
+    "C": "'does that bag cost' is still a question. Drop does and move back: that bag cost.",
+    "D": "'that' doesn't go before a question word. Just say 'asked' the seller how much."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The cashier said that the ATM is not working that afternoon.",
+   "options": [
+    "cashier",
+    "said",
+    "is",
+    "afternoon"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'that afternoon' looks back from then, so 'is' moves back to 'was': 'was not working'.",
+   "wrong": {
+    "A": "'cashier' is fine: she gave the news. Look at the word after ATM.",
+    "B": "'said' is right: no person comes after it. Check the word after ATM.",
+    "D": "'afternoon' is fine: 'that afternoon' is the reported time. Look at the word after ATM."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Imran told me that he has lost his wallet the day before.",
+   "options": [
+    "Imran",
+    "told",
+    "has",
+    "wallet"
+   ],
+   "answer": "C",
+   "why": "'The day before' is a finished time in a past report, so 'has lost' moves back to 'had lost'.",
+   "wrong": {
+    "A": "'Imran' is fine: he is the one who spoke. Look at the word after he.",
+    "B": "'told' is right: a person (me) comes after it. Check the word after he.",
+    "D": "'wallet' is fine: it is what he lost. Look at the word after he."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Mummy says that onions ___ cheaper at the mandi these days.",
+   "options": [
+    "are",
+    "were",
+    "was"
+   ],
+   "answer": "A",
+   "why": "'Says' is in the present and 'these days' means 'now', so nothing moves back: onions are cheaper.",
+   "wrong": {
+    "B": "'were' moves back to the past, but 'says' is present and 'these days' means 'now'.",
+    "C": "'was' is for one thing and 'is' past. Onions are more than one, and it's 'now': are."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Raju said to me, 'I will return your money.' → Raju told me that he would return ___ money.",
+   "options": [
+    "your",
+    "his",
+    "my"
+   ],
+   "answer": "C",
+   "why": "Raju 'said' your to me, so in my report it becomes 'my': he would return my money.",
+   "wrong": {
+    "A": "'your' would mean the money of the person I'm talking to 'now'. It was my money.",
+    "B": "'his' would mean Raju's own money. He was returning mine: my money."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor said, 'You are fine now.' → The doctor said that I ___ fine then.",
+   "options": [
+    "were",
+    "was",
+    "am"
+   ],
+   "answer": "B",
+   "why": "You becomes 'I' in my report, and the action word moves back. With I, use 'was': I was fine then.",
+   "wrong": {
+    "A": "'were' goes with you, we, they. In the report the person is I, so use 'was'.",
+    "C": "'am' keeps the present, but 'said' and then put the report in the past. Use 'was'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "My gym trainer ___ that I needed more sleep.",
+   "options": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "answer": "B",
+   "why": "No person comes after the blank, only that, so we use 'said': My trainer said that...",
+   "wrong": {
+    "A": "'told' needs a person after it ('told me that'). Here there is none, so use 'said'.",
+    "C": "'spoke' doesn't report someone's words with 'that'. Use 'said' that."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "The doctor told me ___ more water.",
+   "options": [
+    "to drink",
+    "drink",
+    "drinking"
+   ],
+   "answer": "A",
+   "why": "Advice or an instruction is reported with 'told', the person (me), then to and the simple form: 'to drink'.",
+   "wrong": {
+    "B": "'drink' without 'to' can't follow 'told' me. Add 'to': 'told me to drink'.",
+    "C": "'drinking' doesn't fit after 'told' me. Advice like this needs 'to' and the simple form."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The nurse asked me, 'Do you have a fever?'",
+   "options": [
+    "The nurse asked me do I have a fever.",
+    "The nurse asked me if did I have a fever.",
+    "The nurse told me if I had a fever.",
+    "The nurse asked me if I had a fever."
+   ],
+   "answer": "D",
+   "why": "A yes/no question is reported with 'if' and normal order, without do: if I had a fever.",
+   "wrong": {
+    "A": "'do I have' keeps the question order. Use 'if', then 'I had'.",
+    "B": "'if did I' keeps the question order. Drop did: if I had a fever.",
+    "C": "'told me if' doesn't report a question. Use 'asked'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? My trainer said that I will feel better the following week.",
+   "options": [
+    "trainer",
+    "said",
+    "will",
+    "week"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'the following week' looks back from then, so 'will' moves back to 'would'.",
+   "wrong": {
+    "A": "'trainer' is fine: he gave the advice. Look at the word after I.",
+    "B": "'said' is right: no person comes after it. Check the word after I.",
+    "D": "'week' is fine: next week becomes the following week. Look at the word after I."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? The doctor asked me how did I hurt my knee.",
+   "options": [
+    "doctor",
+    "asked",
+    "did",
+    "knee"
+   ],
+   "answer": "C",
+   "why": "A reported question has normal order with no 'did': asked me how I hurt (or 'had' hurt) my knee.",
+   "wrong": {
+    "A": "'doctor' is fine: she is the one who asked. Look at the word after how.",
+    "B": "'asked' is right for a question. Check the word after how.",
+    "D": "'knee' is fine: it is what got hurt. Look at the word right after how."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Grandpa said, 'I can't climb stairs now.' → Grandpa said that he ___ climb stairs then.",
+   "options": [
+    "can't",
+    "didn't",
+    "couldn't"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'now' became 'then', so 'can't' moves back to 'couldn't'.",
+   "wrong": {
+    "A": "'can't' keeps the present, but 'said' and then put the report in the past. Use 'couldn't'.",
+    "B": "'didn't climb' would mean he did not 'do' it. Grandpa 'talked' about ability: 'couldn't'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the indirect speech: Meena said to her son, 'Please go to bed early.'",
+   "options": [
+    "Meena asked her son to go to bed early.",
+    "Meena asked her son please go to bed early.",
+    "Meena said her son to go to bed early.",
+    "Meena asked her son going to bed early."
+   ],
+   "answer": "A",
+   "why": "A request with 'please' is reported with 'asked', the person, then to: asked her son to go.",
+   "wrong": {
+    "B": "'please' drops out in a report, and a request needs 'to': asked her son to go.",
+    "C": "'said her son' doesn't work: said takes no person. Use 'asked' or 'told'.",
+    "D": "'going' doesn't fit after 'asked' her son. Use 'to' and the simple form: 'to go'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The farmer said, 'My cows are hungry now.' → He said that his cows ___ hungry then.",
+   "options": [
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'now' became 'then', so 'are' moves back to 'were': his cows were hungry.",
+   "wrong": {
+    "A": "'are' keeps the present, but 'said' and then put the report in the past. Use 'were'.",
+    "B": "'was' is for one animal or thing. Cows are more than one, so use 'were'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The sarpanch ___ the villagers that the new road was ready.",
+   "options": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "answer": "A",
+   "why": "People (the villagers) come right after the blank, so we use 'told': told the villagers that...",
+   "wrong": {
+    "B": "'said' doesn't take a person straight after it. Use 'said' that, or 'told' the villagers that.",
+    "C": "'spoke' needs 'to' before people and doesn't report words with 'that'. Use 'told'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Grandma told me ___ the cows before sunset.",
+   "options": [
+    "feed",
+    "to feed",
+    "feeding"
+   ],
+   "answer": "B",
+   "why": "An instruction is reported with 'told', the person (me), then to and the simple form: 'to feed'.",
+   "wrong": {
+    "A": "'feed' without 'to' can't follow 'told' me. Add 'to': 'told me to feed'.",
+    "C": "'feeding' doesn't fit after 'told' me. An instruction needs 'to' and the simple form."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The old farmer said, 'It will rain tomorrow.' → He said that it ___ rain the next day.",
+   "options": [
+    "will",
+    "can",
+    "would"
+   ],
+   "answer": "C",
+   "why": "'Said' is past and 'tomorrow' became 'the next day', so 'will' moves back to 'would'.",
+   "wrong": {
+    "A": "'will' looks forward from 'now', but 'the next day' shows a report about the past. Use 'would'.",
+    "B": "'can' is about ability, and it stays in the present. The farmer 'said' will, so use 'would'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the indirect speech: The officer asked Ramu, 'How many acres do you farm?'",
+   "options": [
+    "The officer asked Ramu how many acres did he farm.",
+    "The officer asked Ramu how many acres he farmed.",
+    "The officer asked Ramu how many acres you farmed.",
+    "The officer said Ramu how many acres he farmed."
+   ],
+   "answer": "B",
+   "why": "A reported question has normal order with no 'do': how many acres he farmed. You becomes 'he'.",
+   "wrong": {
+    "A": "'did he farm' keeps the question order. In a report, say 'how many acres he farmed'.",
+    "C": "'you' would mean the person I'm talking to 'now'. The officer 'asked' about Ramu: he.",
+    "D": "'said Ramu' doesn't work: said takes no person, and a question needs asked."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ramesh asked the vet if his buffalo is better that day.",
+   "options": [
+    "Ramesh",
+    "asked",
+    "is",
+    "day"
+   ],
+   "answer": "C",
+   "why": "'Asked' is past and 'that day' looks back, so 'is' moves back to 'was': if his buffalo was better.",
+   "wrong": {
+    "A": "'Ramesh' is fine: he is the one who asked. Look at the word after buffalo.",
+    "B": "'asked' is right for a yes/no question with 'if'. Check the word after buffalo.",
+    "D": "'day' is fine: 'that day' is the reported time. Look at the word after buffalo."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Kishan said, 'I sold my crop at the mandi last week.' → He said that he ___ his crop the week before.",
+   "options": [
+    "had sold",
+    "has sold",
+    "had sell"
+   ],
+   "answer": "A",
+   "why": "Something already past moves further back: sold becomes 'had' sold, and last week becomes the week before.",
+   "wrong": {
+    "B": "'has sold' doesn't fit a past report or a finished time. Use 'had' sold.",
+    "C": "After 'had', use the third form: had sold, not 'had' sell."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence reports an instruction?",
+   "options": [
+    "The sarpanch said that the well was clean.",
+    "The sarpanch told us to clean the well.",
+    "The sarpanch asked if the well was clean."
+   ],
+   "answer": "B",
+   "why": "'Told' us to with an action word reports an instruction: the sarpanch wanted us to clean the well.",
+   "wrong": {
+    "A": "'said that' reports a statement: the sarpanch gave news about the well.",
+    "C": "'asked if' reports a yes/no question: the sarpanch wanted to know."
+   }
+  }
+ ]
+}

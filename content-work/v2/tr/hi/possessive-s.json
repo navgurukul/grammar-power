@@ -1,0 +1,718 @@
+{
+ "title": "Riya's Bag: किसका है ('s और of)",
+ "lesson": {
+  "1": "कोई चीज़ किसकी है, यह बताने के लिए owner के साथ 's लगाइए, फिर चीज़ का नाम: 'Riya's phone' मतलब रिया का फ़ोन। हिंदी में यही काम का, की, के करते हैं: मेरे दोस्त का घर = my friend's house.",
+  "2": "Riya, my brother, the teacher जैसे owner के बाद 's, फिर चीज़ (phone, bike, bag): This is my brother's bike.",
+  "3": "जब owner एक से ज़्यादा हों और word पहले से '-s' पर खत्म हो ('parents', 'students', 'girls'), तो 's' के बाद सिर्फ़ apostrophe लगाइए: my parents' house, the students' hostel. जो words बिना '-s' के ही एक से ज़्यादा बताते हैं ('children', 'men', 'women', 'people'), उनमें 's लगता है: the children's park, the women's team.",
+  "4": "parents', students', girls' में सिर्फ़ ' लगता है, और children's, women's, people's में 's; उसके बाद चीज़ (room, hostel, team): The girls' hostel is near the canteen.",
+  "5": "किसी चीज़ या जगह के हिस्से के लिए आम तौर पर 'of' लगाते हैं: the top of the hill, the back of the bus, the end of the film. लोगों के लिए 's natural लगता है: 'my uncle's house' कहिए, 'the house of my uncle' नहीं।",
+  "6": "the top, the back, the end के बाद of, फिर चीज़ या जगह (the page, the bus, the road): We sat at the back of the bus.",
+  "7": "'s, 'is' का short form भी होता है। अगर उसके ठीक बाद noun आए (Riya's bag), तो वह बताता है किसका। अगर noun न आए (Riya's here, Riya's coming), तो मतलब 'is'. Owner के बारे में पूछने के लिए 'Whose' लगाइए: Whose phone is this? 'Who's' का मतलब 'who is' है।",
+  "8": "मीरा की मम्मी Maths पढ़ाती हैं।",
+  "9": "मेरे मम्मी-पापा का कमरा ऊपर है।",
+  "10": "बच्चों की किताबें सबसे ऊपर वाली शेल्फ़ पर हैं।",
+  "11": "यह बैग किसका है? यह इमरान का है।",
+  "12": "हमने गली के आखिर में इंतज़ार किया।",
+  "13": "'s मत छोड़िए। हिंदी में 'का' बीच में आता है, इसलिए 'my friend house' बोल देना आसान है। 'my friend's house' कहिए।",
+  "14": "एक से ज़्यादा बताने के लिए apostrophe मत लगाइए। 'two apples' कहिए, 'two apple's' नहीं। Apostrophe बताता है किसका, कितने नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "Recipe मेरी mother की है, इसलिए owner के साथ 's लगता है: 'my mother's recipe'.",
+   "wrong": {
+    "A": "'my mother recipe' में 's छूट गया। English में 's ही का या की का काम करता है: 'my mother's'.",
+    "C": "'mothers' बिना apostrophe के मतलब एक से ज़्यादा mothers. किसका है, यह बताने के लिए 's लगाइए।"
+   }
+  },
+  "2": {
+   "why": "Wife, Ravi की है, इसलिए owner के साथ 's लगता है: 'Ravi's' wife makes the best biryani.",
+   "wrong": {
+    "A": "'wife' ठीक है: वही खाना बनाती हैं। उससे पहले वाला word देखिए।",
+    "B": "'best' ठीक है: उनकी biryani बाकी सब से अच्छी है। पहला word देखिए।",
+    "C": "'building' ठीक है: यह बताता है कहाँ। देखिए wife किसकी है।"
+   }
+  },
+  "3": {
+   "why": "हम 'spoon' के owner के बारे में पूछ रहे हैं, इसलिए noun spoon से पहले 'Whose' लगता है।",
+   "wrong": {
+    "A": "'Who's' मतलब 'who is'. 'Who is spoon is this' का कोई मतलब नहीं बनता।",
+    "C": "'Who' किसी इंसान के बारे में पूछता है। Spoon किसका है, यह पूछने के लिए 'Whose' लगाइए।"
+   }
+  },
+  "4": {
+   "why": "'Grandparents' दो लोग हैं और word पहले से '-s' पर खत्म है, इसलिए 's' के बाद सिर्फ़ apostrophe लगता है।",
+   "wrong": {
+    "A": "'grandparent's' एक grandparent के लिए है। यहाँ दो हैं, इसलिए apostrophe 's' के बाद आएगा।",
+    "B": "'grandparents' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Room किसका है, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "5": {
+   "why": "'Children' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'the children's lunch'.",
+   "wrong": {
+    "A": "'childrens'' में एक फ़ालतू 's' है। 'Children' पहले से ही एक से ज़्यादा है: 'children's'.",
+    "C": "'childrens' कोई word नहीं है। 'Children' पहले से ही एक से ज़्यादा है, इसलिए किसका बताने के लिए 's लगाइए।"
+   }
+  },
+  "6": {
+   "why": "Bottom, pan का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: 'the bottom of the pan'.",
+   "wrong": {
+    "A": "'from' बताता है कोई चीज़ कहाँ से आई। चीज़ के हिस्से के लिए 'of' लगाइए: 'the bottom of'.",
+    "B": "अकेले 'in the pan' चलता है, पर 'the bottom' के बाद 'of' चाहिए।"
+   }
+  },
+  "7": {
+   "why": "यहाँ 'samosas' का मतलब बस एक से ज़्यादा 'samosa' है, इसलिए बिना apostrophe के '-s' लगता है: 'samosas'.",
+   "wrong": {
+    "A": "'Lakshmi's' ठीक है: stall लक्ष्मी का है। वह word ढूँढिए जो सिर्फ़ एक से ज़्यादा बताता है।",
+    "B": "'stall' ठीक है: यही लक्ष्मी का है। देखिए stall क्या बेचता है।",
+    "D": "'station' ठीक है: यह बताता है कहाँ। 'and' से पहले वाला word देखिए।"
+   }
+  },
+  "8": {
+   "why": "जब कोई इंसान किसी चीज़ का owner हो, तो English में 's लगता है: 'my aunt's kitchen'. 'Of' ज़्यादातर चीज़ों के हिस्सों के लिए है।",
+   "wrong": {
+    "A": "'the kitchen of my aunt' समझ में आता है, पर लोगों के लिए English में 'my aunt's kitchen' कहते हैं।",
+    "C": "'my aunt kitchen' में 's छूट गया। हिंदी के 'की' की तरह owner के साथ 's लगाइए।"
+   }
+  },
+  "9": {
+   "why": "Charger मेरी sister का है, इसलिए owner के साथ 's लगता है: 'my sister's charger'.",
+   "wrong": {
+    "A": "'my sister charger' में 's छूट गया। Charger किसका है, यह बताने के लिए 's लगाइए: 'sister's'.",
+    "B": "'sisters' बिना apostrophe के सिर्फ़ एक से ज़्यादा sisters बताता है। किसका है, यह बताने के लिए 's लगाइए।"
+   }
+  },
+  "10": {
+   "why": "हम 'phone' का owner जानना चाहते हैं, इसलिए noun phone से पहले 'Whose' से पूछते हैं।",
+   "wrong": {
+    "B": "'Who's' मतलब 'who is'. 'Who is phone is ringing' का कोई मतलब नहीं बनता।",
+    "C": "'Who' किसी इंसान के बारे में पूछता है। Phone किसका है, यह पूछने के लिए 'Whose' लगाइए।"
+   }
+  },
+  "11": {
+   "why": "Number उसके brother का है, इसलिए owner के साथ 's लगता है: 'his brother's number'.",
+   "wrong": {
+    "A": "'Imran' ठीक है: उसी ने भेजा। देखिए number किसका है।",
+    "B": "'his' ठीक है: यह बताता है कि brother इमरान का है। अगला word देखिए।",
+    "D": "'number' ठीक है: यही इमरान ने भेजा। उससे पहले वाला word देखिए।"
+   }
+  },
+  "12": {
+   "why": "Common room चालीस लड़कियों का है, और 'girls' पहले से '-s' पर खत्म है, इसलिए सिर्फ़ apostrophe लगता है: girls'.",
+   "wrong": {
+    "A": "'girl's' एक लड़की के लिए है। यह room चालीस लड़कियों का है, इसलिए apostrophe 's' के बाद आएगा।",
+    "C": "'girls' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Room किसका है, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "13": {
+   "why": "'People' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'people's reviews'.",
+   "wrong": {
+    "A": "'peoples'' में एक फ़ालतू 's' है। 'People' पहले से ही एक से ज़्यादा है: 'people's'.",
+    "B": "'peoples' बिना apostrophe के किसका नहीं बता सकता। 'People' के साथ 's लगता है: 'people's reviews'."
+   }
+  },
+  "14": {
+   "why": "'Tenzin's' के बाद कोई noun नहीं है, और 'online now' उसके बारे में बताता है, इसलिए 's, 'is' का short है: Tenzin is online.",
+   "wrong": {
+    "B": "'s तभी किसका बताता है जब उसके बाद noun आए, जैसे 'Tenzin's phone'. यहाँ कोई noun नहीं है।",
+    "C": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "15": {
+   "why": "'Women' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए 's लगता है: 'the women's coding team'.",
+   "wrong": {
+    "B": "'coding' ठीक है: यह बताता है कैसी team. उससे पहले वाला word देखिए।",
+    "C": "'hackathon' ठीक है: यही team ने जीता। देखिए team किसकी है।",
+    "D": "'college' ठीक है: यह बताता है कहाँ। 'The' के ठीक बाद वाला word देखिए।"
+   }
+  },
+  "16": {
+   "why": "'Two brothers' एक से ज़्यादा हैं और '-s' पर खत्म है, इसलिए 's' के बाद सिर्फ़ apostrophe लगता है: brothers'.",
+   "wrong": {
+    "A": "'brother's' एक brother के लिए है। दो brothers के साथ apostrophe 's' के बाद आता है।",
+    "C": "'brothers' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Phones किसके हैं, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "17": {
+   "why": "नाम मेरे father का है, इसलिए owner के साथ 's लगता है: 'my father's name'.",
+   "wrong": {
+    "A": "'my father name' में 's छूट गया। नाम किसका है, यह बताने के लिए 's लगाइए: 'father's'.",
+    "B": "'fathers' बिना apostrophe के मतलब एक से ज़्यादा fathers. किसका है, यह बताने के लिए 's लगाइए।"
+   }
+  },
+  "18": {
+   "why": "हम पूछ रहे हैं कि 'interview' किसका है, इसलिए noun interview से पहले 'Whose' लगता है।",
+   "wrong": {
+    "B": "'Who' किसी इंसान के बारे में पूछता है। Noun 'interview' से पहले owner पूछने के लिए 'Whose' लगाइए।",
+    "C": "'Who's' मतलब 'who is'. 'Who is interview is next' का कोई मतलब नहीं बनता।"
+   }
+  },
+  "19": {
+   "why": "Shop मेरे uncle की है, इसलिए 's लगता है: 'my uncle's shop'. हिंदी में यही काम 'की' करता है।",
+   "wrong": {
+    "A": "'worked' ठीक है: यह work का past form है। देखिए shop किसकी थी।",
+    "C": "'shop' ठीक है: यही जगह है। उससे पहले वाला word देखिए।",
+    "D": "'years' ठीक है: two years, यानी एक से ज़्यादा, बिना apostrophe के। देखिए shop किसकी थी।"
+   }
+  },
+  "20": {
+   "why": "Advice मेरे manager की है, इसलिए 's owner पर लगता है: 'my manager's advice'.",
+   "wrong": {
+    "A": "'managers' बिना apostrophe के मतलब एक से ज़्यादा managers. Advice किसकी है, यह बताने के लिए 'manager's' लिखिए।",
+    "C": "'s owner पर लगता है, चीज़ पर नहीं: 'manager's advice', 'manager advice's' नहीं।"
+   }
+  },
+  "21": {
+   "why": "'Meera's' के ठीक बाद कोई noun नहीं है, और 'ready' उसके बारे में बताता है, इसलिए 's, 'is' का short है: Meera is ready.",
+   "wrong": {
+    "A": "'s तभी किसका बताता है जब उसके बाद noun आए, जैसे 'Meera's résumé'. यहाँ 'ready' आता है।",
+    "B": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "22": {
+   "why": "End, interview का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: 'the end of the interview'.",
+   "wrong": {
+    "B": "'from' बताता है कुछ कहाँ से शुरू हुआ या आया। 'the end' के बाद 'of' लगाइए।",
+    "C": "अकेले 'in the interview' चलता है, पर 'the end' के बाद 'of' चाहिए।"
+   }
+  },
+  "23": {
+   "why": "Room सारे 'candidates' का है, और 'candidates' '-s' पर खत्म है, इसलिए सिर्फ़ apostrophe लगता है: candidates'.",
+   "wrong": {
+    "A": "'candidate's' एक candidate के लिए है। Room सारे candidates इस्तेमाल करते हैं, इसलिए 's' के बाद ' लगाइए।",
+    "C": "'candidates' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Room किसका है, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "24": {
+   "why": "'Every' का मतलब एक-एक 'candidate', इसलिए apostrophe 's' से पहले आता है: 'every candidate's documents'.",
+   "wrong": {
+    "A": "'company's' ठीक है: HR team एक company की है। 'every' के बाद वाला word देखिए।",
+    "B": "'team' ठीक है: यह बताता है check कौन करता है। 'every' के बाद वाला word देखिए।",
+    "D": "'documents' ठीक है: एक candidate के कई papers होते हैं। उससे पहले वाला word देखिए।"
+   }
+  },
+  "25": {
+   "why": "Drawing अदिति की है, इसलिए उसके नाम के साथ 's लगता है: 'Aditi's drawing'.",
+   "wrong": {
+    "A": "'Aditi drawing' में 's छूट गया। Drawing किसकी है, यह बताने के लिए 's लगाइए: 'Aditi's'.",
+    "B": "'Aditis' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Aditi's'."
+   }
+  },
+  "26": {
+   "why": "Project मेरी sister का है, इसलिए owner के साथ 's लगता है: 'my sister's project'.",
+   "wrong": {
+    "A": "'project' ठीक है: यही जीता। देखिए project किसका है।",
+    "B": "'solar' ठीक है: यह बताता है कैसी energy. पहले दो words देखिए।",
+    "C": "'prize' ठीक है: यही project ने जीता। देखिए project किसका है।"
+   }
+  },
+  "27": {
+   "why": "Middle, chest का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: 'the middle of the chest'.",
+   "wrong": {
+    "B": "'from' बताता है कुछ कहाँ से आया। 'the middle' के बाद 'of' लगाइए।",
+    "C": "'on' surface के लिए है (on the table)। 'the middle' के बाद 'of' चाहिए।"
+   }
+  },
+  "28": {
+   "why": "Coats पाँच 'scientists' के हैं, और 'scientists' '-s' पर खत्म है, इसलिए सिर्फ़ apostrophe लगता है: scientists'.",
+   "wrong": {
+    "A": "'scientist's' एक scientist के लिए है। Coats पाँच scientists के हैं, इसलिए 's' के बाद ' लगाइए।",
+    "C": "'scientists' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Coats किसके हैं, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "29": {
+   "why": "'Children' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'children's experiments'.",
+   "wrong": {
+    "A": "'childrens'' में एक फ़ालतू 's' है। 'Children' पहले से ही एक से ज़्यादा है: 'children's'.",
+    "B": "'childrens' कोई word नहीं है। 'Children' पहले से ही एक से ज़्यादा है, इसलिए किसका बताने के लिए 's लगाइए।"
+   }
+  },
+  "30": {
+   "why": "'Kavya's in the science lab' में 'Kavya's' के बाद कोई noun नहीं, इसलिए 's, 'is' का short है: Kavya is in the lab.",
+   "wrong": {
+    "B": "यहाँ ठीक बाद noun ('microscope') है, इसलिए 's बताता है किसका: microscope काव्या का है।",
+    "C": "यहाँ ठीक बाद noun ('notes') है, इसलिए 's बताता है किसका: notes काव्या के हैं।"
+   }
+  },
+  "31": {
+   "why": "यहाँ 'planets' का मतलब बस एक से ज़्यादा 'planet' है, इसलिए बिना apostrophe के '-s' लगता है: the planets around the Sun.",
+   "wrong": {
+    "A": "'ISRO's' ठीक है: scientists ISRO के लिए काम करते हैं। वह word ढूँढिए जो सिर्फ़ एक से ज़्यादा बताता है।",
+    "B": "'scientists' ठीक है: एक से ज़्यादा scientist, बिना apostrophe के। आखिरी हिस्सा देखिए।",
+    "C": "'Moon's' ठीक है: surface, Moon का है। 'around' से पहले वाला word देखिए।"
+   }
+  },
+  "32": {
+   "why": "जब कोई इंसान किसी चीज़ का owner हो, तो English में 's लगता है: 'my teacher's microscope'. 'Of' ज़्यादातर चीज़ों के हिस्सों के लिए है।",
+   "wrong": {
+    "A": "'the microscope of my teacher' समझ में आता है, पर लोगों के लिए English में 'my teacher's microscope' कहते हैं।",
+    "C": "'my teacher microscope' में 's छूट गया। हिंदी के 'का' की तरह owner के साथ 's लगाइए।"
+   }
+  },
+  "33": {
+   "why": "Bat कबीर का है, इसलिए उसके नाम के साथ 's लगता है: 'Kabir's new bat'.",
+   "wrong": {
+    "A": "'Kabir new bat' में 's छूट गया। Bat किसका है, यह बताने के लिए 's लगाइए: 'Kabir's'.",
+    "B": "'Kabirs' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Kabir's'."
+   }
+  },
+  "34": {
+   "why": "हम 'helmet' के owner के बारे में पूछ रहे हैं, इसलिए noun helmet से पहले 'Whose' लगता है।",
+   "wrong": {
+    "B": "'Who' किसी इंसान के बारे में पूछता है। Helmet किसका है, यह पूछने के लिए 'Whose' लगाइए।",
+    "C": "'Who's' मतलब 'who is'. 'Who is helmet is this' का कोई मतलब नहीं बनता।"
+   }
+  },
+  "35": {
+   "why": "Wife, captain की है, इसलिए owner के साथ 's लगता है: 'our captain's wife'.",
+   "wrong": {
+    "B": "'wife' ठीक है: उन्होंने ही match देखा। उससे पहले वाला word देखिए।",
+    "C": "'match' ठीक है: यही उन्होंने देखा। देखिए wife किसकी है।",
+    "D": "'stands' ठीक है: यह बताता है वे कहाँ बैठी थीं। wife से पहले वाला word देखिए।"
+   }
+  },
+  "36": {
+   "why": "'Women' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'the women's team'.",
+   "wrong": {
+    "A": "'womens' कोई word नहीं है। 'Women' पहले से ही एक से ज़्यादा है, इसलिए 's लगाइए: 'women's'.",
+    "C": "'womens'' में एक फ़ालतू 's' है, 'women' को इसकी ज़रूरत नहीं। 'women's' कहिए।"
+   }
+  },
+  "37": {
+   "why": "'Both openers' मतलब एक से ज़्यादा, और '-s' पर खत्म, इसलिए सिर्फ़ apostrophe लगता है: the openers' families.",
+   "wrong": {
+    "A": "'opener's' एक opener के लिए है। यहाँ दोनों openers की families हैं, इसलिए 's' के बाद ' लगाइए।",
+    "B": "'openers' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Families किसकी हैं, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "38": {
+   "why": "Far end, ground का एक हिस्सा है, और जगह के हिस्से के लिए 'of' लगता है: 'the far end of the ground'.",
+   "wrong": {
+    "B": "'from' बताता है कुछ कहाँ से आया। 'the far end' के बाद 'of' लगाइए।",
+    "C": "'in' किसी जगह के अंदर के लिए है। 'the far end' के बाद 'of' चाहिए।"
+   }
+  },
+  "39": {
+   "why": "'Both teams' मतलब एक से ज़्यादा, और '-s' पर खत्म, इसलिए apostrophe 's' के बाद आता है: both teams' captains.",
+   "wrong": {
+    "A": "'umpire's' ठीक है: decision एक umpire का है। 'both' के बाद वाला word देखिए।",
+    "B": "'decision' ठीक है: इसी से वे नाराज़ हुए। 'both' के बाद वाला word देखिए।",
+    "D": "'captains' ठीक है: दो teams, दो captains, बिना apostrophe के। उससे पहले वाला word देखिए।"
+   }
+  },
+  "40": {
+   "why": "'Next' बताता है कि कुछ जल्दी होने वाला है, इसलिए 's, 'is' का short है: Rahul is batting next.",
+   "wrong": {
+    "A": "'Rahul's batting' का मतलब उसकी batting का style भी हो सकता है, पर 'next' बताता है कि मतलब Rahul is batting है।",
+    "C": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "41": {
+   "why": "Room अनन्या का है, इसलिए उसके नाम के साथ 's लगता है: 'Ananya's room'.",
+   "wrong": {
+    "A": "'Ananya room' में 's छूट गया। Room किसका है, यह बताने के लिए 's लगाइए: 'Ananya's'.",
+    "B": "'Ananyas' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Ananya's'."
+   }
+  },
+  "42": {
+   "why": "Brother मेरे roommate का है, इसलिए owner के साथ 's लगता है: 'my roommate's brother'.",
+   "wrong": {
+    "A": "'brother' ठीक है: वही पढ़ता है। उससे पहले वाला word देखिए।",
+    "B": "'same' ठीक है: यह बताता है कि दोनों का college एक है। पहले दो words देखिए।",
+    "C": "'college' ठीक है: यह बताता है कहाँ। देखिए brother किसका है।"
+   }
+  },
+  "43": {
+   "why": "हम 'notes' के owner के बारे में पूछ रहे हैं, इसलिए noun notes से पहले 'Whose' लगता है।",
+   "wrong": {
+    "B": "'Who's' मतलब 'who is'. 'Who is notes are these' का कोई मतलब नहीं बनता।",
+    "C": "'Who' किसी इंसान के बारे में पूछता है। Notes किसके हैं, यह पूछने के लिए 'Whose' लगाइए।"
+   }
+  },
+  "44": {
+   "why": "Hostel सारे 'boys' का है, और boys '-s' पर खत्म है, इसलिए सिर्फ़ apostrophe लगता है: the boys' hostel.",
+   "wrong": {
+    "A": "'boy's' एक लड़के के लिए है। वहाँ सारे लड़के रहते हैं, इसलिए apostrophe 's' के बाद आएगा।",
+    "C": "'boys' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Hostel किसका है, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "45": {
+   "why": "'Men' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'the men's hockey team'.",
+   "wrong": {
+    "A": "'mens' कोई word नहीं है। 'Men' पहले से ही एक से ज़्यादा है, इसलिए 's लगाइए: 'men's'.",
+    "B": "'mens'' में एक फ़ालतू 's' है, 'men' को इसकी ज़रूरत नहीं। 'men's' कहिए।"
+   }
+  },
+  "46": {
+   "why": "Back, canteen का एक हिस्सा है, और canteen एक जगह है, इसलिए 'of' लगता है: 'the back of the canteen'.",
+   "wrong": {
+    "B": "'the canteen's back' अजीब लगता है। जगह के हिस्से के लिए English में 'of' लगता है।",
+    "C": "'the back the canteen' में 'of' नहीं है। 'the back of the canteen' कहिए।"
+   }
+  },
+  "47": {
+   "why": "यहाँ 'books' का मतलब बस एक से ज़्यादा 'book' है, इसलिए बिना apostrophe के '-s' लगता है: 'free books'.",
+   "wrong": {
+    "A": "'college' ठीक है: वही दे रहा है। वह word ढूँढिए जो सिर्फ़ एक से ज़्यादा बताता है।",
+    "C": "'students' ठीक है: एक से ज़्यादा student, बिना apostrophe के। free के बाद वाला word देखिए।",
+    "D": "'families' ठीक है: एक से ज़्यादा family, बिना apostrophe के। free के बाद वाला word देखिए।"
+   }
+  },
+  "48": {
+   "why": "Anniversary दोनों 'parents' की है, एक से ज़्यादा और '-s' पर खत्म, इसलिए सिर्फ़ apostrophe लगता है: parents'.",
+   "wrong": {
+    "A": "'parent's' एक parent के लिए है, पर anniversary दोनों की है, इसलिए 's' के बाद ' लगाइए।",
+    "C": "'parents' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। किसकी है, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "49": {
+   "why": "Email address, Mr Shah का है, इसलिए उनके नाम के साथ 's लगता है: 'Mr Shah's email address'.",
+   "wrong": {
+    "A": "'Mr Shah email address' में 's छूट गया। Address किसका है, यह बताने के लिए 's लगाइए: 'Mr Shah's'.",
+    "B": "'Shahs' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Mr Shah's'."
+   }
+  },
+  "50": {
+   "why": "Car मेरे manager की है, इसलिए owner के साथ 's लगता है: 'my manager's car'.",
+   "wrong": {
+    "A": "'car' ठीक है: वही park हुई है। उससे पहले वाला word देखिए।",
+    "B": "'parked' ठीक है: यह बताता है car कहाँ खड़ी है। देखिए car किसकी है।",
+    "C": "'office' ठीक है: यह बताता है कहाँ। देखिए car किसकी है।"
+   }
+  },
+  "51": {
+   "why": "हम 'laptop' का owner जानना चाहते हैं, इसलिए noun laptop से पहले 'Whose' से पूछते हैं।",
+   "wrong": {
+    "B": "'Who' किसी इंसान के बारे में पूछता है। Laptop किसका है, यह पूछने के लिए 'Whose' लगाइए।",
+    "C": "'Who's' मतलब 'who is'. 'Who is laptop' का कोई मतलब नहीं बनता।"
+   }
+  },
+  "52": {
+   "why": "'All the workers' मतलब एक से ज़्यादा, और '-s' पर खत्म, इसलिए सिर्फ़ apostrophe लगता है: the workers' families.",
+   "wrong": {
+    "A": "'worker's' एक worker के लिए है। यहाँ सारे workers की families हैं, इसलिए 's' के बाद ' लगाइए।",
+    "C": "'workers' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Families किसकी हैं, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "53": {
+   "why": "'Joseph's' के ठीक बाद कोई noun नहीं है, और 'on leave' उसके बारे में बताता है, इसलिए 's, 'is' का short है: Joseph is on leave.",
+   "wrong": {
+    "A": "'s तभी किसका बताता है जब उसके बाद noun आए, जैसे 'Joseph's desk'. यहाँ कोई noun नहीं है।",
+    "B": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "54": {
+   "why": "Bottom, page का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: 'the bottom of the page'.",
+   "wrong": {
+    "B": "अकेले 'on the page' चलता है, पर 'the bottom' के बाद 'of' चाहिए।",
+    "C": "'from' बताता है कुछ कहाँ से आया। 'the bottom' के बाद 'of' लगाइए।"
+   }
+  },
+  "55": {
+   "why": "'All the employees' मतलब एक से ज़्यादा, इसलिए apostrophe 's' के बाद आता है: all the employees' salaries.",
+   "wrong": {
+    "A": "'All' ठीक है: यह बताता है कि employees बहुत हैं। 'the' के बाद वाला word देखिए।",
+    "C": "'salaries' ठीक है: बहुत लोग, बहुत salaries, बिना apostrophe के। उससे पहले वाला word देखिए।",
+    "D": "'month' ठीक है: यह बताता है कब। 'the' के बाद वाला word देखिए।"
+   }
+  },
+  "56": {
+   "why": "जब कोई इंसान किसी चीज़ का owner हो, तो English में 's लगता है: 'my colleague's desk'. 'Of' ज़्यादातर चीज़ों के हिस्सों के लिए है।",
+   "wrong": {
+    "A": "'the desk of my colleague' समझ में आता है, पर लोगों के लिए English में 'my colleague's desk' कहते हैं।",
+    "C": "'my colleague desk' में 's छूट गया। हिंदी के 'की' या 'का' की तरह owner के साथ 's लगाइए।"
+   }
+  },
+  "57": {
+   "why": "घर रोहन का है, इसलिए उसके नाम के साथ 's लगता है: 'Rohan's house'.",
+   "wrong": {
+    "A": "'Rohan house' में 's छूट गया। घर किसका है, यह बताने के लिए 's लगाइए: 'Rohan's'.",
+    "B": "'Rohans' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Rohan's'."
+   }
+  },
+  "58": {
+   "why": "Sister, hero की है, इसलिए owner के साथ 's लगता है: 'the hero's sister'.",
+   "wrong": {
+    "A": "'film' ठीक है: यह बताता है यह सब कहाँ होता है। देखिए sister किसकी है।",
+    "C": "'sister' ठीक है: वही doctor है। उससे पहले वाला word देखिए।",
+    "D": "'doctor' ठीक है: यह उसका काम है। देखिए sister किसकी है।"
+   }
+  },
+  "59": {
+   "why": "हम 'ticket' के owner के बारे में पूछ रहे हैं, इसलिए noun ticket से पहले 'Whose' लगता है।",
+   "wrong": {
+    "B": "'Who's' मतलब 'who is'. 'Who is ticket is this' का कोई मतलब नहीं बनता।",
+    "C": "'Who' किसी इंसान के बारे में पूछता है। Ticket किसका है, यह पूछने के लिए 'Whose' लगाइए।"
+   }
+  },
+  "60": {
+   "why": "'People' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'the people's choice award'.",
+   "wrong": {
+    "A": "'peoples'' में एक फ़ालतू 's' है। 'People' पहले से ही एक से ज़्यादा है: 'people's'.",
+    "C": "'peoples' बिना apostrophe के किसका नहीं बता सकता। 'People' के साथ 's लगता है: 'people's'."
+   }
+  },
+  "61": {
+   "why": "Band तीन cousins का है, और cousins '-s' पर खत्म है, इसलिए सिर्फ़ apostrophe लगता है: my cousins' band.",
+   "wrong": {
+    "A": "'cousin's' एक cousin के लिए है। Band तीन cousins का है, इसलिए apostrophe 's' के बाद आएगा।",
+    "B": "'cousins' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। Band किसका है, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "62": {
+   "why": "Middle, movie का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: 'the middle of the movie'.",
+   "wrong": {
+    "B": "'in' तो the middle से पहले आ चुका है। 'the middle' के बाद 'of' चाहिए।",
+    "C": "'from' बताता है कुछ कहाँ से आया। 'the middle' के बाद 'of' लगाइए।"
+   }
+  },
+  "63": {
+   "why": "यहाँ hours का मतलब बस एक से ज़्यादा hour है, इसलिए बिना apostrophe के '-s' लगता है: for hours.",
+   "wrong": {
+    "A": "'actor's' ठीक है: fans, actor के हैं। आखिरी word देखिए।",
+    "B": "'fans' ठीक है: एक से ज़्यादा fan, बिना apostrophe के। आखिरी word देखिए।",
+    "C": "'theatre' ठीक है: यह बताता है वे कहाँ रुके। आखिरी word देखिए।"
+   }
+  },
+  "64": {
+   "why": "directors' में apostrophe 's' के बाद है, जो बताता है कि film एक से ज़्यादा directors की है।",
+   "wrong": {
+    "A": "'director's' में apostrophe 's' से पहले है, मतलब सिर्फ़ एक director.",
+    "C": "'directors' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। यह नहीं बताता कि film किसकी है।"
+   }
+  },
+  "65": {
+   "why": "घर मेरी aunt का है, इसलिए owner के साथ 's लगता है: 'my aunt's house'.",
+   "wrong": {
+    "A": "'my aunt house' में 's छूट गया। English में 's ही का या की का काम करता है: 'aunt's'.",
+    "B": "'aunts' बिना apostrophe के सिर्फ़ एक से ज़्यादा aunts बताता है। किसका है, यह बताने के लिए 's लगाइए।"
+   }
+  },
+  "66": {
+   "why": "Ticket उसकी friend का है, इसलिए owner के साथ 's लगता है: 'her friend's ticket'.",
+   "wrong": {
+    "A": "'Fatima' ठीक है: वही भूल गई। देखिए ticket किसका है।",
+    "B": "'her' ठीक है: यह बताता है कि friend फ़ातिमा की है। अगला word देखिए।",
+    "D": "'hotel' ठीक है: यह बताता है कहाँ। देखिए ticket किसका है।"
+   }
+  },
+  "67": {
+   "why": "हम 'suitcase' के owner के बारे में पूछ रहे हैं, इसलिए noun suitcase से पहले 'Whose' लगता है।",
+   "wrong": {
+    "B": "'Who' किसी इंसान के बारे में पूछता है। Suitcase किसका है, यह पूछने के लिए 'Whose' लगाइए।",
+    "C": "'Who's' मतलब 'who is'. 'Who is suitcase is this' का कोई मतलब नहीं बनता।"
+   }
+  },
+  "68": {
+   "why": "Two passengers मतलब एक से ज़्यादा, और '-s' पर खत्म, इसलिए सिर्फ़ apostrophe लगता है: the two passengers' names.",
+   "wrong": {
+    "A": "'passenger's' एक passenger के लिए है। यहाँ दो passengers हैं, इसलिए 's' के बाद ' लगाइए।",
+    "C": "'passengers' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। नाम किसके हैं, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "69": {
+   "why": "Top, hill का एक हिस्सा है, और चीज़ों और जगहों के हिस्से के लिए 'of' लगता है: 'the top of the hill'.",
+   "wrong": {
+    "A": "'from the hill' बताता है आप कहाँ से आए। सबसे ऊपर वाले हिस्से के लिए the top of the hill कहिए।",
+    "B": "'the top the hill' में 'of' नहीं है। the top of the hill कहिए।"
+   }
+  },
+  "70": {
+   "why": "'Waiting at the gate' बताता है कि guide अभी क्या कर रहा है, इसलिए 's, 'is' का short है: our guide is waiting.",
+   "wrong": {
+    "B": "'s तभी किसका बताता है जब उसके बाद noun आए, जैसे our guide's map. यहाँ waiting आता है।",
+    "C": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "71": {
+   "why": "'Children' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए 's लगता है: 'the children's seats'.",
+   "wrong": {
+    "A": "'seats' ठीक है: एक से ज़्यादा seat, बिना apostrophe के। उससे पहले वाला word देखिए।",
+    "B": "'bus' ठीक है: यह बताता है seats कहाँ हैं। देखिए seats किसकी हैं।",
+    "C": "'driver' ठीक है: यह बताता है seats कहाँ हैं। देखिए seats किसकी हैं।"
+   }
+  },
+  "72": {
+   "why": "यहाँ photos का मतलब बस एक से ज़्यादा photo है, इसलिए बिना apostrophe के '-s' लगता है: photos.",
+   "wrong": {
+    "B": "'sunset' ठीक है: इसी की photos लीं। took के बाद वाला word देखिए।",
+    "C": "'top' ठीक है: 'the top of the hill' उस हिस्से को कहने का natural तरीका है। took के बाद देखिए।",
+    "D": "'hill' ठीक है: यह जगह बताता है। took के बाद वाला word देखिए।"
+   }
+  },
+  "73": {
+   "why": "Ice cream मेरे brother की है, इसलिए owner के साथ 's लगता है: 'my brother's ice cream'.",
+   "wrong": {
+    "A": "'my brother ice cream' में 's छूट गया। Ice cream किसकी है, यह बताने के लिए 's लगाइए: 'brother's'.",
+    "C": "'brothers' बिना apostrophe के सिर्फ़ एक से ज़्यादा brothers बताता है। किसकी है, यह बताने के लिए 's लगाइए।"
+   }
+  },
+  "74": {
+   "why": "यहाँ covers का मतलब बस एक से ज़्यादा cover है, इसलिए बिना apostrophe के '-s' लगता है: mobile covers.",
+   "wrong": {
+    "A": "'shop' ठीक है: वही बेचती है। वह word ढूँढिए जो सिर्फ़ एक से ज़्यादा बताता है।",
+    "C": "'low' ठीक है: यह prices के बारे में बताता है। देखिए shop क्या बेचती है।",
+    "D": "'prices' ठीक है: एक से ज़्यादा price, बिना apostrophe के। देखिए shop क्या बेचती है।"
+   }
+  },
+  "75": {
+   "why": "यहाँ मतलब है 'Who is paying for the chai?', इसलिए 'Who's' लगता है, जो 'who is' का short है।",
+   "wrong": {
+    "A": "'Whose' owner के बारे में पूछता है और उसके बाद noun चाहिए (whose money)। यहाँ मतलब who is है।",
+    "B": "'Who paying' में is नहीं है। हमें who is चाहिए, या short में 'who's'."
+   }
+  },
+  "76": {
+   "why": "'Men' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'men's clothes'.",
+   "wrong": {
+    "B": "'mens'' में एक फ़ालतू 's' है। 'Men' पहले से ही एक से ज़्यादा है: 'men's'.",
+    "C": "'mans' कोई word नहीं है। एक से ज़्यादा man को men कहते हैं, फिर 's लगाइए: 'men's'."
+   }
+  },
+  "77": {
+   "why": "Two sisters मतलब एक से ज़्यादा, और '-s' पर खत्म, इसलिए सिर्फ़ apostrophe लगता है: my two sisters' pocket money.",
+   "wrong": {
+    "A": "'sister's' एक sister के लिए है। दो sisters के साथ apostrophe 's' के बाद आता है।",
+    "C": "'sisters' बिना apostrophe के सिर्फ़ एक से ज़्यादा बताता है। पैसे किसके हैं, यह बताने के लिए 's' के बाद ' लगाइए।"
+   }
+  },
+  "78": {
+   "why": "price's के बाद कोई noun नहीं है, और 'too high' price के बारे में बताता है, इसलिए 's, 'is' का short है: the price is too high.",
+   "wrong": {
+    "A": "'s तभी किसका बताता है जब उसके बाद noun आए। यहाँ 'too high' आता है, इसलिए मतलब is है।",
+    "B": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "79": {
+   "why": "Son, shopkeeper का है, इसलिए 's owner पर लगता है, son पर नहीं: 'the shopkeeper's son'.",
+   "wrong": {
+    "B": "'shopkeepers' बिना apostrophe के मतलब एक से ज़्यादा shopkeepers. Son किसका है, यह बताने के लिए shopkeeper's लिखिए।",
+    "C": "'s owner पर लगता है, उस इंसान या चीज़ पर नहीं जो उसकी है: 'the shopkeeper's son'."
+   }
+  },
+  "80": {
+   "why": "Top, bill का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: 'the top of the bill'.",
+   "wrong": {
+    "A": "'price' ठीक है: यही लिखना है। top के बाद वाला word देखिए।",
+    "B": "'top' ठीक है: यह bill का हिस्सा बताता है। उसके बाद वाला word देखिए।",
+    "D": "'bill' ठीक है: यही चीज़ है। 'the bill' से पहले वाला word देखिए।"
+   }
+  },
+  "81": {
+   "why": "Mat प्रिया की है, इसलिए उसके नाम के साथ 's लगता है: 'Priya's yoga mat'.",
+   "wrong": {
+    "A": "'Priya yoga mat' में 's छूट गया। Mat किसकी है, यह बताने के लिए 's लगाइए: 'Priya's'.",
+    "C": "'Priyas' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Priya's'."
+   }
+  },
+  "82": {
+   "why": "Clinic मेरे doctor का है, इसलिए owner के साथ 's लगता है: 'my doctor's clinic'.",
+   "wrong": {
+    "A": "'clinic' ठीक है: यही जगह खुलती है। उससे पहले वाला word देखिए।",
+    "B": "'opens' ठीक है: clinic एक जगह है, इसलिए opens में -s है। देखिए clinic किसका है।",
+    "C": "'morning' ठीक है: यह बताता है कब। देखिए clinic किसका है।"
+   }
+  },
+  "83": {
+   "why": "यहाँ मतलब है 'Who is coming?', इसलिए 'Who's' लगता है, जो 'who is' का short है।",
+   "wrong": {
+    "A": "'Whose' owner के बारे में पूछता है और उसके बाद noun चाहिए (whose shoes)। यहाँ मतलब who is है।",
+    "B": "'Whos' में apostrophe नहीं है। Who is का short form 'who's' होता है।"
+   }
+  },
+  "84": {
+   "why": "'Children' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'the children's ward'.",
+   "wrong": {
+    "B": "'childrens'' में एक फ़ालतू 's' है। 'Children' पहले से ही एक से ज़्यादा है: 'children's'.",
+    "C": "'childrens' कोई word नहीं है। 'Children' पहले से ही एक से ज़्यादा है, इसलिए किसका बताने के लिए 's लगाइए।"
+   }
+  },
+  "85": {
+   "why": "'Feeling better today' बताता है कि दादी अभी कैसी हैं, इसलिए 's, 'is' का short है: Dadi is feeling better.",
+   "wrong": {
+    "A": "'s तभी किसका बताता है जब उसके बाद noun आए, जैसे Dadi's medicine. यहाँ feeling आता है।",
+    "C": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "86": {
+   "why": "Back, neck का एक हिस्सा है, और चीज़ों के हिस्से के लिए 'of' लगता है: the back of your neck.",
+   "wrong": {
+    "A": "'on' तो the back से पहले आ चुका है। 'the back' के बाद 'of' चाहिए।",
+    "B": "'from' बताता है कुछ कहाँ से आया। 'the back' के बाद 'of' लगाइए।"
+   }
+  },
+  "87": {
+   "why": "Twenty 'runners' मतलब एक से ज़्यादा, और '-s' पर खत्म, इसलिए apostrophe 's' के बाद आता है: runners'.",
+   "wrong": {
+    "A": "'twenty' ठीक है: यह बताता है कि runners बहुत हैं। उसके बाद वाला word देखिए।",
+    "C": "'shoes' ठीक है: एक से ज़्यादा shoe, बिना apostrophe के। उससे पहले वाला word देखिए।",
+    "D": "'rain' ठीक है: यह बताता है क्यों। twenty के बाद वाला word देखिए।"
+   }
+  },
+  "88": {
+   "why": "Advice मेरे trainer की है, इसलिए 's owner पर लगता है: 'my trainer's advice'.",
+   "wrong": {
+    "B": "'trainers' बिना apostrophe के मतलब एक से ज़्यादा trainers. Advice किसकी है, यह बताने के लिए trainer's लिखिए।",
+    "C": "'s owner पर लगता है, चीज़ पर नहीं: trainer's advice, trainer advice's नहीं।"
+   }
+  },
+  "89": {
+   "why": "Cows गोपाल की हैं, इसलिए उसके नाम के साथ 's लगता है: 'Gopal's cows'.",
+   "wrong": {
+    "A": "'Gopal cows' में 's छूट गया। Cows किसकी हैं, यह बताने के लिए 's लगाइए: 'Gopal's'.",
+    "C": "'Gopals' में apostrophe नहीं है, इसलिए यह किसका नहीं बता सकता। 's लगाइए: 'Gopal's'."
+   }
+  },
+  "90": {
+   "why": "Farm मेरे grandfather का है, इसलिए 's लगता है: my grandfather's farm. हिंदी में यही काम 'का' करता है।",
+   "wrong": {
+    "A": "'farm' ठीक है: यही जगह है। उससे पहले वाला word देखिए।",
+    "B": "'next' ठीक है: 'next to' बताता है farm कहाँ है। देखिए farm किसका है।",
+    "C": "'river' ठीक है: यह बताता है कहाँ। देखिए farm किसका है।"
+   }
+  },
+  "91": {
+   "why": "हम 'tractor' के owner के बारे में पूछ रहे हैं, इसलिए noun tractor से पहले 'Whose' लगता है।",
+   "wrong": {
+    "A": "'Who's' मतलब 'who is'. 'Who is tractor is this' का कोई मतलब नहीं बनता।",
+    "B": "'Who' किसी इंसान के बारे में पूछता है। Tractor किसका है, यह पूछने के लिए 'Whose' लगाइए।"
+   }
+  },
+  "92": {
+   "why": "'Women' पहले से ही एक से ज़्यादा है, बिना '-s' के, इसलिए किसका बताने के लिए 's लगता है: 'the women's group'.",
+   "wrong": {
+    "B": "'womens'' में एक फ़ालतू 's' है। 'Women' पहले से ही एक से ज़्यादा है: 'women's'.",
+    "C": "'womens' कोई word नहीं है। 'Women' पहले से ही एक से ज़्यादा है, इसलिए 's लगाइए: 'women's'."
+   }
+  },
+  "93": {
+   "why": "Cows का मतलब बस एक से ज़्यादा cow है, इसलिए apostrophe नहीं, और end, village का हिस्सा है, इसलिए 'of' लगता है।",
+   "wrong": {
+    "A": "'cow's' बताता है किसका। यहाँ मतलब सिर्फ़ एक से ज़्यादा cow है: cows.",
+    "C": "'from the village' कोई हिस्सा नहीं बताता। Village के आखिरी हिस्से के लिए the end of कहिए।"
+   }
+  },
+  "94": {
+   "why": "Lakshmi's के ठीक बाद कोई noun नहीं है, और 'at the mandi' बताता है वह कहाँ है, इसलिए 's का मतलब is है।",
+   "wrong": {
+    "A": "'s तभी किसका बताता है जब उसके बाद noun आए, जैसे Lakshmi's stall. यहाँ 'at the mandi' आता है।",
+    "B": "Apostrophe कभी किसी word को एक से ज़्यादा नहीं बनाता। यहाँ 's, 'is' का short है।"
+   }
+  },
+  "95": {
+   "why": "यहाँ trees का मतलब बस एक से ज़्यादा tree है, इसलिए बिना apostrophe के '-s' लगता है: mango trees.",
+   "wrong": {
+    "A": "'panchayat' ठीक है: उसी ने काम किया। वह word ढूँढिए जो सिर्फ़ एक से ज़्यादा बताता है।",
+    "B": "'school's' ठीक है: roof, school की है। near से पहले वाला word देखिए।",
+    "D": "'gate' ठीक है: यह बताता है कहाँ। near से पहले वाला word देखिए।"
+   }
+  },
+  "96": {
+   "why": "जब कोई इंसान किसी चीज़ का owner हो, तो English में 's लगता है: my uncle's field. Of ज़्यादातर चीज़ों के हिस्सों के लिए है।",
+   "wrong": {
+    "B": "'the field of my uncle' समझ में आता है, पर लोगों के लिए English में my uncle's field कहते हैं।",
+    "C": "'my uncle field' में 's छूट गया। हिंदी के 'का' की तरह owner के साथ 's लगाइए।"
+   }
+  }
+ }
+}

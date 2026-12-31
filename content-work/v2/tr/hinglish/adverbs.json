@@ -1,0 +1,845 @@
+{
+ "title": "Adjectives vs Adverbs: kaisa aur kaise",
+ "lesson": {
+  "1": "Describing word (adjective) kisi insaan ya cheez ke baare mein batata hai: a careful driver. Adverb batata hai ki koi kaam kaise karta hai: He drives carefully. Zyada tar adverbs describing word mein '-ly' jodkar bante hain: 'quiet', 'quietly'; 'easy', 'easily'. Ise action word aur jis cheez par kaam ho raha hai, uske baad rakho: She speaks English fluently.",
+  "2": "speaks English, drives, cuts the onions jaise kaam ke baad fluently, carefully, well jaisa word batata hai ki kaam kaise hua: Imran explains Maths clearly.",
+  "3": "Kuch adverbs khaas hote hain. 'Good' ka adverb 'well' hai: She sings well. 'Fast', 'hard' aur 'late' waise hi rehte hain: He works hard. The train came late. Dhyan do: 'hardly' ka matlab hai 'lagbhag nahin' (I can hardly hear you), aur 'lately' ka matlab hai 'pichhle kuch dinon mein', 'late' nahin.",
+  "4": "Look, 'seem', 'taste', 'smell', 'sound' aur 'feel' ke baad describing word lagao, '-ly' wala word nahin, kyunki yeh khud us insaan ya cheez ke baare mein batata hai: The soup tastes good. You 'look' tired.",
+  "5": "Kitni baar wale words ('always', 'usually', 'often', 'sometimes', 'rarely', 'never') action word se theek pehle aate hain: She always comes on time. 'Am', 'is', 'are', 'was', 'were' ke baad aate hain: The metro is never late. 'Can', 'will' ya 'should' ke saath beech mein aate hain: You should always wear a helmet.",
+  "6": "always, usually, never jaisa word comes, eats, takes jaise action word se pehle: She always comes on time.",
+  "7": "is, are, should, can ke baad always, often, never: You should always wear a helmet.",
+  "8": "Riya jaldi seekhne wali hai. Woh jaldi seekhti hai.",
+  "9": "Arjun achha cricket khelta hai.",
+  "10": "Main aam taur par subah chai peeta hoon.",
+  "11": "Metro kabhi late nahin hoti.",
+  "12": "Is dal ki khushboo achhi aa rahi hai.",
+  "13": "'He speaks English very good' mat bolo. Bolo 'He speaks English very well.' 'Good' kisi cheez ke baare mein batata hai; 'well' batata hai ki koi kaam kaise karta hai.",
+  "14": "Kitni baar wala word action word ke baad mat rakho. Bolo 'He always comes late', 'He comes always late' nahin. Par 'is' ke saath woh baad mein aata hai: 'He is always late.'"
+ },
+ "questions": {
+  "1": {
+   "why": "Yeh word batata hai ki Riya kaise gaati hai, yaani action, isliye '-ly' wala word chahiye: 'beautifully'.",
+   "wrong": {
+    "A": "'beautiful' kisi insaan ya cheez ke baare mein batata hai (a beautiful song). Woh kaise gaati hai, iske liye '-ly' jodo.",
+    "B": "'beauty' ek cheez hai, kaam karne ka tareeka nahin. 'Beautifully' lagao.",
+    "D": "'more beautiful' tulna karta hai, aur cheez ke baare mein batata hai. Woh kaise gaati hai, iske liye 'beautifully'."
+   }
+  },
+  "2": {
+   "why": "Yeh word driver, yaani ek insaan, ke baare mein batata hai, isliye describing word lagega: 'a careful driver'.",
+   "wrong": {
+    "B": "'carefully' batata hai ki koi kaam kaise karta hai (drives carefully). Yahan baat driver ki hai.",
+    "C": "'care' ek cheez hai (take care). 'Driver' se pehle describing word chahiye: 'careful'.",
+    "D": "'carefulness' ek cheez hai, khud woh gun. 'Driver' se pehle 'careful' lagao."
+   }
+  },
+  "3": {
+   "why": "Yeh word batata hai ki woh kaise bolte hain, yaani action, aur 'good' ka adverb ek khaas word hai: 'very well'.",
+   "wrong": {
+    "A": "'good' kisi cheez ke baare mein batata hai (good English). Koi kaise bolta hai, iske liye 'well' bolo.",
+    "C": "'best' sabse upar wala form hai, aur 'very best' yeh nahin batata ki woh kaise bolte hain. 'Well' lagao.",
+    "D": "'goodly' iske liye use nahin hota. 'Good' ka adverb ek khaas word hai: 'well'."
+   }
+  },
+  "4": {
+   "why": "'Maybe once a year' ka matlab hai lagbhag kabhi nahin, aur iske liye kitni baar wala word hai 'rarely'.",
+   "wrong": {
+    "A": "'always' ka matlab hai har baar. Saal mein ek baar to lagbhag kabhi nahin hai.",
+    "B": "'often' ka matlab hai kai baar. Saal mein ek baar bahut kam hai.",
+    "C": "'usually' ka matlab hai zyada tar. Saal mein ek baar to lagbhag kabhi nahin hai."
+   }
+  },
+  "5": {
+   "why": "Yeh word batata hai ki bachche kaise khele, yaani action, isliye '-ly' chahiye: 'played quietly'.",
+   "wrong": {
+    "A": "'children' theek hai: wahi kaam kar rahe hain. Woh word dekho jo batata hai kaise.",
+    "B": "'played' theek hai: yahi action hai. Woh word dekho jo batata hai ki kaise khele.",
+    "D": "'library' theek hai: yeh batata hai kahan. 'Played' ke theek baad wala word dekho."
+   }
+  },
+  "6": {
+   "why": "Usne bahut mehnat ki, aur iska adverb 'hard' hai, describing word jaisa hi: 'worked hard'.",
+   "wrong": {
+    "A": "'hardly' ka matlab hai lagbhag nahin: 'she hardly worked' matlab usne bahut kam kaam kiya. Isse achhe marks nahin aate.",
+    "C": "'hardness' ek cheez hai (patthar kitna sakht hai), kaam karne ka tareeka nahin.",
+    "D": "'hardy' ka matlab hai mazboot aur sakht-jaan, jaise a hardy plant. Yeh nahin batata ki usne kaise kaam kiya."
+   }
+  },
+  "7": {
+   "why": "'Please speak louder' dikhata hai ki mujhe lagbhag sunai nahin de raha, aur 'hardly' ka matlab hai lagbhag nahin: I can hardly hear you.",
+   "wrong": {
+    "A": "'hard' ka matlab hai bahut mehnat se, aur yeh hear se pehle aise nahin baith sakta. 'Hardly' lagao.",
+    "B": "'harder' mehnat ki tulna karta hai. 'Speak louder' wala clue batata hai ki lagbhag sunai nahin de raha.",
+    "D": "'hardy' ka matlab hai mazboot aur sakht-jaan, jaise a hardy plant. Lagbhag nahin ke liye 'hardly' lagao."
+   }
+  },
+  "8": {
+   "why": "'Never' jaise kitni baar wale words action word se theek pehle aate hain: 'never eats'.",
+   "wrong": {
+    "B": "'never' eats aur meat ke beech nahin baith sakta. Ise action word se pehle rakho.",
+    "C": "Normal sentence aise 'Never' se shuru nahin hota. Ise eats se pehle rakho.",
+    "D": "'never' aakhir mein ajeeb lagta hai. Yeh action word se pehle aata hai: 'never eats'."
+   }
+  },
+  "9": {
+   "why": "Aakhri word batata hai ki woh kaise bolti hai, yaani action, isliye '-ly' chahiye: 'speaks them fluently'.",
+   "wrong": {
+    "A": "'speaks' theek hai: woh ek insaan hai, isliye '-s'. Aakhri word dekho.",
+    "B": "'Hindi' theek hai: yeh woh bhasha hai jo woh bolti hai. Woh word dekho jo batata hai kaise.",
+    "C": "'English' theek hai. Iske baad wala word dekho, jo batata hai ki woh kaise bolti hai."
+   }
+  },
+  "10": {
+   "why": "Train time se peeche hai, yeh kehne ke liye adverb 'late' hai, describing word jaisa hi: 'running late'.",
+   "wrong": {
+    "A": "'lately' ka matlab hai pichhle kuch dinon mein (I haven't slept well lately). Iska matlab der se nahin hai.",
+    "C": "'latest' ka matlab hai sabse naya (the latest phone). Yeh nahin batata ki train kaise chal rahi hai.",
+    "D": "'lateness' ek cheez hai, late hone ki baat. Yeh nahin bata sakta ki train kaise chal rahi hai."
+   }
+  },
+  "11": {
+   "why": "'Tastes' ke baad hum khud soup ke baare mein batate hain, kisi action ke baare mein nahin, isliye describing word: 'good'.",
+   "wrong": {
+    "A": "'well' batata hai ki koi kaam kaise karta hai. Yahan 'tastes' soup ke baare mein batata hai, isliye 'good'.",
+    "B": "'nicely' batata hai ki koi kaam kaise karta hai. 'Tastes' ke baad 'good' jaisa describing word lagao.",
+    "D": "'goodly' iske liye use nahin hota. 'Tastes' ke baad describing word lagao: 'good'."
+   }
+  },
+  "12": {
+   "why": "'Hamesha' kitni baar wala word hai, isliye 'always' action word se theek pehle aata hai, aur he ke saath '-s': 'always comes'.",
+   "wrong": {
+    "A": "'always' comes ke baad nahin aa sakta. Ise action word se pehle rakho.",
+    "B": "'is' aur 'come' saath nahin baith sakte. Is hatao: He always comes.",
+    "C": "Yeh sentence 'Always' se shuru nahin hota, aur he ke saath '-s' wala 'comes' chahiye."
+   }
+  },
+  "13": {
+   "why": "'Fast' un khaas words mein se hai jo adverb banne par bhi waise hi rehte hain, isliye 'runs very fast'.",
+   "wrong": {
+    "B": "'fastly' koi word nahin hai. 'Fast', 'fast' hi rehta hai, bina '-ly' ke.",
+    "C": "'very faster' nahin chalta: 'very' tulna wale 'faster' ke saath nahin lagta.",
+    "D": "'very fastest' nahin chalta, aur 'fastest' poore group se tulna karta hai."
+   }
+  },
+  "14": {
+   "why": "Yeh word batata hai ki team kaise kheli, yaani action, isliye 'bad' ban jaata hai 'badly': 'played badly'.",
+   "wrong": {
+    "A": "'team' theek hai: wahi kaam kar rahi hai. Woh word dekho jo batata hai kaise.",
+    "B": "'played' theek hai: yahi action hai. Iske theek baad wala word dekho.",
+    "D": "'final' theek hai: yeh match, yaani ek cheez, ke baare mein batata hai. Played ke baad wala word dekho."
+   }
+  },
+  "15": {
+   "why": "Should ke saath kitni baar wala word 'should' aur action word ke beech aata hai: 'should always wear'.",
+   "wrong": {
+    "A": "'always' 'wear' ke baad nahin aa sakta. Ise 'should' aur wear ke beech rakho.",
+    "C": "'always' 'a helmet' ke andar nahin baith sakta. Yeh action word 'wear' se pehle aata hai."
+   }
+  },
+  "16": {
+   "why": "Yeh word batata hai ki Dadi kaise kaatti hain, yaani action, isliye '-ly' wala word: 'carefully'.",
+   "wrong": {
+    "B": "'care' ek cheez hai, jaise take care mein. Woh kaise kaatti hain, iske liye 'carefully'.",
+    "C": "'careful' kisi insaan ya cheez ke baare mein batata hai (a careful cook). Woh kaise kaatti hain, iske liye '-ly' jodo."
+   }
+  },
+  "17": {
+   "why": "'Smells' ke baad hum khud biryani ke baare mein batate hain, isliye describing word: 'delicious'.",
+   "wrong": {
+    "B": "'Smells' ke baad hum khud biryani ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'delicious'.",
+    "C": "'deliciousness' ek cheez hai, describing word nahin. 'Smells' ke baad 'delicious' lagao."
+   }
+  },
+  "18": {
+   "why": "Woh har Sunday bina naaga khana banate hain, yaani ek baar bhi miss nahin karte: 'never misses'.",
+   "wrong": {
+    "B": "'often misses' ka matlab hai woh kai baar chhod dete hain. Par woh har Sunday khana banate hain.",
+    "C": "'always misses' ka matlab hoga woh har baar chhod dete hain. Par woh har Sunday khana banate hain."
+   }
+  },
+  "19": {
+   "why": "'Good' cheezon ke baare mein batata hai. Joseph kaise khana banata hai, yeh action hai, aur iska khaas adverb hai 'well': 'cooks well'.",
+   "wrong": {
+    "A": "'cooks' theek hai: Joseph ek insaan hai, isliye '-s'. Iske baad wala word dekho.",
+    "C": "'everyone' theek hai: yeh batata hai ki curry kise pasand hai. 'Cooks' ke baad wala word dekho.",
+    "D": "'loves' theek hai: everyone ke saath '-s' lagta hai. Woh word dekho jo batata hai ki woh kaise banata hai."
+   }
+  },
+  "20": {
+   "why": "Yeh word batata hai ki kaise milana hai, yaani action, aur 'good' ka adverb ek khaas word hai: 'mix well'.",
+   "wrong": {
+    "B": "'goodly' iske liye use nahin hota. 'Good' ka adverb ek khaas word hai: 'well'.",
+    "C": "'good' kisi cheez ke baare mein batata hai (a good batter). Kaise milana hai, iske liye 'well'."
+   }
+  },
+  "21": {
+   "why": "'Always' jaise kitni baar wale words action word se theek pehle aate hain: 'always adds'.",
+   "wrong": {
+    "A": "'is' aur 'add' saath nahin baith sakte. Is hatao: 'always adds'.",
+    "B": "'always' adds ke baad nahin aa sakta. Ise action word se pehle rakho.",
+    "C": "Yeh sentence 'Always' se shuru nahin hota, aur my sister ke saath '-s' wala 'adds' chahiye."
+   }
+  },
+  "22": {
+   "why": "'Taste' ke baad hum khud khane ke baare mein batate hain, kaam ke tareeke ke baare mein nahin, isliye describing word: 'wonderful'.",
+   "wrong": {
+    "B": "'wonder' ek cheez ya action word hai. 'Tasted' ke baad describing word lagao: 'wonderful'.",
+    "C": "'Tasted' ke baad hum khud kheer ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'wonderful'."
+   }
+  },
+  "23": {
+   "why": "'Smells' ke baad hum khud paneer ke baare mein batate hain, isliye describing word: 'smells fresh'.",
+   "wrong": {
+    "A": "'paneer' theek hai: isi cheez ke baare mein bata rahe hain. 'Smells' ke baad wala word dekho.",
+    "B": "'smells' theek hai: this paneer ek cheez hai, isliye '-s'. Iske baad wala word dekho.",
+    "D": "'tonight' theek hai: yeh batata hai kab. 'Smells' ke theek baad wala word dekho."
+   }
+  },
+  "24": {
+   "why": "Yeh word batata hai ki app kaise chalta hai, yaani action, isliye '-ly' wala word: 'smoothly'.",
+   "wrong": {
+    "A": "'smoothness' ek cheez hai, kaam karne ka tareeka nahin. 'Smoothly' lagao.",
+    "C": "'smooth' kisi cheez ke baare mein batata hai (a smooth screen). App kaise chalta hai, iske liye '-ly' jodo."
+   }
+  },
+  "25": {
+   "why": "'Fast' ek khaas word hai: iska adverb describing word jaisa hi hai, isliye 'types very fast'.",
+   "wrong": {
+    "B": "'fastly' koi word nahin hai. 'Fast', 'fast' hi rehta hai, bina '-ly' ke.",
+    "C": "'very fastest' nahin chalta, aur 'fastest' poore group se tulna karta hai."
+   }
+  },
+  "26": {
+   "why": "'Every single day' ka matlab hai har baar, aur har baar ke liye kitni baar wala word hai 'always'.",
+   "wrong": {
+    "A": "'rarely' ka matlab hai lagbhag kabhi nahin. 'Every single day' ka matlab hai har baar.",
+    "C": "'never' ka matlab hai ek baar bhi nahin. Par yeh to har din hota hai."
+   }
+  },
+  "27": {
+   "why": "Yeh word batata hai ki robot kaise chalta hai, yaani action, isliye '-ly' chahiye: 'moves carefully'.",
+   "wrong": {
+    "A": "'robot' theek hai: wahi kaam kar raha hai. Woh word dekho jo batata hai kaise.",
+    "B": "'moves' theek hai: robot ek cheez hai, isliye '-s'. Iske baad wala word dekho.",
+    "D": "'boxes' theek hai: yeh batata hai woh kahan chalta hai. 'Moves' ke theek baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "'Have been getting' pichhle kuch dinon se ab tak ki baat hai, aur pichhle kuch dinon ke liye word hai 'lately'.",
+   "wrong": {
+    "B": "'Latest' ka matlab hai sabse naya, jaise the latest phone. Yeh nahin batata kab.",
+    "C": "'Late' ka matlab hai sahi time ke baad (the bus came late). 'In recent days' ke liye 'lately' bolo."
+   }
+  },
+  "29": {
+   "why": "'Clearly' batata hai ki usne kaise samjhaya, aur yeh samjhayi gayi cheez ke baad aata hai: 'the coding problem clearly'.",
+   "wrong": {
+    "A": "'clear' kisi cheez ke baare mein batata hai (a clear screen). Usne kaise samjhaya, iske liye '-ly' jodo.",
+    "B": "'clear' describing word hai, yeh nahin bata sakta ki usne kaise samjhaya. 'Clearly' lagao.",
+    "C": "'clearly' explained aur problem ke beech nahin baithta. Ise problem ke baad rakho."
+   }
+  },
+  "30": {
+   "why": "'Sounds' ke baad hum khud call ke baare mein batate hain, kisi action ke baare mein nahin, isliye describing word: 'sounds clear'.",
+   "wrong": {
+    "A": "'clearness' ek cheez hai, describing word nahin. 'Sounds' ke baad 'clear' lagao.",
+    "C": "'Sounds' ke baad hum khud call ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'clear'."
+   }
+  },
+  "31": {
+   "why": "'Is', 'am', 'are' ke saath kitni baar wala word unke baad aata hai: 'is never fast'.",
+   "wrong": {
+    "A": "'never' fast ke baad nahin baith sakta. Ise 'is' ke theek baad rakho.",
+    "B": "Normal sentence aise 'Never' se shuru nahin hota. Ise 'is' ke baad rakho.",
+    "C": "Isme 'is' nahin hai. Fast jaise describing word se pehle 'is' rakho: 'is never fast'."
+   }
+  },
+  "32": {
+   "why": "Yeh word batata hai ki kaise bolna hai, yaani action, isliye '-ly' wala word: 'confidently'.",
+   "wrong": {
+    "A": "'confidence' ek cheez hai, bolne ka tareeka nahin. 'Confidently' lagao.",
+    "C": "'confident' insaan ke baare mein batata hai (a confident candidate). Kaise bolna hai, iske liye '-ly' jodo."
+   }
+  },
+  "33": {
+   "why": "Yeh word batata hai ki Priya kaise kaam karti hai, aur adverb banne par bhi 'hard' waisa hi rehta hai: 'works hard'.",
+   "wrong": {
+    "B": "'hardly' ka matlab hai lagbhag nahin: 'works hardly' matlab lagbhag koi kaam nahin. Par uske boss ne uski taareef ki.",
+    "C": "'hardness' ek cheez hai, kaam karne ka tareeka nahin. 'Hard' lagao."
+   }
+  },
+  "34": {
+   "why": "Tumhe late hona pasand nahin, isliye tum har baar jaldi pahunchte ho: 'always'.",
+   "wrong": {
+    "B": "'rarely reach early' ka matlab hai tum aksar late hote ho. Par tumhe late hona pasand nahin.",
+    "C": "'never reach early' ka matlab hai tum har baar late hote ho. Par tumhe late hona pasand nahin."
+   }
+  },
+  "35": {
+   "why": "Yeh word batata hai ki Rahul ne kaise jawaab diye, yaani action, isliye 'calmly' ki tarah '-ly' chahiye: 'honestly'.",
+   "wrong": {
+    "A": "'answered' theek hai: yahi action hai. Woh words dekho jo batate hain kaise.",
+    "B": "'questions' theek hai: inhi ke jawaab diye. Iske baad wala word dekho.",
+    "D": "'calmly' theek hai: isme -ly hai aur yeh batata hai kaise. 'And' se pehle wala word dekho."
+   }
+  },
+  "36": {
+   "why": "Yeh word batata hai ki woh kaise muskurayi, yaani action, isliye '-ly' wala word: 'warmly'.",
+   "wrong": {
+    "A": "'warmth' ek cheez hai, muskurane ka tareeka nahin. 'Warmly' lagao.",
+    "C": "'warm' kisi cheez ke baare mein batata hai (a warm welcome). Woh kaise muskurayi, iske liye '-ly' jodo."
+   }
+  },
+  "37": {
+   "why": "Should ke saath kitni baar wala word 'should' aur action word ke beech aata hai: 'should always carry'.",
+   "wrong": {
+    "A": "'always' 'carry' ke baad nahin aa sakta. Ise 'should' aur carry ke beech rakho.",
+    "B": "Aisa sentence 'Always' se shuru nahin hota. Ise 'should' aur 'carry' ke beech rakho.",
+    "C": "'Should' ke baad action word par -s nahin lagta: 'carry'."
+   }
+  },
+  "38": {
+   "why": "'Has improved' pichhle kuch dinon se ab tak ki baat hai, aur pichhle kuch dinon ke liye word hai 'lately'.",
+   "wrong": {
+    "A": "'latest' ka matlab hai sabse naya. Yeh nahin batata kab.",
+    "C": "'late' ka matlab hai sahi time ke baad. 'In recent days' ke liye 'lately' bolo."
+   }
+  },
+  "39": {
+   "why": "Usne bas ek line boli, yaani woh lagbhag bola hi nahin, aur 'hardly' ka matlab hai lagbhag nahin: 'hardly spoke'.",
+   "wrong": {
+    "B": "'hard' ka matlab hai bahut mehnat se, aur yeh spoke se pehle nahin baith sakta. 'Hardly' lagao.",
+    "C": "'hardy' ka matlab hai mazboot aur sakht-jaan, jaise a hardy plant. Yeh yahan fit nahin hota."
+   }
+  },
+  "40": {
+   "why": "Yeh word batata hai ki scientist ne kaise milaya, yaani action, isliye '-ly' wala word: 'carefully'.",
+   "wrong": {
+    "B": "'care' ek cheez hai, jaise take care mein. Usne kaise milaya, iske liye 'carefully'.",
+    "C": "'careful' insaan ke baare mein batata hai (a careful scientist). Usne kaise milaya, iske liye '-ly' jodo."
+   }
+  },
+  "41": {
+   "why": "'Fast' ek khaas word hai: iska adverb describing word jaisa hi hai, isliye 'light travels very fast'.",
+   "wrong": {
+    "A": "'fastly' koi word nahin hai. 'Fast', 'fast' hi rehta hai, bina '-ly' ke.",
+    "C": "'fastness' speed ke liye use nahin hota. Light kaise chalti hai, yeh batane ke liye 'fast'."
+   }
+  },
+  "42": {
+   "why": "Yeh kabhi nahin badalta, yaani har baar hota hai, aur har baar ke liye kitni baar wala word hai 'always'.",
+   "wrong": {
+    "B": "'rarely' ka matlab hai lagbhag kabhi nahin. Sooraj to har din east mein ugta hai.",
+    "C": "'sometimes' ka matlab hai bas kuch dinon. Sooraj to har din east mein ugta hai."
+   }
+  },
+  "43": {
+   "why": "Yeh word batata hai ki rocket kaise utha, yaani action, isliye '-ly' chahiye: 'rose smoothly'.",
+   "wrong": {
+    "A": "'rocket' theek hai: wahi kaam kar raha hai. Woh word dekho jo batata hai kaise.",
+    "B": "'rose' theek hai: yeh rise ka past form hai. Iske baad wala word dekho.",
+    "D": "'clear' theek hai: yeh sky, yaani ek cheez, ke baare mein batata hai. 'Rose' ke theek baad wala word dekho."
+   }
+  },
+  "44": {
+   "why": "'Smells' ke baad hum khud hawa ke baare mein batate hain, isliye describing word: 'fresh'.",
+   "wrong": {
+    "A": "'freshness' ek cheez hai, describing word nahin. 'Smells' ke baad 'fresh' lagao.",
+    "C": "'Smells' ke baad hum khud hawa ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'fresh'."
+   }
+  },
+  "45": {
+   "why": "'Neatly' batata hai ki Meera kaise likhti hai, aur yeh likhi jaane wali cheez ke baad aata hai: 'her notes neatly'.",
+   "wrong": {
+    "A": "'neat' describing word hai, yeh nahin bata sakta ki woh kaise likhti hai. 'Neatly' lagao.",
+    "B": "'neatly' writes aur her notes ke beech nahin baithta. Ise notes ke baad rakho.",
+    "C": "'neat' kisi cheez ke baare mein batata hai (neat notes). Woh kaise likhti hai, iske liye '-ly' jodo."
+   }
+  },
+  "46": {
+   "why": "'Only once in our life' ka matlab hai lagbhag kabhi nahin, aur iske liye kitni baar wala word hai 'rarely'.",
+   "wrong": {
+    "A": "'often' ka matlab hai kai baar. Zindagi mein ek baar bahut kam hai.",
+    "B": "'usually' ka matlab hai zyada tar. Zindagi mein ek baar to lagbhag kabhi nahin hai.",
+    "C": "'always' ka matlab hai har baar. Zindagi mein ek baar to lagbhag kabhi nahin hai."
+   }
+  },
+  "47": {
+   "why": "Yeh word batata hai ki usne experiment kaise kiya, yaani action, aur 'good' ka adverb 'well' hai: 'did it well'.",
+   "wrong": {
+    "A": "'did' theek hai: yeh do ka past form hai. 'Experiment' ke baad wala word dekho.",
+    "B": "'experiment' theek hai: yahi usne kiya. Iske baad wala word dekho.",
+    "D": "'result' theek hai: yahi cheez correct thi. 'Experiment' ke baad wala word dekho."
+   }
+  },
+  "48": {
+   "why": "Yeh word batata hai ki Arjun kaise batting karta hai, yaani action, isliye '-ly' wala word: 'calmly'.",
+   "wrong": {
+    "B": "'calmness' ek cheez hai, batting ka tareeka nahin. 'Calmly' lagao.",
+    "C": "'calm' insaan ke baare mein batata hai (a calm player). Woh kaise batting karta hai, iske liye '-ly' jodo."
+   }
+  },
+  "49": {
+   "why": "Yeh word batata hai ki woh kaise khela, yaani action, aur 'good' ka adverb ek khaas word hai: 'played well'.",
+   "wrong": {
+    "A": "'good' kisi cheez ke baare mein batata hai (a good innings). Woh kaise khela, iske liye 'well'.",
+    "C": "'goodly' iske liye use nahin hota. 'Good' ka adverb ek khaas word hai: 'well'."
+   }
+  },
+  "50": {
+   "why": "Monday rest day hai, to practice bilkul nahin hoti: 'never' ka matlab hai ek baar bhi nahin.",
+   "wrong": {
+    "A": "'often practise' ka matlab hai kai Mondays ko. Par Monday to tumhara rest day hai.",
+    "C": "'always practise' ka matlab hai har Monday. Par Monday to tumhara rest day hai."
+   }
+  },
+  "51": {
+   "why": "Yeh word batata hai ki usne kaise bowling ki, yaani action, isliye '-ly' chahiye: 'bowled brilliantly'.",
+   "wrong": {
+    "A": "'bowler' theek hai: wahi kaam kar raha hai. Aakhri word dekho.",
+    "B": "'fast' theek hai: yeh khaas word hai jisme -ly nahin lagta. Aakhri word dekho.",
+    "C": "'bowled' theek hai: yahi action hai. Woh word dekho jo batata hai kaise."
+   }
+  },
+  "52": {
+   "why": "Kam roshni mein ball lagbhag dikh hi nahin rahi thi, aur 'hardly' ka matlab hai lagbhag nahin: 'hardly visible'.",
+   "wrong": {
+    "B": "'hardy' ka matlab hai mazboot aur sakht-jaan. Lagbhag nahin ke liye 'hardly' lagao.",
+    "C": "'hard visible' nahin chalta. Lagbhag nahin ke liye 'hardly' lagao."
+   }
+  },
+  "53": {
+   "why": "'Is', 'am', 'are' ke saath kitni baar wala word unke baad aata hai: 'is never slow'.",
+   "wrong": {
+    "A": "Normal sentence aise 'Never' se shuru nahin hota. Ise 'is' ke baad rakho.",
+    "B": "Isme 'is' nahin hai. Slow jaise describing word se pehle 'is' rakho: 'is never slow'.",
+    "C": "'never' slow ke baad nahin baith sakta. Ise 'is' ke theek baad rakho."
+   }
+  },
+  "54": {
+   "why": "Yahan 'looked' ka matlab hai lag rahe the, isliye hum khud fans ke baare mein describing word se batate hain: 'looked sad'.",
+   "wrong": {
+    "A": "'sadness' ek cheez hai, describing word nahin. 'Looked' ke baad 'sad' lagao.",
+    "B": "'Looked' ke baad hum khud fans ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'sad'."
+   }
+  },
+  "55": {
+   "why": "Sahi time ke baad, yeh kehne ke liye adverb 'late' hai, describing word jaisa hi: 'started late'.",
+   "wrong": {
+    "B": "'lately' ka matlab hai pichhle kuch dinon mein. Sahi time ke baad ke liye 'late' bolo.",
+    "C": "'latest' ka matlab hai sabse naya. Yeh nahin batata ki match kab shuru hua."
+   }
+  },
+  "56": {
+   "why": "Yeh word batata hai ki usne kaise hal kiya, yaani action, isliye 'easy' ban jaata hai 'easily': 'y' ki jagah 'i', phir '-ly'.",
+   "wrong": {
+    "A": "'Easy' ke aakhir mein '-y' hai, isliye '-ly' se pehle 'y' ki jagah 'i' aata hai: 'easily'.",
+    "C": "'easy' kisi cheez ke baare mein batata hai (an easy sum). Usne kaise hal kiya, iske liye '-ly' jodo."
+   }
+  },
+  "57": {
+   "why": "Woh har din college aata hai, yaani ek baar bhi class nahin chhodta: 'never misses'.",
+   "wrong": {
+    "A": "'always misses' ka matlab hai woh har class chhodta hai. Par woh to har din aata hai.",
+    "B": "'often misses' ka matlab hai woh kai classes chhodta hai. Par woh to har din aata hai."
+   }
+  },
+  "58": {
+   "why": "Yeh word batata hai ki woh kaise bolte hain, yaani action, isliye '-ly' wala word: 'clearly'.",
+   "wrong": {
+    "B": "'clarity' ek cheez hai, bolne ka tareeka nahin. 'Clearly' lagao.",
+    "C": "'clear' kisi cheez ke baare mein batata hai (a clear voice). Woh kaise bolte hain, iske liye -ly jodo."
+   }
+  },
+  "59": {
+   "why": "'Tastes' ke baad hum khud khane ke baare mein batate hain, isliye describing word: 'tastes bad'.",
+   "wrong": {
+    "A": "'canteen' theek hai: yeh batata hai kaunsa khana. 'Tastes' ke baad wala word dekho.",
+    "B": "'tastes' theek hai: khana ek cheez hai, isliye '-s'. Iske baad wala word dekho.",
+    "D": "'Mondays' theek hai: yeh batata hai kab. 'Tastes' ke theek baad wala word dekho."
+   }
+  },
+  "60": {
+   "why": "Tum pareshaan ho, yaani tumne lagbhag padhai nahin ki, aur 'hardly' ka matlab hai lagbhag nahin: I hardly studied.",
+   "wrong": {
+    "A": "'hardy' ka matlab hai mazboot aur sakht-jaan. Lagbhag nahin ke liye 'hardly' lagao.",
+    "B": "'hard' action word ke baad aata hai (studied hard), aur iska matlab hai bahut mehnat."
+   }
+  },
+  "61": {
+   "why": "Usually jaise kitni baar wale words action word se theek pehle aate hain: 'we usually eat'.",
+   "wrong": {
+    "A": "Yahan 'usually' eat ke baad nahin baithta. Ise action word se pehle rakho.",
+    "B": "'are' aur 'eat' saath nahin baith sakte. Are hatao: 'usually eat'.",
+    "C": "'Usually' se shuru karna theek hai, par 'are eat' saath nahin baith sakte. 'We eat' bolo."
+   }
+  },
+  "62": {
+   "why": "'Did' ek action hai, isliye uske saath 'well'. 'Looks' khud Riya ke baare mein batata hai, isliye 'happy'.",
+   "wrong": {
+    "A": "'Looks' ke baad khud Riya ke baare mein describing word se batao: 'happy'.",
+    "B": "Dono words badalne padenge: 'did' ke saath 'well', aur 'looks' ke saath 'happy'.",
+    "C": "'did good' action ke liye describing word lagata hai. Usne kaisa kiya, iske liye 'well'."
+   }
+  },
+  "63": {
+   "why": "'Haven't seen' pichhle kuch dinon se ab tak ki baat hai, aur pichhle kuch dinon ke liye word hai 'lately'.",
+   "wrong": {
+    "A": "'Late' ka matlab hai sahi time ke baad. 'In recent days' ke liye 'lately' bolo.",
+    "C": "'Latest' ka matlab hai sabse naya. Yeh nahin batata kab."
+   }
+  },
+  "64": {
+   "why": "Yeh word batata hai ki kaise reply karna hai, yaani action, isliye '-ly' wala word: 'politely'.",
+   "wrong": {
+    "B": "'politeness' ek cheez hai, reply karne ka tareeka nahin. 'Politely' lagao.",
+    "C": "'polite' insaan ya cheez ke baare mein batata hai (a polite email). Kaise reply karna hai, iske liye '-ly' jodo."
+   }
+  },
+  "65": {
+   "why": "Woh kabhi late nahin hote, yaani har baar meeting time par shuru karte hain: 'always'.",
+   "wrong": {
+    "A": "'never starts on time' ka matlab hai woh har baar late hote hain. Par woh kabhi late nahin hote.",
+    "C": "'rarely starts on time' ka matlab hai woh aksar late hote hain. Par woh kabhi late nahin hote."
+   }
+  },
+  "66": {
+   "why": "Yeh word batata hai ki Fatima kaise kaam karti hai, aur adverb banne par bhi 'hard' waisa hi rehta hai: 'works hard'.",
+   "wrong": {
+    "A": "'hardness' ek cheez hai, kaam karne ka tareeka nahin. 'Hard' lagao.",
+    "B": "'hardly' ka matlab hai lagbhag nahin: 'works hardly' matlab lagbhag koi kaam nahin. Par woh har task poora karti hai."
+   }
+  },
+  "67": {
+   "why": "Yeh word batata hai ki Priya ne customer ko kaise sambhala, yaani action, isliye 'politely' ki tarah '-ly' chahiye: 'calmly'.",
+   "wrong": {
+    "A": "'handled' theek hai: yahi action hai. Woh words dekho jo batate hain kaise.",
+    "B": "'angry' theek hai: yeh 'customer', yaani ek insaan, ke baare mein batata hai. Customer ke baad wale words dekho.",
+    "D": "'politely' theek hai: isme -ly hai aur yeh batata hai kaise. 'And' se pehle wala word dekho."
+   }
+  },
+  "68": {
+   "why": "Plan kiye time se zyada, yeh kehne ke liye adverb 'late' hai, describing word jaisa hi: 'ran late'.",
+   "wrong": {
+    "A": "'latest' ka matlab hai sabse naya. Yeh nahin batata ki meeting kaise chali.",
+    "C": "'lately' ka matlab hai pichhle kuch dinon mein. Plan kiye time se zyada ke liye 'late' bolo."
+   }
+  },
+  "69": {
+   "why": "'Is', 'am', 'are' ke saath kitni baar wala word unke baad aata hai: 'is usually busy'.",
+   "wrong": {
+    "A": "'Is' ke baad team ke baare mein 'busy' se batao, '-ly' wale 'busily' se nahin.",
+    "B": "'usually' 'is' ke baad aata hai, 'busy' ke baad nahin: 'is usually busy'.",
+    "C": "Isme 'is' nahin hai. 'Busy' jaise describing word se pehle 'is' rakho: 'is usually busy'."
+   }
+  },
+  "70": {
+   "why": "Yahan 'looked' ka matlab hai lag raha tha, isliye hum khud presentation ke baare mein describing word se batate hain: 'professional'.",
+   "wrong": {
+    "B": "'profession' ek kaam ya naukri hai, describing word nahin. 'Looked' ke baad 'professional' lagao.",
+    "C": "'Looked' ke baad hum khud presentation ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'professional'."
+   }
+  },
+  "71": {
+   "why": "'Only in an emergency' ka matlab hai lagbhag kabhi nahin, aur iske liye kitni baar wala word hai 'rarely'.",
+   "wrong": {
+    "A": "'often' ka matlab hai kai baar. 'Only in an emergency' ka matlab hai lagbhag kabhi nahin.",
+    "B": "'always' ka matlab hai har baar. 'Only in an emergency' ka matlab hai lagbhag kabhi nahin.",
+    "C": "'usually' ka matlab hai zyada tar. 'Only in an emergency' ka matlab hai lagbhag kabhi nahin."
+   }
+  },
+  "72": {
+   "why": "Yeh word batata hai ki Kavya ne kaise gaaya, yaani action, isliye '-ly' wala word: 'beautifully'.",
+   "wrong": {
+    "A": "'beauty' ek cheez hai, gaane ka tareeka nahin. 'Beautifully' lagao.",
+    "B": "'beautiful' kisi cheez ke baare mein batata hai (a beautiful song). Usne kaise gaaya, iske liye '-ly' jodo."
+   }
+  },
+  "73": {
+   "why": "Yeh word batata hai ki woh kaise naachta hai, yaani action, aur 'good' ka adverb ek khaas word hai: 'very well'.",
+   "wrong": {
+    "B": "'good' kisi cheez ke baare mein batata hai (a good dance). Woh kaise naachta hai, iske liye 'well'.",
+    "C": "'goodly' iske liye use nahin hota. 'Good' ka adverb ek khaas word hai: 'well'."
+   }
+  },
+  "74": {
+   "why": "Woh tumhe bahut darati hain, isliye tum unhe bilkul nahin dekhte: 'never'.",
+   "wrong": {
+    "A": "'often watch' ka matlab hai kai baar. Par woh tumhe bahut darati hain.",
+    "C": "'always watch' ka matlab hai tum har film dekhte ho. Par woh tumhe bahut darati hain."
+   }
+  },
+  "75": {
+   "why": "Yeh word batata hai ki usne apni lines kaise boli, yaani action, isliye '-ly' chahiye: 'spoke them perfectly'.",
+   "wrong": {
+    "A": "'actor' theek hai: wahi kaam kar raha hai. 'Lines' ke baad wala word dekho.",
+    "B": "'spoke' theek hai: yeh speak ka past form hai. 'Lines' ke baad wala word dekho.",
+    "D": "'first' theek hai: yeh batata hai kaunsa take. 'Lines' ke baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "'Sounds' ke baad hum khud gaane ke baare mein batate hain, isliye describing word: 'amazing'.",
+   "wrong": {
+    "A": "'amaze' ek action word hai. 'Sounds' ke baad describing word lagao: 'amazing'.",
+    "B": "'Sounds' ke baad hum khud gaane ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'amazing'."
+   }
+  },
+  "77": {
+   "why": "Often jaise kitni baar wale words action word se theek pehle aate hain: 'we often watch'.",
+   "wrong": {
+    "A": "'are' aur 'watch' saath nahin baith sakte. Are hatao: 'often watch'.",
+    "B": "'often' 'Malayalam films' ke andar nahin baith sakta. Ise 'watch' se pehle rakho.",
+    "C": "'often' 'watch' aur films ke beech nahin baith sakta. Ise watch se pehle rakho."
+   }
+  },
+  "78": {
+   "why": "So boring ka matlab hai tumhe lagbhag neend aa gayi, aur 'hardly' ka matlab hai lagbhag nahin: 'could hardly stay awake'.",
+   "wrong": {
+    "A": "'hardy' ka matlab hai mazboot aur sakht-jaan. Lagbhag nahin ke liye 'hardly' lagao.",
+    "B": "'hard' ka matlab hai bahut mehnat se, aur yeh 'stay' se pehle nahin baith sakta. Lagbhag nahin ke liye 'hardly'."
+   }
+  },
+  "79": {
+   "why": "'Has been' pichhle kuch dinon se ab tak ki baat hai, aur pichhle kuch dinon ke liye word hai 'lately'.",
+   "wrong": {
+    "B": "'Late' ka matlab hai sahi time ke baad. 'In recent days' ke liye 'lately' bolo.",
+    "C": "'Latest' ka matlab hai sabse naya. Yeh nahin batata kab."
+   }
+  },
+  "80": {
+   "why": "Yeh word batata hai ki kaise gaadi chalani hai, yaani action, isliye '-ly' wala word: 'carefully'.",
+   "wrong": {
+    "A": "'care' ek cheez hai, jaise take care mein. Kaise chalani hai, iske liye 'carefully'.",
+    "C": "'careful' insaan ke baare mein batata hai (a careful driver). Kaise chalani hai, iske liye '-ly' jodo."
+   }
+  },
+  "81": {
+   "why": "Yeh kabhi late nahin hoti, yaani har baar time par chhootti hai: 'always'.",
+   "wrong": {
+    "A": "'rarely leaves on time' ka matlab hai yeh aksar late hoti hai. Par yeh kabhi late nahin hoti.",
+    "B": "'never leaves on time' ka matlab hai yeh har baar late hoti hai. Par yeh kabhi late nahin hoti."
+   }
+  },
+  "82": {
+   "why": "Sahi time ke baad, yeh kehne ke liye adverb 'late' hai, describing word jaisa hi: 'reached late'.",
+   "wrong": {
+    "B": "'lateness' ek cheez hai, pahunchne ka tareeka nahin. 'Late' lagao.",
+    "C": "'lately' ka matlab hai pichhle kuch dinon mein. Sahi time ke baad ke liye 'late' bolo."
+   }
+  },
+  "83": {
+   "why": "Yeh word batata hai ki guide ne kaise samjhaya, yaani action, isliye '-ly' chahiye: 'explained it clearly'.",
+   "wrong": {
+    "A": "'guide' theek hai: wahi kaam kar raha hai. Aakhri word dekho.",
+    "B": "'explained' theek hai: yahi action hai. Woh word dekho jo batata hai kaise.",
+    "C": "'history' theek hai: yahi usne samjhaya. Aakhri word dekho."
+   }
+  },
+  "84": {
+   "why": "Yahan 'looked' ka matlab hai lag rahe the, isliye hum khud pahadon ke baare mein describing word se batate hain: 'beautiful'.",
+   "wrong": {
+    "A": "'beauty' ek cheez hai, describing word nahin. 'Looked' ke baad 'beautiful' lagao.",
+    "C": "'Looked' ke baad hum khud pahadon ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'beautiful'."
+   }
+  },
+  "85": {
+   "why": "Usually jaise kitni baar wale words action word se theek pehle aate hain: 'we usually stay'.",
+   "wrong": {
+    "A": "Yahan 'usually' stay ke baad nahin baithta. Ise action word se pehle rakho.",
+    "B": "'are' aur 'stay' saath nahin baith sakte. Are hatao: 'usually stay'.",
+    "C": "'staying' ke pehle 'are' chahiye. Aadat ke liye 'usually stay' bolo."
+   }
+  },
+  "86": {
+   "why": "Hum poore raaste khade rahe, yaani train bhari hui thi, par 'hardly crowded' ka matlab hoga lagbhag bheed nahin thi.",
+   "wrong": {
+    "A": "'train' theek hai: isi ke baare mein bata rahe hain. 'Crowded' se pehle wala word dekho.",
+    "C": "'crowded' 'was' ke baad theek hai: yeh train ke baare mein batata hai. Iske pehle wala word dekho.",
+    "D": "'stood' theek hai: yeh stand ka past form hai. 'Crowded' se pehle wala word dekho."
+   }
+  },
+  "87": {
+   "why": "Should ke saath kitni baar wala word 'should' aur action word ke beech aata hai: 'should never leave'.",
+   "wrong": {
+    "A": "'Should' ke baad action word par -s nahin lagta: 'leave'.",
+    "B": "'never' 'leave' ke baad nahin aa sakta. Ise 'should' aur leave ke beech rakho.",
+    "C": "Yeh sentence 'Never' se shuru nahin hota. Ise 'should' aur 'leave' ke beech rakho."
+   }
+  },
+  "88": {
+   "why": "Yeh word batata hai ki kaise kharch karna hai, yaani action, isliye '-ly' wala word: 'wisely'.",
+   "wrong": {
+    "B": "'wisdom' ek cheez hai, kharch karne ka tareeka nahin. 'Wisely' lagao.",
+    "C": "'wise' insaan ke baare mein batata hai (a wise buyer). Kaise kharch karna hai, iske liye '-ly' jodo."
+   }
+  },
+  "89": {
+   "why": "Yeh word batata hai ki woh kaise mol-bhaav karti hain, yaani action, aur 'good' ka adverb ek khaas word hai: 'very well'.",
+   "wrong": {
+    "A": "'good' kisi cheez ke baare mein batata hai (a good price). Woh kaise mol-bhaav karti hain, iske liye 'well'.",
+    "C": "'goodly' iske liye use nahin hota. 'Good' ka adverb ek khaas word hai: 'well'."
+   }
+  },
+  "90": {
+   "why": "Tum bilkul cash nahin rakhte, isliye har baar UPI se pay karte ho: 'always'.",
+   "wrong": {
+    "A": "'rarely pay by UPI' ka matlab hai lagbhag kabhi nahin. Par tum bilkul cash nahin rakhte.",
+    "B": "'never pay by UPI' ka matlab hai tum UPI bilkul use nahin karte. Par tum cash bhi nahin rakhte."
+   }
+  },
+  "91": {
+   "why": "Yeh word batata hai ki woh balance kaise check karti hai, yaani action, isliye '-ly' chahiye: 'checks it regularly'.",
+   "wrong": {
+    "A": "'checks' theek hai: Kiran ek insaan hai, isliye '-s'. 'Balance' ke baad wala word dekho.",
+    "B": "'bank' theek hai: yeh batata hai kaunsa 'balance'. Balance ke baad wala word dekho.",
+    "D": "'phone' theek hai: yeh batata hai woh kahan check karti hai. 'Balance' ke baad wala word dekho."
+   }
+  },
+  "92": {
+   "why": "'Have gone up' pichhle kuch dinon se ab tak ki baat hai, aur pichhle kuch dinon ke liye word hai 'lately'.",
+   "wrong": {
+    "A": "'Latest' ka matlab hai sabse naya, jaise the latest prices. Yeh nahin batata kab.",
+    "C": "'Late' ka matlab hai sahi time ke baad. 'In recent days' ke liye 'lately' bolo."
+   }
+  },
+  "93": {
+   "why": "'Never' jaise kitni baar wale words action word se theek pehle aate hain, aur Imran ke saath '-s': 'never buys'.",
+   "wrong": {
+    "A": "Imran ek insaan hai, isliye action word par '-s' lagega: 'never buys'.",
+    "B": "'never' buys ke baad nahin aa sakta. Ise action word se pehle rakho.",
+    "C": "'is' aur 'buy' saath nahin baith sakte. Is hatao: 'never buys'."
+   }
+  },
+  "94": {
+   "why": "Yahan 'looks' ka matlab hai lagti hai, isliye hum khud saree ke baare mein describing word se batate hain: 'expensive'.",
+   "wrong": {
+    "B": "'expense' ek kharcha hai, describing word nahin. 'Looks' ke baad 'expensive' lagao.",
+    "C": "'Looks' ke baad hum khud saree ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'expensive'."
+   }
+  },
+  "95": {
+   "why": "Rent ke baad lagbhag kuch nahin bacha, aur 'hardly' ka matlab hai lagbhag nahin: 'we hardly had any money'.",
+   "wrong": {
+    "A": "'hard' ka matlab hai bahut mehnat se, aur yeh 'had' se pehle nahin baith sakta. 'Hardly' lagao.",
+    "B": "'hardy' ka matlab hai mazboot aur sakht-jaan. Lagbhag nahin ke liye 'hardly' lagao."
+   }
+  },
+  "96": {
+   "why": "Yeh word batata hai ki kaise uthana hai, yaani action, isliye '-ly' wala word: 'carefully'.",
+   "wrong": {
+    "A": "'care' ek cheez hai, jaise take care mein. Kaise uthana hai, iske liye 'carefully'.",
+    "B": "'careful' insaan ke baare mein batata hai (a careful trainer). Kaise uthana hai, iske liye '-ly' jodo."
+   }
+  },
+  "97": {
+   "why": "Adverb banne par bhi 'fast' waisa hi rehta hai, isliye 'runs very fast' bolte hain, bina '-ly' ke.",
+   "wrong": {
+    "B": "'fastly' koi word nahin hai. 'Fast', 'fast' hi rehta hai, bina '-ly' ke.",
+    "C": "'very fastest' nahin chalta, aur 'fastest' poore group se tulna karta hai."
+   }
+  },
+  "98": {
+   "why": "Woh ek din bhi nahin chhodte, yaani har baar walk karte hain: 'always'.",
+   "wrong": {
+    "A": "'rarely walks' ka matlab hai lagbhag kabhi nahin. Par woh ek din bhi nahin chhodte.",
+    "C": "'never walks' ka matlab hai woh bilkul walk nahin karte. Par woh ek din bhi nahin chhodte."
+   }
+  },
+  "99": {
+   "why": "Yeh word batata hai ki main kaise soya, yaani action, aur 'good' ka adverb ek khaas word hai: 'slept well'.",
+   "wrong": {
+    "A": "'fever' theek hai: yeh batata hai kiske baad. 'Slept' ke baad wala word dekho.",
+    "B": "'slept' theek hai: yeh sleep ka past form hai. Iske baad wala word dekho.",
+    "D": "'fresh' theek hai: 'felt' ke baad hum insaan ke baare mein describing word se batate hain. 'Slept' ke baad wala word dekho."
+   }
+  },
+  "100": {
+   "why": "'Feel' ke baad hum insaan ke baare mein batate hain, kisi action ke baare mein nahin, isliye describing word: 'calm'.",
+   "wrong": {
+    "B": "'calmness' ek cheez hai, describing word nahin. 'Feel' ke baad 'calm' lagao.",
+    "C": "'Feel' ke baad hum khud tumhare baare mein batate hain, isliye 'calm', 'calmly' nahin."
+   }
+  },
+  "101": {
+   "why": "Should ke saath kitni baar wala word 'should' aur action word ke beech aata hai: 'should always warm up'.",
+   "wrong": {
+    "A": "Yeh sentence 'Always' se shuru nahin hota. Ise 'should' aur 'warm' ke beech rakho.",
+    "B": "'Should' ke baad simple form lagao: 'warm', 'warming' nahin.",
+    "C": "'always' 'warm up' ke andar nahin baith sakta. Ise 'should' aur 'warm' ke beech rakho."
+   }
+  },
+  "102": {
+   "why": "Yeh word batata hai ki Meera kaise so rahi hai, yaani action, isliye 'bad' ban jaata hai 'badly': 'sleeping badly'.",
+   "wrong": {
+    "A": "'sleeping' 'has been' ke baad theek hai. Iske baad wala word dekho.",
+    "C": "'lately' theek hai: iska matlab hai pichhle kuch dinon mein. 'Sleeping' ke baad wala word dekho.",
+    "D": "'stress' theek hai: yeh wajah batata hai. 'Sleeping' ke baad wala word dekho."
+   }
+  },
+  "103": {
+   "why": "Tumhe diet ki zaroorat nahin, yaani tum lagbhag overweight nahin ho, aur 'hardly' ka matlab hai lagbhag nahin.",
+   "wrong": {
+    "A": "'hard overweight' nahin chalta. Lagbhag nahin ke liye 'hardly' lagao.",
+    "C": "'hardy' ka matlab hai mazboot aur sakht-jaan. Lagbhag nahin ke liye 'hardly' lagao."
+   }
+  },
+  "104": {
+   "why": "Yeh word batata hai ki unhone kaise kaam kiya, aur adverb banne par bhi 'hard' waisa hi rehta hai: 'worked hard'.",
+   "wrong": {
+    "A": "'hardness' ek cheez hai, kaam karne ka tareeka nahin. 'Hard' lagao.",
+    "B": "'hardly' ka matlab hai lagbhag nahin: 'worked hardly' matlab lagbhag koi kaam nahin. Par unhone din bhar kaam kiya."
+   }
+  },
+  "105": {
+   "why": "Yeh word batata hai ki baarish kaise hui, yaani action, isliye 'heavy' ban jaata hai 'heavily': 'y' ki jagah 'i', phir '-ly'.",
+   "wrong": {
+    "A": "'heavy' kisi cheez ke baare mein batata hai (heavy rain). Baarish kaise hui, iske liye '-ly' jodo.",
+    "B": "'heaviness' ek cheez hai, baarish hone ka tareeka nahin. 'Heavily' lagao."
+   }
+  },
+  "106": {
+   "why": "Khet bahut geele hain, isliye tractor bilkul use nahin hota: 'never'.",
+   "wrong": {
+    "B": "'often use' ka matlab hai kai baar. Par khet bahut geele hain.",
+    "C": "'always use' ka matlab hai har baar. Par khet bahut geele hain."
+   }
+  },
+  "107": {
+   "why": "Yeh word batata hai ki woh gaayon ka doodh kaise nikaalte hain, yaani action, isliye '-ly' chahiye: 'milks them gently'.",
+   "wrong": {
+    "A": "'milks' theek hai: Dadaji ek insaan hain, isliye '-s'. 'Cows' ke baad wala word dekho.",
+    "B": "'cows' theek hai: inhi ka doodh nikaalte hain. Iske baad wala word dekho.",
+    "D": "'morning' theek hai: 'every morning' batata hai kab. 'Cows' ke baad wala word dekho."
+   }
+  },
+  "108": {
+   "why": "'Taste' ke baad hum khud aamon ke baare mein batate hain, isliye describing word: 'sweet'.",
+   "wrong": {
+    "A": "'sweetness' ek cheez hai, describing word nahin. 'Taste' ke baad 'sweet' lagao.",
+    "C": "'Taste' ke baad hum khud aamon ke baare mein batate hain, kisi action ke baare mein nahin, isliye 'sweet'."
+   }
+  },
+  "109": {
+   "why": "'Is', 'am', 'are' ke saath kitni baar wala word unke baad aata hai: 'is always busy'.",
+   "wrong": {
+    "A": "'always' 'is' ke baad aata hai, 'busy' ke baad nahin: 'is always busy'.",
+    "B": "Isme 'is' nahin hai. 'Busy' jaise describing word se pehle 'is' rakho.",
+    "C": "'Is' ke baad mandi ke baare mein 'busy' se batao, '-ly' wale 'busily' se nahin."
+   }
+  },
+  "110": {
+   "why": "Fasal sookh rahi hai, yaani lagbhag baarish nahin hui, aur 'hardly' ka matlab hai lagbhag nahin.",
+   "wrong": {
+    "A": "'hardy' ka matlab hai mazboot aur sakht-jaan, jaise a hardy crop. 'Hardly' lagao.",
+    "C": "'hard' ka matlab hai zor se (it 'rained' hard), aur yeh rained se pehle nahin baith sakta. 'Hardly' lagao."
+   }
+  },
+  "111": {
+   "why": "'Hardly' ka matlab hai lagbhag nahin, isliye 'hardly slept' ka matlab hai woh lagbhag soya hi nahin.",
+   "wrong": {
+    "A": "'slept late' ka matlab hai woh roz se der se utha, yeh nahin ki woh soya nahin.",
+    "B": "'worked hard' ka matlab hai usne bahut mehnat ki. Isme neend ki koi baat nahin."
+   }
+  }
+ }
+}

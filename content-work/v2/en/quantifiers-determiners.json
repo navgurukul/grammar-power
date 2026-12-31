@@ -1,0 +1,1742 @@
+{
+ "id": "quantifiers-determiners",
+ "topic": {
+  "title": "Each, Every, Either, Neither: Quantifiers",
+  "summary": "Talking about how many in a precise way"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "'Each' and 'every' both mean all of them, one by one, and go with a word for one: 'each student', 'every day'. Use 'each' for two or more, seen one at a time: a bangle on each wrist. Use 'every' for three or more, as a group: Every seat was full. 'Every' also says how often: 'every two weeks'."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Before 'of' + 'the', 'my', 'these' or 'them', say 'each of', 'every one of', 'none of', 'neither of' or 'either of': 'each of the students', 'every one of my friends'. Never say 'every of'. In careful English these take a verb for one: Each of the students has a book. Use 'no' before a noun ('no money'); use 'none' without one (I have none)."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "each of / every one of / neither of + the, my, these + students, friends, them → Each of my friends has a bike."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "'Both' is for two together: Both (of) my sisters are teachers. Pairs go together: 'both ... and', 'either ... or' (one of the two), 'neither ... nor' (not this one and not that one). For two people in a 'not' sentence, use 'neither': Neither of them is coming."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "both ... and / either ... or / neither ... nor + Riya, Arjun → Neither Riya nor Arjun knows the answer."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "Say 'most people', or 'most of the people', never 'most of people'. Say 'all day' or 'the whole day', 'all the people', 'the whole village'. 'Few' means not many, a sad or negative idea (Few people came); 'a few' means some, a happy idea (A few friends came). 'Little' and 'a little' work the same way."
+  },
+  {
+   "n": 7,
+   "type": "example",
+   "en": "Each player gets a new jersey."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Every seat in the hall was full."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "Neither of my brothers likes spicy food."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Both Meera and Imran passed the exam."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Most of my friends live in Pune."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "Don't say 'every of' or 'each students'. Say 'every one of the students' or 'each student'. And don't mix the pairs: say 'either ... or' and 'neither ... nor', not 'either ... nor'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "For two people in a 'not' sentence, use 'neither'. Say 'Neither of them is coming', not 'Both of them are not coming'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Which word is wrong? My mother puts a spoon of ghee on every rotis she makes.",
+   "options": [
+    "puts",
+    "spoon",
+    "every",
+    "rotis"
+   ],
+   "answer": "D",
+   "why": "'Every' goes with a word for one: on 'every' roti she makes, 'all of them', one after another.",
+   "wrong": {
+    "A": "'puts' is fine: my mother is one person, and this is a habit. Look at the word after 'every'.",
+    "B": "'spoon' is fine: one spoon of ghee. Look at the word after 'every'.",
+    "C": "'every' is fine: it means all the rotis, one by one. Look at the next word."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "There were two cooks at the stall, and ___ cook made one dish.",
+   "options": [
+    "each",
+    "every",
+    "both"
+   ],
+   "answer": "A",
+   "why": "There are only two cooks, seen one at a time, so we use 'each'. 'Every' is for three or more.",
+   "wrong": {
+    "B": "'every' is for three or more. With only two cooks, say 'each'.",
+    "C": "'both' needs a word for more than one ('both cooks') and means the two together, not one by one."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Add ___ drops of lemon juice, and the dal will taste even better.",
+   "options": [
+    "a little",
+    "few",
+    "a few"
+   ],
+   "answer": "C",
+   "why": "The recipe wants some drops, a small number, said in a positive way, so: 'a few drops'.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Drops can be counted, so: 'a few'.",
+    "B": "'few' alone means 'not many', a negative idea. The recipe is asking you to add some."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Every of the dishes at this dhaba is cooked fresh.",
+   "options": [
+    "Every",
+    "dishes",
+    "dhaba",
+    "cooked"
+   ],
+   "answer": "A",
+   "why": "'Every' can't go straight before 'of'. Say 'every one of the dishes', or 'each of the dishes'.",
+   "wrong": {
+    "B": "'dishes' is fine: after 'of the', we need more than one. Look at the first word.",
+    "C": "'dhaba' is fine: it's the place. Look at the word before 'of'.",
+    "D": "'cooked' is fine: is cooked fits one dish at a time. Look at the first word."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both rice as well as dal are ready.",
+    "The both rice and dal are ready.",
+    "Both the rice and the dal are ready."
+   ],
+   "answer": "C",
+   "why": "'Both' goes with 'and': 'both the rice and the dal'. Two things together, so the verb is 'are'.",
+   "wrong": {
+    "A": "'Both' pairs with 'and', not with 'as well as'. Say 'both the rice and the dal'.",
+    "B": "'The both' isn't used. Start with 'Both': 'both the rice and the dal'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "___ the spices in our kitchen come from my aunt's farm in Kerala.",
+   "options": [
+    "The most",
+    "Most of",
+    "Most"
+   ],
+   "answer": "B",
+   "why": "Before 'the spices' we need 'of': 'most of the spices'. Without 'the', we would say 'most spices'.",
+   "wrong": {
+    "A": "'The most' is for comparing ('the most spicy'). For 'nearly all of them', say 'most of'.",
+    "C": "'Most' can't go straight before 'the'. Say 'most of the spices', or just 'most' spices."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "We cooked for ___ village at my cousin's wedding.",
+   "options": [
+    "the whole",
+    "whole",
+    "all"
+   ],
+   "answer": "A",
+   "why": "Village is one place, and we mean 'every' part of it, so we say 'the whole village'.",
+   "wrong": {
+    "B": "'whole' needs 'the' before it: 'the whole village'.",
+    "C": "'all' doesn't go straight before a word for one place like village. Say 'the whole village'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Your two guests both say no to sweets. Which sentence says this best?",
+   "options": [
+    "Both of the guests are not eating sweets.",
+    "Either of the guests is not eating sweets.",
+    "Neither of the guests is eating sweets."
+   ],
+   "answer": "C",
+   "why": "For two people in a 'not' sentence, use 'neither': Neither of the guests is eating sweets.",
+   "wrong": {
+    "A": "'Both ... are not' can sound like 'not both of them'. For two people saying no, use 'neither'.",
+    "B": "'Either ... not' is unclear about the two of them. For two people saying no, use 'neither'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ student in the coding class gets a free laptop.",
+   "options": [
+    "All",
+    "Each",
+    "Both"
+   ],
+   "answer": "B",
+   "why": "'Student' is a word for one, and we mean them one by one, so: 'each student'.",
+   "wrong": {
+    "A": "'All' needs a word for more than one: 'all the students'. With student, say 'each'.",
+    "C": "'Both' is for two, with a word for more than one. A class has many students."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I charge my phone ___ night before I sleep.",
+   "options": [
+    "every",
+    "each of",
+    "every of"
+   ],
+   "answer": "A",
+   "why": "'Night' is a word for one, and this happens again and again, so: 'every night'.",
+   "wrong": {
+    "B": "'each of' needs 'the', 'my' or 'these' and more than one after it ('each of the nights').",
+    "C": "'every of' is never used. Just say 'every night'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Each students in the AI course has a login.",
+   "options": [
+    "Each",
+    "students",
+    "course",
+    "login"
+   ],
+   "answer": "B",
+   "why": "'Each' goes with a word for one, and the verb has fits one, so: Each student in the AI course has a login.",
+   "wrong": {
+    "A": "'Each' is fine: it means them one by one, and has fits it. Look at the next word.",
+    "C": "'course' is fine: it's where they study. Look at the word after 'Each'.",
+    "D": "'login' is fine: it's what 'each' one has. Look at the word after 'Each'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "I checked ___ of the forty links, and they all work.",
+   "options": [
+    "everyone",
+    "every",
+    "every one"
+   ],
+   "answer": "C",
+   "why": "For 'each' single thing in a group, say 'every one of': 'every one of the forty links'.",
+   "wrong": {
+    "A": "'everyone' means all the people. Links are things, so say 'every one of'.",
+    "B": "'every' can't go straight before 'of'. Say 'every one of the links'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? I tried three chargers, but no of them worked.",
+   "options": [
+    "tried",
+    "three",
+    "no",
+    "worked"
+   ],
+   "answer": "C",
+   "why": "Before 'of them' we use 'none': 'none of them' worked means not one charger worked.",
+   "wrong": {
+    "A": "'tried' is fine: it's past, like worked. Look at the word before 'of'.",
+    "B": "'three' is fine: it says how many chargers. Look at the word before 'of'.",
+    "D": "'worked' is fine: it's past, like tried. Look at the word before 'of'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Either you or I can fix this bug.",
+    "Either you nor I can fix this bug.",
+    "Either you and I can fix this bug."
+   ],
+   "answer": "A",
+   "why": "'Either' goes with 'or' to mean one of the two: Either you or I can fix this bug.",
+   "wrong": {
+    "B": "'nor' goes with 'neither', not with 'either'. Say 'either' ... or.",
+    "C": "'and' joins 'both' people together. With 'either', use or: one of the two."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "___ people read an app's privacy policy, so most don't know what they share.",
+   "options": [
+    "A few",
+    "A little",
+    "Few"
+   ],
+   "answer": "C",
+   "why": "'So most don't know' shows a negative idea: not many people read it. That is 'few', without 'a'.",
+   "wrong": {
+    "A": "'A few' means some, a positive idea. The sentence says almost nobody reads it, so: 'few'.",
+    "B": "'A little' is for things we can't count. People are counted, and the idea is negative: 'few'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Each of the new phones in this shop ___ a two-year warranty.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "B",
+   "why": "'Each of' means one phone at a time, so the verb is for one: has.",
+   "wrong": {
+    "A": "'have' is for more than one. 'Each of the phones' means one at a time, so: has.",
+    "C": "'having' can't be the main verb alone. 'Each of' takes a verb for one: has."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The HR manager asked each candidates the same three questions.",
+    "The HR manager asked each candidate the same three questions.",
+    "The HR manager asked each of candidate the same three questions."
+   ],
+   "answer": "B",
+   "why": "'Each' goes with a word for one: 'each candidate, one by one'.",
+   "wrong": {
+    "A": "'each candidates' mixes one and many. After 'each', use a word for one: 'each candidate'.",
+    "C": "'each of' needs 'the' or 'my' and more than one after it: 'each of the candidates'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ my parents are teachers, so I learnt to speak clearly.",
+   "options": [
+    "Each",
+    "Both",
+    "Every"
+   ],
+   "answer": "B",
+   "why": "My parents are two people, together, so we say 'both my parents'. The verb are fits two.",
+   "wrong": {
+    "A": "'Each' can't go straight before 'my'. Say 'each of my parents', with is, or 'both' my parents.",
+    "C": "'Every' can't go straight before 'my', and it is for three or more. For two, say 'both'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ companies ask freshers about their final-year project.",
+   "options": [
+    "Most of",
+    "The most",
+    "Most"
+   ],
+   "answer": "C",
+   "why": "For 'nearly all companies' in general, say 'most companies', with no 'of' and no 'the'.",
+   "wrong": {
+    "A": "'Most of' needs 'the', 'my' or 'these' after it ('most of the companies'). Here, just say 'most'.",
+    "B": "'The most' is for comparing ('the most famous'). For 'nearly all', just say 'most'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Every candidates must bring two copies of their résumé.",
+   "options": [
+    "Every",
+    "candidates",
+    "bring",
+    "copies"
+   ],
+   "answer": "B",
+   "why": "'Every' goes with a word for one: Every candidate must bring two copies.",
+   "wrong": {
+    "A": "'Every' is fine: it means 'all of them', one by one. Look at the next word.",
+    "C": "'bring' is fine after must. Look at the word after 'Every'.",
+    "D": "'copies' is fine: two is more than one. Look at the word after 'Every'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "The recruiter said, 'You can join on ___ of the two dates.'",
+   "options": [
+    "either",
+    "both",
+    "every"
+   ],
+   "answer": "A",
+   "why": "You will join on one date or the other, so we say 'either of the two dates'.",
+   "wrong": {
+    "B": "'both' means the two together, but you can't join on two dates. You pick one: 'either'.",
+    "C": "'every' can't go straight before 'of', and it is for three or more. For one of two, say 'either'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Neither my résumé or my cover letter has spelling mistakes.",
+    "Neither my résumé nor my cover letter has no spelling mistakes.",
+    "Neither my résumé nor my cover letter has spelling mistakes."
+   ],
+   "answer": "C",
+   "why": "'Neither' goes with 'nor', and 'neither' is already 'not', so no other not word: Neither ... nor ... has.",
+   "wrong": {
+    "A": "'or' goes with 'either'. In careful English, 'neither' pairs with 'nor'.",
+    "B": "'no' is a second 'not'. 'Neither' already says not, so drop 'no'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "I prepared for this interview ___ week, so I feel confident.",
+   "options": [
+    "all the",
+    "the whole",
+    "whole"
+   ],
+   "answer": "B",
+   "why": "For 'every' part of the week, say 'the whole' week (or 'all week', with 'no' the).",
+   "wrong": {
+    "A": "'all the week' isn't used. Say 'all week', or 'the whole week'.",
+    "C": "'whole' needs 'the' before it: 'the whole week'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which sentence means 'almost nobody cleared the HR round'?",
+   "options": [
+    "Few candidates cleared the HR round.",
+    "A few candidates cleared the HR round.",
+    "A little candidates cleared the HR round."
+   ],
+   "answer": "A",
+   "why": "'Few', without 'a', means 'not many', a negative idea, so it says almost nobody cleared the round.",
+   "wrong": {
+    "B": "'A few' means some, a positive idea: a small number did clear it.",
+    "C": "'A little' is for things we can't count. Candidates are counted, so 'few' or 'a few'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? We have two eyes, and every eye sends its own picture to the brain.",
+   "options": [
+    "two",
+    "every",
+    "sends",
+    "brain"
+   ],
+   "answer": "B",
+   "why": "There are only two eyes, seen one at a time, so we use 'each': 'each eye sends its own picture'.",
+   "wrong": {
+    "A": "'two' is fine: we have two eyes. Because there are only two, check the word before eye.",
+    "C": "'sends' is fine: one eye at a time, so '-s'. Look at the word before 'eye'.",
+    "D": "'brain' is fine: it's where the picture goes. Look at the word before 'eye'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The Earth turns once ___ 24 hours.",
+   "options": [
+    "all",
+    "each of",
+    "every"
+   ],
+   "answer": "C",
+   "why": "To say how often something happens, use 'every' with a number: 'every 24 hours'.",
+   "wrong": {
+    "A": "'all 24 hours' means the full time, not how often. Say 'every 24 hours'.",
+    "B": "'each of' needs 'the', 'my' or 'these' after it. For how often, say 'every 24 hours'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? Every planets in our solar system goes around the Sun.",
+   "options": [
+    "Every",
+    "planets",
+    "solar",
+    "goes"
+   ],
+   "answer": "B",
+   "why": "'Every' goes with a word for one, and goes fits one: Every planet in our solar system goes around the Sun.",
+   "wrong": {
+    "A": "'Every' is fine: it means 'all of them', one by one. Look at the next word.",
+    "C": "'solar' is fine: solar system means the Sun and its planets. Look at the word after 'Every'.",
+    "D": "'goes' is fine for one planet at a time. Look at the word after 'Every'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ water and air are needed for seeds to grow.",
+   "options": [
+    "Both",
+    "Either",
+    "Neither"
+   ],
+   "answer": "A",
+   "why": "Seeds need 'the' two things together, and the pair uses 'and', so: Both water and air.",
+   "wrong": {
+    "B": "'Either' pairs with 'or' and means only one of the two. Seeds need 'both'.",
+    "C": "'Neither' pairs with 'nor' and means not this and not that. Seeds do need them."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "We tested five iron nails, and ___ of them floated on water.",
+   "options": [
+    "no",
+    "nothing",
+    "none"
+   ],
+   "answer": "C",
+   "why": "Before 'of them' we use 'none': 'none of them' floated means not one nail floated.",
+   "wrong": {
+    "A": "'no' needs a noun right after it ('no nail floated'). Before of, say 'none'.",
+    "B": "'nothing' is for things in general, and isn't used before 'of them'. Say 'none'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "___ of the Earth's surface is covered by water.",
+   "options": [
+    "Almost",
+    "Most",
+    "The most"
+   ],
+   "answer": "B",
+   "why": "For 'the bigger part of it', say 'most of': 'most of the Earth's surface'.",
+   "wrong": {
+    "A": "'Almost' can't go before 'of'. Say 'most of', or almost 'all of'.",
+    "C": "'The most' is for comparing ('the most common gas'). For 'the bigger part', say 'most of'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sentence means the plant got almost no water?",
+   "options": [
+    "The plant got little water last week.",
+    "The plant got a little water last week.",
+    "The plant got a few water last week."
+   ],
+   "answer": "A",
+   "why": "'Little', without 'a', means 'not much', a negative idea, so the plant got almost no water.",
+   "wrong": {
+    "B": "'a little' means some, a positive idea: the plant did get some water.",
+    "C": "'a few' is for things we can count. Water can't be counted, so 'little' or 'a little'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "In the lab report: Neither of the two samples ___ any bacteria.",
+   "options": [
+    "contain",
+    "containing",
+    "contains"
+   ],
+   "answer": "C",
+   "why": "In formal writing, 'neither of' means not one and not the other, so the verb is for one: contains.",
+   "wrong": {
+    "A": "'contain' is heard in everyday talk, but a formal report uses 'the' verb for one: contains.",
+    "B": "'containing' can't be the main verb alone. 'Neither of' takes contains here."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ player in the team gets a new kit before the IPL season.",
+   "options": [
+    "All",
+    "Both",
+    "Every"
+   ],
+   "answer": "C",
+   "why": "'Player' is a word for one, and we mean 'the whole' team, one by one, so: 'every player'.",
+   "wrong": {
+    "A": "'All' needs a word for more than one: 'all the players'. With player, say 'every'.",
+    "B": "'Both' is for two, with a word for more than one. A team has eleven or more players."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The batter wore a pad on every leg.",
+    "The batter wore a pad on each leg.",
+    "The batter wore a pad on all leg."
+   ],
+   "answer": "B",
+   "why": "A batter has two legs, seen one at a time, so we use 'each'. 'Every' is for three or more.",
+   "wrong": {
+    "A": "'every' is for three or more. With two legs, say 'each'.",
+    "C": "'all' needs a word for more than one, and for two we'd say 'both legs'. Here: 'each leg'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The match ended in a draw, so ___ team won.",
+   "options": [
+    "either",
+    "neither",
+    "both"
+   ],
+   "answer": "B",
+   "why": "In a draw, not one team and not the other won, so we say 'neither team won'.",
+   "wrong": {
+    "A": "'either team won' would mean one of the two won. In a draw, 'neither' did.",
+    "C": "'both' needs teams, more than one, and 'both' can't win a match. Say 'neither team'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "___ of our two openers is playing tomorrow, so the coach is worried.",
+   "options": [
+    "Neither",
+    "Both",
+    "Either"
+   ],
+   "answer": "A",
+   "why": "The coach is worried because not one of the two is playing, so we say 'neither of our two openers'.",
+   "wrong": {
+    "B": "'Both of' needs are, and it would mean the two are playing. That wouldn't worry the coach.",
+    "C": "'Either' means one or the other. The coach is worried because not one of them is playing."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "It rained ___ day, so not a single ball was bowled.",
+   "options": [
+    "all the",
+    "all",
+    "whole"
+   ],
+   "answer": "B",
+   "why": "For the full day, from morning to evening, say 'all day' (or 'the whole' day).",
+   "wrong": {
+    "A": "'all the day' isn't used. Say 'all day', or 'the whole day'.",
+    "C": "'whole' needs 'the' before it: 'the whole day'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Either Rohan nor Dev will open the batting.",
+    "Neither Rohan or Dev will open the batting.",
+    "Either Rohan or Dev will open the batting."
+   ],
+   "answer": "C",
+   "why": "'Either' goes with 'or' to mean one of the two: Either Rohan or Dev will open.",
+   "wrong": {
+    "A": "'nor' goes with 'neither', not with 'either'. Say 'either' ... or.",
+    "B": "'or' goes with 'either'. In careful English, 'neither' pairs with 'nor'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "___ of the players shook hands after the final.",
+   "options": [
+    "Everyone",
+    "Every one",
+    "Every"
+   ],
+   "answer": "B",
+   "why": "Before 'of the players' we say 'every one of': 'each single player, one by one'.",
+   "wrong": {
+    "A": "'Everyone' is one word for all people, and it doesn't go before 'of'. Say 'every one of'.",
+    "C": "'Every' can't go straight before 'of'. Say 'every one of the players'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which sentence means the bowler had some good overs, which is good news?",
+   "options": [
+    "He bowled a little good overs today.",
+    "He bowled few good overs today.",
+    "He bowled a few good overs today."
+   ],
+   "answer": "C",
+   "why": "'A few' means some, a positive idea, so it says he did bowl some good overs.",
+   "wrong": {
+    "A": "'a little' is for things we can't count. Overs are counted, so 'few' or 'a few'.",
+    "B": "'few' alone means 'not many', a negative idea. That's bad news, not good news."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ of the students in our hostel has a cycle.",
+   "options": [
+    "Each",
+    "Every",
+    "All"
+   ],
+   "answer": "A",
+   "why": "Before 'of the students' we can say 'each of', and the verb has fits one: 'each of the students has'.",
+   "wrong": {
+    "B": "'Every' can't go straight before 'of'. Say 'every one of', or 'each of'.",
+    "C": "'All of the students' needs have, a verb for more than one. With has, say 'each of'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ my classmates are from Maharashtra.",
+   "options": [
+    "Most",
+    "Most of",
+    "The most"
+   ],
+   "answer": "B",
+   "why": "Before my, we need 'of': 'most of my classmates'.",
+   "wrong": {
+    "A": "'Most' can't go straight before 'my'. Say 'most of my classmates'.",
+    "C": "'The most' is for comparing ('the most hard-working'). For 'nearly all', say 'most of'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "There is a ceiling fan in ___ room of the hostel.",
+   "options": [
+    "all",
+    "both",
+    "every"
+   ],
+   "answer": "C",
+   "why": "'Room' is a word for one, and we mean 'all of them', one by one, so: 'every room'.",
+   "wrong": {
+    "A": "'all' needs a word for more than one: 'all the rooms'. With room, say 'every'.",
+    "B": "'both' is for two, with a word for more than one. A hostel has many rooms."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Everyone of the students must carry an ID card.",
+   "options": [
+    "Everyone",
+    "students",
+    "carry",
+    "card"
+   ],
+   "answer": "A",
+   "why": "Before 'of the students' we say 'every one', as two words: Every one of the students must carry an ID card.",
+   "wrong": {
+    "B": "'students' is fine: after 'of the', we need more than one. Look at the first word.",
+    "C": "'carry' is fine after must. Look at the first word.",
+    "D": "'card' is fine: it's what they carry. Look at the first word."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "I asked three seniors for notes, but ___ of them had any.",
+   "options": [
+    "nobody",
+    "none",
+    "no"
+   ],
+   "answer": "B",
+   "why": "Before 'of them' we use 'none': 'none of them' had any means not one senior had notes.",
+   "wrong": {
+    "A": "'nobody' isn't used before 'of them'. Say 'none of them'.",
+    "C": "'no' needs a noun right after it ('no senior'). Before of, say 'none'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The both of us are in the same class.",
+    "All the both of us are in the same class.",
+    "Both of us are in the same class."
+   ],
+   "answer": "C",
+   "why": "For two people together, say 'both of us', with nothing before 'both'.",
+   "wrong": {
+    "A": "'The both' isn't used in standard English. Say 'both of us'.",
+    "B": "'All' is for three or more, and 'both' is for two. Use only 'both': 'both of us'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Don't worry, I still have ___ days to finish the project.",
+   "options": [
+    "few",
+    "a few",
+    "a little"
+   ],
+   "answer": "B",
+   "why": "'Don't worry' shows a positive idea: you have some days left. That is 'a few' days.",
+   "wrong": {
+    "A": "'few' alone means 'not many', a worried idea. After 'Don't worry', say 'a few'.",
+    "C": "'a little' is for things we can't count. Days are counted, so: 'a few'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Whole hostel was awake the night before the exam.",
+    "The all hostel was awake the night before the exam.",
+    "The whole hostel was awake the night before the exam."
+   ],
+   "answer": "C",
+   "why": "The hostel is one place, and we mean everyone in 'every' part of it, so: 'the whole hostel'.",
+   "wrong": {
+    "A": "'Whole' needs 'the' before it: 'the whole hostel'.",
+    "B": "'The all' isn't used. Say 'the whole hostel'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our manager replies to every emails within a day.",
+    "Our manager replies to all email within a day.",
+    "Our manager replies to every email within a day."
+   ],
+   "answer": "C",
+   "why": "'Every' goes with a word for one: 'every' email, 'all of them', one by one.",
+   "wrong": {
+    "A": "'every emails' mixes one and many. After 'every', use a word for one: 'every email'.",
+    "B": "'all' needs a word for more than one: 'all emails'. With email, say 'every'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "This month I have to work on ___ Saturday and Sunday.",
+   "options": [
+    "either",
+    "both",
+    "neither"
+   ],
+   "answer": "B",
+   "why": "You work on the two days together, and the pair uses 'and', so: 'both Saturday and Sunday'.",
+   "wrong": {
+    "A": "'either' pairs with 'or' and means only one of the two days. Here the pair uses 'and'.",
+    "C": "'neither' pairs with 'nor' and means not this day and not that one."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? There are none meetings today, so I can finish my report.",
+   "options": [
+    "are",
+    "none",
+    "meetings",
+    "report"
+   ],
+   "answer": "B",
+   "why": "Before a noun like meetings, use 'no': There are no meetings today. None stands alone or goes before of.",
+   "wrong": {
+    "A": "'are' is fine: meetings are more than one. Look at the word after it.",
+    "C": "'meetings' is fine: more than one, with are. Look at the word before it.",
+    "D": "'report' is fine: it's what I can finish. Look at the word before 'meetings'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Each of my colleague brings lunch from home.",
+   "options": [
+    "Each",
+    "colleague",
+    "brings",
+    "lunch"
+   ],
+   "answer": "B",
+   "why": "After 'each of my', we need a word for more than one: Each of my colleagues brings lunch from home.",
+   "wrong": {
+    "A": "'Each' is fine: it means them one by one. Look at the word after 'my'.",
+    "C": "'brings' is fine: 'each of' takes a verb for one. Look at the word before it.",
+    "D": "'lunch' is fine: it's what they bring. Look at the word after 'my'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "I spent ___ morning answering emails from the client.",
+   "options": [
+    "the whole",
+    "all of",
+    "whole"
+   ],
+   "answer": "A",
+   "why": "For 'every' part of the morning, say 'the whole' morning (or 'all morning', with 'no' of).",
+   "wrong": {
+    "B": "'all of' needs 'the', 'my' or 'these' after it. Say 'all morning', or 'the whole morning'.",
+    "C": "'whole' needs 'the' before it: 'the whole morning'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Everyone of us got a Diwali bonus this year.",
+    "Every of us got a Diwali bonus this year.",
+    "Every one of us got a Diwali bonus this year."
+   ],
+   "answer": "C",
+   "why": "Before 'of us' we say 'every one', as two words: Every one of us got a bonus.",
+   "wrong": {
+    "A": "'Everyone' is one word for all people, and it doesn't go before 'of'. Say 'every one of us'.",
+    "B": "'Every' can't go straight before 'of'. Say 'every one of us'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Neither the manager nor the team members ___ happy with the new shift timings.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "With 'neither' ... 'nor', 'the' verb matches the nearer one: the team members, more than one, so: are.",
+   "wrong": {
+    "A": "'is' fits one person, like the manager. But the nearer one is the team members: are.",
+    "C": "'was' is for one, and in the past. The nearer one is the team members, now: are."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "___ people in our team prefer to work from home on Fridays.",
+   "options": [
+    "Most",
+    "The most",
+    "Most of"
+   ],
+   "answer": "A",
+   "why": "For 'nearly all the people', say 'most people', with no 'of' and no 'the'.",
+   "wrong": {
+    "B": "'The most' is for comparing ('the most popular day'). For 'nearly all', say 'most'.",
+    "C": "'Most of' needs 'the', 'my' or 'these' after it ('most of the people'). Here, just say 'most'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ song in this new film is a hit.",
+   "options": [
+    "All",
+    "Every",
+    "Both"
+   ],
+   "answer": "B",
+   "why": "'Song' is a word for one, and we mean 'all of them', one by one, so: 'every song'.",
+   "wrong": {
+    "A": "'All' needs a word for more than one and are: 'all the songs are hits'. With song, say 'every'.",
+    "C": "'Both' is for two, with a word for more than one. A film has many songs."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "You watched two films and didn't like them. Which sentence says this?",
+   "options": [
+    "I liked neither of the films.",
+    "I liked either of the films.",
+    "I liked both of the films."
+   ],
+   "answer": "A",
+   "why": "'Neither of' means not this one and not that one, so 'I liked neither' says you liked 'none of the two'.",
+   "wrong": {
+    "B": "'either' means 'not one of the two' only with a not word ('I didn't like either').",
+    "C": "'both' means you liked the two films. That's the opposite."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "My sister sang ___ song without looking at the words.",
+   "options": [
+    "the whole",
+    "all",
+    "whole"
+   ],
+   "answer": "A",
+   "why": "The song is one thing, and she sang 'every' part of it, so: 'the whole song'.",
+   "wrong": {
+    "B": "'all' doesn't go straight before a word for one thing like song. Say 'the whole song'.",
+    "C": "'whole' needs 'the' before it: 'the whole song'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Each of the songs in the film have a dance.",
+   "options": [
+    "Each",
+    "songs",
+    "have",
+    "dance"
+   ],
+   "answer": "C",
+   "why": "'Each of' means one song at a time, so the verb is for one: Each of the songs has a dance.",
+   "wrong": {
+    "A": "'Each' is fine: it means the songs one by one. Look at the verb.",
+    "B": "'songs' is fine: after 'each of the', we need more than one. Look at the verb.",
+    "D": "'dance' is fine: it's what 'each' song has. Look at the verb before it."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The film is both funny as well as moving.",
+    "The film is both funny and moving.",
+    "The film is either funny and moving."
+   ],
+   "answer": "B",
+   "why": "'Both' goes with 'and': 'both funny and moving'. The film is the two things together.",
+   "wrong": {
+    "A": "'Both' pairs with 'and', not with 'as well as'. Say 'both funny and moving'.",
+    "C": "'either' pairs with 'or' and means only one of the two. Here the pair uses 'and'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The OTT app adds new films ___ two weeks.",
+   "options": [
+    "every",
+    "each of",
+    "all"
+   ],
+   "answer": "A",
+   "why": "To say how often something happens, use 'every' with a number: 'every two weeks'.",
+   "wrong": {
+    "B": "'each of' needs 'the', 'my' or 'these' after it. For how often, say 'every two weeks'.",
+    "C": "'all two weeks' isn't used. For how often, say 'every two weeks'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The whole India loved the song.",
+    "Whole India loved the song.",
+    "The whole of India loved the song."
+   ],
+   "answer": "C",
+   "why": "Before a name like India, say 'the whole of' India (or 'all of' India).",
+   "wrong": {
+    "A": "'The whole' can't go straight before a name like India. Say 'the whole of India'.",
+    "B": "'Whole India' is common in Indian English, but standard English says 'the whole of' India."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "In a film review: Neither of the two lead actors ___ given enough to do.",
+   "options": [
+    "are",
+    "is",
+    "be"
+   ],
+   "answer": "B",
+   "why": "In formal writing, 'neither of' means not one and not the other, so the verb is for one: is.",
+   "wrong": {
+    "A": "'are' is heard in everyday talk, but a formal review uses 'the' verb for one: is.",
+    "C": "'be' can't be the main verb here. 'Neither of' takes is."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "I had a heavy bag in ___ hand at the station.",
+   "options": [
+    "every",
+    "each",
+    "all"
+   ],
+   "answer": "B",
+   "why": "You have two hands, seen one at a time, so we use 'each'. 'Every' is for three or more.",
+   "wrong": {
+    "A": "'every' is for three or more. With two hands, say 'each'.",
+    "C": "'all' needs a word for more than one, and for two we'd say 'both hands'. Here: 'each hand'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The slow train to Shimla stops at ___ small station on the way.",
+   "options": [
+    "every",
+    "all",
+    "both"
+   ],
+   "answer": "A",
+   "why": "'Station' is a word for one, and we mean 'all of them', one by one, so: 'every small station'.",
+   "wrong": {
+    "B": "'all' needs a word for more than one: 'all the small stations'. With station, say 'every'.",
+    "C": "'both' is for two, with a word for more than one. The train stops at many stations."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "You can take ___ the bus or the train to Goa.",
+   "options": [
+    "both",
+    "neither",
+    "either"
+   ],
+   "answer": "C",
+   "why": "You can pick one of the two, and the pair uses 'or', so: 'either the bus or the train'.",
+   "wrong": {
+    "A": "'both' pairs with 'and', not or. And you take only one of them: 'either'.",
+    "B": "'neither' pairs with 'nor' and means you can't take 'either' one. That's not the idea here."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? We stayed in Ooty for a week, and every days it rained.",
+   "options": [
+    "stayed",
+    "week",
+    "every",
+    "days"
+   ],
+   "answer": "D",
+   "why": "'Every' goes with a word for one: 'every day it rained'.",
+   "wrong": {
+    "A": "'stayed' is fine: it's past, like rained. Look at the word after 'every'.",
+    "B": "'week' is fine: for a week says how long. Look at the word after 'every'.",
+    "C": "'every' is fine: it means 'each' single day of the week. Look at the next word."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? I wanted a window seat, but there were no left.",
+   "options": [
+    "wanted",
+    "window",
+    "no",
+    "left"
+   ],
+   "answer": "C",
+   "why": "No noun comes after it, so we use 'none': there were 'none' left means not one seat.",
+   "wrong": {
+    "A": "'wanted' is fine: it's past, like were. Look near the end.",
+    "B": "'window' is fine: a window seat. Look at the word before 'left'.",
+    "D": "'left' is fine: it means still there. Look at the word before it."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Most of tourists visit Goa in winter.",
+    "Most tourists visit Goa in winter.",
+    "The most tourists visit Goa in winter."
+   ],
+   "answer": "B",
+   "why": "For 'nearly all tourists' in general, say 'most tourists', with no 'of' and no 'the'.",
+   "wrong": {
+    "A": "'Most of' needs 'the', 'my' or 'these' after it ('most of the tourists'). Here, just say 'most'.",
+    "C": "'The most' is for comparing ('the most crowded'). For 'nearly all', just say 'most'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which sentence means 'we have some money left, enough for a snack'?",
+   "options": [
+    "We have little money left.",
+    "We have a few money left.",
+    "We have a little money left."
+   ],
+   "answer": "C",
+   "why": "'A little' means some, a positive idea, so it says you still have enough for a snack.",
+   "wrong": {
+    "A": "'little' alone means 'not much', a worried idea: almost no money left.",
+    "B": "'a few' is for things we can count. Money is an amount, so: 'a little'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Neither my parents nor my sister ___ been to Kashmir.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "B",
+   "why": "With 'neither' ... 'nor', 'the' verb matches the nearer one: my sister, one person, so: has.",
+   "wrong": {
+    "A": "'have' fits my parents, but the nearer one is my sister, one person: has.",
+    "C": "'having' can't be the main verb here. The nearer one, my sister, takes has."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I save fifty rupees ___ day in a small box.",
+   "options": [
+    "every",
+    "all",
+    "both"
+   ],
+   "answer": "A",
+   "why": "'Day' is a word for one, and this happens again and again, so: 'every day'.",
+   "wrong": {
+    "B": "'all day' means from morning to night, not again 'each' day. Say 'every day'.",
+    "C": "'both' is for two, with a word for more than one. Here it's 'every' single day."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Sorry, I have ___ cash. Can I pay by UPI?",
+   "options": [
+    "none",
+    "no",
+    "not"
+   ],
+   "answer": "B",
+   "why": "Before a noun like cash, use 'no': I have no cash means I don't have any.",
+   "wrong": {
+    "A": "'none' stands alone ('I have none') or goes before 'of'. Before a noun, say 'no'.",
+    "C": "'not' can't go straight before a noun like cash. Say 'no cash', or not any cash."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both of my sisters has bank accounts now.",
+    "Both my sisters have bank accounts now.",
+    "The both my sisters have bank accounts now."
+   ],
+   "answer": "B",
+   "why": "Two sisters together take 'both' and a verb for more than one: Both my sisters have.",
+   "wrong": {
+    "A": "'has' is for one person. 'Both' my sisters are two people, so: have.",
+    "C": "'The both' isn't used. Start with 'Both': Both my sisters."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Most of people in my building pay their bills online.",
+   "options": [
+    "Most",
+    "of",
+    "people",
+    "online"
+   ],
+   "answer": "B",
+   "why": "'Most of' needs 'the', 'my' or 'these' after it. With just people, drop 'of': Most people in my building...",
+   "wrong": {
+    "A": "'Most' is fine: it means nearly all. Look at the word right after it.",
+    "C": "'people' is fine: it means more than one person. Look at the word before it.",
+    "D": "'online' is fine: it says how they pay. Look near the start."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "I spent ___ salary on the new fridge.",
+   "options": [
+    "my whole",
+    "whole my",
+    "the whole my"
+   ],
+   "answer": "A",
+   "why": "'Whole' goes after my, like an adjective: my 'whole' salary (or all my salary).",
+   "wrong": {
+    "B": "'whole my' puts the words the other way round. My comes first: my 'whole' salary.",
+    "C": "'the' and 'my' can't 'both' go before salary. Say my 'whole' salary."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "This shop takes ___ cash nor cards, only UPI.",
+   "options": [
+    "either",
+    "both",
+    "neither"
+   ],
+   "answer": "C",
+   "why": "The pair uses 'nor', and the shop takes 'not' cash and not cards, so: 'neither cash nor cards'.",
+   "wrong": {
+    "A": "'either' pairs with 'or'. With 'nor', 'the' first word must be 'neither'.",
+    "B": "'both' pairs with 'and', and would mean the shop takes them. Here it takes 'neither'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Prices were so high that ___ people could afford the new phone.",
+   "options": [
+    "few",
+    "a few",
+    "a little"
+   ],
+   "answer": "A",
+   "why": "'So high that' shows a negative result: not many people could buy it. That is 'few', without 'a'.",
+   "wrong": {
+    "B": "'a few' means some, a positive idea. High prices lead to a negative result: 'few'.",
+    "C": "'a little' is for things we can't count. People are counted, so 'few' or 'a few'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "___ of the two shops gave me a different price.",
+   "options": [
+    "Every",
+    "All",
+    "Each"
+   ],
+   "answer": "C",
+   "why": "With two shops, seen one at a time, we say 'each of'. 'Every' and all are for three or more.",
+   "wrong": {
+    "A": "'Every' can't go straight before 'of', and it is for three or more. Say 'each of'.",
+    "B": "'All' is for three or more. For two shops seen one by one, say 'each of'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "My doctor told me to drink a glass of warm water ___ morning.",
+   "options": [
+    "all",
+    "every",
+    "both"
+   ],
+   "answer": "B",
+   "why": "'Morning' is a word for one, and this is a daily habit, so: 'every morning'.",
+   "wrong": {
+    "A": "'all morning' means from early till noon, not again 'each' day. Say 'every morning'.",
+    "C": "'both' is for two, with a word for more than one. Here it's 'every' single morning."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Hold the stretch for ten seconds on ___ side.",
+   "options": [
+    "each",
+    "every",
+    "all"
+   ],
+   "answer": "A",
+   "why": "Your body has two sides, done one at a time, so we use 'each'. 'Every' is for three or more.",
+   "wrong": {
+    "B": "'every' is for three or more. With two sides, say 'each'.",
+    "C": "'all' needs a word for more than one, and for two we'd say 'both sides'. Here: 'each side'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My grandparents neither smoke or drink.",
+    "My grandparents either smoke nor drink.",
+    "My grandparents neither smoke nor drink."
+   ],
+   "answer": "C",
+   "why": "'Neither' goes with 'nor': they don't smoke and they don't drink.",
+   "wrong": {
+    "A": "'or' goes with 'either'. In careful English, 'neither' pairs with 'nor'.",
+    "B": "'nor' goes with 'neither', not with 'either'. Say 'neither' ... 'nor'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Yesterday I felt sick and stayed in bed all the day.",
+   "options": [
+    "felt",
+    "stayed",
+    "bed",
+    "the"
+   ],
+   "answer": "D",
+   "why": "For the full day, we say 'all day' (or 'the whole' day), with no 'the' after all.",
+   "wrong": {
+    "A": "'felt' is fine: it's past, like yesterday. Look at the end of the sentence.",
+    "B": "'stayed' is fine: it's past, like yesterday. Look at the words after 'bed'.",
+    "C": "'bed' is fine: in bed says where. Look at the words after it."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I wanted some fruit after the gym, but there was ___ in the fridge.",
+   "options": [
+    "no",
+    "none",
+    "not"
+   ],
+   "answer": "B",
+   "why": "No noun comes after the blank, so we use 'none': there was 'none' means not any fruit.",
+   "wrong": {
+    "A": "'no' needs a noun right after it ('no fruit'). With no noun, say 'none'.",
+    "C": "'not' can't stand in place of the fruit. Say 'none', or not any."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Yoga is good for both the body and the mind.",
+    "Yoga is good for both the body as well as the mind.",
+    "Yoga is good for the both body and mind."
+   ],
+   "answer": "A",
+   "why": "'Both' goes with 'and': 'both the body and the mind'. The two things together.",
+   "wrong": {
+    "B": "'Both' pairs with 'and', not with 'as well as'. Say 'both the body and the mind'.",
+    "C": "'the both' isn't used. Say 'both the body and the mind'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which sentence means 'almost nobody in my gym eats junk food'?",
+   "options": [
+    "A few people in my gym eat junk food.",
+    "A little people in my gym eat junk food.",
+    "Few people in my gym eat junk food."
+   ],
+   "answer": "C",
+   "why": "'Few', without 'a', means 'not many', a negative idea, so it says almost nobody eats junk food.",
+   "wrong": {
+    "A": "'A few' means some, a positive idea: a small number do eat it.",
+    "B": "'A little' is for things we can't count. People are counted, so 'few' or 'a few'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Each of these exercises ___ a different muscle.",
+   "options": [
+    "work",
+    "works",
+    "working"
+   ],
+   "answer": "B",
+   "why": "'Each of' means one exercise at a time, so the verb is for one: works.",
+   "wrong": {
+    "A": "'work' is for more than one. 'Each of the exercises' means one at a time: works.",
+    "C": "'working' can't be the main verb alone. 'Each of' takes a verb for one: works."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? All farmer in our village has a Kisan credit card.",
+   "options": [
+    "All",
+    "farmer",
+    "village",
+    "card"
+   ],
+   "answer": "A",
+   "why": "Farmer and has are for one, so we need 'every': Every farmer in our village has a Kisan credit card.",
+   "wrong": {
+    "B": "'farmer' fits has, one person at a time. Look at the word before it.",
+    "C": "'village' is fine: it says where the farmers live. Look at the first word.",
+    "D": "'card' is fine: it's what 'each' farmer has. Look at the first word."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Our bullock cart has a big wheel on ___ side.",
+   "options": [
+    "every",
+    "all",
+    "each"
+   ],
+   "answer": "C",
+   "why": "A cart has two sides, seen one at a time, so we use 'each'. 'Every' is for three or more.",
+   "wrong": {
+    "A": "'every' is for three or more. With two sides, say 'each'.",
+    "B": "'all' needs a word for more than one, and for two we'd say 'both sides'. Here: 'each side'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There was ___ rain in June, so the fields were dry.",
+   "options": [
+    "none",
+    "no",
+    "not"
+   ],
+   "answer": "B",
+   "why": "Before a noun like rain, use 'no': there was no rain means not any rain.",
+   "wrong": {
+    "A": "'none' stands alone or goes before 'of'. Before a noun like rain, say 'no'.",
+    "C": "'not' can't go straight before rain here. Say 'no rain', or not any rain."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The whole people of the village came to the fair.",
+   "options": [
+    "whole",
+    "people",
+    "village",
+    "fair"
+   ],
+   "answer": "A",
+   "why": "'Whole' is for one thing ('the whole village'). For more than one, like people, say 'all': All the people came.",
+   "wrong": {
+    "B": "'people' is fine: it means more than one person. Look at the word before it.",
+    "C": "'village' is fine: it says which people. Look at the word before 'people'.",
+    "D": "'fair' is fine: it's where they went. Look at the word before 'people'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "We grow ___ rice and wheat on our farm.",
+   "options": [
+    "either",
+    "as well as",
+    "both"
+   ],
+   "answer": "C",
+   "why": "You grow the two crops together, and the pair uses 'and', so: 'both rice and wheat'.",
+   "wrong": {
+    "A": "'either' pairs with 'or' and means only one of the two. Here the pair uses 'and'.",
+    "B": "'as well as' doesn't start a pair with 'and'. Say 'both rice and wheat'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Most of farmers here grow sugarcane.",
+    "Most of the farmers here grow sugarcane.",
+    "The most farmers here grow sugarcane."
+   ],
+   "answer": "B",
+   "why": "'Most of' needs 'the', 'my' or 'these' after it: 'most of the farmers'. (Or just: 'most' farmers.)",
+   "wrong": {
+    "A": "'Most of farmers' is missing the. Say 'most of the farmers', or 'most farmers'.",
+    "C": "'The most' is for comparing ('the most sugarcane'). For 'nearly all', say 'most of the'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "The vet checked ___ one of our twelve cows.",
+   "options": [
+    "all",
+    "each of",
+    "every"
+   ],
+   "answer": "C",
+   "why": "To mean 'each' single cow, one by one, say 'every one of our twelve cows'.",
+   "wrong": {
+    "A": "'all one' isn't used. Say 'all twelve cows', or 'every one of them'.",
+    "B": "'each of one' isn't used. Say 'every one of', or 'each one of'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence means the farmers are worried about water this year?",
+   "options": [
+    "There is a little water in the well this year.",
+    "There is little water in the well this year.",
+    "There are a few water in the well this year."
+   ],
+   "answer": "B",
+   "why": "'Little', without 'a', means 'not much', a worried idea, so it says there is almost no water.",
+   "wrong": {
+    "A": "'a little' means some, a more hopeful idea: there is still some water.",
+    "C": "'a few' is for things we can count. Water is an amount, so 'little' or 'a little'."
+   }
+  }
+ ]
+}

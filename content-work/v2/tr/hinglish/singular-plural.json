@@ -1,0 +1,831 @@
+{
+ "title": "Singular aur Plural: ek aur anek",
+ "lesson": {
+  "1": "Ek se zyada ke liye zyadatar words mein '-s' lagta hai: one book, two books. 's', 'sh', 'ch' aur 'x' ke baad '-es' lagta hai: bus → buses, dish → dishes, match → matches, box → boxes. 'o' par khatam hone wale kuch words mein bhi '-es' lagta hai (tomatoes, potatoes, mangoes, heroes), lekin zyadatar mein sirf '-s': photos, videos, radios, kilos.",
+  "2": "'y' par khatam hone wale words: agar 'y' se pehle wala letter 'a', 'e', 'i', 'o' ya 'u' nahi hai, to 'y' ki jagah '-ies' lagao: city → cities, story → stories. Agar hai, to bas '-s' lagao: boy → boys, day → days, key → keys. 'f' ya 'fe' wale kai words mein '-ves' ho jaata hai: leaf → leaves, knife → knives, half → halves, life → lives.",
+  "3": "Kuch common words mein '-s' nahi lagta, woh andar se badal jaate hain: man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice, goose → geese. 'Sheep' aur 'deer' waise hi rehte hain: one sheep, two sheep. 'Jeans' aur 'glasses' (aankhon ka chashma) hamesha ek se zyada maane jaate hain. 'People' aur 'police' ke saath hamesha 'are' ya 'were' lagta hai.",
+  "4": "Kuch cheezein ek-ek karke gini nahi jaatin: water, rice, sugar, money, hair, advice, information, homework, furniture, luggage, equipment, jewellery, news. Inmein kabhi '-s' nahi lagta aur inke saath 'is' ya 'was' aata hai: The news is good. Inhe ginna ho to bolo: 'a piece of advice', 'two bags of rice'.",
+  "5": "two, many, these ke baad ek se zyada wala word (books, buses, children), phir are, were ya bina -s wala verb (play): These buses go to Pune.",
+  "6": "water, rice, news, luggage jaise words mein -s nahi, aur inke saath is ya was: My luggage is in the car.",
+  "7": "one of ke baad ek se zyada wala word aata hai (my friends, the players, our teachers): One of my friends lives in Pune.",
+  "8": "Riya ke do bhai aur teen behenein hain.",
+  "9": "Bachche pillon ke saath khel rahe hain.",
+  "10": "Amma ne ek darjan aam aur do kilo aloo khareede.",
+  "11": "Fridge mein thoda doodh hai.",
+  "12": "Hamari building ke log bahut achhe hain.",
+  "13": "'information', 'advice', 'luggage', 'furniture' aur 'homework' jaise words mein '-s' mat lagao, chahe kitna bhi ho: 'a lot of homework' bolo, 'a lot of homeworks' nahi. 'Children', 'people', 'men' aur 'feet' pehle se hi ek se zyada hain: 'childrens' ya 'feets' kabhi nahi.",
+  "14": "Jab number aur ek word milkar kisi aur word ke baare mein batate hain, to '-s' nahi lagta: a five-day trip, a ten-rupee note. Number ke baad 'dozen' aur 'hundred' mein '-s' nahi lagta: two dozen eggs, five hundred rupees. Lekin 'one of' ke baad ek se zyada wala word aata hai: one of my friends."
+ },
+ "questions": {
+  "1": {
+   "why": "'Two' matlab ek se zyada, aur 'book' mein bas '-s' lagta hai: 'books'.",
+   "wrong": {
+    "A": "'book' ek cheez ke liye hai. 'Two' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'-es' sirf 's', 'sh', 'ch' aur 'x' ke baad lagta hai (buses, boxes). 'Book' mein bas '-s'."
+   }
+  },
+  "2": {
+   "why": "'Thirty' matlab ek se zyada, aur 'child' ka plural andar se badalta hai: 'children'.",
+   "wrong": {
+    "A": "'child' ek ke liye hai. 'Thirty' aur 'are' ke liye ek se zyada chahiye: 'children'.",
+    "B": "'Child' mein '-s' nahi lagta. Iska plural andar se badalta hai: 'children'.",
+    "C": "'children' pehle se hi ek se zyada hai, isliye ismein aur '-s' nahi lagta."
+   }
+  },
+  "3": {
+   "why": "'Six' matlab ek se zyada, aur 'tomato' un 'o'-words mein hai jinmein '-es' lagta hai: 'tomatoes'.",
+   "wrong": {
+    "A": "'tomato' ek ke liye hai. 'Six' ke liye ek se zyada chahiye.",
+    "B": "'Tomato' bhi 'potato' aur 'mango' jaisa hai: ismein sirf '-s' nahi, '-es' lagta hai."
+   }
+  },
+  "4": {
+   "why": "Delhi aur Mumbai do jagah hain, aur 'city' mein 'y' se pehle 't' hai, isliye 'y' ki jagah '-ies': 'cities'.",
+   "wrong": {
+    "B": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'cities'.",
+    "C": "'city' ek jagah ke liye hai. Delhi aur Mumbai do hain, aur verb 'are' hai."
+   }
+  },
+  "5": {
+   "why": "'All my' matlab ek se zyada, aur 'tooth' ka plural alag hai: 'teeth'.",
+   "wrong": {
+    "A": "'Tooth' mein '-s' nahi lagta. Iska plural andar se badalta hai: 'teeth', jaise 'foot' se 'feet'.",
+    "C": "'teeth' pehle se hi ek se zyada hai, isliye ismein aur '-s' nahi lagta.",
+    "D": "'tooth' sirf ek hai. 'All my' matlab ek se zyada."
+   }
+  },
+  "6": {
+   "why": "'Information' ek-ek karke gini nahi jaati, isliye na '-s' lagta hai na 'an'.",
+   "wrong": {
+    "A": "'Information' ka plural nahi hota, isliye kabhi '-s' nahi: 'some information'.",
+    "B": "'an information' nahi bolte, kyunki yeh gini nahi jaati. 'Some information' bolo."
+   }
+  },
+  "7": {
+   "why": "'Woman' ka plural andar se badalta hai: 'women', jaise 'man' se 'men'.",
+   "wrong": {
+    "A": "'Many' theek hai: iska matlab bahut log. Iske baad wala word dekho.",
+    "C": "'work' theek hai: ek se zyada logon ke saath '-s' nahi lagta. Isse pehle wala word dekho.",
+    "D": "'office' theek hai: yeh jagah batata hai. Many ke baad wala word dekho."
+   }
+  },
+  "8": {
+   "why": "Chai ki sugar ek-ek karke gini nahi jaati, isliye '-s' nahi: so much sugar.",
+   "wrong": {
+    "B": "Chai ki sugar ek-ek karke gini nahi jaati, isliye '-s' nahi lagta.",
+    "C": "'-es' sirf 'buses' aur 'boxes' jaise words ke liye hai. Sugar mein yahan kuch nahi lagta."
+   }
+  },
+  "9": {
+   "why": "'Luggage' ek-ek karke gina nahi jaata, isliye '-s' nahi, aur 'How much' poochhte hain.",
+   "wrong": {
+    "A": "'Luggage' ka plural nahi hota, isliye '-s' nahi. Ginna ho to 'pieces of luggage' bolo.",
+    "B": "'much' theek hai, lekin 'luggage' mein kabhi '-s' nahi lagta.",
+    "C": "'many' gini jaane wali cheezon ke liye hai, jaise bags. 'Luggage' gina nahi jaata, to 'How much'."
+   }
+  },
+  "10": {
+   "why": "'Furniture' ek-ek karke gina nahi jaata, isliye ek cheez ki tarah chalta hai: 'the furniture was'.",
+   "wrong": {
+    "A": "'were' ek se zyada ke liye hai. 'Furniture' ek cheez ki tarah chalta hai, to 'was'.",
+    "C": "'are' ek se zyada ke liye hai. 'Furniture' ka plural nahi hota, yeh ek cheez ki tarah chalta hai."
+   }
+  },
+  "11": {
+   "why": "'Mouse' (jaanwar) ka plural andar se badalta hai: 'mice'. Ismein '-s' nahi lagta.",
+   "wrong": {
+    "A": "'boys' theek hai: 'boy' mein 'y' rehta hai aur '-s' lagta hai. Jaanwar wala word dekho.",
+    "B": "'saw' theek hai: yeh see ka past hai. Three ke baad wala word dekho.",
+    "C": "'three' theek hai: yeh batata hai kitne. Iske baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "'Advice' gini nahi jaati, isliye '-s' nahi. 'A piece of advice' matlab ek salaah.",
+   "wrong": {
+    "B": "'Advice' ka plural nahi hota, isliye '-s' nahi. Zyada ke liye 'pieces of advice' bolo.",
+    "C": "'advise' ('s' ke saath) action word hai (I advise you). Jo cheez dete ho woh 'advice' hai."
+   }
+  },
+  "13": {
+   "why": "'Sheep' ek aur kai, dono ke liye same rehta hai, aur 'many sheep' ke saath 'are' lagta hai.",
+   "wrong": {
+    "A": "'Sheep' mein kabhi '-s' nahi lagta: one sheep, two sheep.",
+    "C": "'is' ek cheez ke liye hai. Many sheep ek se zyada hain, isliye 'are' lagao.",
+    "D": "'much' un cheezon ke liye hai jo gini nahi jaatin, jaise water. Sheep gini jaati hain: 'many'."
+   }
+  },
+  "14": {
+   "why": "Water ek-ek karke gina nahi jaata, isliye 'How much water' poochhte hain.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai, jaise glasses. Water khud gina nahi jaata: 'much'.",
+    "C": "'How more' nahi bolte. Paani kitna hai, yeh poochhne ke liye 'How much' bolo."
+   }
+  },
+  "15": {
+   "why": "'Foot' ka plural alag hai: 'feet'. 'Feet' pehle se hi ek se zyada hai, isliye '-s' nahi.",
+   "wrong": {
+    "B": "'were' theek hai: feet ek se zyada hain. Isse pehle wala word dekho.",
+    "C": "'dirty' theek hai: yeh uske pairon ke baare mein batata hai. Arjun's ke baad wala word dekho.",
+    "D": "'match' theek hai: ek hi match tha. Arjun's ke baad wala word dekho."
+   }
+  },
+  "16": {
+   "why": "'These' matlab ek se zyada, aur 'dish' 'sh' par khatam hota hai, isliye '-es': 'dishes'.",
+   "wrong": {
+    "A": "'dish' ek ke liye hai. 'These' ke liye ek se zyada chahiye.",
+    "B": "'sh' ke baad sirf '-s' nahi, '-es' lagta hai: 'dishes', jaise 'brushes'."
+   }
+  },
+  "17": {
+   "why": "'Four' matlab ek se zyada, aur 'potato' un 'o'-words mein hai jinmein '-es' lagta hai: 'potatoes'.",
+   "wrong": {
+    "A": "'potato' ek ke liye hai. 'Four' ke liye ek se zyada chahiye.",
+    "C": "'Potato' bhi 'tomato' aur 'mango' jaisa hai: ismein sirf '-s' nahi, '-es' lagta hai."
+   }
+  },
+  "18": {
+   "why": "'Two' matlab ek se zyada, aur 'knife' 'fe' par khatam hota hai, isliye '-ves': 'knives'.",
+   "wrong": {
+    "A": "'knife' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "B": "'knife' aur 'leaf' jaise words mein 'f' ya 'fe' ki jagah '-ves' aata hai: 'knives', 'leaves'."
+   }
+  },
+  "19": {
+   "why": "'Leaf' 'f' par khatam hota hai, isliye ek se zyada ke liye '-ves': 'leaves'.",
+   "wrong": {
+    "A": "'There' theek hai: 'There are' batata hai ki kuch wahan hai. 'Many' ke baad wala word dekho.",
+    "B": "'many' theek hai: matlab bahut saari pattiyan. Iske baad wala word dekho.",
+    "D": "'plant' theek hai: ek hi curry plant hai. Many ke baad wala word dekho."
+   }
+  },
+  "20": {
+   "why": "Rice daana-daana gina nahi jaata, isliye '-s' nahi aur ek cheez ki tarah: 'rice is'.",
+   "wrong": {
+    "B": "Rice mein kabhi '-s' nahi lagta, kyunki use ek-ek karke nahi ginte.",
+    "C": "'are' ek se zyada ke liye hai. Rice ek cheez ki tarah chalta hai, to 'is'."
+   }
+  },
+  "21": {
+   "why": "'Two' matlab ek se zyada, aur 'loaf' 'f' par khatam hota hai, isliye '-ves': 'loaves'.",
+   "wrong": {
+    "B": "'loaf' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "'Loaf' bhi 'leaf' aur 'half' jaisa hai: 'f' ki jagah '-ves': 'loaves'."
+   }
+  },
+  "22": {
+   "why": "'One of my' matlab group mein se ek, isliye uske baad wala word ek se zyada hoga: 'friends'.",
+   "wrong": {
+    "A": "'One' theek hai: group ke ek insaan ki baat hai. 'My' ke baad wala word dekho.",
+    "C": "'makes' theek hai: kaam karne wala 'one' hai, isliye '-s' lagta hai. 'My' ke baad wala word dekho.",
+    "D": "'best' theek hai: matlab isse achhi biryani koi nahi banata. 'My' ke baad wala word dekho."
+   }
+  },
+  "23": {
+   "why": "Number ke baad 'dozen' mein '-s' nahi lagta, lekin eggs ek se zyada hain: three dozen eggs.",
+   "wrong": {
+    "B": "Number ke baad 'dozen' bina '-s' ke rehta hai: three dozen eggs.",
+    "C": "Number ke baad 'dozen' mein '-s' nahi, aur 'egg' mein '-s' chahiye: three dozen eggs.",
+    "D": "'Three dozen' matlab 36 'eggs', isliye 'egg' mein '-s' chahiye: eggs."
+   }
+  },
+  "24": {
+   "why": "'Three' matlab ek se zyada, aur 'camera' mein bas '-s' lagta hai: 'cameras'.",
+   "wrong": {
+    "A": "'camera' ek ke liye hai. 'Three' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "B": "'s' se pehle ' kiska hai yeh batata hai (the camera's lens). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "25": {
+   "why": "'Two' matlab ek se zyada, aur 'video' mein bas '-s' lagta hai: 'videos', jaise 'photos' aur 'radios'.",
+   "wrong": {
+    "A": "'video' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "Sirf kuch 'o'-words mein '-es' lagta hai (tomatoes, potatoes). 'Video' mein bas '-s': 'videos'."
+   }
+  },
+  "26": {
+   "why": "Kai phones aur remotes ki batteries matlab ek se zyada. 'y' se pehle 'r' hai, isliye 'y' ki jagah '-ies'.",
+   "wrong": {
+    "A": "'battery' ek ke liye hai. Shop bahut saari bechti hai, to ek se zyada chahiye.",
+    "B": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'batteries'."
+   }
+  },
+  "27": {
+   "why": "'Photo' mein ek se zyada ke liye bas '-s' lagta hai, jaise 'video' aur 'radio': 'photos'.",
+   "wrong": {
+    "A": "'grandfather' theek hai: woh ek insaan hain, isliye 'saves' mein '-s' hai. 'His' ke baad wala word dekho.",
+    "B": "'saves' theek hai: grandfather ek insaan hain. 'His' ke baad wala word dekho.",
+    "D": "'cloud' theek hai: yeh batata hai photos kahan jaati hain. 'His' ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "'Information' ek-ek karke gini nahi jaati, isliye na '-s' lagta hai na 'a' ya 'an'.",
+   "wrong": {
+    "A": "'Information' ka plural nahi hota, isliye ismein kabhi '-s' nahi lagta.",
+    "C": "'an information' nahi bolte, kyunki yeh ek-ek karke gini nahi jaati."
+   }
+  },
+  "29": {
+   "why": "'Many' matlab ek se zyada log, aur 'person' ka plural 'people' hai, bina '-s' ke.",
+   "wrong": {
+    "B": "'peoples' matlab alag-alag deshon ya samudayon ke log. Kai logon ke liye 'people' pehle se hi kaafi hai.",
+    "C": "'person' ek ke liye hai. 'Many' ke liye ek se zyada chahiye: 'people'."
+   }
+  },
+  "30": {
+   "why": "Jab number aur ek word milkar kisi aur word ke baare mein batate hain, to '-s' nahi lagta: a two-year plan.",
+   "wrong": {
+    "A": "Yahan 'two-year' plan ke baare mein bata raha hai, isliye 'year' mein '-s' nahi.",
+    "B": "' kiska hai yeh batata hai, lekin year ka yahan kuch nahi hai. 'A two-year plan' bolo."
+   }
+  },
+  "31": {
+   "why": "Earphones ek jodi hain, ek se zyada, isliye verb 'are' hoga: earphones are not working.",
+   "wrong": {
+    "A": "'Ravi's' theek hai: yeh batata hai earphones kiske hain. Verb dekho.",
+    "B": "'earphones' theek hai: yeh jodi mein aate hain. Iske baad wala verb dekho.",
+    "D": "'working' 'are not' ke baad theek hai. Isse pehle wala verb dekho."
+   }
+  },
+  "32": {
+   "why": "'Two' matlab ek se zyada. 'Company' mein 'y' se pehle 'n' hai, isliye 'y' ki jagah '-ies'.",
+   "wrong": {
+    "A": "'company' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'companies'."
+   }
+  },
+  "33": {
+   "why": "Strengths aur weaknesses dono ek se zyada hain. 'Weakness' 's' par khatam hota hai, isliye '-es'.",
+   "wrong": {
+    "B": "'weakness' ek ke liye hai. Yeh 'strengths' ke saath jodi mein hai, isliye ek se zyada chahiye.",
+    "C": "'s' ke baad sirf '-s' nahi, '-es' lagta hai: 'weaknesses', jaise 'buses' aur 'classes'."
+   }
+  },
+  "34": {
+   "why": "'Three' matlab ek se zyada, aur 'man' ka plural andar se badalta hai: 'men'.",
+   "wrong": {
+    "A": "'man' ek ke liye hai. 'Three' ke liye ek se zyada chahiye.",
+    "B": "'Man' mein '-s' nahi lagta. Yeh andar se badalta hai: 'men', jaise 'woman' se 'women'."
+   }
+  },
+  "35": {
+   "why": "'Advice' ek-ek karke gini nahi jaati, isliye ismein kabhi '-s' nahi lagta: some good advice.",
+   "wrong": {
+    "A": "'HR' theek hai: yeh batata hai kaun sa manager. 'Good' ke baad wala word dekho.",
+    "B": "'gave' theek hai: yeh 'give' ka past hai. 'Good' ke baad wala word dekho.",
+    "C": "'good' theek hai: yeh advice ke baare mein batata hai. Iske baad wala word dekho."
+   }
+  },
+  "36": {
+   "why": "'Two' matlab ek se zyada, aur 'branch' 'ch' par khatam hota hai, isliye '-es': 'branches'.",
+   "wrong": {
+    "A": "'ch' ke baad sirf '-s' nahi, '-es' lagta hai: 'branches'.",
+    "C": "'branch' ek ke liye hai. 'Two' ke liye ek se zyada chahiye."
+   }
+  },
+  "37": {
+   "why": "'One of your' matlab group mein se ek, isliye uske baad wala word ek se zyada hoga: 'projects'.",
+   "wrong": {
+    "B": "'one of' ke baad poora group chahiye, yaani ek se zyada: 'projects'.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. Ek se zyada projects ke liye bas '-s' lagao."
+   }
+  },
+  "38": {
+   "why": "'People' pehle se hi ek se zyada log hain, isliye '-s' nahi aur 'were' lagta hai.",
+   "wrong": {
+    "B": "'People' pehle se hi ek se zyada log hain, isliye yahan '-s' nahi.",
+    "C": "'was' ek ke liye hai. 'People' matlab ek se zyada log, isliye 'were'.",
+    "D": "'is' ek ke liye hai. 'People' matlab ek se zyada log."
+   }
+  },
+  "39": {
+   "why": "'News' 's' par khatam hota hai, par yeh ek se zyada nahi hai: ek cheez ki tarah chalta hai, isliye 'the news was'.",
+   "wrong": {
+    "A": "'were' ek se zyada ke liye hai. 'News' 's' par khatam hota hai, par ek cheez ki tarah chalta hai.",
+    "B": "'are' ek se zyada ke liye hai. 'News' ek cheez ki tarah chalta hai, isliye 'is' ya 'was' lagta hai."
+   }
+  },
+  "40": {
+   "why": "'Eight' matlab ek se zyada, aur 'leg' mein bas '-s' lagta hai: 'legs'.",
+   "wrong": {
+    "B": "'leg' ek ke liye hai. 'Eight' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (the leg's hair). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "41": {
+   "why": "Plant ke bahut saare patte hote hain. 'Leaf' 'f' par khatam hota hai, isliye '-ves': 'leaves'.",
+   "wrong": {
+    "A": "'leaf' ek ke liye hai. Plants ke bahut patte hote hain, isliye ek se zyada chahiye.",
+    "C": "'Leaf' bhi 'knife' aur 'half' jaisa hai: 'f' ki jagah '-ves': 'leaves'."
+   }
+  },
+  "42": {
+   "why": "Microscope mein ek se zyada 'lens' hote hain, aur lens 's' par khatam hota hai, isliye '-es': 'lenses'.",
+   "wrong": {
+    "A": "'lens' ek ke liye hai, aur ek lens ke saath 'a' lagta: a glass lens. Yahan zyada hain.",
+    "B": "'s' se pehle ' kiska hai yeh batata hai. Ek se zyada lens ke liye '-es' lagao: 'lenses'."
+   }
+  },
+  "43": {
+   "why": "'Goose' ka plural andar se badalta hai, jaise 'tooth' aur 'foot' ka: 'geese'.",
+   "wrong": {
+    "A": "'many' theek hai: matlab bahut saare pakshi. Iske baad wala word dekho.",
+    "C": "'fly' theek hai: ek se zyada pakshiyon ke saath '-s' nahi lagta. Isse pehle wala word dekho.",
+    "D": "'countries' theek hai: 'y' ki jagah '-ies' laga hai. Pakshi wala word dekho."
+   }
+  },
+  "44": {
+   "why": "'Deer' ek aur ek se zyada, dono ke liye same rehta hai, jaise 'sheep': one deer, two deer.",
+   "wrong": {
+    "A": "'Deer' mein kabhi '-s' nahi lagta: one deer, two deer, jaise 'sheep'.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. 'Deer' ek se zyada ke liye bhi same rehta hai."
+   }
+  },
+  "45": {
+   "why": "'Information' ek-ek karke gini nahi jaati, isliye ismein kabhi '-s' nahi lagta, chahe bahut ho.",
+   "wrong": {
+    "A": "'Information' ka plural nahi hota, isliye '-s' nahi, 'a lot of' ke saath bhi nahi."
+   }
+  },
+  "46": {
+   "why": "'News' 's' par khatam hota hai, par ek cheez ki tarah chalta hai, isliye 'was': The news was.",
+   "wrong": {
+    "A": "'news' theek hai: yeh kabhi badalta nahi. Par yeh ek cheez ki tarah chalta hai, to verb dekho.",
+    "B": "'Chandrayaan' theek hai: yeh mission ka naam hai. Verb dekho.",
+    "C": "'landing' theek hai: yeh batata hai news kis baare mein hai. Verb dekho."
+   }
+  },
+  "47": {
+   "why": "'Monkey' aur 'donkey' mein 'y' se pehle 'e' hai, isliye 'y' rehta hai aur bas '-s' lagta hai.",
+   "wrong": {
+    "B": "'y' ki jagah '-ies' sirf 't' ya 'r' jaise letters ke baad aata hai (cities). 'e' ke baad 'y' rakho: 'monkeys'.",
+    "C": "'donkies' mein 'y' badla, par 'y' se pehle 'e' hai, isliye y rakho: 'donkeys'.",
+    "D": "'monkies' mein 'y' badla, par 'y' se pehle 'e' hai, isliye y rakho: 'monkeys'."
+   }
+  },
+  "48": {
+   "why": "'Eleven' matlab ek se zyada, aur 'player' mein bas '-s' lagta hai: 'players'.",
+   "wrong": {
+    "B": "'player' ek ke liye hai. 'Eleven' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (the player's bat). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "49": {
+   "why": "'Three' matlab ek se zyada, aur 'six' 'x' par khatam hota hai, isliye '-es': 'sixes'.",
+   "wrong": {
+    "A": "'six' ek shot ke liye hai. 'Three' ke liye ek se zyada chahiye.",
+    "B": "'x' ke baad sirf '-s' nahi, '-es' lagta hai: 'sixes', jaise 'boxes'."
+   }
+  },
+  "50": {
+   "why": "'Three' matlab ek se zyada, aur 'match' 'ch' par khatam hota hai, isliye '-es': 'matches'.",
+   "wrong": {
+    "B": "'match' ek ke liye hai. 'Three' ke liye ek se zyada chahiye.",
+    "C": "'ch' ke baad sirf '-s' nahi, '-es' lagta hai: 'matches', jaise 'watches'."
+   }
+  },
+  "51": {
+   "why": "'Foot' ka plural andar se badalta hai: 'feet'. Ismein kabhi '-s' nahi lagta.",
+   "wrong": {
+    "A": "'fielders' theek hai: 'fielder' mein bas '-s' lagta hai. Aakhri word dekho.",
+    "B": "'saved' theek hai: yeh 'save' ka past hai. Aakhri word dekho.",
+    "C": "'runs' theek hai: 'run' mein bas '-s' lagta hai. Aakhri word dekho."
+   }
+  },
+  "52": {
+   "why": "'Jersey' mein 'y' se pehle 'e' hai, isliye 'y' rehta hai aur bas '-s' lagta hai: 'jerseys'.",
+   "wrong": {
+    "A": "'y' ki jagah '-ies' sirf 't' ya 'r' jaise letters ke baad aata hai. 'e' ke baad 'y' rakho: 'jerseys'.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. Ek se zyada jersey ke liye bas '-s' lagao."
+   }
+  },
+  "53": {
+   "why": "'One of the best' group mein se ek ko chunta hai, isliye uske baad wala word ek se zyada hoga: 'batters'.",
+   "wrong": {
+    "A": "'one of the best' ke baad poora group chahiye, yaani ek se zyada: 'batters'.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. 'one of' ke baad bas '-s' lagao: 'batters'."
+   }
+  },
+  "54": {
+   "why": "'Equipment' ek-ek karke gina nahi jaata, isliye ek cheez ki tarah chalta hai: 'the equipment has'.",
+   "wrong": {
+    "A": "'have' ek se zyada ke liye hai. 'Equipment' ka plural nahi hota, yeh ek cheez ki tarah chalta hai.",
+    "B": "'are' ek se zyada ke liye hai, aur 'are arrived' nahi bolte. 'Equipment' ek cheez ki tarah chalta hai: 'has'."
+   }
+  },
+  "55": {
+   "why": "Both wicketkeepers do log hain, isliye action word mein '-s' nahi lagta: 'wear'.",
+   "wrong": {
+    "A": "'Both' theek hai: matlab do. Isliye action word mein '-s' nahi hona chahiye.",
+    "B": "'wicketkeepers' theek hai: yeh 'Both' se match karta hai. Action word dekho.",
+    "D": "'gloves' theek hai: 'glove' mein bas '-s' lagta hai. Isse pehle wala action word dekho."
+   }
+  },
+  "56": {
+   "why": "'Three' matlab ek se zyada, aur 'class' 's' par khatam hota hai, isliye '-es': 'classes'.",
+   "wrong": {
+    "B": "'class' ek ke liye hai. 'Three' ke liye ek se zyada chahiye.",
+    "C": "'s' ke baad sirf '-s' nahi, '-es' lagta hai: 'classes', jaise 'buses'."
+   }
+  },
+  "57": {
+   "why": "'Many' matlab ek se zyada. 'Dictionary' mein 'y' se pehle 'r' hai, isliye 'y' ki jagah '-ies'.",
+   "wrong": {
+    "A": "'dictionary' ek ke liye hai. 'Many' ke liye ek se zyada chahiye.",
+    "B": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'dictionaries'."
+   }
+  },
+  "58": {
+   "why": "'Two' matlab ek se zyada, aur 'shelf' 'f' par khatam hota hai, isliye '-ves': 'shelves'.",
+   "wrong": {
+    "A": "'shelf' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "'Shelf' bhi 'leaf' aur 'half' jaisa hai: 'f' ki jagah '-ves': 'shelves'."
+   }
+  },
+  "59": {
+   "why": "'Homework' ek-ek karke gina nahi jaata, isliye ismein kabhi '-s' nahi lagta, 'a lot of' ke saath bhi nahi.",
+   "wrong": {
+    "A": "'professor' theek hai: ek professor hai, isliye 'gives' mein '-s' hai. Aakhir mein woh kya deta hai, woh dekho.",
+    "B": "'gives' theek hai: professor ek insaan hai. 'a lot of' ke baad wala word dekho.",
+    "C": "'lot' theek hai: 'a lot of' har tarah ke words ke saath chalta hai. Iske baad wala word dekho."
+   }
+  },
+  "60": {
+   "why": "'Both' matlab do, isliye 'roommate' mein '-s' chahiye, aur ek se zyada ke saath 'are' lagta hai.",
+   "wrong": {
+    "B": "'Both' matlab do log, isliye 'roommate' mein '-s' chahiye: 'roommates'.",
+    "C": "'is' ek ke liye hai. Do roommates ke saath 'are' lagta hai."
+   }
+  },
+  "61": {
+   "why": "'One of my' group mein se ek ko chunta hai, isliye uske baad wala word ek se zyada hoga: 'classmates'.",
+   "wrong": {
+    "B": "'one of my' ke baad poora group chahiye, yaani ek se zyada: 'classmates'.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. 'one of my' ke baad bas '-s' lagao."
+   }
+  },
+  "62": {
+   "why": "Aankhon ke liye jo pehente hain, woh hamesha ek se zyada maana jaata hai: 'glasses'.",
+   "wrong": {
+    "A": "'wears' theek hai: Riya ek insaan hai. Woh kya pehenti hai, woh dekho.",
+    "C": "'board' theek hai: class mein ek hi board hai. Riya kya pehenti hai, woh dekho.",
+    "D": "'clearly' theek hai: yeh batata hai woh kaise dekhti hai. Riya kya pehenti hai, woh dekho."
+   }
+  },
+  "63": {
+   "why": "Jab number aur ek word milkar kisi aur word ke baare mein batate hain, to dono mein '-s' nahi: a hundred-rupee note.",
+   "wrong": {
+    "A": "Yahan 'hundred-rupee' note ke baare mein bata raha hai, isliye 'rupee' mein '-s' nahi.",
+    "B": "'a' ya number ke baad 'hundred' mein kabhi '-s' nahi lagta: 'a hundred-rupee note'."
+   }
+  },
+  "64": {
+   "why": "'These' matlab ek se zyada, aur 'email' mein bas '-s' lagta hai: 'emails'.",
+   "wrong": {
+    "A": "'email' ek ke liye hai. 'These' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (the email's subject). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "65": {
+   "why": "'Two' matlab ek se zyada, aur 'box' 'x' par khatam hota hai, isliye '-es': 'boxes'.",
+   "wrong": {
+    "A": "'box' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "'x' ke baad sirf '-s' nahi, '-es' lagta hai: 'boxes', jaise 'sixes'."
+   }
+  },
+  "66": {
+   "why": "'Two' matlab ek se zyada. 'Day' mein 'y' se pehle 'a' hai, isliye 'y' rakho aur '-s' lagao: 'days'.",
+   "wrong": {
+    "A": "'day' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "B": "'y' ki jagah '-ies' sirf 't' ya 'r' jaise letters ke baad aata hai (cities). 'a' ke baad 'y' rakho: 'days'."
+   }
+  },
+  "67": {
+   "why": "'Furniture' ek-ek karke gina nahi jaata, isliye ismein kabhi '-s' nahi lagta: new furniture.",
+   "wrong": {
+    "A": "'ordered' theek hai: yeh 'order' ka past hai. 'New' ke baad wala word dekho.",
+    "B": "'new' theek hai: yeh batata hai humne kaisa saamaan manga. Iske baad wala word dekho.",
+    "D": "'room' theek hai: ek meeting room. 'New' ke baad wala word dekho."
+   }
+  },
+  "68": {
+   "why": "'Salaries' ek se zyada hain: 'y' se pehle 'r' hai, isliye 'y' ki jagah '-ies', aur saath mein 'are'.",
+   "wrong": {
+    "B": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'salaries'.",
+    "C": "'is' ek ke liye hai. 'Salaries' ek se zyada hain, isliye 'are'."
+   }
+  },
+  "69": {
+   "why": "'Two' matlab ek se zyada. 'Copy' mein 'y' se pehle 'p' hai, isliye 'y' ki jagah '-ies'.",
+   "wrong": {
+    "A": "'copy' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'copies'."
+   }
+  },
+  "70": {
+   "why": "'One of the' group mein se ek ko chunta hai, isliye uske baad wala word ek se zyada hoga: 'employees'.",
+   "wrong": {
+    "A": "'manager' theek hai: ek manager hai, isliye 'wants' mein '-s' hai. 'one of the' ke baad wala word dekho.",
+    "B": "'wants' theek hai: manager ek insaan hai. 'one of the' ke baad wala word dekho.",
+    "D": "'Saturday' theek hai: yeh ek din hai. 'one of the' ke baad wala word dekho."
+   }
+  },
+  "71": {
+   "why": "'News' 's' par khatam hota hai, par ek cheez ki tarah chalta hai, isliye 'is': the news is.",
+   "wrong": {
+    "B": "'are' ek se zyada ke liye hai. 'News' 's' par khatam hota hai, par ek cheez ki tarah chalta hai.",
+    "C": "'News' kabhi nahi badalta: '-es' nahi lagta. Aur iske saath 'is' aata hai.",
+    "D": "'new' matlab naya. Khabar ke liye word hamesha 'news' hai, 's' ke saath."
+   }
+  },
+  "72": {
+   "why": "'Four' matlab ek se zyada, aur 'ticket' mein bas '-s' lagta hai: 'tickets'.",
+   "wrong": {
+    "A": "'ticket' ek ke liye hai. 'Four' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "B": "'s' se pehle ' kiska hai yeh batata hai (the ticket's price). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "73": {
+   "why": "Woh ek se zyada kahaniyan sunati hain. 'y' se pehle 'r' hai, isliye 'y' ki jagah '-ies': 'stories'.",
+   "wrong": {
+    "B": "'story' ek ke liye hai, aur ek ke saath 'a' lagta: a story. Woh kai sunati hain.",
+    "C": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'stories'."
+   }
+  },
+  "74": {
+   "why": "'Two' matlab ek se zyada, aur 'hero' un 'o'-words mein hai jinmein '-es' lagta hai: 'heroes'.",
+   "wrong": {
+    "A": "'hero' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "B": "'Hero' bhi 'tomato' aur 'potato' jaisa hai: ismein sirf '-s' nahi, '-es' lagta hai."
+   }
+  },
+  "75": {
+   "why": "'Child' ka plural andar se badalta hai: 'children'. Ismein kabhi '-s' nahi lagta.",
+   "wrong": {
+    "A": "'Three' theek hai: yeh batata hai kitne. Iske baad wala word dekho.",
+    "C": "'sang' theek hai: yeh 'sing' ka past hai. Isse pehle wala word dekho.",
+    "D": "'film' theek hai: ek nayi film. 'Three' ke baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "Woh ek se zyada collect karte hain, aur 'radio' mein bas '-s' lagta hai, jaise 'photo' aur 'video': 'radios'.",
+   "wrong": {
+    "A": "Sirf kuch 'o'-words mein '-es' lagta hai (tomatoes, heroes). 'Radio' mein bas '-s'.",
+    "C": "'radio' ek ke liye hai, aur ek ke saath 'an' lagta: an old radio. Woh kai collect karte hain."
+   }
+  },
+  "77": {
+   "why": "'Two' matlab ek se zyada, aur 'thief' 'f' par khatam hota hai, isliye '-ves': 'thieves'.",
+   "wrong": {
+    "B": "'thief' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "'Thief' bhi 'leaf' aur 'knife' jaisa hai: 'f' ki jagah '-ves': 'thieves'."
+   }
+  },
+  "78": {
+   "why": "'People' pehle se hi ek se zyada log hain, isliye '-s' nahi lagta: many people.",
+   "wrong": {
+    "A": "'film' theek hai: ek hi film hai. 'Many' ke baad wala word dekho.",
+    "B": "'sad' theek hai: yeh film ke baare mein batata hai. 'Many' ke baad wala word dekho.",
+    "D": "'hall' theek hai: ek cinema hall. 'Many' ke baad wala word dekho."
+   }
+  },
+  "79": {
+   "why": "Jab number aur ek word milkar kisi aur word ke baare mein batate hain, to '-s' nahi lagta: a three-hour film.",
+   "wrong": {
+    "A": "Yahan 'three-hour' film ke baare mein bata raha hai, isliye 'hour' mein '-s' nahi.",
+    "B": "' kiska hai yeh batata hai, lekin hour ka yahan kuch nahi hai. 'A three-hour film' bolo."
+   }
+  },
+  "80": {
+   "why": "'Two' matlab ek se zyada, aur 'bus' 's' par khatam hota hai, isliye '-es': 'buses'.",
+   "wrong": {
+    "B": "'bus' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "'s' ke baad sirf '-s' nahi, '-es' lagta hai: 'buses', jaise 'classes'."
+   }
+  },
+  "81": {
+   "why": "'Four' matlab ek se zyada, aur 'night' mein bas '-s' lagta hai: 'nights'.",
+   "wrong": {
+    "A": "'night' ek ke liye hai. 'Four' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (a night's sleep). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "82": {
+   "why": "'Five' matlab ek se zyada. 'y' se pehle 'r' hai, isliye 'y' ki jagah '-ies': 'countries'.",
+   "wrong": {
+    "B": "'country' ek ke liye hai. 'Five' ke liye ek se zyada chahiye.",
+    "C": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'countries'."
+   }
+  },
+  "83": {
+   "why": "'Luggage' ek-ek karke gina nahi jaata, isliye ismein kabhi '-s' nahi lagta: your luggage.",
+   "wrong": {
+    "A": "'Please' theek hai: yeh request ko polite banata hai. 'Your' ke baad wala word dekho.",
+    "B": "'keep' theek hai: yahi kaam karne ko kaha hai. 'Your' ke baad wala word dekho.",
+    "D": "'seat' theek hai: ek seat. 'Your' ke baad wala word dekho."
+   }
+  },
+  "84": {
+   "why": "'Both' matlab do, isliye 'train' mein '-s' chahiye, aur ek se zyada ke saath 'were' lagta hai.",
+   "wrong": {
+    "A": "'Both' matlab do, isliye 'train' mein '-s' chahiye: both trains.",
+    "B": "'was' ek ke liye hai. Do trains ke saath 'were' lagta hai."
+   }
+  },
+  "85": {
+   "why": "'Two' matlab ek se zyada. 'y' se pehle 'd' hai, isliye 'y' ki jagah '-ies': 'ladies'.",
+   "wrong": {
+    "A": "'lady' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'ladies'."
+   }
+  },
+  "86": {
+   "why": "'Ten-day' trip ke baare mein batata hai, isliye 'day' mein '-s' nahi: a ten-day trip.",
+   "wrong": {
+    "A": "'went' theek hai: yeh 'go' ka past hai. 'Trip' se pehle wala word dekho.",
+    "C": "'trip' theek hai: ek trip. Jo word iske baare mein batata hai, woh dekho.",
+    "D": "'Kerala' theek hai: yeh jagah batata hai. 'Trip' se pehle wala word dekho."
+   }
+  },
+  "87": {
+   "why": "'Police' matlab officers ka group, aur iske saath hamesha 'are' lagta hai: the police are.",
+   "wrong": {
+    "A": "'is' ek ke liye hai. 'Police' hamesha ek se zyada officers hote hain, isliye 'are'.",
+    "B": "'was' ek ke liye hai. 'Police' ke saath hamesha 'are' ya 'were' lagta hai."
+   }
+  },
+  "88": {
+   "why": "'Ten' matlab ek se zyada, aur 'rupee' mein bas '-s' lagta hai: ten rupees.",
+   "wrong": {
+    "A": "'rupee' ek ke liye hai. 'Ten' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. Ek se zyada rupee ke liye bas '-s' lagao."
+   }
+  },
+  "89": {
+   "why": "'Two' matlab ek se zyada, aur 'kilo' mein bas '-s' lagta hai, jaise 'photo': 'kilos'.",
+   "wrong": {
+    "B": "'kilo' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "Sirf kuch 'o'-words mein '-es' lagta hai (tomatoes, heroes). 'Kilo' mein bas '-s'."
+   }
+  },
+  "90": {
+   "why": "'Many' matlab ek se zyada, aur 'pair' mein bas '-s' lagta hai: many pairs.",
+   "wrong": {
+    "B": "'pair' ek ke liye hai. 'Many' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. Ek se zyada pair ke liye bas '-s' lagao."
+   }
+  },
+  "91": {
+   "why": "Money ek-ek karke gina nahi jaata (hum rupees ginte hain), isliye '-s' nahi: all my money.",
+   "wrong": {
+    "A": "'keep' theek hai: yeh batata hai main paise ke saath kya karta hoon. 'My' ke baad wala word dekho.",
+    "B": "'all' theek hai: matlab saara. 'My' ke baad wala word dekho.",
+    "D": "'account' theek hai: ek savings account. 'My' ke baad wala word dekho."
+   }
+  },
+  "92": {
+   "why": "English mein 'jeans' hamesha ek se zyada maani jaati hai, isliye 'these jeans are' bolte hain.",
+   "wrong": {
+    "A": "'Jeans' hamesha ek se zyada hai, isliye iske saath 'these' aur 'are' lagta hai.",
+    "B": "Kapde ke liye word hamesha 'jeans' hai, '-s' ke saath."
+   }
+  },
+  "93": {
+   "why": "'Two' matlab ek se zyada, aur 'half' 'f' par khatam hota hai, isliye '-ves': 'halves'.",
+   "wrong": {
+    "A": "'half' ek hisse ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "C": "'Half' bhi 'leaf' aur 'knife' jaisa hai: 'f' ki jagah '-ves': 'halves'."
+   }
+  },
+  "94": {
+   "why": "Number ke baad 'hundred' mein '-s' nahi lagta: two hundred rupees.",
+   "wrong": {
+    "A": "'paid' theek hai: yeh 'pay' ka past hai. Number wale words dekho.",
+    "C": "'rupees' theek hai: two hundred rupees ek se zyada hain. Isse pehle wala word dekho.",
+    "D": "'kurta' theek hai: ek kurta. Number wale words dekho."
+   }
+  },
+  "95": {
+   "why": "'Jewellery' ek-ek karke gini nahi jaati, isliye ek cheez ki tarah chalti hai: 'jewellery is'.",
+   "wrong": {
+    "A": "'are' ek se zyada ke liye hai. 'Jewellery' ka plural nahi hota, yeh ek cheez ki tarah chalti hai.",
+    "C": "'were' ek se zyada ke liye hai, aur past bhi hai. 'Jewellery' ke saath 'is' lagta hai."
+   }
+  },
+  "96": {
+   "why": "'Five' matlab ek se zyada, aur 'kilometre' mein bas '-s' lagta hai: 'kilometres'.",
+   "wrong": {
+    "B": "'kilometre' ek ke liye hai. 'Five' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai. Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "97": {
+   "why": "'Two' matlab ek se zyada, aur 'peach' 'ch' par khatam hota hai, isliye '-es': 'peaches'.",
+   "wrong": {
+    "A": "'peach' ek ke liye hai. 'Two' ke liye ek se zyada chahiye.",
+    "B": "'ch' ke baad sirf '-s' nahi, '-es' lagta hai: 'peaches', jaise 'matches'."
+   }
+  },
+  "98": {
+   "why": "Yahan saare newborn babies ki baat hai, ek se zyada. 'y' se pehle 'b' hai, isliye 'y' ki jagah '-ies'.",
+   "wrong": {
+    "A": "'baby' ek ke liye hai, aur 'sleep' mein '-s' nahi hai, isliye ek se zyada chahiye.",
+    "B": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai: 'babies'."
+   }
+  },
+  "99": {
+   "why": "'Equipment' ek-ek karke gina nahi jaata, isliye ismein kabhi '-s' nahi: a lot of new equipment.",
+   "wrong": {
+    "A": "'gym' theek hai: ek gym hai, isliye 'has'. Aakhri word dekho.",
+    "B": "'has' theek hai: hamara gym ek jagah hai. Aakhri word dekho.",
+    "C": "'lot' theek hai: 'a lot of' har tarah ke words ke saath chalta hai. 'New' ke baad wala word dekho."
+   }
+  },
+  "100": {
+   "why": "Yahan saari green vegetables ki baat hai, ek se zyada, isliye 'vegetable' mein '-s' aur saath mein 'have'.",
+   "wrong": {
+    "A": "Yahan saari green 'vegetables' ki baat hai, isliye word mein '-s' chahiye: vegetables.",
+    "C": "'has' ek ke liye hai. 'Vegetables' ek se zyada hain, isliye 'have'."
+   }
+  },
+  "101": {
+   "why": "Sir ke baal ek-ek karke gine nahi jaate, isliye hair mein '-s' nahi aur saath mein 'is'.",
+   "wrong": {
+    "B": "'hairs' matlab kuch alag-alag baal. Yahan saare baalon ki baat hai, aur verb 'is' hai.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (the hair's colour). Yahan bas 'hair' chahiye."
+   }
+  },
+  "102": {
+   "why": "'People' matlab ek se zyada log, isliye verb 'have' hoga: many people have.",
+   "wrong": {
+    "A": "'Many' theek hai: matlab bahut log. Verb dekho.",
+    "B": "'people' theek hai: yeh pehle se hi ek se zyada hai. 'Class' ke baad wala verb dekho.",
+    "D": "'problems' theek hai: 'problem' mein bas '-s' lagta hai. Isse pehle wala verb dekho."
+   }
+  },
+  "103": {
+   "why": "'Our' matlab kai log, isliye kai 'lives'. 'Life' 'fe' par khatam hota hai, isliye '-ves': lives.",
+   "wrong": {
+    "A": "'Life' bhi 'knife' aur 'wife' jaisa hai: 'fe' ki jagah '-ves': 'lives'.",
+    "C": "'life' ek cheez hai, isliye iske saath 'are' nahi lagta. Ek se zyada: 'lives'."
+   }
+  },
+  "104": {
+   "why": "'Twenty' matlab ek se zyada, aur 'goat' mein bas '-s' lagta hai: 'goats'.",
+   "wrong": {
+    "A": "'goat' ek ke liye hai. 'Twenty' ke liye ek se zyada chahiye, to '-s' lagao.",
+    "B": "'s' se pehle ' kiska hai yeh batata hai (the goat's milk). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "105": {
+   "why": "'Three' matlab ek se zyada, aur 'bush' 'sh' par khatam hota hai, isliye '-es': 'bushes'.",
+   "wrong": {
+    "B": "'bush' ek ke liye hai. 'Three' ke liye ek se zyada chahiye.",
+    "C": "'sh' ke baad sirf '-s' nahi, '-es' lagta hai: 'bushes', jaise 'dishes'."
+   }
+  },
+  "106": {
+   "why": "'Ten' matlab ek se zyada, aur 'well' mein bas '-s' lagta hai: 'wells'.",
+   "wrong": {
+    "A": "'well' ek ke liye hai. 'Ten' aur 'are' ke liye ek se zyada chahiye.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (the well's water). Ek se zyada ke liye bas '-s' lagao."
+   }
+  },
+  "107": {
+   "why": "'Calf' 'f' par khatam hota hai, isliye ek se zyada ke liye '-ves': 'calves'.",
+   "wrong": {
+    "A": "'cow' theek hai: ek gaay. 'Two' ke baad wala word dekho.",
+    "B": "'gave' theek hai: yeh 'give' ka past hai. 'Two' ke baad wala word dekho.",
+    "D": "'month' theek hai: last month ek mahina hai. 'Two' ke baad wala word dekho."
+   }
+  },
+  "108": {
+   "why": "'Two' matlab ek se zyada. 'Library' mein 'y' se pehle 'r' hai, isliye 'y' ki jagah '-ies'.",
+   "wrong": {
+    "B": "Jab 'y' se pehle 'a', 'e', 'i', 'o' ya 'u' nahi hota, to 'y' ki jagah '-ies' lagta hai.",
+    "C": "'s' se pehle ' kiska hai yeh batata hai (the library's books). Ek se zyada ke liye bas 'y' ki jagah '-ies' lagao."
+   }
+  },
+  "109": {
+   "why": "Wheat daana-daana gina nahi jaata, isliye ismein '-s' nahi, chahe bahut ho.",
+   "wrong": {
+    "A": "Wheat ek-ek karke gina nahi jaata, isliye '-s' nahi lagta, jaise rice.",
+    "B": "'-es' sirf 'buses' aur 'boxes' jaise words ke liye hai. Wheat mein kuch nahi lagta."
+   }
+  },
+  "110": {
+   "why": "'Wolf' 'f' par khatam hota hai, isliye ek se zyada ke liye '-ves': 'wolves'.",
+   "wrong": {
+    "A": "'children' theek hai: yeh 'child' ka plural hai. 'Two' ke baad wala jaanwar dekho.",
+    "C": "'near' theek hai: yeh jagah batata hai. 'Two' ke baad wala word dekho.",
+    "D": "'goats' theek hai: 'goat' mein bas '-s' lagta hai. 'Two' ke baad wala word dekho."
+   }
+  },
+  "111": {
+   "why": "'People' matlab ek se zyada log, isliye 'are' lagta hai: the people are.",
+   "wrong": {
+    "A": "'is' ek ke liye hai. 'People' matlab ek se zyada log, isliye 'are'.",
+    "C": "'was' ek ke liye hai. 'People' pehle se hi ek se zyada hai, isliye 'are' lagta hai."
+   }
+  }
+ }
+}

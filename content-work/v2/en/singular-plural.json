@@ -1,0 +1,2030 @@
+{
+ "id": "singular-plural",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "For more than one, most words add '-s': one book, two books. Add '-es' after 's', 'sh', 'ch' and 'x': bus → buses, dish → dishes, match → matches, box → boxes. A few words ending in 'o' add '-es' too (tomatoes, potatoes, mangoes, heroes), but most take just '-s': photos, videos, radios, kilos."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Words ending in 'y': if the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', change 'y' to '-ies': city → cities, story → stories. If it is, just add '-s': boy → boys, day → days, key → keys. Many words ending in 'f' or 'fe' change to '-ves': leaf → leaves, knife → knives, half → halves, life → lives."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "Some common words change inside instead of adding '-s': man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice, goose → geese. 'Sheep' and 'deer' stay the same: one sheep, two sheep. 'Jeans' and 'glasses' (for your eyes) are always more than one. 'People' and 'police' always take 'are' or 'were'."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "Some things are not counted one by one: water, rice, sugar, money, hair, advice, information, homework, furniture, luggage, equipment, jewellery, news. They never take '-s' and go with 'is' or 'was': The news is good. To count them, say 'a piece of advice', 'two bags of rice'."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "two / many / these + books, buses, children + are, were, play (no -s) → These buses go to Pune."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "water / rice / news / luggage (no -s) + is, was → My luggage is in the car."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "one of + my friends, the players, our teachers → One of my friends lives in Pune."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Riya has two brothers and three sisters."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "The children are playing with the puppies."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Amma bought a dozen mangoes and two kilos of potatoes."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "There is some milk in the fridge."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "The people in our building are very kind."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't add '-s' to words like 'information', 'advice', 'luggage', 'furniture' and 'homework', even when there is a lot: say 'a lot of homework', not 'a lot of homeworks'. 'Children', 'people', 'men' and 'feet' already mean more than one: never 'childrens' or 'feets'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "When a number and a word describe another word, no '-s': a five-day trip, a ten-rupee note. After a number, 'dozen' and 'hundred' take no '-s': two dozen eggs, five hundred rupees. But after 'one of', use more than one: one of my friends."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I have two ___ in my bag.",
+   "options": [
+    "book",
+    "books",
+    "bookes"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one, and 'book' just takes '-s': 'books'.",
+   "wrong": {
+    "A": "'book' is for one thing. 'Two' needs more than one, so add '-s'.",
+    "C": "'-es' comes only after 's', 'sh', 'ch' and 'x' (buses, boxes). 'Book' just takes '-s'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "There are thirty ___ in our class.",
+   "options": [
+    "child",
+    "childs",
+    "childrens",
+    "children"
+   ],
+   "answer": "D",
+   "why": "'Thirty' means more than one, and 'child' has a special plural that changes inside: 'children'.",
+   "wrong": {
+    "A": "'child' is for one. 'Thirty' and 'are' need more than one: 'children'.",
+    "B": "'Child' doesn't take '-s'. Its plural changes inside: 'children'.",
+    "C": "'children' already means more than one, so it never takes an extra '-s'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "My mother bought six ___ for the sabzi.",
+   "options": [
+    "tomato",
+    "tomatos",
+    "tomatoes"
+   ],
+   "answer": "C",
+   "why": "'Six' means more than one, and 'tomato' is one of the 'o'-words that take '-es': 'tomatoes'.",
+   "wrong": {
+    "A": "'tomato' is for one. 'Six' needs more than one.",
+    "B": "'Tomato' is like 'potato' and 'mango': it takes '-es', not just '-s'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Delhi and Mumbai are big ___.",
+   "options": [
+    "cities",
+    "citys",
+    "city"
+   ],
+   "answer": "A",
+   "why": "Delhi and Mumbai are two places, and in 'city' the letter before 'y' is 't', so 'y' becomes '-ies': 'cities'.",
+   "wrong": {
+    "B": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'cities'.",
+    "C": "'city' is for one place. Delhi and Mumbai are two, and the verb is 'are'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The dentist checked all my ___.",
+   "options": [
+    "tooths",
+    "teeth",
+    "teeths",
+    "tooth"
+   ],
+   "answer": "B",
+   "why": "'All my' means more than one, and 'tooth' has a special plural: 'teeth'.",
+   "wrong": {
+    "A": "'Tooth' doesn't take '-s'. Its plural changes inside: 'teeth', like 'foot' and 'feet'.",
+    "C": "'teeth' already means more than one, so it never takes an extra '-s'.",
+    "D": "'tooth' is just one. 'All my' means more than one."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I need some informations about the exam.",
+    "I need an information about the exam.",
+    "I need some information about the exam."
+   ],
+   "answer": "C",
+   "why": "'Information' is something we don't count one by one, so it has no '-s' and no 'an'.",
+   "wrong": {
+    "A": "'Information' has no plural, so it never takes '-s': 'some information'.",
+    "B": "We can't say 'an information', because it isn't counted one by one. Say 'some information'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? Many womans work in our office.",
+   "options": [
+    "Many",
+    "womans",
+    "work",
+    "office"
+   ],
+   "answer": "B",
+   "why": "'Woman' has a special plural that changes inside: 'women', like 'man' and 'men'.",
+   "wrong": {
+    "A": "'Many' is fine: it means a lot of people. Look at the word after it.",
+    "C": "'work' is fine: more than one person takes no '-s'. Check the word before it.",
+    "D": "'office' is fine: it says where. Look at the word after Many."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Please don't put so much ___ in my chai.",
+   "options": [
+    "sugar",
+    "sugars",
+    "sugares"
+   ],
+   "answer": "A",
+   "why": "Sugar in chai is not counted one by one, so it has no '-s': so much sugar.",
+   "wrong": {
+    "B": "Sugar in chai isn't counted one by one, so it takes no '-s'.",
+    "C": "'-es' is only for words like 'buses' and 'boxes'. Sugar here takes no ending at all."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "How many luggages do you have?",
+    "How much luggages do you have?",
+    "How many luggage do you have?",
+    "How much luggage do you have?"
+   ],
+   "answer": "D",
+   "why": "'Luggage' is not counted one by one, so it has no '-s', and we ask 'How much'.",
+   "wrong": {
+    "A": "'Luggage' has no plural, so no '-s'. To count it, say 'pieces of luggage'.",
+    "B": "'much' is right, but 'luggage' never takes '-s'.",
+    "C": "'many' is for things we count, like bags. 'Luggage' isn't counted, so 'How much'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The furniture in our new flat ___ very expensive.",
+   "options": [
+    "were",
+    "was",
+    "are"
+   ],
+   "answer": "B",
+   "why": "'Furniture' is not counted one by one, so it works like one thing: 'the furniture was'.",
+   "wrong": {
+    "A": "'were' is for more than one. 'Furniture' works like one thing, so 'was'.",
+    "C": "'are' is for more than one. 'Furniture' has no plural and works like one thing."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The boys saw three mouses in the kitchen.",
+   "options": [
+    "boys",
+    "saw",
+    "three",
+    "mouses"
+   ],
+   "answer": "D",
+   "why": "'Mouse', the animal, has a special plural that changes inside: 'mice'. It doesn't take '-s'.",
+   "wrong": {
+    "A": "'boys' is fine: 'boy' keeps its 'y' and adds '-s'. Look at the animals.",
+    "B": "'saw' is fine: it is the past of see. Check the word after three.",
+    "C": "'three' is fine: it tells how many. Look at the word after it."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Riya gave me a useful piece of ___.",
+   "options": [
+    "advice",
+    "advices",
+    "advise"
+   ],
+   "answer": "A",
+   "why": "'Advice' is not counted one by one, so it has no '-s'. 'A piece of advice' means one tip.",
+   "wrong": {
+    "B": "'Advice' has no plural, so no '-s'. For more, say 'pieces of advice'.",
+    "C": "'advise' with 's' is the action word (I advise you). The thing you give is 'advice'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'खेत में बहुत सारी भेड़ें हैं'?",
+   "options": [
+    "There are many sheeps in the field.",
+    "There are many sheep in the field.",
+    "There is many sheep in the field.",
+    "There are much sheep in the field."
+   ],
+   "answer": "B",
+   "why": "'Sheep' stays the same for one and many, and 'many sheep' takes 'are'.",
+   "wrong": {
+    "A": "'Sheep' never takes '-s': one sheep, two sheep.",
+    "C": "'is' is for one thing. Many sheep are more than one, so use 'are'.",
+    "D": "'much' is for things we don't count, like water. Sheep can be counted: 'many'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "How ___ water do you drink every day?",
+   "options": [
+    "many",
+    "much",
+    "more"
+   ],
+   "answer": "B",
+   "why": "Water is not counted one by one, so we ask 'How much water'.",
+   "wrong": {
+    "A": "'many' is for things we count, like glasses. Water itself isn't counted: 'much'.",
+    "C": "'How more' isn't used. To ask about an amount of water, say 'How much'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Arjun's feets were dirty after the cricket match.",
+   "options": [
+    "feets",
+    "were",
+    "dirty",
+    "match"
+   ],
+   "answer": "A",
+   "why": "'Foot' has a special plural: 'feet'. 'Feet' already means more than one, so it takes no '-s'.",
+   "wrong": {
+    "B": "'were' is fine: feet are more than one. Look at the word before it.",
+    "C": "'dirty' is fine: it describes his feet. Check the word after Arjun's.",
+    "D": "'match' is fine: it was one match. Look at the word after Arjun's."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Please wash these ___ before lunch.",
+   "options": [
+    "dish",
+    "dishs",
+    "dishes"
+   ],
+   "answer": "C",
+   "why": "'These' means more than one, and 'dish' ends in 'sh', so we add '-es': 'dishes'.",
+   "wrong": {
+    "A": "'dish' is for one. 'These' needs more than one.",
+    "B": "After 'sh', we add '-es', not just '-s': 'dishes', like 'brushes'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Dadi peeled four ___ for the samosas.",
+   "options": [
+    "potato",
+    "potatoes",
+    "potatos"
+   ],
+   "answer": "B",
+   "why": "'Four' means more than one, and 'potato' is one of the 'o'-words that take '-es': 'potatoes'.",
+   "wrong": {
+    "A": "'potato' is for one. 'Four' needs more than one.",
+    "C": "'Potato' is like 'tomato' and 'mango': it takes '-es', not just '-s'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "We need two sharp ___ to cut the vegetables.",
+   "options": [
+    "knife",
+    "knifes",
+    "knives"
+   ],
+   "answer": "C",
+   "why": "'Two' means more than one, and 'knife' ends in 'fe', so it changes to '-ves': 'knives'.",
+   "wrong": {
+    "A": "'knife' is for one. 'Two' needs more than one.",
+    "B": "Words like 'knife' and 'leaf' change 'f' or 'fe' to '-ves': 'knives', 'leaves'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? There are many leafs on the curry plant.",
+   "options": [
+    "There",
+    "many",
+    "leafs",
+    "plant"
+   ],
+   "answer": "C",
+   "why": "'Leaf' ends in 'f', so for more than one it changes to '-ves': 'leaves'.",
+   "wrong": {
+    "A": "'There' is fine: 'There are' says something is there. Look at the word after 'many'.",
+    "B": "'many' is fine: it means a lot of leaves. Check the word after it.",
+    "D": "'plant' is fine: it is one curry plant. Look at the word after many."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The rice is ready.",
+    "The rices are ready.",
+    "The rice are ready."
+   ],
+   "answer": "A",
+   "why": "Rice is not counted grain by grain, so it has no '-s' and works like one thing: 'rice is'.",
+   "wrong": {
+    "B": "Rice never takes '-s', because we don't count it one by one.",
+    "C": "'are' is for more than one. Rice works like one thing, so 'is'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Mummy bought two ___ of bread from the bakery.",
+   "options": [
+    "loaves",
+    "loaf",
+    "loafs"
+   ],
+   "answer": "A",
+   "why": "'Two' means more than one, and 'loaf' ends in 'f', so it changes to '-ves': 'loaves'.",
+   "wrong": {
+    "B": "'loaf' is for one. 'Two' needs more than one.",
+    "C": "'Loaf' is like 'leaf' and 'half': the 'f' changes to '-ves': 'loaves'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? One of my friend makes the best biryani in Hyderabad.",
+   "options": [
+    "One",
+    "friend",
+    "makes",
+    "best"
+   ],
+   "answer": "B",
+   "why": "'One of my' means one from a group, so the word after it is more than one: 'friends'.",
+   "wrong": {
+    "A": "'One' is fine: we talk about one person from a group. Look at the word after 'my'.",
+    "C": "'makes' is fine: 'one' is the person doing it, so it gets '-s'. Check the word after 'my'.",
+    "D": "'best' is fine: it says nobody makes better biryani. Look at the word after 'my'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please buy three dozen eggs.",
+    "Please buy three dozens eggs.",
+    "Please buy three dozens of egg.",
+    "Please buy three dozen egg."
+   ],
+   "answer": "A",
+   "why": "After a number, 'dozen' takes no '-s', but the eggs are more than one: three dozen eggs.",
+   "wrong": {
+    "B": "After a number, 'dozen' stays without '-s': three dozen eggs.",
+    "C": "After a number, 'dozen' has no '-s', and 'egg' needs '-s': three dozen eggs.",
+    "D": "'Three dozen' is 36 eggs, so 'egg' needs '-s': 'eggs'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My new phone has three ___ on the back.",
+   "options": [
+    "camera",
+    "camera's",
+    "cameras"
+   ],
+   "answer": "C",
+   "why": "'Three' means more than one, and 'camera' just takes '-s': 'cameras'.",
+   "wrong": {
+    "A": "'camera' is for one. 'Three' needs more than one, so add '-s'.",
+    "B": "The ' before 's' shows whose (the camera's lens). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I watched two ___ about coding today.",
+   "options": [
+    "video",
+    "videos",
+    "videoes"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one, and 'video' takes just '-s': 'videos', like 'photos' and 'radios'.",
+   "wrong": {
+    "A": "'video' is for one. 'Two' needs more than one.",
+    "C": "Only a few 'o'-words take '-es' (tomatoes, potatoes). 'Video' takes just '-s': 'videos'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This shop sells ___ for phones and TV remotes.",
+   "options": [
+    "battery",
+    "batterys",
+    "batteries"
+   ],
+   "answer": "C",
+   "why": "Batteries for many phones and remotes means more than one. The letter before 'y' is 'r', so 'y' becomes '-ies'.",
+   "wrong": {
+    "A": "'battery' is for one. The shop sells many, so we need more than one.",
+    "B": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'batteries'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? My grandfather saves all his photoes on the cloud.",
+   "options": [
+    "grandfather",
+    "saves",
+    "photoes",
+    "cloud"
+   ],
+   "answer": "C",
+   "why": "'Photo' takes just '-s' for more than one, like 'video' and 'radio': 'photos'.",
+   "wrong": {
+    "A": "'grandfather' is fine: he is one person, so 'saves' has '-s'. Look at the word after 'his'.",
+    "B": "'saves' is fine: grandfather is one person. Check the word after 'his'.",
+    "D": "'cloud' is fine: it says where the photos go. Look at the word after 'his'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This app gives useful informations.",
+    "This app gives useful information.",
+    "This app gives an useful information."
+   ],
+   "answer": "B",
+   "why": "'Information' is not counted one by one, so it has no '-s' and no 'a' or 'an'.",
+   "wrong": {
+    "A": "'Information' has no plural, so it never takes '-s'.",
+    "C": "We don't say 'an information', because it isn't counted one by one."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Many ___ in our town now pay with UPI.",
+   "options": [
+    "people",
+    "peoples",
+    "person"
+   ],
+   "answer": "A",
+   "why": "'Many' means more than one person, and the plural of 'person' is 'people', with no '-s'.",
+   "wrong": {
+    "B": "'peoples' means different nations or communities. For many persons, 'people' is already more than one.",
+    "C": "'person' is for one. 'Many' needs more than one: 'people'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I bought a two-years phone plan.",
+    "I bought a two-year's phone plan.",
+    "I bought a two-year phone plan."
+   ],
+   "answer": "C",
+   "why": "When a number and a word describe another word, that word takes no '-s': a two-year plan.",
+   "wrong": {
+    "A": "Here 'two-year' describes the plan, so 'year' takes no '-s'.",
+    "B": "The ' shows whose, but nothing belongs to the year. Say 'a two-year plan'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Ravi's new earphones is not working.",
+   "options": [
+    "Ravi's",
+    "earphones",
+    "is",
+    "working"
+   ],
+   "answer": "C",
+   "why": "Earphones are a pair, more than one, so the verb must be 'are': earphones are not working.",
+   "wrong": {
+    "A": "'Ravi's' is fine: it says whose earphones. Look at the verb.",
+    "B": "'earphones' is fine: they come as a pair. Check the verb after it.",
+    "D": "'working' is fine after 'are not'. Look at the verb before it."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I worked in two ___ before this job.",
+   "options": [
+    "company",
+    "companies",
+    "companys"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one. In 'company' the letter before 'y' is 'n', so 'y' becomes '-ies'.",
+   "wrong": {
+    "A": "'company' is for one. 'Two' needs more than one.",
+    "C": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'companies'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Interviewers often ask about your strengths and ___.",
+   "options": [
+    "weaknesses",
+    "weakness",
+    "weaknesss"
+   ],
+   "answer": "A",
+   "why": "Strengths and weaknesses are both more than one. 'Weakness' ends in 's', so we add '-es'.",
+   "wrong": {
+    "B": "'weakness' is for one. It pairs with 'strengths', so it needs more than one.",
+    "C": "After 's', we add '-es', not just '-s': 'weaknesses', like 'buses' and 'classes'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "There were three ___ and two women on the interview panel.",
+   "options": [
+    "man",
+    "mans",
+    "men"
+   ],
+   "answer": "C",
+   "why": "'Three' means more than one, and 'man' changes inside for the plural: 'men'.",
+   "wrong": {
+    "A": "'man' is for one. 'Three' needs more than one.",
+    "B": "'Man' doesn't take '-s'. It changes inside: 'men', like 'woman' and 'women'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? The HR manager gave me some good advices before the interview.",
+   "options": [
+    "HR",
+    "gave",
+    "good",
+    "advices"
+   ],
+   "answer": "D",
+   "why": "'Advice' is not counted one by one, so it never takes '-s': some good advice.",
+   "wrong": {
+    "A": "'HR' is fine: it says which manager. Look at the word after 'good'.",
+    "B": "'gave' is fine: it is the past of 'give'. Check the word after 'good'.",
+    "C": "'good' is fine: it describes the advice. Look at the word after it."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our company has two branchs in Pune.",
+    "Our company has two branches in Pune.",
+    "Our company has two branch in Pune."
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one, and 'branch' ends in 'ch', so we add '-es': 'branches'.",
+   "wrong": {
+    "A": "After 'ch', we add '-es', not just '-s': 'branches'.",
+    "C": "'branch' is for one. 'Two' needs more than one."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Tell me about one of your college ___.",
+   "options": [
+    "projects",
+    "project",
+    "project's"
+   ],
+   "answer": "A",
+   "why": "'One of your' means one from a group, so the word after it is more than one: 'projects'.",
+   "wrong": {
+    "B": "After 'one of', we need the whole group, more than one: 'projects'.",
+    "C": "The ' before 's' shows whose. For more than one project, just add '-s'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The people on the panel were very friendly.",
+    "The peoples on the panel were very friendly.",
+    "The people on the panel was very friendly.",
+    "The people on the panel is very friendly."
+   ],
+   "answer": "A",
+   "why": "'People' already means more than one person, so it has no '-s' and takes 'were'.",
+   "wrong": {
+    "B": "'People' is already more than one person, so no '-s' here.",
+    "C": "'was' is for one. 'People' means more than one person, so 'were'.",
+    "D": "'is' is for one. 'People' means more than one person."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "The news about my selection ___ wonderful!",
+   "options": [
+    "were",
+    "are",
+    "was"
+   ],
+   "answer": "C",
+   "why": "'News' ends in 's', but it is not more than one: it works like one thing, so: 'the news was'.",
+   "wrong": {
+    "A": "'were' is for more than one. 'News' ends in 's', but it works like one thing.",
+    "B": "'are' is for more than one. 'News' works like one thing, so it takes 'is' or 'was'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "A spider has eight ___.",
+   "options": [
+    "legs",
+    "leg",
+    "leg's"
+   ],
+   "answer": "A",
+   "why": "'Eight' means more than one, and 'leg' just takes '-s': 'legs'.",
+   "wrong": {
+    "B": "'leg' is for one. 'Eight' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose (the leg's hair). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Plants make their food in their green ___.",
+   "options": [
+    "leaf",
+    "leaves",
+    "leafs"
+   ],
+   "answer": "B",
+   "why": "A plant has many leaves. 'Leaf' ends in 'f', so it changes to '-ves': 'leaves'.",
+   "wrong": {
+    "A": "'leaf' is for one. Plants have many, so we need more than one.",
+    "C": "'Leaf' is like 'knife' and 'half': the 'f' changes to '-ves': 'leaves'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "A microscope uses glass ___ to make tiny things look big.",
+   "options": [
+    "lens",
+    "lens's",
+    "lenses"
+   ],
+   "answer": "C",
+   "why": "A microscope has more than one lens, and 'lens' ends in 's', so we add '-es': 'lenses'.",
+   "wrong": {
+    "A": "'lens' is for one, and one lens would need 'a': a glass lens. Here there are more.",
+    "B": "The ' before 's' shows whose. For more than one lens, add '-es': 'lenses'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? In winter, many gooses fly to India from colder countries.",
+   "options": [
+    "many",
+    "gooses",
+    "fly",
+    "countries"
+   ],
+   "answer": "B",
+   "why": "'Goose' changes inside for more than one, like 'tooth' and 'foot': 'geese'.",
+   "wrong": {
+    "A": "'many' is fine: it means a lot of birds. Look at the word after it.",
+    "C": "'fly' is fine: more than one bird takes no '-s'. Check the word before it.",
+    "D": "'countries' is fine: 'y' changes to '-ies'. Look at the bird word."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The children saw two deers in the forest.",
+    "The children saw two deer in the forest.",
+    "The children saw two deer's in the forest."
+   ],
+   "answer": "B",
+   "why": "'Deer' stays the same for one and more than one, like 'sheep': one deer, two deer.",
+   "wrong": {
+    "A": "'Deer' never takes '-s': one deer, two deer, like 'sheep'.",
+    "C": "The ' before 's' shows whose. 'Deer' stays the same for more than one."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Satellites send us a lot of useful ___ about the weather.",
+   "options": [
+    "informations",
+    "information"
+   ],
+   "answer": "B",
+   "why": "'Information' is not counted one by one, so it never takes '-s', even when there is a lot.",
+   "wrong": {
+    "A": "'Information' has no plural, so no '-s', even with 'a lot of'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? The news about the Chandrayaan landing were very exciting.",
+   "options": [
+    "news",
+    "Chandrayaan",
+    "landing",
+    "were"
+   ],
+   "answer": "D",
+   "why": "'News' ends in 's', but it works like one thing, so it takes 'was': The news was.",
+   "wrong": {
+    "A": "'news' is fine: it never changes. But it works like one thing, so check the verb.",
+    "B": "'Chandrayaan' is fine: it is the name of the mission. Look at the verb.",
+    "C": "'landing' is fine: it says what the news is about. Look at the verb."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Monkeys and donkeys are both mammals.",
+    "Monkies and donkies are both mammals.",
+    "Monkeys and donkies are both mammals.",
+    "Monkies and donkeys are both mammals."
+   ],
+   "answer": "A",
+   "why": "In 'monkey' and 'donkey', 'e' comes before 'y', so we keep the 'y' and just add '-s'.",
+   "wrong": {
+    "B": "'y' changes to '-ies' only after letters like 't' or 'r' (cities). After 'e', keep 'y': 'monkeys'.",
+    "C": "'donkies' changes 'y', but 'e' comes before 'y', so keep it: 'donkeys'.",
+    "D": "'monkies' changes 'y', but 'e' comes before 'y', so keep it: 'monkeys'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "A cricket team has eleven ___ on the field.",
+   "options": [
+    "players",
+    "player",
+    "player's"
+   ],
+   "answer": "A",
+   "why": "'Eleven' means more than one, and 'player' just takes '-s': 'players'.",
+   "wrong": {
+    "B": "'player' is for one. 'Eleven' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose (the player's bat). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain hit three ___ in the last over.",
+   "options": [
+    "six",
+    "sixs",
+    "sixes"
+   ],
+   "answer": "C",
+   "why": "'Three' means more than one, and 'six' ends in 'x', so we add '-es': 'sixes'.",
+   "wrong": {
+    "A": "'six' is for one hit. 'Three' needs more than one.",
+    "B": "After 'x', we add '-es', not just '-s': 'sixes', like 'boxes'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "We played three gully cricket ___ this weekend.",
+   "options": [
+    "matches",
+    "match",
+    "matchs"
+   ],
+   "answer": "A",
+   "why": "'Three' means more than one, and 'match' ends in 'ch', so we add '-es': 'matches'.",
+   "wrong": {
+    "B": "'match' is for one. 'Three' needs more than one.",
+    "C": "After 'ch', we add '-es', not just '-s': 'matches', like 'watches'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The fielders saved many runs with their quick foots.",
+   "options": [
+    "fielders",
+    "saved",
+    "runs",
+    "foots"
+   ],
+   "answer": "D",
+   "why": "'Foot' changes inside for more than one: 'feet'. It never takes '-s'.",
+   "wrong": {
+    "A": "'fielders' is fine: 'fielder' just takes '-s'. Look at the last word.",
+    "B": "'saved' is fine: it is the past of 'save'. Check the last word.",
+    "C": "'runs' is fine: 'run' just takes '-s'. Look at the last word."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The players got new jersies.",
+    "The players got new jerseys.",
+    "The players got new jersey's."
+   ],
+   "answer": "B",
+   "why": "In 'jersey', 'e' comes before 'y', so we keep the 'y' and just add '-s': 'jerseys'.",
+   "wrong": {
+    "A": "'y' changes to '-ies' only after letters like 't' or 'r'. After 'e', keep 'y': 'jerseys'.",
+    "C": "The ' before 's' shows whose. For more than one jersey, just add '-s'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "One of the best ___ in our team is only sixteen.",
+   "options": [
+    "batter",
+    "batters",
+    "batter's"
+   ],
+   "answer": "B",
+   "why": "'One of the best' picks one from a group, so the word after it is more than one: 'batters'.",
+   "wrong": {
+    "A": "After 'one of the best', we need the whole group, more than one: 'batters'.",
+    "C": "The ' before 's' shows whose. After 'one of', just add '-s': 'batters'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "The team's new equipment ___ arrived from Jalandhar.",
+   "options": [
+    "have",
+    "are",
+    "has"
+   ],
+   "answer": "C",
+   "why": "'Equipment' is not counted one by one, so it works like one thing: 'the equipment has'.",
+   "wrong": {
+    "A": "'have' is for more than one. 'Equipment' has no plural and works like one thing.",
+    "B": "'are' is for more than one, and 'are arrived' isn't used. 'Equipment' works like one thing: 'has'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Both the wicketkeepers in our team wears new gloves.",
+   "options": [
+    "Both",
+    "wicketkeepers",
+    "wears",
+    "gloves"
+   ],
+   "answer": "C",
+   "why": "Both wicketkeepers are two people, so the action word takes no '-s': 'wear'.",
+   "wrong": {
+    "A": "'Both' is fine: it means two. So the action word must have no '-s'.",
+    "B": "'wicketkeepers' is fine: it matches 'Both'. Check the action word.",
+    "D": "'gloves' is fine: 'glove' just takes '-s'. Look at the action word before it."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We have three ___ every morning.",
+   "options": [
+    "classes",
+    "class",
+    "classs"
+   ],
+   "answer": "A",
+   "why": "'Three' means more than one, and 'class' ends in 's', so we add '-es': 'classes'.",
+   "wrong": {
+    "B": "'class' is for one. 'Three' needs more than one.",
+    "C": "After 's', we add '-es', not just '-s': 'classes', like 'buses'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "There are many ___ in our college library.",
+   "options": [
+    "dictionary",
+    "dictionarys",
+    "dictionaries"
+   ],
+   "answer": "C",
+   "why": "'Many' means more than one. In 'dictionary' the letter before 'y' is 'r', so 'y' becomes '-ies'.",
+   "wrong": {
+    "A": "'dictionary' is for one. 'Many' needs more than one.",
+    "B": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'dictionaries'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Each hostel room has two wooden ___ for books.",
+   "options": [
+    "shelf",
+    "shelves",
+    "shelfs"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one, and 'shelf' ends in 'f', so it changes to '-ves': 'shelves'.",
+   "wrong": {
+    "A": "'shelf' is for one. 'Two' needs more than one.",
+    "C": "'Shelf' is like 'leaf' and 'half': the 'f' changes to '-ves': 'shelves'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our professor gives us a lot of homeworks every weekend.",
+   "options": [
+    "professor",
+    "gives",
+    "lot",
+    "homeworks"
+   ],
+   "answer": "D",
+   "why": "'Homework' is not counted one by one, so it never takes '-s', even with 'a lot of'.",
+   "wrong": {
+    "A": "'professor' is fine: one professor, so 'gives' has '-s'. Look at the last thing he gives.",
+    "B": "'gives' is fine: the professor is one person. Check the word after 'a lot of'.",
+    "C": "'lot' is fine: 'a lot of' works with all kinds of words. Look at the word after it."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both my roommates are from Assam.",
+    "Both my roommate are from Assam.",
+    "Both my roommates is from Assam."
+   ],
+   "answer": "A",
+   "why": "'Both' means two, so 'roommate' needs '-s', and more than one takes 'are'.",
+   "wrong": {
+    "B": "'Both' means two people, so 'roommate' needs '-s': 'roommates'.",
+    "C": "'is' is for one. Two roommates take 'are'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "One of my ___ is from Nagaland.",
+   "options": [
+    "classmates",
+    "classmate",
+    "classmate's"
+   ],
+   "answer": "A",
+   "why": "'One of my' picks one from a group, so the word after it is more than one: 'classmates'.",
+   "wrong": {
+    "B": "After 'one of my', we need the whole group, more than one: 'classmates'.",
+    "C": "The ' before 's' shows whose. After 'one of my', just add '-s'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? Riya wears glass because she can't see the board clearly.",
+   "options": [
+    "wears",
+    "glass",
+    "board",
+    "clearly"
+   ],
+   "answer": "B",
+   "why": "The things we wear for our eyes are always more than one: 'glasses'.",
+   "wrong": {
+    "A": "'wears' is fine: Riya is one person. Look at what she wears.",
+    "C": "'board' is fine: there is one board in class. Check what Riya wears.",
+    "D": "'clearly' is fine: it says how she sees. Look at what Riya wears."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I paid with a hundred-rupees note at the canteen.",
+    "I paid with a hundreds-rupee note at the canteen.",
+    "I paid with a hundred-rupee note at the canteen."
+   ],
+   "answer": "C",
+   "why": "When a number and a word describe another word, neither takes '-s': a hundred-rupee note.",
+   "wrong": {
+    "A": "Here 'hundred-rupee' describes the note, so 'rupee' takes no '-s'.",
+    "B": "After 'a' or a number, 'hundred' never takes '-s': 'a hundred-rupee note'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please reply to these ___ before 5 p.m.",
+   "options": [
+    "email",
+    "emails",
+    "email's"
+   ],
+   "answer": "B",
+   "why": "'These' means more than one, and 'email' just takes '-s': 'emails'.",
+   "wrong": {
+    "A": "'email' is for one. 'These' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose (the email's subject). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please put the old files in those two ___.",
+   "options": [
+    "box",
+    "boxes",
+    "boxs"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one, and 'box' ends in 'x', so we add '-es': 'boxes'.",
+   "wrong": {
+    "A": "'box' is for one. 'Two' needs more than one.",
+    "C": "After 'x', we add '-es', not just '-s': 'boxes', like 'sixes'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our company gives us two ___ off every month.",
+   "options": [
+    "day",
+    "daies",
+    "days"
+   ],
+   "answer": "C",
+   "why": "'Two' means more than one. In 'day', 'a' comes before 'y', so we keep 'y' and add '-s': 'days'.",
+   "wrong": {
+    "A": "'day' is for one. 'Two' needs more than one.",
+    "B": "'y' changes to '-ies' only after letters like 't' or 'r' (cities). After 'a', keep 'y': 'days'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? We ordered new furnitures for the meeting room.",
+   "options": [
+    "ordered",
+    "new",
+    "furnitures",
+    "room"
+   ],
+   "answer": "C",
+   "why": "'Furniture' is not counted one by one, so it never takes '-s': new furniture.",
+   "wrong": {
+    "A": "'ordered' is fine: it is the past of 'order'. Look at the word after 'new'.",
+    "B": "'new' is fine: it describes what we ordered. Check the word after it.",
+    "D": "'room' is fine: one meeting room. Look at the word after 'new'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The salaries are paid on the first of every month.",
+    "The salarys are paid on the first of every month.",
+    "The salaries is paid on the first of every month."
+   ],
+   "answer": "A",
+   "why": "'Salaries' is more than one: the letter before 'y' is 'r', so 'y' becomes '-ies', and it takes 'are'.",
+   "wrong": {
+    "B": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'salaries'.",
+    "C": "'is' is for one. 'Salaries' is more than one, so 'are'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Can you print two ___ of this report, please?",
+   "options": [
+    "copy",
+    "copies",
+    "copys"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one. In 'copy' the letter before 'y' is 'p', so 'y' becomes '-ies'.",
+   "wrong": {
+    "A": "'copy' is for one. 'Two' needs more than one.",
+    "C": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'copies'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our manager wants one of the employee to work on Saturday.",
+   "options": [
+    "manager",
+    "wants",
+    "employee",
+    "Saturday"
+   ],
+   "answer": "C",
+   "why": "'One of the' picks one from a group, so the word after it is more than one: 'employees'.",
+   "wrong": {
+    "A": "'manager' is fine: one manager, so 'wants' has '-s'. Look at the word after 'one of the'.",
+    "B": "'wants' is fine: the manager is one person. Check the word after 'one of the'.",
+    "D": "'Saturday' is fine: it is one day. Look at the word after 'one of the'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The news about the bonus is good.",
+    "The news about the bonus are good.",
+    "The newses about the bonus are good.",
+    "The new about the bonus is good."
+   ],
+   "answer": "A",
+   "why": "'News' ends in 's', but it works like one thing, so it takes 'is': the news is.",
+   "wrong": {
+    "B": "'are' is for more than one. 'News' ends in 's', but it works like one thing.",
+    "C": "'News' never changes: no '-es'. And it takes 'is'.",
+    "D": "'new' means not old. The word for information is always 'news', with 's'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We bought four ___ for the new Marathi film.",
+   "options": [
+    "ticket",
+    "ticket's",
+    "tickets"
+   ],
+   "answer": "C",
+   "why": "'Four' means more than one, and 'ticket' just takes '-s': 'tickets'.",
+   "wrong": {
+    "A": "'ticket' is for one. 'Four' needs more than one, so add '-s'.",
+    "B": "The ' before 's' shows whose (the ticket's price). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "My grandmother tells me ___ about old Hindi films.",
+   "options": [
+    "stories",
+    "story",
+    "storys"
+   ],
+   "answer": "A",
+   "why": "She tells more than one story. The letter before 'y' is 'r', so 'y' becomes '-ies': 'stories'.",
+   "wrong": {
+    "B": "'story' is for one, and one story would need 'a': a story. She tells many.",
+    "C": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'stories'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The film has two ___ who save their village.",
+   "options": [
+    "hero",
+    "heros",
+    "heroes"
+   ],
+   "answer": "C",
+   "why": "'Two' means more than one, and 'hero' is one of the 'o'-words that take '-es': 'heroes'.",
+   "wrong": {
+    "A": "'hero' is for one. 'Two' needs more than one.",
+    "B": "'Hero' is like 'tomato' and 'potato': it takes '-es', not just '-s'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? Three childs sang a song in the new film.",
+   "options": [
+    "Three",
+    "childs",
+    "sang",
+    "film"
+   ],
+   "answer": "B",
+   "why": "'Child' changes inside for more than one: 'children'. It never takes '-s'.",
+   "wrong": {
+    "A": "'Three' is fine: it tells how many. Look at the word after it.",
+    "C": "'sang' is fine: it is the past of 'sing'. Check the word before it.",
+    "D": "'film' is fine: one new film. Look at the word after 'Three'."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My grandfather collects old radioes.",
+    "My grandfather collects old radios.",
+    "My grandfather collects old radio."
+   ],
+   "answer": "B",
+   "why": "He collects more than one, and 'radio' takes just '-s', like 'photo' and 'video': 'radios'.",
+   "wrong": {
+    "A": "Only a few 'o'-words take '-es' (tomatoes, heroes). 'Radio' takes just '-s'.",
+    "C": "'radio' is for one, and one would need 'an': an old radio. He collects many."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The film is about two ___ who steal a diamond.",
+   "options": [
+    "thieves",
+    "thief",
+    "thiefs"
+   ],
+   "answer": "A",
+   "why": "'Two' means more than one, and 'thief' ends in 'f', so it changes to '-ves': 'thieves'.",
+   "wrong": {
+    "B": "'thief' is for one. 'Two' needs more than one.",
+    "C": "'Thief' is like 'leaf' and 'knife': the 'f' changes to '-ves': 'thieves'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The film was so sad that many peoples cried in the hall.",
+   "options": [
+    "film",
+    "sad",
+    "peoples",
+    "hall"
+   ],
+   "answer": "C",
+   "why": "'People' already means more than one person, so it takes no '-s': many people.",
+   "wrong": {
+    "A": "'film' is fine: it is one film. Look at the word after 'many'.",
+    "B": "'sad' is fine: it describes the film. Check the word after 'many'.",
+    "D": "'hall' is fine: one cinema hall. Look at the word after 'many'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "It is a three-hours film.",
+    "It is a three-hour's film.",
+    "It is a three-hour film."
+   ],
+   "answer": "C",
+   "why": "When a number and a word describe another word, that word takes no '-s': a three-hour film.",
+   "wrong": {
+    "A": "Here 'three-hour' describes the film, so 'hour' takes no '-s'.",
+    "B": "The ' shows whose, but nothing belongs to the hour. Say 'a three-hour film'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We took two ___ to reach my grandmother's village.",
+   "options": [
+    "buses",
+    "bus",
+    "buss"
+   ],
+   "answer": "A",
+   "why": "'Two' means more than one, and 'bus' ends in 's', so we add '-es': 'buses'.",
+   "wrong": {
+    "B": "'bus' is for one. 'Two' needs more than one.",
+    "C": "After 's', we add '-es', not just '-s': 'buses', like 'classes'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We stayed in Goa for four ___.",
+   "options": [
+    "night",
+    "nights",
+    "night's"
+   ],
+   "answer": "B",
+   "why": "'Four' means more than one, and 'night' just takes '-s': 'nights'.",
+   "wrong": {
+    "A": "'night' is for one. 'Four' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose (a night's sleep). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Tenzin has visited five ___ in Asia.",
+   "options": [
+    "countries",
+    "country",
+    "countrys"
+   ],
+   "answer": "A",
+   "why": "'Five' means more than one. The letter before 'y' is 'r', so 'y' becomes '-ies': 'countries'.",
+   "wrong": {
+    "B": "'country' is for one. 'Five' needs more than one.",
+    "C": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'countries'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Please keep your luggages under the seat.",
+   "options": [
+    "Please",
+    "keep",
+    "luggages",
+    "seat"
+   ],
+   "answer": "C",
+   "why": "'Luggage' is not counted one by one, so it never takes '-s': your luggage.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the request polite. Look at the word after 'your'.",
+    "B": "'keep' is fine: it is the action asked for. Check the word after 'your'.",
+    "D": "'seat' is fine: one seat. Look at the word after 'your'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Both train to Shimla were late.",
+    "Both trains to Shimla was late.",
+    "Both trains to Shimla were late."
+   ],
+   "answer": "C",
+   "why": "'Both' means two, so 'train' needs '-s', and more than one takes 'were'.",
+   "wrong": {
+    "A": "'Both' means two, so 'train' needs '-s': both trains.",
+    "B": "'was' is for one. Two trains take 'were'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The two ___ next to me on the bus helped me with my bags.",
+   "options": [
+    "lady",
+    "ladies",
+    "ladys"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one. The letter before 'y' is 'd', so 'y' becomes '-ies': 'ladies'.",
+   "wrong": {
+    "A": "'lady' is for one. 'Two' needs more than one.",
+    "C": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'ladies'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? We went on a ten-days trip to Kerala.",
+   "options": [
+    "went",
+    "ten-days",
+    "trip",
+    "Kerala"
+   ],
+   "answer": "B",
+   "why": "'Ten-day' describes the trip, so 'day' takes no '-s': a ten-day trip.",
+   "wrong": {
+    "A": "'went' is fine: it is the past of 'go'. Look at the word before 'trip'.",
+    "C": "'trip' is fine: one trip. Check the word that describes it.",
+    "D": "'Kerala' is fine: it says where. Look at the word before 'trip'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "The police ___ checking every car at the border today.",
+   "options": [
+    "is",
+    "was",
+    "are"
+   ],
+   "answer": "C",
+   "why": "'Police' means a group of officers, and it always takes 'are': the police are.",
+   "wrong": {
+    "A": "'is' is for one. 'Police' always means more than one officer, so 'are'.",
+    "B": "'was' is for one. 'Police' always takes 'are' or 'were'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This pen costs ten ___.",
+   "options": [
+    "rupee",
+    "rupees",
+    "rupee's"
+   ],
+   "answer": "B",
+   "why": "'Ten' means more than one, and 'rupee' just takes '-s': ten rupees.",
+   "wrong": {
+    "A": "'rupee' is for one. 'Ten' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose. For more than one rupee, just add '-s'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I bought two ___ of rice for the month.",
+   "options": [
+    "kilos",
+    "kilo",
+    "kiloes"
+   ],
+   "answer": "A",
+   "why": "'Two' means more than one, and 'kilo' takes just '-s', like 'photo': 'kilos'.",
+   "wrong": {
+    "B": "'kilo' is for one. 'Two' needs more than one.",
+    "C": "Only a few 'o'-words take '-es' (tomatoes, heroes). 'Kilo' takes just '-s'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The shop on our street sells many ___ of shoes.",
+   "options": [
+    "pairs",
+    "pair",
+    "pair's"
+   ],
+   "answer": "A",
+   "why": "'Many' means more than one, and 'pair' just takes '-s': many pairs.",
+   "wrong": {
+    "B": "'pair' is for one. 'Many' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose. For more than one pair, just add '-s'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? I keep all my moneys in a savings account.",
+   "options": [
+    "keep",
+    "all",
+    "moneys",
+    "account"
+   ],
+   "answer": "C",
+   "why": "Money is not counted one by one (we count rupees), so it takes no '-s': all my money.",
+   "wrong": {
+    "A": "'keep' is fine: it is what I do with the money. Look at the word after 'my'.",
+    "B": "'all' is fine: it means every bit of it. Check the word after 'my'.",
+    "D": "'account' is fine: one savings account. Look at the word after 'my'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This jeans is on sale.",
+    "These jean are on sale.",
+    "These jeans are on sale."
+   ],
+   "answer": "C",
+   "why": "'Jeans' are always more than one in English, so we say 'these jeans are'.",
+   "wrong": {
+    "A": "'Jeans' is always more than one, so it takes 'these' and 'are'.",
+    "B": "For the clothes, the word is always 'jeans', with '-s'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "The fruit seller cut the big watermelon into two ___.",
+   "options": [
+    "half",
+    "halves",
+    "halfs"
+   ],
+   "answer": "B",
+   "why": "'Two' means more than one, and 'half' ends in 'f', so it changes to '-ves': 'halves'.",
+   "wrong": {
+    "A": "'half' is for one part. 'Two' needs more than one.",
+    "C": "'Half' is like 'leaf' and 'knife': the 'f' changes to '-ves': 'halves'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? I paid two hundreds rupees for this kurta.",
+   "options": [
+    "paid",
+    "hundreds",
+    "rupees",
+    "kurta"
+   ],
+   "answer": "B",
+   "why": "After a number, 'hundred' takes no '-s': two hundred rupees.",
+   "wrong": {
+    "A": "'paid' is fine: it is the past of 'pay'. Look at the number words.",
+    "C": "'rupees' is fine: two hundred rupees is more than one. Check the word before it.",
+    "D": "'kurta' is fine: one kurta. Look at the number words."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Your new gold jewellery ___ beautiful!",
+   "options": [
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "B",
+   "why": "'Jewellery' is not counted one by one, so it works like one thing: 'jewellery is'.",
+   "wrong": {
+    "A": "'are' is for more than one. 'Jewellery' has no plural and works like one thing.",
+    "C": "'were' is for more than one, and it's past. 'Jewellery' takes 'is'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I walk five ___ every morning.",
+   "options": [
+    "kilometres",
+    "kilometre",
+    "kilometre's"
+   ],
+   "answer": "A",
+   "why": "'Five' means more than one, and 'kilometre' just takes '-s': 'kilometres'.",
+   "wrong": {
+    "B": "'kilometre' is for one. 'Five' needs more than one, so add '-s'.",
+    "C": "The ' before 's' shows whose. For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I eat two fresh ___ every day in summer.",
+   "options": [
+    "peach",
+    "peachs",
+    "peaches"
+   ],
+   "answer": "C",
+   "why": "'Two' means more than one, and 'peach' ends in 'ch', so we add '-es': 'peaches'.",
+   "wrong": {
+    "A": "'peach' is for one. 'Two' needs more than one.",
+    "B": "After 'ch', we add '-es', not just '-s': 'peaches', like 'matches'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Newborn ___ sleep for many hours a day.",
+   "options": [
+    "baby",
+    "babys",
+    "babies"
+   ],
+   "answer": "C",
+   "why": "We mean all newborn babies, more than one. The letter before 'y' is 'b', so 'y' becomes '-ies'.",
+   "wrong": {
+    "A": "'baby' is for one, and 'sleep' has no '-s', so we need more than one.",
+    "B": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies': 'babies'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our gym has a lot of new equipments.",
+   "options": [
+    "gym",
+    "has",
+    "lot",
+    "equipments"
+   ],
+   "answer": "D",
+   "why": "'Equipment' is not counted one by one, so it never takes '-s': a lot of new equipment.",
+   "wrong": {
+    "A": "'gym' is fine: one gym, so 'has'. Look at the last word.",
+    "B": "'has' is fine: our gym is one place. Check the last word.",
+    "C": "'lot' is fine: 'a lot of' works with all kinds of words. Look at the word after 'new'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Green vegetable have lots of vitamins.",
+    "Green vegetables have lots of vitamins.",
+    "Green vegetables has lots of vitamins."
+   ],
+   "answer": "B",
+   "why": "We mean all green vegetables, more than one, so 'vegetable' takes '-s', and more than one takes 'have'.",
+   "wrong": {
+    "A": "We mean all green vegetables, so the word needs '-s': 'vegetables'.",
+    "C": "'has' is for one. 'Vegetables' is more than one, so 'have'."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "My grandmother's ___ is completely white now.",
+   "options": [
+    "hair",
+    "hairs",
+    "hair's"
+   ],
+   "answer": "A",
+   "why": "Hair on your head is not counted one by one, so it has no '-s' and takes 'is'.",
+   "wrong": {
+    "B": "'hairs' means a few single hairs. Here we mean all her hair, and the verb is 'is'.",
+    "C": "The ' before 's' shows whose (the hair's colour). Here we just need 'hair'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? Many people in our yoga class has back problems.",
+   "options": [
+    "Many",
+    "people",
+    "has",
+    "problems"
+   ],
+   "answer": "C",
+   "why": "'People' means more than one person, so the verb must be 'have': many people have.",
+   "wrong": {
+    "A": "'Many' is fine: it means a lot of people. Look at the verb.",
+    "B": "'people' is fine: it is already more than one. Check the verb after 'class'.",
+    "D": "'problems' is fine: 'problem' just takes '-s'. Look at the verb before it."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our lifes are better with good sleep.",
+    "Our lives are better with good sleep.",
+    "Our life are better with good sleep."
+   ],
+   "answer": "B",
+   "why": "'Our' means many people, so many lives. 'Life' ends in 'fe', so it changes to '-ves': 'lives'.",
+   "wrong": {
+    "A": "'Life' is like 'knife' and 'wife': the 'fe' changes to '-ves': 'lives'.",
+    "C": "'life' is one thing, so it can't take 'are'. More than one: 'lives'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "My uncle has twenty ___ on his farm.",
+   "options": [
+    "goat",
+    "goat's",
+    "goats"
+   ],
+   "answer": "C",
+   "why": "'Twenty' means more than one, and 'goat' just takes '-s': 'goats'.",
+   "wrong": {
+    "A": "'goat' is for one. 'Twenty' needs more than one, so add '-s'.",
+    "B": "The ' before 's' shows whose (the goat's milk). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There are three thorny ___ near our cowshed.",
+   "options": [
+    "bushes",
+    "bush",
+    "bushs"
+   ],
+   "answer": "A",
+   "why": "'Three' means more than one, and 'bush' ends in 'sh', so we add '-es': 'bushes'.",
+   "wrong": {
+    "B": "'bush' is for one. 'Three' needs more than one.",
+    "C": "After 'sh', we add '-es', not just '-s': 'bushes', like 'dishes'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "There are ten ___ in our village.",
+   "options": [
+    "well",
+    "wells",
+    "well's"
+   ],
+   "answer": "B",
+   "why": "'Ten' means more than one, and 'well' just takes '-s': 'wells'.",
+   "wrong": {
+    "A": "'well' is for one. 'Ten' and 'are' need more than one.",
+    "C": "The ' before 's' shows whose (the well's water). For more than one, just add '-s'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our cow gave birth to two calfs last month.",
+   "options": [
+    "cow",
+    "gave",
+    "calfs",
+    "month"
+   ],
+   "answer": "C",
+   "why": "'Calf' ends in 'f', so for more than one it changes to '-ves': 'calves'.",
+   "wrong": {
+    "A": "'cow' is fine: one cow. Look at the word after 'two'.",
+    "B": "'gave' is fine: it is the past of 'give'. Check the word after 'two'.",
+    "D": "'month' is fine: last month is one month. Look at the word after 'two'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Our panchayat opened two new ___ in the village.",
+   "options": [
+    "libraries",
+    "librarys",
+    "library's"
+   ],
+   "answer": "A",
+   "why": "'Two' means more than one. In 'library' the letter before 'y' is 'r', so 'y' becomes '-ies'.",
+   "wrong": {
+    "B": "When the letter before 'y' is not 'a', 'e', 'i', 'o' or 'u', 'y' changes to '-ies'.",
+    "C": "The ' before 's' shows whose (the library's books). For more than one, just change 'y' to '-ies'."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The farmer took all his ___ to the mandi.",
+   "options": [
+    "wheats",
+    "wheates",
+    "wheat"
+   ],
+   "answer": "C",
+   "why": "Wheat is not counted grain by grain, so it has no '-s', even when there is a lot.",
+   "wrong": {
+    "A": "Wheat isn't counted one by one, so it takes no '-s', like rice.",
+    "B": "'-es' is only for words like 'buses' and 'boxes'. Wheat takes no ending."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? The children ran away when two wolfs came near the goats.",
+   "options": [
+    "children",
+    "wolfs",
+    "near",
+    "goats"
+   ],
+   "answer": "B",
+   "why": "'Wolf' ends in 'f', so for more than one it changes to '-ves': 'wolves'.",
+   "wrong": {
+    "A": "'children' is fine: it is the plural of 'child'. Look at the animal after 'two'.",
+    "C": "'near' is fine: it says where. Check the word after 'two'.",
+    "D": "'goats' is fine: 'goat' just takes '-s'. Look at the word after 'two'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "The people of our village ___ very kind to visitors.",
+   "options": [
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": "B",
+   "why": "'People' means more than one person, so it takes 'are': the people are.",
+   "wrong": {
+    "A": "'is' is for one. 'People' means more than one person, so 'are'.",
+    "C": "'was' is for one. 'People' is already more than one, so it takes 'are'."
+   }
+  }
+ ]
+}

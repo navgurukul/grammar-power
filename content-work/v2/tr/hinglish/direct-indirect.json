@@ -1,0 +1,852 @@
+{
+ "title": "Direct aur Indirect Speech",
+ "lesson": {
+  "1": "Direct speech mein kisi ke bilkul wahi shabd quotation marks ke andar likhte hain: Riya said, 'I am tired.' Indirect (reported) speech mein hum unki baat apne sentence mein batate hain, bina quotation marks: Riya said that she was tired.",
+  "2": "Jab 'said', 'told' ya 'asked' se kisi ki baat batate ho, to verb aam taur par ek step peeche past mein chala jaata hai: 'am' aur 'is' ban jaate hain 'was', 'are' ban jaata hai 'were', 'like' ban jaata hai 'liked', 'will' ban jaata hai 'would', 'can' ban jaata hai 'could'. 'Bought' aur 'have bought' ban jaate hain 'had bought'. Says ke saath kuch peeche nahin jaata: She 'says' she is busy.",
+  "3": "said that ya told me that ke baad he, she, they aur ek step peeche gaya verb (was, were, liked, would, could, had bought): Arjun said that he would come the next day.",
+  "4": "Person wale aur time wale shabd report karne wale ke hisaab se badlo: 'I' ban jaata hai 'he' ya 'she', 'my' ban jaata hai 'his' ya 'her', 'you' ban sakta hai 'I'. 'Now' ban jaata hai 'then', 'today' ban jaata hai 'that day', 'tomorrow' ban jaata hai 'the next day', 'yesterday' ban jaata hai 'the day before', 'last month' ban jaata hai 'the previous month'.",
+  "5": "Question batane ke liye 'asked' lagao. Haan/naa wale question ke liye 'if' ya 'whether' lagao, ya question word ('where', 'what', 'why') wahi rakho. Phir normal order, bina 'do', 'does' ya 'did': She 'asked' me where I lived. Order ya request batane ke liye 'told' ya asked, phir person, phir 'to' ya 'not to': He told us to wait.",
+  "6": "asked me ke baad if, whether, where ya what, phir normal order mein person aur verb (I was, he lived, they had eaten): Mother asked me where I was going.",
+  "7": "told ya asked, phir person (me, us, him), phir to ya not to aur simple verb (open, wait, talk): The teacher told us not to talk.",
+  "8": "Riya ne kaha ki woh thaki hui hai.",
+  "9": "Arjun ne kaha ki woh agle din aayega.",
+  "10": "Mummy ne mujhse poochha ki maine khaana khaaya ya nahin.",
+  "11": "Auto wale bhaiya ne humse poochha ki humein kahan jaana hai.",
+  "12": "Teacher ne humein apni kitaabein kholne ko kaha.",
+  "13": "'Tell' ke baad person chahiye; 'say' ke baad nahin. 'She told me that...' ya 'She said that...' bolo, 'She told that...' ya 'She said me...' nahin.",
+  "14": "Report mein question wala order mat rakho. 'He asked where I was going' bolo, 'He asked where was I going' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'Said' past mein hai aur 'now' ban gaya 'then', isliye 'am' peeche jaakar 'was' banta hai: he was hungry then.",
+   "wrong": {
+    "A": "'is' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'Am' ban jaata hai 'was'.",
+    "C": "'were' you, we, they ke liye hai. He ek insaan hai, isliye 'am' ban jaata hai 'was'.",
+    "D": "'has' am ka koi roop nahin hai. Am ko peeche le jaane ke liye 'was' lagao."
+   }
+  },
+  "2": {
+   "why": "Blank ke turant baad ek person (me) hai, aur 'tell' hi woh shabd hai jiske baad person aata hai: 'told me'.",
+   "wrong": {
+    "A": "'said' ke turant baad person nahin aata. 'said' that bolo, ya 'told' me that.",
+    "B": "'talked' mein person se pehle 'to' ya with chahiye ('talked to me'), aur yeh khabar report nahin karta.",
+    "D": "'spoke' mein person se pehle 'to' chahiye ('spoke to me'). Uski baat batane ke liye 'told' me lagao."
+   }
+  },
+  "3": {
+   "why": "Meera apne baare mein bol rahi hai, isliye 'I' ban jaata hai 'she', aur 'said' ki wajah se 'like' peeche jaakar 'liked' banta hai.",
+   "wrong": {
+    "A": "'I' ka matlab hoga ki report karne wale ko mangoes pasand hain. Meera apni baat kar rahi thi: she.",
+    "B": "'told' ke baad person chahiye ('told me'). Person na ho to 'said' lagao.",
+    "D": "'was liking' pasand-napasand ke liye nahin lagta. Like peeche jaakar liked banta hai."
+   }
+  },
+  "4": {
+   "why": "Order ko 'told', phir person (us), phir to aur simple form se report karte hain: 'to open'.",
+   "wrong": {
+    "A": "'to' ke bina 'open' 'told' us ke baad nahin aa sakta. Order mein 'to' chahiye: 'told us to open'.",
+    "B": "'opening' 'told' us ke baad fit nahin hota. Order ke liye 'to' aur simple form chahiye.",
+    "C": "'opened' past form hai. 'told' us ke baad order mein 'to' aur simple form chahiye."
+   }
+  },
+  "5": {
+   "why": "'Will' peeche jaakar 'would' banta hai, 'I' ban jaata hai 'he', aur 'tomorrow' ban jaata hai 'the next day'. 'would' ke baad come lagta hai.",
+   "wrong": {
+    "A": "'told' ke baad person chahiye ('told me'). Person na ho to 'said' lagao.",
+    "B": "'I' ka matlab hoga ki report karne wala aa raha hai. Arjun apni baat kar raha tha: he.",
+    "C": "'would' ke baad verb simple rehta hai: 'would come', 'would came' nahin."
+   }
+  },
+  "6": {
+   "why": "'Told' ke turant baad person chahiye. Yahan koi person nahin hai, isliye 'said' lagao: Rahul said that...",
+   "wrong": {
+    "A": "'Rahul' theek hai: wahi bolne wala hai. Uske baad wala reporting word dekho.",
+    "C": "'was' sahi hai: is going peeche jaakar 'was going' bana. Rahul ke baad wala word check karo.",
+    "D": "'going' was ke saath theek hai. Reporting word dekho: uske baad person chahiye."
+   }
+  },
+  "7": {
+   "why": "Haan/naa wale question ko 'if' se report karte hain, phir normal order: 'if I had eaten'. 'Have eaten' peeche jaakar 'had eaten' banta hai.",
+   "wrong": {
+    "B": "'have I eaten' question wala order aur present rakhta hai. 'if' lagao, phir 'I had eaten'.",
+    "C": "'if had I' question wala order rakhta hai. 'if' ke baad pehle person aata hai: 'if I had'.",
+    "D": "'said me' nahin chalta: said ke baad person nahin aata, aur question ke liye asked chahiye."
+   }
+  },
+  "8": {
+   "why": "Report kiye gaye question mein normal order hota hai aur 'do', 'does', 'did' hat jaate hain: 'where he lived', 'where did he live' nahin.",
+   "wrong": {
+    "A": "'did he live' question wala order rakhta hai. Report mein bolo 'where he lived'.",
+    "C": "'does he live' question aur present dono rakhta hai. 'where he lived' lagao.",
+    "D": "'he did live' aisa lagta hai jaise woh zor dekar keh raha ho. Bas live ko peeche le jao: he lived."
+   }
+  },
+  "9": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'can' peeche jaakar 'could' banta hai.",
+   "wrong": {
+    "A": "'can' present mein rehta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'could' lagao.",
+    "B": "'will' future ki baat karta hai, ability ki nahin. 'Can' peeche jaakar 'could' banta hai.",
+    "C": "'may' permission ya chance ki baat karta hai, ability ki nahin. 'Can' peeche jaakar 'could' banta hai."
+   }
+  },
+  "10": {
+   "why": "'don't' wale order ko 'not to' aur simple form se report karte hain: told us not to talk.",
+   "wrong": {
+    "A": "'not talk' mein to nahin hai. 'told' us ke baad bolo 'not to talk'.",
+    "B": "'don't talk' teacher ke bilkul wahi shabd hain. Report mein 'not to talk' lagao.",
+    "D": "'to' ke baad simple form (talk) aata hai, -ing form nahin. not pehle lagao: 'not to talk'."
+   }
+  },
+  "11": {
+   "why": "Question ko 'asked' se report karte hain, phir if, phir normal order: 'if she was coming'.",
+   "wrong": {
+    "A": "'was she coming' question wala order rakhta hai. 'if' lagao aur bolo 'she was coming'.",
+    "B": "'said Riya' nahin chalta: said ke baad person nahin aata, aur question ke liye asked chahiye.",
+    "D": "'that' statements ke liye hai. Haan/naa wale question ke liye 'if' chahiye, phir 'she was coming'."
+   }
+  },
+  "12": {
+   "why": "Meera apne shabdon mein 'I' aur 'my' bolti hai, aur 'had finished' 'have finished' se aata hai.",
+   "wrong": {
+    "A": "'She' ka matlab hoga ki Meera kisi aur ladki ki baat kar rahi hai. Apne shabdon mein Meera 'I' bolti hai.",
+    "C": "'finish' aadat ki baat karta hai. 'Had finished' 'have finished' se aata hai, yaani kaam ho chuka.",
+    "D": "'will finish' future hai, par 'had finished' batata hai ki kaam pehle hi ho chuka tha."
+   }
+  },
+  "13": {
+   "why": "'Poochha' matlab 'asked', aur 'kahan' matlab where. where ke baad normal order rakho: 'where I was going'.",
+   "wrong": {
+    "A": "'was I going' question wala order rakhta hai. Report mein bolo 'where I was going'.",
+    "B": "'told' question report nahin karta. 'Poochha' matlab 'asked'.",
+    "C": "'that' question word se pehle nahin aata. Bas bolo 'asked' me where."
+   }
+  },
+  "14": {
+   "why": "Yeh haan/naa wala question report kar raha hai, isliye 'that' nahin, 'if' ya 'whether' chahiye: asked us if we 'had done' it.",
+   "wrong": {
+    "A": "'asked' question ke liye sahi hai. us ke baad wala word dekho.",
+    "C": "'had' sahi hai: 'have done' peeche jaakar 'had done' bana. us ke baad wala word check karo.",
+    "D": "'done' 'had' ke baad theek hai. 'asked' us ke baad wala jodne wala word dekho."
+   }
+  },
+  "15": {
+   "why": "Jo baat pehle se past mein hai woh aur peeche jaati hai: bought ban jaata hai 'had bought', aur last month ban jaata hai the previous month.",
+   "wrong": {
+    "B": "'has bought' past report ya khatam ho chuke time ke saath nahin chalta. 'had bought' lagao.",
+    "C": "'I' ka matlab hoga ki report karne wale ne bike khareedi. Ravi apni baat kar raha tha: he.",
+    "D": "'had' ke baad third form aata hai: 'had bought', 'had buy' nahin."
+   }
+  },
+  "16": {
+   "why": "'Said' past mein hai aur 'now' ban gaya 'then', isliye 'is' peeche jaakar 'was' banta hai: the dal was ready.",
+   "wrong": {
+    "A": "'is' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'was' lagao.",
+    "B": "'were' ek se zyada ke liye hai. Dal ek cheez hai, isliye 'is' ban jaata hai 'was'."
+   }
+  },
+  "17": {
+   "why": "Blank ke turant baad ek person (us) hai, aur 'tell' hi woh shabd hai jiske baad person aata hai: 'told us'.",
+   "wrong": {
+    "A": "'said' ke turant baad person nahin aata. 'said' that lagao, ya 'told' us that.",
+    "C": "'talked' mein person se pehle 'to' ya with chahiye, aur yeh khabar report nahin karta."
+   }
+  },
+  "18": {
+   "why": "Instruction ko 'told', phir person (me), phir to aur simple form se report karte hain: 'to switch off'.",
+   "wrong": {
+    "B": "'to' ke bina 'switch off' 'told' me ke baad nahin aa sakta. 'to' lagao: told me to switch off.",
+    "C": "'switching off' 'told' me ke baad fit nahin hota. Instruction ke liye 'to' aur simple form chahiye."
+   }
+  },
+  "19": {
+   "why": "Priya apne baare mein bolti hai, isliye 'I' ban jaata hai 'she', aur 'am making' peeche jaakar 'was making' banta hai.",
+   "wrong": {
+    "B": "'I' ka matlab hoga ki report karne wala khaana bana raha tha. Priya apni baat kar rahi thi: she.",
+    "C": "'told' ke baad person chahiye ('told me'). Person na ho to 'said' lagao.",
+    "D": "'were' you, we, they ke liye hai. She ek insaan hai, isliye 'am' ban jaata hai 'was'."
+   }
+  },
+  "20": {
+   "why": "'to' ke baad verb hamesha simple form mein rehta hai, time chahe jo ho: 'told me to add'.",
+   "wrong": {
+    "A": "'Amma' theek hai: instruction unhone diya. 'to' ke baad wala verb dekho.",
+    "B": "'told' sahi hai: uske baad person (me) hai. 'to' ke baad wala word check karo.",
+    "D": "'kheer' theek hai: yahi dish ban rahi thi. 'to' ke baad wala word dekho."
+   }
+  },
+  "21": {
+   "why": "Report kiye gaye question mein normal order hota hai aur 'do' hat jaata hai: 'what we wanted'. Want peeche jaakar wanted banta hai.",
+   "wrong": {
+    "A": "'did we want' question wala order rakhta hai. Report mein 'did' hatao: 'what we wanted'.",
+    "B": "'do we want' question wala order rakhta hai. Report mein bolo 'what we wanted'.",
+    "C": "'that' question word se pehle nahin aata. Bas bolo 'asked' us what."
+   }
+  },
+  "22": {
+   "why": "'don't' wali instruction ko 'not to' se report karte hain: told us not to open the pressure cooker.",
+   "wrong": {
+    "A": "'told' sahi hai: uske baad person (us) hai. us ke baad wala word dekho.",
+    "C": "'open' simple form mein theek hai. Dikkat uske pehle wale word mein hai.",
+    "D": "'early' theek hai: yeh batata hai kab. 'told' us ke turant baad wala word check karo."
+   }
+  },
+  "23": {
+   "why": "'said' ke baad 'have cut' ek step peeche jaakar 'had cut' banta hai. Meera she hai, isliye report mein she 'had cut'.",
+   "wrong": {
+    "A": "'have' she ke saath nahin aata, aur 'said' use peeche le jaata hai. 'Have cut' ban jaata hai 'had cut'.",
+    "C": "'was' yahan cut se pehle nahin aa sakta. 'Have cut' ek step peeche jaakar 'had cut' banta hai."
+   }
+  },
+  "24": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'can' peeche jaakar 'could' banta hai.",
+   "wrong": {
+    "B": "'can' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'could' lagao.",
+    "C": "'will' future ki baat karta hai, ability ki nahin. 'Can' peeche jaakar 'could' banta hai."
+   }
+  },
+  "25": {
+   "why": "Blank ke baad koi person nahin, sirf that hai, isliye 'said' lagta hai: Imran said that the app was free.",
+   "wrong": {
+    "A": "'told' ke baad person chahiye ('told me that'). Yahan koi nahin hai, isliye 'said' lagao.",
+    "B": "'spoke' 'that' ke saath kisi ki baat report nahin karta. 'said' that lagao."
+   }
+  },
+  "26": {
+   "why": "'Said' past hai aur 'now' ban gaya 'then', isliye 'am' peeche jaakar 'was' banta hai: she was on a video call.",
+   "wrong": {
+    "A": "'is' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'was' lagao.",
+    "B": "'am' sirf I ke saath aata hai. Report mein Riya she hai, aur 'am' ban jaata hai 'was'."
+   }
+  },
+  "27": {
+   "why": "'Asked' past hai aur 'that evening' us waqt se peeche dekhta hai, isliye 'can' peeche jaakar 'could' banta hai: 'if I could send'.",
+   "wrong": {
+    "A": "'Meera' theek hai: poochhne wali wahi hai. 'if' ke baad wale verbs dekho.",
+    "B": "'asked' 'if' wale haan/naa question ke liye sahi hai. I ke baad wala word check karo.",
+    "D": "'evening' theek hai: 'that evening' report wala time hai. I ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "Report kiye gaye question mein normal order hota hai, 'do' ya 'did' nahin: 'where I kept'. Question ke liye 'asked' lagta hai.",
+   "wrong": {
+    "B": "'did I keep' question wala order rakhta hai. Report mein bolo 'where I kept'.",
+    "C": "'do I keep' question wala order hai. Report mein 'do' hatao: 'where I kept'.",
+    "D": "'said me' nahin chalta: said ke baad person nahin aata, aur question ke liye asked chahiye."
+   }
+  },
+  "29": {
+   "why": "'don't' wali instruction ko 'not to' aur simple form se report karte hain: told us not to share.",
+   "wrong": {
+    "B": "'don't' trainer ke bilkul wahi shabd hain. Report mein 'not to' lagao.",
+    "C": "'no' yahan action ko negative nahin bana sakta. 'told' us ke baad bolo 'not to share'."
+   }
+  },
+  "30": {
+   "why": "'Says' present mein hai, isliye kuch peeche nahin jaata. 'Right now' ke liye bhi present chahiye: is.",
+   "wrong": {
+    "A": "'was' past mein le jaata hai, par 'says' present hai aur 'right now' matlab abhi. 'is' hi rakho.",
+    "C": "'were' ek se zyada ke liye hai, aur past bhi hai. Your order ek cheez hai: is."
+   }
+  },
+  "31": {
+   "why": "'Said' past hai aur 'the next day' us waqt se peeche dekhta hai, isliye 'will' peeche jaakar 'would' banta hai: he would update.",
+   "wrong": {
+    "A": "'said' sahi hai: uske baad koi person nahin. update se pehle wala word dekho.",
+    "C": "'software' theek hai: yahi cheez woh update karega. he ke baad wala word check karo.",
+    "D": "'next' theek hai: report mein tomorrow ban jaata hai 'the next day'. he ke baad wala word dekho."
+   }
+  },
+  "32": {
+   "why": "Blank ke turant baad ek person (me) hai, isliye 'told' lagta hai: told me that I was selected.",
+   "wrong": {
+    "B": "'said' ke turant baad person nahin aata. 'said' that bolo, ya 'told' me that.",
+    "C": "'asked' question report karta hai, par yeh khabar hai. Kisi person ko khabar dene ke liye 'told' lagao."
+   }
+  },
+  "33": {
+   "why": "'Said' past hai aur 'this year' ban gaya 'that year', isliye 'are' peeche jaakar 'were' banta hai: they were hiring.",
+   "wrong": {
+    "A": "'are' present hi rakhta hai, par 'said' aur 'that year' report ko past mein le jaate hain. 'were' lagao.",
+    "B": "'was' ek person ya cheez ke liye hai. They matlab ek se zyada, isliye 'were' lagao."
+   }
+  },
+  "34": {
+   "why": "Request ko 'asked', phir person (me), phir to aur simple form se report karte hain: 'to wait'.",
+   "wrong": {
+    "A": "'to' ke bina 'wait' 'asked' me ke baad nahin aa sakta. 'to' lagao: 'asked me to wait'.",
+    "C": "'waiting' 'asked' me ke baad fit nahin hota. Request ke liye 'to' aur simple form chahiye."
+   }
+  },
+  "35": {
+   "why": "Report kiye gaye question mein normal order hota hai, 'do' ya 'did' nahin: 'why I wanted'. Want peeche jaakar wanted banta hai.",
+   "wrong": {
+    "B": "'did I want' question wala order rakhta hai. Report mein bolo 'why I wanted'.",
+    "C": "'do I want' ab bhi question wala order hai. Report mein 'do' hatao: 'why I wanted'.",
+    "D": "'told me why' ka matlab hoga ki unhone mujhe wajah batayi. Question ke liye 'asked' chahiye."
+   }
+  },
+  "36": {
+   "why": "Report mein Kavya she hai, isliye 'my' ban jaata hai 'her': she would send her résumé.",
+   "wrong": {
+    "B": "'my' ka matlab hoga report karne wale ka résumé. Kavya apne résumé ki baat kar rahi thi: her.",
+    "C": "'his' aadmi ya ladke ke liye hai. Kavya ek ladki hai, isliye her lagao."
+   }
+  },
+  "37": {
+   "why": "'Said' ke turant baad person nahin aata. me ke saath 'told' lagao: Sneha told me that...",
+   "wrong": {
+    "A": "'Sneha' theek hai: bolne wali wahi hai. Uske baad wala word dekho.",
+    "C": "'interview' theek hai: isi ki baat ho rahi thi. me se pehle wala word check karo.",
+    "D": "'ten' theek hai: yeh time batata hai. me se pehle wala reporting word dekho."
+   }
+  },
+  "38": {
+   "why": "'said' ke baad jo baat pehle se past mein hai woh ek step aur peeche jaati hai: worked ban jaata hai had worked.",
+   "wrong": {
+    "A": "'has worked' past report mein fit nahin hota. Past ka kaam peeche jaakar 'had worked' banta hai.",
+    "C": "'have worked' he ke saath nahin aata, aur 'said' use peeche le jaata hai. 'had worked' lagao."
+   }
+  },
+  "39": {
+   "why": "Instruction ko 'told', phir person, phir to se report karte hain: 'told me to bring'. Your ban jaata hai 'my'.",
+   "wrong": {
+    "A": "'bring your' mein to nahin hai, aur your ko 'my' banna chahiye, kyunki report main kar raha hoon.",
+    "B": "'said me' nahin chalta: said ke baad person nahin aata. 'told' me to lagao.",
+    "C": "'that bring' instruction ke liye nahin chalta. 'to' lagao: 'told me to bring'."
+   }
+  },
+  "40": {
+   "why": "Blank ke baad koi person nahin, sirf that hai, isliye 'said' lagta hai. Jo fact hamesha sach ho, woh present mein reh sakta hai.",
+   "wrong": {
+    "A": "'told' ke baad person chahiye ('told us that'). Yahan koi nahin hai, isliye 'said' lagao.",
+    "B": "'talked' 'that' ke saath kisi ki baat report nahin karta. 'said' that lagao."
+   }
+  },
+  "41": {
+   "why": "'Said' past hai aur 'now' ban gaya 'then', isliye 'is working' peeche jaakar 'was working' banta hai.",
+   "wrong": {
+    "B": "'is' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'was' lagao.",
+    "C": "'were' ek se zyada ke liye hai. Experiment ek cheez hai, isliye 'was' lagao."
+   }
+  },
+  "42": {
+   "why": "'don't' wali instruction ko 'not to' aur simple form se report karte hain: told us not to touch.",
+   "wrong": {
+    "A": "'don't touch' bilkul wahi shabd hain. Report mein 'not to touch' lagao.",
+    "C": "'not touching' 'told' us ke baad fit nahin hota. not to aur simple form lagao."
+   }
+  },
+  "43": {
+   "why": "Yeh haan/naa wala question report kar raha hai, isliye they 'had seen' se pehle 'whether' (ya if) chahiye.",
+   "wrong": {
+    "A": "'that' statements report karne ke liye hai. Haan/naa wale question ke liye 'whether' ya if chahiye.",
+    "B": "'what' kisi cheez ke baare mein poochhta, par is question ka jawab haan ya naa hai. 'whether' lagao."
+   }
+  },
+  "44": {
+   "why": "'Said' past hai aur 'the next morning' us waqt se peeche dekhta hai, isliye 'will' ban jaata hai 'would', phir simple form: 'launch'.",
+   "wrong": {
+    "B": "'will' abhi se aage dekhta hai, par 'the next morning' batata hai ki yeh past ki report hai. 'would' lagao.",
+    "C": "'told' ke baad person chahiye ('told us'). Person na ho to 'said' lagao.",
+    "D": "'would' ke baad verb simple rehta hai: 'would launch', 'would launched' nahin."
+   }
+  },
+  "45": {
+   "why": "'Had seen' us waqt se pehle ki baat batata hai jab usne bola, isliye 'yesterday' ban jaata hai 'the day before'.",
+   "wrong": {
+    "B": "'the next day' 'tomorrow' se aata hai, par Imran ne 'yesterday' bola tha.",
+    "C": "'tomorrow' future hai, par 'had seen' past ki baat hai. 'Yesterday' ban jaata hai 'the day before'."
+   }
+  },
+  "46": {
+   "why": "Report kiye gaye question mein normal order hota hai, 'do' nahin: asked where the stars go in the day.",
+   "wrong": {
+    "A": "'Tenzin' theek hai: poochhne wala wahi hai. Question wale hisse ke andar dekho.",
+    "B": "'asked' question ke liye sahi hai. where ke baad wala word check karo.",
+    "D": "'stars' theek hai: ek se zyada taare. where ke turant baad wala word dekho."
+   }
+  },
+  "47": {
+   "why": "'Said' past hai, isliye we 'have found' ek step peeche jaata hai: they 'had found' water on the Moon.",
+   "wrong": {
+    "A": "'has' he, she, it ke liye hai, aur yeh present mein rehta hai. 'said' ke baad 'had found' lagao.",
+    "C": "'had' ke baad third form aata hai: 'had found', 'had find' nahin."
+   }
+  },
+  "48": {
+   "why": "Blank ke turant baad ek person (us) hai, isliye 'told' lagta hai: told us that the match would start.",
+   "wrong": {
+    "A": "'said' ke turant baad person nahin aata. 'said' that lagao, ya 'told' us that.",
+    "B": "'spoke' mein person se pehle 'to' chahiye, aur yeh 'that' ke saath baat report nahin karta. 'told' us lagao."
+   }
+  },
+  "49": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'am' peeche jaakar 'was' banta hai: he was tired.",
+   "wrong": {
+    "A": "'is' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'was' lagao.",
+    "B": "'were' you, we, they ke liye hai. Bowler ek insaan hai, isliye 'am' ban jaata hai 'was'."
+   }
+  },
+  "50": {
+   "why": "Instruction ko 'told', phir log (the fielders), phir to aur simple form se report karte hain: 'to move'.",
+   "wrong": {
+    "A": "'to' ke bina 'move' 'told' the fielders ke baad nahin aa sakta. 'to' lagao: 'to move'.",
+    "C": "'moving' 'told' the fielders ke baad fit nahin hota. 'to' aur simple form lagao."
+   }
+  },
+  "51": {
+   "why": "Report kiye gaye question mein normal order hota hai, 'did' nahin. Bowled peeche jaakar 'had bowled' banta hai: 'why he had bowled'.",
+   "wrong": {
+    "A": "'did he bowl' question wala order rakhta hai. Report mein bolo 'why he had bowled'.",
+    "B": "'he did bowl' zor dekar kehne jaisa lagta hai. did hatao aur peeche le jao: he 'had bowled'.",
+    "C": "'that' question word se pehle nahin aata. Bas bolo 'asked' the captain why."
+   }
+  },
+  "52": {
+   "why": "'don't' wali instruction ko 'not to' se report karte hain: told the bowlers not to bowl short balls.",
+   "wrong": {
+    "A": "'captain' theek hai: instruction usne diya. bowlers ke baad wala word dekho.",
+    "B": "'told' sahi hai: uske baad log (the bowlers) hain. bowlers ke baad wala word check karo.",
+    "D": "'short' theek hai: yeh batata hai kaun si balls. bowlers ke baad wala word dekho."
+   }
+  },
+  "53": {
+   "why": "'Told' ke baad person chahiye. Yahan koi person nahin hai, isliye 'said' lagao: The selector said that...",
+   "wrong": {
+    "A": "'selector' theek hai: bolne wala wahi hai. Reporting word dekho.",
+    "C": "'would' sahi hai: past report ke baad will peeche jaata hai. 'that' se pehle wala word check karo.",
+    "D": "'next' theek hai: yeh batata hai kaun sa match. Reporting word dekho."
+   }
+  },
+  "54": {
+   "why": "'Says' present mein hai, isliye kuch peeche nahin jaata, aur 'today' ab bhi 'today' hai: the pitch is dry.",
+   "wrong": {
+    "B": "'was' past mein le jaata hai, par 'says' present hai aur 'today' matlab abhi. 'is' hi rakho.",
+    "C": "'were' ek se zyada ke liye hai aur past hai. Pitch ek cheez hai: 'is'."
+   }
+  },
+  "55": {
+   "why": "Question ko 'asked' se report karte hain, phir if, phir normal order: if she was ready to bat.",
+   "wrong": {
+    "B": "'was she ready' question wala order rakhta hai. 'if' lagao aur bolo 'she was ready'.",
+    "C": "'said Meera' nahin chalta: said ke baad person nahin aata, aur question ke liye asked chahiye.",
+    "D": "'that' statements ke liye hai. Haan/naa wale question ke liye 'if' chahiye, phir 'she was ready'."
+   }
+  },
+  "56": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'have' peeche jaakar 'had' banta hai: she had an exam.",
+   "wrong": {
+    "A": "'has' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'had' lagao.",
+    "B": "'have' I, you, we, they ke saath aata hai, aur present hai. Report mein 'had' lagao."
+   }
+  },
+  "57": {
+   "why": "Blank ke baad koi person nahin, sirf that hai, isliye 'said' lagta hai: Our professor said that...",
+   "wrong": {
+    "B": "'told' ke baad person chahiye ('told us that'). Yahan koi nahin hai, isliye 'said' lagao.",
+    "C": "'asked' question report karta hai, par yeh khabar hai. Bina person ke khabar ke liye 'said' lagao."
+   }
+  },
+  "58": {
+   "why": "'Said' ke turant baad person nahin aata. us ke saath 'told' lagao: Our professor told us that...",
+   "wrong": {
+    "A": "'professor' theek hai: khabar unhone di. Unke baad wala reporting word dekho.",
+    "C": "'exam' theek hai: isi ki baat ho rahi thi. us se pehle wala word check karo.",
+    "D": "'postponed' theek hai: matlab exam aage khisak gaya. us se pehle wala word dekho."
+   }
+  },
+  "59": {
+   "why": "Haan/naa wale question ko 'if' aur normal order se report karte hain. Did finish peeche jaakar 'had finished' banta hai.",
+   "wrong": {
+    "A": "'did I finish' question wala order rakhta hai. 'if' lagao, phir 'I had finished'.",
+    "B": "'if had I' question wala order rakhta hai. 'if' ke baad pehle person aata hai: 'if I had'.",
+    "C": "'that' statements ke liye hai. Haan/naa wale question ke liye 'if' chahiye."
+   }
+  },
+  "60": {
+   "why": "Report kiye gaye question mein normal order hota hai, pehle jagah aur phir was: 'where the canteen was'.",
+   "wrong": {
+    "A": "'was the canteen' question wala order rakhta hai. Report mein the canteen pehle rakho.",
+    "C": "'is the canteen' question wala order hai. Report mein bolo 'where the canteen was'."
+   }
+  },
+  "61": {
+   "why": "'Said' past hai aur 'the next day' us waqt se peeche dekhta hai, isliye 'can't' peeche jaakar 'couldn't' banta hai.",
+   "wrong": {
+    "A": "'Ravi' theek hai: bolne wala wahi hai. he ke baad wala verb dekho.",
+    "B": "'said' sahi hai: uske baad koi person nahin. he ke baad wala word check karo.",
+    "D": "'fest' theek hai: wahi jagah jahan woh nahin ja paaya. he ke baad wala word dekho."
+   }
+  },
+  "62": {
+   "why": "'please' wali request ko 'asked', phir person, phir to se report karte hain. Fatima ka me ban jaata hai 'her', aur 'your' ban jaata hai 'my'.",
+   "wrong": {
+    "A": "'said me' nahin chalta: said ke baad person nahin aata. Request ke liye 'asked' me to lagao.",
+    "B": "Report mein 'please' hat jaata hai, aur request ke liye 'to' chahiye: 'asked me to lend'.",
+    "C": "'lend me' ka matlab hoga khud ko udhaar dena. Notes Fatima ko chahiye the, isliye bolo lend her."
+   }
+  },
+  "63": {
+   "why": "'Told' ke baad person (me) hai, lost peeche jaakar 'had lost' banta hai, aur 'yesterday' ban gaya 'the day before'.",
+   "wrong": {
+    "A": "'has lost' past report ya the day before jaise khatam ho chuke time mein fit nahin hota. 'had lost' lagao.",
+    "C": "'told' ke baad person chahiye ('told me'). Person na ho to 'said' lagao.",
+    "D": "'had' ke baad third form aata hai: 'had lost', 'had lose' nahin."
+   }
+  },
+  "64": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'is' peeche jaakar 'was' banta hai: the meeting was at 3.",
+   "wrong": {
+    "B": "'is' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'was' lagao.",
+    "C": "'were' ek se zyada ke liye hai. Meeting ek cheez hai, isliye 'is' ban jaata hai 'was'."
+   }
+  },
+  "65": {
+   "why": "Blank ke turant baad ek person (her boss) hai, isliye 'told' lagta hai: told her boss that...",
+   "wrong": {
+    "A": "'said' ke turant baad person nahin aata. 'said' to her boss bolo, ya 'told' her boss.",
+    "B": "'asked' questions aur requests ke liye hai, 'that' ke saath khabar dene ke liye nahin. 'told' lagao."
+   }
+  },
+  "66": {
+   "why": "'to' ke baad verb simple form mein rehta hai: asked us to send the report.",
+   "wrong": {
+    "A": "'leader' theek hai: request team leader ne ki. 'to' ke baad wala word dekho.",
+    "B": "'asked' 'to' wali request ke liye sahi hai. 'to' ke baad wala word check karo.",
+    "D": "'Friday' theek hai: yeh deadline batata hai. 'to' ke baad wala verb dekho."
+   }
+  },
+  "67": {
+   "why": "'Says' present mein hai, isliye kuch peeche nahin jaata. 'Tomorrow' ab bhi future mein hai: 'will be'.",
+   "wrong": {
+    "A": "'would' 'said' wali past report ke liye hai. 'says' ke saath 'will' hi rakho.",
+    "C": "'was' past hai, par 'tomorrow' future mein hai. 'says' ke saath 'will' be rakho."
+   }
+  },
+  "68": {
+   "why": "Report kiye gaye question mein normal order hota hai, person 'would' se pehle: 'when I would finish'. 'Will' peeche jaakar would banta hai.",
+   "wrong": {
+    "B": "'would I finish' question wala order rakhta hai. Report mein bolo 'when I would finish'.",
+    "C": "'will I finish' question wala order aur present rakhta hai. Bolo 'when I would finish'.",
+    "D": "'told me when' ka matlab hoga ki boss ne mujhe date batayi. Question ke liye 'asked' chahiye."
+   }
+  },
+  "69": {
+   "why": "'Or not' batata hai ki yeh haan/naa wala question hai, isliye 'that' nahin, 'whether' chahiye: asked me whether I had sent it.",
+   "wrong": {
+    "A": "'Priya' theek hai: poochhne wali wahi hai. me ke baad wala word dekho.",
+    "B": "'asked' sahi hai: 'or not' question dikhata hai. me ke baad wala word check karo.",
+    "D": "'invoice' theek hai: isi ke baare mein usne poochha. me ke baad wala word dekho."
+   }
+  },
+  "70": {
+   "why": "'Said' past hai, isliye 'haven't received' peeche jaakar 'hadn't received' banta hai.",
+   "wrong": {
+    "A": "'hasn't' he, she, it ke liye hai, aur present mein rehta hai. 'said' ke baad 'hadn't' lagao.",
+    "B": "'didn't received' mein past do baar lag gaya. Yahan 'haven't received' peeche jaakar 'hadn't received' banta hai."
+   }
+  },
+  "71": {
+   "why": "'don't' wali instruction ko 'told', phir log, phir 'not to' se report karte hain: told the team not to leave.",
+   "wrong": {
+    "A": "'don't leave' unke bilkul wahi shabd hain. Report mein 'not to leave' lagao.",
+    "C": "'said the team' nahin chalta: said ke baad person nahin aata. 'told' the team lagao.",
+    "D": "'to' ke baad simple form (leave) aata hai, -ing form nahin. not pehle lagao: 'not to leave'."
+   }
+  },
+  "72": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'am' peeche jaakar 'was' banta hai: he was nervous.",
+   "wrong": {
+    "A": "'is' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'was' lagao.",
+    "C": "'am' sirf I ke saath aata hai. Report mein actor he hai, aur 'am' ban jaata hai 'was'."
+   }
+  },
+  "73": {
+   "why": "Blank ke baad koi person nahin, sirf that hai, isliye 'said' lagta hai: Ananya said that the film was too long.",
+   "wrong": {
+    "B": "'told' ke baad person chahiye ('told me that'). Yahan koi nahin hai, isliye 'said' lagao.",
+    "C": "'talked' 'that' ke saath kisi ki baat report nahin karta. 'said' that lagao."
+   }
+  },
+  "74": {
+   "why": "Instruction ko 'told', phir log (the actors), phir to aur simple form se report karte hain: 'to practise'.",
+   "wrong": {
+    "A": "'to' ke bina 'practise' 'told' the actors ke baad nahin aa sakta. 'to' lagao: 'to practise'.",
+    "B": "'practising' 'told' the actors ke baad fit nahin hota. 'to' aur simple form lagao."
+   }
+  },
+  "75": {
+   "why": "Yeh haan/naa wala question report kar raha hai, isliye I 'had watched' se pehle 'whether' (ya if) chahiye.",
+   "wrong": {
+    "B": "'that' statements report karne ke liye hai. Haan/naa wale question ke liye 'whether' ya if chahiye.",
+    "C": "'which' mujhse koi ek chunne ko kehta, par is question ka jawab haan ya naa hai. 'whether' lagao."
+   }
+  },
+  "76": {
+   "why": "'Will' ban jaata hai 'would', I aur 'my' ban jaate hain 'she' aur her, aur 'tonight' ban jaata hai 'that night'.",
+   "wrong": {
+    "A": "'I' aur 'my' ka matlab hoga ki report karne wala ga raha hai. Singer apni baat kar rahi thi.",
+    "B": "'told' ke baad person chahiye ('told us'). Person na ho to 'said' lagao.",
+    "C": "'would' ke baad verb simple rehta hai: 'would sing', 'would sang' nahin."
+   }
+  },
+  "77": {
+   "why": "'Told' past hai aur 'that evening' us waqt se peeche dekhta hai, isliye 'can't' peeche jaakar 'couldn't' banta hai.",
+   "wrong": {
+    "A": "'Sana' theek hai: bolne wali wahi hai. she ke baad wala word dekho.",
+    "B": "'told' sahi hai: uske baad person (me) hai. she ke baad wala word check karo.",
+    "D": "'evening' theek hai: 'that evening' report wala time hai. she ke baad wala word dekho."
+   }
+  },
+  "78": {
+   "why": "Apne shabdon mein Kiran 'I' bolti hai, aur report wala 'had seen' 'have seen' se aata hai.",
+   "wrong": {
+    "B": "'She' ka matlab hoga ki Kiran kisi aur ki baat kar rahi hai. Apne shabdon mein woh 'I' bolti hai.",
+    "C": "'had see' mein 'had' ke baad simple form hai. Uske asli shabd the 'I have seen'.",
+    "D": "'will see' future hai, par 'had seen' batata hai ki yeh pehle ho chuka tha."
+   }
+  },
+  "79": {
+   "why": "'if' ke saath 'asked' haan/naa question report karta hai: Imran jaanna chahta tha ki show boring tha ya nahin.",
+   "wrong": {
+    "A": "'said that' statement report karta hai: Imran ne apni raay di, usne poochha nahin.",
+    "C": "'told us to' instruction report karta hai: Imran chahta tha ki hum kuch karein."
+   }
+  },
+  "80": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye 'is' peeche jaakar 'was' banta hai: my ticket was not valid.",
+   "wrong": {
+    "B": "'is' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. 'was' lagao.",
+    "C": "'were' ek se zyada ke liye hai. My ticket ek cheez hai, isliye 'is' ban jaata hai 'was'."
+   }
+  },
+  "81": {
+   "why": "Blank ke turant baad ek person (us) hai, isliye 'told' lagta hai: told us that breakfast was free.",
+   "wrong": {
+    "A": "'said' ke turant baad person nahin aata. 'said' that lagao, ya 'told' us that.",
+    "C": "'spoke' mein person se pehle 'to' chahiye, aur yeh 'that' ke saath baat report nahin karta. 'told' us lagao."
+   }
+  },
+  "82": {
+   "why": "Request ko 'asked', phir log (us), phir to aur simple form se report karte hain: 'to wear'.",
+   "wrong": {
+    "A": "'to' ke bina 'wear' 'asked' us ke baad nahin aa sakta. 'to' lagao: 'asked us to wear'.",
+    "B": "'wearing' 'asked' us ke baad fit nahin hota. Request ke liye 'to' aur simple form chahiye."
+   }
+  },
+  "83": {
+   "why": "Report kiye gaye question mein normal order hota hai, pehle jagah aur phir was: how far the station was.",
+   "wrong": {
+    "A": "'was the station' question wala order rakhta hai. Report mein the station pehle rakho.",
+    "B": "'is the station' question wala order hai. Report mein bolo 'how far the station was'."
+   }
+  },
+  "84": {
+   "why": "'Will' peeche jaakar 'would' banta hai, phir simple form leave, aur 'tomorrow' ban jaata hai 'the next day'.",
+   "wrong": {
+    "A": "'will' abhi se aage dekhta hai, par 'the next day' batata hai ki yeh past ki report hai. 'would' lagao.",
+    "C": "'told' ke baad person chahiye ('told us'). Person na ho to 'said' lagao.",
+    "D": "'would' ke baad verb simple rehta hai: 'would leave', 'would left' nahin."
+   }
+  },
+  "85": {
+   "why": "'not to' ke baad verb simple form mein rehta hai: told us not to touch.",
+   "wrong": {
+    "A": "'guide' theek hai: instruction usne diya. 'to' ke baad wala verb dekho.",
+    "B": "'told' sahi hai: uske baad person (us) hai. 'to' ke baad wala word check karo.",
+    "C": "'not to' 'don't' wali instruction ke liye sahi hai. Uske baad wala word dekho."
+   }
+  },
+  "86": {
+   "why": "Report kiye gaye haan/naa question mein 'whether' ya if, phir normal order: whether he had any liquids.",
+   "wrong": {
+    "A": "'had he' question wala order rakhta hai. 'whether' se shuru karo, phir 'he had'.",
+    "C": "'did he have' question wala order hai. Report mein bolo 'whether he had'."
+   }
+  },
+  "87": {
+   "why": "Report ka 'was running' uske apne shabdon ke 'is running' se aata hai, aur 'told' me ban jaata hai 'said' to me.",
+   "wrong": {
+    "B": "'will be running' future hai. Report ka 'was running', 'is running' se aata hai.",
+    "C": "'asked' aur question mark ka matlab hai usne poochha. Report kehti hai he 'told' me, yaani ek statement."
+   }
+  },
+  "88": {
+   "why": "'Said' past hai aur 'today' ban gaya 'that day', isliye ends peeche jaakar ended banta hai.",
+   "wrong": {
+    "A": "'ends' present hi rakhta hai, par 'said' aur 'that day' report ko past mein le jaate hain. ended lagao.",
+    "C": "'ending' se pehle was chahiye. Akele yeh verb nahin ban sakta."
+   }
+  },
+  "89": {
+   "why": "Blank ke baad koi person nahin, sirf that hai, isliye 'said' lagta hai: My sister said that...",
+   "wrong": {
+    "B": "'told' ke baad person chahiye ('told me that'). Yahan koi nahin hai, isliye 'said' lagao.",
+    "C": "'talked' 'that' ke saath kisi ki baat report nahin karta. 'said' that lagao."
+   }
+  },
+  "90": {
+   "why": "'don't' wali instruction ko 'not to' aur simple form se report karte hain: told me not to waste.",
+   "wrong": {
+    "A": "'don't waste' Papa ke bilkul wahi shabd hain. Report mein 'not to waste' lagao.",
+    "B": "'not wasting' 'told' me ke baad fit nahin hota. not to aur simple form lagao."
+   }
+  },
+  "91": {
+   "why": "Report kiye gaye question mein 'does' hat jaata hai aur normal order hota hai: how much that bag cost. This ban jaata hai that.",
+   "wrong": {
+    "B": "'did that bag cost' question wala order rakhta hai. Report mein 'did' hatao: how much that bag cost.",
+    "C": "'does that bag cost' ab bhi question hai. does hatao aur peeche le jao: that bag cost.",
+    "D": "'that' question word se pehle nahin aata. Bas bolo 'asked' the seller how much."
+   }
+  },
+  "92": {
+   "why": "'Said' past hai aur 'that afternoon' us waqt se peeche dekhta hai, isliye 'is' peeche jaakar 'was' banta hai: 'was not working'.",
+   "wrong": {
+    "A": "'cashier' theek hai: khabar usne di. ATM ke baad wala word dekho.",
+    "B": "'said' sahi hai: uske baad koi person nahin. ATM ke baad wala word check karo.",
+    "D": "'afternoon' theek hai: 'that afternoon' report wala time hai. ATM ke baad wala word dekho."
+   }
+  },
+  "93": {
+   "why": "'The day before' past report mein khatam ho chuka time hai, isliye 'has lost' peeche jaakar 'had lost' banta hai.",
+   "wrong": {
+    "A": "'Imran' theek hai: bolne wala wahi hai. he ke baad wala word dekho.",
+    "B": "'told' sahi hai: uske baad person (me) hai. he ke baad wala word check karo.",
+    "D": "'wallet' theek hai: yahi usne khoya. he ke baad wala word dekho."
+   }
+  },
+  "94": {
+   "why": "'Says' present mein hai aur 'these days' matlab aajkal, isliye kuch peeche nahin jaata: onions are cheaper.",
+   "wrong": {
+    "B": "'were' past mein le jaata hai, par 'says' present hai aur 'these days' matlab abhi.",
+    "C": "'was' ek cheez ke liye hai aur past hai. Onions ek se zyada hain, aur baat abhi ki hai: are."
+   }
+  },
+  "95": {
+   "why": "Raju ne mujhse your kaha, isliye meri report mein woh 'my' ban jaata hai: he would return my money.",
+   "wrong": {
+    "A": "'your' ka matlab hoga us insaan ka paisa jisse main abhi baat kar raha hoon. Paisa mera tha.",
+    "B": "'his' ka matlab hoga Raju ka apna paisa. Woh mera paisa lauta raha tha: my money."
+   }
+  },
+  "96": {
+   "why": "Meri report mein you ban jaata hai 'I', aur verb peeche jaata hai. I ke saath 'was' lagta hai: I was fine then.",
+   "wrong": {
+    "A": "'were' you, we, they ke saath aata hai. Report mein person I hai, isliye 'was' lagao.",
+    "C": "'am' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'was' lagao."
+   }
+  },
+  "97": {
+   "why": "Blank ke baad koi person nahin, sirf that hai, isliye 'said' lagta hai: My trainer said that...",
+   "wrong": {
+    "A": "'told' ke baad person chahiye ('told me that'). Yahan koi nahin hai, isliye 'said' lagao.",
+    "C": "'spoke' 'that' ke saath kisi ki baat report nahin karta. 'said' that lagao."
+   }
+  },
+  "98": {
+   "why": "Salaah ya instruction ko 'told', phir person (me), phir to aur simple form se report karte hain: 'to drink'.",
+   "wrong": {
+    "B": "'to' ke bina 'drink' 'told' me ke baad nahin aa sakta. 'to' lagao: 'told me to drink'.",
+    "C": "'drinking' 'told' me ke baad fit nahin hota. Aisi salaah mein 'to' aur simple form chahiye."
+   }
+  },
+  "99": {
+   "why": "Haan/naa wale question ko 'if' aur normal order se report karte hain, bina do: if I had a fever.",
+   "wrong": {
+    "A": "'do I have' question wala order rakhta hai. 'if' lagao, phir 'I had'.",
+    "B": "'if did I' question wala order rakhta hai. did hatao: if I had a fever.",
+    "C": "'told me if' question report nahin karta. 'asked' lagao."
+   }
+  },
+  "100": {
+   "why": "'Said' past hai aur 'the following week' us waqt se peeche dekhta hai, isliye 'will' peeche jaakar 'would' banta hai.",
+   "wrong": {
+    "A": "'trainer' theek hai: salaah usne di. I ke baad wala word dekho.",
+    "B": "'said' sahi hai: uske baad koi person nahin. I ke baad wala word check karo.",
+    "D": "'week' theek hai: next week ban jaata hai the following week. I ke baad wala word dekho."
+   }
+  },
+  "101": {
+   "why": "Report kiye gaye question mein normal order hota hai, 'did' nahin: asked me how I hurt (ya 'had' hurt) my knee.",
+   "wrong": {
+    "A": "'doctor' theek hai: poochhne wali wahi hai. how ke baad wala word dekho.",
+    "B": "'asked' question ke liye sahi hai. how ke baad wala word check karo.",
+    "D": "'knee' theek hai: yahi chot lagi thi. how ke turant baad wala word dekho."
+   }
+  },
+  "102": {
+   "why": "'Said' past hai aur 'now' ban gaya 'then', isliye 'can't' peeche jaakar 'couldn't' banta hai.",
+   "wrong": {
+    "A": "'can't' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'couldn't' lagao.",
+    "B": "'didn't climb' ka matlab hoga ki unhone chadha nahin. Dadaji ability ki baat kar rahe the: 'couldn't'."
+   }
+  },
+  "103": {
+   "why": "'please' wali request ko 'asked', phir person, phir to se report karte hain: asked her son to go.",
+   "wrong": {
+    "B": "Report mein 'please' hat jaata hai, aur request ke liye 'to' chahiye: asked her son to go.",
+    "C": "'said her son' nahin chalta: said ke baad person nahin aata. 'asked' ya 'told' lagao.",
+    "D": "'going' 'asked' her son ke baad fit nahin hota. 'to' aur simple form lagao: 'to go'."
+   }
+  },
+  "104": {
+   "why": "'Said' past hai aur 'now' ban gaya 'then', isliye 'are' peeche jaakar 'were' banta hai: his cows were hungry.",
+   "wrong": {
+    "A": "'are' present hi rakhta hai, par 'said' aur then report ko past mein le jaate hain. 'were' lagao.",
+    "B": "'was' ek jaanwar ya cheez ke liye hai. Cows ek se zyada hain, isliye 'were' lagao."
+   }
+  },
+  "105": {
+   "why": "Blank ke turant baad log (the villagers) hain, isliye 'told' lagta hai: told the villagers that...",
+   "wrong": {
+    "B": "'said' ke turant baad person nahin aata. 'said' that lagao, ya 'told' the villagers that.",
+    "C": "'spoke' mein logon se pehle 'to' chahiye, aur yeh 'that' ke saath baat report nahin karta. 'told' lagao."
+   }
+  },
+  "106": {
+   "why": "Instruction ko 'told', phir person (me), phir to aur simple form se report karte hain: 'to feed'.",
+   "wrong": {
+    "A": "'to' ke bina 'feed' 'told' me ke baad nahin aa sakta. 'to' lagao: 'told me to feed'.",
+    "C": "'feeding' 'told' me ke baad fit nahin hota. Instruction ke liye 'to' aur simple form chahiye."
+   }
+  },
+  "107": {
+   "why": "'Said' past hai aur 'tomorrow' ban gaya 'the next day', isliye 'will' peeche jaakar 'would' banta hai.",
+   "wrong": {
+    "A": "'will' abhi se aage dekhta hai, par 'the next day' batata hai ki yeh past ki report hai. 'would' lagao.",
+    "B": "'can' ability ke liye hai, aur present mein rehta hai. Kisan ne will kaha tha, isliye 'would' lagao."
+   }
+  },
+  "108": {
+   "why": "Report kiye gaye question mein normal order hota hai, 'do' nahin: how many acres 'he' farmed. You ban jaata hai he.",
+   "wrong": {
+    "A": "'did he farm' question wala order rakhta hai. Report mein bolo 'how many acres he farmed'.",
+    "C": "'you' ka matlab hoga woh insaan jisse main abhi baat kar raha hoon. Officer ne Ramu ke baare mein poochha: he.",
+    "D": "'said Ramu' nahin chalta: said ke baad person nahin aata, aur question ke liye asked chahiye."
+   }
+  },
+  "109": {
+   "why": "'Asked' past hai aur 'that day' peeche dekhta hai, isliye 'is' peeche jaakar 'was' banta hai: if his buffalo was better.",
+   "wrong": {
+    "A": "'Ramesh' theek hai: poochhne wala wahi hai. buffalo ke baad wala word dekho.",
+    "B": "'asked' 'if' wale haan/naa question ke liye sahi hai. buffalo ke baad wala word check karo.",
+    "D": "'day' theek hai: 'that day' report wala time hai. buffalo ke baad wala word dekho."
+   }
+  },
+  "110": {
+   "why": "Jo baat pehle se past mein hai woh aur peeche jaati hai: sold ban jaata hai 'had' sold, aur last week ban jaata hai the week before.",
+   "wrong": {
+    "B": "'has sold' past report ya khatam ho chuke time mein fit nahin hota. 'had' sold lagao.",
+    "C": "'had' ke baad third form aata hai: 'had' sold, had sell nahin."
+   }
+  },
+  "111": {
+   "why": "'Told' us to ke saath verb instruction report karta hai: sarpanch chahte the ki hum kuan saaf karein.",
+   "wrong": {
+    "A": "'said that' statement report karta hai: sarpanch ne kuein ke baare mein khabar di.",
+    "C": "'asked if' haan/naa question report karta hai: sarpanch jaanna chahte the."
+   }
+  }
+ }
+}

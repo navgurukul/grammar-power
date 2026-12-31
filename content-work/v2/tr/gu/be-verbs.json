@@ -1,0 +1,842 @@
+{
+ "title": "છે, છું, છો, હતું, હતા",
+ "lesson": {
+  "1": "કોઈ કોણ છે, શું છે, કેવું અનુભવે છે કે ક્યાં છે, એ કહેવા 'am', 'is' અને 'are' વપરાય છે: I am a student. Riya is tired. The keys are on the table. English માં આવા દરેક વાક્યમાં આ word જોઈએ જ.",
+  "2": "'I' સાથે 'am'. 'he', 'she', 'it' કે એક વ્યક્તિ કે વસ્તુ (Riya, my father, the bus) સાથે 'is'. 'you', 'we', 'they' કે એકથી વધારે સાથે 'are'. 'you' સાથે હંમેશાં 'are' આવે, એક વ્યક્તિ માટે પણ.",
+  "3": "I સાથે am; he, she, it, Riya સાથે is; you, we, they સાથે are: My parents are at home.",
+  "4": "Past માટે 'I', 'he', 'she', 'it' કે એક વ્યક્તિ કે વસ્તુ સાથે 'was', અને 'you', 'we', 'they' કે એકથી વધારે સાથે 'were' વાપરો: Yesterday I was busy. The roads were wet.",
+  "5": "Past માં I, he, she, it સાથે was; you, we, they સાથે were: We were at the mela yesterday.",
+  "6": "'નથી' વાળું વાક્ય બનાવવા 'am', 'is', 'are', 'was' કે 'were' પછી તરત 'not' મૂકો: She 'is' not at home. Short forms છે 'isn't', 'aren't', 'wasn't', 'weren't' અને 'I'm not'. પ્રશ્ન પૂછવા 'am', is, 'are', 'was' કે 'were' સૌથી પહેલાં મૂકો: Is she at home? Were you late?",
+  "7": "પ્રશ્નમાં પહેલાં Is, Are, Was કે Were, પછી she, you, your parents, પછી બાકીનું વાક્ય: Are your parents at home?",
+  "8": "હું વિદ્યાર્થી છું. મારી બહેન નર્સ છે.",
+  "9": "અર્જુન અને રિયા એક જ વર્ગમાં છે.",
+  "10": "ગઈ કાલે અમે દિવાળીના મેળામાં હતા. બહુ મજા આવી.",
+  "11": "દુકાન રવિવારે ખુલ્લી નથી હોતી.",
+  "12": "ગઈ કાલે રાત્રે તું ક્યાં હતો?",
+  "13": "'am', 'is' કે 'are' છોડી ન દો: 'She is tired' બોલો, 'She tired' નહીં. પણ action word પહેલાં પણ એ ન મૂકો: 'I agree' બોલો, 'I am agree' નહીં.",
+  "14": "'One of ...', 'everyone' અને 'each' સાથે 'is' કે 'was' આવે: 'One of my friends is from Kerala.' 'Everyone is ready.' અને 'you' સાથે હંમેશાં 'are' કે 'were': 'You were right.'"
+ },
+ "questions": {
+  "1": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને 'I' સાથે હંમેશાં 'am' વપરાય છે: I am hungry.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' કે એક વ્યક્તિ માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'are' 'you', 'we', 'they' કે એકથી વધારે માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "2": {
+   "why": "Riya એક વ્યક્તિ છે ('she'), એટલે એ કોણ છે એ કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Riya એક જ વ્યક્તિ છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Riya એટલે 'she', એટલે 'is' વાપરો."
+   }
+  },
+  "3": {
+   "why": "'Now' present બતાવે છે, અને Arjun અને એના મિત્રો એકથી વધારે છે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "B": "'is' એક વ્યક્તિ કે વસ્તુ માટે છે. Arjun અને એના મિત્રો ઘણા લોકો છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Arjun અને એના મિત્રો એટલે 'they'.",
+    "D": "'was' past માટે અને એક માટે છે. અહીં વાત હમણાંની છે, અને એ ઘણા લોકો છે."
+   }
+  },
+  "4": {
+   "why": "'Yesterday' past બતાવે છે, અને 'I' સાથે past માં 'was' આવે.",
+   "wrong": {
+    "A": "'were' past માં 'you', 'we', 'they' માટે છે. 'I' સાથે 'was' વાપરો.",
+    "C": "'am' હમણાં માટે છે. 'Yesterday' એટલે past, એટલે 'was' વાપરો.",
+    "D": "'is' 'he', 'she', 'it' માટે અને હમણાં માટે છે. Past માં 'I' સાથે 'was' વાપરો."
+   }
+  },
+  "5": {
+   "why": "'Last night' past બતાવે છે, અને children એકથી વધારે છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' માટે છે. Children એકથી વધારે છે.",
+    "B": "'are' હમણાં માટે છે. 'Last night' એટલે past, એટલે 'were' વાપરો.",
+    "D": "'is' એક માટે અને હમણાં માટે છે. અહીં ઘણાં બાળકો છે, અને વાત past ની છે."
+   }
+  },
+  "6": {
+   "why": "'You' સાથે હંમેશાં 'are' કે 'were' આવે, એક વ્યક્તિ માટે પણ. Past માં: 'you were'.",
+   "wrong": {
+    "A": "'You was' બોલવું સહેલું લાગે, પણ past માં 'you' સાથે હંમેશાં 'were' આવે.",
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'You' સાથે હંમેશાં 'are' કે 'were' આવે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. 'You' સાથે 'are' કે 'were' વાપરો."
+   }
+  },
+  "7": {
+   "why": "My father એક વ્યક્તિ છે ('he'), એટલે એમનું કામ કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'My' ઠીક છે: કોના 'father' એ કહે છે. Father પછીનો word જુઓ.",
+    "B": "'father' ઠીક છે: એમની જ વાત થાય છે. પછીનો word check કરો.",
+    "D": "'manager' ઠીક છે: એમનું કામ કહે છે. 'Father' પછીનો word જુઓ."
+   }
+  },
+  "8": {
+   "why": "'Last Sunday' past બતાવે છે, અને 'you' સાથે 'were' આવે. પ્રશ્નમાં 'were' પહેલાં આવે.",
+   "wrong": {
+    "B": "'Was' 'I', 'he', 'she', 'it' માટે છે. Past માં 'you' સાથે હંમેશાં 'were' આવે.",
+    "C": "'Are' હમણાં માટે છે. 'Last Sunday' એટલે past, એટલે 'Were' વાપરો.",
+    "D": "'Is' 'he', 'she', 'it' માટે અને હમણાં માટે છે. Past માં 'you' સાથે 'Were' વાપરો."
+   }
+  },
+  "9": {
+   "why": "Hindi વાક્ય ગઈ કાલની વાત કરે છે, એટલે past. 'They' સાથે 'were' આવે, અને 'not', 'were' પછી તરત આવે.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' માટે છે. 'They' સાથે 'were' વાપરો.",
+    "B": "'are' હમણાં માટે છે, પણ વાક્ય ગઈ કાલની વાત કરે છે. 'Were' વાપરો.",
+    "D": "'not' 'were' પછી આવે, પહેલાં નહીં: 'were not'."
+   }
+  },
+  "10": {
+   "why": "Riya એક વ્યક્તિ છે ('she'), એટલે past માં 'was' વપરાય છે: Riya was absent.",
+   "wrong": {
+    "A": "'Riya' ઠીક છે: એની જ વાત થાય છે. પછીનો word જુઓ.",
+    "C": "'absent' ઠીક છે: એ કેવી હતી એ કહે છે. એની પહેલાંનો word check કરો.",
+    "D": "'Monday' ઠીક છે: વાત past ની છે એ બતાવે છે. 'Riya' પછીનો word જુઓ."
+   }
+  },
+  "11": {
+   "why": "Your parents બે લોકો છે ('they'), એટલે 'are' વપરાય છે, અને પ્રશ્નમાં 'are' પહેલાં આવે.",
+   "wrong": {
+    "A": "'Is' સાચી જગ્યાએ છે, પણ your parents એકથી વધારે છે. 'Are' વાપરો.",
+    "B": "અહીં બે વાત રહી ગઈ: 'parents' સાથે 'are' જોઈએ, અને પ્રશ્નમાં 'are', 'your parents' ની પહેલાં આવે."
+   }
+  },
+  "12": {
+   "why": "Subject my friends માંથી 'one' છે, ફક્ત એક વ્યક્તિ, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' 'my friends' સાથે બંધબેસે, પણ subject એમાંથી એક છે, ફક્ત એક વ્યક્તિ.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. અહીં subject એક મિત્ર છે."
+   }
+  },
+  "13": {
+   "why": "'A lot of people' એટલે ઘણા લોકો, અને અહીં 'this morning' વીતી ગયેલો સમય છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "B": "'was' એક વસ્તુ માટે છે. People ઘણા છે, એટલે 'were' વાપરો.",
+    "C": "'is' એક વસ્તુ માટે અને હમણાં માટે છે. People ઘણા છે, અને સવાર વીતી ગઈ છે."
+   }
+  },
+  "14": {
+   "why": "Arjun અને Riya બે લોકો છે ('they'), એટલે past માં 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'Last' ઠીક છે: 'last year' past બતાવે છે. 'Riya' પછીનો word check કરો.",
+    "B": "'Arjun' ઠીક છે: એ બે લોકોમાંથી એક છે. 'Riya' પછીનો word જુઓ.",
+    "D": "'Class' ઠીક છે: કયો class એ કહે છે. 'Riya' પછીનો word જુઓ."
+   }
+  },
+  "15": {
+   "why": "Hindi વાક્ય હમણાં વિશે પૂછે છે, અને 'you' સાથે હંમેશાં 'are' આવે. પ્રશ્નમાં 'are' પહેલાં આવે.",
+   "wrong": {
+    "A": "'Is' 'he', 'she', 'it' માટે છે. 'You' સાથે હંમેશાં 'are' આવે.",
+    "B": "'Were' past માટે છે. Hindi વાક્ય હમણાંની વાત કરે છે, એટલે 'Are' વાપરો.",
+    "C": "'Am' ફક્ત 'I' સાથે આવે. 'You' સાથે 'Are' વાપરો."
+   }
+  },
+  "16": {
+   "why": "દાળ એક વસ્તુ છે ('it'), અને વાત આજની છે, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' એકથી વધારે વસ્તુઓ માટે છે. દાળ એક વસ્તુ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. દાળ એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "17": {
+   "why": "'These mangoes' એટલે એકથી વધારે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "B": "'is' એક વસ્તુ માટે છે. આ કેરીઓ ઘણી છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Mangoes એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "18": {
+   "why": "'The rotis' એટલે એકથી વધારે રોટલી ('they'), એટલે 'are' વપરાય છે: 'the rotis are'.",
+   "wrong": {
+    "A": "'rotis' ઠીક છે: રોટલીઓ ઘણી છે. એની પછીનો word check કરો.",
+    "C": "'still' ઠીક છે: એટલે એ હજી ઠંડી નથી થઈ. એની પહેલાંનો word જુઓ.",
+    "D": "'hot' ઠીક છે: એ કેવી છે એ કહે છે. 'Rotis' પછીનો word જુઓ."
+   }
+  },
+  "19": {
+   "why": "'Yesterday' past બતાવે છે, અને samosas એકથી વધારે છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'was' એક વસ્તુ માટે છે. સમોસા ઘણા છે, એટલે 'were' વાપરો.",
+    "B": "'are' હમણાં માટે છે. 'Yesterday' એટલે past, એટલે 'were' વાપરો.",
+    "C": "'is' એક વસ્તુ માટે અને હમણાં માટે છે. અહીં ઘણા સમોસા છે, અને વાત ગઈ કાલની છે."
+   }
+  },
+  "20": {
+   "why": "પ્રશ્નમાં 'is', જે વસ્તુ વિશે પૂછીએ એની પહેલાં આવે, અને cooker એક વસ્તુ છે: Where is...?",
+   "wrong": {
+    "B": "'the pressure cooker is' સાદા વાક્યનો order છે. પ્રશ્નમાં 'is' પહેલાં આવે.",
+    "C": "'are' એકથી વધારે વસ્તુઓ માટે છે. Pressure cooker એક જ છે."
+   }
+  },
+  "21": {
+   "why": "Milk એક વસ્તુ છે ('it'), એટલે 'is' અને 'not' મળીને 'isn't' બને: the milk isn't there.",
+   "wrong": {
+    "B": "'aren't' એકથી વધારે વસ્તુઓ માટે છે. Milk એટલે 'it', એટલે 'isn't' વાપરો.",
+    "C": "'not' milk પછી એકલું ન આવી શકે. એની પહેલાં 'is' જોઈએ: 'is not', કે 'isn't'."
+   }
+  },
+  "22": {
+   "why": "Short answer માં પ્રશ્નવાળું 'is' ફરી વપરાય છે: Yes, it is. વાક્યના અંતે એને ટૂંકું નથી કરતા.",
+   "wrong": {
+    "B": "'it's' થી વાક્ય પૂરું ન થાય. Short form પછી એક word જોઈએ, એટલે 'it is' બોલો.",
+    "C": "'it ready' માં 'is' રહી ગયું. English માં અહીં 'is' જોઈએ: 'it is'."
+   }
+  },
+  "23": {
+   "why": "'Everyone' એટલે દરેક વ્યક્તિ, એક-એક, એટલે એ 'he' કે 'she' ની જેમ ચાલે અને 'is' લે.",
+   "wrong": {
+    "A": "'Everyone' subject તરીકે ઠીક છે. પણ એ 'he' કે 'she' ની જેમ ચાલે, એટલે 'are' check કરો.",
+    "B": "'family' ઠીક છે: કોની family એ કહે છે. એની પછીનો word જુઓ.",
+    "D": "'fond' ઠીક છે: 'fond of' એટલે ગમવું. એની પહેલાંનો word જુઓ."
+   }
+  },
+  "24": {
+   "why": "My new phone એક વસ્તુ છે ('it'), એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' એકથી વધારે વસ્તુઓ માટે છે. મારો phone એક વસ્તુ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Phone એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "25": {
+   "why": "'These earphones' એટલે એકથી વધારે ('they'), એટલે 'are' વપરાય છે, પછી 'not'.",
+   "wrong": {
+    "B": "'is' એક વસ્તુ માટે છે. 'These earphones' એકથી વધારે છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Earphones એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "26": {
+   "why": "'Right now' present બતાવે છે, અને 'I' સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "B": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'was' past છે. 'Right now' એટલે present, એટલે 'am' વાપરો."
+   }
+  },
+  "27": {
+   "why": "'Last night' એટલે past, અને Wi-Fi એક વસ્તુ છે ('it'), એટલે 'was' વપરાય છે.",
+   "wrong": {
+    "A": "'Wi-Fi' ઠીક છે: એની જ વાત થાય છે. એની પછીનો word check કરો.",
+    "C": "'slow' ઠીક છે: Wi-Fi કેવું હતું એ કહે છે. 'Very' ની પહેલાંનો word જુઓ.",
+    "D": "'night' ઠીક છે: 'last night' past બતાવે છે. Wi-Fi પછીનો word જુઓ."
+   }
+  },
+  "28": {
+   "why": "Laptop એક વસ્તુ છે ('it'), અને 'charged' એ કેવું છે એ કહે છે, એટલે પ્રશ્ન 'Is' થી શરૂ થાય છે.",
+   "wrong": {
+    "B": "'Are' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Laptop એટલે 'it'.",
+    "C": "'Does' action word સાથે આવે (Does it work?). હમણાં એ કેવું છે એ પૂછવા 'Is' વાપરો."
+   }
+  },
+  "29": {
+   "why": "Your password એક વસ્તુ છે ('it'), એટલે 'not' ની પહેલાં 'is' જોઈએ: isn't.",
+   "wrong": {
+    "B": "'not' password પછી એકલું ન આવી શકે. English માં 'is' જોઈએ: isn't.",
+    "C": "'aren't' એકથી વધારે વસ્તુઓ માટે છે. Your password એટલે 'it'."
+   }
+  },
+  "30": {
+   "why": "Subject cables માંથી 'one' છે, ફક્ત એક વસ્તુ, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' 'the cables' સાથે બંધબેસે, પણ subject એમાંથી એક છે, ફક્ત એક વસ્તુ.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. અહીં subject એક cable છે."
+   }
+  },
+  "31": {
+   "why": "Your parents બે લોકો છે ('they'), એટલે પ્રશ્ન 'Are' થી શરૂ થાય છે: Are your parents...?",
+   "wrong": {
+    "B": "'parents' ઠીક છે: એમના વિશે જ પૂછીએ છીએ. પહેલો word check કરો.",
+    "C": "'on' ઠીક છે: આપણે on WhatsApp બોલીએ છીએ. પહેલો word જુઓ.",
+    "D": "'now' ઠીક છે: એ present બતાવે છે. 'Your' ની પહેલાંનો word જુઓ."
+   }
+  },
+  "32": {
+   "why": "My name એક વસ્તુ છે ('it'), વ્યક્તિ નહીં, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'am' ફક્ત 'I' સાથે આવે. અહીં subject my name છે, એટલે 'it'.",
+    "C": "'are' એકથી વધારે માટે છે. My name એક વસ્તુ છે."
+   }
+  },
+  "33": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને I સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "34": {
+   "why": "HR round એક વસ્તુ છે ('it'), એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' એકથી વધારે વસ્તુઓ માટે છે. HR round એક જ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Round એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "35": {
+   "why": "તમે શું છો એ કહેવા English માં 'I' પછી 'am' જોઈએ: I am a quick learner.",
+   "wrong": {
+    "A": "'I a quick learner' માં 'am' રહી ગયું. English માં એ છોડી ન શકાય.",
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "36": {
+   "why": "'My strengths' એટલે એકથી વધારે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' એક વસ્તુ માટે છે. 'Strengths' એકથી વધારે છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Subject my strengths છે, એટલે 'are' વાપરો."
+   }
+  },
+  "37": {
+   "why": "'Last year' past બતાવે છે, અને 'I' સાથે past માં 'was' આવે.",
+   "wrong": {
+    "A": "'Last' ઠીક છે: 'last year' past બતાવે છે. 'I' પછીનો word check કરો.",
+    "B": "'I' ઠીક છે: એ બોલનાર વ્યક્તિ છે. એની પછીનો word જુઓ.",
+    "D": "'leader' ઠીક છે: એ તમારું કામ કહે છે. 'I' પછીનો word જુઓ."
+   }
+  },
+  "38": {
+   "why": "પ્રશ્નમાં 'Are' છે, એટલે short answer માં 'I' સાથે 'am' આવે: Yes, I am.",
+   "wrong": {
+    "A": "'do' 'Do' વાળા પ્રશ્નનો જવાબ છે (Do you like...?). આ પ્રશ્ન 'Are' થી શરૂ થાય છે.",
+    "B": "'I'm' થી વાક્ય પૂરું ન થાય. અંતે આખું form બોલો: I am."
+   }
+  },
+  "39": {
+   "why": "પ્રશ્નમાં 'were' વ્યક્તિની પહેલાં આવે, અને past માં you સાથે હંમેશાં 'were' આવે.",
+   "wrong": {
+    "B": "'you were' સાદા વાક્યનો order છે. પ્રશ્નમાં 'were' ને 'you' ની પહેલાં મૂકો.",
+    "C": "'was' 'I', 'he', 'she', 'it' માટે છે. You સાથે હંમેશાં 'were' આવે."
+   }
+  },
+  "40": {
+   "why": "Sun એક વસ્તુ છે ('it'), અને આ હંમેશાં સાચું છે, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' એકથી વધારે વસ્તુઓ માટે છે. Sun એક જ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Sun એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "41": {
+   "why": "'Most leaves' એટલે ઘણાં પાંદડાં ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' એક વસ્તુ માટે છે. 'Most leaves' ઘણાં છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Leaves એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "42": {
+   "why": "Mars એક planet છે ('it'), નામના અંતે 's' હોવા છતાં, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'Mars' ઠીક છે: એ જ planet ની વાત થાય છે. એના 's' થી એ ઘણા નથી થઈ જતા.",
+    "C": "'smaller' ઠીક છે: એ Mars ને Earth સાથે સરખાવે છે. એની પહેલાંનો word જુઓ.",
+    "D": "'Earth' ઠીક છે: એની સાથે સરખામણી થાય છે. 'Mars' પછીનો word જુઓ."
+   }
+  },
+  "43": {
+   "why": "'Millions of years ago' એટલે past, અને dinosaurs એકથી વધારે છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'was' એક વસ્તુ માટે છે. Dinosaurs ઘણા હતા, એટલે 'were' વાપરો.",
+    "B": "'are' હમણાં માટે છે. Dinosaurs બહુ પહેલાં હતા, એટલે 'were' વાપરો.",
+    "C": "'is' એક માટે અને હમણાં માટે છે. Dinosaurs ઘણા હતા, અને હવે નથી."
+   }
+  },
+  "44": {
+   "why": "Pluto એક વસ્તુ છે ('it'), એટલે is અને 'not' મળીને 'isn't' બને.",
+   "wrong": {
+    "B": "'aren't' એકથી વધારે વસ્તુઓ માટે છે. Pluto એટલે 'it', એટલે 'isn't' વાપરો.",
+    "C": "'not' Pluto પછી એકલું ન આવી શકે. એની પહેલાં 'is' જોઈએ: isn't."
+   }
+  },
+  "45": {
+   "why": "'Last week' એટલે past, અને students ઘણા છે, એટલે પ્રશ્ન 'Were' થી શરૂ થાય છે.",
+   "wrong": {
+    "A": "'Was' એક વ્યક્તિ માટે છે. Students ઘણા છે, એટલે 'Were' વાપરો.",
+    "C": "'Are' હમણાં માટે છે. 'Last week' એટલે past, એટલે 'Were' વાપરો."
+   }
+  },
+  "46": {
+   "why": "Physics એક subject છે ('it'), અંતે 's' હોવા છતાં, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' ઘણી વસ્તુઓ બતાવતા words સાથે આવે, પણ physics એક subject છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Physics એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "47": {
+   "why": "'was' એ 'is' નું past form છે, એટલે આ વાક્ય વીતી ગયેલા સમયની વાત કરે છે.",
+   "wrong": {
+    "A": "'in May' સાથે 'is' દર May ની વાત કરે છે, એક general fact, વીતેલો સમય નહીં.",
+    "B": "'today' સાથે 'is' હમણાંની વાત કરે છે, past ની નહીં.",
+    "C": "'will be' future ની વાત કરે છે, એવો May જે હજી આવ્યો નથી."
+   }
+  },
+  "48": {
+   "why": "Our captain એક વ્યક્તિ છે ('he'), એટલે એ શું છે એ કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Captain એક જ વ્યક્તિ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Captain એટલે 'he', એટલે 'is' વાપરો."
+   }
+  },
+  "49": {
+   "why": "'Right now' present બતાવે છે, અને players એકથી વધારે છે, એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "B": "'is' એક વ્યક્તિ માટે છે. Players ઘણા છે.",
+    "C": "'was' past માટે અને એક માટે છે. 'Right now' એટલે present."
+   }
+  },
+  "50": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને I સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "51": {
+   "why": "Fans ઘણા લોકો છે ('they'), એટલે past માં 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'fans' ઠીક છે: એ ઘણા છે. એની પછીનો word check કરો.",
+    "C": "'happy' ઠીક છે: એમને કેવું લાગ્યું એ કહે છે. 'Fans' પછીનો word જુઓ.",
+    "D": "'over' ઠીક છે: last over match નો ભાગ છે. 'Fans' પછીનો word જુઓ."
+   }
+  },
+  "52": {
+   "why": "'Yesterday's match' past માં છે, અને Harpreet એક વ્યક્તિ છે, એટલે 'was' વપરાય છે.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' માટે છે. Harpreet એક વ્યક્તિ છે, એટલે 'was' વાપરો.",
+    "B": "'is' હમણાં માટે છે. Match ગઈ કાલે હતી, એટલે 'was' વાપરો.",
+    "C": "'are' એકથી વધારે માટે અને હમણાં માટે છે. Harpreet એક વ્યક્તિ છે, અને વાત ગઈ કાલની છે."
+   }
+  },
+  "53": {
+   "why": "Umpires એકથી વધારે છે, એટલે past માં 'were', અને 'not' સાથે 'weren't' બને.",
+   "wrong": {
+    "A": "'wasn't' એક વ્યક્તિ માટે છે. Umpires એકથી વધારે છે.",
+    "C": "'not' 'were' પછી આવે, પહેલાં નહીં: 'were not', કે 'weren't'."
+   }
+  },
+  "54": {
+   "why": "'Each' એટલે દરેક, એક-એક, એટલે એ 'he' ની જેમ ચાલે અને 'is' લે.",
+   "wrong": {
+    "A": "'Each' subject તરીકે ઠીક છે. પણ એનો અર્થ એક-એક છે, એટલે 'are' check કરો.",
+    "B": "'bowlers' 'each of the' પછી ઠીક છે. Subject each છે, એટલે પછીનો word check કરો.",
+    "D": "'final' ઠીક છે: કઈ over એ કહે છે. 'Bowlers' પછીનો word જુઓ."
+   }
+  },
+  "55": {
+   "why": "પ્રશ્નમાં 'Is' છે, એટલે short answer માં પણ 'is' આવે, not સાથે: No, he isn't.",
+   "wrong": {
+    "A": "'he not' માં 'is' રહી ગયું. Short answer માં એ જોઈએ: he isn't.",
+    "B": "'doesn't' 'Does' વાળા પ્રશ્નનો જવાબ છે. આ પ્રશ્ન 'Is' થી શરૂ થાય છે."
+   }
+  },
+  "56": {
+   "why": "My hostel room એક વસ્તુ છે ('it'), એટલે એ ક્યાં છે એ કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' એકથી વધારે વસ્તુઓ માટે છે. મારો room એક વસ્તુ છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Room એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "57": {
+   "why": "We સાથે present માં હંમેશાં 'are' આવે: 'we' are in the same class.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'We' સાથે 'are' વાપરો.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. 'We' સાથે 'are' વાપરો."
+   }
+  },
+  "58": {
+   "why": "'The samosas' એકથી વધારે છે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'canteen' ઠીક છે: કયા સમોસા એ કહે છે. 'Samosas' પછીનો word જુઓ.",
+    "B": "'samosas' ઠીક છે: એ ઘણા છે. પછીનો word check કરો.",
+    "D": "'tasty' ઠીક છે: એ કેવા છે એ કહે છે. 'Samosas' પછીનો word જુઓ."
+   }
+  },
+  "59": {
+   "why": "'Last semester' એટલે past, અને exams એકથી વધારે છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'was' એક વસ્તુ માટે છે. Exams એકથી વધારે છે.",
+    "B": "'are' હમણાં માટે છે. 'Last semester' એટલે past, એટલે 'were' વાપરો.",
+    "C": "'is' એક વસ્તુ માટે અને હમણાં માટે છે. Exams ઘણી છે, અને વાત ગયા semester ની છે."
+   }
+  },
+  "60": {
+   "why": "Library એક જગ્યા છે ('it'), એટલે પ્રશ્ન 'Is' થી શરૂ થાય, પછી 'the library', પછી 'open'.",
+   "wrong": {
+    "A": "'Are' એકથી વધારે વસ્તુઓ માટે છે. Library એટલે 'it'.",
+    "C": "'open' the library પછી આવે, પહેલાં નહીં: Is the library open?"
+   }
+  },
+  "61": {
+   "why": "'Yesterday' એટલે past, અને Lakshmi એક વ્યક્તિ છે, એટલે 'was' અને 'not' મળીને 'wasn't' બને.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' માટે છે. Lakshmi એક વ્યક્તિ છે.",
+    "B": "'isn't' હમણાં માટે છે. 'Yesterday' એટલે past, એટલે 'wasn't' વાપરો.",
+    "C": "'aren't' 'you', 'we', 'they' માટે અને હમણાં માટે છે. Lakshmi એક વ્યક્તિ છે, અને વાત ગઈ કાલની છે."
+   }
+  },
+  "62": {
+   "why": "'I' સાથે 'not' ની પહેલાં 'am' જોઈએ: I am not, કે I'm not.",
+   "wrong": {
+    "A": "'not' 'I' પછી એકલું ન આવી શકે. એની પહેલાં 'am' મૂકો: 'am not'.",
+    "B": "'is not' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am not' વાપરો.",
+    "C": "'are not' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am not' વાપરો."
+   }
+  },
+  "63": {
+   "why": "'My roommate and I' બે લોકો છે ('we'), એટલે past માં 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'roommate' ઠીક છે, પણ 'my roommate and I' બે લોકો છે. 'I' પછીનો word check કરો.",
+    "B": "'I' અહીં ઠીક છે, પણ એ બે લોકોમાંથી એક છે. એની પછીનો word જુઓ.",
+    "D": "'fest' ઠીક છે: એ લોકો ક્યાં હતા એ કહે છે. 'I' પછીનો word જુઓ."
+   }
+  },
+  "64": {
+   "why": "Our manager એક વ્યક્તિ છે ('he' કે 'she'), એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Manager એક વ્યક્તિ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Manager એટલે 'he' કે 'she', એટલે 'is' વાપરો."
+   }
+  },
+  "65": {
+   "why": "Meeting એક વસ્તુ છે ('it'), એટલે એ ક્યાં છે એ કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' એકથી વધારે વસ્તુઓ માટે છે. Meeting એક જ છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Meeting એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' એટલે past, અને you સાથે હંમેશાં 'were' આવે, એક વ્યક્તિ માટે પણ.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' માટે છે. You સાથે હંમેશાં 'were' આવે.",
+    "C": "'are' હમણાં માટે છે. 'Yesterday' એટલે past, એટલે 'were' વાપરો."
+   }
+  },
+  "67": {
+   "why": "'The reports' એટલે એકથી વધારે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'reports' ઠીક છે: reports ઘણા છે. એની પછીનો word check કરો.",
+    "C": "'ready' ઠીક છે: reports કેવા છે એ કહે છે. એની પહેલાંનો word જુઓ.",
+    "D": "'client' ઠીક છે: 'reports' કોને મળશે એ કહે છે. Reports પછીનો word જુઓ."
+   }
+  },
+  "68": {
+   "why": "Joseph એક વ્યક્તિ છે ('he'), એટલે 'not' ની પહેલાં 'is' જોઈએ: isn't.",
+   "wrong": {
+    "A": "'not' 'Joseph' પછી એકલું ન આવી શકે. English માં 'is' જોઈએ: isn't.",
+    "B": "'aren't' 'you', 'we', 'they' માટે છે. Joseph એક વ્યક્તિ છે."
+   }
+  },
+  "69": {
+   "why": "'The new interns' એકથી વધારે છે ('they'), એટલે પ્રશ્ન 'Are' થી શરૂ થાય છે.",
+   "wrong": {
+    "B": "'Is' એક વ્યક્તિ માટે છે. Interns એકથી વધારે છે.",
+    "C": "'Do' action word સાથે આવે (Do they live in Pune?). એ ક્યાંના છે એ પૂછવા 'Are' વાપરો."
+   }
+  },
+  "70": {
+   "why": "Were અને 'not' જોડો: 'weren't'. એ past જ રહે છે, અને 'we' સાથે 'were' આવે.",
+   "wrong": {
+    "A": "'wasn't' 'I', 'he', 'she', 'it' માટે છે. 'We' સાથે 'weren't' વાપરો.",
+    "B": "'aren't' present છે (are not). 'We were not' એટલે past.",
+    "C": "'we're not' એટલે we are not, એટલે present. 'We were not' એટલે past."
+   }
+  },
+  "71": {
+   "why": "'Agree' એક action word છે, એટલે એની પહેલાં 'am' ન જોઈએ: I agree.",
+   "wrong": {
+    "A": "'I' ઠીક છે: એ બોલનાર વ્યક્તિ છે. એની પછીનો word જુઓ.",
+    "C": "'agree' ઠીક છે: એ જ action છે. વધારાનો word એની બરાબર પહેલાં છે.",
+    "D": "'plan' ઠીક છે: તમે એની સાથે agree કરો છો. 'I' પછીનો word જુઓ."
+   }
+  },
+  "72": {
+   "why": "This song એક વસ્તુ છે ('it'), એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' એકથી વધારે વસ્તુઓ માટે છે. આ song એક જ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Song એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "73": {
+   "why": "'The actors' એટલે એકથી વધારે લોકો ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' 'this film' સાથે બંધબેસે, પણ subject actors છે, જે ઘણા છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Actors એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "74": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને I સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "B": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "75": {
+   "why": "Film એક વસ્તુ છે ('it'), અને અમે past માં નીકળી ગયા, એટલે 'was' વપરાય છે.",
+   "wrong": {
+    "A": "'film' ઠીક છે: એની જ વાત થાય છે. એની પછીનો word check કરો.",
+    "C": "'boring' ઠીક છે: film થી અમને કંટાળો આવ્યો. એની પહેલાંનો word જુઓ.",
+    "D": "'early' ઠીક છે: અમે ક્યારે નીકળ્યા એ કહે છે. 'Film' પછીનો word જુઓ."
+   }
+  },
+  "76": {
+   "why": "'Last night's show' past માં છે, અને tickets એકથી વધારે છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'was' show સાથે બંધબેસે, પણ subject tickets છે, જે ઘણી છે.",
+    "B": "'are' હમણાં માટે છે. Show ગઈ રાત્રે હતો, એટલે 'were' વાપરો.",
+    "C": "'is' એક વસ્તુ માટે અને હમણાં માટે છે. Tickets ઘણી છે, અને વાત ગઈ રાતની છે."
+   }
+  },
+  "77": {
+   "why": "પ્રશ્નમાં 'is', જે વ્યક્તિ વિશે પૂછીએ એની પહેલાં આવે, અને એક singer સાથે 'is' આવે.",
+   "wrong": {
+    "B": "'your favourite singer is' સાદા વાક્યનો order છે. પ્રશ્નમાં 'is' પહેલાં આવે.",
+    "C": "'are' એકથી વધારે માટે છે. Your favourite singer એક જ વ્યક્તિ છે."
+   }
+  },
+  "78": {
+   "why": "Subject music છે, એક વસ્તુ ('it'), films નહીં, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' 'these films' સાથે બંધબેસે, પણ subject music છે, એટલે 'it'.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Music એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "79": {
+   "why": "પ્રશ્ન Were થી past વિશે પૂછે છે, અને 'I' સાથે past માં 'was' આવે.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' માટે છે. 'I' સાથે past માં 'was' આવે.",
+    "B": "'did' 'Did' વાળા પ્રશ્નનો જવાબ છે. આ પ્રશ્ન 'Were' થી શરૂ થાય છે."
+   }
+  },
+  "80": {
+   "why": "Train એક વસ્તુ છે ('it'), એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' એકથી વધારે વસ્તુઓ માટે છે. Train એક જ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Train એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "81": {
+   "why": "'Our bags' એટલે એકથી વધારે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' એક વસ્તુ માટે છે. Our bags એકથી વધારે છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Bags એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "82": {
+   "why": "'The rooms' એટલે એકથી વધારે rooms ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'hotel' ઠીક છે: કયા 'rooms' એ કહે છે. Rooms પછીનો word જુઓ.",
+    "B": "'rooms' ઠીક છે: rooms ઘણા છે. પછીનો word check કરો.",
+    "D": "'clean' ઠીક છે: rooms કેવા છે એ કહે છે. એની પહેલાંનો word જુઓ."
+   }
+  },
+  "83": {
+   "why": "'Last December' એટલે past, અને 'we' સાથે past માં 'were' આવે.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' માટે છે. 'We' સાથે 'were' વાપરો.",
+    "B": "'are' હમણાં માટે છે. 'Last December' એટલે past, એટલે 'were' વાપરો.",
+    "C": "'is' 'he', 'she', 'it' માટે અને હમણાં માટે છે. Past માં 'we' સાથે 'were' વાપરો."
+   }
+  },
+  "84": {
+   "why": "'Yesterday' એટલે past, અને bus એક વસ્તુ છે, એટલે પ્રશ્ન 'Was' થી શરૂ થાય છે.",
+   "wrong": {
+    "B": "'Were' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Bus એક જ છે.",
+    "C": "'Is' હમણાં માટે છે. 'Yesterday' એટલે past, એટલે 'Was' વાપરો."
+   }
+  },
+  "85": {
+   "why": "'Right now' present બતાવે છે, અને my parents બે લોકો છે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' એક વ્યક્તિ માટે છે. My parents બે લોકો છે.",
+    "C": "'were' past છે. 'Right now' એટલે present, એટલે 'are' વાપરો."
+   }
+  },
+  "86": {
+   "why": "પ્રશ્નમાં 'is', જે જગ્યા વિશે પૂછીએ એની પહેલાં આવે, અને station એક જગ્યા છે.",
+   "wrong": {
+    "A": "'the railway station is' સાદા વાક્યનો order છે. પ્રશ્નમાં 'is' પહેલાં આવે.",
+    "B": "'are' એકથી વધારે વસ્તુઓ માટે છે. Railway station એક જ છે."
+   }
+  },
+  "87": {
+   "why": "'Jeans' એ 'scissors' જેવો 'pair' વાળો word છે, એટલે એની સાથે હંમેશાં 'are' આવે. વાક્યમાં આગળ 'them' જુઓ.",
+   "wrong": {
+    "A": "'jeans' ઠીક છે: એના અંતે હંમેશાં 's' હોય. એની પછીનો word check કરો.",
+    "C": "'still' ઠીક છે: એ હજી સુકાયું નથી. એની પહેલાંનો word જુઓ.",
+    "D": "'them' ઠીક છે: 'jeans' એ 'they' ની જેમ ચાલે. એટલે jeans પછીનો word check કરો."
+   }
+  },
+  "88": {
+   "why": "This shirt એક વસ્તુ છે ('it'), એટલે એની કિંમત કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "B": "'are' એકથી વધારે વસ્તુઓ માટે છે. આ shirt એક જ છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Shirt એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "89": {
+   "why": "Vegetables એકથી વધારે વસ્તુઓ છે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' એક વસ્તુ માટે છે. Vegetables ઘણી છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Vegetables એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "90": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને I સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "91": {
+   "why": "'Last month' એટલે past, અને onions એકથી વધારે છે, એટલે 'were' વપરાય છે.",
+   "wrong": {
+    "A": "'onions' ઠીક છે: ડુંગળી ઘણી છે. એની પછીનો word check કરો.",
+    "C": "'costly' ઠીક છે: ડુંગળી કેવી હતી એ કહે છે. 'Very' ની પહેલાંનો word જુઓ.",
+    "D": "'month' ઠીક છે: 'last month' past બતાવે છે. 'Onions' પછીનો word જુઓ."
+   }
+  },
+  "92": {
+   "why": "'These earrings' એટલે એકથી વધારે ('they'), એટલે આપણે પૂછીએ How much are...?",
+   "wrong": {
+    "A": "'is' એક વસ્તુ માટે છે. 'These earrings' એકથી વધારે છે.",
+    "C": "'does' પછી earrings સાથે action word જોઈએ (does it cost). અહીં 'are' વાપરો."
+   }
+  },
+  "93": {
+   "why": "Shop એક જગ્યા છે ('it'), એટલે past માં 'was', અને not સાથે 'wasn't' બને.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Shop એટલે 'it'.",
+    "B": "'not' 'was' પછી આવે, પહેલાં નહીં: 'was not', કે 'wasn't'."
+   }
+  },
+  "94": {
+   "why": "Subject prices છે, એકથી વધારે ('they'), mall નહીં, એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'prices' ઠીક છે: prices ઘણા છે. એ જ subject છે, એટલે 'is' check કરો.",
+    "B": "'mall' ઠીક છે, પણ subject prices છે. Mall પછીનો word જુઓ.",
+    "D": "'market' ઠીક છે: એની સાથે સરખામણી થાય છે. 'Mall' પછીનો word જુઓ."
+   }
+  },
+  "95": {
+   "why": "Subject price છે, એક વસ્તુ ('it'), phones નહીં, એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' 'the new phones' સાથે બંધબેસે, પણ subject price છે, એટલે 'it'.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Price એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "96": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને આપણને કેવું લાગે છે એ કહેવા I સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "97": {
+   "why": "'Fruits and vegetables' એકથી વધારે વસ્તુઓ છે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'is' એક વસ્તુ માટે છે. Fruits and vegetables ઘણી છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Fruits and vegetables એટલે 'they'."
+   }
+  },
+  "98": {
+   "why": "My grandfather એક વ્યક્તિ છે ('he'), એટલે 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'grandfather' ઠીક છે: એમની જ વાત થાય છે. પછીનો word check કરો.",
+    "C": "'fit' ઠીક છે: એ કેવા છે એ કહે છે. એની પહેલાંનો word જુઓ.",
+    "D": "'age' ઠીક છે: 'at the age of' એમની ઉંમર કહે છે. 'Grandfather' પછીનો word જુઓ."
+   }
+  },
+  "99": {
+   "why": "'Last week' એટલે past, અને Harpreet એક વ્યક્તિ છે, એટલે 'was' વપરાય છે.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' માટે છે. Harpreet એક વ્યક્તિ છે.",
+    "B": "'is' હમણાં માટે છે. 'Last week' એટલે past, એટલે 'was' વાપરો.",
+    "C": "'are' એકથી વધારે માટે અને હમણાં માટે છે. Harpreet એક વ્યક્તિ છે, અને વાત ગયા અઠવાડિયાની છે."
+   }
+  },
+  "100": {
+   "why": "Meera's knee એક વસ્તુ છે ('it'), અને એ કેવો છે એ કહેવા English માં 'is' જોઈએ.",
+   "wrong": {
+    "A": "'knee better' માં is રહી ગયું. English માં એ છોડી ન શકાય: 'is better'.",
+    "B": "'are' એકથી વધારે વસ્તુઓ માટે છે. 'Meera's knee' એક જ knee છે, એટલે 'is' વાપરો."
+   }
+  },
+  "101": {
+   "why": "'Okay' તમે કેવા છો એ કહે છે, અને you સાથે હંમેશાં 'are' આવે, એટલે પ્રશ્ન 'Are' થી શરૂ થાય છે.",
+   "wrong": {
+    "A": "'Is' 'he', 'she', 'it' માટે છે. You સાથે હંમેશાં 'are' આવે.",
+    "C": "'Do' action word સાથે આવે (Do you feel sick?). Okay સાથે 'Are' વાપરો."
+   }
+  },
+  "102": {
+   "why": "Everyone એટલે દરેક વ્યક્તિ, એક-એક, એટલે એ 'he' કે 'she' ની જેમ ચાલે અને 'is' લે.",
+   "wrong": {
+    "B": "'are' ઘણા લોકો માટે સાચું લાગે, પણ 'everyone' એ 'he' કે 'she' ની જેમ ચાલે: 'is'.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. 'Everyone' એ 'he' કે 'she' ની જેમ ચાલે."
+   }
+  },
+  "103": {
+   "why": "'The doctor and the nurse' બે લોકો છે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'doctor' ઠીક છે, પણ doctor અને 'nurse' બે લોકો છે. Nurse પછીનો word check કરો.",
+    "B": "'nurse' ઠીક છે: એ બીજી વ્યક્તિ છે. એની પછીનો word જુઓ.",
+    "D": "'kind' ઠીક છે: એ કેવા છે એ કહે છે. 'Nurse' પછીનો word જુઓ."
+   }
+  },
+  "104": {
+   "why": "'The fields' એટલે એકથી વધારે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "B": "'is' એક વસ્તુ માટે છે. ખેતરો ઘણાં છે.",
+    "C": "'am' ફક્ત 'I' સાથે આવે. Fields એટલે 'they', એટલે 'are' વાપરો."
+   }
+  },
+  "105": {
+   "why": "Our cow એક પ્રાણી છે ('it'), એટલે એ ક્યાં છે એ કહેવા 'is' વપરાય છે.",
+   "wrong": {
+    "A": "'are' એકથી વધારે માટે છે. અહીં એક જ ગાય છે.",
+    "B": "'am' ફક્ત 'I' સાથે આવે. Cow એટલે 'it', એટલે 'is' વાપરો."
+   }
+  },
+  "106": {
+   "why": "અહીં વ્યક્તિ 'I' છે, અને I સાથે હંમેશાં 'am' વપરાય છે.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' માટે છે. 'I' સાથે 'am' વાપરો.",
+    "C": "'are' 'you', 'we', 'they' માટે છે. 'I' સાથે 'am' વાપરો."
+   }
+  },
+  "107": {
+   "why": "Subject wells છે, એકથી વધારે ('they'), એટલે 'are' વપરાય છે.",
+   "wrong": {
+    "A": "'wells' ઠીક છે: કૂવા ઘણા છે. 'Village' પછીનો word check કરો.",
+    "B": "'village' ઠીક છે, પણ subject wells છે. એની પછીનો word જુઓ.",
+    "D": "'full' ઠીક છે: કૂવા કેવા છે એ કહે છે. એની પહેલાંનો word જુઓ."
+   }
+  },
+  "108": {
+   "why": "'Last year' એટલે past, અને monsoon એક વસ્તુ છે ('it'), એટલે 'was' વપરાય છે.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Monsoon એટલે 'it'.",
+    "B": "'is' હમણાં માટે છે. 'Last year' એટલે past, એટલે 'was' વાપરો.",
+    "C": "'are' એકથી વધારે માટે અને હમણાં માટે છે. Monsoon એટલે 'it', અને વાત ગયા વર્ષની છે."
+   }
+  },
+  "109": {
+   "why": "Buffaloes એકથી વધારે છે, એટલે past માં 'were', અને પ્રશ્નમાં 'were' પહેલાં આવે.",
+   "wrong": {
+    "B": "'Was' એક પ્રાણી માટે છે. Buffaloes એકથી વધારે છે.",
+    "C": "અહીં બે વાત રહી ગઈ: 'buffaloes' સાથે 'were' જોઈએ, અને પ્રશ્નમાં 'were' એમની પહેલાં આવે."
+   }
+  },
+  "110": {
+   "why": "'Yesterday' એટલે past, અને office એક જગ્યા છે ('it'), એટલે was અને not મળીને 'wasn't' બને.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' કે એકથી વધારે માટે છે. Office એટલે 'it'.",
+    "B": "'isn't' હમણાં માટે છે. 'Yesterday' એટલે past, એટલે 'wasn't' વાપરો.",
+    "C": "'aren't' એકથી વધારે માટે અને હમણાં માટે છે. Office એક જગ્યા છે, અને વાત ગઈ કાલની છે."
+   }
+  },
+  "111": {
+   "why": "પ્રશ્નમાં 'Are' છે, એટલે short answer માં 'are' સાથે not આવે: No, they aren't.",
+   "wrong": {
+    "A": "'don't' Do વાળા પ્રશ્નનો જવાબ છે. આ પ્રશ્ન 'Are' થી શરૂ થાય છે.",
+    "C": "'isn't' એક વસ્તુ માટે છે. Crops એટલે 'they', એટલે 'aren't' વાપરો."
+   }
+  }
+ }
+}

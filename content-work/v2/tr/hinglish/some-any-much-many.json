@@ -1,0 +1,696 @@
+{
+ "title": "Some, Any, Much, Many: kitna aur kitne",
+ "lesson": {
+  "1": "Kuch cheezein hum ek-ek karke gin sakte hain: one egg, two eggs. Kuch ko gin nahi sakte, unhe naapte hain: water, rice, money, information, advice, furniture, luggage, homework. In words ke saath kabhi '-s' nahi lagta, aur 'a' ya 'an' bhi nahi.",
+  "2": "Positive sentence mein, aur kuch offer karte ya maangte waqt, 'some' lagao: We have some rice. Would you like some chai? 'Not' wale sentence aur zyaadatar questions mein 'any' lagao: There isn't any milk. Do you have any questions?",
+  "3": "eggs, rotis jaisi gini jaane wali cheezon ke saath bhi, aur rice, milk jaisi na gini jaane wali cheezon ke saath bhi some ya any: We have some rice, but we don't have any eggs.",
+  "4": "Gini jaane wali cheezon ke liye 'many', aur na gini jaane wali cheezon ke liye 'much', zyaadatar 'not' aur questions mein: not many people, not much time. 'A lot of' dono ke saath chalta hai, aur positive sentence mein natural lagta hai: a lot of friends, a lot of fun.",
+  "5": "Cheezon ki ginti poochhni ho to 'How many' (How many rotis?), aur maatra ya daam poochhna ho to 'How much' (How much rice? How much is this?). Thodi ginti ke liye 'a few' (a few friends), thodi maatra ke liye 'a little' (a little salt).",
+  "6": "eggs, people, rupees jaisi gini jaane wali cheezon ke saath many, a few ya How many: How many people are coming to the party?",
+  "7": "water, time, money jaisi na gini jaane wali cheezon ke saath much, a little ya How much: I don't have much time today.",
+  "8": "Fridge mein bilkul doodh nahi hai.",
+  "9": "Kya mujhe thoda paani mil sakta hai, please?",
+  "10": "Trip ke liye tumhe kitne paise chahiye?",
+  "11": "Kuch dost aaye, aur humne bahut maza kiya.",
+  "12": "'information', 'advice', 'luggage', 'furniture' aur 'homework' ke saath '-s' mat lagao. 'some information' bolo, 'some informations' nahi. Ek ke liye 'a piece of advice' bolo.",
+  "13": "People gine ja sakte hain, isliye 'many people' ya 'a lot of people' bolo, 'much people' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "Yeh positive sentence hai, hamare paas eggs hain, isliye 'some' lagta hai: 'some eggs'.",
+   "wrong": {
+    "A": "'any' 'not' wale sentences aur questions ke liye hai. Yeh sentence keh raha hai ki eggs hain.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai, jaise milk. Eggs gine ja sakte hain."
+   }
+  },
+  "2": {
+   "why": "'Isn't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: There isn't any milk.",
+   "wrong": {
+    "A": "'some' positive sentences ke liye hai. 'Isn't' ke saath 'any' bolo.",
+    "B": "'many' gini jaane wali cheezon ke liye hai, jaise cups. Milk ek-ek karke gina nahi jaata."
+   }
+  },
+  "3": {
+   "why": "Rotis gin sakte hain (one roti, two rotis), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "A": "'How much' na gini jaane wali cheezon ke liye hai, jaise rice ya dal. Rotis gin sakte hain."
+   }
+  },
+  "4": {
+   "why": "Salt ek-ek karke gina nahi jaata, isliye thode salt ke liye 'a little salt' bolte hain.",
+   "wrong": {
+    "A": "'a few' gini jaane wali cheezon ke liye hai, jaise 'a few chillies'. Salt naapa jaata hai, gina nahi.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Salt ek-ek karke gina nahi jaata."
+   }
+  },
+  "5": {
+   "why": "Vegetables gin sakte hain, isliye 'much' yahan fit nahi hota. 'A lot of vegetables' ya 'many vegetables' bolo.",
+   "wrong": {
+    "A": "'bought' theek hai: yeh aaj pehle hua. 'Vegetables' se pehle wala word dekho.",
+    "C": "'vegetables' theek hai: inhe hum ginte hain. Isse pehle wala word dekho.",
+    "D": "'market' theek hai: yeh batata hai kahan. 'Vegetables' se pehle wala word dekho."
+   }
+  },
+  "6": {
+   "why": "Yeh kuch maangne ki polite request hai, isliye question hote hue bhi 'some' lagta hai.",
+   "wrong": {
+    "B": "'any' zyaadatar questions mein lagta hai, par jab polite tareeke se kuch maangte hain to 'some' bolte hain.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Paani ek-ek karke gina nahi jaata."
+   }
+  },
+  "7": {
+   "why": "Onions gin sakte hain, isliye 'a few onions'. Ghee gina nahi jaata, isliye 'a little ghee'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai, par onions gin sakte hain: 'a few onions'.",
+    "C": "'a few' gini jaane wali cheezon ke liye hai. Ghee naapa jaata hai, gina nahi: 'a little ghee'."
+   }
+  },
+  "8": {
+   "why": "Hum one 'tomato', two tomatoes bol sakte hain, isliye tomato gina ja sakta hai.",
+   "wrong": {
+    "B": "Rice cups ya kilo mein naapa jaata hai. Hum 'two rices' nahi bolte.",
+    "C": "Flour naapa jaata hai, gina nahi. Hum 'two flours' nahi bolte.",
+    "D": "Oil litre ya chammach mein naapa jaata hai. Yahan hum 'two oils' nahi bolte."
+   }
+  },
+  "9": {
+   "why": "'Don't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: I don't have any apps.",
+   "wrong": {
+    "B": "'some' positive sentences ke liye hai. 'Don't' ke baad 'any' lagao.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Apps gin sakte hain: one app, two apps."
+   }
+  },
+  "10": {
+   "why": "Storage ek maatra hai, alag-alag gini jaane wali cheezein nahi, isliye 'How much' poochhte hain.",
+   "wrong": {
+    "B": "'How many' gini jaane wali cheezon ke liye hai, jaise photos. Storage ek maatra hai."
+   }
+  },
+  "11": {
+   "why": "Yeh bugs ke baare mein question hai, aur bugs gin sakte hain, isliye 'any' lagta hai: Are there any bugs?",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Bugs gin sakte hain: one bug, two bugs.",
+    "B": "'a' ek cheez ke liye hai, par 'Are there' aur 'bugs' ka matlab ek se zyada."
+   }
+  },
+  "12": {
+   "why": "Software gina nahi jaata, isliye uske saath kabhi '-s' nahi lagta: 'a lot of software'.",
+   "wrong": {
+    "A": "'laptop' theek hai: yeh ek cheez hai. 'a lot of' ke baad wala word dekho.",
+    "B": "'has' ek laptop ke liye theek hai. 'a lot of' ke baad wala word dekho.",
+    "C": "'a lot of' theek hai: yeh har tarah ke word ke saath chalta hai. Agla word dekho."
+   }
+  },
+  "13": {
+   "why": "'Information' gini nahi jaati, isliye uske saath 'an' nahi lagta. Positive sentence mein 'some information' bolo.",
+   "wrong": {
+    "A": "'an' ka matlab ek gini jaane wali cheez. Information gini nahi jaati.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Information ek-ek karke gini nahi jaati."
+   }
+  },
+  "14": {
+   "why": "Feedback gina nahi jaata, isliye '-s' nahi lagta. 'A lot of' iske saath chalta hai: 'a lot of feedback'.",
+   "wrong": {
+    "A": "English mein feedback ka plural nahi hota. Bina '-s' ke 'a lot of feedback' bolo.",
+    "B": "'many' gini jaane wali cheezon ke liye hai. Feedback gina nahi jaata, isliye 'a lot of' bolo."
+   }
+  },
+  "15": {
+   "why": "Apps gin sakte hain, isliye 'not' wale sentence mein 'many' lagta hai: 'not many good apps'.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Apps gin sakte hain.",
+    "B": "'a little' na gini jaane wali cheezon ke liye hai. Apps ek-ek karke gine jaate hain."
+   }
+  },
+  "16": {
+   "why": "Hours gin sakte hain (one hour, two hours), isliye 'How many hours' poochhte hain.",
+   "wrong": {
+    "B": "'hours' theek hai: ghante hum ginte hain. Isse pehle wala word dekho.",
+    "C": "'spend' 'do you' ke baad theek hai. 'Hours' se pehle wala word dekho.",
+    "D": "'phone' theek hai. 'How' ke turant baad wala word dekho."
+   }
+  },
+  "17": {
+   "why": "Yeh positive sentence hai, aur yahan 'experience' ek maatra hai, isliye 'some experience' bolte hain.",
+   "wrong": {
+    "A": "'any' 'not' wale sentences aur questions ke liye hai. Yeh sentence keh raha hai ki experience hai.",
+    "B": "'many' gini jaane wali cheezon ke liye hai. Yahan experience ek maatra hai, gina nahi jaata."
+   }
+  },
+  "18": {
+   "why": "Yeh question hai, aur questions gin sakte hain, isliye 'any' se poochhte hain: 'any questions'?",
+   "wrong": {
+    "B": "'much' na gini jaane wali cheezon ke liye hai. Questions gin sakte hain.",
+    "C": "'a' ek cheez ke liye hai, par 'questions' mein '-s' hai: ek se zyada."
+   }
+  },
+  "19": {
+   "why": "Advice gini nahi jaati, isliye na 'a' lagta hai na '-s': 'some good advice'.",
+   "wrong": {
+    "A": "'a' ek gini jaane wali cheez ke liye hai. Advice gini nahi jaati: 'some advice', ya 'a piece of advice'.",
+    "C": "English mein advice ka plural nahi hota. Bina '-s' ke 'some advice' bolo."
+   }
+  },
+  "20": {
+   "why": "Candidates gin sakte hain (one candidate, two candidates), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "B": "'How much' na gini jaane wali cheezon ke liye hai, jaise time. Candidates log hain, unhe ginte hain."
+   }
+  },
+  "21": {
+   "why": "'Information' gini nahi jaati, isliye uske saath kabhi '-s' nahi lagta: 'much information'.",
+   "wrong": {
+    "A": "'don't' 'I' ke saath theek hai. 'Much' ke baad wala word dekho.",
+    "B": "'much' theek hai: yeh na gini jaane wali cheezon ke saath lagta hai. Agla word dekho.",
+    "D": "'company' theek hai. 'Much' ke baad wala word dekho."
+   }
+  },
+  "22": {
+   "why": "Questions gin sakte hain, isliye thode questions ke liye 'a few questions'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai, jaise time. Questions gin sakte hain.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Questions ek-ek karke gin sakte hain."
+   }
+  },
+  "23": {
+   "why": "'People' matlab ek se zyada log, aur unhe gin sakte hain, isliye 'many people' bolte hain.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. People gin sakte hain: 'many people'.",
+    "B": "'People' ka matlab pehle se ek se zyada log hai, isliye '-s' nahi lagta."
+   }
+  },
+  "24": {
+   "why": "Skills gin sakte hain aur yahan experience nahi. 'A lot of' dono ke saath chalta hai, isliye dono jagah fit hota hai.",
+   "wrong": {
+    "B": "'much' 'experience' ke saath fit hai, par skills gin sakte hain, isliye 'much skills' nahi chalta.",
+    "C": "'many' 'skills' ke saath fit hai, par yahan experience gina nahi jaata, isliye 'many experience' nahi chalta."
+   }
+  },
+  "25": {
+   "why": "Drops gin sakte hain (one drop, two drops), isliye thodi drops ke liye 'a few drops'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Drops gine jaate hain: 'a few'.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Drops ek-ek karke gin sakte hain."
+   }
+  },
+  "26": {
+   "why": "Planets gin sakte hain (one planet, eight planets), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "B": "'How much' na gini jaane wali cheezon ke liye hai, jaise water. Planets gin sakte hain."
+   }
+  },
+  "27": {
+   "why": "'Isn't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: There isn't any oxygen.",
+   "wrong": {
+    "A": "'some' positive sentences ke liye hai. 'Isn't' ke saath 'any' bolo.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Oxygen ek gas hai: ise ek-ek karke gin nahi sakte."
+   }
+  },
+  "28": {
+   "why": "Homework gina nahi jaata, isliye uske saath kabhi '-s' nahi lagta: 'a lot of homework'.",
+   "wrong": {
+    "A": "'teacher' theek hai: homework unhone diya. 'a lot of' ke baad wala word dekho.",
+    "B": "'gave' theek hai: kaam ho chuka hai. 'a lot of' ke baad wala word dekho.",
+    "C": "'a lot of' theek hai: yeh har tarah ke word ke saath chalta hai. Agla word dekho."
+   }
+  },
+  "29": {
+   "why": "Yeh experiments ke baare mein positive sentence hai, isliye 'some' lagta hai: 'some experiments'.",
+   "wrong": {
+    "A": "'any' 'not' wale sentences aur questions ke liye hai. Yeh sentence keh raha hai ki experiments kiye.",
+    "B": "'much' na gini jaane wali cheezon ke liye hai. Experiments gin sakte hain."
+   }
+  },
+  "30": {
+   "why": "Yahan rain matlab paani ki maatra, alag-alag cheezein nahi, isliye 'How much' poochhte hain.",
+   "wrong": {
+    "B": "'How many' gini jaane wali cheezon ke liye hai, jaise days. Baarish naapi jaati hai, gini nahi."
+   }
+  },
+  "31": {
+   "why": "Question mein 'any' lagta hai, aur water gina nahi jaata, isliye '-s' nahi lagta: 'any water'.",
+   "wrong": {
+    "A": "Water gina nahi jaata, isliye yahan '-s' nahi lagta: 'any water'.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Paani ek-ek karke gina nahi jaata."
+   }
+  },
+  "32": {
+   "why": "Electricity power ki maatra hai, alag-alag cheezein nahi, isliye 'two electricities' nahi bol sakte.",
+   "wrong": {
+    "B": "'star' gin sakte hain: one star, two stars.",
+    "C": "'battery' gin sakte hain: one battery, two batteries.",
+    "D": "'planet' gin sakte hain: one planet, eight planets."
+   }
+  },
+  "33": {
+   "why": "Runs gin sakte hain, aur 'a lot of' positive sentences mein chalta hai: 'a lot of runs'.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Runs gin sakte hain: one run, two runs.",
+    "C": "'a little' na gini jaane wali cheezon ke liye hai. Runs ek-ek karke gine jaate hain."
+   }
+  },
+  "34": {
+   "why": "Wickets gin sakte hain (one wicket, two wickets), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "B": "'How much' na gini jaane wali cheezon ke liye hai. Wickets gin sakte hain."
+   }
+  },
+  "35": {
+   "why": "'Didn't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: We didn't buy any tickets.",
+   "wrong": {
+    "A": "'some' positive sentences ke liye hai. 'Didn't' ke baad 'any' lagao.",
+    "B": "'much' na gini jaane wali cheezon ke liye hai. Tickets gin sakte hain."
+   }
+  },
+  "36": {
+   "why": "Fans gin sakte hain, isliye 'much' yahan fit nahi hota. 'Many fans' ya 'a lot of fans' bolo.",
+   "wrong": {
+    "A": "'were' theek hai: 'fans' ek se zyada hain. Fans se pehle wala word dekho.",
+    "C": "'fans' theek hai: fans hum ginte hain. Isse pehle wala word dekho.",
+    "D": "'stadium' theek hai: yeh batata hai kahan. 'Fans' se pehle wala word dekho."
+   }
+  },
+  "37": {
+   "why": "Yahan time ek maatra hai jise gin nahi sakte, isliye thode time ke liye 'a little time'.",
+   "wrong": {
+    "A": "'a few' gini jaane wali cheezon ke liye hai, jaise 'a few overs'. Yahan time ek maatra hai.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Yahan time ek maatra hai jise gin nahi sakte."
+   }
+  },
+  "38": {
+   "why": "Yeh question hai, aur news gini nahi jaati, isliye 'any' se poochhte hain: 'any news'.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai. News ke end mein 's' hai, phir bhi woh gini nahi jaati.",
+    "B": "News gini nahi jaati, isliye uske saath 'a' nahi lagta."
+   }
+  },
+  "39": {
+   "why": "Equipment matlab bats, pads waghera sab milakar. Yeh gina nahi jaata, isliye '-s' nahi: 'a lot of equipment'.",
+   "wrong": {
+    "B": "English mein equipment ka plural nahi hota. Bina '-s' ke 'a lot of equipment' bolo.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Equipment gina nahi jaata, isliye 'a lot of' bolo."
+   }
+  },
+  "40": {
+   "why": "Practice ek maatra hai, alag-alag cheezein nahi, isliye 'How much practice' poochhte hain.",
+   "wrong": {
+    "A": "Sixes gin sakte hain, isliye yahan 'How many' hai: yeh ginti ke baare mein hai.",
+    "C": "Players gin sakte hain, isliye yahan 'How many' hai: yeh ginti ke baare mein hai."
+   }
+  },
+  "41": {
+   "why": "Homework gina nahi jaata, aur yeh positive sentence hai, isliye 'some homework' bolte hain.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai. Homework ek-ek karke gina nahi jaata.",
+    "B": "'a few' gini jaane wali cheezon ke liye hai. Homework gina nahi jaata."
+   }
+  },
+  "42": {
+   "why": "Students gin sakte hain, isliye 'not' wale sentence mein 'many' lagta hai: 'not many students'.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Students gin sakte hain.",
+    "B": "'a little' na gini jaane wali cheezon ke liye hai. Students ek-ek karke gine jaate hain."
+   }
+  },
+  "43": {
+   "why": "Assignments gin sakte hain, isliye 'much' yahan fit nahi hota. 'A lot of assignments' bolo.",
+   "wrong": {
+    "A": "'has' Riya ke liye theek hai, woh ek insaan hai. 'Assignments' se pehle wala word dekho.",
+    "C": "'assignments' theek hai: inhe hum ginte hain. Isse pehle wala word dekho.",
+    "D": "'submit' 'to' ke baad theek hai. 'Assignments' se pehle wala word dekho."
+   }
+  },
+  "44": {
+   "why": "Jab daam ya paison ki maatra poochhte hain, to 'How much' bolte hain.",
+   "wrong": {
+    "B": "'How many' cheezein ginne ke liye hai, jaise rooms. Daam ke liye 'How much' bolo."
+   }
+  },
+  "45": {
+   "why": "Furniture matlab beds, tables aur chairs sab milakar. Yeh gina nahi jaata, isliye '-s' nahi lagta.",
+   "wrong": {
+    "B": "English mein furniture ka plural nahi hota. Bina '-s' ke 'a lot of furniture' bolo.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Furniture gina nahi jaata, isliye 'a lot of' bolo."
+   }
+  },
+  "46": {
+   "why": "Yeh friends ke baare mein question hai, aur friends gin sakte hain, isliye 'any' se poochhte hain: 'any new friends'?",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Friends gin sakte hain.",
+    "C": "'a' ek cheez ke liye hai, par 'friends' mein '-s' hai: ek se zyada."
+   }
+  },
+  "47": {
+   "why": "Students gin sakte hain, isliye thode students ke liye 'a few': 'only a few students'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Students gin sakte hain.",
+    "B": "'much' na gini jaane wali cheezon ke liye hai. Students ek-ek karke gine jaate hain."
+   }
+  },
+  "48": {
+   "why": "Wasn't ki wajah se yeh 'not' wala sentence hai, isliye 'any' lagta hai: there 'wasn't' any food left.",
+   "wrong": {
+    "A": "'a lot of fun' theek hai: 'a lot of' 'fun' ke saath chalta hai. Sentence ka aakhri hissa dekho.",
+    "B": "'fun' theek hai: yeh gina nahi jaata, isliye '-s' nahi lagta. 'Wasn't' ke baad dekho.",
+    "C": "'wasn't' food ke liye theek hai, food ek maatra hai. Iske baad wala word dekho."
+   }
+  },
+  "49": {
+   "why": "Meetings gin sakte hain, aur 'a lot of' positive sentences mein chalta hai: 'a lot of meetings'.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Meetings gin sakte hain.",
+    "C": "'a little' na gini jaane wali cheezon ke liye hai. Meetings ek-ek karke gine jaate hain."
+   }
+  },
+  "50": {
+   "why": "Yahan time gina nahi jaata, aur yeh 'not' wala sentence hai, isliye 'much' bolte hain: 'not much time'.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai, jaise emails. Yahan time gina nahi jaata.",
+    "B": "'a few' gini jaane wali cheezon ke liye hai. Yahan time ek maatra hai."
+   }
+  },
+  "51": {
+   "why": "Yeh photos ke baare mein positive request hai, isliye 'some' lagta hai: 'some photos'.",
+   "wrong": {
+    "B": "'any' 'not' wale sentences aur questions ke liye hai. Yeh sentence photos laane ko keh raha hai.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Photos gin sakte hain."
+   }
+  },
+  "52": {
+   "why": "'Work' matlab karne wala kaam gina nahi jaata, isliye '-s' nahi lagta: 'a lot of work'.",
+   "wrong": {
+    "A": "'have' 'I' ke saath theek hai. 'a lot of' ke baad wala word dekho.",
+    "B": "'a lot of' theek hai: yeh har tarah ke word ke saath chalta hai. Agla word dekho.",
+    "D": "'deadline' theek hai: yeh ek date hai. 'a lot of' ke baad wala word dekho."
+   }
+  },
+  "53": {
+   "why": "Emails gin sakte hain (one email, two emails), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "A": "'How much' na gini jaane wali cheezon ke liye hai. Emails gin sakte hain."
+   }
+  },
+  "54": {
+   "why": "Yeh polite request hai, isliye 'some' lagta hai, aur help gini nahi jaati: 'some help'.",
+   "wrong": {
+    "B": "'many' gini jaane wali cheezon ke liye hai. Help gini nahi jaati.",
+    "C": "'a few' gini jaane wali cheezon ke liye hai. Help ek maatra hai."
+   }
+  },
+  "55": {
+   "why": "Traffic gina nahi jaata, isliye uske saath 'isn't' aur 'much' lagte hain: There isn't much traffic.",
+   "wrong": {
+    "A": "Traffic gina nahi jaata, isliye woh ek cheez ki tarah chalta hai: 'isn't', 'aren't' nahi.",
+    "C": "'many' gini jaane wali cheezon ke liye hai, jaise cars. Traffic gina nahi jaata."
+   }
+  },
+  "56": {
+   "why": "Days gin sakte hain, isliye thode dinon ke liye 'a few days'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Days gin sakte hain.",
+    "B": "'a few' ka matlab ek se zyada, isliye uske baad wale word mein '-s' chahiye: 'days'."
+   }
+  },
+  "57": {
+   "why": "Yeh offer hai, aur yahan popcorn ek maatra hai, isliye 'some' lagta hai: Would you like some popcorn?",
+   "wrong": {
+    "B": "'many' gini jaane wali cheezon ke liye hai. Yahan popcorn ek maatra hai jise hum ginte nahi.",
+    "C": "'a few' gini jaane wali cheezon ke liye hai. Yahan popcorn ek maatra hai."
+   }
+  },
+  "58": {
+   "why": "Daam poochhna ho to 'How much' bolte hain: How much did they cost?",
+   "wrong": {
+    "B": "'How many' cheezein ginne ke liye hai, jaise tickets. Daam ke liye 'How much' bolo."
+   }
+  },
+  "59": {
+   "why": "'Aren't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: There aren't any good films.",
+   "wrong": {
+    "A": "'aren't' theek hai: films ek se zyada hain. Iske baad wala word dekho.",
+    "C": "'good' theek hai: yeh films ke baare mein batata hai. Isse pehle wala word dekho.",
+    "D": "'films' theek hai: films hum ginte hain. 'Aren't' ke baad wala word dekho."
+   }
+  },
+  "60": {
+   "why": "Music gina nahi jaata, aur 'a lot of' positive sentences mein iske saath chalta hai: 'a lot of music'.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai, jaise songs. Music ek-ek karke gina nahi jaata.",
+    "B": "'a few' gini jaane wali cheezon ke liye hai, jaise 'a few songs'. Music gina nahi jaata."
+   }
+  },
+  "61": {
+   "why": "Actors gin sakte hain, isliye thode actors ke liye 'a few': 'a few more actors'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Actors gin sakte hain.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Actors ek-ek karke gine jaate hain."
+   }
+  },
+  "62": {
+   "why": "News ke end mein 's' hai, phir bhi woh gini nahi jaati, isliye na 'a' lagta hai na extra '-s': 'any news'.",
+   "wrong": {
+    "A": "News ke end mein pehle se 's' hai, aur woh gini nahi jaati, isliye ek aur '-s' kabhi nahi lagta.",
+    "B": "News gini nahi jaati, isliye uske saath 'a' nahi lagta. 'Any news' bolo."
+   }
+  },
+  "63": {
+   "why": "People gin sakte hain, isliye unki ginti ke saath 'not' ho to 'not many': Not many people.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. People gin sakte hain: 'many people'.",
+    "C": "'a little' na gini jaane wali cheezon ke liye hai. People ek-ek karke gine jaate hain."
+   }
+  },
+  "64": {
+   "why": "Songs gin sakte hain aur chai nahi. Positive sentence mein 'some' dono ke saath chalta hai.",
+   "wrong": {
+    "A": "'many' 'songs' ke saath fit hai, par chai gini nahi jaati, isliye 'many chai' nahi chalta.",
+    "C": "'much' 'not' wale sentences mein 'chai' ke saath fit hai, par songs gin sakte hain: 'much songs' nahi chalta."
+   }
+  },
+  "65": {
+   "why": "Luggage gina nahi jaata, isliye 'two luggages' nahi bol sakte. Bags gin sakte hain: 'two bags'.",
+   "wrong": {
+    "A": "Luggage ka plural nahi hota. Ginne ke liye 'bags' bolo: 'two bags'.",
+    "B": "Luggage ko number ke saath gin nahi sakte. 'Two bags' bolo, ya 'some luggage'."
+   }
+  },
+  "66": {
+   "why": "Yeh trains ke baare mein question hai, aur trains gin sakte hain, isliye 'any' se poochhte hain: 'any trains'?",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Trains gin sakte hain.",
+    "B": "'a' ek cheez ke liye hai, par 'Are there' aur 'trains' ka matlab ek se zyada."
+   }
+  },
+  "67": {
+   "why": "Yeh snacks ke baare mein positive sentence hai, isliye 'some' lagta hai: 'some snacks'.",
+   "wrong": {
+    "A": "'any' 'not' wale sentences aur questions ke liye hai. Yeh sentence keh raha hai ki snacks pack kiye.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Snacks gin sakte hain."
+   }
+  },
+  "68": {
+   "why": "Luggage gina nahi jaata, isliye maatra poochhte hain: 'How much luggage'?",
+   "wrong": {
+    "B": "'How many' gini jaane wali cheezon ke liye hai, jaise bags. Luggage gina nahi jaata."
+   }
+  },
+  "69": {
+   "why": "Yahan space matlab jagah, jo gini nahi jaati, isliye 'isn't much space' bolte hain.",
+   "wrong": {
+    "A": "'isn't' theek hai: space ek maatra hai. Iske baad wala word dekho.",
+    "C": "'space' theek hai: yahan iska matlab jagah hai. Isse pehle wala word dekho.",
+    "D": "'bags' theek hai: bags hum ginte hain. 'Space' se pehle wala word dekho."
+   }
+  },
+  "70": {
+   "why": "Days gin sakte hain, isliye thode dinon ke liye 'a few days'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Days gin sakte hain.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Days ek-ek karke gine jaate hain."
+   }
+  },
+  "71": {
+   "why": "Scenery matlab saare nazaare milakar. Yeh gina nahi jaata, isliye na '-s' lagta hai na 'a'.",
+   "wrong": {
+    "A": "Scenery matlab saare nazaare milakar, aur yeh gina nahi jaata, isliye '-s' nahi.",
+    "B": "Scenery gina nahi jaata, isliye uske saath 'a' nahi lagta."
+   }
+  },
+  "72": {
+   "why": "Rupees hum ginte hain, par money ek maatra hai jo gini nahi jaati, isliye 'How much money' poochhte hain.",
+   "wrong": {
+    "B": "'How many' gini jaane wali cheezon ke liye hai. Money ek maatra hai, isliye 'How much' bolo.",
+    "C": "Rupees gin sakte hain, isliye yahan 'How many rupees' hota."
+   }
+  },
+  "73": {
+   "why": "'Don't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: I don't have any money.",
+   "wrong": {
+    "A": "'some' positive sentences ke liye hai. 'Don't' ke baad 'any' lagao.",
+    "C": "'many' gini jaane wali cheezon ke liye hai, jaise coins. Money gini nahi jaati."
+   }
+  },
+  "74": {
+   "why": "Daam poochhna ho to 'How much' bolte hain: How much is this kurta?",
+   "wrong": {
+    "B": "'How many' cheezein ginne ke liye hai. Daam ke liye 'How much' bolo."
+   }
+  },
+  "75": {
+   "why": "Shops gin sakte hain, aur 'a lot of' positive sentences mein chalta hai: 'a lot of shops'.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Shops gin sakte hain.",
+    "B": "'a little' na gini jaane wali cheezon ke liye hai. Shops ek-ek karke gine jaate hain."
+   }
+  },
+  "76": {
+   "why": "Jewellery matlab rings, chains waghera sab milakar. Yeh gini nahi jaati: 'some silver jewellery'.",
+   "wrong": {
+    "A": "'bought' theek hai: kaam ho chuka hai. 'at' se pehle wala aakhri word dekho.",
+    "B": "'some' positive sentence mein theek hai. 'Silver' ke baad wala word dekho.",
+    "C": "'silver' theek hai: yeh batata hai kis tarah ki. Iske baad wala word dekho."
+   }
+  },
+  "77": {
+   "why": "Coins gin sakte hain, isliye thode coins ke liye 'a few coins'.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Coins gin sakte hain.",
+    "B": "'much' na gini jaane wali cheezon ke liye hai. Coins ek-ek karke gine jaate hain."
+   }
+  },
+  "78": {
+   "why": "Yeh question hai, aur change (wapas mile paise) gina nahi jaata, isliye 'any' se poochhte hain: 'any change'?",
+   "wrong": {
+    "B": "'many' gini jaane wali cheezon ke liye hai. Change, yaani wapas mile paise, gina nahi jaata.",
+    "C": "Yahan change matlab wapas mile paise. Yeh gina nahi jaata, isliye uske saath 'a' nahi lagta."
+   }
+  },
+  "79": {
+   "why": "Money gini nahi jaati, isliye 'not much money'. Ideas gin sakte hain, aur positive sentence mein 'a lot of' fit hota hai.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai. Money ek maatra hai: 'not much money'.",
+    "C": "'much' na gini jaane wali cheezon ke liye hai. Ideas gin sakte hain: 'a lot of ideas'."
+   }
+  },
+  "80": {
+   "why": "'How many' gini jaane wali cheezon ki ginti poochhta hai, jaise packets.",
+   "wrong": {
+    "A": "Daam ke liye woh 'How much?' poochhta, 'How many?' nahi.",
+    "B": "Oil gina nahi jaata, isliye woh 'How much oil?' poochhta."
+   }
+  },
+  "81": {
+   "why": "Water gina nahi jaata, aur yeh positive sentence hai, isliye 'some water' bolte hain.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai. Paani ek-ek karke gina nahi jaata.",
+    "B": "'a few' gini jaane wali cheezon ke liye hai, jaise glasses. Paani ek maatra hai."
+   }
+  },
+  "82": {
+   "why": "Push-ups gin sakte hain (one push-up, ten push-ups), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "B": "'How much' na gini jaane wali cheezon ke liye hai. Push-ups gin sakte hain."
+   }
+  },
+  "83": {
+   "why": "Sweets gin sakte hain, isliye 'not' wale sentence mein 'many' lagta hai: 'not many sweets'.",
+   "wrong": {
+    "A": "'much' na gini jaane wali cheezon ke liye hai. Sweets gin sakte hain.",
+    "B": "'a little' na gini jaane wali cheezon ke liye hai. Sweets ek-ek karke gine jaate hain."
+   }
+  },
+  "84": {
+   "why": "Advice gini nahi jaati, isliye uske saath 'an' nahi lagta. 'Some advice' ya 'a piece of advice' bolo.",
+   "wrong": {
+    "A": "'doctor' theek hai: 'advice' unhone di. Advice se pehle wala word dekho.",
+    "B": "'gave' theek hai: kaam ho chuka hai. 'Advice' se pehle wala word dekho.",
+    "D": "'sleep' theek hai. 'Advice' se pehle wala chhota word dekho."
+   }
+  },
+  "85": {
+   "why": "Honey gina nahi jaata, isliye thode honey ke liye 'a little honey'.",
+   "wrong": {
+    "A": "'a few' gini jaane wali cheezon ke liye hai. Honey naapa jaata hai, gina nahi.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Honey ek-ek karke gina nahi jaata."
+   }
+  },
+  "86": {
+   "why": "Yeh question hai, aur sugar gini nahi jaati, isliye 'any' se poochhte hain: 'any sugar'?",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai. Sugar ek-ek karke gini nahi jaati.",
+    "B": "Sugar gini nahi jaati, isliye uske saath 'a' nahi lagta. 'Any' se poochho."
+   }
+  },
+  "87": {
+   "why": "Calories gin sakte hain, isliye 'How many' poochhte hain, aur word mein '-s' lagta hai: 'How many calories'.",
+   "wrong": {
+    "B": "'How much' na gini jaane wali cheezon ke liye hai. Calories gin sakte hain.",
+    "C": "'How many' ke baad word mein '-s' chahiye, kyunki matlab ek se zyada hai: 'calories'."
+   }
+  },
+  "88": {
+   "why": "Hours gin sakte hain, isliye thode ghanton ke liye 'a few hours', '-s' ke saath.",
+   "wrong": {
+    "A": "'a little' na gini jaane wali cheezon ke liye hai. Hours gin sakte hain.",
+    "C": "'a few' ka matlab ek se zyada, isliye uske baad wale word mein '-s' chahiye: 'hours'."
+   }
+  },
+  "89": {
+   "why": "Yeh cows ke baare mein positive sentence hai, isliye 'some' lagta hai: 'some cows'.",
+   "wrong": {
+    "A": "'any' 'not' wale sentences aur questions ke liye hai. Yeh sentence keh raha hai ki unke paas cows hain.",
+    "B": "'much' na gini jaane wali cheezon ke liye hai. Cows gin sakte hain."
+   }
+  },
+  "90": {
+   "why": "'Wasn't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: There wasn't any rain.",
+   "wrong": {
+    "A": "'some' positive sentences ke liye hai. 'Wasn't' ke saath 'any' bolo.",
+    "C": "'many' gini jaane wali cheezon ke liye hai, jaise days. Baarish gini nahi jaati."
+   }
+  },
+  "91": {
+   "why": "Wheat kilo ya quintal mein naapa jaata hai, daana-daana gina nahi jaata, isliye 'How much' poochhte hain.",
+   "wrong": {
+    "A": "'How many' gini jaane wali cheezon ke liye hai, jaise sacks. Wheat kilo mein naapa jaata hai."
+   }
+  },
+  "92": {
+   "why": "'Doesn't' se yeh 'not' wala sentence ban jaata hai, isliye 'any' lagta hai: 'doesn't have any doctors'.",
+   "wrong": {
+    "A": "'doesn't' theek hai: hamara gaon ek jagah hai. 'Have' ke baad wala word dekho.",
+    "B": "'have' 'doesn't' ke baad theek hai. Agla word dekho.",
+    "D": "'doctors' theek hai: doctors hum ginte hain. Isse pehle wala word dekho."
+   }
+  },
+  "93": {
+   "why": "Diesel gina nahi jaata, isliye thode diesel ke liye 'a little diesel'.",
+   "wrong": {
+    "B": "'a few' gini jaane wali cheezon ke liye hai. Diesel litre mein naapa jaata hai.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Diesel ek-ek karke gina nahi jaata."
+   }
+  },
+  "94": {
+   "why": "Question mein 'any' lagta hai, aur information gini nahi jaati, isliye '-s' nahi lagta.",
+   "wrong": {
+    "A": "Information ka plural nahi hota. Bina '-s' ke 'any information' bolo.",
+    "C": "'many' gini jaane wali cheezon ke liye hai. Information gini nahi jaati."
+   }
+  },
+  "95": {
+   "why": "Water gina nahi jaata, isliye uski maatra ke saath 'not' ho to 'not much': Not much water.",
+   "wrong": {
+    "A": "'many' gini jaane wali cheezon ke liye hai, jaise buckets. Paani gina nahi jaata.",
+    "B": "'a few' gini jaane wali cheezon ke liye hai. Paani ek maatra hai."
+   }
+  },
+  "96": {
+   "why": "Milk litre mein naapa jaata hai, gina nahi, isliye 'two milks' nahi bol sakte.",
+   "wrong": {
+    "B": "'goat' gin sakte hain: one goat, two goats.",
+    "C": "'tractor' gin sakte hain: one tractor, two tractors.",
+    "D": "'farmer' gin sakte hain: one farmer, many farmers."
+   }
+  }
+ }
+}

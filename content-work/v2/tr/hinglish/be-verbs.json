@@ -1,0 +1,842 @@
+{
+ "title": "Is, Am, Are, Was, Were: hai aur tha",
+ "lesson": {
+  "1": "Koi kaun hai, kya hai, kaisa feel kar raha hai ya kahan hai, yeh batane ke liye 'am', 'is' aur 'are' lagate hain: I am a student. Riya is tired. The keys are on the table. English mein aise har sentence mein yeh word chahiye.",
+  "2": "'I' ke saath 'am'. 'he', 'she', 'it' ya kisi ek insaan ya cheez (Riya, my father, the bus) ke saath 'is'. 'you', 'we', 'they' ya ek se zyada ke saath 'are'. 'You' ke saath hamesha 'are' lagta hai, chahe ek hi insaan ho.",
+  "3": "I ke saath am; he, she, it, Riya ke saath is; you, we, they ke saath are: My parents are at home.",
+  "4": "Past ke liye 'I', 'he', 'she', 'it' ya kisi ek insaan ya cheez ke saath 'was', aur 'you', 'we', 'they' ya ek se zyada ke saath 'were' lagao: Yesterday I was busy. The roads were wet.",
+  "5": "Past mein I, he, she, it ke saath was; you, we, they ke saath were: We were at the mela yesterday.",
+  "6": "'Nahin' wala sentence banane ke liye 'am', 'is', 'are', 'was' ya 'were' ke turant baad 'not' lagao: She 'is' not at home. Short forms hain 'isn't', 'aren't', 'wasn't', 'weren't' aur 'I'm not'. Sawaal poochhne ke liye 'am', is, 'are', 'was' ya 'were' ko sabse pehle rakho: Is she at home? Were you late?",
+  "7": "Sawaal mein pehle Is, Are, Was ya Were, phir she, you, your parents, phir baaki sentence: Are your parents at home?",
+  "8": "Main student hoon. Meri behen nurse hai.",
+  "9": "Arjun aur Riya ek hi class mein hain.",
+  "10": "Hum kal Diwali mele mein the. Bahut maza aaya.",
+  "11": "Dukaan Sunday ko nahin khulti.",
+  "12": "Kal raat tum kahan the?",
+  "13": "'am', 'is' ya 'are' ko chhodo mat: 'She is tired' bolo, 'She tired' nahin. Par action word se pehle bhi inhe mat lagao: 'I agree' bolo, 'I am agree' nahin.",
+  "14": "'One of ...', 'everyone' aur 'each' ke saath 'is' ya 'was' lagta hai: 'One of my friends is from Kerala.' 'Everyone is ready.' Aur 'you' ke saath hamesha 'are' ya 'were': 'You were right.'"
+ },
+ "questions": {
+  "1": {
+   "why": "Yahan person 'I' hai, aur 'I' ke saath hamesha 'am' lagta hai: I am hungry.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' ya ek insaan ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'are' 'you', 'we', 'they' ya ek se zyada ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "2": {
+   "why": "Riya ek insaan hai ('she'), isliye woh kaun hai yeh batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' 'you', 'we', 'they' ya ek se zyada ke liye hai. Riya ek hi insaan hai.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Riya 'she' hai, isliye 'is' lagao."
+   }
+  },
+  "3": {
+   "why": "'Now' present dikhata hai, aur Arjun aur uske dost ek se zyada hain ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "B": "'is' ek insaan ya cheez ke liye hai. Arjun aur uske dost kai log hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Arjun aur uske dost 'they' hain.",
+    "D": "'was' past ke liye aur ek ke liye hai. Yahan baat abhi ki hai, aur woh kai log hain."
+   }
+  },
+  "4": {
+   "why": "'Yesterday' past dikhata hai, aur 'I' ke saath past mein 'was' lagta hai.",
+   "wrong": {
+    "A": "'were' past mein 'you', 'we', 'they' ke liye hai. 'I' ke saath 'was' lagao.",
+    "C": "'am' abhi ke liye hai. 'Yesterday' past hai, isliye 'was' lagao.",
+    "D": "'is' 'he', 'she', 'it' ke liye aur abhi ke liye hai. Past mein 'I' ke saath 'was' lagao."
+   }
+  },
+  "5": {
+   "why": "'Last night' past dikhata hai, aur children ek se zyada hain, isliye 'were' lagta hai.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. Children ek se zyada hain.",
+    "B": "'are' abhi ke liye hai. 'Last night' past hai, isliye 'were' lagao.",
+    "D": "'is' ek ke liye aur abhi ke liye hai. Yahan kai bachche hain, aur baat past ki hai."
+   }
+  },
+  "6": {
+   "why": "'You' ke saath hamesha 'are' ya 'were' lagta hai, chahe ek hi insaan ho. Past mein: 'you were'.",
+   "wrong": {
+    "A": "'You was' bolna aasaan lagta hai, par past mein 'you' ke saath hamesha 'were' lagta hai.",
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'You' ke saath hamesha 'are' ya 'were' lagta hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. 'You' ke saath 'are' ya 'were' lagao."
+   }
+  },
+  "7": {
+   "why": "My father ek insaan hai ('he'), isliye unka kaam batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "A": "'My' theek hai: yeh batata hai kiske 'father'. Father ke baad wala word dekho.",
+    "B": "'father' theek hai: inhi ki baat ho rahi hai. Agla word check karo.",
+    "D": "'manager' theek hai: yeh unka kaam batata hai. 'Father' ke baad wala word dekho."
+   }
+  },
+  "8": {
+   "why": "'Last Sunday' past dikhata hai, aur 'you' ke saath 'were' lagta hai. Sawaal mein 'were' pehle aata hai.",
+   "wrong": {
+    "B": "'Was' 'I', 'he', 'she', 'it' ke liye hai. Past mein 'you' ke saath hamesha 'were' lagta hai.",
+    "C": "'Are' abhi ke liye hai. 'Last Sunday' past hai, isliye 'Were' lagao.",
+    "D": "'Is' 'he', 'she', 'it' ke liye aur abhi ke liye hai. Past mein 'you' ke saath 'Were' lagao."
+   }
+  },
+  "9": {
+   "why": "Hindi sentence kal ki baat karta hai, yaani past. 'They' ke saath 'were' lagta hai, aur 'not' 'were' ke turant baad aata hai.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'They' ke saath 'were' lagao.",
+    "B": "'are' abhi ke liye hai, par sentence mein kal ki baat hai. 'Were' lagao.",
+    "D": "'not' 'were' ke baad aata hai, pehle nahin: 'were not'."
+   }
+  },
+  "10": {
+   "why": "Riya ek insaan hai ('she'), isliye past mein 'was' lagta hai: Riya was absent.",
+   "wrong": {
+    "A": "'Riya' theek hai: usi ki baat ho rahi hai. Agla word dekho.",
+    "C": "'absent' theek hai: yeh batata hai woh kaisi thi. Isse pehle wala word check karo.",
+    "D": "'Monday' theek hai: yeh dikhata hai ki baat past ki hai. 'Riya' ke baad wala word dekho."
+   }
+  },
+  "11": {
+   "why": "Your parents do log hain ('they'), isliye 'are' lagta hai, aur sawaal mein 'are' pehle aata hai.",
+   "wrong": {
+    "A": "'Is' sahi jagah par hai, par your parents ek se zyada hain. 'Are' lagao.",
+    "B": "Yahan do baatein chhoot gayi: 'parents' ke saath 'are' chahiye, aur sawaal mein 'are' 'your parents' se pehle aata hai."
+   }
+  },
+  "12": {
+   "why": "Subject my friends mein se 'one' hai, sirf ek insaan, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' 'my friends' ke saath fit hota hai, par subject unmein se ek hai, sirf ek insaan.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Yahan subject ek dost hai."
+   }
+  },
+  "13": {
+   "why": "'A lot of people' matlab bahut log, aur yahan 'this morning' beet chuka time hai, isliye 'were' lagta hai.",
+   "wrong": {
+    "B": "'was' ek cheez ke liye hai. People bahut saare hain, isliye 'were' lagao.",
+    "C": "'is' ek cheez ke liye aur abhi ke liye hai. People bahut hain, aur subah beet chuki hai."
+   }
+  },
+  "14": {
+   "why": "Arjun aur Riya do log hain ('they'), isliye past mein 'were' lagta hai.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last year' past dikhata hai. 'Riya' ke baad wala word check karo.",
+    "B": "'Arjun' theek hai: woh do logon mein se ek hai. 'Riya' ke baad wala word dekho.",
+    "D": "'Class' theek hai: yeh batata hai kaunsi class. 'Riya' ke baad wala word dekho."
+   }
+  },
+  "15": {
+   "why": "Hindi sentence abhi ke baare mein poochhta hai, aur 'you' ke saath hamesha 'are' lagta hai. Sawaal mein 'are' pehle aata hai.",
+   "wrong": {
+    "A": "'Is' 'he', 'she', 'it' ke liye hai. 'You' ke saath hamesha 'are' lagta hai.",
+    "B": "'Were' past ke liye hai. Hindi mein abhi ki baat hai, isliye 'Are' lagao.",
+    "C": "'Am' sirf 'I' ke saath lagta hai. 'You' ke saath 'Are' lagao."
+   }
+  },
+  "16": {
+   "why": "Dal ek cheez hai ('it'), aur baat aaj ki hai, isliye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. Dal ek cheez hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Dal 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "17": {
+   "why": "'These mangoes' matlab ek se zyada ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. These mangoes bahut saare hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Mangoes 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "18": {
+   "why": "'The rotis' matlab ek se zyada roti ('they'), isliye 'are' lagta hai: 'the rotis are'.",
+   "wrong": {
+    "A": "'rotis' theek hai: rotiyan bahut saari hain. Iske baad wala word check karo.",
+    "C": "'still' theek hai: matlab woh abhi thandi nahin hui. Isse pehle wala word dekho.",
+    "D": "'hot' theek hai: yeh batata hai woh kaisi hain. 'Rotis' ke baad wala word dekho."
+   }
+  },
+  "19": {
+   "why": "'Yesterday' past dikhata hai, aur samosas ek se zyada hain, isliye 'were' lagta hai.",
+   "wrong": {
+    "A": "'was' ek cheez ke liye hai. Samose bahut saare hain, isliye 'were' lagao.",
+    "B": "'are' abhi ke liye hai. 'Yesterday' past hai, isliye 'were' lagao.",
+    "C": "'is' ek cheez ke liye aur abhi ke liye hai. Yahan kai samose hain, aur baat kal ki hai."
+   }
+  },
+  "20": {
+   "why": "Sawaal mein 'is' us cheez se pehle aata hai jiske baare mein poochh rahe hain, aur cooker ek cheez hai: Where is...?",
+   "wrong": {
+    "B": "'the pressure cooker is' normal sentence ka order hai. Sawaal mein 'is' pehle aata hai.",
+    "C": "'are' ek se zyada cheezon ke liye hai. Pressure cooker ek hi hai."
+   }
+  },
+  "21": {
+   "why": "Milk ek cheez hai ('it'), isliye 'is' ke saath 'not' milkar 'isn't' banta hai: the milk isn't there.",
+   "wrong": {
+    "B": "'aren't' ek se zyada cheezon ke liye hai. Milk 'it' hai, isliye 'isn't' lagao.",
+    "C": "'not' milk ke baad akela nahin aa sakta. Isse pehle 'is' chahiye: 'is not', ya 'isn't'."
+   }
+  },
+  "22": {
+   "why": "Short answer mein sawaal wala 'is' dohraate hain: Yes, it is. Sentence ke end mein ise chhota nahin karte.",
+   "wrong": {
+    "B": "'it's' se sentence khatam nahin ho sakta. Short form ke baad ek word chahiye, isliye 'it is' bolo.",
+    "C": "'it ready' mein 'is' chhoot gaya. English mein yahan 'is' chahiye: 'it is'."
+   }
+  },
+  "23": {
+   "why": "'Everyone' matlab har ek insaan, alag alag, isliye yeh 'he' ya 'she' ki tarah chalta hai aur 'is' leta hai.",
+   "wrong": {
+    "A": "'Everyone' subject ke roop mein theek hai. Par yeh 'he' ya 'she' ki tarah chalta hai, isliye 'are' check karo.",
+    "B": "'family' theek hai: yeh batata hai kiski family. Iske baad wala word dekho.",
+    "D": "'fond' theek hai: 'fond of' matlab pasand hona. Isse pehle wala word dekho."
+   }
+  },
+  "24": {
+   "why": "My new phone ek cheez hai ('it'), isliye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. Mera phone ek cheez hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Phone 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "25": {
+   "why": "'These earphones' matlab ek se zyada ('they'), isliye 'are' lagta hai, phir 'not'.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. 'These earphones' ek se zyada hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Earphones 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "26": {
+   "why": "'Right now' present dikhata hai, aur 'I' ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "B": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'was' past hai. 'Right now' present hai, isliye 'am' lagao."
+   }
+  },
+  "27": {
+   "why": "'Last night' past hai, aur Wi-Fi ek cheez hai ('it'), isliye 'was' lagta hai.",
+   "wrong": {
+    "A": "'Wi-Fi' theek hai: isi ki baat ho rahi hai. Iske baad wala word check karo.",
+    "C": "'slow' theek hai: yeh batata hai Wi-Fi kaisa tha. 'Very' se pehle wala word dekho.",
+    "D": "'night' theek hai: 'last night' past dikhata hai. Wi-Fi ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "Laptop ek cheez hai ('it'), aur 'charged' batata hai woh kaisa hai, isliye sawaal 'Is' se shuru hota hai.",
+   "wrong": {
+    "B": "'Are' 'you', 'we', 'they' ya ek se zyada ke liye hai. Laptop 'it' hai.",
+    "C": "'Does' action word ke saath lagta hai (Does it work?). Abhi woh kaisa hai, iske liye 'Is' lagao."
+   }
+  },
+  "29": {
+   "why": "Your password ek cheez hai ('it'), isliye 'not' se pehle 'is' chahiye: isn't.",
+   "wrong": {
+    "B": "'not' password ke baad akela nahin aa sakta. English mein 'is' chahiye: isn't.",
+    "C": "'aren't' ek se zyada cheezon ke liye hai. Your password 'it' hai."
+   }
+  },
+  "30": {
+   "why": "Subject cables mein se 'one' hai, sirf ek cheez, isliye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' 'the cables' ke saath fit hota hai, par subject unmein se ek hai, sirf ek cheez.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Yahan subject ek cable hai."
+   }
+  },
+  "31": {
+   "why": "Your parents do log hain ('they'), isliye sawaal 'Are' se shuru hota hai: Are your parents...?",
+   "wrong": {
+    "B": "'parents' theek hai: inhi ke baare mein poochh rahe hain. Pehla word check karo.",
+    "C": "'on' theek hai: hum on WhatsApp bolte hain. Pehla word dekho.",
+    "D": "'now' theek hai: yeh present dikhata hai. 'Your' se pehle wala word dekho."
+   }
+  },
+  "32": {
+   "why": "My name ek cheez hai ('it'), insaan nahin, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'am' sirf 'I' ke saath lagta hai. Yahan subject my name hai, jo 'it' hai.",
+    "C": "'are' ek se zyada ke liye hai. My name ek cheez hai."
+   }
+  },
+  "33": {
+   "why": "Yahan person 'I' hai, aur I ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "34": {
+   "why": "HR round ek cheez hai ('it'), isliye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. HR round ek hi hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Round 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "35": {
+   "why": "Aap kya ho, yeh batane ke liye English mein 'I' ke baad 'am' chahiye: I am a quick learner.",
+   "wrong": {
+    "A": "'I a quick learner' mein 'am' chhoot gaya. English mein ise chhod nahin sakte.",
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "36": {
+   "why": "'My strengths' matlab ek se zyada ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. 'Strengths' ek se zyada hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Subject my strengths hai, isliye 'are' lagao."
+   }
+  },
+  "37": {
+   "why": "'Last year' past dikhata hai, aur 'I' ke saath past mein 'was' lagta hai.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last year' past dikhata hai. 'I' ke baad wala word check karo.",
+    "B": "'I' theek hai: yeh bolne wala insaan hai. Iske baad wala word dekho.",
+    "D": "'leader' theek hai: yeh aapka kaam batata hai. 'I' ke baad wala word dekho."
+   }
+  },
+  "38": {
+   "why": "Sawaal mein 'Are' hai, isliye short answer mein 'I' ke saath 'am' aata hai: Yes, I am.",
+   "wrong": {
+    "A": "'do' 'Do' wale sawaal ka jawab hai (Do you like...?). Yeh sawaal 'Are' se shuru hota hai.",
+    "B": "'I'm' se sentence khatam nahin ho sakta. End mein poora form bolo: I am."
+   }
+  },
+  "39": {
+   "why": "Sawaal mein 'were' person se pehle aata hai, aur past mein you ke saath hamesha 'were' lagta hai.",
+   "wrong": {
+    "B": "'you were' normal sentence ka order hai. Sawaal mein 'were' ko 'you' se pehle rakho.",
+    "C": "'was' 'I', 'he', 'she', 'it' ke liye hai. You ke saath hamesha 'were' lagta hai."
+   }
+  },
+  "40": {
+   "why": "Sun ek cheez hai ('it'), aur yeh hamesha sach hai, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. Sun ek hi hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Sun 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "41": {
+   "why": "'Most leaves' matlab bahut saari pattiyan ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. 'Most leaves' bahut saari hain.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Leaves 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "42": {
+   "why": "Mars ek planet hai ('it'), bhale hi naam ke end mein 's' hai, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'Mars' theek hai: isi planet ki baat ho rahi hai. Iske 's' se yeh bahut saare nahin ho jaate.",
+    "C": "'smaller' theek hai: yeh Mars ko Earth se compare karta hai. Isse pehle wala word dekho.",
+    "D": "'Earth' theek hai: isi se compare ho raha hai. 'Mars' ke baad wala word dekho."
+   }
+  },
+  "43": {
+   "why": "'Millions of years ago' past hai, aur dinosaurs ek se zyada hain, isliye 'were' lagta hai.",
+   "wrong": {
+    "A": "'was' ek cheez ke liye hai. Dinosaurs bahut saare the, isliye 'were' lagao.",
+    "B": "'are' abhi ke liye hai. Dinosaurs bahut pehle the, isliye 'were' lagao.",
+    "C": "'is' ek ke liye aur abhi ke liye hai. Dinosaurs bahut saare the, aur ab nahin hain."
+   }
+  },
+  "44": {
+   "why": "Pluto ek cheez hai ('it'), isliye is ke saath 'not' milkar 'isn't' banta hai.",
+   "wrong": {
+    "B": "'aren't' ek se zyada cheezon ke liye hai. Pluto 'it' hai, isliye 'isn't' lagao.",
+    "C": "'not' Pluto ke baad akela nahin aa sakta. Isse pehle 'is' chahiye: isn't."
+   }
+  },
+  "45": {
+   "why": "'Last week' past hai, aur students bahut saare hain, isliye sawaal 'Were' se shuru hota hai.",
+   "wrong": {
+    "A": "'Was' ek insaan ke liye hai. Students bahut saare hain, isliye 'Were' lagao.",
+    "C": "'Are' abhi ke liye hai. 'Last week' past hai, isliye 'Were' lagao."
+   }
+  },
+  "46": {
+   "why": "Physics ek subject hai ('it'), bhale hi end mein 's' hai, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' bahut saari cheezon wale words ke saath lagta hai, par physics ek subject hai.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Physics 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "47": {
+   "why": "'was' 'is' ka past form hai, isliye yeh sentence beete hue time ki baat karta hai.",
+   "wrong": {
+    "A": "'in May' ke saath 'is' har May ki baat karta hai, ek general fact, koi beeta hua time nahin.",
+    "B": "'today' ke saath 'is' abhi ki baat karta hai, past ki nahin.",
+    "C": "'will be' future ki baat karta hai, aisa May jo abhi aaya nahin."
+   }
+  },
+  "48": {
+   "why": "Our captain ek insaan hai ('he'), isliye woh kya hai yeh batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' 'you', 'we', 'they' ya ek se zyada ke liye hai. Captain ek hi insaan hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Captain 'he' hai, isliye 'is' lagao."
+   }
+  },
+  "49": {
+   "why": "'Right now' present dikhata hai, aur players ek se zyada hain, isliye 'are' lagta hai.",
+   "wrong": {
+    "B": "'is' ek insaan ke liye hai. Players bahut saare hain.",
+    "C": "'was' past ke liye aur ek ke liye hai. 'Right now' present hai."
+   }
+  },
+  "50": {
+   "why": "Yahan person 'I' hai, aur I ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "51": {
+   "why": "Fans bahut saare log hain ('they'), isliye past mein 'were' lagta hai.",
+   "wrong": {
+    "A": "'fans' theek hai: woh bahut saare hain. Iske baad wala word check karo.",
+    "C": "'happy' theek hai: yeh batata hai unhe kaisa laga. 'Fans' ke baad wala word dekho.",
+    "D": "'over' theek hai: last over match ka hissa hai. 'Fans' ke baad wala word dekho."
+   }
+  },
+  "52": {
+   "why": "'Yesterday's match' past mein hai, aur Harpreet ek insaan hai, isliye 'was' lagta hai.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. Harpreet ek insaan hai, isliye 'was' lagao.",
+    "B": "'is' abhi ke liye hai. Match kal tha, isliye 'was' lagao.",
+    "C": "'are' ek se zyada ke liye aur abhi ke liye hai. Harpreet ek insaan hai, aur baat kal ki hai."
+   }
+  },
+  "53": {
+   "why": "Umpires ek se zyada hain, isliye past mein 'were', aur 'not' ke saath 'weren't' banta hai.",
+   "wrong": {
+    "A": "'wasn't' ek insaan ke liye hai. Umpires ek se zyada hain.",
+    "C": "'not' 'were' ke baad aata hai, pehle nahin: 'were not', ya 'weren't'."
+   }
+  },
+  "54": {
+   "why": "'Each' matlab har ek, alag alag, isliye yeh 'he' ki tarah chalta hai aur 'is' leta hai.",
+   "wrong": {
+    "A": "'Each' subject ke roop mein theek hai. Par iska matlab ek-ek hai, isliye 'are' check karo.",
+    "B": "'bowlers' 'each of the' ke baad theek hai. Subject each hai, isliye agla word check karo.",
+    "D": "'final' theek hai: yeh batata hai kaunsa over. 'Bowlers' ke baad wala word dekho."
+   }
+  },
+  "55": {
+   "why": "Sawaal mein 'Is' hai, isliye short answer mein bhi 'is' aata hai, not ke saath: No, he isn't.",
+   "wrong": {
+    "A": "'he not' mein 'is' chhoot gaya. Short answer mein yeh chahiye: he isn't.",
+    "B": "'doesn't' 'Does' wale sawaal ka jawab hai. Yeh sawaal 'Is' se shuru hota hai."
+   }
+  },
+  "56": {
+   "why": "My hostel room ek cheez hai ('it'), isliye woh kahan hai yeh batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. Mera room ek cheez hai.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Room 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "57": {
+   "why": "We ke saath present mein hamesha 'are' lagta hai: 'we' are in the same class.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'We' ke saath 'are' lagao.",
+    "C": "'am' sirf 'I' ke saath lagta hai. 'We' ke saath 'are' lagao."
+   }
+  },
+  "58": {
+   "why": "'The samosas' ek se zyada hain ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'canteen' theek hai: yeh batata hai kaunse samose. 'Samosas' ke baad wala word dekho.",
+    "B": "'samosas' theek hai: woh bahut saare hain. Agla word check karo.",
+    "D": "'tasty' theek hai: yeh batata hai woh kaise hain. 'Samosas' ke baad wala word dekho."
+   }
+  },
+  "59": {
+   "why": "'Last semester' past hai, aur exams ek se zyada hain, isliye 'were' lagta hai.",
+   "wrong": {
+    "A": "'was' ek cheez ke liye hai. Exams ek se zyada hain.",
+    "B": "'are' abhi ke liye hai. 'Last semester' past hai, isliye 'were' lagao.",
+    "C": "'is' ek cheez ke liye aur abhi ke liye hai. Exams kai hain, aur baat pichhle semester ki hai."
+   }
+  },
+  "60": {
+   "why": "Library ek jagah hai ('it'), isliye sawaal 'Is' se shuru hota hai, phir 'the library', phir 'open'.",
+   "wrong": {
+    "A": "'Are' ek se zyada cheezon ke liye hai. Library 'it' hai.",
+    "C": "'open' the library ke baad aata hai, pehle nahin: Is the library open?"
+   }
+  },
+  "61": {
+   "why": "'Yesterday' past hai, aur Lakshmi ek insaan hai, isliye 'was' ke saath 'not' milkar 'wasn't' banta hai.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' ke liye hai. Lakshmi ek insaan hai.",
+    "B": "'isn't' abhi ke liye hai. 'Yesterday' past hai, isliye 'wasn't' lagao.",
+    "C": "'aren't' 'you', 'we', 'they' ke liye aur abhi ke liye hai. Lakshmi ek insaan hai, aur baat kal ki hai."
+   }
+  },
+  "62": {
+   "why": "'I' ke saath 'not' se pehle 'am' chahiye: I am not, ya I'm not.",
+   "wrong": {
+    "A": "'not' 'I' ke baad akela nahin aa sakta. Isse pehle 'am' lagao: 'am not'.",
+    "B": "'is not' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am not' lagao.",
+    "C": "'are not' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am not' lagao."
+   }
+  },
+  "63": {
+   "why": "'My roommate and I' do log hain ('we'), isliye past mein 'were' lagta hai.",
+   "wrong": {
+    "A": "'roommate' theek hai, par 'my roommate and I' do log hain. 'I' ke baad wala word check karo.",
+    "B": "'I' yahan theek hai, par yeh do logon ka hissa hai. Iske baad wala word dekho.",
+    "D": "'fest' theek hai: yeh batata hai woh kahan the. 'I' ke baad wala word dekho."
+   }
+  },
+  "64": {
+   "why": "Our manager ek insaan hai ('he' ya 'she'), isliye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' 'you', 'we', 'they' ya ek se zyada ke liye hai. Manager ek insaan hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Manager 'he' ya 'she' hai, isliye 'is' lagao."
+   }
+  },
+  "65": {
+   "why": "Meeting ek cheez hai ('it'), isliye woh kahan hai yeh batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. Meeting ek hi hai.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Meeting 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' past hai, aur you ke saath hamesha 'were' lagta hai, chahe ek hi insaan ho.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. You ke saath hamesha 'were' lagta hai.",
+    "C": "'are' abhi ke liye hai. 'Yesterday' past hai, isliye 'were' lagao."
+   }
+  },
+  "67": {
+   "why": "'The reports' matlab ek se zyada ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'reports' theek hai: reports kai hain. Iske baad wala word check karo.",
+    "C": "'ready' theek hai: yeh batata hai reports kaisi hain. Isse pehle wala word dekho.",
+    "D": "'client' theek hai: yeh batata hai 'reports' kisko milengi. Reports ke baad wala word dekho."
+   }
+  },
+  "68": {
+   "why": "Joseph ek insaan hai ('he'), isliye 'not' se pehle 'is' chahiye: isn't.",
+   "wrong": {
+    "A": "'not' 'Joseph' ke baad akela nahin aa sakta. English mein 'is' chahiye: isn't.",
+    "B": "'aren't' 'you', 'we', 'they' ke liye hai. Joseph ek insaan hai."
+   }
+  },
+  "69": {
+   "why": "'The new interns' ek se zyada hain ('they'), isliye sawaal 'Are' se shuru hota hai.",
+   "wrong": {
+    "B": "'Is' ek insaan ke liye hai. Interns ek se zyada hain.",
+    "C": "'Do' action word ke saath lagta hai (Do they live in Pune?). Woh kahan se hain, iske liye 'Are' lagao."
+   }
+  },
+  "70": {
+   "why": "Were aur 'not' ko jodo: 'weren't'. Yeh past hi rehta hai, aur 'we' ke saath 'were' lagta hai.",
+   "wrong": {
+    "A": "'wasn't' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'weren't' lagao.",
+    "B": "'aren't' present hai (are not). 'We were not' past hai.",
+    "C": "'we're not' matlab we are not, yaani present. 'We were not' past hai."
+   }
+  },
+  "71": {
+   "why": "'Agree' ek action word hai, isliye iske pehle 'am' nahin chahiye: I agree.",
+   "wrong": {
+    "A": "'I' theek hai: yeh bolne wala insaan hai. Iske baad wala word dekho.",
+    "C": "'agree' theek hai: yahi action hai. Extra word isse theek pehle hai.",
+    "D": "'plan' theek hai: isi se aap agree karte ho. 'I' ke baad wala word dekho."
+   }
+  },
+  "72": {
+   "why": "This song ek cheez hai ('it'), isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. Yeh song ek hi hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Song 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "73": {
+   "why": "'The actors' matlab ek se zyada log ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' 'this film' ke saath fit hota hai, par subject actors hain, jo kai hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Actors 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "74": {
+   "why": "Yahan person 'I' hai, aur I ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "B": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "75": {
+   "why": "Film ek cheez hai ('it'), aur hum past mein nikal gaye, isliye 'was' lagta hai.",
+   "wrong": {
+    "A": "'film' theek hai: isi ki baat ho rahi hai. Iske baad wala word check karo.",
+    "C": "'boring' theek hai: film ne humein bore kiya. Isse pehle wala word dekho.",
+    "D": "'early' theek hai: yeh batata hai hum kab nikle. 'Film' ke baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "'Last night's show' past mein hai, aur tickets ek se zyada hain, isliye 'were' lagta hai.",
+   "wrong": {
+    "A": "'was' show ke saath fit hota hai, par subject tickets hain, jo kai hain.",
+    "B": "'are' abhi ke liye hai. Show kal raat tha, isliye 'were' lagao.",
+    "C": "'is' ek cheez ke liye aur abhi ke liye hai. Tickets kai hain, aur baat kal raat ki hai."
+   }
+  },
+  "77": {
+   "why": "Sawaal mein 'is' us person se pehle aata hai jiske baare mein poochh rahe hain, aur ek singer ke saath 'is' lagta hai.",
+   "wrong": {
+    "B": "'your favourite singer is' normal sentence ka order hai. Sawaal mein 'is' pehle aata hai.",
+    "C": "'are' ek se zyada ke liye hai. Your favourite singer ek hi insaan hai."
+   }
+  },
+  "78": {
+   "why": "Subject music hai, ek cheez ('it'), films nahin, isliye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' 'these films' ke saath fit hota hai, par subject music hai, jo 'it' hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Music 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "79": {
+   "why": "Sawaal Were se past ke baare mein poochhta hai, aur 'I' ke saath past mein 'was' lagta hai.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. 'I' ke saath past mein 'was' lagta hai.",
+    "B": "'did' 'Did' wale sawaal ka jawab hai. Yeh sawaal 'Were' se shuru hota hai."
+   }
+  },
+  "80": {
+   "why": "Train ek cheez hai ('it'), isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' ek se zyada cheezon ke liye hai. Train ek hi hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Train 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "81": {
+   "why": "'Our bags' matlab ek se zyada ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Our bags ek se zyada hain.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Bags 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "82": {
+   "why": "'The rooms' matlab ek se zyada room ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'hotel' theek hai: yeh batata hai kaunse 'rooms'. Rooms ke baad wala word dekho.",
+    "B": "'rooms' theek hai: rooms kai hain. Agla word check karo.",
+    "D": "'clean' theek hai: yeh batata hai rooms kaise hain. Isse pehle wala word dekho."
+   }
+  },
+  "83": {
+   "why": "'Last December' past hai, aur 'we' ke saath past mein 'were' lagta hai.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'were' lagao.",
+    "B": "'are' abhi ke liye hai. 'Last December' past hai, isliye 'were' lagao.",
+    "C": "'is' 'he', 'she', 'it' ke liye aur abhi ke liye hai. Past mein 'we' ke saath 'were' lagao."
+   }
+  },
+  "84": {
+   "why": "'Yesterday' past hai, aur bus ek cheez hai, isliye sawaal 'Was' se shuru hota hai.",
+   "wrong": {
+    "B": "'Were' 'you', 'we', 'they' ya ek se zyada ke liye hai. Bus ek hi hai.",
+    "C": "'Is' abhi ke liye hai. 'Yesterday' past hai, isliye 'Was' lagao."
+   }
+  },
+  "85": {
+   "why": "'Right now' present dikhata hai, aur my parents do log hain ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. My parents do log hain.",
+    "C": "'were' past hai. 'Right now' present hai, isliye 'are' lagao."
+   }
+  },
+  "86": {
+   "why": "Sawaal mein 'is' us jagah se pehle aata hai jiske baare mein poochh rahe hain, aur station ek jagah hai.",
+   "wrong": {
+    "A": "'the railway station is' normal sentence ka order hai. Sawaal mein 'is' pehle aata hai.",
+    "B": "'are' ek se zyada cheezon ke liye hai. Railway station ek hi hai."
+   }
+  },
+  "87": {
+   "why": "'Jeans' 'scissors' jaisa 'pair' wala word hai, isliye iske saath hamesha 'are' lagta hai. Sentence mein aage 'them' dekho.",
+   "wrong": {
+    "A": "'jeans' theek hai: iske end mein hamesha 's' hota hai. Iske baad wala word check karo.",
+    "C": "'still' theek hai: woh abhi sookhi nahin. Isse pehle wala word dekho.",
+    "D": "'them' theek hai: 'jeans' 'they' ki tarah chalta hai. Isliye jeans ke baad wala word check karo."
+   }
+  },
+  "88": {
+   "why": "This shirt ek cheez hai ('it'), isliye uska daam batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "B": "'are' ek se zyada cheezon ke liye hai. Yeh shirt ek hi hai.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Shirt 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "89": {
+   "why": "Vegetables ek se zyada cheezein hain ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Vegetables bahut saari hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Vegetables 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "90": {
+   "why": "Yahan person 'I' hai, aur I ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "91": {
+   "why": "'Last month' past hai, aur onions ek se zyada hain, isliye 'were' lagta hai.",
+   "wrong": {
+    "A": "'onions' theek hai: pyaaz bahut saare hain. Iske baad wala word check karo.",
+    "C": "'costly' theek hai: yeh batata hai pyaaz kaise the. 'Very' se pehle wala word dekho.",
+    "D": "'month' theek hai: 'last month' past dikhata hai. 'Onions' ke baad wala word dekho."
+   }
+  },
+  "92": {
+   "why": "'These earrings' matlab ek se zyada ('they'), isliye hum poochhte hain How much are...?",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. 'These earrings' ek se zyada hain.",
+    "C": "'does' ke baad earrings ke saath action word chahiye (does it cost). Yahan 'are' lagao."
+   }
+  },
+  "93": {
+   "why": "Shop ek jagah hai ('it'), isliye past mein 'was', aur not ke saath 'wasn't' banta hai.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' ya ek se zyada ke liye hai. Shop 'it' hai.",
+    "B": "'not' 'was' ke baad aata hai, pehle nahin: 'was not', ya 'wasn't'."
+   }
+  },
+  "94": {
+   "why": "Subject prices hain, ek se zyada ('they'), mall nahin, isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'prices' theek hai: prices kai hain. Yahi subject hai, isliye 'is' check karo.",
+    "B": "'mall' theek hai, par subject prices hain. Mall ke baad wala word dekho.",
+    "D": "'market' theek hai: isi se compare ho raha hai. 'Mall' ke baad wala word dekho."
+   }
+  },
+  "95": {
+   "why": "Subject price hai, ek cheez ('it'), phones nahin, isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' 'the new phones' ke saath fit hota hai, par subject price hai, jo 'it' hai.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Price 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "96": {
+   "why": "Yahan person 'I' hai, aur hum kaisa feel karte hain yeh batane ke liye I ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "B": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "97": {
+   "why": "'Fruits and vegetables' ek se zyada cheezein hain ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'is' ek cheez ke liye hai. Fruits and vegetables bahut saari hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Fruits and vegetables 'they' hain."
+   }
+  },
+  "98": {
+   "why": "My grandfather ek insaan hain ('he'), isliye 'is' lagta hai.",
+   "wrong": {
+    "A": "'grandfather' theek hai: inhi ki baat ho rahi hai. Agla word check karo.",
+    "C": "'fit' theek hai: yeh batata hai woh kaise hain. Isse pehle wala word dekho.",
+    "D": "'age' theek hai: 'at the age of' unki umar batata hai. 'Grandfather' ke baad wala word dekho."
+   }
+  },
+  "99": {
+   "why": "'Last week' past hai, aur Harpreet ek insaan hai, isliye 'was' lagta hai.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ke liye hai. Harpreet ek insaan hai.",
+    "B": "'is' abhi ke liye hai. 'Last week' past hai, isliye 'was' lagao.",
+    "C": "'are' ek se zyada ke liye aur abhi ke liye hai. Harpreet ek insaan hai, aur baat pichhle hafte ki hai."
+   }
+  },
+  "100": {
+   "why": "Meera's knee ek cheez hai ('it'), aur woh kaisa hai yeh batane ke liye English mein 'is' chahiye.",
+   "wrong": {
+    "A": "'knee better' mein is chhoot gaya. English mein ise chhod nahin sakte: 'is better'.",
+    "B": "'are' ek se zyada cheezon ke liye hai. 'Meera's knee' ek hi knee hai, isliye 'is' lagao."
+   }
+  },
+  "101": {
+   "why": "'Okay' batata hai aap kaise ho, aur you ke saath hamesha 'are' lagta hai, isliye sawaal 'Are' se shuru hota hai.",
+   "wrong": {
+    "A": "'Is' 'he', 'she', 'it' ke liye hai. You ke saath hamesha 'are' lagta hai.",
+    "C": "'Do' action word ke saath lagta hai (Do you feel sick?). Okay ke saath 'Are' lagao."
+   }
+  },
+  "102": {
+   "why": "Everyone matlab har ek insaan, alag alag, isliye yeh 'he' ya 'she' ki tarah chalta hai aur 'is' leta hai.",
+   "wrong": {
+    "B": "'are' bahut logon ke liye sahi lagta hai, par 'everyone' 'he' ya 'she' ki tarah chalta hai: 'is'.",
+    "C": "'am' sirf 'I' ke saath lagta hai. 'Everyone' 'he' ya 'she' ki tarah chalta hai."
+   }
+  },
+  "103": {
+   "why": "'The doctor and the nurse' do log hain ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'doctor' theek hai, par doctor aur 'nurse' do log hain. Nurse ke baad wala word check karo.",
+    "B": "'nurse' theek hai: yeh doosra insaan hai. Iske baad wala word dekho.",
+    "D": "'kind' theek hai: yeh batata hai woh kaise hain. 'Nurse' ke baad wala word dekho."
+   }
+  },
+  "104": {
+   "why": "'The fields' matlab ek se zyada ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "B": "'is' ek cheez ke liye hai. Khet bahut saare hain.",
+    "C": "'am' sirf 'I' ke saath lagta hai. Fields 'they' hain, isliye 'are' lagao."
+   }
+  },
+  "105": {
+   "why": "Our cow ek jaanwar hai ('it'), isliye woh kahan hai yeh batane ke liye 'is' lagta hai.",
+   "wrong": {
+    "A": "'are' ek se zyada ke liye hai. Yahan ek hi gaay hai.",
+    "B": "'am' sirf 'I' ke saath lagta hai. Cow 'it' hai, isliye 'is' lagao."
+   }
+  },
+  "106": {
+   "why": "Yahan person 'I' hai, aur I ke saath hamesha 'am' lagta hai.",
+   "wrong": {
+    "A": "'is' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'am' lagao.",
+    "C": "'are' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'am' lagao."
+   }
+  },
+  "107": {
+   "why": "Subject wells hain, ek se zyada ('they'), isliye 'are' lagta hai.",
+   "wrong": {
+    "A": "'wells' theek hai: kuen kai hain. 'Village' ke baad wala word check karo.",
+    "B": "'village' theek hai, par subject wells hain. Iske baad wala word dekho.",
+    "D": "'full' theek hai: yeh batata hai kuen kaise hain. Isse pehle wala word dekho."
+   }
+  },
+  "108": {
+   "why": "'Last year' past hai, aur monsoon ek cheez hai ('it'), isliye 'was' lagta hai.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' ya ek se zyada ke liye hai. Monsoon 'it' hai.",
+    "B": "'is' abhi ke liye hai. 'Last year' past hai, isliye 'was' lagao.",
+    "C": "'are' ek se zyada ke liye aur abhi ke liye hai. Monsoon 'it' hai, aur baat pichhle saal ki hai."
+   }
+  },
+  "109": {
+   "why": "Buffaloes ek se zyada hain, isliye past mein 'were', aur sawaal mein 'were' pehle aata hai.",
+   "wrong": {
+    "B": "'Was' ek jaanwar ke liye hai. Buffaloes ek se zyada hain.",
+    "C": "Yahan do baatein chhoot gayi: 'buffaloes' ke saath 'were' chahiye, aur sawaal mein 'were' unse pehle aata hai."
+   }
+  },
+  "110": {
+   "why": "'Yesterday' past hai, aur office ek jagah hai ('it'), isliye was ke saath not milkar 'wasn't' banta hai.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' ya ek se zyada ke liye hai. Office 'it' hai.",
+    "B": "'isn't' abhi ke liye hai. 'Yesterday' past hai, isliye 'wasn't' lagao.",
+    "C": "'aren't' ek se zyada ke liye aur abhi ke liye hai. Office ek jagah hai, aur baat kal ki hai."
+   }
+  },
+  "111": {
+   "why": "Sawaal mein 'Are' hai, isliye short answer mein 'are' ke saath not aata hai: No, they aren't.",
+   "wrong": {
+    "A": "'don't' Do wale sawaal ka jawab hai. Yeh sawaal 'Are' se shuru hota hai.",
+    "C": "'isn't' ek cheez ke liye hai. Crops 'they' hain, isliye 'aren't' lagao."
+   }
+  }
+ }
+}

@@ -1,0 +1,709 @@
+{
+ "title": "Each, Every, Either, Neither: किती, हे नेमकं सांगणं",
+ "lesson": {
+  "1": "'Each' आणि 'every' दोन्हींचा अर्थ सगळे, एकेक करून, आणि दोन्हींनंतर एका गोष्टीचा word येतो: 'each student', 'every day'. Each दोन किंवा जास्तसाठी, जेव्हा प्रत्येकाला वेगळं बघतो: a bangle on 'each' wrist. 'Every' तीन किंवा जास्तसाठी, पूर्ण group सारखं: Every seat was full. Every ने किती वेळा हेही सांगतात: 'every two weeks'.",
+  "2": "'of' + 'the', 'my', 'these' किंवा 'them' च्या आधी 'each of', 'every one of', 'none of', 'neither of' किंवा 'either of' म्हणा: 'each of the students', 'every one of my friends'. 'Every of' कधीच म्हणू नका. काळजीपूर्वक लिहिलेल्या English मध्ये यांच्यासोबत एकासाठीचा verb येतो: Each of the students has a book. Noun च्या आधी 'no' वापरा ('no money'); noun नसेल तर 'none' (I have none).",
+  "3": "each of, every one of, neither of नंतर the, my, these, मग students, friends किंवा them, आणि verb एकासाठीचा: Each of my friends has a bike.",
+  "4": "'Both' दोघांसाठी, दोन्ही एकत्र: Both (of) my sisters are teachers. काही जोड्या एकत्र येतात: 'both ... and', 'either ... or' (दोघांपैकी एक), 'neither ... nor' (हेही नाही, तेही नाही). दोन लोकांबद्दल 'not' असलेल्या वाक्यात 'neither' वापरा: Neither of them is coming.",
+  "5": "Riya, Arjun सारखी दोन नावं जोडायची असतील तर both ... and, either ... or किंवा neither ... nor: Neither Riya nor Arjun knows the answer.",
+  "6": "'most people' किंवा 'most of the people' म्हणा, 'most of people' कधीच नाही. 'all day' किंवा 'the whole day' म्हणा, 'all the people', 'the whole village'. 'Few' म्हणजे not many, एक उदास किंवा negative गोष्ट (Few people came); 'a few' म्हणजे काही, एक आनंदाची गोष्ट (A few friends came). 'Little' आणि 'a little' पण असेच चालतात.",
+  "7": "प्रत्येक player ला नवी jersey मिळते.",
+  "8": "Hall मधली प्रत्येक seat भरलेली होती.",
+  "9": "माझ्या दोन्ही भावांपैकी कोणालाच तिखट जेवण आवडत नाही.",
+  "10": "Meera आणि Imran दोघंही exam मध्ये pass झाले.",
+  "11": "माझे बहुतेक मित्र Pune मध्ये राहतात.",
+  "12": "'every of' किंवा 'each students' म्हणू नका. 'every one of the students' किंवा 'each student' म्हणा. आणि जोड्या मिसळू नका: 'either ... or' आणि 'neither ... nor' म्हणा, 'either ... nor' नाही.",
+  "13": "दोन लोकांबद्दल 'not' असलेल्या वाक्यात 'neither' वापरा. 'Neither of them is coming' म्हणा, 'Both of them are not coming' नाही."
+ },
+ "questions": {
+  "1": {
+   "why": "'Every' सोबत एका गोष्टीचा word येतो: on 'every' roti she makes, सगळ्या पोळ्या, एकामागून एक.",
+   "wrong": {
+    "A": "'puts' बरोबर आहे: आई एक व्यक्ती आहे, आणि ही रोजची सवय आहे. 'Every' नंतरचा word बघा.",
+    "B": "'spoon' बरोबर आहे: one spoon of ghee. 'Every' नंतरचा word बघा.",
+    "C": "'every' बरोबर आहे: म्हणजे सगळ्या पोळ्या, एकेक करून. पुढचा word बघा."
+   }
+  },
+  "2": {
+   "why": "Cooks फक्त दोन आहेत, आणि आपण एकेकाला बघतोय, म्हणून 'each'. 'Every' तीन किंवा जास्तसाठी असतो.",
+   "wrong": {
+    "B": "'every' तीन किंवा जास्तसाठी असतो. फक्त दोन cooks आहेत, म्हणून 'each' म्हणा.",
+    "C": "'both' नंतर एकापेक्षा जास्तचा word येतो ('both cooks'), आणि अर्थ दोघं एकत्र, एकेक करून नाही."
+   }
+  },
+  "3": {
+   "why": "Recipe थोडे drops घालायला सांगतेय, थोडी संख्या, positive पद्धतीने, म्हणून: 'a few drops'.",
+   "wrong": {
+    "A": "'a little' मोजता न येणाऱ्या गोष्टींसाठी असतो. Drops मोजता येतात, म्हणून: 'a few'.",
+    "B": "'few' एकटा म्हणजे 'not many', एक negative गोष्ट. Recipe तर थोडं घालायला सांगतेय."
+   }
+  },
+  "4": {
+   "why": "'Every' थेट 'of' च्या आधी येत नाही. 'every one of the dishes' म्हणा, किंवा 'each of the dishes'.",
+   "wrong": {
+    "B": "'dishes' बरोबर आहे: 'of the' नंतर एकापेक्षा जास्त हवेत. पहिला word बघा.",
+    "C": "'dhaba' बरोबर आहे: ही जागा आहे. 'of' च्या आधीचा word बघा.",
+    "D": "'cooked' बरोबर आहे: is cooked एकेका dish ला बसतो. पहिला word बघा."
+   }
+  },
+  "5": {
+   "why": "'Both' सोबत 'and' येतो: 'both the rice and the dal'. दोन गोष्टी एकत्र, म्हणून verb 'are'.",
+   "wrong": {
+    "A": "'Both' ची जोडी 'and' आहे, 'as well as' नाही. 'both the rice and the dal' म्हणा.",
+    "B": "'The both' म्हणत नाहीत. 'Both' ने सुरुवात करा: 'both the rice and the dal'."
+   }
+  },
+  "6": {
+   "why": "'the spices' च्या आधी 'of' हवा: 'most of the spices'. 'the' नसेल तर 'most spices' म्हणतो.",
+   "wrong": {
+    "A": "'The most' तुलना करण्यासाठी असतो ('the most spicy'). 'जवळजवळ सगळे' साठी 'most of' म्हणा.",
+    "C": "'Most' थेट 'the' च्या आधी येत नाही. 'most of the spices' म्हणा, किंवा फक्त 'most' spices."
+   }
+  },
+  "7": {
+   "why": "Village एक जागा आहे, आणि आपण तिचा प्रत्येक भाग म्हणतोय, म्हणून 'the whole village'.",
+   "wrong": {
+    "B": "'whole' च्या आधी 'the' हवा: 'the whole village'.",
+    "C": "'all' village सारख्या एका जागेच्या word च्या थेट आधी येत नाही. 'the whole village' म्हणा."
+   }
+  },
+  "8": {
+   "why": "दोन लोकांबद्दल 'not' असलेल्या वाक्यात 'neither': Neither of the guests is eating sweets.",
+   "wrong": {
+    "A": "'Both ... are not' चा अर्थ 'दोघंही नाही, फक्त एक' असाही वाटू शकतो. दोघं नाही म्हणत असतील तर 'neither'.",
+    "B": "'Either ... not' ने दोघांबद्दल आहे हे स्पष्ट होत नाही. दोघं नाही म्हणत असतील तर 'neither'."
+   }
+  },
+  "9": {
+   "why": "'Student' एकासाठीचा word आहे, आणि आपण एकेकाबद्दल बोलतोय, म्हणून: 'each student'.",
+   "wrong": {
+    "A": "'All' नंतर एकापेक्षा जास्तचा word हवा: 'all the students'. student सोबत 'each' म्हणा.",
+    "C": "'Both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. Class मध्ये खूप students आहेत."
+   }
+  },
+  "10": {
+   "why": "'Night' एकासाठीचा word आहे, आणि हे पुन्हा पुन्हा होतं, म्हणून: 'every night'.",
+   "wrong": {
+    "B": "'each of' नंतर 'the', 'my' किंवा 'these' आणि एकापेक्षा जास्तचा word हवा ('each of the nights').",
+    "C": "'every of' कधीच म्हणत नाहीत. फक्त 'every night' म्हणा."
+   }
+  },
+  "11": {
+   "why": "'Each' सोबत एकासाठीचा word येतो, आणि verb has पण एकासाठी आहे, म्हणून: Each student in the AI course has a login.",
+   "wrong": {
+    "A": "'Each' बरोबर आहे: म्हणजे एकेक करून, आणि has त्याला बसतो. पुढचा word बघा.",
+    "C": "'course' बरोबर आहे: इथे ते शिकतात. 'Each' नंतरचा word बघा.",
+    "D": "'login' बरोबर आहे: हे प्रत्येकाकडे आहे. 'Each' नंतरचा word बघा."
+   }
+  },
+  "12": {
+   "why": "Group मधल्या प्रत्येक गोष्टीसाठी 'every one of' म्हणा: 'every one of the forty links'.",
+   "wrong": {
+    "A": "'everyone' म्हणजे सगळे लोक. Links या गोष्टी आहेत, म्हणून 'every one of' म्हणा.",
+    "B": "'every' थेट 'of' च्या आधी येत नाही. 'every one of the links' म्हणा."
+   }
+  },
+  "13": {
+   "why": "'of them' च्या आधी 'none' वापरतो: 'none of them' worked म्हणजे एकही charger चालला नाही.",
+   "wrong": {
+    "A": "'tried' बरोबर आहे: worked सारखा past आहे. 'of' च्या आधीचा word बघा.",
+    "B": "'three' बरोबर आहे: किती chargers ते सांगतो. 'of' च्या आधीचा word बघा.",
+    "D": "'worked' बरोबर आहे: tried सारखा past आहे. 'of' च्या आधीचा word बघा."
+   }
+  },
+  "14": {
+   "why": "'Either' सोबत 'or' येतो, म्हणजे दोघांपैकी एक: Either you or I can fix this bug.",
+   "wrong": {
+    "B": "'nor' 'neither' सोबत येतो, 'either' सोबत नाही. 'either' ... or म्हणा.",
+    "C": "'and' दोघांना एकत्र जोडतो. 'either' सोबत or वापरा: दोघांपैकी एक."
+   }
+  },
+  "15": {
+   "why": "'So most don't know' एक negative गोष्ट दाखवतो: फार कमी लोक वाचतात. ते म्हणजे 'few', 'a' शिवाय.",
+   "wrong": {
+    "A": "'A few' म्हणजे काही, एक positive गोष्ट. वाक्य सांगतंय की जवळजवळ कोणीच वाचत नाही, म्हणून: 'few'.",
+    "B": "'A little' मोजता न येणाऱ्या गोष्टींसाठी असतो. People मोजता येतात, आणि गोष्ट negative आहे: 'few'."
+   }
+  },
+  "16": {
+   "why": "'Each of' म्हणजे एकेक phone, म्हणून verb एकासाठीचा: has.",
+   "wrong": {
+    "A": "'have' एकापेक्षा जास्तसाठी असतो. 'Each of the phones' म्हणजे एकेक करून, म्हणून: has.",
+    "C": "'having' एकटा main verb होऊ शकत नाही. 'Each of' सोबत एकासाठीचा verb: has."
+   }
+  },
+  "17": {
+   "why": "'Each' सोबत एकासाठीचा word येतो: each candidate, एकेक करून.",
+   "wrong": {
+    "A": "'each candidates' मध्ये एक आणि अनेक मिसळले. 'each' नंतर एकासाठीचा word: 'each candidate'.",
+    "C": "'each of' नंतर 'the' किंवा 'my' आणि एकापेक्षा जास्तचा word हवा: 'each of the candidates'."
+   }
+  },
+  "18": {
+   "why": "माझे parents दोन लोक आहेत, एकत्र, म्हणून 'both my parents'. Verb are दोघांना बसतो.",
+   "wrong": {
+    "A": "'Each' थेट 'my' च्या आधी येत नाही. 'each of my parents' म्हणा, is सोबत, किंवा 'both' my parents.",
+    "C": "'Every' थेट 'my' च्या आधी येत नाही, आणि तो तीन किंवा जास्तसाठी असतो. दोघांसाठी 'both' म्हणा."
+   }
+  },
+  "19": {
+   "why": "सर्वसाधारणपणे 'nearly all companies' (जवळजवळ सगळ्या companies) साठी 'most companies' म्हणा, 'of' आणि 'the' शिवाय.",
+   "wrong": {
+    "A": "'Most of' नंतर 'the', 'my' किंवा 'these' हवा ('most of the companies'). इथे फक्त 'most' म्हणा.",
+    "B": "'The most' तुलना करण्यासाठी असतो ('the most famous'). 'जवळजवळ सगळे' साठी फक्त 'most' म्हणा."
+   }
+  },
+  "20": {
+   "why": "'Every' सोबत एकासाठीचा word येतो: Every candidate must bring two copies.",
+   "wrong": {
+    "A": "'Every' बरोबर आहे: म्हणजे सगळे, एकेक करून. पुढचा word बघा.",
+    "C": "'bring' must नंतर बरोबर आहे. 'Every' नंतरचा word बघा.",
+    "D": "'copies' बरोबर आहे: two म्हणजे एकापेक्षा जास्त. 'Every' नंतरचा word बघा."
+   }
+  },
+  "21": {
+   "why": "तुम्ही एका date ला join कराल किंवा दुसऱ्या, म्हणून 'either of the two dates'.",
+   "wrong": {
+    "B": "'both' म्हणजे दोन्ही एकत्र, पण दोन dates ला join करता येत नाही. एक निवडायची: 'either'.",
+    "C": "'every' थेट 'of' च्या आधी येत नाही, आणि तीन किंवा जास्तसाठी असतो. दोघांपैकी एकासाठी 'either'."
+   }
+  },
+  "22": {
+   "why": "'Neither' सोबत 'nor' येतो, आणि 'neither' मध्ये आधीच 'not' आहे, म्हणून दुसरा not चा word नको: Neither ... nor ... has.",
+   "wrong": {
+    "A": "'or' 'either' सोबत येतो. काळजीपूर्वक लिहिलेल्या English मध्ये 'neither' सोबत 'nor'.",
+    "B": "'no' हा दुसरा 'not' आहे. 'Neither' आधीच not सांगतोय, म्हणून 'no' काढून टाका."
+   }
+  },
+  "23": {
+   "why": "पूर्ण आठवड्याच्या प्रत्येक भागासाठी 'the whole' week म्हणा (किंवा 'all week', the शिवाय).",
+   "wrong": {
+    "A": "'all the week' म्हणत नाहीत. 'all week' म्हणा, किंवा 'the whole week'.",
+    "C": "'whole' च्या आधी 'the' हवा: 'the whole week'."
+   }
+  },
+  "24": {
+   "why": "'Few', 'a' शिवाय, म्हणजे 'not many', एक negative गोष्ट, म्हणून अर्थ असा की जवळजवळ कोणीच round clear केला नाही.",
+   "wrong": {
+    "B": "'A few' म्हणजे काही, एक positive गोष्ट: थोड्या लोकांनी clear केला.",
+    "C": "'A little' मोजता न येणाऱ्या गोष्टींसाठी असतो. Candidates मोजता येतात, म्हणून 'few' किंवा 'a few'."
+   }
+  },
+  "25": {
+   "why": "डोळे फक्त दोन आहेत, एकेक करून बघितले जातात, म्हणून 'each': 'each eye sends its own picture'.",
+   "wrong": {
+    "A": "'two' बरोबर आहे: आपल्याला दोन डोळे आहेत. फक्त दोनच आहेत, म्हणून eye च्या आधीचा word बघा.",
+    "C": "'sends' बरोबर आहे: एकेक डोळा, म्हणून '-s'. 'eye' च्या आधीचा word बघा.",
+    "D": "'brain' बरोबर आहे: picture तिथेच जाते. 'eye' च्या आधीचा word बघा."
+   }
+  },
+  "26": {
+   "why": "किती वेळा होतं हे सांगायला संख्येसोबत 'every' वापरा: 'every 24 hours'.",
+   "wrong": {
+    "A": "'all 24 hours' म्हणजे पूर्ण वेळ, किती वेळा नाही. 'every 24 hours' म्हणा.",
+    "B": "'each of' नंतर 'the', 'my' किंवा 'these' हवा. किती वेळा यासाठी 'every 24 hours' म्हणा."
+   }
+  },
+  "27": {
+   "why": "'Every' सोबत एकासाठीचा word येतो, आणि goes पण एकासाठी आहे: Every planet in our solar system goes around the Sun.",
+   "wrong": {
+    "A": "'Every' बरोबर आहे: म्हणजे सगळे, एकेक करून. पुढचा word बघा.",
+    "C": "'solar' बरोबर आहे: solar system म्हणजे Sun आणि त्याचे planets. 'Every' नंतरचा word बघा.",
+    "D": "'goes' एकेका planet साठी बरोबर आहे. 'Every' नंतरचा word बघा."
+   }
+  },
+  "28": {
+   "why": "Seeds ला दोन्ही गोष्टी एकत्र लागतात, आणि जोडी 'and' ची आहे, म्हणून: Both water and air.",
+   "wrong": {
+    "B": "'Either' ची जोडी 'or' आहे, आणि अर्थ दोघांपैकी फक्त एक. Seeds ला दोन्ही लागतात.",
+    "C": "'Neither' ची जोडी 'nor' आहे, म्हणजे हेही नाही तेही नाही. Seeds ला तर ते लागतात."
+   }
+  },
+  "29": {
+   "why": "'of them' च्या आधी 'none' वापरतो: 'none of them' floated म्हणजे एकही nail तरंगला नाही.",
+   "wrong": {
+    "A": "'no' नंतर लगेच noun हवा ('no nail floated'). of च्या आधी 'none' म्हणा.",
+    "B": "'nothing' सर्वसाधारण गोष्टींसाठी असतो, आणि 'of them' च्या आधी येत नाही. 'none' म्हणा."
+   }
+  },
+  "30": {
+   "why": "'the bigger part of it' (त्याचा मोठा भाग) सांगायला 'most of' म्हणा: 'most of the Earth's surface'.",
+   "wrong": {
+    "A": "'Almost' 'of' च्या आधी येत नाही. 'most of' म्हणा, किंवा almost 'all of'.",
+    "C": "'The most' तुलना करण्यासाठी असतो ('the most common gas'). 'मोठा भाग' साठी 'most of' म्हणा."
+   }
+  },
+  "31": {
+   "why": "'Little', 'a' शिवाय, म्हणजे 'not much', एक negative गोष्ट, म्हणून plant ला जवळजवळ पाणी मिळालं नाही.",
+   "wrong": {
+    "B": "'a little' म्हणजे थोडं, एक positive गोष्ट: plant ला थोडं पाणी मिळालं.",
+    "C": "'a few' मोजता येणाऱ्या गोष्टींसाठी असतो. पाणी मोजता येत नाही, म्हणून 'little' किंवा 'a little'."
+   }
+  },
+  "32": {
+   "why": "Formal लिखाणात 'neither of' म्हणजे हाही नाही आणि तोही नाही, म्हणून verb एकासाठीचा: contains.",
+   "wrong": {
+    "A": "'contain' रोजच्या बोलण्यात ऐकू येतो, पण formal report मध्ये एकासाठीचा verb: contains.",
+    "B": "'containing' एकटा main verb होऊ शकत नाही. 'Neither of' सोबत इथे contains."
+   }
+  },
+  "33": {
+   "why": "'Player' एकासाठीचा word आहे, आणि आपण पूर्ण team बद्दल बोलतोय, एकेक करून, म्हणून: 'every player'.",
+   "wrong": {
+    "A": "'All' नंतर एकापेक्षा जास्तचा word हवा: 'all the players'. player सोबत 'every' म्हणा.",
+    "B": "'Both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. Team मध्ये अकरा किंवा जास्त players असतात."
+   }
+  },
+  "34": {
+   "why": "Batter चे दोन पाय आहेत, एकेक करून बघितले जातात, म्हणून 'each'. 'Every' तीन किंवा जास्तसाठी असतो.",
+   "wrong": {
+    "A": "'every' तीन किंवा जास्तसाठी असतो. दोन legs सोबत 'each' म्हणा.",
+    "C": "'all' नंतर एकापेक्षा जास्तचा word हवा, आणि दोघांसाठी 'both legs' म्हणतो. इथे: 'each leg'."
+   }
+  },
+  "35": {
+   "why": "Draw मध्ये ही team पण जिंकली नाही आणि ती पण नाही, म्हणून 'neither team won'.",
+   "wrong": {
+    "A": "'either team won' म्हणजे दोघांपैकी एक जिंकली. Draw मध्ये कोणीच जिंकलं नाही.",
+    "C": "'both' नंतर teams हवं, एकापेक्षा जास्त, आणि दोन्ही match जिंकू शकत नाहीत. 'neither team' म्हणा."
+   }
+  },
+  "36": {
+   "why": "Coach काळजीत आहे कारण दोघांपैकी एकही खेळत नाहीये, म्हणून 'neither of our two openers'.",
+   "wrong": {
+    "B": "'Both of' सोबत are येतो, आणि अर्थ होईल दोघंही खेळतायत. त्याने coach काळजीत पडणार नाही.",
+    "C": "'Either' म्हणजे हा किंवा तो. Coach काळजीत आहे कारण एकही खेळत नाहीये."
+   }
+  },
+  "37": {
+   "why": "पूर्ण दिवसासाठी, सकाळपासून संध्याकाळपर्यंत, 'all day' म्हणा (किंवा 'the whole' day).",
+   "wrong": {
+    "A": "'all the day' म्हणत नाहीत. 'all day' म्हणा, किंवा 'the whole day'.",
+    "C": "'whole' च्या आधी 'the' हवा: 'the whole day'."
+   }
+  },
+  "38": {
+   "why": "'Either' सोबत 'or' येतो, म्हणजे दोघांपैकी एक: Either Rohan or Dev will open.",
+   "wrong": {
+    "A": "'nor' 'neither' सोबत येतो, 'either' सोबत नाही. 'either' ... or म्हणा.",
+    "B": "'or' 'either' सोबत येतो. काळजीपूर्वक लिहिलेल्या English मध्ये 'neither' सोबत 'nor'."
+   }
+  },
+  "39": {
+   "why": "'of the players' च्या आधी 'every one of' म्हणतो: प्रत्येक player, एकेक करून.",
+   "wrong": {
+    "A": "'Everyone' हा सगळ्या लोकांसाठी एक word आहे, आणि 'of' च्या आधी येत नाही. 'every one of' म्हणा.",
+    "C": "'Every' थेट 'of' च्या आधी येत नाही. 'every one of the players' म्हणा."
+   }
+  },
+  "40": {
+   "why": "'A few' म्हणजे काही, एक positive गोष्ट, म्हणून अर्थ असा की त्याने काही चांगल्या overs टाकल्या.",
+   "wrong": {
+    "A": "'a little' मोजता न येणाऱ्या गोष्टींसाठी असतो. Overs मोजता येतात, म्हणून 'few' किंवा 'a few'.",
+    "B": "'few' एकटा म्हणजे 'not many', एक negative गोष्ट. ही वाईट बातमी आहे, चांगली नाही."
+   }
+  },
+  "41": {
+   "why": "'of the students' च्या आधी 'each of' म्हणू शकतो, आणि verb has एकासाठी आहे: 'each of the students has'.",
+   "wrong": {
+    "B": "'Every' थेट 'of' च्या आधी येत नाही. 'every one of' म्हणा, किंवा 'each of'.",
+    "C": "'All of the students' सोबत have हवा, एकापेक्षा जास्तसाठीचा verb. has सोबत 'each of' म्हणा."
+   }
+  },
+  "42": {
+   "why": "my च्या आधी 'of' हवा: 'most of my classmates'.",
+   "wrong": {
+    "A": "'Most' थेट 'my' च्या आधी येत नाही. 'most of my classmates' म्हणा.",
+    "C": "'The most' तुलना करण्यासाठी असतो ('the most hard-working'). 'जवळजवळ सगळे' साठी 'most of' म्हणा."
+   }
+  },
+  "43": {
+   "why": "'Room' एकासाठीचा word आहे, आणि आपण सगळ्या rooms बद्दल बोलतोय, एकेक करून, म्हणून: 'every room'.",
+   "wrong": {
+    "A": "'all' नंतर एकापेक्षा जास्तचा word हवा: 'all the rooms'. room सोबत 'every' म्हणा.",
+    "B": "'both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. Hostel मध्ये खूप rooms आहेत."
+   }
+  },
+  "44": {
+   "why": "'of the students' च्या आधी 'every one' म्हणतो, दोन वेगळ्या words मध्ये: Every one of the students must carry an ID card.",
+   "wrong": {
+    "B": "'students' बरोबर आहे: 'of the' नंतर एकापेक्षा जास्त हवेत. पहिला word बघा.",
+    "C": "'carry' must नंतर बरोबर आहे. पहिला word बघा.",
+    "D": "'card' बरोबर आहे: तेच सोबत ठेवायचं आहे. पहिला word बघा."
+   }
+  },
+  "45": {
+   "why": "'of them' च्या आधी 'none' वापरतो: 'none of them' had any म्हणजे एकाही senior कडे notes नव्हत्या.",
+   "wrong": {
+    "A": "'nobody' 'of them' च्या आधी येत नाही. 'none of them' म्हणा.",
+    "C": "'no' नंतर लगेच noun हवा ('no senior'). of च्या आधी 'none' म्हणा."
+   }
+  },
+  "46": {
+   "why": "दोन लोक एकत्र असतील तर 'both of us' म्हणा, 'both' च्या आधी काहीच नाही.",
+   "wrong": {
+    "A": "'The both' standard English मध्ये म्हणत नाहीत. 'both of us' म्हणा.",
+    "B": "'All' तीन किंवा जास्तसाठी असतो, आणि 'both' दोघांसाठी. फक्त 'both': 'both of us'."
+   }
+  },
+  "47": {
+   "why": "'Don't worry' एक positive गोष्ट दाखवतो: तुमच्याकडे काही दिवस उरलेत. ते म्हणजे 'a few' days.",
+   "wrong": {
+    "A": "'few' एकटा म्हणजे 'not many', एक काळजीची गोष्ट. 'Don't worry' नंतर 'a few' म्हणा.",
+    "C": "'a little' मोजता न येणाऱ्या गोष्टींसाठी असतो. Days मोजता येतात, म्हणून: 'a few'."
+   }
+  },
+  "48": {
+   "why": "Hostel एक जागा आहे, आणि आपण तिच्या प्रत्येक भागातल्या सगळ्यांबद्दल बोलतोय, म्हणून: 'the whole hostel'.",
+   "wrong": {
+    "A": "'Whole' च्या आधी 'the' हवा: 'the whole hostel'.",
+    "B": "'The all' म्हणत नाहीत. 'the whole hostel' म्हणा."
+   }
+  },
+  "49": {
+   "why": "'Every' सोबत एकासाठीचा word येतो: 'every' email, सगळे, एकेक करून.",
+   "wrong": {
+    "A": "'every emails' मध्ये एक आणि अनेक मिसळले. 'every' नंतर एकासाठीचा word: 'every email'.",
+    "B": "'all' नंतर एकापेक्षा जास्तचा word हवा: 'all emails'. email सोबत 'every' म्हणा."
+   }
+  },
+  "50": {
+   "why": "तुम्ही दोन्ही दिवस काम करणार, आणि जोडी 'and' ची आहे, म्हणून: 'both Saturday and Sunday'.",
+   "wrong": {
+    "A": "'either' ची जोडी 'or' आहे, आणि अर्थ दोघांपैकी फक्त एक दिवस. इथे जोडी 'and' ची आहे.",
+    "C": "'neither' ची जोडी 'nor' आहे, म्हणजे हाही दिवस नाही आणि तोही नाही."
+   }
+  },
+  "51": {
+   "why": "meetings सारख्या noun च्या आधी 'no' वापरा: There are no meetings today. None एकटा येतो किंवा of च्या आधी.",
+   "wrong": {
+    "A": "'are' बरोबर आहे: meetings एकापेक्षा जास्त आहेत. त्याच्या नंतरचा word बघा.",
+    "C": "'meetings' बरोबर आहे: एकापेक्षा जास्त, are सोबत. त्याच्या आधीचा word बघा.",
+    "D": "'report' बरोबर आहे: तेच मला पूर्ण करायचं आहे. 'meetings' च्या आधीचा word बघा."
+   }
+  },
+  "52": {
+   "why": "'each of my' नंतर एकापेक्षा जास्तचा word हवा: Each of my colleagues brings lunch from home.",
+   "wrong": {
+    "A": "'Each' बरोबर आहे: म्हणजे एकेक करून. 'my' नंतरचा word बघा.",
+    "C": "'brings' बरोबर आहे: 'each of' सोबत एकासाठीचा verb येतो. त्याच्या आधीचा word बघा.",
+    "D": "'lunch' बरोबर आहे: तेच ते आणतात. 'my' नंतरचा word बघा."
+   }
+  },
+  "53": {
+   "why": "पूर्ण सकाळच्या प्रत्येक भागासाठी 'the whole' morning म्हणा (किंवा 'all morning', of शिवाय).",
+   "wrong": {
+    "B": "'all of' नंतर 'the', 'my' किंवा 'these' हवा. 'all morning' म्हणा, किंवा 'the whole morning'.",
+    "C": "'whole' च्या आधी 'the' हवा: 'the whole morning'."
+   }
+  },
+  "54": {
+   "why": "'of us' च्या आधी 'every one' म्हणतो, दोन वेगळ्या words मध्ये: Every one of us got a bonus.",
+   "wrong": {
+    "A": "'Everyone' हा सगळ्या लोकांसाठी एक word आहे, आणि 'of' च्या आधी येत नाही. 'every one of us' म्हणा.",
+    "B": "'Every' थेट 'of' च्या आधी येत नाही. 'every one of us' म्हणा."
+   }
+  },
+  "55": {
+   "why": "'neither' ... 'nor' मध्ये verb जवळच्याशी जुळतो: 'the' team members, एकापेक्षा जास्त, म्हणून: are.",
+   "wrong": {
+    "A": "'is' एकासाठी असतो, जसं the manager. पण जवळचे आहेत the team members: are.",
+    "C": "'was' एकासाठी असतो, आणि past मध्ये. जवळचे the team members आहेत, आणि गोष्ट आत्ताची आहे: are."
+   }
+  },
+  "56": {
+   "why": "'nearly all the people' (जवळजवळ सगळे लोक) साठी 'most people' म्हणा, 'of' आणि 'the' शिवाय.",
+   "wrong": {
+    "B": "'The most' तुलना करण्यासाठी असतो ('the most popular day'). 'जवळजवळ सगळे' साठी 'most' म्हणा.",
+    "C": "'Most of' नंतर 'the', 'my' किंवा 'these' हवा ('most of the people'). इथे फक्त 'most' म्हणा."
+   }
+  },
+  "57": {
+   "why": "'Song' एकासाठीचा word आहे, आणि आपण सगळ्या गाण्यांबद्दल बोलतोय, एकेक करून, म्हणून: 'every song'.",
+   "wrong": {
+    "A": "'All' नंतर एकापेक्षा जास्तचा word आणि are हवा: 'all the songs are hits'. song सोबत 'every' म्हणा.",
+    "C": "'Both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. Film मध्ये खूप गाणी आहेत."
+   }
+  },
+  "58": {
+   "why": "'Neither of' म्हणजे हाही नाही आणि तोही नाही, म्हणून 'I liked neither' सांगतो की दोन्हीपैकी एकही film आवडली नाही.",
+   "wrong": {
+    "B": "'either' चा अर्थ 'दोन्हीपैकी एकही नाही' तेव्हाच होतो जेव्हा not असतो ('I didn't like either').",
+    "C": "'both' म्हणजे दोन्ही films आवडल्या. हे तर उलट आहे."
+   }
+  },
+  "59": {
+   "why": "गाणं एक गोष्ट आहे, आणि तिने त्याचा प्रत्येक भाग गायला, म्हणून: 'the whole song'.",
+   "wrong": {
+    "B": "'all' song सारख्या एका गोष्टीच्या word च्या थेट आधी येत नाही. 'the whole song' म्हणा.",
+    "C": "'whole' च्या आधी 'the' हवा: 'the whole song'."
+   }
+  },
+  "60": {
+   "why": "'Each of' म्हणजे एकेक गाणं, म्हणून verb एकासाठीचा: Each of the songs has a dance.",
+   "wrong": {
+    "A": "'Each' बरोबर आहे: म्हणजे गाणी एकेक करून. Verb बघा.",
+    "B": "'songs' बरोबर आहे: 'each of the' नंतर एकापेक्षा जास्त हवेत. Verb बघा.",
+    "D": "'dance' बरोबर आहे: तोच प्रत्येक गाण्यात आहे. त्याच्या आधीचा verb बघा."
+   }
+  },
+  "61": {
+   "why": "'Both' सोबत 'and' येतो: 'both funny and moving'. Film मध्ये दोन्ही गोष्टी एकत्र आहेत.",
+   "wrong": {
+    "A": "'Both' ची जोडी 'and' आहे, 'as well as' नाही. 'both funny and moving' म्हणा.",
+    "C": "'either' ची जोडी 'or' आहे, आणि अर्थ दोघांपैकी फक्त एक. इथे जोडी 'and' ची आहे."
+   }
+  },
+  "62": {
+   "why": "किती वेळा होतं हे सांगायला संख्येसोबत 'every' वापरा: 'every two weeks'.",
+   "wrong": {
+    "B": "'each of' नंतर 'the', 'my' किंवा 'these' हवा. किती वेळा यासाठी 'every two weeks' म्हणा.",
+    "C": "'all two weeks' म्हणत नाहीत. किती वेळा यासाठी 'every two weeks' म्हणा."
+   }
+  },
+  "63": {
+   "why": "India सारख्या नावाच्या आधी 'the whole of' India म्हणा (किंवा 'all of' India).",
+   "wrong": {
+    "A": "'The whole' थेट India सारख्या नावाच्या आधी येत नाही. 'the whole of India' म्हणा.",
+    "B": "'Whole India' Indian English मध्ये खूप चालतं, पण standard English मध्ये 'the whole of' India."
+   }
+  },
+  "64": {
+   "why": "Formal लिखाणात 'neither of' म्हणजे हाही नाही आणि तोही नाही, म्हणून verb एकासाठीचा: is.",
+   "wrong": {
+    "A": "'are' रोजच्या बोलण्यात ऐकू येतो, पण formal review मध्ये एकासाठीचा verb: is.",
+    "C": "'be' इथे main verb होऊ शकत नाही. 'Neither of' सोबत is."
+   }
+  },
+  "65": {
+   "why": "तुमचे दोन हात आहेत, एकेक करून बघितले जातात, म्हणून 'each'. 'Every' तीन किंवा जास्तसाठी असतो.",
+   "wrong": {
+    "A": "'every' तीन किंवा जास्तसाठी असतो. दोन हातांसोबत 'each' म्हणा.",
+    "C": "'all' नंतर एकापेक्षा जास्तचा word हवा, आणि दोघांसाठी 'both hands' म्हणतो. इथे: 'each hand'."
+   }
+  },
+  "66": {
+   "why": "'Station' एकासाठीचा word आहे, आणि आपण सगळ्या stations बद्दल बोलतोय, एकेक करून, म्हणून: 'every small station'.",
+   "wrong": {
+    "B": "'all' नंतर एकापेक्षा जास्तचा word हवा: 'all the small stations'. station सोबत 'every' म्हणा.",
+    "C": "'both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. Train खूप stations वर थांबते."
+   }
+  },
+  "67": {
+   "why": "तुम्ही दोघांपैकी एक निवडू शकता, आणि जोडी 'or' ची आहे, म्हणून: 'either the bus or the train'.",
+   "wrong": {
+    "A": "'both' ची जोडी 'and' आहे, or नाही. आणि तुम्ही फक्त एकच घ्याल: 'either'.",
+    "B": "'neither' ची जोडी 'nor' आहे, म्हणजे तुम्ही कोणतंच घेऊ शकत नाही. इथे तसं नाहीये."
+   }
+  },
+  "68": {
+   "why": "'Every' सोबत एकासाठीचा word येतो: 'every day it rained'.",
+   "wrong": {
+    "A": "'stayed' बरोबर आहे: rained सारखा past आहे. 'every' नंतरचा word बघा.",
+    "B": "'week' बरोबर आहे: for a week किती वेळ ते सांगतो. 'every' नंतरचा word बघा.",
+    "C": "'every' बरोबर आहे: म्हणजे आठवड्याचा प्रत्येक दिवस. पुढचा word बघा."
+   }
+  },
+  "69": {
+   "why": "त्याच्यानंतर कोणताच noun नाही, म्हणून 'none' वापरतो: there were 'none' left म्हणजे एकही seat नाही.",
+   "wrong": {
+    "A": "'wanted' बरोबर आहे: were सारखा past आहे. शेवटाजवळ बघा.",
+    "B": "'window' बरोबर आहे: a window seat. 'left' च्या आधीचा word बघा.",
+    "D": "'left' बरोबर आहे: म्हणजे अजून उरलेलं. त्याच्या आधीचा word बघा."
+   }
+  },
+  "70": {
+   "why": "सर्वसाधारणपणे 'nearly all tourists' (जवळजवळ सगळे tourists) साठी 'most tourists' म्हणा, 'of' आणि 'the' शिवाय.",
+   "wrong": {
+    "A": "'Most of' नंतर 'the', 'my' किंवा 'these' हवा ('most of the tourists'). इथे फक्त 'most' म्हणा.",
+    "C": "'The most' तुलना करण्यासाठी असतो ('the most crowded'). 'जवळजवळ सगळे' साठी फक्त 'most' म्हणा."
+   }
+  },
+  "71": {
+   "why": "'A little' म्हणजे थोडं, एक positive गोष्ट, म्हणून अर्थ असा की अजून snack साठी पैसे आहेत.",
+   "wrong": {
+    "A": "'little' एकटा म्हणजे 'not much', एक काळजीची गोष्ट: जवळजवळ पैसे उरलेच नाहीत.",
+    "B": "'a few' मोजता येणाऱ्या गोष्टींसाठी असतो. Money हे एक प्रमाण आहे, म्हणून: 'a little'."
+   }
+  },
+  "72": {
+   "why": "'neither' ... 'nor' मध्ये verb जवळच्याशी जुळतो: my sister, एक व्यक्ती, म्हणून: has.",
+   "wrong": {
+    "A": "'have' my parents ला बसतो, पण जवळची आहे my sister, एक व्यक्ती: has.",
+    "C": "'having' इथे main verb होऊ शकत नाही. जवळच्या my sister सोबत has."
+   }
+  },
+  "73": {
+   "why": "'Day' एकासाठीचा word आहे, आणि हे पुन्हा पुन्हा होतं, म्हणून: 'every day'.",
+   "wrong": {
+    "B": "'all day' म्हणजे सकाळपासून रात्रीपर्यंत, रोज पुन्हा नाही. 'every day' म्हणा.",
+    "C": "'both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. इथे प्रत्येक दिवसाची गोष्ट आहे."
+   }
+  },
+  "74": {
+   "why": "cash सारख्या noun च्या आधी 'no' वापरा: I have no cash म्हणजे माझ्याकडे अजिबात नाही.",
+   "wrong": {
+    "A": "'none' एकटा येतो ('I have none') किंवा 'of' च्या आधी. Noun च्या आधी 'no' म्हणा.",
+    "C": "'not' थेट cash सारख्या noun च्या आधी येत नाही. 'no cash' म्हणा, किंवा not any cash."
+   }
+  },
+  "75": {
+   "why": "दोन बहिणी एकत्र, म्हणून 'both' आणि एकापेक्षा जास्तसाठीचा verb: Both my sisters have.",
+   "wrong": {
+    "A": "'has' एका व्यक्तीसाठी असतो. 'Both' my sisters म्हणजे दोन लोक, म्हणून: have.",
+    "C": "'The both' म्हणत नाहीत. 'Both' ने सुरुवात करा: Both my sisters."
+   }
+  },
+  "76": {
+   "why": "'Most of' नंतर 'the', 'my' किंवा 'these' हवा. फक्त people असेल तर 'of' काढा: Most people in my building...",
+   "wrong": {
+    "A": "'Most' बरोबर आहे: म्हणजे जवळजवळ सगळे. त्याच्या लगेच नंतरचा word बघा.",
+    "C": "'people' बरोबर आहे: म्हणजे एकापेक्षा जास्त लोक. त्याच्या आधीचा word बघा.",
+    "D": "'online' बरोबर आहे: ते कसं pay करतात ते सांगतो. सुरुवातीजवळ बघा."
+   }
+  },
+  "77": {
+   "why": "'Whole' हा my नंतर येतो, adjective सारखा: my 'whole' salary (किंवा all my salary).",
+   "wrong": {
+    "B": "'whole my' मध्ये words उलटे आहेत. My आधी येतो: my 'whole' salary.",
+    "C": "'the' आणि 'my' दोन्ही salary च्या आधी येऊ शकत नाहीत. my 'whole' salary म्हणा."
+   }
+  },
+  "78": {
+   "why": "जोडी 'nor' ची आहे, आणि shop cash पण घेत नाही आणि card पण नाही, म्हणून: 'neither cash nor cards'.",
+   "wrong": {
+    "A": "'either' ची जोडी 'or' आहे. 'nor' सोबत पहिला word 'neither' हवा.",
+    "B": "'both' ची जोडी 'and' आहे, आणि अर्थ होईल shop दोन्ही घेते. इथे एकही घेत नाही."
+   }
+  },
+  "79": {
+   "why": "'So high that' एक negative परिणाम दाखवतो: फार कमी लोक घेऊ शकले. ते म्हणजे 'few', 'a' शिवाय.",
+   "wrong": {
+    "B": "'a few' म्हणजे काही, एक positive गोष्ट. महाग किमतीचा परिणाम negative आहे: 'few'.",
+    "C": "'a little' मोजता न येणाऱ्या गोष्टींसाठी असतो. People मोजता येतात, म्हणून 'few' किंवा 'a few'."
+   }
+  },
+  "80": {
+   "why": "दोन shops आहेत, एकेक करून, म्हणून 'each of' म्हणतो. 'Every' आणि all तीन किंवा जास्तसाठी असतात.",
+   "wrong": {
+    "A": "'Every' थेट 'of' च्या आधी येत नाही, आणि तीन किंवा जास्तसाठी असतो. 'each of' म्हणा.",
+    "B": "'All' तीन किंवा जास्तसाठी असतो. दोन shops एकेक करून बघायच्या असतील तर 'each of' म्हणा."
+   }
+  },
+  "81": {
+   "why": "'Morning' एकासाठीचा word आहे, आणि ही रोजची सवय आहे, म्हणून: 'every morning'.",
+   "wrong": {
+    "A": "'all morning' म्हणजे सकाळपासून दुपारपर्यंत, रोज पुन्हा नाही. 'every morning' म्हणा.",
+    "C": "'both' दोघांसाठी असतो, एकापेक्षा जास्तच्या word सोबत. इथे प्रत्येक सकाळची गोष्ट आहे."
+   }
+  },
+  "82": {
+   "why": "शरीराच्या दोन बाजू आहेत, एकेक करून, म्हणून 'each'. 'Every' तीन किंवा जास्तसाठी असतो.",
+   "wrong": {
+    "B": "'every' तीन किंवा जास्तसाठी असतो. दोन sides सोबत 'each' म्हणा.",
+    "C": "'all' नंतर एकापेक्षा जास्तचा word हवा, आणि दोघांसाठी 'both sides' म्हणतो. इथे: 'each side'."
+   }
+  },
+  "83": {
+   "why": "'Neither' सोबत 'nor' येतो: ते smoke पण करत नाहीत आणि drink पण नाही.",
+   "wrong": {
+    "A": "'or' 'either' सोबत येतो. काळजीपूर्वक लिहिलेल्या English मध्ये 'neither' सोबत 'nor'.",
+    "B": "'nor' 'neither' सोबत येतो, 'either' सोबत नाही. 'neither' ... 'nor' म्हणा."
+   }
+  },
+  "84": {
+   "why": "पूर्ण दिवसासाठी 'all day' म्हणतो (किंवा 'the whole' day), all नंतर 'the' नाही.",
+   "wrong": {
+    "A": "'felt' बरोबर आहे: yesterday सारखा past आहे. वाक्याचा शेवट बघा.",
+    "B": "'stayed' बरोबर आहे: yesterday सारखा past आहे. 'bed' नंतरचे words बघा.",
+    "C": "'bed' बरोबर आहे: in bed कुठे ते सांगतो. त्याच्या नंतरचे words बघा."
+   }
+  },
+  "85": {
+   "why": "Blank नंतर कोणताच noun नाही, म्हणून 'none' वापरतो: there was 'none' म्हणजे अजिबात fruit नव्हतं.",
+   "wrong": {
+    "A": "'no' नंतर लगेच noun हवा ('no fruit'). Noun नसेल तर 'none' म्हणा.",
+    "C": "'not' fruit च्या जागी येऊ शकत नाही. 'none' म्हणा, किंवा not any."
+   }
+  },
+  "86": {
+   "why": "'Both' सोबत 'and' येतो: 'both the body and the mind'. दोन्ही गोष्टी एकत्र.",
+   "wrong": {
+    "B": "'Both' ची जोडी 'and' आहे, 'as well as' नाही. 'both the body and the mind' म्हणा.",
+    "C": "'the both' म्हणत नाहीत. 'both the body and the mind' म्हणा."
+   }
+  },
+  "87": {
+   "why": "'Few', 'a' शिवाय, म्हणजे 'not many', एक negative गोष्ट, म्हणून अर्थ असा की जवळजवळ कोणीच junk food खात नाही.",
+   "wrong": {
+    "A": "'A few' म्हणजे काही, एक positive गोष्ट: थोडे लोक खातात.",
+    "B": "'A little' मोजता न येणाऱ्या गोष्टींसाठी असतो. People मोजता येतात, म्हणून 'few' किंवा 'a few'."
+   }
+  },
+  "88": {
+   "why": "'Each of' म्हणजे एकेक exercise, म्हणून verb एकासाठीचा: works.",
+   "wrong": {
+    "A": "'work' एकापेक्षा जास्तसाठी असतो. 'Each of the exercises' म्हणजे एकेक करून: works.",
+    "C": "'working' एकटा main verb होऊ शकत नाही. 'Each of' सोबत एकासाठीचा verb: works."
+   }
+  },
+  "89": {
+   "why": "Farmer आणि has एकासाठी आहेत, म्हणून 'every' हवा: Every farmer in our village has a Kisan credit card.",
+   "wrong": {
+    "B": "'farmer' has ला बसतो, एकेक व्यक्ती. त्याच्या आधीचा word बघा.",
+    "C": "'village' बरोबर आहे: farmers कुठे राहतात ते सांगतो. पहिला word बघा.",
+    "D": "'card' बरोबर आहे: तेच प्रत्येक farmer कडे आहे. पहिला word बघा."
+   }
+  },
+  "90": {
+   "why": "गाडीच्या दोन बाजू आहेत, एकेक करून बघितल्या जातात, म्हणून 'each'. 'Every' तीन किंवा जास्तसाठी असतो.",
+   "wrong": {
+    "A": "'every' तीन किंवा जास्तसाठी असतो. दोन sides सोबत 'each' म्हणा.",
+    "B": "'all' नंतर एकापेक्षा जास्तचा word हवा, आणि दोघांसाठी 'both sides' म्हणतो. इथे: 'each side'."
+   }
+  },
+  "91": {
+   "why": "rain सारख्या noun च्या आधी 'no' वापरा: there was no rain म्हणजे अजिबात पाऊस नाही.",
+   "wrong": {
+    "A": "'none' एकटा येतो किंवा 'of' च्या आधी. rain सारख्या noun च्या आधी 'no' म्हणा.",
+    "C": "'not' इथे थेट rain च्या आधी येत नाही. 'no rain' म्हणा, किंवा not any rain."
+   }
+  },
+  "92": {
+   "why": "'Whole' एका गोष्टीसाठी असतो ('the whole village'). people सारख्या एकापेक्षा जास्तसाठी 'all' म्हणा: All the people came.",
+   "wrong": {
+    "B": "'people' बरोबर आहे: म्हणजे एकापेक्षा जास्त लोक. त्याच्या आधीचा word बघा.",
+    "C": "'village' बरोबर आहे: कोणते लोक ते सांगतो. 'people' च्या आधीचा word बघा.",
+    "D": "'fair' बरोबर आहे: तिथेच ते गेले. 'people' च्या आधीचा word बघा."
+   }
+  },
+  "93": {
+   "why": "तुम्ही दोन्ही पिकं एकत्र घेता, आणि जोडी 'and' ची आहे, म्हणून: 'both rice and wheat'.",
+   "wrong": {
+    "A": "'either' ची जोडी 'or' आहे, आणि अर्थ दोघांपैकी फक्त एक. इथे जोडी 'and' ची आहे.",
+    "B": "'as well as' ने 'and' ची जोडी सुरू होत नाही. 'both rice and wheat' म्हणा."
+   }
+  },
+  "94": {
+   "why": "'Most of' नंतर 'the', 'my' किंवा 'these' हवा: 'most of the farmers'. (किंवा फक्त: 'most' farmers.)",
+   "wrong": {
+    "A": "'Most of farmers' मध्ये the नाही. 'most of the farmers' म्हणा, किंवा 'most farmers'.",
+    "C": "'The most' तुलना करण्यासाठी असतो ('the most sugarcane'). 'जवळजवळ सगळे' साठी 'most of the' म्हणा."
+   }
+  },
+  "95": {
+   "why": "प्रत्येक गाय, एकेक करून, हे सांगायला 'every one of our twelve cows' म्हणा.",
+   "wrong": {
+    "A": "'all one' म्हणत नाहीत. 'all twelve cows' म्हणा, किंवा 'every one of them'.",
+    "B": "'each of one' म्हणत नाहीत. 'every one of' म्हणा, किंवा 'each one of'."
+   }
+  },
+  "96": {
+   "why": "'Little', 'a' शिवाय, म्हणजे 'not much', एक काळजीची गोष्ट, म्हणून अर्थ असा की जवळजवळ पाणीच नाही.",
+   "wrong": {
+    "A": "'a little' म्हणजे थोडं, जरा आशेची गोष्ट: अजून थोडं पाणी आहे.",
+    "C": "'a few' मोजता येणाऱ्या गोष्टींसाठी असतो. पाणी हे एक प्रमाण आहे, म्हणून 'little' किंवा 'a little'."
+   }
+  }
+ }
+}

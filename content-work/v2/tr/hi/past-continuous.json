@@ -1,0 +1,838 @@
+{
+ "title": "अपूर्ण भूतकाल",
+ "lesson": {
+  "1": "Past continuous उन कामों के लिए है जो past में किसी समय चल रहे थे: शुरू हो चुके थे, पर अभी ख़त्म नहीं हुए थे। At 9 last night, I was watching TV का मतलब: 9 बजे मैं TV देख ही रहा था।",
+  "2": "पहले 'was' या 'were' बोलिए, फिर verb के साथ '-ing'. 'I', 'he', 'she', 'it' या एक व्यक्ति के साथ 'was' (Riya 'was' cooking)। You, 'we', 'they' या एक से ज़्यादा के साथ 'were' (The boys 'were' playing)। You के साथ हमेशा 'were', चाहे एक ही व्यक्ति हो। 'not' के लिए 'wasn't' या 'weren't' बोलिए। सवाल पूछने के लिए was या were पहले रखिए: Were 'you' sleeping?",
+  "3": "I, he, she, it या Riya के साथ was, फिर cooking, reading, sleeping जैसा -ing वाला verb: At 8 last night, Riya was cooking dinner.",
+  "4": "you, we, they या the boys के साथ were, फिर playing, waiting, studying जैसा -ing वाला verb: We were studying at 10 last night.",
+  "5": "अक्सर एक लंबा काम किसी छोटे काम से बीच में कट जाता है। लंबे काम के लिए 'was' या 'were' और '-ing' form, छोटे काम के लिए past form ('rang', 'came', 'went')। छोटे काम से पहले 'when' लगाइए: I was cooking when the phone rang.",
+  "6": "लंबे काम से पहले 'while' लगाइए, ख़ासकर जब एक ही समय पर चल रहे दो लंबे काम जोड़ने हों: While Riya was reading, Arjun was singing. 'During' किसी चीज़ से पहले आता है, पूरे काम से पहले नहीं: 'during the match'.",
+  "7": "लंबा काम was या were के साथ (cooking, walking), फिर when, फिर छोटा काम past form में (rang, came, started): We were walking home when it started to rain.",
+  "8": "कल रात 8 बजे हम मैच देख रहे थे।",
+  "9": "जब अर्जुन की माँ ने फ़ोन किया, तब वह सो रहा था।",
+  "10": "जब रिया चाय बना रही थी, तब उसका भाई कमरा साफ़ कर रहा था।",
+  "11": "जब लाइट गई, क्या तुम पढ़ रहे थे?",
+  "12": "हिंदी 'padh rahe the' में 'the' होता है, इसलिए 'was' या 'were' मत छोड़िए, और '-ing' भी मत छोड़िए। 'We were studying' कहिए, 'We studying' या 'We were study' नहीं। और 'you' के साथ 'were' लगाइए: 'You were sleeping', 'You was sleeping' नहीं।",
+  "13": "'know', 'like', 'want', 'need' और 'have' (जब मतलब हो 'पास होना') जैसे words हालत बताते हैं, काम नहीं, इसलिए इनके साथ '-ing' नहीं लगता। 'I knew the answer' कहिए, 'I was knowing the answer' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'At 9 p.m. yesterday' past का एक पल है, और 'I' के साथ 'was' लगता है: I was watching.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' के लिए है। 'I' के साथ 'was' लगाइए: 'was watching'.",
+    "C": "'am watching' का मतलब है अभी। 'Yesterday' इसे past में ले जाता है, इसलिए 'was'.",
+    "D": "'watching' I के बाद अकेला नहीं आ सकता। पहले 'was' चाहिए: 'was watching'."
+   }
+  },
+  "2": {
+   "why": "बारिश शुरू हुई तब खेल चल रहा था, और 'they' के साथ 'were' लगता है: they were playing.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' के लिए है। They एक से ज़्यादा हैं, इसलिए 'were'.",
+    "C": "'are playing' का मतलब है अभी। 'Started' बताता है कि यह past की बात है।",
+    "D": "'play' अभी की आदतों के लिए है। खेल past के एक पल पर चल रहा था: 'were playing'."
+   }
+  },
+  "3": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was writing'.",
+   "wrong": {
+    "A": "'write' simple form है। 'was' के बाद '-ing' form लगाइए: 'writing'.",
+    "B": "'wrote' पहले से past है। 'was' past दिखा देता है, इसलिए '-ing' form: 'writing'.",
+    "D": "'written' 'has' या 'had' के बाद आता है ('had written')। 'was' के बाद 'writing' लगाइए।"
+   }
+  },
+  "4": {
+   "why": "फ़ोन एक छोटे पल में बजा और cooking बीच में रुक गई, इसलिए उसके पहले 'when' लगता है।",
+   "wrong": {
+    "A": "'while' लंबे चलते काम के साथ आता है (while I was cooking)। फ़ोन बजना छोटा काम है।",
+    "C": "'during' किसी चीज़ से पहले आता है, जैसे 'during dinner', 'the phone rang' से पहले नहीं।"
+   }
+  },
+  "5": {
+   "why": "दो लंबे काम एक ही समय पर चल रहे थे, इसलिए उन्हें 'while' से जोड़ते हैं।",
+   "wrong": {
+    "A": "'During' किसी चीज़ से पहले आता है, जैसे 'during the holidays', 'Riya was reading' से पहले नहीं।",
+    "C": "'Meanwhile' full stop के बाद नया sentence शुरू करता है। यह ऐसे दो हिस्सों को नहीं जोड़ सकता।"
+   }
+  },
+  "6": {
+   "why": "Past में 'you' के साथ हमेशा 'were' लगता है, चाहे एक ही व्यक्ति हो: you were sleeping.",
+   "wrong": {
+    "B": "'was' 'I', 'he', 'she', 'it' के लिए है। 'You' के साथ, एक व्यक्ति हो तब भी, 'were'.",
+    "C": "'is' 'he', 'she', 'it' के लिए है और अभी की बात करता है। Past में 'you' के साथ 'were'.",
+    "D": "'are' अभी की बात करता है। 'I called' इसे past में ले जाता है: 'were'."
+   }
+  },
+  "7": {
+   "why": "'Last night' past है, और सवाल है कि क्या चल रहा था, इसलिए 'you' से पहले 'were' आता है।",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' के लिए है। 'You' के साथ 'were' लगाइए।",
+    "B": "'did' simple form के साथ आता है (What did you do?)। 'doing' के साथ 'were' लगाइए।",
+    "D": "'are' अभी के बारे में पूछता है। 'Last night' past है, इसलिए 'were'."
+   }
+  },
+  "8": {
+   "why": "'We' एक से ज़्यादा लोग हैं, इसलिए 'were', और verb पर '-ing': 'were going'.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।",
+    "C": "'were go' में '-ing' नहीं है। 'were' के बाद 'going' कहिए।",
+    "D": "'We going' में 'were' नहीं है। हिंदी 'ja rahe the' में 'the' है; English में 'were' चाहिए।"
+   }
+  },
+  "9": {
+   "why": "The students एक से ज़्यादा हैं, इसलिए 'were', फिर '-ing' form: 'were writing'.",
+   "wrong": {
+    "A": "'was' एक व्यक्ति के लिए है। The students कई हैं, इसलिए 'were'.",
+    "B": "'were write' में '-ing' नहीं है। 'were' के बाद 'writing' कहिए।",
+    "C": "'The students writing' में 'were' नहीं है। '-ing' form से पहले 'were' चाहिए।"
+   }
+  },
+  "10": {
+   "why": "Arjun एक व्यक्ति ('he') है, इसलिए 'were' नहीं, 'was': Arjun was sleeping.",
+   "wrong": {
+    "A": "'Arjun' ठीक है: वही सो रहा है। उसके नाम के बाद वाला word देखिए।",
+    "C": "'sleeping' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'arrived' ठीक है: मेहमान एक छोटे पल में आए। 'were' को देखिए।"
+   }
+  },
+  "11": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was walking'.",
+   "wrong": {
+    "A": "'I' ठीक है: यही पैदल जा रहा था। 'was' के बाद वाला verb देखिए।",
+    "B": "'was' 'I' के साथ सही है। गड़बड़ उसके बाद वाले word में है।",
+    "D": "'saw' ठीक है: देखना एक छोटे पल में हुआ। 'walk' को देखिए।"
+   }
+  },
+  "12": {
+   "why": "'were' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'were studying'.",
+   "wrong": {
+    "A": "'lights' ठीक है: यही बंद हुई थीं। sentence का आख़िरी हिस्सा देखिए।",
+    "B": "'went' ठीक है: लाइट एक छोटे पल में गई। 'study' को देखिए।",
+    "C": "'were' 'we' के साथ सही है। गड़बड़ उसके बाद वाले word में है।"
+   }
+  },
+  "13": {
+   "why": "'Ja raha tha' यानी काम चल रहा था, इसलिए 'was going'; 'shuru ho gayi' छोटा काम है, इसलिए 'started'.",
+   "wrong": {
+    "A": "इसका मतलब है कि जब आप गए, बारिश पहले से हो रही थी। हिंदी में बारिश रास्ते में शुरू होती है।",
+    "C": "'is raining' अभी की बात है। पूरी कहानी past में है।",
+    "D": "'was start' साथ नहीं आ सकते, और 'go' अभी की बात है। started और 'was going' कहिए।"
+   }
+  },
+  "14": {
+   "why": "'Padh rahe the' का मतलब है उस past के पल पर काम चल रहा था, इसलिए 'were studying'.",
+   "wrong": {
+    "A": "'are studying' का मतलब है अभी। 'Yesterday' के साथ past चाहिए: 'were studying'.",
+    "B": "'studied' सिर्फ़ बताता है कि काम हुआ। 'Padh rahe the' मतलब 6 बजे चल रहा था।",
+    "D": "'have been studying' अभी तक पहुँचता है। 'Yesterday' ख़त्म हो चुका समय है।"
+   }
+  },
+  "15": {
+   "why": "Dinner लंबा काम था, इसलिए 'was having'; bell छोटा था, इसलिए 'rang', past form.",
+   "wrong": {
+    "B": "'was ring' साथ नहीं आ सकते। छोटे काम के लिए past form: 'rang'.",
+    "C": "'the doorbell ringing' में कोई असली verb नहीं है। छोटे काम को 'rang' चाहिए।",
+    "D": "'am having' मतलब अभी, पर 'rang' past है। दोनों को past में रखिए: 'was having'."
+   }
+  },
+  "16": {
+   "why": "'At 7 last night' past का एक पल है, और Amma एक व्यक्ति हैं, इसलिए 'was cooking'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' के लिए है। Amma एक व्यक्ति हैं, इसलिए 'was'.",
+    "C": "'is cooking' मतलब अभी। 'Last night' इसे past में ले जाता है।"
+   }
+  },
+  "17": {
+   "why": "My brothers एक से ज़्यादा हैं, और यह past में चल रहा था, इसलिए 'were chopping'.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' के लिए है। My brothers एक से ज़्यादा हैं: 'were'.",
+    "C": "'are' अभी की बात है। 'I entered' कहानी को past में रखता है।"
+   }
+  },
+  "18": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was making'.",
+   "wrong": {
+    "A": "'made' पहले से past है। 'was' past दिखा देता है, इसलिए '-ing' form: 'making'.",
+    "B": "'make' simple form है। 'was' के बाद '-ing' form लगाइए: 'making'."
+   }
+  },
+  "19": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was whistling'.",
+   "wrong": {
+    "A": "'cooker' ठीक है: वही सीटी दे रहा था। verb को देखिए।",
+    "B": "'was' एक चीज़, यानी cooker, के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'came' ठीक है: Imran एक छोटे पल में घर आया। 'whistle' को देखिए।"
+   }
+  },
+  "20": {
+   "why": "लाइट एक छोटे पल में गई और लड्डू बनाना बीच में रुक गया, इसलिए उसके पहले 'when'.",
+   "wrong": {
+    "B": "'while' लंबे काम से पहले आता है (while we were making)। लाइट जाना छोटा काम है।",
+    "C": "'during' किसी चीज़ से पहले आता है, जैसे 'during Diwali', 'the lights went off' से पहले नहीं।"
+   }
+  },
+  "21": {
+   "why": "Papa एक व्यक्ति हैं, इसलिए 'was', और '-ing' form बताता है कि काम चल रहा था: 'was frying'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' के लिए है। Papa एक व्यक्ति हैं, इसलिए 'was'.",
+    "B": "'was fry' में '-ing' नहीं है। 'was' के बाद 'frying' कहिए।",
+    "C": "'Papa frying' में 'was' नहीं है। '-ing' form से पहले 'was' चाहिए।"
+   }
+  },
+  "22": {
+   "why": "'Was cooking' दिखाता है कि काम बीच में चल रहा था, यानी बिरयानी अभी तैयार नहीं थी।",
+   "wrong": {
+    "A": "'cooked ... when the guests arrived' का मतलब है कि उसने मेहमानों के आने के बाद बनाना शुरू किया।",
+    "C": "'had cooked' का मतलब है कि मेहमानों के आने से पहले खाना बन चुका था।"
+   }
+  },
+  "23": {
+   "why": "'Like' एक feeling है, चलता हुआ काम नहीं, इसलिए '-ing' नहीं लगता। Past form लगाइए: 'liked'.",
+   "wrong": {
+    "B": "'like' एक feeling है, चलता हुआ काम नहीं, इसलिए 'was liking' नहीं कहते।",
+    "C": "'were' 'you', 'we', 'they' के लिए है, और 'like' के साथ वैसे भी '-ing' नहीं लगता। 'liked' कहिए।"
+   }
+  },
+  "24": {
+   "why": "बैटरी ख़त्म हुई तब update चल रहा था, और my phone एक चीज़ है, इसलिए 'was updating'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' या एक से ज़्यादा के लिए है। My phone एक चीज़ है।",
+    "C": "'is' अभी की बात है। 'Died' कहानी को past में रखता है।"
+   }
+  },
+  "25": {
+   "why": "'At 10 last night' past का पल है, और Ananya और Kabir दो लोग हैं, इसलिए 'were building'.",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। Ananya और Kabir दो हैं, इसलिए 'were'.",
+    "C": "'are building' मतलब अभी। 'Last night' के साथ past चाहिए।"
+   }
+  },
+  "26": {
+   "why": "Tenzin एक व्यक्ति ('he') है, इसलिए 'were' नहीं, 'was': Tenzin was watching.",
+   "wrong": {
+    "A": "'Tenzin' ठीक है: वही video देख रहा है। उसके नाम के बाद वाला word देखिए।",
+    "C": "'watching' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'called' ठीक है: फ़ोन एक छोटे पल में आया। 'were' को देखिए।"
+   }
+  },
+  "27": {
+   "why": "दो लंबे काम एक ही समय पर चल रहे थे, इसलिए उन्हें 'while' से जोड़ते हैं।",
+   "wrong": {
+    "A": "'During' किसी चीज़ से पहले आता है, जैसे 'during the class', 'the AI tool was writing' से पहले नहीं।",
+    "B": "'Meanwhile' नया sentence शुरू करता है। यह 'while' की तरह दो हिस्सों को नहीं जोड़ता।"
+   }
+  },
+  "28": {
+   "why": "सवाल है कि past के एक पल पर क्या चल रहा था, और 'you' के साथ हमेशा 'were': Were you using?",
+   "wrong": {
+    "A": "'Was' 'I', 'he', 'she', 'it' के लिए है। 'You' के साथ 'Were' लगाइए।",
+    "C": "'Did' simple form के साथ आता है (Did you use?)। 'using' के साथ 'Were' से पूछिए।"
+   }
+  },
+  "29": {
+   "why": "The robot एक चीज़ है, इसलिए 'not' के साथ 'wasn't', और verb पर '-ing': 'wasn't moving'.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' के लिए है। The robot एक चीज़ है: 'wasn't'.",
+    "B": "'wasn't move' में '-ing' नहीं है। 'wasn't' के बाद 'moving' कहिए।",
+    "C": "'not moving' से पहले 'wasn't' चाहिए। 'Not' यहाँ अकेला काम नहीं कर सकता।"
+   }
+  },
+  "30": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was downloading'.",
+   "wrong": {
+    "A": "'While' ठीक है: यह लंबा काम शुरू करता है। 'was' के बाद वाला verb देखिए।",
+    "B": "'was' 'I' के साथ सही है। गड़बड़ उसके बाद वाले word में है।",
+    "D": "'stopped' ठीक है: Wi-Fi एक छोटे पल में बंद हुआ। 'download' को देखिए।"
+   }
+  },
+  "31": {
+   "why": "'Was charging' लंबा काम है, और 'went off' छोटा काम है जिसने उसे बीच में रोका।",
+   "wrong": {
+    "B": "'charged ... and then' दो काम एक के बाद एक दिखाता है, एक दूसरे को बीच में नहीं रोकता।",
+    "C": "यह एक ही समय पर चल रहे दो लंबे काम दिखाता है। कोई किसी को नहीं रोकता।"
+   }
+  },
+  "32": {
+   "why": "आपका नाम बुलाया गया तब इंतज़ार चल रहा था, और 'I' के साथ 'was': 'was waiting'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' के लिए है। 'I' के साथ 'was' लगाइए।",
+    "C": "'am waiting' मतलब अभी। 'Called' इसे past में ले जाता है।"
+   }
+  },
+  "33": {
+   "why": "'were' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'were checking'.",
+   "wrong": {
+    "A": "'check' simple form है। 'were' के बाद 'checking' लगाइए।",
+    "B": "'checked' पहले से past है। 'were' past दिखा देता है, इसलिए 'checking'."
+   }
+  },
+  "34": {
+   "why": "सवाल past के एक समय के बारे में है, और 'you' के साथ 'were' लगता है: What were you doing?",
+   "wrong": {
+    "B": "'was' 'I', 'he', 'she', 'it' के लिए है। 'You' के साथ 'were' लगाइए।",
+    "C": "'are' अभी के बारे में पूछता है। 'Before you joined' past है।"
+   }
+  },
+  "35": {
+   "why": "'I was speaking' जैसे पूरे काम से पहले 'while' लगता है। 'During' किसी चीज़ से पहले आता है: 'during the interview'.",
+   "wrong": {
+    "B": "'speaking' ठीक है: 'was speaking' लंबा काम दिखाता है। पहला word देखिए।",
+    "C": "'member' ठीक है: एक panel member के साथ 'was' आता है। पहला word देखिए।",
+    "D": "'taking' ठीक है: 'was taking' दिखाता है कि क्या चल रहा था। पहला word देखिए।"
+   }
+  },
+  "36": {
+   "why": "She एक व्यक्ति है, इसलिए लंबा काम 'was answering' है, और छोटा काम 'went off'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' के लिए है। She एक व्यक्ति है: 'was'.",
+    "C": "'was answer' में '-ing' नहीं है। 'was' के बाद 'answering' कहिए।",
+    "D": "'She answering' में 'was' नहीं है। '-ing' form से पहले 'was' चाहिए।"
+   }
+  },
+  "37": {
+   "why": "'We' एक से ज़्यादा हैं, और alarm बजा तब discussion चल रहा था, इसलिए 'were having'.",
+   "wrong": {
+    "A": "'were have' में '-ing' नहीं है। 'were' के बाद 'having' लगाइए।",
+    "B": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।"
+   }
+  },
+  "38": {
+   "why": "'Know' दिमाग़ में जो है उसके बारे में है, एक हालत, चलता हुआ काम नहीं, इसलिए past form: 'knew'.",
+   "wrong": {
+    "A": "'know' एक हालत है, चलता हुआ काम नहीं, इसलिए 'was knowing' नहीं कहते।",
+    "C": "'were' 'you', 'we', 'they' के लिए है, और 'know' के साथ वैसे भी '-ing' नहीं लगता। 'knew' कहिए।"
+   }
+  },
+  "39": {
+   "why": "दो काम साथ-साथ चल रहे थे, इसलिए दोनों में 'was' और '-ing' form: 'was reading', 'was waiting'.",
+   "wrong": {
+    "A": "'I waiting' में 'was' नहीं है। हर लंबे काम को 'was' या 'were' चाहिए।",
+    "B": "'The interviewer reading' में '-ing' form से पहले 'was' नहीं है।",
+    "C": "'were' एक से ज़्यादा के लिए है। The interviewer एक व्यक्ति है: 'was'."
+   }
+  },
+  "40": {
+   "why": "'At 6 a.m. yesterday' past का पल है, और scientists कई हैं, इसलिए 'were watching'.",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। Scientists कई हैं, इसलिए 'were'.",
+    "C": "'are watching' मतलब अभी। 'Yesterday' के साथ past चाहिए।"
+   }
+  },
+  "41": {
+   "why": "Balloon ऊपर गया तब बारिश चल रही थी, और 'it' के साथ 'was': it was raining.",
+   "wrong": {
+    "A": "'is raining' मतलब अभी। 'Went up' इसे past में ले जाता है।",
+    "C": "'were' 'you', 'we', 'they' के लिए है। 'It' के साथ 'was' लगता है।"
+   }
+  },
+  "42": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was studying'.",
+   "wrong": {
+    "B": "'study' simple form है। 'was' के बाद 'studying' लगाइए।",
+    "C": "'studied' पहले से past है। 'was' past दिखा देता है, इसलिए 'studying'."
+   }
+  },
+  "43": {
+   "why": "The teacher एक व्यक्ति है, इसलिए 'were' नहीं, 'was': the teacher was watching.",
+   "wrong": {
+    "A": "'While' ठीक है: यह दो लंबे काम जोड़ता है। दूसरा हिस्सा देखिए।",
+    "B": "'mixing' ठीक है: 'was mixing' बताता है कि Joseph क्या कर रहा था। teacher वाला हिस्सा देखिए।",
+    "D": "'watching' ठीक है: '-ing' form सही है। उसके पहले वाला word देखिए।"
+   }
+  },
+  "44": {
+   "why": "The sky एक चीज़ है, और वह धीरे-धीरे बदल रहा था, इसलिए 'was getting': '-ing' form दिखाता है कि यह चल रहा था।",
+   "wrong": {
+    "A": "'getting' अकेला verb का काम नहीं कर सकता। पहले 'was' चाहिए: 'was getting'.",
+    "B": "'were' एक से ज़्यादा के लिए है। The sky एक चीज़ है: 'was'."
+   }
+  },
+  "45": {
+   "why": "The plants एक से ज़्यादा हैं, इसलिए सवाल 'Were' से शुरू होता है, फिर '-ing' form: 'growing'.",
+   "wrong": {
+    "A": "'Was' एक चीज़ के लिए है। The plants कई हैं: 'Were'.",
+    "C": "'grow' में '-ing' नहीं है। 'Were the plants' के बाद 'growing' कहिए।"
+   }
+  },
+  "46": {
+   "why": "'Everyone' का मतलब है हर एक व्यक्ति, इसलिए यह 'he' या 'she' की तरह चलता है और 'was' लेता है: 'was talking'.",
+   "wrong": {
+    "B": "'were' एक से ज़्यादा के लिए है, पर 'everyone' एक व्यक्ति की तरह चलता है: 'was'.",
+    "C": "'talking' अकेला verb का काम नहीं कर सकता। पहले 'was' चाहिए।"
+   }
+  },
+  "47": {
+   "why": "'We' एक से ज़्यादा हैं, इसलिए 'was' नहीं, 'were': while we were looking.",
+   "wrong": {
+    "A": "'While' ठीक है: यह लंबा काम शुरू करता है। 'we' के बाद वाला word देखिए।",
+    "C": "'looking' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'flashed' ठीक है: टूटता तारा छोटा काम था। 'was' को देखिए।"
+   }
+  },
+  "48": {
+   "why": "Coach ने बुलाया तब Rohan batting के बीच में था, और वह एक व्यक्ति है: 'was batting'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' के लिए है। Rohan एक व्यक्ति है: 'was'.",
+    "C": "'is batting' मतलब अभी। 'Called' इसे past में ले जाता है।"
+   }
+  },
+  "49": {
+   "why": "'were' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'were shouting'.",
+   "wrong": {
+    "B": "'shout' simple form है। 'were' के बाद 'shouting' लगाइए।",
+    "C": "'shouted' पहले से past है। 'were' past दिखा देता है, इसलिए 'shouting'."
+   }
+  },
+  "50": {
+   "why": "'We' एक से ज़्यादा हैं, और खिड़की टूटी तब खेल चल रहा था, इसलिए 'were playing'.",
+   "wrong": {
+    "A": "'are playing' मतलब अभी। 'Broke' इसे past में ले जाता है।",
+    "B": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।"
+   }
+  },
+  "51": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was running'.",
+   "wrong": {
+    "A": "'bowler' ठीक है: वही दौड़ता हुआ आ रहा है। verb को देखिए।",
+    "B": "'was' एक bowler के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'started' ठीक है: बारिश एक पल में शुरू हुई। 'run' को देखिए।"
+   }
+  },
+  "52": {
+   "why": "दो लंबे काम एक ही समय पर चल रहे थे, इसलिए उन्हें 'while' से जोड़ते हैं।",
+   "wrong": {
+    "B": "'During' किसी चीज़ से पहले आता है, जैसे 'during the match', 'the openers were batting' से पहले नहीं।",
+    "C": "'Meanwhile' नया sentence शुरू करता है। यह 'while' की तरह दो हिस्सों को नहीं जोड़ता।"
+   }
+  },
+  "53": {
+   "why": "The umpire एक व्यक्ति है, इसलिए 'not' के साथ 'wasn't', फिर '-ing' form: 'wasn't looking'.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' के लिए है। The umpire एक व्यक्ति है: 'wasn't'.",
+    "B": "'wasn't look' में '-ing' नहीं है। 'wasn't' के बाद 'looking' कहिए।",
+    "C": "'not looking' से पहले 'wasn't' चाहिए। 'Not' यहाँ अकेला काम नहीं कर सकता।"
+   }
+  },
+  "54": {
+   "why": "Stumps पर लगना एक छोटे पल में हुआ और run को बीच में रोका, इसलिए past form: 'hit'.",
+   "wrong": {
+    "A": "'was hitting' लंबा काम दिखाता है। Stumps उड़ाना जल्दी होता है, इसलिए 'hit'.",
+    "C": "'hitting' अकेला verb का काम नहीं कर सकता। छोटे काम को 'hit' चाहिए।"
+   }
+  },
+  "55": {
+   "why": "'Was going on' दिखाता है कि match पहले से चल रहा था, और 'started raining' बीच का छोटा काम है।",
+   "wrong": {
+    "A": "'rained when the match started' का मतलब है बारिश ठीक शुरू में आई।",
+    "C": "'started after it rained' का मतलब है बारिश पहले आई, match से पहले।"
+   }
+  },
+  "56": {
+   "why": "'At midnight last night' past का पल है, और the boys एक से ज़्यादा हैं, इसलिए 'were studying'.",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। The boys कई हैं, इसलिए 'were'.",
+    "C": "'are studying' मतलब अभी। 'Last night' के साथ past चाहिए।"
+   }
+  },
+  "57": {
+   "why": "दोस्त आए तब Sana खाने के बीच में थी, और वह एक व्यक्ति है: 'was eating'.",
+   "wrong": {
+    "A": "'eating' अकेला verb का काम नहीं कर सकता। पहले 'was' चाहिए: 'was eating'.",
+    "C": "'were' 'you', 'we', 'they' के लिए है। Sana एक व्यक्ति है: 'was'."
+   }
+  },
+  "58": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was explaining'.",
+   "wrong": {
+    "A": "'professor' ठीक है: यही समझा रहे थे। verb को देखिए।",
+    "B": "'was' एक professor के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'rang' ठीक है: फ़ोन एक छोटे पल में बजा। 'explain' को देखिए।"
+   }
+  },
+  "59": {
+   "why": "Harpreet एक व्यक्ति है, इसलिए 'not' के साथ 'wasn't', फिर '-ing' form: 'wasn't paying'.",
+   "wrong": {
+    "B": "'weren't' 'you', 'we', 'they' के लिए है। Harpreet एक व्यक्ति है: 'wasn't'.",
+    "C": "'didn't' simple form के साथ आता है ('didn't pay'), 'paying' के साथ कभी नहीं।"
+   }
+  },
+  "60": {
+   "why": "Decorating लंबा काम था ('were decorating'), और बारिश एक पल में आई: 'started', past form.",
+   "wrong": {
+    "A": "'was start' साथ नहीं आ सकते। छोटे काम को past form चाहिए: 'started'.",
+    "B": "'We decorating' में 'were' नहीं है। '-ing' form से पहले 'were' चाहिए।",
+    "C": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।"
+   }
+  },
+  "61": {
+   "why": "'While' लंबे काम के साथ आता है, और Joseph एक व्यक्ति है, इसलिए 'was practising'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' के लिए है। Joseph एक व्यक्ति है: 'was'.",
+    "B": "'practising' अकेला verb का काम नहीं कर सकता। पहले 'was' चाहिए।"
+   }
+  },
+  "62": {
+   "why": "सवाल है कि Aarav क्या करने के बीच में था, और वह एक व्यक्ति है: What was he doing?",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' के लिए है। Aarav एक व्यक्ति है: 'was'.",
+    "C": "'did' simple form के साथ आता है (What did he do?)। 'doing' के साथ 'was' से पूछिए।"
+   }
+  },
+  "63": {
+   "why": "Call past के एक पल पर आई जब lecture चल रहा था, इसलिए 'was attending'.",
+   "wrong": {
+    "A": "'attend' अभी की आदतों के लिए है। Call past के एक पल पर आई थी।",
+    "C": "'were' 'you', 'we', 'they' के लिए है। 'I' के साथ 'was' लगाइए: 'was attending'."
+   }
+  },
+  "64": {
+   "why": "Internet गया तब Rahul लिखने के बीच में था, और वह एक व्यक्ति है: 'was writing'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' के लिए है। Rahul एक व्यक्ति है: 'was'.",
+    "C": "'is writing' मतलब अभी। 'Went down' इसे past में ले जाता है।"
+   }
+  },
+  "65": {
+   "why": "Divya and I दो लोग ('we') हैं, और यह कल 3 बजे चल रहा था, इसलिए 'were sitting'.",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। Divya and I दो हैं, इसलिए 'were'.",
+    "C": "'sitting' अकेला verb का काम नहीं कर सकता। पहले 'were' चाहिए।"
+   }
+  },
+  "66": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was printing'.",
+   "wrong": {
+    "A": "'printed' पहले से past है। 'was' past दिखा देता है, इसलिए 'printing'.",
+    "B": "'print' simple form है। 'was' के बाद 'printing' लगाइए।"
+   }
+  },
+  "67": {
+   "why": "Past में 'you' के साथ हमेशा 'were' लगता है, चाहे एक ही व्यक्ति हो: you were talking.",
+   "wrong": {
+    "A": "'You' ठीक है: यही बात कर रहा था। उसके बाद वाला word देखिए।",
+    "C": "'talking' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'during' यहाँ ठीक है: यह एक चीज़, the meeting, से पहले आता है। 'was' को देखिए।"
+   }
+  },
+  "68": {
+   "why": "'We were discussing' एक लंबा काम है जिसमें करने वाला और verb दोनों हैं, इसलिए उसके पहले 'while'.",
+   "wrong": {
+    "B": "'during' किसी चीज़ से पहले आता है, जैसे 'during the meeting', 'we were discussing' से पहले नहीं।",
+    "C": "'meanwhile' नया sentence शुरू करता है। यह 'while' की तरह दो हिस्सों को नहीं जोड़ता।"
+   }
+  },
+  "69": {
+   "why": "Aarav एक व्यक्ति है, इसलिए सवाल 'Was' से शुरू होता है, फिर '-ing' form: Was Aarav working?",
+   "wrong": {
+    "A": "'Were' 'you', 'we', 'they' के लिए है। Aarav एक व्यक्ति है: 'Was'.",
+    "B": "'work' में '-ing' नहीं है। 'Was Aarav' के बाद 'working' कहिए।",
+    "C": "'Did' simple form के साथ आता है (Did he work?), 'working' के साथ नहीं।"
+   }
+  },
+  "70": {
+   "why": "'Need' एक हालत है, चलता हुआ काम नहीं, इसलिए '-ing' नहीं लगता। Past form लगाइए: 'needed'.",
+   "wrong": {
+    "A": "'need' एक हालत है, चलता हुआ काम नहीं, इसलिए 'was needing' नहीं कहते।",
+    "C": "'were' 'you', 'we', 'they' के लिए है, और 'need' के साथ वैसे भी '-ing' नहीं लगता। 'needed' कहिए।"
+   }
+  },
+  "71": {
+   "why": "दोनों हिस्सों में 'was' और '-ing' form है, और 'while' उन्हें जोड़ता है, इसलिए दोनों साथ-साथ हो रहे थे।",
+   "wrong": {
+    "A": "'typed ... and then' एक के बाद एक काम दिखाता है, एक साथ नहीं।",
+    "B": "'called' छोटा काम है जिसने typing को बीच में रोका। यह साथ-साथ नहीं चल रहा था।"
+   }
+  },
+  "72": {
+   "why": "'We' एक से ज़्यादा हैं, और लाइट गई तब फ़िल्म चल रही थी, इसलिए 'were watching'.",
+   "wrong": {
+    "A": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।",
+    "B": "'are watching' मतलब अभी। 'Went off' इसे past में ले जाता है।"
+   }
+  },
+  "73": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was singing'.",
+   "wrong": {
+    "A": "'sing' simple form है। 'was' के बाद 'singing' लगाइए।",
+    "C": "'sang' पहले से past है। 'was' past दिखा देता है, इसलिए 'singing'."
+   }
+  },
+  "74": {
+   "why": "'At 9 last night' past का पल है, और my sister एक व्यक्ति है, इसलिए 'was watching'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' के लिए है। My sister एक व्यक्ति है: 'was'.",
+    "C": "'watching' अकेला verb का काम नहीं कर सकता। पहले 'was' चाहिए।"
+   }
+  },
+  "75": {
+   "why": "The actors एक से ज़्यादा हैं, इसलिए 'was' नहीं, 'were': the actors were rehearsing.",
+   "wrong": {
+    "A": "'actors' ठीक है: वही rehearse कर रहे थे। उसके बाद वाला word देखिए।",
+    "C": "'rehearsing' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'arrived' ठीक है: director एक छोटे पल में आए। 'was' को देखिए।"
+   }
+  },
+  "76": {
+   "why": "'The movie' एक चीज़ है, verb वाला पूरा काम नहीं, इसलिए 'during': during the movie.",
+   "wrong": {
+    "A": "'while' के बाद पूरा काम चाहिए, जैसे 'while the movie was playing'।",
+    "C": "'when' के बाद पूरा काम चाहिए, जैसे 'when the movie started'।"
+   }
+  },
+  "77": {
+   "why": "Ishaan एक व्यक्ति है, इसलिए 'not' के साथ 'wasn't', फिर '-ing' form: 'wasn't enjoying'.",
+   "wrong": {
+    "A": "'weren't' 'you', 'we', 'they' के लिए है। Ishaan एक व्यक्ति है: 'wasn't'.",
+    "B": "'wasn't enjoy' में '-ing' नहीं है। 'wasn't' के बाद 'enjoying' कहिए।",
+    "C": "'not enjoying' से पहले 'wasn't' चाहिए। 'Not' यहाँ अकेला काम नहीं कर सकता।"
+   }
+  },
+  "78": {
+   "why": "Hero का आना छोटा काम था जो heroine के रोने के बीच में हुआ, इसलिए past form: 'arrived'.",
+   "wrong": {
+    "B": "'was arriving' लंबा काम दिखाता है। यहाँ आना एक पल का काम है, इसलिए 'arrived'.",
+    "C": "'arriving' अकेला verb का काम नहीं कर सकता। छोटे काम को 'arrived' चाहिए।"
+   }
+  },
+  "79": {
+   "why": "'Understand' दिमाग़ की हालत है, चलता हुआ काम नहीं, इसलिए 'didn't understand' कहते हैं।",
+   "wrong": {
+    "A": "'understand' दिमाग़ की हालत है, इसलिए 'wasn't understanding' नहीं कहते।",
+    "B": "'weren't understand' दो form मिला देता है, और 'weren't' I के लिए नहीं है। 'didn't understand' कहिए।"
+   }
+  },
+  "80": {
+   "why": "'We' एक से ज़्यादा हैं, और ट्रेन रुकी तब सफ़र चल रहा था, इसलिए 'were travelling'.",
+   "wrong": {
+    "B": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।",
+    "C": "'are travelling' मतलब अभी। 'Stopped' इसे past में ले जाता है।"
+   }
+  },
+  "81": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was packing'.",
+   "wrong": {
+    "A": "'packed' पहले से past है। 'was' past दिखा देता है, इसलिए 'packing'.",
+    "B": "'pack' simple form है। 'was' के बाद 'packing' लगाइए।"
+   }
+  },
+  "82": {
+   "why": "'At 5 a.m. yesterday' past का पल है, और Meera एक व्यक्ति है, इसलिए 'was waiting'.",
+   "wrong": {
+    "A": "'is waiting' मतलब अभी। 'Yesterday' के साथ past चाहिए।",
+    "C": "'were' 'you', 'we', 'they' के लिए है। Meera एक व्यक्ति है: 'was'."
+   }
+  },
+  "83": {
+   "why": "मौसम के लिए 'it' लगता है, जो एक चीज़ की तरह चलता है, इसलिए 'were' नहीं, 'was': 'it' was snowing.",
+   "wrong": {
+    "A": "'It' ठीक है: यह मौसम की बात करता है। उसके बाद वाला word देखिए।",
+    "C": "'snowing' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'reached' ठीक है: हम एक पल में पहुँचे। 'were' को देखिए।"
+   }
+  },
+  "84": {
+   "why": "Your parents दो लोग हैं, और सवाल है कि क्या चल रहा था, इसलिए 'were': What were they doing?",
+   "wrong": {
+    "A": "'did' simple form के साथ आता है (What did they do?)। 'doing' के साथ 'were' लगाइए।",
+    "B": "'was' एक व्यक्ति के लिए है। Your parents दो हैं: 'were'."
+   }
+  },
+  "85": {
+   "why": "चढ़ाई लंबा काम था ('were climbing'), और बारिश एक पल में शुरू हुई: 'started'.",
+   "wrong": {
+    "A": "'were climb' में '-ing' नहीं है। 'were' के बाद 'climbing' कहिए।",
+    "B": "'we climbing' में 'were' नहीं है। '-ing' form से पहले 'were' चाहिए।",
+    "C": "'was start' साथ नहीं आ सकते। छोटे काम को past form चाहिए: 'started'."
+   }
+  },
+  "86": {
+   "why": "बंदर का झपटना एक जल्दी हुआ काम था जिसने guide की बात बीच में रोकी, इसलिए past form: 'grabbed'.",
+   "wrong": {
+    "B": "'was grabbing' लंबा काम दिखाता है। झपटना जल्दी होता है, इसलिए 'grabbed'.",
+    "C": "'grab' simple form है, अभी के लिए। कहानी past में है: 'grabbed'."
+   }
+  },
+  "87": {
+   "why": "'Were you doing' और 'at 8 last night' पूछते हैं कि उस past के पल पर क्या चल रहा था।",
+   "wrong": {
+    "A": "'What did you do' ख़त्म हो चुके कामों के बारे में पूछता है, एक पल पर चलते काम के बारे में नहीं।",
+    "C": "'What do you do' अभी की आदत या काम के बारे में पूछता है।"
+   }
+  },
+  "88": {
+   "why": "पर्स खोया तब Riya shopping के बीच में थी, और वह एक व्यक्ति है: 'was shopping'.",
+   "wrong": {
+    "B": "'were' 'you', 'we', 'they' के लिए है। Riya एक व्यक्ति है: 'was'.",
+    "C": "'is shopping' मतलब अभी। 'Lost' इसे past में ले जाता है।"
+   }
+  },
+  "89": {
+   "why": "'were' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'were talking'.",
+   "wrong": {
+    "A": "'talk' simple form है। 'were' के बाद 'talking' लगाइए।",
+    "C": "'talked' पहले से past है। 'were' past दिखा देता है, इसलिए 'talking'."
+   }
+  },
+  "90": {
+   "why": "'At 11 last night' past का पल है, और 'we' एक से ज़्यादा हैं, इसलिए 'were comparing'.",
+   "wrong": {
+    "A": "'comparing' अकेला verb का काम नहीं कर सकता। पहले 'were' चाहिए।",
+    "B": "'was' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'were' लगाइए।"
+   }
+  },
+  "91": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was counting'.",
+   "wrong": {
+    "A": "'shopkeeper' ठीक है: वही पैसे गिन रहा था। verb को देखिए।",
+    "B": "'was' एक shopkeeper के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'came' ठीक है: payment एक छोटे पल में आया। 'count' को देखिए।"
+   }
+  },
+  "92": {
+   "why": "Past में 'you' के साथ हमेशा 'were', और bargaining में '-ing' है, इसलिए सवाल 'Were' से शुरू होता है।",
+   "wrong": {
+    "B": "'Was' 'I', 'he', 'she', 'it' के लिए है। 'You' के साथ 'Were' लगाइए।",
+    "C": "'Did' simple form के साथ आता है (Did you bargain?), 'bargaining' के साथ नहीं।"
+   }
+  },
+  "93": {
+   "why": "The children एक से ज़्यादा हैं, इसलिए 'not' के साथ 'weren't', फिर '-ing' form: 'weren't listening'.",
+   "wrong": {
+    "A": "'wasn't' एक व्यक्ति के लिए है। The children कई हैं: 'weren't'.",
+    "B": "'weren't listen' में '-ing' नहीं है। 'weren't' के बाद 'listening' कहिए।",
+    "C": "'didn't' simple form के साथ आता है ('didn't listen'), 'listening' के साथ कभी नहीं।"
+   }
+  },
+  "94": {
+   "why": "यहाँ 'have' का मतलब है पास होना, एक हालत, चलता हुआ काम नहीं, इसलिए 'didn't have'.",
+   "wrong": {
+    "B": "'have' जब पास होने के लिए हो तो हालत है, इसलिए 'wasn't having' नहीं कहते।",
+    "C": "'weren't' 'you', 'we', 'they' के लिए है, और पास होने वाले have के साथ '-ing' नहीं लगता। 'didn't have' कहिए।"
+   }
+  },
+  "95": {
+   "why": "'Was paying' दिखाता है कि वह payment के बीच में थी, और 'crashed' छोटा काम है जिसने उसे रोका।",
+   "wrong": {
+    "A": "'paid after the app crashed' का मतलब है crash पहले हुआ और payment बाद में।",
+    "C": "'paid, and then' का मतलब है crash से पहले payment हो चुका था।"
+   }
+  },
+  "96": {
+   "why": "दर्द हुआ तब Arjun दौड़ने के बीच में था, और वह एक व्यक्ति है: 'was running'.",
+   "wrong": {
+    "A": "'is running' मतलब अभी। 'Felt' इसे past में ले जाता है।",
+    "C": "'were' 'you', 'we', 'they' के लिए है। Arjun एक व्यक्ति है: 'was'."
+   }
+  },
+  "97": {
+   "why": "'At 6 yesterday morning' past का पल है, और my grandparents दो लोग हैं, इसलिए 'were doing'.",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। My grandparents दो हैं: 'were'.",
+    "C": "'doing' अकेला verb का काम नहीं कर सकता। पहले 'were' चाहिए।"
+   }
+  },
+  "98": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was sleeping'.",
+   "wrong": {
+    "A": "'sleep' simple form है। 'was' के बाद 'sleeping' लगाइए।",
+    "B": "'slept' पहले से past है। 'was' past दिखा देता है, इसलिए 'sleeping'."
+   }
+  },
+  "99": {
+   "why": "The patients एक से ज़्यादा हैं, इसलिए 'was' नहीं, 'were': the patients were waiting.",
+   "wrong": {
+    "A": "'patients' ठीक है: वही इंतज़ार कर रहे थे। उसके बाद वाला word देखिए।",
+    "C": "'waiting' ठीक है: '-ing' form दिखाता है कि काम चल रहा था। उसके पहले वाला word देखिए।",
+    "D": "'opened' ठीक है: clinic एक पल में खुला। 'was' को देखिए।"
+   }
+  },
+  "100": {
+   "why": "'I' के साथ 'not' 'wasn't' होता है, और '-ing' form बताता है कि उस समय आप कैसे थे: 'wasn't feeling'.",
+   "wrong": {
+    "B": "'weren't' 'you', 'we', 'they' के लिए है। 'I' के साथ 'wasn't' लगाइए।",
+    "C": "'wasn't feel' में '-ing' नहीं है। 'wasn't' के बाद 'feeling' कहिए।"
+   }
+  },
+  "101": {
+   "why": "दो लंबे काम साथ हुए, इसलिए 'while' उन्हें जोड़ता है, और हर एक-व्यक्ति वाले हिस्से में 'was' और '-ing'.",
+   "wrong": {
+    "A": "'Joseph lifting' में 'was' नहीं है। '-ing' form से पहले 'was' चाहिए।",
+    "B": "'were' एक से ज़्यादा के लिए है। His friend एक व्यक्ति है: 'was'.",
+    "C": "'During' किसी चीज़ से पहले आता है, जैसे 'during the workout'। पूरे काम से पहले 'while' लगाइए।"
+   }
+  },
+  "102": {
+   "why": "'Was working out' दिखाता है कि workout चल रहा था, और 'hurt' उसके बीच का छोटा काम है।",
+   "wrong": {
+    "B": "'after he finished' का मतलब है चोट लगने से पहले workout ख़त्म हो चुका था।",
+    "C": "'and then he worked out' का मतलब है पहले चोट लगी, फिर exercise की।"
+   }
+  },
+  "103": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was swimming', double 'm' के साथ।",
+   "wrong": {
+    "A": "'While' ठीक है: यह दो लंबे काम जोड़ता है। 'was' के बाद वाला verb देखिए।",
+    "B": "'was' 'I' के साथ सही है। उसके बाद वाला word देखिए।",
+    "D": "'timing' ठीक है: 'was timing' coach का लंबा काम दिखाता है। 'swim' को देखिए।"
+   }
+  },
+  "104": {
+   "why": "बारिश शुरू हुई तब रोपाई चल रही थी, और the farmers कई हैं, इसलिए 'were planting'.",
+   "wrong": {
+    "B": "'was' एक व्यक्ति के लिए है। The farmers कई हैं: 'were'.",
+    "C": "'are planting' मतलब अभी। 'Began' इसे past में ले जाता है।"
+   }
+  },
+  "105": {
+   "why": "'was' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'was milking'.",
+   "wrong": {
+    "A": "'milk' simple form है। 'was' के बाद 'milking' लगाइए।",
+    "C": "'milked' पहले से past है। 'was' past दिखा देता है, इसलिए 'milking'."
+   }
+  },
+  "106": {
+   "why": "'At sunrise yesterday' past का पल है, और Lakshmi एक व्यक्ति है, इसलिए 'was carrying'.",
+   "wrong": {
+    "A": "'were' 'you', 'we', 'they' के लिए है। Lakshmi एक व्यक्ति है: 'was'.",
+    "B": "'carrying' अकेला verb का काम नहीं कर सकता। पहले 'was' चाहिए।"
+   }
+  },
+  "107": {
+   "why": "'were' के बाद verb पर '-ing' लगता है, यह दिखाने के लिए कि काम चल रहा था: 'were playing'.",
+   "wrong": {
+    "A": "'children' ठीक है: वही खेल रहे थे। verb को देखिए।",
+    "B": "'were' the children, यानी एक से ज़्यादा, के लिए सही है। उसके बाद वाला word देखिए।",
+    "D": "'walked' ठीक है: भैंस एक पल में अंदर आई। 'play' को देखिए।"
+   }
+  },
+  "108": {
+   "why": "Panchayat members एक से ज़्यादा हैं, और सवाल है कि क्या चल रहा था: were they discussing?",
+   "wrong": {
+    "A": "'was' एक व्यक्ति के लिए है। Members कई हैं: 'were'.",
+    "C": "'did' simple form के साथ आता है (What did they discuss?), 'discussing' के साथ नहीं।"
+   }
+  },
+  "109": {
+   "why": "'It' के साथ 'was' और the farmers के साथ 'were', और दोनों लंबे कामों में '-ing': 'was raining', 'were sleeping'.",
+   "wrong": {
+    "A": "'It were' ठीक नहीं बैठता। It एक चीज़ है, इसलिए 'was'.",
+    "B": "'the farmers was' ठीक नहीं बैठता। The farmers कई हैं: 'were'.",
+    "C": "'was rain' में '-ing' नहीं है। 'was' के बाद 'raining' कहिए।"
+   }
+  },
+  "110": {
+   "why": "पहिया एक छोटे पल में निकला और जुताई बीच में रुकी, इसलिए past form: 'came'.",
+   "wrong": {
+    "A": "'was coming' लंबा काम दिखाता है। पहिया निकलना अचानक होता है: 'came'.",
+    "C": "'coming' अकेला verb का काम नहीं कर सकता। छोटे काम को 'came' चाहिए।"
+   }
+  },
+  "111": {
+   "why": "'we were walking' जैसे पूरे काम से पहले 'while' लगाइए। 'During' किसी चीज़ से पहले आता है: 'during the fair'.",
+   "wrong": {
+    "B": "'were' 'we' के साथ सही है। पहला word देखिए।",
+    "C": "'walking' ठीक है: 'were walking' लंबा काम है। पहला word देखिए।",
+    "D": "'began' ठीक है: बारिश एक पल में शुरू हुई। पहला word देखिए।"
+   }
+  }
+ }
+}

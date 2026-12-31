@@ -1,0 +1,830 @@
+{
+ "title": "आम गलतियाँ",
+ "lesson": {
+  "1": "कुछ action words के अंदर छोटा word पहले से होता है, इसलिए दूसरा मत जोड़िए। 'Discuss' का मतलब ही है 'talk about' (किसी चीज़ पर बात करना), इसलिए 'discuss the plan' कहिए, 'discuss about the plan' नहीं। 'Return' का मतलब है 'come back' (वापस आना), इसलिए 'return' कहिए, 'return back' नहीं।",
+  "2": "discuss, visit, answer, mention के बाद सीधे चीज़ आती है, बीच में about, to या on नहीं: We discussed the exam timetable.",
+  "3": "कितना समय ('for two years', 'for ten minutes') हो तो 'for' लगाइए, और जब से शुरू हुआ ('since 2020', 'since Monday', 'since childhood') उसके साथ 'since'. जो बात past में शुरू हुई और अब भी सच है, उसके लिए 'have' या 'has' के साथ third form कहिए: I have lived here for five years.",
+  "4": "कितना समय (two years, a week, ten minutes) हो तो for, और शुरुआत (2020, Monday, I was a child) हो तो since: Riya has lived in Delhi for three years.",
+  "5": "कुछ action words मन की हालत या मालिक होने की बात करते हैं, कोई चलता हुआ काम नहीं: 'know', 'own', 'belong', 'understand', 'believe', 'want', 'need', 'prefer', और 'have' जब उसका मतलब 'मालिक होना' हो। इनके साथ -ing मत लगाइए। 'He knows the answer' कहिए, 'He is knowing the answer' नहीं।",
+  "6": "'One of' एक group में से एक को चुनता है। Group वाला word एक से ज़्यादा होता है ('one of my friends'), पर verb उस एक के हिसाब से लगता है: One of my friends is a doctor.",
+  "7": "One of के बाद group वाला word (my friends, the players, these phones), फिर एक के लिए verb (is, has, lives): One of my friends lives in Jaipur.",
+  "8": "हमने exam के timetable पर बात की।",
+  "9": "रिया तीन साल से दिल्ली में रह रही है।",
+  "10": "मैं इमरान को school के समय से जानता हूँ।",
+  "11": "मेरे uncle की नागपुर में एक छोटी-सी दुकान है।",
+  "12": "मेरा एक दोस्त जयपुर में रहता है।",
+  "13": "Hindi में 'से' 'since' और 'for' दोनों का काम करता है, इसलिए 'since two years' बोल देना आसान है। 'for two years' कहिए (कितना समय) और 'since 2022' कहिए (कब से शुरू हुआ)।",
+  "14": "कुछ words सिर्फ़ भारत में बोले जाते हैं, और बाकी लोग उन्हें समझ नहीं पाते। 'cousin brother' नहीं, 'cousin' कहिए; 'prepone' नहीं, 'bring forward' कहिए; 'revert back' नहीं, 'get back to you' कहिए।"
+ },
+ "questions": {
+  "1": {
+   "why": "'Discuss' का मतलब ही 'talk about' (बात करना) है, इसलिए the plan सीधे उसके बाद आता है: 'discuss the plan'.",
+   "wrong": {
+    "B": "'discuss about' में 'about' दो बार आ गया: 'discuss' का मतलब ही 'talk about' है। About हटा दीजिए।",
+    "C": "'discuss on' में एक छोटा word ज़्यादा है जो 'discuss' को नहीं चाहिए। The plan सीधे उसके बाद रखिए।",
+    "D": "'discussion' एक चीज़ है, काम नहीं। 'Need to' के बाद action word चाहिए: 'discuss'."
+   }
+  },
+  "2": {
+   "why": "'Two years' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for two years'.",
+   "wrong": {
+    "A": "'since' शुरुआत के समय के साथ आता है ('since 2022')। Two years कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 2020 to 2022')। अब तक कितना समय, उसके लिए 'for'.",
+    "D": "'by' का मतलब है 'इससे देर नहीं' ('by Monday')। यह नहीं बताता कि कितनी देर।"
+   }
+  },
+  "3": {
+   "why": "'Know' मन की हालत है, कोई चलता हुआ काम नहीं, इसलिए इसका '-ing' form नहीं होता: 'he knows'.",
+   "wrong": {
+    "A": "'is knowing' 'know' को अभी चल रहा काम बना देता है। जानना एक हालत है: 'he knows'.",
+    "B": "'knowing' अकेला action word नहीं बन सकता, और 'know' के साथ '-ing' लगता भी नहीं।",
+    "D": "'are' 'you', 'we', 'they' के लिए है, और 'know' के साथ '-ing' नहीं लगता। 'He' के साथ 'knows' कहिए।"
+   }
+  },
+  "4": {
+   "why": "यहाँ 'have' का मतलब 'own' (मालिक होना) है, जो एक हालत है, चलता हुआ काम नहीं, इसलिए '-ing' नहीं: I have a car.",
+   "wrong": {
+    "A": "'am having' मालिक होने को अभी चल रहा काम बना देता है। यह एक हालत है: 'I have'.",
+    "B": "'am' और 'have' साथ नहीं आते। बस 'I have' कहिए।",
+    "C": "'having' अकेला action word नहीं बन सकता, और 'have' (मालिक होना) के साथ '-ing' नहीं लगता।"
+   }
+  },
+  "5": {
+   "why": "'One of' group में से एक को चुनता है, इसलिए group वाला word एक से ज़्यादा होना चाहिए: 'one of my friends'.",
+   "wrong": {
+    "A": "'One' ठीक है: इसी से 'one of' शुरू होता है। 'My' के बाद वाला word देखिए, वह group होना चाहिए।",
+    "C": "'lives' ठीक है: यह एक व्यक्ति से match करता है। 'My' के बाद वाला word देखिए।",
+    "D": "'Jaipur' ठीक है: यह जगह बताता है। 'My' के बाद वाला word check कीजिए।"
+   }
+  },
+  "6": {
+   "why": "English में 'cousin' मतलब चाचा, मामा, मौसी या बुआ का बच्चा, लड़का हो या लड़की, इसलिए 'mausi ki beti' बस my 'cousin' है।",
+   "wrong": {
+    "A": "'cousin sister' भारत में सुनने को मिलता है, पर standard English में बस 'cousin' कहते हैं, लड़का हो या लड़की।",
+    "B": "'sister cousin' English में कोई phrase नहीं है। Cousin बस cousin है, लड़का हो या लड़की।"
+   }
+  },
+  "7": {
+   "why": "'Return' का मतलब ही 'come back' (वापस आना) है, इसलिए 'back' नहीं जोड़ते। 'Will' के बाद simple form: 'return'.",
+   "wrong": {
+    "A": "'return back' में 'back' दो बार आ गया: 'return' का मतलब ही वापस आना है।",
+    "C": "'Will' के बाद action word पर '-s' नहीं लगता, और 'return' में 'back' पहले से है।",
+    "D": "'Will' के बाद simple form आता है, '-ing' नहीं। और 'return' का मतलब ही वापस आना है।"
+   }
+  },
+  "8": {
+   "why": "'Five years' कितना समय है, इसलिए 'since' नहीं, 'for' चाहिए: 'for five years'.",
+   "wrong": {
+    "A": "'has' ठीक है: 'has been working' past को अब से जोड़ता है। 'Five years' से पहले वाला word देखिए।",
+    "B": "'working' 'has been' के बाद ठीक है। 'Five years' से पहले वाला छोटा word देखिए।",
+    "D": "'years' ठीक है: 'five' एक से ज़्यादा है। Five से पहले वाला word देखिए।"
+   }
+  },
+  "9": {
+   "why": "'Own' एक हालत है, चलता हुआ काम नहीं, और my father 'he' है, इसलिए 'owns' कहते हैं।",
+   "wrong": {
+    "A": "'is owning' 'own' को अभी चल रहा काम बना देता है। मालिक होना एक हालत है: 'owns'.",
+    "C": "'owning' अकेला action word नहीं बन सकता। My father 'he' है, इसलिए 'owns' कहिए।",
+    "D": "'are' एक से ज़्यादा के लिए है, और 'own' के साथ '-ing' नहीं लगता। 'Owns' कहिए।"
+   }
+  },
+  "10": {
+   "why": "'Prepone' का मतलब है 'moved earlier' (पहले कर दिया)। भारत के बाहर लोग इसके लिए 'brought forward' कहते हैं।",
+   "wrong": {
+    "A": "'postponed' का मतलब है बाद के समय पर कर दिया। 'Prepone' का मतलब पहले कर देना है।",
+    "B": "'pushed back' का मतलब है बाद में कर दिया, 'prepone' का उल्टा।",
+    "C": "'preponed back' में Indian word 'prepone' भी है और एक फ़ालतू 'back' भी।"
+   }
+  },
+  "11": {
+   "why": "'Bachpan se jaanta hoon' past में शुरू हुआ और अब भी सच है, इसलिए 'since childhood' के साथ 'have known' कहते हैं।",
+   "wrong": {
+    "A": "'Know' का '-ing' form नहीं होता, और 'since' के साथ action word से पहले 'have' चाहिए: 'have known'.",
+    "B": "'know' अकेला सिर्फ़ अभी की बात करता है। 'Since' के साथ past और अब को जोड़िए: 'have known'.",
+    "D": "'Know' का '-ing' form नहीं होता, और शुरुआत के लिए 'since' चाहिए, 'from' नहीं।"
+   }
+  },
+  "12": {
+   "why": "'One of' के बाद group वाला word ('friends') आता है, पर verb उस एक friend से match करता है: 'is a pilot'.",
+   "wrong": {
+    "B": "'friend' सिर्फ़ एक है। 'One of' के बाद group वाला word लगाइए: 'friends'.",
+    "C": "'are' 'friends' से match करता है, पर subject एक friend है: 'is'.",
+    "D": "'pilots' एक से ज़्यादा है, पर बात एक friend की हो रही है: a pilot."
+   }
+  },
+  "13": {
+   "why": "'Discuss' का मतलब ही 'talk about' (बात करना) है, इसलिए the problem सीधे उसके बाद आता है: 'discussed the problem'.",
+   "wrong": {
+    "A": "'discussed about' में 'about' दो बार आ गया: 'discuss' का मतलब ही 'talk about' है।",
+    "B": "'discussed on' में एक छोटा word ज़्यादा है जो 'discuss' को नहीं चाहिए।",
+    "C": "'discussion' एक चीज़ है, काम नहीं। Sentence को action word चाहिए: 'discussed'."
+   }
+  },
+  "14": {
+   "why": "'Since 2019' बताता है कि बात past में शुरू हुई और अब भी चल रही है, इसलिए 'has been living' कहते हैं।",
+   "wrong": {
+    "B": "'is living' सिर्फ़ अभी की बात करता है। 'Since 2019' past और अब को जोड़ता है, इसलिए 'has' चाहिए।",
+    "C": "'lives' आम तौर पर अभी की बात करता है। 'Since' के साथ past और अब को जोड़िए: 'has been living'.",
+    "D": "'was living' सिर्फ़ past की बात है। 'Since 2019' आज तक चलता है।"
+   }
+  },
+  "15": {
+   "why": "'Get back to you' का मतलब है 'reply to you later' (बाद में जवाब देना), और यह हर जगह समझा जाता है।",
+   "wrong": {
+    "A": "भारत के बाहर 'revert' का मतलब है 'पुरानी हालत में वापस जाना', और 'back' फ़ालतू है। 'Get back to you' कहिए।",
+    "C": "'return back' में 'back' दो बार है, और 'return to you' ऐसा लगता है जैसे ख़ुद वापस आ रहे हों।",
+    "D": "'revert back you' में 'to' छूट गया, और भारत के बाहर 'revert' का मतलब 'पुरानी हालत में वापस जाना' है।"
+   }
+  },
+  "16": {
+   "why": "'Forty years' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for forty years'.",
+   "wrong": {
+    "A": "'since' शुरुआत के समय के साथ आता है ('since 1985')। Forty years कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 1985 to 1990')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "17": {
+   "why": "'Contain' एक हालत है, चलता हुआ काम नहीं, और packet 'it' है, इसलिए 'contains' कहते हैं।",
+   "wrong": {
+    "A": "'is containing' 'contain' को अभी चल रहा काम बना देता है। यह एक हालत है: 'contains'.",
+    "C": "'containing' अकेला action word नहीं बन सकता। Packet 'it' है, इसलिए 'contains' कहिए।"
+   }
+  },
+  "18": {
+   "why": "Subject एक aunt है, इसलिए verb एक व्यक्ति से match करता है और '-s' लगता है: 'runs'.",
+   "wrong": {
+    "B": "'run' एक से ज़्यादा लोगों के लिए है, पर subject एक aunt है: 'runs'.",
+    "C": "'are' एक से ज़्यादा के लिए है, पर 'one of my aunts' एक ही व्यक्ति है।"
+   }
+  },
+  "19": {
+   "why": "'Discuss' का मतलब ही 'talk about' (बात करना) है, इसलिए the menu सीधे उसके बाद आता है: 'discussed the menu'.",
+   "wrong": {
+    "A": "'discussed about' में 'about' दो बार आ गया: 'discuss' का मतलब ही 'talk about' है।",
+    "B": "'discussed on' में एक छोटा word ज़्यादा है जो 'discuss' को नहीं चाहिए।"
+   }
+  },
+  "20": {
+   "why": "'Twenty minutes' कितना समय है, इसलिए 'for' चाहिए: 'for twenty minutes'.",
+   "wrong": {
+    "A": "'dal' ठीक है: यही पक रही है। 'Twenty minutes' से पहले वाला word देखिए।",
+    "B": "'has' ठीक है: 'has been' past को अब से जोड़ता है। 'Twenty' से पहले वाला word देखिए।",
+    "D": "'minutes' ठीक है: 'twenty' एक से ज़्यादा है। Twenty से पहले वाला word देखिए।"
+   }
+  },
+  "21": {
+   "why": "'Know' मन की हालत है, चलता हुआ काम नहीं, और Fatima 'she' है, इसलिए: 'knows'.",
+   "wrong": {
+    "A": "'is knowing' 'know' को अभी चल रहा काम बना देता है। जानना एक हालत है: 'knows'.",
+    "B": "'know' 'I', 'you', 'we', 'they' के लिए है। Fatima 'she' है, इसलिए '-s' लगाइए: 'knows'."
+   }
+  },
+  "22": {
+   "why": "Action word के रूप में 'stress' के बाद चीज़ सीधे आती है: 'stresses the need'. 'On' सिर्फ़ noun के साथ आता है: 'lay stress on'.",
+   "wrong": {
+    "B": "'stresses on' में 'on' फ़ालतू है। Action word 'stress' के बाद चीज़ सीधे आती है।",
+    "C": "Chef एक व्यक्ति है, इसलिए 'stress' पर '-es' लगेगा, और यहाँ 'on' फ़ालतू है।"
+   }
+  },
+  "23": {
+   "why": "'One of the best' के बाद group वाला word ('dishes') आता है, पर verb उस एक dish से match करता है: 'is'.",
+   "wrong": {
+    "A": "'dish' सिर्फ़ एक है। 'One of the best' के बाद group वाला word लगाइए: 'dishes'.",
+    "B": "'are' 'dishes' से match करता है, पर subject एक dish है: 'is'."
+   }
+  },
+  "24": {
+   "why": "'Belong' एक हालत है, चलता हुआ काम नहीं, और laptop 'it' है, इसलिए 'belongs' कहते हैं।",
+   "wrong": {
+    "B": "'is belonging' 'belong' को अभी चल रहा काम बना देता है। यह एक हालत है: 'belongs'.",
+    "C": "'belong' 'I', 'you', 'we', 'they' के लिए है। Laptop 'it' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "25": {
+   "why": "'2021' वह समय है जब शुरू हुआ, इसलिए 'since' लगता है: 'since 2021'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for three years')। 2021 शुरुआत का समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 2021 to 2023')। अब तक के लिए 'since' लगाइए।"
+   }
+  },
+  "26": {
+   "why": "'Reply' का मतलब ही 'answer back' (जवाब देना) है, इसलिए बस 'reply to' my email कहते हैं।",
+   "wrong": {
+    "A": "'reply back' में 'back' दो बार आ गया: 'reply' का मतलब ही जवाब देना है।",
+    "B": "'back' फ़ालतू है, और email से पहले 'reply' को 'to' चाहिए: 'reply to'."
+   }
+  },
+  "27": {
+   "why": "Subject एक app है, इसलिए verb 'is' होगा, चाहे 'apps' ठीक उसके पहले आया हो।",
+   "wrong": {
+    "A": "'One' ठीक है: यही असली subject है। देखिए कौन-सा verb इससे match करता है।",
+    "B": "'apps' ठीक है: 'one of' के बाद group वाला word आता है। Verb देखिए।",
+    "D": "'slow' ठीक है: यह app के बारे में बताता है। इसके पहले वाला verb देखिए।"
+   }
+  },
+  "28": {
+   "why": "'Want' मन की हालत है, चलता हुआ काम नहीं, इसलिए इसका '-ing' form नहीं होता: 'I want'.",
+   "wrong": {
+    "A": "'am wanting' 'want' को अभी चल रहा काम बना देता है। चाहना एक हालत है: 'I want'.",
+    "C": "'wanting' अकेला action word नहीं बन सकता, और 'want' के साथ '-ing' नहीं लगता।"
+   }
+  },
+  "29": {
+   "why": "'Mention' के बाद चीज़ सीधे आती है, 'about' नहीं: 'mention the bug'.",
+   "wrong": {
+    "B": "'mention about' में 'about' फ़ालतू है। 'Mention' के बाद चीज़ सीधे आती है।",
+    "C": "'of' noun के साथ आता है ('no mention of it')। Action word के बाद the bug सीधे आता है।"
+   }
+  },
+  "30": {
+   "why": "'Six months' अब तक कितना समय है, इसलिए 'has been learning' ... 'for six months' कहते हैं।",
+   "wrong": {
+    "A": "'since' को शुरुआत का समय चाहिए। Six months कितना समय है, इसलिए 'for' लगाइए।",
+    "B": "'is learning' सिर्फ़ अभी की बात करता है, और six months के साथ 'for' चाहिए, 'since' नहीं।",
+    "C": "'learns' past और अब को नहीं जोड़ता, और 'from' नहीं बताता कि कितनी देर।"
+   }
+  },
+  "31": {
+   "why": "'For three years' अब तक चलता है, और 'own' एक हालत है जिसका '-ing' नहीं होता, इसलिए 'has owned' कहते हैं।",
+   "wrong": {
+    "B": "'is owning' 'own' को चलता हुआ काम बना देता है, और तीन साल को अब से नहीं जोड़ता।",
+    "C": "'has been' past और अब को जोड़ता है, पर 'own' एक हालत है, '-ing' नहीं: 'has owned'."
+   }
+  },
+  "32": {
+   "why": "'Two years' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for two years'.",
+   "wrong": {
+    "B": "'since' शुरुआत के समय के साथ आता है ('since 2023')। Two years कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 2022 to 2024')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "33": {
+   "why": "'Know' मन की हालत है, चलता हुआ काम नहीं, इसलिए इसका '-ing' form नहीं होता: 'I know'.",
+   "wrong": {
+    "A": "'am knowing' 'know' को अभी चल रहा काम बना देता है। जानना एक हालत है: 'I know'.",
+    "C": "'knowing' अकेला action word नहीं बन सकता, और 'know' के साथ '-ing' नहीं लगता।"
+   }
+  },
+  "34": {
+   "why": "'One of my strengths' मतलब एक strength, इसलिए verb एक से match करता है: 'is'.",
+   "wrong": {
+    "A": "'are' 'strengths' से match करता है, पर subject एक strength है: 'is'.",
+    "B": "'be' यहाँ अकेला action word नहीं बन सकता। एक strength के लिए 'is' चाहिए।"
+   }
+  },
+  "35": {
+   "why": "Action word के रूप में 'answer' के बाद question सीधे आता है: 'answered all their questions'.",
+   "wrong": {
+    "B": "'answered to' में 'to' फ़ालतू है। 'To' noun के साथ आता है: the answer to a question.",
+    "C": "'answered on' में एक छोटा word ज़्यादा है जो 'answer' को नहीं चाहिए।"
+   }
+  },
+  "36": {
+   "why": "Subject एक candidate है, 'he' या 'she', इसलिए 'have' बन जाता है 'has'.",
+   "wrong": {
+    "A": "'One' ठीक है: यही असली subject है। इसके साथ वाला verb check कीजिए।",
+    "B": "'candidates' ठीक है: 'one of' के बाद group वाला word आता है। Verb देखिए।",
+    "D": "'law' ठीक है: यह बताता है कि degree किसमें है। Verb देखिए।"
+   }
+  },
+  "37": {
+   "why": "'Last March' वह समय है जब शुरू हुआ, इसलिए 'since' लगता है: 'since last March'.",
+   "wrong": {
+    "B": "'for' कितने समय के साथ आता है ('for a year')। Last March शुरुआत का समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from March to May')। अब तक के लिए 'since' लगाइए।"
+   }
+  },
+  "38": {
+   "why": "यहाँ 'have' का मतलब 'own' या 'hold' (पास होना) है, जो एक हालत है, इसलिए '-ing' नहीं: I have two years of experience.",
+   "wrong": {
+    "A": "'am having' 'have' को अभी चल रहा काम बना देता है। Experience पास होना एक हालत है।",
+    "B": "'am' और 'have' साथ नहीं आते। बस 'I have' कहिए।"
+   }
+  },
+  "39": {
+   "why": "Action word के रूप में 'request' के बाद चीज़ सीधे आती है: 'requested a slot'. 'For' सिर्फ़ noun के साथ आता है: 'a request for'.",
+   "wrong": {
+    "A": "'requested for' में 'for' फ़ालतू है। 'For' सिर्फ़ noun के साथ आता है: 'a request for'.",
+    "C": "'about' की ज़रूरत नहीं: 'request' के बाद चीज़ सीधे आती है।"
+   }
+  },
+  "40": {
+   "why": "'Need' एक हालत है, चलता हुआ काम नहीं, और plants एक से ज़्यादा हैं, इसलिए: 'need'.",
+   "wrong": {
+    "B": "'are needing' 'need' को अभी चल रहा काम बना देता है। यह एक हालत है: plants 'need'.",
+    "C": "'-s' एक चीज़ के लिए है। Plants एक से ज़्यादा हैं, इसलिए 'need' कहिए।"
+   }
+  },
+  "41": {
+   "why": "'1969' वह समय है जब शुरू हुआ, इसलिए 'since' लगता है: 'since 1969'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for fifty years')। 1969 शुरुआत का समय है।",
+    "B": "'from' के साथ end भी चाहिए ('from 1969 to 1975')। अब तक के लिए 'since' लगाइए।"
+   }
+  },
+  "42": {
+   "why": "Subject एक moon है, इसलिए 'have' बन जाता है 'has', चाहे 'moons' ठीक पहले आया हो।",
+   "wrong": {
+    "B": "'have' 'moons' से match करता है, पर subject एक moon है: 'has'.",
+    "C": "'having' अकेला action word नहीं बन सकता। एक moon के लिए 'has' चाहिए।"
+   }
+  },
+  "43": {
+   "why": "'Discuss' का मतलब ही 'talk about' (बात करना) है, इसलिए 'about' फ़ालतू है: discussed how volcanoes form.",
+   "wrong": {
+    "A": "'class' ठीक है: बात class ने की। 'Discussed' के बाद वाला word देखिए।",
+    "B": "'discussed' action word के रूप में ठीक है। इसके बाद वाला छोटा word देखिए।",
+    "D": "'form' ठीक है: volcanoes एक से ज़्यादा हैं। 'Discussed' के बाद वाला word देखिए।"
+   }
+  },
+  "44": {
+   "why": "'Ten years' अब तक कितना समय है, इसलिए 'have studied' ... 'for ten years' कहते हैं।",
+   "wrong": {
+    "A": "'since' को शुरुआत का समय चाहिए। Ten years कितना समय है, इसलिए 'for' लगाइए।",
+    "C": "'are studying' सिर्फ़ अभी की बात करता है, और ten years के साथ 'for' चाहिए, 'since' नहीं।"
+   }
+  },
+  "45": {
+   "why": "'Contain' एक हालत है, चलता हुआ काम नहीं, और bottle 'it' है, इसलिए 'contains' कहते हैं।",
+   "wrong": {
+    "B": "'is containing' 'contain' को अभी चल रहा काम बना देता है। यह एक हालत है: 'contains'.",
+    "C": "'contain' कई चीज़ों के लिए है। Bottle 'it' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "46": {
+   "why": "Action word के रूप में 'emphasise' के बाद चीज़ सीधे आती है। 'On' सिर्फ़ noun के साथ आता है: 'an emphasis on'.",
+   "wrong": {
+    "A": "'emphasises on' में 'on' फ़ालतू है। Action word 'emphasise' के बाद चीज़ सीधे आती है।",
+    "B": "'emphasis' noun है ('an emphasis on')। Sentence को action word चाहिए: 'emphasises'."
+   }
+  },
+  "47": {
+   "why": "Subject एक planet है, इसलिए 'have' बन जाता है 'has', चाहे 'planets' ठीक पहले आया हो।",
+   "wrong": {
+    "A": "'One' ठीक है: यही असली subject है। इसके साथ वाला verb check कीजिए।",
+    "B": "'planets' ठीक है: 'one of the biggest' के बाद group वाला word आता है। Verb देखिए।",
+    "D": "'spot' ठीक है: red spot एक ही है। Verb देखिए।"
+   }
+  },
+  "48": {
+   "why": "'Three seasons' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for three seasons'.",
+   "wrong": {
+    "A": "'since' शुरुआत के समय के साथ आता है ('since 2022')। Three seasons कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 2021 to 2023')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "49": {
+   "why": "Subject एक bowler है, इसलिए verb एक व्यक्ति से match करता है और '-s' लगता है: 'bowls'.",
+   "wrong": {
+    "A": "'bowl' एक से ज़्यादा लोगों के लिए है, पर subject एक bowler है: 'bowls'.",
+    "B": "'are' एक से ज़्यादा के लिए है, पर 'one of our bowlers' एक ही व्यक्ति है।"
+   }
+  },
+  "50": {
+   "why": "'Understand' मन की हालत है, चलता हुआ काम नहीं, और coach 'he' या 'she' है: 'understands'.",
+   "wrong": {
+    "B": "'is understanding' 'understand' को अभी चल रहा काम बना देता है। यह एक हालत है।",
+    "C": "'understand' 'I', 'you', 'we', 'they' के लिए है। Coach एक व्यक्ति है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "51": {
+   "why": "'Return' का मतलब ही 'come back' (वापस आना) है, इसलिए 'back' नहीं चाहिए। 'Will' के बाद simple form: 'return'.",
+   "wrong": {
+    "B": "'return back' में 'back' दो बार आ गया: 'return' का मतलब ही वापस आना है।",
+    "C": "'Will' के बाद action word पर '-s' नहीं लगता: 'will return'."
+   }
+  },
+  "52": {
+   "why": "'Prefer' मन की हालत है, चलता हुआ काम नहीं, और captains एक से ज़्यादा हैं: 'prefer'.",
+   "wrong": {
+    "A": "'are preferring' 'prefer' को अभी चल रहा काम बना देता है। यह एक हालत है: 'prefer'.",
+    "C": "'-s' एक व्यक्ति के लिए है। Most captains एक से ज़्यादा हैं, इसलिए 'prefer' कहिए।"
+   }
+  },
+  "53": {
+   "why": "Subject एक umpire है, इसलिए verb 'is' होगा, चाहे 'umpires' और 'match' पहले आए हों।",
+   "wrong": {
+    "A": "'One' ठीक है: यही असली subject है। इसके साथ वाला verb check कीजिए।",
+    "B": "'umpires' ठीक है: 'one of' के बाद group वाला word आता है। Verb देखिए।",
+    "C": "'match' ठीक है: यह बताता है कौन-सा game. आख़िर के पास वाला verb देखिए।"
+   }
+  },
+  "54": {
+   "why": "'Approach' का मतलब ही 'go near to' (पास जाना) है, इसलिए व्यक्ति सीधे उसके बाद आता है: 'approached the captain'.",
+   "wrong": {
+    "A": "'approached to' में 'to' फ़ालतू है। 'Approach' का मतलब ही 'go near to' है।",
+    "C": "'with' की यहाँ ज़रूरत नहीं। 'Approach' के बाद व्यक्ति सीधे आता है।"
+   }
+  },
+  "55": {
+   "why": "'Three weeks' अब तक कितना समय है, इसलिए 'hasn't won' ... 'for three weeks' कहते हैं।",
+   "wrong": {
+    "A": "'since' को शुरुआत का समय चाहिए। Three weeks कितना समय है, इसलिए 'for' लगाइए।",
+    "B": "'didn't win' ख़त्म हुआ past है, पर यह समय अब तक चलता है। और three weeks के साथ 'for' चाहिए।"
+   }
+  },
+  "56": {
+   "why": "Action word के रूप में 'visit' के बाद जगह सीधे आती है: 'visit the museum'. 'To' सिर्फ़ noun के साथ आता है: 'a visit to'.",
+   "wrong": {
+    "B": "'visit to' सिर्फ़ noun के लिए है ('a visit to the museum')। Action word के बाद जगह सीधे आती है।",
+    "C": "'at' की ज़रूरत नहीं: 'visit' के बाद जगह सीधे आती है।"
+   }
+  },
+  "57": {
+   "why": "'June' वह समय है जब शुरू हुआ, इसलिए 'since' लगता है: 'since June'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for six months')। June शुरुआत का समय है।",
+    "B": "'from' के साथ end भी चाहिए ('from June to August')। अब तक के लिए 'since' लगाइए।"
+   }
+  },
+  "58": {
+   "why": "Subject एक roommate है, इसलिए verb एक व्यक्ति से match करता है: 'is'.",
+   "wrong": {
+    "B": "'are' 'roommates' से match करता है, पर subject एक roommate है: 'is'.",
+    "C": "'am' सिर्फ़ 'I' के साथ आता है। एक roommate के साथ 'is' लगता है।"
+   }
+  },
+  "59": {
+   "why": "'Want' मन की हालत है, चलता हुआ काम नहीं, और Sameer 'he' है, इसलिए: 'wants'.",
+   "wrong": {
+    "A": "'is wanting' 'want' को अभी चल रहा काम बना देता है। चाहना एक हालत है: 'wants'.",
+    "C": "'want' 'I', 'you', 'we', 'they' के लिए है। Sameer 'he' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "60": {
+   "why": "'Accompany' का मतलब ही 'go with' (साथ जाना) है, इसलिए 'with' फ़ालतू है: Neha accompanied her friend.",
+   "wrong": {
+    "A": "'Neha' ठीक है: काम उसी ने किया। 'Accompanied' के बाद वाला छोटा word देखिए।",
+    "B": "'accompanied' ठीक है: इसका मतलब है साथ गई। ठीक इसके बाद वाला word देखिए।",
+    "D": "'fest' ठीक है: यह बताता है कहाँ गए। 'Accompanied' के बाद वाला word देखिए।"
+   }
+  },
+  "61": {
+   "why": "'Two months' अब तक कितना समय है, इसलिए 'have been preparing' ... 'for two months' कहते हैं।",
+   "wrong": {
+    "A": "'since' को शुरुआत का समय चाहिए। Two months कितना समय है, इसलिए 'for' लगाइए।",
+    "C": "'am preparing' सिर्फ़ अभी की बात करता है, और 'from' नहीं बताता कि कितनी देर।"
+   }
+  },
+  "62": {
+   "why": "'One of' के बाद group वाला word ('professors') आता है, पर verb उस एक professor से match करता है: 'has'.",
+   "wrong": {
+    "A": "'have' 'professors' से match करता है, पर subject एक professor है: 'has'.",
+    "B": "'professor' सिर्फ़ एक है। 'One of' के बाद group वाला word लगाइए: 'professors'."
+   }
+  },
+  "63": {
+   "why": "'Since our first year' अब तक चलता है, और 'know' एक हालत है जिसका '-ing' नहीं होता, इसलिए: 'have known'.",
+   "wrong": {
+    "A": "'Know' का '-ing' form नहीं होता, और 'since' के साथ 'have' चाहिए: 'have known'.",
+    "B": "'know' अकेला सिर्फ़ अभी की बात करता है। 'Since' के साथ past और अब को जोड़िए: 'have known'.",
+    "D": "'have been' past और अब को जोड़ता है, पर 'know' एक हालत है, '-ing' नहीं: 'have known'."
+   }
+  },
+  "64": {
+   "why": "'Discuss' का मतलब ही 'talk about' (बात करना) है, इसलिए the budget सीधे उसके बाद आता है: 'discuss the budget'.",
+   "wrong": {
+    "B": "'discuss about' में 'about' दो बार आ गया: 'discuss' का मतलब ही 'talk about' है।",
+    "C": "'discussion' एक चीज़ है, काम नहीं। 'Please' के बाद action word लगाइए: 'discuss'."
+   }
+  },
+  "65": {
+   "why": "'Ten years' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for ten years'.",
+   "wrong": {
+    "B": "'since' शुरुआत के समय के साथ आता है ('since 2015')। Ten years कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 2015 to 2020')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "66": {
+   "why": "'Understand' मन की हालत है, चलता हुआ काम नहीं, इसलिए इसका '-ing' form नहीं होता: 'I understand'.",
+   "wrong": {
+    "A": "'am understanding' 'understand' को अभी चल रहा काम बना देता है। यह एक हालत है।",
+    "B": "'understanding' अकेला action word नहीं बन सकता। I 'understand' कहिए।"
+   }
+  },
+  "67": {
+   "why": "Subject एक manager है, और every day आदत है, इसलिए verb पर '-s' लगता है: 'comes'.",
+   "wrong": {
+    "A": "'come' एक से ज़्यादा लोगों के लिए है, पर subject एक manager है: 'comes'.",
+    "C": "'are' एक से ज़्यादा के लिए है, और every day आदत है, अभी की बात नहीं।"
+   }
+  },
+  "68": {
+   "why": "'Reply' का मतलब ही 'answer back' (जवाब देना) है, इसलिए 'back' नहीं चाहिए। व्यक्ति से पहले reply के साथ 'to' आता है।",
+   "wrong": {
+    "B": "'reply back' में 'back' दो बार आ गया: 'reply' का मतलब ही जवाब देना है।",
+    "C": "व्यक्ति से पहले 'reply' को 'to' चाहिए, और 'back' फ़ालतू है।"
+   }
+  },
+  "69": {
+   "why": "'Belong' एक हालत है, चलता हुआ काम नहीं, इसलिए इसका '-ing' नहीं होता: This file belongs to the HR team.",
+   "wrong": {
+    "A": "'file' ठीक है: बात इसी की हो रही है। इसके बाद वाला action word देखिए।",
+    "C": "'HR' ठीक है: यह team का नाम बताता है। 'File' के बाद वाला action word देखिए।",
+    "D": "'send' ठीक है: 'please send' एक polite request है। 'File' के बाद वाला action word देखिए।"
+   }
+  },
+  "70": {
+   "why": "'The new manager joined' बताता है कि समय कब से शुरू हुआ, इसलिए 'since' लगता है।",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for two months')। यहाँ शुरुआत का point है।",
+    "C": "'from' के साथ end भी चाहिए। जो समय एक point से शुरू होकर अब तक चले, उसके लिए 'since'."
+   }
+  },
+  "71": {
+   "why": "'One of' के बाद group वाला word ('reports') आता है, पर verb उस एक report से match करता है: 'has'.",
+   "wrong": {
+    "B": "'have' 'reports' से match करता है, पर subject एक report है: 'has'.",
+    "C": "'report' सिर्फ़ एक है। 'One of' के बाद group वाला word लगाइए: 'reports'."
+   }
+  },
+  "72": {
+   "why": "Subject एक song है, इसलिए verb एक से match करता है: 'is'.",
+   "wrong": {
+    "A": "'are' 'songs' से match करता है, पर subject एक song है: 'is'.",
+    "C": "'am' सिर्फ़ 'I' के साथ आता है। एक song के साथ 'is' लगता है।"
+   }
+  },
+  "73": {
+   "why": "'Prefer' मन की हालत है, चलता हुआ काम नहीं, और my sister 'she' है: 'prefers'.",
+   "wrong": {
+    "B": "'is preferring' 'prefer' को अभी चल रहा काम बना देता है। यह एक हालत है: 'prefers'.",
+    "C": "'prefer' 'I', 'you', 'we', 'they' के लिए है। My sister 'she' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "74": {
+   "why": "'Last Friday' वह समय है जब शुरू हुआ, इसलिए 'since' लगता है: 'since last Friday'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for a week')। Last Friday शुरुआत का समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from Friday to Sunday')। अब तक के लिए 'since' लगाइए।"
+   }
+  },
+  "75": {
+   "why": "'Return' का मतलब ही 'go back' (वापस जाना) है, इसलिए 'back' नहीं चाहिए, और hero 'he' है: 'returns'.",
+   "wrong": {
+    "A": "'returns back' में 'back' दो बार आ गया: 'return' का मतलब ही वापस जाना है।",
+    "B": "'return' को hero के लिए '-s' चाहिए, और 'back' फ़ालतू है।"
+   }
+  },
+  "76": {
+   "why": "'Believe' मन की हालत है, चलता हुआ काम नहीं, इसलिए 'don't believe' कहते हैं।",
+   "wrong": {
+    "B": "'am not believing' 'believe' को अभी चल रहा काम बना देता है। यह एक हालत है।",
+    "C": "'not believing' में ठीक से action word ही नहीं है। 'I' के साथ 'don't believe' कहिए।"
+   }
+  },
+  "77": {
+   "why": "'Three months' कितना समय है, इसलिए 'since' नहीं, 'for' चाहिए: 'for three months'.",
+   "wrong": {
+    "A": "'Harpreet' ठीक है: वही सीख रही है। 'Three months' से पहले वाला word देखिए।",
+    "B": "'learning' 'has been' के बाद ठीक है। 'Three months' से पहले वाला छोटा word देखिए।",
+    "C": "'guitar' ठीक है: वही चीज़ है जो वह सीख रही है। 'Three months' से पहले वाला word देखिए।"
+   }
+  },
+  "78": {
+   "why": "Subject एक actor है, इसलिए 'have' बन जाता है 'has', चाहे 'actors' और 'film' पहले आए हों।",
+   "wrong": {
+    "A": "'have' 'actors' से match करता है, पर subject एक actor है: 'has'.",
+    "B": "'having' अकेला action word नहीं बन सकता। एक actor के लिए 'has' चाहिए।"
+   }
+  },
+  "79": {
+   "why": "'Resemble' का मतलब है 'look like' (जैसा दिखना), इसलिए चीज़ सीधे उसके बाद आती है: 'resembles a 1990s hit'.",
+   "wrong": {
+    "B": "'resembles to' में 'to' फ़ालतू है। 'Resemble' का मतलब ही 'look like' है।",
+    "C": "'resembles with' में एक छोटा word ज़्यादा है जो 'resemble' को नहीं चाहिए।"
+   }
+  },
+  "80": {
+   "why": "Action word के रूप में 'visit' के बाद जगह सीधे आती है: 'visit the Golden Temple'.",
+   "wrong": {
+    "B": "'visit to' सिर्फ़ noun के लिए है ('a visit to Amritsar')। Action word के बाद जगह सीधे आती है।",
+    "C": "'at' की ज़रूरत नहीं: 'visit' के बाद जगह सीधे आती है।"
+   }
+  },
+  "81": {
+   "why": "'Fourteen hours' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for fourteen hours'.",
+   "wrong": {
+    "A": "'since' शुरुआत के समय के साथ आता है ('since 6 a.m.')। Fourteen hours कितना समय है।",
+    "B": "'from' के साथ end भी चाहिए ('from Delhi to Pune')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "82": {
+   "why": "Subject एक bus है, और every day timetable की बात है, इसलिए verb पर '-s' लगता है: 'leaves'.",
+   "wrong": {
+    "A": "'leave' एक से ज़्यादा buses के लिए है, पर subject एक bus है: 'leaves'.",
+    "C": "'are' एक से ज़्यादा के लिए है, और every day timetable है, अभी की बात नहीं।"
+   }
+  },
+  "83": {
+   "why": "'Own' एक हालत है, चलता हुआ काम नहीं, और Mr Joseph 'he' है, इसलिए 'owns' कहते हैं।",
+   "wrong": {
+    "A": "'is owning' 'own' को अभी चल रहा काम बना देता है। मालिक होना एक हालत है: 'owns'.",
+    "B": "'own' 'I', 'you', 'we', 'they' के लिए है। Mr Joseph 'he' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "84": {
+   "why": "'Two hours' अब तक कितना समय है, इसलिए 'have waited' ... 'for two hours' कहते हैं।",
+   "wrong": {
+    "A": "'since' को शुरुआत का समय चाहिए। Two hours कितना समय है, इसलिए 'for' लगाइए।",
+    "B": "'are waiting' सिर्फ़ अभी की बात करता है, और two hours के साथ 'for' चाहिए, 'since' नहीं।"
+   }
+  },
+  "85": {
+   "why": "Subject एक bag है, इसलिए verb 'is' होगा, चाहे 'bags' ठीक पहले आया हो।",
+   "wrong": {
+    "A": "'One' ठीक है: यही असली subject है। इसके साथ वाला verb check कीजिए।",
+    "B": "'bags' ठीक है: 'one of' के बाद group वाला word आता है। Verb देखिए।",
+    "D": "'airport' ठीक है: यह जगह बताता है। 'Bags' के बाद वाला verb देखिए।"
+   }
+  },
+  "86": {
+   "why": "'Returned' का मतलब ही 'came back' (वापस आए) है, इसलिए 'back' फ़ालतू है: we returned to Pune.",
+   "wrong": {
+    "A": "'week' ठीक है: यह बताता है कितने दिन रुके। 'Returned' के बाद वाला word देखिए।",
+    "B": "'returned' ठीक है: इसका मतलब है वापस आए। ठीक इसके बाद वाला word देखिए।",
+    "D": "'bus' ठीक है: यह बताता है कैसे गए। 'Returned' के बाद वाला word देखिए।"
+   }
+  },
+  "87": {
+   "why": "'Since our first trip' अब तक चलता है, और 'know' एक हालत है जिसका '-ing' नहीं होता, इसलिए: 'have known'.",
+   "wrong": {
+    "A": "'Know' का '-ing' form नहीं होता, और 'since' के साथ 'have' चाहिए: 'have known'.",
+    "C": "'know' अकेला सिर्फ़ अभी की बात करता है। 'Since' के साथ past और अब को जोड़िए: 'have known'."
+   }
+  },
+  "88": {
+   "why": "'Need' एक हालत है, चलता हुआ काम नहीं, और I के साथ '-s' नहीं लगता: 'I need'.",
+   "wrong": {
+    "B": "'am needing' 'need' को अभी चल रहा काम बना देता है। यह एक हालत है: 'I need'.",
+    "C": "'-s' सिर्फ़ 'he', 'she', 'it' या एक व्यक्ति के लिए है। 'I' के साथ '-s' नहीं।"
+   }
+  },
+  "89": {
+   "why": "'Order' के बाद चीज़ सीधे आती है, बीच में कोई छोटा word नहीं: 'ordered a phone cover'.",
+   "wrong": {
+    "B": "'ordered for' में 'for' फ़ालतू है। 'Order' के बाद चीज़ सीधे आती है।",
+    "C": "'about' की ज़रूरत नहीं: 'order' के बाद चीज़ सीधे आती है।"
+   }
+  },
+  "90": {
+   "why": "'2020' वह समय है जब शुरू हुआ, इसलिए 'since' लगता है: 'since 2020'.",
+   "wrong": {
+    "A": "'for' कितने समय के साथ आता है ('for five years')। 2020 शुरुआत का समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 2020 to 2022')। अब तक के लिए 'since' लगाइए।"
+   }
+  },
+  "91": {
+   "why": "Subject एक shirt है, इसलिए 'have' बन जाता है 'has', चाहे 'shirts' ठीक पहले आया हो।",
+   "wrong": {
+    "A": "'have' 'shirts' से match करता है, पर subject एक shirt है: 'has'.",
+    "B": "'having' अकेला action word नहीं बन सकता। एक shirt के लिए 'has' चाहिए।"
+   }
+  },
+  "92": {
+   "why": "'Mention' के बाद चीज़ सीधे आती है, 'about' नहीं: didn't mention the extra charge.",
+   "wrong": {
+    "A": "'mention about' में 'about' फ़ालतू है। 'Mention' के बाद चीज़ सीधे आती है।",
+    "C": "Didn't के बाद action word simple रहता है: 'mention', 'mentioned' नहीं।"
+   }
+  },
+  "93": {
+   "why": "'Own' एक हालत है, चलता हुआ काम नहीं, इसलिए इसका '-ing' नहीं होता: My father owns a shop.",
+   "wrong": {
+    "A": "'father' ठीक है: वही मालिक है। उसके बाद वाला action word देखिए।",
+    "C": "'kirana' ठीक है: यह बताता है कैसी दुकान। Action word देखिए।",
+    "D": "'Indore' ठीक है: यह जगह बताता है। 'Father' के बाद वाला action word देखिए।"
+   }
+  },
+  "94": {
+   "why": "'We updated the app' बताता है कि समय कब से शुरू हुआ, इसलिए 'since' लगता है।",
+   "wrong": {
+    "B": "'for' कितने समय के साथ आता है ('for a month')। यहाँ शुरुआत का point है।",
+    "C": "'from' के साथ end भी चाहिए। जो समय एक point से शुरू होकर अब तक चले, उसके लिए 'since'."
+   }
+  },
+  "95": {
+   "why": "'One of the cheapest' के बाद group वाला word ('markets') आता है, पर verb उस एक market से match करता है: 'is'.",
+   "wrong": {
+    "A": "'are' 'markets' से match करता है, पर subject एक market है: 'is'.",
+    "B": "'market' सिर्फ़ एक है। 'One of the cheapest' के बाद group वाला word लगाइए: 'markets'."
+   }
+  },
+  "96": {
+   "why": "'Six months' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for six months'.",
+   "wrong": {
+    "B": "'since' शुरुआत के समय के साथ आता है ('since January')। Six months कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from May to June')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "97": {
+   "why": "'Believe' मन की हालत है, चलता हुआ काम नहीं, और Dadi 'she' है: 'believes'.",
+   "wrong": {
+    "B": "'is believing' 'believe' को अभी चल रहा काम बना देता है। मानना एक हालत है।",
+    "C": "'believe' 'I', 'you', 'we', 'they' के लिए है। Dadi 'she' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "98": {
+   "why": "Subject एक friend है, और every day आदत है, इसलिए verb पर '-es' लगता है: 'goes'.",
+   "wrong": {
+    "A": "'go' एक से ज़्यादा लोगों के लिए है, पर subject एक friend है: 'goes'.",
+    "C": "'are' एक से ज़्यादा के लिए है, और every day आदत है, अभी की बात नहीं।"
+   }
+  },
+  "99": {
+   "why": "Action word के रूप में 'lack' के बाद चीज़ सीधे आती है: 'lacks energy'. 'Of' सिर्फ़ noun के साथ आता है: 'a lack of'.",
+   "wrong": {
+    "A": "'lack of' में Ravi के लिए ठीक action word ही नहीं है। 'Ravi lacks energy' कहिए।",
+    "B": "'lacks of' में 'of' फ़ालतू है। 'Of' सिर्फ़ noun के साथ आता है: 'a lack of energy'."
+   }
+  },
+  "100": {
+   "why": "'Four weeks' कितना समय है, इसलिए 'since' नहीं, 'for' चाहिए: 'for four weeks'.",
+   "wrong": {
+    "A": "'Meera' ठीक है: वही दौड़ती है। 'Four weeks' से पहले वाला word देखिए।",
+    "B": "'running' 'has been' के बाद ठीक है। 'Four weeks' से पहले वाला छोटा word देखिए।",
+    "C": "'evening' ठीक है: every evening आदत दिखाता है। 'Four weeks' से पहले वाला word देखिए।"
+   }
+  },
+  "101": {
+   "why": "'Want' मन की हालत है, चलता हुआ काम नहीं, और Ankit 'he' है, इसलिए: 'wants'.",
+   "wrong": {
+    "A": "'is wanting' 'want' को अभी चल रहा काम बना देता है। चाहना एक हालत है।",
+    "B": "'want' 'I', 'you', 'we', 'they' के लिए है। Ankit 'he' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "102": {
+   "why": "'Discuss' के बाद चीज़ सीधे आती है: 'discussed my reports'. 'With me' बाद में आ सकता है, पर 'about' कभी नहीं।",
+   "wrong": {
+    "B": "'discussed about' में 'about' दो बार आ गया: 'discuss' का मतलब ही 'talk about' है।",
+    "C": "'Discuss' के साथ 'about' नहीं आता, sentence में बाद में भी नहीं। Reports को 'discussed' के ठीक बाद रखिए।"
+   }
+  },
+  "103": {
+   "why": "Subject एक way है, इसलिए verb 'is' होगा: one of the best ways ... is a daily walk.",
+   "wrong": {
+    "A": "'ways' ठीक है: 'one of the best' के बाद group वाला word आता है। Verb देखिए।",
+    "B": "'stay' 'to' के बाद ठीक है। One के साथ जाने वाला verb देखिए।",
+    "D": "'walk' ठीक है: a daily walk एक चीज़ है। इसके पहले वाला verb देखिए।"
+   }
+  },
+  "104": {
+   "why": "Subject एक cow है, इसलिए 'have' बन जाता है 'has', चाहे 'cows' ठीक पहले आया हो।",
+   "wrong": {
+    "B": "'have' 'cows' से match करता है, पर subject एक cow है: 'has'.",
+    "C": "'having' अकेला action word नहीं बन सकता। एक cow के लिए 'has' चाहिए।"
+   }
+  },
+  "105": {
+   "why": "'Fifty years' कितना समय है, यह बताता है, इसलिए 'for' लगता है: 'for fifty years'.",
+   "wrong": {
+    "A": "'since' शुरुआत के समय के साथ आता है ('since 1975')। Fifty years कितना समय है।",
+    "C": "'from' के साथ end भी चाहिए ('from 1975 to 1990')। अब तक कितना समय, उसके लिए 'for'."
+   }
+  },
+  "106": {
+   "why": "'Belong' एक हालत है, चलता हुआ काम नहीं, और orchard 'it' है, इसलिए 'belongs' कहते हैं।",
+   "wrong": {
+    "A": "'is belonging' 'belong' को अभी चल रहा काम बना देता है। यह एक हालत है: 'belongs'.",
+    "B": "'belong' 'I', 'you', 'we', 'they' के लिए है। Orchard 'it' है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "107": {
+   "why": "'Discuss' का मतलब ही 'talk about' (बात करना) है, इसलिए the water tank सीधे उसके बाद आता है: 'discuss the tank'.",
+   "wrong": {
+    "B": "'discuss on' में एक छोटा word ज़्यादा है जो 'discuss' को नहीं चाहिए।",
+    "C": "'discuss about' में 'about' दो बार आ गया: 'discuss' का मतलब ही 'talk about' है।"
+   }
+  },
+  "108": {
+   "why": "'2018' वह समय है जब शुरू हुआ, और यह अब तक चलता है, इसलिए: 'have used' ... 'since 2018'.",
+   "wrong": {
+    "B": "'for' कितने समय के साथ आता है ('for seven years')। 2018 शुरुआत का समय है।",
+    "C": "'are using' सिर्फ़ अभी की बात करता है। 'Since 2018' past और अब को जोड़ता है, इसलिए 'have' चाहिए।"
+   }
+  },
+  "109": {
+   "why": "'Know' मन की हालत है, चलता हुआ काम नहीं, इसलिए इसका '-ing' नहीं होता: Ramesh knows every farmer.",
+   "wrong": {
+    "A": "'Ramesh' ठीक है: वही जानता है। Action word देखिए।",
+    "C": "'farmer' 'every' के बाद ठीक है, every के साथ एक ही आता है। Action word देखिए।",
+    "D": "'mandi' ठीक है: यह जगह बताता है। 'Ramesh' के बाद वाला action word देखिए।"
+   }
+  },
+  "110": {
+   "why": "हम 'married someone' या 'got married to someone' कहते हैं, 'married with' कभी नहीं: My cousin married a teacher.",
+   "wrong": {
+    "A": "'cousin' ठीक है: मतलब चाचा, मामा, मौसी या बुआ का बच्चा। 'Married' के बाद वाला word देखिए।",
+    "B": "'married' action word के रूप में ठीक है। इसके बाद वाला छोटा word देखिए।",
+    "D": "'village' ठीक है: यह बताता है teacher कहाँ से है। 'Married' के बाद वाला word देखिए।"
+   }
+  },
+  "111": {
+   "why": "'One of' के बाद group वाला word ('farmers') आता है, पर verb उस एक farmer से match करता है: 'grows'.",
+   "wrong": {
+    "A": "'grow' 'farmers' से match करता है, पर subject एक farmer है: grows.",
+    "C": "'farmer' सिर्फ़ एक है। 'One of' के बाद group वाला word लगाइए: 'farmers'."
+   }
+  }
+ }
+}

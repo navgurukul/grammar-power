@@ -1,0 +1,851 @@
+{
+ "title": "Negative Sentences: na aur nahin",
+ "lesson": {
+  "1": "Negative sentence batata hai ki koi baat sach nahin hai ya hui nahin. Agar sentence mein pehle se 'is', 'am', 'are', 'was', 'were', 'has', 'have', 'will', 'can' ya 'should' jaisa helping word hai, to 'not' uske theek baad lagao: Arjun is not at home. We cannot come.",
+  "2": "Agar koi helping word nahin hai, to ek jodo: abhi ki baat aur aadaton ke liye 'don't' ('I', 'you', 'we', 'they') ya 'doesn't' ('he', 'she', 'it', ek insaan), aur past ke liye 'didn't'. Phir verb ka simple form ('go', 'eat', 'like'): She doesn't drink coffee. We didn't go.",
+  "3": "is, are, was, has, will, can ke baad not lagao (isn't, wasn't, hasn't, won't, can't): Arjun isn't at home today.",
+  "4": "don't, doesn't, didn't ke baad go, eat, like jaisa simple verb, bina -s aur bina past form: Riya didn't come to school yesterday.",
+  "5": "Bolne aur messages mein do words jud jaate hain: 'is not' ban jaata hai 'isn't', 'do not' ban jaata hai 'don't', 'will not' ban jaata hai 'won't', 'cannot' ban jaata hai 'can't'. 'I am' ke saath 'I'm not' bolo. 'amn't' jaisa koi word nahin hota.",
+  "6": "'Never' ka matlab hai 'not ever' (kabhi nahin), isliye yeh pehle se negative hai. Ise action word se pehle, ya 'has', 'have', 'is' ya 'will' ke baad lagao: I never eat chips. We have never seen snow. Ek sentence mein sirf ek 'not' wala word.",
+  "7": "Main meat nahin khata.",
+  "8": "Riya kal school nahin aayi.",
+  "9": "Dukaan Sunday ko khuli nahin hoti.",
+  "10": "Humne kabhi barf nahin dekhi.",
+  "11": "Sirf ek 'not' wala word lagao. 'Never', 'nothing' aur 'nobody' pehle se negative hain, isliye 'I never eat chips' bolo, 'I don't never eat chips' nahin, aur 'I didn't buy anything' bolo, 'I didn't buy nothing' nahin.",
+  "12": "'didn't' ke baad past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'She didn't go', 'She didn't went' nahin. Aur 'hungry' jaisi feelings ke liye 'am not': 'I'm not hungry', 'I don't hungry' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'I' ke saath aadat ya feeling ke liye 'not' wala word 'don't' hai, phir simple verb: I don't like.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' ya ek insaan ke liye hai. 'I' ke saath 'don't' lagao.",
+    "C": "'not' 'like' se pehle akela nahin aa sakta. English mein uske pehle 'don't' chahiye.",
+    "D": "'isn't' 'he', 'she' ya 'it' ke liye hai, aur 'like' jaise action word se pehle nahin aata."
+   }
+  },
+  "2": {
+   "why": "My sister ek insaan hai ('she'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't drink'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' ke liye hai. My sister 'she' hai, isliye 'doesn't' lagao.",
+    "C": "'isn't' 'drink' jaise simple verb se pehle nahin aata. Aadat ke liye 'doesn't' lagao.",
+    "D": "'not' akela 'drink' se pehle nahin aa sakta. 'doesn't' jodo: 'doesn't drink'."
+   }
+  },
+  "3": {
+   "why": "'Yesterday' past hai, isliye 'not' wala word 'didn't' hai, aur verb simple rehta hai: 'didn't go'.",
+   "wrong": {
+    "A": "'don't' abhi ya aadaton ki baat karta hai. 'Yesterday' past hai, isliye 'didn't' lagao.",
+    "B": "'doesn't' present mein 'he', 'she', 'it' ke liye hai. 'We' aur 'yesterday' ke saath 'didn't'.",
+    "C": "'weren't' 'go' jaise simple verb se pehle nahin aata. Past mein 'go' ke saath 'didn't' lagao."
+   }
+  },
+  "4": {
+   "why": "'At home right now' mein koi action word nahin hai, isliye 'is' ke baad 'not' lagate hain: Arjun isn't at home.",
+   "wrong": {
+    "A": "'doesn't' ke baad action word chahiye ('doesn't live'). Yahan koi nahin hai, isliye 'isn't' lagao.",
+    "C": "'don't' 'I', 'you', 'we', 'they' ke liye hai, aur iske baad action word chahiye.",
+    "D": "'didn't' past ki baat karta hai. 'Right now' ke liye present chahiye: 'isn't'."
+   }
+  },
+  "5": {
+   "why": "'doesn't' ke baad verb apne simple form mein aa jaata hai, bina '-s': 'doesn't live'.",
+   "wrong": {
+    "B": "'lives' mein '-s' reh gaya, par 'doesn't' mein pehle se hai. 'doesn't live' bolo.",
+    "C": "'living' 'doesn't' ke baad nahin aa sakta. Simple form lagao: 'live'.",
+    "D": "'lived' past form hai. 'doesn't' ke baad simple form lagao: 'live'."
+   }
+  },
+  "6": {
+   "why": "'Yet' dikhata hai ki kaam abhi tak nahin hua, aur 'they' ke saath 'have' aata hai: they haven't finished.",
+   "wrong": {
+    "A": "'hasn't' 'he', 'she', 'it' ke liye hai. 'They' ke saath 'haven't'.",
+    "B": "'didn't' ke baad simple form chahiye ('didn't finish'), par yahan finished hai.",
+    "D": "'don't' ke baad simple form chahiye, aur 'finished' 'have' ke saath jaata hai: 'haven't finished'."
+   }
+  },
+  "7": {
+   "why": "'Never' ka matlab hai 'not at any time' (kabhi nahin). Yeh 'has' aur 'been' ke beech aata hai: has never been.",
+   "wrong": {
+    "B": "'no' kisi naming word se pehle aata hai ('no money'). Yeh 'been' se pehle nahin aa sakta.",
+    "C": "'nothing' ka matlab hai 'not anything' (kuch nahin). Yeh cheez hai, time nahin, isliye 'never' lagao.",
+    "D": "'none' ka matlab hai 'not one' ('none of us'). Yeh 'been' se pehle nahin aa sakta."
+   }
+  },
+  "8": {
+   "why": "'Tomorrow' future hai, isliye 'not' wala word 'won't' (will not) hai, phir simple verb: 'won't come'.",
+   "wrong": {
+    "A": "'don't' aadaton aur abhi ke liye hai. Kal ke plan ke liye 'won't' lagao.",
+    "C": "'didn't' past ki baat karta hai. 'Tomorrow' future hai, isliye 'won't' lagao.",
+    "D": "'haven't' ke baad third form chahiye ('haven't come'), aur 'tomorrow' ke liye 'won't' chahiye."
+   }
+  },
+  "9": {
+   "why": "She ek insaan hai, isliye 'doesn't' lagate hain, phir bina '-s' ka simple verb: 'doesn't know'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' ke liye hai. 'She' ke saath 'doesn't' lagao.",
+    "B": "'doesn't knows' mein do baar '-s' hai. 'doesn't' ke baad simple form: 'know'.",
+    "D": "'not' akela 'know' se pehle nahin aa sakta. Pehle 'doesn't' lagao."
+   }
+  },
+  "10": {
+   "why": "'Never' ka matlab pehle se 'not ever' hai, isliye koi aur 'not' wala word nahin chahiye: I never eat.",
+   "wrong": {
+    "A": "'don't never' mein do 'not' wale words hain. 'Never' akela kaafi hai.",
+    "C": "'not never' mein do 'not' wale words hain, aur 'not' yahan akela nahin aa sakta.",
+    "D": "'never don't' mein do 'not' wale words hain. Bas 'never eat' bolo."
+   }
+  },
+  "11": {
+   "why": "'Didn't' pehle hi past dikha deta hai, isliye verb simple rehta hai: Riya didn't go to the market.",
+   "wrong": {
+    "A": "'Riya' theek hai: woh insaan hai. 'didn't' ke baad wala verb dekho.",
+    "C": "'to' theek hai: hum kisi jagah to jaate hain. 'didn't' ke baad wala verb check karo.",
+    "D": "'market' theek hai: yeh jagah hai. 'didn't' ke baad wala verb dekho."
+   }
+  },
+  "12": {
+   "why": "'The students' matlab ek se zyada ('they'), isliye 'not' wala word 'don't' hai: the students don't have.",
+   "wrong": {
+    "A": "'The' theek hai: yeh in students ki taraf ishara karta hai. 'not' wala word dekho.",
+    "C": "'have' 'not' wale word ke baad sahi hai, bina '-s'. Uske pehle wala word check karo.",
+    "D": "'today' theek hai: yeh time batata hai. students ke baad wala 'not' word dekho."
+   }
+  },
+  "13": {
+   "why": "'can't' ke baad verb simple form mein rehta hai, bina '-s': Arjun can't play.",
+   "wrong": {
+    "A": "'Arjun' theek hai: woh insaan hai. 'can't' ke baad wala verb dekho.",
+    "B": "'can't' theek hai: matlab woh nahin kar paata. Uske baad wala verb check karo.",
+    "D": "'guitar' theek hai: yahi woh bajata hai. 'can't' ke baad wala verb dekho."
+   }
+  },
+  "14": {
+   "why": "'Went' past hai, isliye negative mein 'didn't' lagta hai, aur 'went' wapas simple form ban jaata hai: 'didn't go'.",
+   "wrong": {
+    "A": "'not' verb se pehle akela nahin aa sakta. 'didn't' lagao, phir 'go'.",
+    "B": "'didn't went' mein past do baar dikh raha hai. 'didn't' ke baad 'go' lagao.",
+    "C": "'doesn't' present ke liye hai, aur 'went' ke saath nahin aata. 'didn't go' bolo."
+   }
+  },
+  "15": {
+   "why": "'Kabhi nahin aati' ek aadat hai. Akela 'never' sentence ko negative bana deta hai, aur 'she' ke saath verb par '-s' lagta hai: 'never comes'.",
+   "wrong": {
+    "A": "'doesn't never' mein do 'not' wale words hain. 'Never' kaafi hai: she never comes.",
+    "B": "'come' par '-s' nahin hai, par she ek insaan hai. 'never comes' bolo.",
+    "D": "'is' aur 'comes' saath nahin aa sakte. Bas she never comes bolo."
+   }
+  },
+  "16": {
+   "why": "My grandmother ek insaan hai ('she'), isliye aadat ke liye 'not' wala word 'doesn't' hai, phir simple verb: 'eat'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. My grandmother 'she' hai, isliye 'doesn't' lagao.",
+    "C": "'isn't' 'eat' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "17": {
+   "why": "'Ready' dal ke baare mein batata hai; yeh action word nahin hai. Isliye 'is' ke baad 'not' lagate hain: the dal isn't ready.",
+   "wrong": {
+    "B": "'doesn't' ke baad action word chahiye. 'Ready' dal ke baare mein batata hai, isliye 'isn't' lagao.",
+    "C": "'didn't' past ki baat karta hai aur uske baad action word chahiye. Abhi ke liye 'isn't' lagao."
+   }
+  },
+  "18": {
+   "why": "'Last night' past hai, isliye 'not' wala word 'didn't' hai, aur verb simple rehta hai: 'didn't order'.",
+   "wrong": {
+    "B": "'don't' abhi ya aadaton ke liye hai. 'Last night' past hai, isliye 'didn't' lagao.",
+    "C": "'weren't' 'order' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "19": {
+   "why": "'Didn't' pehle hi past dikha deta hai, isliye verb simple rehta hai: Rahul didn't add salt.",
+   "wrong": {
+    "A": "'Rahul' theek hai: woh khana bana raha hai. 'didn't' ke baad wala verb dekho.",
+    "B": "'didn't' past ke kaam ke liye theek hai. Dikkat uske baad wale verb mein hai.",
+    "D": "'rice' theek hai: yahi usne banaya. 'didn't' ke baad wala verb check karo."
+   }
+  },
+  "20": {
+   "why": "'Hungry' batata hai ki main kaisa feel kar raha hoon; yeh action nahin hai. Isliye 'am' ke saath 'not': I'm not hungry.",
+   "wrong": {
+    "A": "'don't' ke baad action word chahiye. 'Hungry' ek feeling hai, isliye 'I'm not' bolo.",
+    "B": "'not' I ke baad akela nahin aa sakta. Isko 'am' chahiye: 'I'm not'.",
+    "C": "English mein 'amn't' jaisa koi word nahin hai. 'I'm not' ya 'I am not' bolo."
+   }
+  },
+  "21": {
+   "why": "Pressure cooker ek cheez hai ('it'), aur 'whistle' action word hai, isliye 'doesn't whistle' lagate hain.",
+   "wrong": {
+    "A": "'isn't' 'whistle' jaise simple verb se pehle nahin aata. 'doesn't' lagao.",
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Cooker 'it' hai, isliye 'doesn't' lagao.",
+    "C": "'not' akela 'whistle' se pehle nahin aa sakta. Uske pehle 'doesn't' jodo."
+   }
+  },
+  "22": {
+   "why": "'Never' 'has' ke saath ab tak ki poori life cover karta hai: she has never tried dosa, ek baar bhi nahin.",
+   "wrong": {
+    "B": "'doesn't try' abhi ki uski aadat batata hai, poori life nahin.",
+    "C": "'didn't try ... yesterday' sirf ek din ki baat hai, poori life ki nahin."
+   }
+  },
+  "23": {
+   "why": "Sirf ek 'not' wala word lagao. 'isn't' ke baad 'any' bolo: there isn't any milk.",
+   "wrong": {
+    "B": "'isn't no' mein do 'not' wale words hain. 'isn't' ke baad 'any' lagao.",
+    "C": "'is not milk' adhoora lagta hai. there isn't any milk bolo, ya there is no milk."
+   }
+  },
+  "24": {
+   "why": "My phone ek cheez hai ('it'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't charge'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. My phone 'it' hai, isliye 'doesn't' lagao.",
+    "C": "'isn't' 'charge' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "25": {
+   "why": "'Yesterday' past hai, isliye 'not' wala word 'didn't' hai, aur verb simple rehta hai: 'didn't get'.",
+   "wrong": {
+    "B": "'don't' abhi ya aadaton ki baat karta hai. 'Yesterday' past hai, isliye 'didn't' lagao.",
+    "C": "'wasn't' 'get' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "26": {
+   "why": "Aarav ek insaan hai ('he'), isliye aadat ke liye 'doesn't' lagate hain, phir simple verb: 'doesn't use'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Aarav 'he' hai, isliye 'doesn't' lagao.",
+    "C": "'not' akela 'use' se pehle nahin aa sakta. Isko 'doesn't' chahiye."
+   }
+  },
+  "27": {
+   "why": "'Can' pehle se helping word hai, isliye bas uske saath 'not' jodo: 'can't run', simple verb ke saath.",
+   "wrong": {
+    "A": "'not' 'can' ke baad aata hai, pehle nahin: 'cannot' ya 'can't'.",
+    "B": "'isn't' 'run' jaise simple verb se pehle nahin aata. 'can't' lagao.",
+    "C": "'can' ke saath kabhi 'do' ya 'does' nahin aata. Bas 'can't run' bolo."
+   }
+  },
+  "28": {
+   "why": "'doesn't' ke baad verb ka '-s' hat jaata hai, kyunki 'doesn't' mein pehle se hai: 'doesn't understand'.",
+   "wrong": {
+    "A": "'robot' theek hai: isi ki baat ho rahi hai. 'doesn't' ke baad wala verb dekho.",
+    "B": "'doesn't' ek robot ke liye sahi hai. Dikkat uske baad wale verb mein hai.",
+    "D": "'commands' theek hai: yahi robot sunta hai. 'understands' check karo."
+   }
+  },
+  "29": {
+   "why": "'Yet' dikhata hai ki kaam abhi tak nahin hua. 'haven't' ke baad third form lagao: 'haven't installed'.",
+   "wrong": {
+    "A": "'install' simple form hai. 'haven't' ke baad third form lagao: 'installed'.",
+    "B": "'didn't installed' mein past do baar dikh raha hai. 'didn't' ke baad verb simple rehta hai.",
+    "C": "'not' verb se pehle akela nahin aa sakta. 'haven't installed' lagao."
+   }
+  },
+  "30": {
+   "why": "'Till he was eighteen' past hai, isliye 'didn't' lagate hain, aur verb simple rehta hai: 'didn't have'.",
+   "wrong": {
+    "A": "'didn't had' mein past do baar dikh raha hai. 'didn't' ke baad 'have' lagao.",
+    "B": "'wasn't' 'have' jaise simple verb se pehle nahin aata. 'didn't have' lagao."
+   }
+  },
+  "31": {
+   "why": "Sentence mein pehle se 'has' hai, isliye bas uske saath 'not' jodo: 'hasn't replied'. 'Replied' waise hi rehta hai.",
+   "wrong": {
+    "A": "'didn't replied' mein past do baar dikh raha hai. Aur 'not' lene ke liye 'has' pehle se hai.",
+    "B": "'doesn't' 'replied' ke saath nahin aata. Yahan helping word 'has' hai: 'hasn't replied'.",
+    "C": "'hasn't' ke baad third form lagao: 'replied', 'reply' nahin."
+   }
+  },
+  "32": {
+   "why": "'I' ke saath 'not' wala word 'don't' hai, phir simple verb: I don't understand.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'don't' lagao.",
+    "C": "'am not' 'understand' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "33": {
+   "why": "'Nervous' batata hai ki usne kaisa feel kiya, yeh action nahin hai, aur 'yesterday' past hai, isliye 'wasn't' lagate hain.",
+   "wrong": {
+    "A": "'didn't' ke baad action word chahiye. 'Nervous' ek feeling hai, isliye 'wasn't' lagao.",
+    "B": "'isn't' abhi ke liye hai. 'Yesterday' past hai, isliye 'wasn't' lagao."
+   }
+  },
+  "34": {
+   "why": "'Many companies' matlab ek se zyada ('they'), isliye 'not' wala word 'don't' hai, phir simple verb: 'hire'.",
+   "wrong": {
+    "B": "'doesn't' ek insaan ya cheez ke liye hai. Many companies ek se zyada hain.",
+    "C": "'aren't' 'hire' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "35": {
+   "why": "Priya ek insaan hai ('she'), isliye 'not' wala word 'doesn't' hai: Priya doesn't speak French.",
+   "wrong": {
+    "A": "'Priya' theek hai: woh insaan hai. Uske naam ke baad wala 'not' word dekho.",
+    "C": "'speak' 'not' wale word ke baad sahi hai, bina '-s'. Uske pehle wala word check karo.",
+    "D": "'speaks' theek hai: 'she' ke saath aur bina 'not' word ke verb par '-s' lagta hai. Pehle dekho."
+   }
+  },
+  "36": {
+   "why": "'Last week' past hai, isliye 'not' wala word 'didn't' hai, phir simple verb: 'didn't call'.",
+   "wrong": {
+    "A": "'doesn't' abhi ya aadaton ki baat karta hai. 'Last week' past hai, isliye 'didn't' lagao.",
+    "B": "'wasn't' 'call' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "37": {
+   "why": "'Will' pehle se helping word hai, isliye uske saath 'not' jodo: 'will not', ya 'won't', phir simple verb: 'give'.",
+   "wrong": {
+    "A": "'to' 'will not' ke baad nahin aata. will not give up bolo.",
+    "B": "'will' ke saath kabhi 'do' nahin aata. 'will' ke baad 'not' lagao: 'won't'.",
+    "C": "English mein 'willn't' jaisa koi word nahin hai. 'Will not' chhota hokar 'won't' banta hai."
+   }
+  },
+  "38": {
+   "why": "'Never' ka matlab pehle se 'not ever' hai, isliye koi aur 'not' wala word nahin chahiye. 'have' ke baad third form: 'worked'.",
+   "wrong": {
+    "A": "'haven't never' mein do 'not' wale words hain. 'Never' akela kaafi hai.",
+    "B": "'have never' ke baad third form lagao: 'worked', 'work' nahin.",
+    "C": "'didn't never' mein do 'not' wale words hain. 'have never worked' bolo."
+   }
+  },
+  "39": {
+   "why": "'Can't' ka matlab hai nahin kar sakte. Yeh dikhata hai ki aap chahte ho, par koi cheez rok rahi hai: I can't join.",
+   "wrong": {
+    "A": "'don't join' har hafte ki aadat jaisa lagta hai, kar paane ki baat nahin.",
+    "C": "'didn't join' past ke kisi Monday ki baat karta hai, kar paane ki nahin."
+   }
+  },
+  "40": {
+   "why": "'Plants' matlab ek se zyada ('they'), isliye 'not' wala word 'don't' hai, phir simple verb: 'grow'.",
+   "wrong": {
+    "B": "'doesn't' ek cheez ke liye hai. Plants ek se zyada hain, isliye 'don't' lagao.",
+    "C": "'aren't' 'grow' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "41": {
+   "why": "The Moon ek cheez hai ('it'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'have'.",
+   "wrong": {
+    "A": "'isn't' 'have' jaise simple verb se pehle nahin aata. 'doesn't' lagao.",
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. The Moon 'it' hai, isliye 'doesn't' lagao."
+   }
+  },
+  "42": {
+   "why": "'A planet' naming word hai, action nahin, isliye 'is' ke baad 'not' lagate hain: Pluto isn't a planet.",
+   "wrong": {
+    "A": "'doesn't' ke baad action word chahiye. Yahan 'is' chahiye: 'isn't'.",
+    "C": "'not' Pluto ke baad akela nahin aa sakta. Isko 'is' chahiye: 'isn't'."
+   }
+  },
+  "43": {
+   "why": "'Didn't' pehle hi past dikha deta hai, isliye verb simple rehta hai: the experiment didn't work.",
+   "wrong": {
+    "A": "'experiment' theek hai: yahi kaam nahin kiya. 'didn't' ke baad wala verb dekho.",
+    "B": "'didn't' past ki baat ke liye theek hai. Dikkat uske baad wale verb mein hai.",
+    "D": "'wires' theek hai: ek se zyada hain, 'were' ke saath. 'didn't' ke baad wala verb check karo."
+   }
+  },
+  "44": {
+   "why": "'Snakes' matlab ek se zyada ('they'), aur yahan 'have' main verb hai, isliye 'don't have' lagate hain.",
+   "wrong": {
+    "A": "'doesn't' ek cheez ke liye hai. Snakes ek se zyada hain, isliye 'don't' lagao.",
+    "B": "'haven't have' mein 'have' do baar aa gaya. Yahan 'have' main verb hai, isliye 'don't' lagao.",
+    "C": "'aren't' 'have' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "45": {
+   "why": "Sound ek cheez hai ('it'), isliye 'doesn't' lagate hain, phir bina '-s' ka simple verb: 'doesn't travel'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Sound 'it' hai, isliye 'doesn't' lagao.",
+    "B": "'not' akela 'travel' se pehle nahin aa sakta. 'doesn't' lagao.",
+    "C": "'doesn't travels' mein do baar '-s' hai. 'doesn't' ke baad 'travel' lagao."
+   }
+  },
+  "46": {
+   "why": "'Yesterday' past hai, aur 'launch' action word hai, isliye 'didn't' lagate hain, phir simple verb: 'launch'.",
+   "wrong": {
+    "B": "'wasn't' 'launch' jaise simple verb se pehle nahin aata. 'didn't' lagao.",
+    "C": "'hasn't' ke baad third form chahiye ('hasn't launched'), aur 'yesterday' ke liye 'didn't' chahiye."
+   }
+  },
+  "47": {
+   "why": "Jo fact hamesha sach ho uske liye present lagta hai, aur nail it hai: an iron nail doesn't float.",
+   "wrong": {
+    "A": "'didn't float' past ke ek time ki baat hai, jaise ek experiment.",
+    "B": "'isn't floating' abhi is pal ki baat hai, general fact nahin."
+   }
+  },
+  "48": {
+   "why": "Our captain ek insaan hai ('he'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't like'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Our captain 'he' hai, isliye 'doesn't' lagao.",
+    "C": "'isn't' simple verb 'like' se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "49": {
+   "why": "'In the nets' mein koi action word nahin hai, players ek se zyada hain, aur baat past ki hai: 'weren't'.",
+   "wrong": {
+    "B": "'didn't' ke baad action word chahiye ('didn't practise'). Yahan koi nahin hai.",
+    "C": "'doesn't' ek insaan ke liye aur abhi ke liye hai. Players kai hain, aur this morning past hai."
+   }
+  },
+  "50": {
+   "why": "'The 2023 World Cup' past mein hai, isliye 'didn't' lagate hain, phir simple verb: 'didn't lose'.",
+   "wrong": {
+    "A": "'doesn't' abhi ya aadaton ki baat karta hai. '2023' past hai, isliye 'didn't' lagao.",
+    "B": "'wasn't' 'lose' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "51": {
+   "why": "Rahul ek insaan hai ('he'), isliye helping word 'has' hai: Rahul hasn't scored a fifty.",
+   "wrong": {
+    "A": "'Rahul' theek hai: woh batter hai. Uske naam ke baad wala helping word dekho.",
+    "C": "'scored' 'has not' ke baad sahi hai: yeh third form hai. Uske pehle wala word check karo.",
+    "D": "'season' theek hai: yeh time batata hai. Rahul ke baad wala word dekho."
+   }
+  },
+  "52": {
+   "why": "'Tonight' aage ka time hai, aur 'start' action word hai, isliye 'won't' (will not) lagate hain, phir 'start'.",
+   "wrong": {
+    "A": "'isn't' 'start' jaise simple verb se pehle nahin aata. 'won't' lagao.",
+    "B": "'not' akela 'start' se pehle nahin aa sakta. 'won't' lagao.",
+    "C": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Match 'it' hai, aur 'tonight' ke liye 'won't' chahiye."
+   }
+  },
+  "53": {
+   "why": "'Didn't' pehle hi past dikha deta hai, isliye 'win' apne simple form mein rehta hai: 'didn't win'.",
+   "wrong": {
+    "A": "'didn't won' mein past do baar dikh raha hai. 'didn't' ke baad 'win' lagao.",
+    "B": "'not' akela 'won' se pehle nahin aa sakta. 'didn't win' lagao.",
+    "C": "'doesn't' present ke liye hai, aur 'won' ke saath nahin aata. 'didn't win' lagao."
+   }
+  },
+  "54": {
+   "why": "'Never' 'has' ke saath ab tak ka poora career cover karta hai: he has never taken a wicket.",
+   "wrong": {
+    "A": "'didn't take ... today' sirf ek match ki baat hai, poore career ki nahin.",
+    "C": "'doesn't take many' matlab woh thode lete hai, yaani kuch wickets toh liye hain."
+   }
+  },
+  "55": {
+   "why": "Sirf ek 'not' wala word lagao. 'isn't' ke baad 'anyone' bolo: there isn't anyone in the stands.",
+   "wrong": {
+    "A": "'isn't no one' mein do 'not' wale words hain. 'isn't' ke baad 'anyone' lagao.",
+    "B": "'There not' mein 'is' chhoot gaya. there isn't anyone bolo.",
+    "C": "'no anyone' do words ko mila deta hai. there is no one bolo, ya there isn't anyone."
+   }
+  },
+  "56": {
+   "why": "Sneha ek insaan hai ('she'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't live'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Sneha 'she' hai, isliye 'doesn't' lagao.",
+    "C": "'isn't' 'live' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "57": {
+   "why": "'Crowded' library ke baare mein batata hai, action nahin, aur 'yesterday' past hai, isliye 'wasn't' lagate hain.",
+   "wrong": {
+    "A": "'didn't' ke baad action word chahiye. 'Crowded' library ke baare mein batata hai, isliye 'wasn't' lagao.",
+    "B": "'weren't' ek se zyada ke liye hai. Library ek jagah hai, isliye 'wasn't' lagao."
+   }
+  },
+  "58": {
+   "why": "'Yet' ka matlab hai ab tak, aur 'I' ke saath 'have' aata hai: I haven't finished.",
+   "wrong": {
+    "A": "'hasn't' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'haven't' lagao.",
+    "C": "'don't' ke baad simple form chahiye ('don't finish'). 'finished' aur 'yet' ke saath 'haven't' lagao."
+   }
+  },
+  "59": {
+   "why": "'My roommates' matlab ek se zyada ('they'), isliye 'not' wala word 'don't' hai: they don't wake up.",
+   "wrong": {
+    "A": "'roommates' theek hai: yahi log hain. Iske baad wala 'not' word dekho.",
+    "C": "'wake' 'not' wale word ke baad sahi hai, bina '-s'. Uske pehle wala word check karo.",
+    "D": "'Sundays' theek hai: yeh time batata hai. 'not' wala word dekho."
+   }
+  },
+  "60": {
+   "why": "'Should' helping word hai, isliye bas uske baad 'not' jodo: 'shouldn't copy'.",
+   "wrong": {
+    "B": "'should' ke saath kabhi 'do' nahin aata. Uske baad 'not' lagao: 'shouldn't'.",
+    "C": "'not' 'should' ke baad aata hai, pehle nahin: 'should not' ya 'shouldn't'."
+   }
+  },
+  "61": {
+   "why": "Past ke liye 'didn't' lagao, aur phir simple verb: 'didn't attend'.",
+   "wrong": {
+    "A": "'not' verb se pehle akela nahin aa sakta. 'didn't attend' lagao.",
+    "B": "'didn't attended' mein past do baar dikh raha hai. 'didn't' ke baad 'attend' lagao."
+   }
+  },
+  "62": {
+   "why": "Sentence mein 'are' hai, isliye uske baad 'not' lagao: 'aren't'. 'Results' ek se zyada hain.",
+   "wrong": {
+    "A": "'don't' ke baad action word chahiye. 'Out' action word nahin hai, isliye 'aren't' lagao.",
+    "B": "'isn't' ek cheez ke liye hai. Results ek se zyada hain, isliye 'aren't' lagao.",
+    "C": "'not' results ke baad akela nahin aa sakta. Isko 'are' chahiye: 'aren't'."
+   }
+  },
+  "63": {
+   "why": "'Nobody' ka matlab pehle se 'not anybody' hai, isliye verb positive rehta hai: 'nobody came'.",
+   "wrong": {
+    "A": "'Nobody didn't' mein do 'not' wale words hain. 'Nobody' kaafi hai: 'nobody came'.",
+    "B": "'not' 'nobody' ke saath do 'not' wale words bana deta hai. 'nobody came' bolo.",
+    "C": "'don't' 'nobody' ke saath doosra 'not' jod deta hai. Bas 'nobody came' bolo."
+   }
+  },
+  "64": {
+   "why": "My manager ek insaan hai, isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't reply'.",
+   "wrong": {
+    "A": "'isn't' 'reply' jaise simple verb se pehle nahin aata. 'doesn't' lagao.",
+    "C": "'don't' 'I', 'you', 'we', 'they' ke liye hai. My manager ek insaan hai, isliye 'doesn't' lagao."
+   }
+  },
+  "65": {
+   "why": "'At my desk' mein koi action word nahin hai, aur 'when the client called' past hai, isliye I ke saath: 'wasn't'.",
+   "wrong": {
+    "B": "'didn't' ke baad action word chahiye. Yahan 'was' chahiye: 'wasn't'.",
+    "C": "'weren't' 'you', 'we', 'they' ke liye hai. 'I' ke saath 'wasn't' lagao."
+   }
+  },
+  "66": {
+   "why": "'Working' '-ing' form hai, isliye uske pehle 'is' chahiye: the printer isn't working.",
+   "wrong": {
+    "A": "'doesn't' ke baad simple form chahiye ('doesn't work'), 'working' nahin.",
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai, aur 'working' se pehle nahin aa sakta."
+   }
+  },
+  "67": {
+   "why": "'don't' ke baad verb simple form mein hota hai: we don't have a meeting today.",
+   "wrong": {
+    "A": "'We' theek hai: yeh team hai. 'don't' ke baad wala verb dekho.",
+    "B": "'don't' we ke liye sahi hai. Dikkat uske baad wale verb mein hai.",
+    "D": "'boss' theek hai: yeh batata hai ki leave par kaun hai. 'don't' ke baad wala verb check karo."
+   }
+  },
+  "68": {
+   "why": "'Last month' past hai, isliye 'not' wala word 'didn't' hai, phir simple verb: 'didn't take'.",
+   "wrong": {
+    "A": "'hasn't' ke baad third form chahiye ('hasn't taken'), aur 'last month' ke liye 'didn't' chahiye.",
+    "B": "'doesn't' abhi ya aadaton ki baat karta hai. 'Last month' past hai, isliye 'didn't' lagao.",
+    "C": "'wasn't' 'take' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "69": {
+   "why": "'Yet' ka matlab hai ab tak, isliye 'hasn't' lagate hain, phir 'come' ka third form, jo 'come' hi hai.",
+   "wrong": {
+    "A": "'came' past form hai. 'hasn't' ke baad third form lagao: 'come'.",
+    "B": "'didn't came' mein past do baar dikh raha hai. 'Yet' ke saath 'hasn't come' bolo.",
+    "C": "'not' salary ke baad akela nahin aa sakta. Isko 'hasn't' chahiye: 'hasn't come'."
+   }
+  },
+  "70": {
+   "why": "'Since he joined' past ko abhi se jodta hai, isliye 'has' ke saath 'not' lagate hain: 'hasn't been'.",
+   "wrong": {
+    "A": "'didn't' ke baad simple form chahiye ('didn't go'), aur 'since' ke saath 'hasn't' chahiye.",
+    "B": "'doesn't' 'been' se pehle nahin aa sakta. 'Since he joined' ke saath 'hasn't' chahiye.",
+    "C": "'isn't' 'been' se pehle nahin aa sakta. 'hasn't been' lagao."
+   }
+  },
+  "71": {
+   "why": "'Doesn't take ... to work' office jaane ka uska roz ka tareeka batata hai, isliye yeh aadat hai.",
+   "wrong": {
+    "A": "'didn't take ... today' past ke ek din ki baat hai, aadat nahin.",
+    "C": "'isn't taking ... today' sirf aaj ki baat hai, uski aadat nahin."
+   }
+  },
+  "72": {
+   "why": "'My parents' matlab do log ('they'), isliye 'not' wala word 'don't' hai, phir simple verb: 'watch'.",
+   "wrong": {
+    "B": "'doesn't' ek insaan ke liye hai. My parents do hain, isliye 'don't' lagao.",
+    "C": "'aren't' 'watch' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "73": {
+   "why": "'Very good' songs ke baare mein batata hai, action nahin, aur songs ek se zyada hain: 'weren't'.",
+   "wrong": {
+    "A": "'didn't' ke baad action word chahiye. Yahan 'were' chahiye: 'weren't'.",
+    "B": "'wasn't' ek cheez ke liye hai. Songs ek se zyada hain, isliye 'weren't' lagao."
+   }
+  },
+  "74": {
+   "why": "'Yet' ka matlab hai ab tak, isliye 'I' ke saath 'haven't' lagate hain, phir third form: 'seen'.",
+   "wrong": {
+    "A": "'didn't seen' do forms ko mila deta hai. 'seen' aur 'yet' ke saath 'haven't' lagao.",
+    "C": "'don't' 'seen' ke saath nahin aata. 'Yet' ke saath 'haven't' lagao."
+   }
+  },
+  "75": {
+   "why": "'doesn't' ke baad verb ka '-s' hat jaata hai: the singer doesn't sing old songs.",
+   "wrong": {
+    "A": "'singer' theek hai: woh insaan hai. 'doesn't' ke baad wala verb dekho.",
+    "B": "'doesn't' ek singer ke liye sahi hai. Dikkat uske baad wale verb mein hai.",
+    "D": "'concerts' theek hai: yeh batata hai kahan. 'doesn't' ke baad wala verb check karo."
+   }
+  },
+  "76": {
+   "why": "'Last Friday' past hai, isliye 'not' wala word 'didn't' hai, phir simple verb: 'didn't get'.",
+   "wrong": {
+    "B": "'don't' abhi ya aadaton ki baat karta hai. 'Last Friday' past hai, isliye 'didn't' lagao.",
+    "C": "'weren't' 'get' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "77": {
+   "why": "'On that app' mein koi action word nahin hai, isliye 'is' ke baad 'not' lagate hain: the show isn't on that app.",
+   "wrong": {
+    "A": "'doesn't' ke baad action word chahiye. Yahan 'is' lagao: 'isn't'.",
+    "B": "'not' show ke baad akela nahin aa sakta. Isko 'is' chahiye: 'isn't'.",
+    "C": "'don't' 'I', 'you', 'we', 'they' ke liye hai, aur iske baad action word chahiye."
+   }
+  },
+  "78": {
+   "why": "'Never' action word se pehle aata hai, aur Raj ek insaan hai, isliye verb par '-s' rehta hai: 'never watches'.",
+   "wrong": {
+    "A": "'never' action word se pehle aata hai, baad mein nahin: 'never watches'.",
+    "B": "'watch' par yahan '-s' chahiye, kyunki 'never' 'doesn't' nahin hai. Raj 'he' hai: 'never watches'.",
+    "C": "'doesn't never' mein do 'not' wale words hain. Akela 'never' kaafi hai."
+   }
+  },
+  "79": {
+   "why": "'The actors' matlab ek se zyada, isliye past ka 'not' wala word 'weren't' hai: the actors weren't happy.",
+   "wrong": {
+    "A": "'actors' theek hai: yahi log hain. Iske baad wala word dekho.",
+    "C": "'happy' theek hai: yeh batata hai unhe kaisa laga. Uske pehle wala word check karo.",
+    "D": "'changes' theek hai: isi se woh pareshaan the. actors ke baad wala word dekho."
+   }
+  },
+  "80": {
+   "why": "This train ek cheez hai ('it'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't stop'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Train 'it' hai, isliye 'doesn't' lagao.",
+    "B": "'isn't' 'stop' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "81": {
+   "why": "'In Shimla' mein koi action word nahin hai, aur past mein 'we' ke saath 'were' aata hai: we weren't in Shimla.",
+   "wrong": {
+    "A": "'didn't' ke baad action word chahiye. Yahan 'were' lagao: 'weren't'.",
+    "C": "'wasn't' 'I', 'he', 'she', 'it' ke liye hai. 'We' ke saath 'weren't' lagao."
+   }
+  },
+  "82": {
+   "why": "'Can' helping word hai, isliye 'not' uske theek baad aata hai: 'can't find'.",
+   "wrong": {
+    "B": "'can' ke saath kabhi 'do' nahin aata. Bas 'can't find' bolo.",
+    "C": "'not' 'can' ke baad aata hai, pehle nahin: 'can't' ya 'cannot'."
+   }
+  },
+  "83": {
+   "why": "'Didn't' pehle hi past dikha deta hai, isliye verb simple rehta hai: the bus didn't stop.",
+   "wrong": {
+    "A": "'bus' theek hai: isi ki baat ho rahi hai. 'didn't' ke baad wala verb dekho.",
+    "B": "'didn't' past ki baat ke liye theek hai. Dikkat uske baad wale verb mein hai.",
+    "D": "'walked' theek hai: bina 'not' word ke past form sahi hai. Pehle dekho."
+   }
+  },
+  "84": {
+   "why": "'Never' ka matlab hai 'not at any time' (kabhi nahin). Yeh 'have' aur 'travelled' ke beech aata hai: have never travelled.",
+   "wrong": {
+    "A": "'no' kisi naming word se pehle aata hai ('no tickets'). Yeh 'travelled' se pehle nahin aa sakta.",
+    "B": "'nothing' ek cheez hai, time nahin. 'never' lagao."
+   }
+  },
+  "85": {
+   "why": "'Hotels' matlab ek se zyada, isliye hum bolte hain there aren't any hotels near the temple.",
+   "wrong": {
+    "A": "'isn't' ek cheez ke liye hai. Hotels ek se zyada hain, isliye 'aren't' lagao.",
+    "B": "'There don't have' do tareeke mila deta hai. there aren't any hotels bolo.",
+    "C": "'There not' mein 'are' chhoot gaya. there aren't bolo."
+   }
+  },
+  "86": {
+   "why": "'Yet' ka matlab hai ab tak, aur Tenzin ek insaan hai, isliye 'hasn't' lagate hain, phir 'booked'.",
+   "wrong": {
+    "A": "'didn't booked' mein past do baar dikh raha hai. 'Yet' ke saath 'hasn't booked' lagao.",
+    "B": "'doesn't' 'booked' ke saath nahin aata. 'Yet' ke saath 'hasn't' lagao.",
+    "C": "'haven't' 'I', 'you', 'we', 'they' ke liye hai. Tenzin 'he' hai, isliye 'hasn't' lagao."
+   }
+  },
+  "87": {
+   "why": "Sentence mein 'was' hai, isliye uske saath 'not' jodo: the flight wasn't on time.",
+   "wrong": {
+    "A": "'didn't' ke baad action word chahiye. On time action word nahin hai, isliye 'wasn't' lagao.",
+    "C": "'weren't' ek se zyada ke liye hai. Flight ek hai, isliye 'wasn't' lagao."
+   }
+  },
+  "88": {
+   "why": "'I' ke saath aadat ke liye 'not' wala word 'don't' hai, phir simple verb: I don't carry.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'don't' lagao.",
+    "C": "'am not' 'carry' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "89": {
+   "why": "'Yesterday' past hai, isliye 'not' wala word 'didn't' hai, phir simple verb: 'didn't give'.",
+   "wrong": {
+    "A": "'doesn't' abhi ya aadaton ki baat karta hai. 'Yesterday' past hai, isliye 'didn't' lagao.",
+    "B": "'wasn't' 'give' jaise simple verb se pehle nahin aata. 'didn't' lagao."
+   }
+  },
+  "90": {
+   "why": "'Expensive' shoes ke baare mein batata hai, action nahin, aur shoes ek se zyada hain: 'aren't'.",
+   "wrong": {
+    "A": "'don't' ke baad action word chahiye. 'Expensive' shoes ke baare mein batata hai, isliye 'aren't' lagao.",
+    "C": "'isn't' ek cheez ke liye hai. These shoes ek se zyada hain, isliye 'aren't' lagao."
+   }
+  },
+  "91": {
+   "why": "My brother ek insaan hai ('he'), isliye 'not' wala word 'doesn't' hai: he doesn't save any money.",
+   "wrong": {
+    "A": "'brother' theek hai: woh insaan hai. Iske baad wala 'not' word dekho.",
+    "C": "'save' 'not' wale word ke baad sahi hai, bina '-s'. Uske pehle wala word check karo.",
+    "D": "'salary' theek hai: paisa yahin se aata hai. 'not' wala word dekho."
+   }
+  },
+  "92": {
+   "why": "'Yet' ka matlab hai ab tak, aur Priya ek insaan hai, isliye 'hasn't' lagate hain, phir 'paid'.",
+   "wrong": {
+    "B": "'haven't' 'I', 'you', 'we', 'they' ke liye hai. Priya 'she' hai, isliye 'hasn't' lagao.",
+    "C": "'didn't paid' mein past do baar dikh raha hai. 'Yet' ke saath 'hasn't paid' lagao."
+   }
+  },
+  "93": {
+   "why": "'No' money jaise naming word se pehle aata hai: I have no money. Sirf ek 'not' wala word lagao.",
+   "wrong": {
+    "A": "'not' seedha 'money' se pehle nahin aa sakta. 'have no money' bolo, ya 'don't have any money'.",
+    "B": "'don't have no' mein do 'not' wale words hain. Ek lagao: I have no money.",
+    "C": "'haven't no' mein do 'not' wale words hain. I have no money bolo."
+   }
+  },
+  "94": {
+   "why": "'Bought' past hai, isliye 'didn't' lagate hain, aur 'bought' wapas simple form ban jaata hai: 'didn't buy'.",
+   "wrong": {
+    "A": "'didn't bought' mein past do baar dikh raha hai. 'didn't' ke baad 'buy' lagao.",
+    "B": "'doesn't' present ke liye hai, aur 'bought' ke saath nahin aata.",
+    "C": "'not' akela 'bought' se pehle nahin aa sakta. 'didn't buy' lagao."
+   }
+  },
+  "95": {
+   "why": "Blank ke baad 'arrived' hai, isliye 'has' chahiye: the order hasn't arrived, yaani woh abhi tak nahin aaya.",
+   "wrong": {
+    "A": "'didn't arrived' mein past do baar dikh raha hai. 'arrived' ke saath 'hasn't' lagao.",
+    "B": "'isn't' 'arrived' se pehle nahin aa sakta. 'hasn't arrived' lagao."
+   }
+  },
+  "96": {
+   "why": "'Should' helping word hai, isliye uske theek baad 'not' jodo: children shouldn't drink.",
+   "wrong": {
+    "A": "'should' ke saath kabhi 'do' nahin aata. Uske baad 'not' lagao: 'shouldn't'.",
+    "C": "'not' 'should' ke baad aata hai, pehle nahin: 'should not' ya 'shouldn't'."
+   }
+  },
+  "97": {
+   "why": "My father ek insaan hai ('he'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'doesn't eat'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' ke liye hai. My father 'he' hai, isliye 'doesn't' lagao.",
+    "C": "'isn't' 'eat' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "98": {
+   "why": "'Yesterday' past hai, aur yahan 'feel' action word hai, isliye 'didn't' lagate hain, phir 'feel'.",
+   "wrong": {
+    "A": "'wasn't' 'feel' jaise simple verb se pehle nahin aata. 'didn't' lagao.",
+    "B": "'don't' abhi ya aadaton ki baat karta hai. 'Yesterday' past hai, isliye 'didn't' lagao."
+   }
+  },
+  "99": {
+   "why": "'Agree' action word hai, isliye 'not' wala word 'don't' hai, 'am' nahin: I don't agree.",
+   "wrong": {
+    "A": "'am not' describe karne wale words ke saath aata hai ('am not tired'). 'Agree' verb hai: 'don't agree'.",
+    "B": "'not' akela 'agree' se pehle nahin aa sakta. 'don't' lagao.",
+    "C": "'doesn't' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'don't' lagao."
+   }
+  },
+  "100": {
+   "why": "'Since his exams started' past ko abhi se jodta hai, isliye 'hasn't' lagate hain, phir 'slept'.",
+   "wrong": {
+    "A": "'didn't slept' mein past do baar dikh raha hai, aur 'since' ke saath 'hasn't' chahiye.",
+    "C": "'doesn't' 'slept' ke saath nahin aata. 'hasn't slept' lagao."
+   }
+  },
+  "101": {
+   "why": "Yoga ek cheez hai ('it'), isliye 'not' wala word 'doesn't' hai: yoga doesn't need costly equipment.",
+   "wrong": {
+    "A": "'Yoga' theek hai: isi ki baat ho rahi hai. 'not' wala word dekho.",
+    "C": "'need' 'not' wale word ke baad sahi hai, bina '-s'. Uske pehle wala word check karo.",
+    "D": "'equipment' theek hai: yahi yoga ko nahin chahiye. 'not' wala word dekho."
+   }
+  },
+  "102": {
+   "why": "'Doesn't ... any more' ka matlab hai pehle woh smoke karta tha, par ab yeh uski aadat bilkul nahin hai.",
+   "wrong": {
+    "B": "'didn't smoke yesterday' sirf ek din ki baat hai; ho sakta hai baaki dinon mein karta ho.",
+    "C": "'isn't smoking right now' sirf is pal ki baat hai, uski aadat ki nahin."
+   }
+  },
+  "103": {
+   "why": "You ke saath 'not' wala word 'don't' hai, aur verb simple rehta hai: 'you' don't need to run.",
+   "wrong": {
+    "A": "'don't' ke baad verb par '-s' nahin lagta: 'need', 'needs' nahin.",
+    "B": "'not' akela 'need' se pehle nahin aa sakta. 'don't' lagao.",
+    "C": "'aren't' 'need' jaise simple verb se pehle nahin aata. 'don't' lagao."
+   }
+  },
+  "104": {
+   "why": "Our village ek jagah hai ('it'), isliye 'not' wala word 'doesn't' hai, phir simple verb: 'have'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' ke liye hai. Village 'it' hai, isliye 'doesn't' lagao.",
+    "B": "'isn't' 'have' jaise simple verb se pehle nahin aata. 'doesn't' lagao."
+   }
+  },
+  "105": {
+   "why": "'Last year' past hai, isliye 'not' wala word 'didn't' hai, phir simple verb: 'didn't come'.",
+   "wrong": {
+    "A": "'weren't' 'come' jaise simple verb se pehle nahin aata. 'didn't' lagao.",
+    "C": "'don't' abhi ya aadaton ki baat karta hai. 'Last year' past hai, isliye 'didn't' lagao."
+   }
+  },
+  "106": {
+   "why": "'In the shed' mein koi action word nahin hai, aur cows ek se zyada hain, isliye 'aren't' lagate hain.",
+   "wrong": {
+    "B": "'don't' ke baad action word chahiye. Yahan 'are' lagao: 'aren't'.",
+    "C": "'isn't' ek cheez ke liye hai. Cows ek se zyada hain, isliye 'aren't' lagao."
+   }
+  },
+  "107": {
+   "why": "'can't' ke baad verb simple rehta hai, bina '-s': Ramesh can't drive the tractor.",
+   "wrong": {
+    "A": "'Ramesh' theek hai: woh insaan hai. 'can't' ke baad wala verb dekho.",
+    "B": "'can't' theek hai: matlab woh abhi chala nahin paata. Uske baad wala verb check karo.",
+    "D": "'tractor' theek hai: yahi woh chalata hai. 'can't' ke baad wala verb dekho."
+   }
+  },
+  "108": {
+   "why": "'For two months' ab tak, aur blank ke baad 'rained', isliye 'hasn't' chahiye: it hasn't rained.",
+   "wrong": {
+    "A": "'didn't rained' mein past do baar dikh raha hai. Ab tak do mahine ke liye 'hasn't' lagao.",
+    "B": "'doesn't' 'rained' ke saath nahin aata. 'hasn't rained' lagao.",
+    "C": "'isn't' 'rained' ke saath nahin aata. 'hasn't rained' lagao."
+   }
+  },
+  "109": {
+   "why": "'No' water jaise naming word se pehle aata hai: there is no water. Ya bolo there isn't any water.",
+   "wrong": {
+    "A": "'not water' adhoora lagta hai. Naming word se pehle 'no' lagao: 'no water'.",
+    "B": "'isn't no' mein do 'not' wale words hain. there is no water bolo."
+   }
+  },
+  "110": {
+   "why": "'Believe' action word hai, isliye 'not' wala word 'doesn't' hai: Dadi doesn't believe in chemical fertilisers.",
+   "wrong": {
+    "A": "'Dadi' theek hai: woh insaan hai. Unke baad wala 'not' word dekho.",
+    "C": "'believe' 'doesn't' jaise 'not' wale word ke baad sahi hai. Uske pehle wala word check karo.",
+    "D": "'fertilisers' theek hai: yahi unhe pasand nahin. 'not' wala word dekho."
+   }
+  },
+  "111": {
+   "why": "'For another week' future ki baat hai, isliye 'not' wala word 'won't' (will not) hai, phir 'come'.",
+   "wrong": {
+    "A": "'doesn't' aadaton aur facts ke liye hai. Agle hafte ki baarish future hai, isliye 'won't' lagao.",
+    "C": "'isn't' 'come' jaise simple verb se pehle nahin aata. 'won't' lagao."
+   }
+  }
+ }
+}

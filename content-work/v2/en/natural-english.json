@@ -1,0 +1,1743 @@
+{
+ "id": "natural-english",
+ "topic": {
+  "title": "Natural English at Work",
+  "summary": "Instead of 'prepone' or 'do the needful': what to say"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Indian English is real English. But some Indian words are unknown outside India, or mean something else there. In interviews and with global teams, use the common form: 'bring forward' (not 'prepone'), 'out of town' (not 'out of station'), 'graduate' (not 'pass out', which means faint), 'cousin' (not 'cousin brother')."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "More everyday swaps: 'update' (not 'updation'), 'inform' or 'let me know' (not 'intimate'), 'turn off the fan' (not 'off the fan'), 'hometown' (not 'native place'), 'What's your name?' (not 'What is your good name?'). And instead of 'do the needful', say exactly what you need."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "Don't add words that are already in the meaning: 'discuss', not 'discuss about'; 'return', not 'return back'; 'get back to you' or reply, not 'revert back'. For parts of today, say 'this morning' or 'this evening', not 'today morning'. For the night before, say 'last night'."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "To give your name, say 'I'm Riya' or 'My name is Riya', not 'Myself Riya'. To ask something, say 'I have a question', not 'I am having a doubt'. Outside India, a doubt means you are not sure something is true."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "this + morning / afternoon / evening, last + night → I called the client this morning."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "I'm / My name is + your name → Hi, I'm Lakshmi from the Pune team."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "bring the meeting forward / get back to you / let me know + when → I'll get back to you by Friday."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Can we bring the meeting forward to Monday?"
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "I graduated from Anna University in 2023."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "I'll be out of town until Thursday."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "I have a question about the second slide."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Please send me the signed form by 5 p.m."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Hindi 'kal hi' and 'yahin' often become 'yesterday only' and 'here only'. Outside India, 'only' means 'no more than', so this confuses people. Say 'just yesterday' and 'right here'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Don't say 'I am having fever'. Say 'I have a fever' or 'I have a cold': an illness is something you have."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I made fresh paneer this morning.",
+    "I made fresh paneer today morning.",
+    "I made fresh paneer at this morning."
+   ],
+   "answer": "A",
+   "why": "For a part of today, English uses 'this': 'this morning', 'this evening'.",
+   "wrong": {
+    "B": "'today morning' follows Hindi 'aaj subah'. For a part of today, English says 'this': 'this morning'.",
+    "C": "'at' isn't used before 'this morning'. Just say 'this morning'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Hello everyone, ___ Meera, and today I'll cook poha.",
+   "options": [
+    "myself",
+    "I'm",
+    "me"
+   ],
+   "answer": "B",
+   "why": "To give your name, say 'I'm' or 'My name is': 'I'm Meera'.",
+   "wrong": {
+    "A": "'Myself Meera' is common in India, but 'myself' only points back to 'I' (I cooked it myself).",
+    "C": "'Me Meera' has no action word. To give your name, say 'I'm Meera'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Let's ___ the menu for Nani's birthday party.",
+   "options": [
+    "discuss about",
+    "discuss on",
+    "discuss"
+   ],
+   "answer": "C",
+   "why": "'Discuss' already means 'talk about', so the menu comes straight after it: discuss the menu.",
+   "wrong": {
+    "A": "'discuss about' says 'about' twice: discuss already means 'talk about'.",
+    "B": "'discuss on' adds a little word that 'discuss' doesn't need."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The chef will return back to the kitchen after a short break.",
+   "options": [
+    "chef",
+    "return",
+    "back",
+    "break"
+   ],
+   "answer": "C",
+   "why": "'Return' already means 'come back', so 'back' is extra: the chef will return to the kitchen.",
+   "wrong": {
+    "A": "'chef' is fine: the chef is the one returning. Look at the word after 'return'.",
+    "B": "'return' is fine: it means come back. Look at the word right after it.",
+    "D": "'break' is fine: a short break is a short rest. Look at the word after 'return'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Our cook is ___ for a wedding in Nashik, so we're ordering food tonight.",
+   "options": [
+    "out of town",
+    "out of station",
+    "out from town"
+   ],
+   "answer": "A",
+   "why": "'Out of town' means away from the city where you live, and people everywhere understand it.",
+   "wrong": {
+    "B": "'out of station' is Indian English. Elsewhere people may picture a railway station. Say 'out of town'.",
+    "C": "'out from town' isn't a set phrase. The usual phrase is 'out of town'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "In a cooking class, you want to ask something. Which line fits best?",
+   "options": [
+    "I am having a doubt about the gravy.",
+    "I have a question about the gravy.",
+    "I am doubting about the gravy."
+   ],
+   "answer": "B",
+   "why": "To ask something, say 'I have a question'. Outside India, a doubt means you're not sure something is true.",
+   "wrong": {
+    "A": "'having a doubt' is Indian classroom English. Elsewhere it sounds like you don't trust the gravy.",
+    "C": "'doubting' means not believing something. To ask, say 'I have a question'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which message to a caterer is clearest?",
+   "options": [
+    "Please do the needful for Saturday.",
+    "Kindly do needful for Saturday.",
+    "Please confirm the menu and the price for Saturday."
+   ],
+   "answer": "C",
+   "why": "A clear request names the exact action: confirm the menu and the price. 'Do the needful' doesn't say what.",
+   "wrong": {
+    "A": "'do the needful' is common in Indian offices, but it doesn't say what you need, and it sounds old elsewhere.",
+    "B": "'do needful' drops 'the', and it still doesn't say what the caterer should do."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence clearly says you bought the spices very recently?",
+   "options": [
+    "I bought these spices just yesterday.",
+    "I bought these spices yesterday only.",
+    "I bought these spices yesterday itself."
+   ],
+   "answer": "A",
+   "why": "'Just yesterday' says it was very recent, and it is clear everywhere.",
+   "wrong": {
+    "B": "'yesterday only' follows Hindi 'kal hi'. Elsewhere 'only' means 'no more than', so it confuses.",
+    "C": "'yesterday itself' is Indian English for 'kal hi'. Say 'just yesterday'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Please ___ the Wi-Fi router before you leave for the holidays.",
+   "options": [
+    "off",
+    "turn off",
+    "close"
+   ],
+   "answer": "B",
+   "why": "To stop a machine, English says 'turn off' or 'switch off': turn off the router.",
+   "wrong": {
+    "A": "'off the router' follows Hindi 'band karo'. 'Off' needs 'turn' or 'switch' before it.",
+    "C": "'close' is for doors, apps and windows. For a router or a light, say 'turn off'."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Thanks for your email. I'll ___ you by Monday.",
+   "options": [
+    "revert back to",
+    "return back to",
+    "get back to"
+   ],
+   "answer": "C",
+   "why": "'Get back to you' means 'reply to you later', and people everywhere understand it.",
+   "wrong": {
+    "A": "Outside India, 'revert' means 'go back to an old state', and 'back' is extra. Say 'get back to'.",
+    "B": "'return back' says 'back' twice, and it sounds like going back somewhere in person."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "The app needs an ___ before you can use the new features.",
+   "options": [
+    "update",
+    "updation",
+    "updating"
+   ],
+   "answer": "A",
+   "why": "The standard word is 'update': an app update. People everywhere know it.",
+   "wrong": {
+    "B": "'updation' is built like 'creation', but it is used only in India. Say 'update'.",
+    "C": "After 'an', we need the thing you install: an update, not an updating."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The team discussed about the new AI tool.",
+    "The team discussed the new AI tool.",
+    "The team discussed on the new AI tool."
+   ],
+   "answer": "B",
+   "why": "'Discuss' already means 'talk about', so the tool comes straight after it: discussed the new AI tool.",
+   "wrong": {
+    "A": "'discussed about' says 'about' twice: discuss already means 'talk about'.",
+    "C": "'discussed on' adds a little word that 'discuss' doesn't need."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Please ___ me when the server is back online.",
+   "options": [
+    "intimate",
+    "revert",
+    "inform"
+   ],
+   "answer": "C",
+   "why": "To give someone news, say 'inform' or 'let me know': please inform me.",
+   "wrong": {
+    "A": "In Indian offices 'intimate' can mean 'tell', but elsewhere it means very close or private.",
+    "B": "Outside India, 'revert' means 'go back to an old state', not 'tell'. Say 'inform'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? The app crashed twice yesterday night.",
+   "options": [
+    "app",
+    "crashed",
+    "twice",
+    "yesterday"
+   ],
+   "answer": "D",
+   "why": "For the night before today, English says 'last night', not 'yesterday night'.",
+   "wrong": {
+    "A": "'app' is fine: it is what crashed. Look at the time words at the end.",
+    "B": "'crashed' is fine: the past form for a finished time. Look at the time words.",
+    "C": "'twice' is fine: it means two times. Look at the word before 'night'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "The demo was at 4 p.m., but now it is at 11 a.m. What has happened?",
+   "options": [
+    "It has been brought forward.",
+    "It has been postponed.",
+    "It has been preponed back."
+   ],
+   "answer": "A",
+   "why": "11 a.m. is earlier than 4 p.m., and moving something earlier is 'bringing it forward'.",
+   "wrong": {
+    "B": "'postponed' means moved to a later time. 11 a.m. is earlier than 4 p.m.",
+    "C": "'prepone' is Indian English, and 'back' is extra. Say 'brought forward'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which sentence clearly says you finished college?",
+   "options": [
+    "I passed out from engineering college in 2022 and joined a startup.",
+    "I graduated from engineering college in 2022 and joined a startup.",
+    "I passed from engineering college in 2022 and joined a startup."
+   ],
+   "answer": "B",
+   "why": "To say you finished college, say 'graduated'. Outside India, 'passed out' usually means fainted.",
+   "wrong": {
+    "A": "'passed out' means fainted in most countries. For finishing college, say 'graduated'.",
+    "C": "'passed from' isn't used for finishing college. You pass an exam; you graduate from college."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Good morning. ___ Ananya Rao, and I've applied for the analyst role.",
+   "options": [
+    "Myself",
+    "Me",
+    "I'm"
+   ],
+   "answer": "C",
+   "why": "To give your name, say 'I'm' or 'My name is': I'm Ananya Rao.",
+   "wrong": {
+    "A": "'Myself Ananya' is common in India, but 'myself' only points back to 'I' (I did it myself).",
+    "B": "'Me Ananya' has no action word. Say 'I'm Ananya' or 'My name is Ananya'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ from Pune University in 2024 with a degree in commerce.",
+   "options": [
+    "graduated",
+    "passed out",
+    "passed"
+   ],
+   "answer": "A",
+   "why": "To say you finished a degree, say 'graduated' from. Everyone understands it.",
+   "wrong": {
+    "B": "'passed out' means fainted in most countries. For finishing college, say 'graduated'.",
+    "C": "You pass an exam, but you graduate from a university. Say 'graduated'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Sir, I ___ a question about the notice period.",
+   "options": [
+    "am having",
+    "have",
+    "having"
+   ],
+   "answer": "B",
+   "why": "To ask something, say 'I have a question'. Here 'have' is a state, not something going on.",
+   "wrong": {
+    "A": "'am having a question' follows 'having a doubt'. With a question, just say 'I have'.",
+    "C": "'having' alone can't be the action word. Say 'I have a question'."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "In the group discussion, we discussed about climate change.",
+    "In the group discussion, we discussed on climate change.",
+    "In the group discussion, we discussed climate change."
+   ],
+   "answer": "C",
+   "why": "'Discuss' already means 'talk about', so the topic comes straight after it: discussed climate change.",
+   "wrong": {
+    "A": "'discussed about' says 'about' twice: discuss already means 'talk about'.",
+    "B": "'discussed on' adds a little word that 'discuss' doesn't need."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I live in Bengaluru now, but my ___ is Udupi.",
+   "options": [
+    "hometown",
+    "native place",
+    "native"
+   ],
+   "answer": "A",
+   "why": "The town you come from is your 'hometown', a word people everywhere know.",
+   "wrong": {
+    "B": "'native place' is understood in India, but elsewhere people say 'hometown'.",
+    "C": "'native' describes a person (a 'native' of Udupi). The place itself is your 'hometown'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Before we end, I am having one question about the role.",
+   "options": [
+    "end",
+    "having",
+    "question",
+    "role"
+   ],
+   "answer": "B",
+   "why": "With a question, 'have' is a state, not something going on, so it has no '-ing': I have one question.",
+   "wrong": {
+    "A": "'end' is fine: it means finish the interview. Look at the action word after 'I am'.",
+    "C": "'question' is fine: it is the right word for asking. Look at the action word before it.",
+    "D": "'role' is fine: it means the job. Look at the action word after 'I am'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which email to HR is clearest?",
+   "options": [
+    "Kindly do the needful regarding my interview slot.",
+    "Could you please move my interview to Thursday?",
+    "Please do needful for my slot."
+   ],
+   "answer": "B",
+   "why": "A clear request names the exact action and time: move my interview to Thursday.",
+   "wrong": {
+    "A": "'do the needful' doesn't say what HR should do, and it sounds old outside India.",
+    "C": "'do needful' drops 'the', and it still doesn't say what you want."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "HR writes: 'Your interview has been brought forward to 10 a.m.' What does this mean?",
+   "options": [
+    "It is now later than planned.",
+    "It has been cancelled.",
+    "It is now earlier than planned."
+   ],
+   "answer": "C",
+   "why": "'Bring forward' means move to an earlier time. It is the standard word for the Indian 'prepone'.",
+   "wrong": {
+    "A": "Later would be 'postponed' or 'pushed back'. 'Brought forward' means earlier.",
+    "B": "'Cancelled' means it won't happen. 'Brought forward' means it happens earlier."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "We saw the comet clearly from the terrace ___ night.",
+   "options": [
+    "last",
+    "yesterday",
+    "past"
+   ],
+   "answer": "A",
+   "why": "For the night before today, English says 'last night'.",
+   "wrong": {
+    "B": "'yesterday night' follows Hindi 'kal raat'. For the night before today, English says 'last night'.",
+    "C": "'past night' isn't used for one night. Say 'last night'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "In the lab meeting, we will ___ the results of the experiment.",
+   "options": [
+    "discuss about",
+    "discuss",
+    "discussion about"
+   ],
+   "answer": "B",
+   "why": "'Discuss' already means 'talk about', so the results come straight after it: discuss the results.",
+   "wrong": {
+    "A": "'discuss about' says 'about' twice: discuss already means 'talk about'.",
+    "C": "'discussion' is a thing, not an action. After 'will', use the action word: discuss."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The astronauts will return back to Earth in May.",
+    "The astronauts will returns to Earth in May.",
+    "The astronauts will return to Earth in May."
+   ],
+   "answer": "C",
+   "why": "'Return' already means 'come back', so no 'back' is needed. After 'will', use the simple form: return.",
+   "wrong": {
+    "A": "'return back' says 'back' twice: return already means come back.",
+    "B": "After 'will', the action word has no '-s': will return."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "You want to ask your teacher about a formula. Which line fits best?",
+   "options": [
+    "Ma'am, I have a question about this formula.",
+    "Ma'am, I am having a doubt in this formula.",
+    "Ma'am, I am doubting this formula."
+   ],
+   "answer": "A",
+   "why": "To ask something, say 'I have a question' about it. Outside India, a doubt means you're not sure it is true.",
+   "wrong": {
+    "B": "'having a doubt in' is Indian classroom English. Elsewhere it sounds like you think the formula is false.",
+    "C": "'doubting this formula' means you don't believe it. To ask, say 'I have a question'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Please ___ us know when the soil samples arrive.",
+   "options": [
+    "intimate",
+    "let",
+    "inform"
+   ],
+   "answer": "B",
+   "why": "'Let us know' is the friendly, standard way to ask someone for news.",
+   "wrong": {
+    "A": "Outside India, 'intimate' means very close or private. And it can't go with 'know'.",
+    "C": "'inform' needs no 'know' after it: 'inform us'. With 'know', use 'let'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? The lab needs an updation of its safety rules.",
+   "options": [
+    "lab",
+    "needs",
+    "updation",
+    "rules"
+   ],
+   "answer": "C",
+   "why": "The standard word is 'update': an update of its safety rules. 'Updation' is used only in India.",
+   "wrong": {
+    "A": "'lab' is fine: it is the place we talk about. Look at the word after 'an'.",
+    "B": "'needs' is fine: the lab is it, so it gets -s. Look at the word after 'an'.",
+    "D": "'rules' is fine: there are many safety rules. Look at the word after 'an'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "The science fair was on 20 March. Now it is on 10 March. Which sentence says this?",
+   "options": [
+    "The fair has been postponed to 10 March.",
+    "The fair has been pushed back to 10 March.",
+    "The fair has been brought forward to 10 March."
+   ],
+   "answer": "C",
+   "why": "10 March is earlier than 20 March, and moving something earlier is 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' means moved later. 10 March comes before 20 March.",
+    "B": "'pushed back' means moved later, like 'postponed'. Here the fair is earlier."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? My cousin brother works as a scientist at ISRO.",
+   "options": [
+    "cousin",
+    "brother",
+    "scientist",
+    "ISRO"
+   ],
+   "answer": "B",
+   "why": "In English, 'cousin' already covers boys and girls, so 'brother' is extra: my cousin works at ISRO.",
+   "wrong": {
+    "A": "'cousin' is fine: it means an aunt's or uncle's child. Look at the word after it.",
+    "C": "'scientist' is fine: it is his job. Look at the word after 'cousin'.",
+    "D": "'ISRO' is fine: it says where he works. Look at the word after 'cousin'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The team practised in the nets ___ evening, before the rain started.",
+   "options": [
+    "this",
+    "today",
+    "at"
+   ],
+   "answer": "A",
+   "why": "For a part of today, English uses 'this': 'this evening'.",
+   "wrong": {
+    "B": "'today evening' follows Hindi 'aaj'. For a part of today, English says 'this': 'this evening'.",
+    "C": "'at evening' isn't used. For the evening of today, say 'this evening'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "My ___ Dev plays for the under-19 state team.",
+   "options": [
+    "cousin brother",
+    "cousin",
+    "brother cousin"
+   ],
+   "answer": "B",
+   "why": "In English, 'cousin' covers boys and girls, so no 'brother' is needed: my cousin Dev.",
+   "wrong": {
+    "A": "'cousin brother' is common in India, but elsewhere 'cousin' alone says it.",
+    "C": "'brother cousin' is not a phrase in English. Just say 'cousin'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our coach is ___ for a tournament, so there's no practice this week.",
+   "options": [
+    "out of station",
+    "outstation",
+    "out of town"
+   ],
+   "answer": "C",
+   "why": "'Out of town' means away from the city where you live, and people everywhere understand it.",
+   "wrong": {
+    "A": "'out of station' is Indian English. Elsewhere people may picture a railway station. Say 'out of town'.",
+    "B": "'outstation' is Indian English. Outside India, say 'out of town' or away."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? The players discussed about the batting order before the match.",
+   "options": [
+    "players",
+    "discussed",
+    "about",
+    "order"
+   ],
+   "answer": "C",
+   "why": "'Discuss' already means 'talk about', so 'about' is extra: the players discussed the batting order.",
+   "wrong": {
+    "A": "'players' is fine: they did the talking. Look at the word after 'discussed'.",
+    "B": "'discussed' is fine as the action word. Look at the little word after it.",
+    "D": "'order' is fine: the batting order is the list of batters. Look at the word after 'discussed'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which sentence clearly says the bowler took a wicket with the very first ball?",
+   "options": [
+    "Asif took a wicket with the very first ball.",
+    "Asif took a wicket with the first ball only.",
+    "Asif took a wicket with the first ball itself."
+   ],
+   "answer": "A",
+   "why": "'The very first ball' stresses how early it was, and it is clear everywhere.",
+   "wrong": {
+    "B": "'first ball only' follows Hindi 'pehli ball pe hi'. Elsewhere it sounds like 'on no other ball'.",
+    "C": "'first ball itself' is Indian English for 'pehli ball pe hi'. Say 'the very first ball'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The selectors will ___ to the players about the final squad by Friday.",
+   "options": [
+    "revert back",
+    "get back",
+    "return back"
+   ],
+   "answer": "B",
+   "why": "'Get back to' means 'reply later', and people everywhere understand it.",
+   "wrong": {
+    "A": "Outside India, 'revert' means 'go back to an old state', and 'back' is extra. Say 'get back'.",
+    "C": "'return back' says 'back' twice, and it sounds like going back somewhere in person."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Because of the rain forecast, the match has been ___ from 7 p.m. to 3 p.m.",
+   "options": [
+    "postponed",
+    "preponed back",
+    "brought forward"
+   ],
+   "answer": "C",
+   "why": "3 p.m. is earlier than 7 p.m., and moving something earlier is 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' means moved to a later time. 3 p.m. is earlier than 7 p.m.",
+    "B": "'prepone' is Indian English, and 'back' is extra. Say 'brought forward'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I'm Sunil, and I bowl left-arm spin.",
+    "Myself Sunil, and I bowl left-arm spin.",
+    "Me Sunil, and I bowl left-arm spin."
+   ],
+   "answer": "A",
+   "why": "To give your name, say 'I'm Sunil' or 'My name is Sunil'. 'Myself' only points back to 'I'.",
+   "wrong": {
+    "B": "'Myself Sunil' is common in India, but 'myself' only points back to 'I' (I trained myself).",
+    "C": "'Me Sunil' has no action word. Say 'I'm Sunil'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "After the lecture, Tenzin said, 'Sir, I ___ a question about Unit 3.'",
+   "options": [
+    "am having",
+    "have",
+    "having"
+   ],
+   "answer": "B",
+   "why": "To ask something, say 'I have a question'. Here 'have' is a state, not something going on.",
+   "wrong": {
+    "A": "'am having a question' follows 'having a doubt'. With a question, just say 'I have'.",
+    "C": "'having' alone can't be the action word. Say 'I have a question'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "My elder sister ___ from Christ University last year.",
+   "options": [
+    "passed out",
+    "pass out",
+    "graduated"
+   ],
+   "answer": "C",
+   "why": "To say someone finished a degree, say 'graduated' from. Everyone understands it.",
+   "wrong": {
+    "A": "'passed out' means fainted in most countries. For finishing college, say 'graduated'.",
+    "B": "'pass out' means faint outside India, and last year needs the past form. Say 'graduated'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "We have a practical exam ___ afternoon, so I'm skipping lunch.",
+   "options": [
+    "this",
+    "today",
+    "in"
+   ],
+   "answer": "A",
+   "why": "For a part of today, English uses 'this': 'this afternoon'.",
+   "wrong": {
+    "B": "'today afternoon' follows Hindi 'aaj'. For a part of today, English says 'this': 'this afternoon'.",
+    "C": "'in afternoon' isn't used for today. Say 'this afternoon'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "During the holidays, most hostel students go back to their ___.",
+   "options": [
+    "native places",
+    "hometowns",
+    "natives"
+   ],
+   "answer": "B",
+   "why": "The town you come from is your 'hometown', a word people everywhere know.",
+   "wrong": {
+    "A": "'native place' is understood in India, but elsewhere people say 'hometown'.",
+    "C": "'natives' means people born in a place, not the place itself. Say 'hometowns'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which notice is clear to everyone?",
+   "options": [
+    "Students are requested to intimate the office about any change of address.",
+    "Students are requested to revert the office about any change of address.",
+    "Students should inform the office about any change of address."
+   ],
+   "answer": "C",
+   "why": "'Inform' means 'give news to someone', and everyone understands it.",
+   "wrong": {
+    "A": "In Indian offices 'intimate' can mean 'tell', but elsewhere it means very close or private.",
+    "B": "Outside India, 'revert' means 'go back to an old state', not 'tell'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Rahul will return back to the hostel after the Diwali break.",
+   "options": [
+    "return",
+    "back",
+    "hostel",
+    "break"
+   ],
+   "answer": "B",
+   "why": "'Return' already means 'come back', so 'back' is extra: Rahul will return to the hostel.",
+   "wrong": {
+    "A": "'return' is fine: it means come back. Look at the word right after it.",
+    "C": "'hostel' is fine: it says where he goes. Look at the word after 'return'.",
+    "D": "'break' is fine: it means the holidays. Look at the word after 'return'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My cousin is also in her second year of college.",
+    "My cousin sister is also in her second year of college.",
+    "My sister cousin is also in her second year of college."
+   ],
+   "answer": "A",
+   "why": "In English, 'cousin' covers boys and girls, and 'her' already shows she is a girl: my 'cousin'.",
+   "wrong": {
+    "B": "'cousin sister' is common in India, but elsewhere 'cousin' alone says it. 'Her' shows she's a girl.",
+    "C": "'sister cousin' is not a phrase in English. Just say 'cousin'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please off the fan before leaving the classroom.",
+    "Please turn off the fan before leaving the classroom.",
+    "Please close the fan before leaving the classroom."
+   ],
+   "answer": "B",
+   "why": "To stop a machine, English says 'turn off' or 'switch off'. 'Off' alone isn't an action word outside India.",
+   "wrong": {
+    "A": "'off the fan' follows Hindi 'band karo'. 'Off' needs 'turn' or 'switch' before it.",
+    "C": "'close' is for doors and windows. For a fan or a light, say 'turn off'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Thanks for the report. I'll ___ to you with comments tomorrow.",
+   "options": [
+    "revert back",
+    "return back",
+    "get back"
+   ],
+   "answer": "C",
+   "why": "'Get back to' means 'reply later', and people everywhere understand it.",
+   "wrong": {
+    "A": "Outside India, 'revert' means 'go back to an old state', and 'back' is extra. Say 'get back'.",
+    "B": "'return back' says 'back' twice, and it sounds like going back somewhere in person."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Priya is ___ till Wednesday, visiting a client in Surat.",
+   "options": [
+    "out of town",
+    "out of station",
+    "outstation"
+   ],
+   "answer": "A",
+   "why": "'Out of town' means away from the city where you live, and people everywhere understand it.",
+   "wrong": {
+    "B": "'out of station' is Indian English. Elsewhere people may picture a railway station. Say 'out of town'.",
+    "C": "'outstation' is Indian English. Outside India, say 'out of town' or away."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Can we ___ the review meeting from Friday to Wednesday?",
+   "options": [
+    "prepone",
+    "bring forward",
+    "postpone"
+   ],
+   "answer": "B",
+   "why": "Wednesday is earlier than Friday, and moving something earlier is 'bringing it forward'.",
+   "wrong": {
+    "A": "'prepone' is used in India, but many people elsewhere don't know it. Say 'bring forward'.",
+    "C": "'postpone' means move to a later time. Wednesday comes before Friday."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which email line is clearest?",
+   "options": [
+    "Please do the needful at the earliest.",
+    "Kindly do the needful and revert.",
+    "Please approve my leave for 12 and 13 May."
+   ],
+   "answer": "C",
+   "why": "A clear request names the exact action and dates: approve my leave for 12 and 13 May.",
+   "wrong": {
+    "A": "'do the needful' doesn't say what to do, and it sounds old outside India.",
+    "B": "'do the needful' doesn't say what to do, and 'revert' means 'go back' outside India."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? Please intimate your manager before you take leave.",
+   "options": [
+    "Please",
+    "intimate",
+    "manager",
+    "leave"
+   ],
+   "answer": "B",
+   "why": "Outside India, 'intimate' means very close or private. To give news, say 'inform' or 'tell'.",
+   "wrong": {
+    "A": "'Please' is fine: it makes the request polite. Look at the action word after it.",
+    "C": "'manager' is fine: it says who to tell. Look at the action word before it.",
+    "D": "'leave' is fine: in office English it means days off. Look at the action word after 'Please'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? I sent the invoice to the client today morning.",
+   "options": [
+    "sent",
+    "invoice",
+    "client",
+    "today"
+   ],
+   "answer": "D",
+   "why": "For a part of today, English says 'this': I sent the invoice this morning.",
+   "wrong": {
+    "A": "'sent' is fine: the past form for a finished action. Look at the time words at the end.",
+    "B": "'invoice' is fine: it is the bill. Look at the time words at the end.",
+    "C": "'client' is fine: it says who got it. Look at the word before 'morning'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "You want to ask HR about the new tax form. Which line fits best?",
+   "options": [
+    "I have a question about the new tax form.",
+    "I am having a doubt in the new tax form.",
+    "I am having a question about the new tax form."
+   ],
+   "answer": "A",
+   "why": "To ask something, say 'I have a question'. 'Have' here is a state, so it takes no '-ing'.",
+   "wrong": {
+    "B": "'having a doubt' is Indian office English. Elsewhere a doubt means you think something is false.",
+    "C": "'am having' treats 'have' as something going on. With a question, just say 'I have'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Your manager asks where you are. You're at your desk. Which reply is clearest?",
+   "options": [
+    "Don't worry, I am here only.",
+    "Don't worry, I'm right here.",
+    "Don't worry, I am here itself."
+   ],
+   "answer": "B",
+   "why": "'Right here' stresses that you are close by, and it is clear everywhere.",
+   "wrong": {
+    "A": "'here only' follows Hindi 'yahin'. Elsewhere it sounds like 'only here, nowhere else'.",
+    "C": "'here itself' is Indian English for 'yahin'. Say 'right here'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We watched the new Marathi film ___ night.",
+   "options": [
+    "yesterday",
+    "past",
+    "last"
+   ],
+   "answer": "C",
+   "why": "For the night before today, English says 'last night'.",
+   "wrong": {
+    "A": "'yesterday night' follows Hindi 'kal raat'. For the night before today, English says 'last night'.",
+    "B": "'past night' isn't used for one night. Say 'last night'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Hi, ___ Lakshmi, and I review Tamil films on my channel.",
+   "options": [
+    "I'm",
+    "myself",
+    "me"
+   ],
+   "answer": "A",
+   "why": "To give your name, say 'I'm' or 'My name is': 'I'm Lakshmi'.",
+   "wrong": {
+    "B": "'Myself Lakshmi' is common in India, but 'myself' only points back to 'I' (I edit the videos 'myself').",
+    "C": "'Me Lakshmi' has no action word. Say 'I'm Lakshmi'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "On the podcast, they discussed about the film's music.",
+    "On the podcast, they discussed the film's music.",
+    "On the podcast, they discussed on the film's music."
+   ],
+   "answer": "B",
+   "why": "'Discuss' already means 'talk about', so the music comes straight after it: discussed the film's music.",
+   "wrong": {
+    "A": "'discussed about' says 'about' twice: discuss already means 'talk about'.",
+    "C": "'discussed on' adds a little word that 'discuss' doesn't need."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The trailer was due on Friday, but it has been ___ to Wednesday.",
+   "options": [
+    "postponed",
+    "preponed back",
+    "brought forward"
+   ],
+   "answer": "C",
+   "why": "Wednesday comes before Friday, and moving something earlier is 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' means moved to a later time. Wednesday comes before Friday.",
+    "B": "'prepone' is Indian English, and 'back' is extra. Say 'brought forward'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? My cousin brother acted in a short film last year.",
+   "options": [
+    "cousin",
+    "brother",
+    "acted",
+    "film"
+   ],
+   "answer": "B",
+   "why": "In English, 'cousin' already covers boys and girls, so 'brother' is extra: my cousin acted in a film.",
+   "wrong": {
+    "A": "'cousin' is fine: it means an aunt's or uncle's child. Look at the word after it.",
+    "C": "'acted' is fine: the past form for last year. Look at the word after 'cousin'.",
+    "D": "'film' is fine: a short film is a short movie. Look at the word after 'cousin'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The actor will ___ to Mumbai after the shoot in London.",
+   "options": [
+    "return",
+    "return back",
+    "returns back"
+   ],
+   "answer": "A",
+   "why": "'Return' already means 'come back', so no 'back' is needed. After 'will', use the simple form: return.",
+   "wrong": {
+    "B": "'return back' says 'back' twice: return already means come back.",
+    "C": "After 'will', the action word has no '-s', and 'return' already includes 'back'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence clearly says the song came out very recently?",
+   "options": [
+    "This song came out last week only.",
+    "This song came out just last week.",
+    "This song came out last week itself."
+   ],
+   "answer": "B",
+   "why": "'Just last week' says it was very recent, and it is clear everywhere.",
+   "wrong": {
+    "A": "'last week only' follows Hindi 'pichhle hafte hi'. Elsewhere 'only' means 'no more than'.",
+    "C": "'last week itself' is Indian English for 'pichhle hafte hi'. Say 'just last week'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "At a film club, you meet someone new. Which question sounds natural everywhere?",
+   "options": [
+    "What is your good name?",
+    "Tell your good name.",
+    "What's your name?"
+   ],
+   "answer": "C",
+   "why": "'What's your name?' is the standard friendly question. 'Good name' comes from Hindi 'shubh naam'.",
+   "wrong": {
+    "A": "'good name' comes from Hindi 'shubh naam'. Elsewhere it sounds odd. Just ask 'What's your name?'",
+    "B": "'Tell your good name' sounds like an order and uses 'good name'. Ask 'What's your name?'"
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "I'll be ___ next week, on a trip to Darjeeling.",
+   "options": [
+    "out of town",
+    "out of station",
+    "outside station"
+   ],
+   "answer": "A",
+   "why": "'Out of town' means away from the city where you live, and people everywhere understand it.",
+   "wrong": {
+    "B": "'out of station' is Indian English. Elsewhere people may picture a railway station. Say 'out of town'.",
+    "C": "'outside station' sounds like a place near a railway station. Say 'out of town'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We will ___ from Rishikesh on Sunday night.",
+   "options": [
+    "return back",
+    "return",
+    "returning back"
+   ],
+   "answer": "B",
+   "why": "'Return' already means 'come back', so no 'back' is needed. After 'will', use the simple form: return.",
+   "wrong": {
+    "A": "'return back' says 'back' twice: return already means come back.",
+    "C": "After 'will', use the simple form, not '-ing'. Also, 'return' already includes 'back'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our flight landed in Goa ___ morning, and the beach is lovely.",
+   "options": [
+    "today",
+    "at",
+    "this"
+   ],
+   "answer": "C",
+   "why": "For a part of today, English uses 'this': 'this morning'.",
+   "wrong": {
+    "A": "'today morning' follows Hindi 'aaj'. For a part of today, English says 'this': 'this morning'.",
+    "B": "'at morning' isn't used. For the morning of today, say 'this morning'."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The hotel will get back to us about our booking.",
+    "The hotel will revert back about our booking.",
+    "The hotel will return back to us about our booking."
+   ],
+   "answer": "A",
+   "why": "'Get back to us' means 'reply to us later', and people everywhere understand it.",
+   "wrong": {
+    "B": "Outside India, 'revert' means 'go back to an old state', and 'back' is extra. Say 'get back to us'.",
+    "C": "'return back' says 'back' twice, and it sounds like coming back in person."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which message to a hotel is clearest?",
+   "options": [
+    "Please do the needful for our arrival.",
+    "Please arrange a taxi from the station at 7 a.m.",
+    "Kindly do the needful and revert back."
+   ],
+   "answer": "B",
+   "why": "A clear request names the exact action and time: arrange a taxi at 7 a.m.",
+   "wrong": {
+    "A": "'do the needful' doesn't say what to do, and it sounds old outside India.",
+    "C": "'do the needful' doesn't say what to do, and 'revert back' adds an extra 'back'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? Myself Joseph, and I am your guide for the Kerala trip.",
+   "options": [
+    "Myself",
+    "Joseph",
+    "guide",
+    "trip"
+   ],
+   "answer": "A",
+   "why": "To give your name, say 'I'm Joseph' or 'My name is Joseph'. 'Myself' only points back to 'I'.",
+   "wrong": {
+    "B": "'Joseph' is fine: it is his name. Look at the word before it.",
+    "C": "'guide' is fine: it is his job on the trip. Look at the first word.",
+    "D": "'trip' is fine: it is the journey. Look at the first word."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "The bus was at 9 p.m., but it has been ___ to 6 p.m.",
+   "options": [
+    "postponed",
+    "preponed back",
+    "brought forward"
+   ],
+   "answer": "C",
+   "why": "6 p.m. is earlier than 9 p.m., and moving something earlier is 'bringing it forward'.",
+   "wrong": {
+    "A": "'postponed' means moved to a later time. 6 p.m. is earlier than 9 p.m.",
+    "B": "'prepone' is Indian English, and 'back' is extra. Say 'brought forward'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please turn on the heater ten minutes before your bath.",
+    "Please on the heater ten minutes before your bath.",
+    "Please open the heater ten minutes before your bath."
+   ],
+   "answer": "A",
+   "why": "To start a machine, English says 'turn on' or 'switch on'. 'On' alone isn't an action word outside India.",
+   "wrong": {
+    "B": "'on the heater' follows Hindi 'chalu karo'. 'On' needs 'turn' or 'switch' before it.",
+    "C": "'open' is for doors, boxes and apps. For a heater, say 'turn on'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Let's ___ the monthly budget tonight after dinner.",
+   "options": [
+    "discuss about",
+    "discuss",
+    "discuss on"
+   ],
+   "answer": "B",
+   "why": "'Discuss' already means 'talk about', so the budget comes straight after it: discuss the budget.",
+   "wrong": {
+    "A": "'discuss about' says 'about' twice: discuss already means 'talk about'.",
+    "C": "'discuss on' adds a little word that 'discuss' doesn't need."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Someone stole 200 rupees from my bag at the market ___ night.",
+   "options": [
+    "yesterday",
+    "before",
+    "last"
+   ],
+   "answer": "C",
+   "why": "For the night before today, English says 'last night'.",
+   "wrong": {
+    "A": "'yesterday night' follows Hindi 'kal raat'. For the night before today, English says 'last night'.",
+    "B": "'before night' doesn't name a night. For the night before today, say 'last night'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The bank manager said she would ___ to me about the loan by Friday.",
+   "options": [
+    "get back",
+    "revert back",
+    "return back"
+   ],
+   "answer": "A",
+   "why": "'Get back to me' means 'reply to me later', and people everywhere understand it.",
+   "wrong": {
+    "B": "Outside India, 'revert' means 'go back to an old state', and 'back' is extra. Say 'get back'.",
+    "C": "'return back' says 'back' twice, and it sounds like coming back in person."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "My ___ Shalini lent me money for my new phone.",
+   "options": [
+    "cousin sister",
+    "cousin",
+    "sister cousin"
+   ],
+   "answer": "B",
+   "why": "In English, 'cousin' covers boys and girls, so no 'sister' is needed: my cousin Shalini.",
+   "wrong": {
+    "A": "'cousin sister' is common in India, but elsewhere 'cousin' alone says it.",
+    "C": "'sister cousin' is not a phrase in English. Just say 'cousin'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The bank asked for an updation of my KYC details.",
+   "options": [
+    "bank",
+    "asked",
+    "updation",
+    "details"
+   ],
+   "answer": "C",
+   "why": "The standard word is 'update': an update of my KYC details. 'Updation' is used only in India.",
+   "wrong": {
+    "A": "'bank' is fine: it made the request. Look at the word after 'an'.",
+    "B": "'asked' is fine: asked for means requested. Look at the word after 'an'.",
+    "D": "'details' is fine: there are many KYC details. Look at the word after 'an'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Please ___ me before you take money from my account.",
+   "options": [
+    "intimate",
+    "revert",
+    "inform"
+   ],
+   "answer": "C",
+   "why": "To give someone news, say 'inform' or 'tell': please inform me.",
+   "wrong": {
+    "A": "In Indian offices 'intimate' can mean 'tell', but elsewhere it means very close or private.",
+    "B": "Outside India, 'revert' means 'go back to an old state', not 'tell'. Say 'inform'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which message to an online shop is clearest?",
+   "options": [
+    "Please refund 799 rupees for the shoes I returned.",
+    "Please do the needful regarding my refund.",
+    "Kindly do needful for refund."
+   ],
+   "answer": "A",
+   "why": "A clear request names the exact action and amount: refund 799 rupees for the shoes.",
+   "wrong": {
+    "B": "'do the needful' doesn't say what to do, and it sounds old outside India.",
+    "C": "'do needful' drops 'the', and it still doesn't say what the shop should do."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We discussed with the shopkeeper about the price.",
+    "We discussed the price with the shopkeeper.",
+    "We discussed about the price with the shopkeeper."
+   ],
+   "answer": "B",
+   "why": "'Discuss' takes the thing straight after it: discussed the price. With the shopkeeper can follow, but never 'about'.",
+   "wrong": {
+    "A": "'Discuss' can't take 'about', even later in the sentence. Put the price right after 'discussed'.",
+    "C": "'discussed about' says 'about' twice: discuss already means 'talk about'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I can't come to the gym today because I ___ a fever.",
+   "options": [
+    "am having",
+    "having",
+    "have"
+   ],
+   "answer": "C",
+   "why": "An illness is something you have, not something going on: I have a fever.",
+   "wrong": {
+    "A": "'am having fever' follows Hindi 'bukhaar ho raha hai'. For an illness, say 'I have a fever'.",
+    "B": "'having' alone can't be the action word. Say 'I have a fever'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I'm going for a long walk this evening.",
+    "I'm going for a long walk today evening.",
+    "I'm going for a long walk in this evening."
+   ],
+   "answer": "A",
+   "why": "For a part of today, English uses 'this': 'this evening'.",
+   "wrong": {
+    "B": "'today evening' follows Hindi 'aaj'. For a part of today, English says 'this': 'this evening'.",
+    "C": "'in' isn't used before 'this evening'. Just say 'this evening'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Hello, ___ Dr Harpreet, and I'll check your blood pressure today.",
+   "options": [
+    "myself",
+    "I'm",
+    "me"
+   ],
+   "answer": "B",
+   "why": "To give your name, say 'I'm' or 'My name is': 'I'm Dr Harpreet'.",
+   "wrong": {
+    "A": "'Myself Dr Harpreet' is common in India, but 'myself' only points back to 'I' (I did it myself).",
+    "C": "'Me Dr Harpreet' has no action word. Say 'I'm Dr Harpreet'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "You want to ask the doctor about your tablets. Which line fits best?",
+   "options": [
+    "Doctor, I am having a doubt about these tablets.",
+    "Doctor, I am having question about these tablets.",
+    "Doctor, I have a question about these tablets."
+   ],
+   "answer": "C",
+   "why": "To ask something, say 'I have a question'. Outside India, a doubt means you're not sure something is true.",
+   "wrong": {
+    "A": "'having a doubt' is Indian English for a question. Elsewhere it sounds like you don't trust the tablets.",
+    "B": "'am having' treats 'have' as something going on, and 'a' is missing. Say 'I have a question'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? After the operation, my uncle returned back home in a week.",
+   "options": [
+    "operation",
+    "uncle",
+    "returned",
+    "back"
+   ],
+   "answer": "D",
+   "why": "'Returned' already means 'came back', so 'back' is extra: my uncle returned home.",
+   "wrong": {
+    "A": "'operation' is fine: it says what happened first. Look at the word after 'returned'.",
+    "B": "'uncle' is fine: he is the one who came home. Look at the word after 'returned'.",
+    "C": "'returned' is fine: it means came back. Look at the word right after it."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Dr Mehta is ___ this week, so Dr Rao will see you.",
+   "options": [
+    "out of town",
+    "out of station",
+    "outstation"
+   ],
+   "answer": "A",
+   "why": "'Out of town' means away from the city where you live, and people everywhere understand it.",
+   "wrong": {
+    "B": "'out of station' is Indian English. Elsewhere people may picture a railway station. Say 'out of town'.",
+    "C": "'outstation' is Indian English. Outside India, say 'out of town' or away."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? The dietitian and I discussed about my meal plan for an hour.",
+   "options": [
+    "dietitian",
+    "discussed",
+    "about",
+    "plan"
+   ],
+   "answer": "C",
+   "why": "'Discuss' already means 'talk about', so 'about' is extra: we discussed my meal plan.",
+   "wrong": {
+    "A": "'dietitian' is fine: she is a food expert. Look at the word after 'discussed'.",
+    "B": "'discussed' is fine as the action word. Look at the little word after it.",
+    "D": "'plan' is fine: a meal plan is what to eat. Look at the word after 'discussed'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "The clinic texts: 'Your appointment has been brought forward.' What does this mean?",
+   "options": [
+    "It is now later than planned.",
+    "It is now earlier than planned.",
+    "It has been cancelled."
+   ],
+   "answer": "B",
+   "why": "'Bring forward' means move to an earlier time. It is the standard word for the Indian 'prepone'.",
+   "wrong": {
+    "A": "Later would be 'postponed' or 'pushed back'. 'Brought forward' means earlier.",
+    "C": "'Cancelled' means it won't happen. 'Brought forward' means it happens earlier."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Every Diwali, my father goes back to his ___ near Nashik.",
+   "options": [
+    "native place",
+    "native",
+    "home village"
+   ],
+   "answer": "C",
+   "why": "The village you come from is your home village (for a town, your 'hometown').",
+   "wrong": {
+    "A": "'native place' is understood in India, but elsewhere people say home village or 'hometown'.",
+    "B": "'native' describes a person (a 'native' of Nashik). The place itself is your home village."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "It rained heavily in our village ___ night.",
+   "options": [
+    "last",
+    "yesterday",
+    "past"
+   ],
+   "answer": "A",
+   "why": "For the night before today, English says 'last night'.",
+   "wrong": {
+    "B": "'yesterday night' follows Hindi 'kal raat'. For the night before today, English says 'last night'.",
+    "C": "'past night' isn't used for one night. Say 'last night'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My cousin brother helps on our farm at harvest time.",
+    "My cousin helps on our farm at harvest time.",
+    "My brother cousin helps on our farm at harvest time."
+   ],
+   "answer": "B",
+   "why": "In English, 'cousin' covers boys and girls, so no 'brother' is needed: my cousin helps.",
+   "wrong": {
+    "A": "'cousin brother' is common in India, but elsewhere 'cousin' alone says it.",
+    "C": "'brother cousin' is not a phrase in English. Just say 'cousin'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "At the mandi, the farmers ___ the price of onions with the traders.",
+   "options": [
+    "discussed about",
+    "discussed on",
+    "discussed"
+   ],
+   "answer": "C",
+   "why": "'Discuss' already means 'talk about', so the price comes straight after it: discussed the price.",
+   "wrong": {
+    "A": "'discussed about' says 'about' twice: discuss already means 'talk about'.",
+    "B": "'discussed on' adds a little word that 'discuss' doesn't need."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which sentence would a visitor from abroad understand?",
+   "options": [
+    "Please turn off the water pump at 6 p.m.",
+    "Please off the water pump at 6 p.m.",
+    "Please close the water pump at 6 p.m."
+   ],
+   "answer": "A",
+   "why": "To stop a machine, English says 'turn off' or 'switch off'. 'Off' alone isn't an action word outside India.",
+   "wrong": {
+    "B": "'off the pump' follows Hindi 'band karo'. 'Off' needs 'turn' or 'switch' before it.",
+    "C": "'close' is for doors and gates. For a pump or a light, say 'turn off'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Myself Kamla Devi, and I am the sarpanch of this village.",
+   "options": [
+    "Myself",
+    "Kamla",
+    "sarpanch",
+    "village"
+   ],
+   "answer": "A",
+   "why": "To give your name, say 'I'm Kamla Devi' or 'My name is Kamla Devi'. 'Myself' only points back to 'I'.",
+   "wrong": {
+    "B": "'Kamla' is fine: it is her name. Look at the word before it.",
+    "C": "'sarpanch' is fine: it is her role in the panchayat. Look at the first word.",
+    "D": "'village' is fine: it says where she is sarpanch. Look at the first word."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which notice to farmers is clearest?",
+   "options": [
+    "All farmers should do the needful before the deadline.",
+    "All farmers should register their crops at the office by 30 June.",
+    "All farmers kindly do needful and revert."
+   ],
+   "answer": "B",
+   "why": "A clear notice names the exact action, place and date: register crops at the office by 30 June.",
+   "wrong": {
+    "A": "'do the needful' doesn't say what to do, and it sounds old outside India.",
+    "C": "'do needful' doesn't say what to do, and 'revert' means 'go back' outside India."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sentence clearly says Meena finished her degree?",
+   "options": [
+    "Meena passed out from agricultural college in 2023.",
+    "Meena passed from agricultural college in 2023.",
+    "Meena graduated from agricultural college in 2023."
+   ],
+   "answer": "C",
+   "why": "To say someone finished college, say 'graduated'. Outside India, 'passed out' usually means fainted.",
+   "wrong": {
+    "A": "'passed out' means fainted in most countries. For finishing college, say 'graduated'.",
+    "B": "You pass an exam, but you graduate from a college. Say 'graduated'."
+   }
+  }
+ ]
+}

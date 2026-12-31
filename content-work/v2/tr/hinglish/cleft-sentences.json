@@ -1,0 +1,716 @@
+{
+ "title": "It Was Riya Who: ek hisse par zor dena",
+ "lesson": {
+  "1": "Baat ke ek hisse ko spotlight mein laane ke liye cleft sentence use karte hain, aksar kisi ki baat sudhaarne ke liye. 'It is' ya 'It was' se shuru karo, phir zaroori hissa, phir 'who' ya 'that', phir baaki baat: Arjun didn't call you. It was Riya who called.",
+  "2": "Zaroori hisse ke baad insaan ho to 'who', aur cheez, time ya jagah ho to 'that' lagate hain: It's the price that worries me. 'It was' in 2011 that India won the World Cup. 'It is' aur It was kabhi nahi badalte, ek se zyada ke liye bhi: It was the bowlers who won the match.",
+  "3": "It is ya It was, phir Riya, the price, in 2011 jaisa zaroori hissa, phir who ya that, phir baaki baat: It was Riya who called the manager.",
+  "4": "'who' ya 'that' ke baad wala verb zaroori hisse se match karta hai: It's my parents who 'pay' my fees (ek se zyada, isliye pay). It's you who are late. 'Who' ya 'that' pehle se us insaan ya cheez ki jagah hai, isliye 'he', 'she', 'it' ya 'them' dobara mat lagao.",
+  "5": "Zaroori hissa end ke liye bachana ho to 'What' se shuru karo: 'What I need' is a break. What she did was call the manager. All I want is some sleep (bas yahi ek cheez chahiye). 'The reason', 'The place where' aur 'The thing that' bhi aise hi chalte hain. Order normal rakho: What I need, 'What do I need' nahi.",
+  "6": "What I need, What she did, All I want ke baad is ya was, phir a break, call the manager, some sleep jaisi zaroori baat: What I need is a good night's sleep.",
+  "7": "The reason I left, The place where we met, The thing that worries me ke baad is, phir that the pay was low, a small café, the cost jaisi baat: The reason I'm late is that the metro stopped.",
+  "8": "Mujhe cycle chalana meri behen ne hi sikhaya tha.",
+  "9": "Mujhe late traffic ki wajah se hota hai, alarm ki wajah se nahi.",
+  "10": "Kerala ki sabse achhi baat mujhe wahan ka khana lagta hai.",
+  "11": "Humein bas thoda aur time chahiye.",
+  "12": "Maine yeh course isliye chuna kyunki mujhe coding mein maza aata hai.",
+  "13": "Extra 'he', 'she' ya 'it' mat jodo. 'It was Riya who called' bolo, 'It was Riya who she called' nahi. 'What I need is rest' bolo, 'What I need it is rest' nahi.",
+  "14": "'The reason is that ...' bolo, 'The reason is because ...' nahi: 'reason' ka matlab hi 'kyun' hai. 'It was' ke baad time ho to 'that' lagao: 'It was in 2011 that India won', 'when' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "My grandmother ek insaan hain, isliye 'It was my grandmother' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai, logon ke liye nahi. Grandmother ek insaan hain, isliye 'who' lagao.",
+    "C": "'what' kisi insaan ko baaki sentence se nahi jod sakta. Insaan ke baad 'who' lagao."
+   }
+  },
+  "2": {
+   "why": "Green chillies cheezein hain, isliye 'It's the green chillies' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Chillies cheezein hain, isliye 'that' lagao.",
+    "B": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao."
+   }
+  },
+  "3": {
+   "why": "'It was Ravi who...' Ravi ko spotlight mein laata hai, yaani khana Ravi ne banaya, kisi aur ne nahi.",
+   "wrong": {
+    "B": "'It was the biryani that...' dish par zor deta hai, jaise Ravi ne dal nahi, biryani banayi.",
+    "C": "'What Ravi cooked was the biryani' bhi dish par zor deta hai, banane wale insaan par nahi."
+   }
+  },
+  "4": {
+   "why": "'That' pehle se onions ki jagah hai, isliye 'they' dobara nahi lagate: the onions that made my eyes water.",
+   "wrong": {
+    "A": "'onions' theek hai: inhi ki taraf ishaara hai. 'that' ke baad wala word dekho.",
+    "B": "'that' onions jaisi cheezon ke baad sahi hai. Extra word iske theek baad hai.",
+    "D": "'water' theek hai: made my eyes water matlab aansu aa gaye. 'that' ke baad wala word dekho."
+   }
+  },
+  "5": {
+   "why": "'What I need for this recipe' subject hai, isliye iske turant baad 'is', phir cheez: a cup of curd.",
+   "wrong": {
+    "B": "'it' 'What I need' ko dohraata hai, jo pehle se subject hai. Seedha 'is' lagao.",
+    "C": "'that' poore sentence se pehle aata hai ('is' that the curd is fresh). Sirf ek cheez se pehle is bolo."
+   }
+  },
+  "6": {
+   "why": "'What' se shuru karo, order normal rakho ('we need'), phir 'is' aur zaroori baat: more tomatoes.",
+   "wrong": {
+    "A": "'What do we need' question wala order hai. Is sentence ke andar normal order rakho: 'What we need'.",
+    "B": "'it' 'What we need' ko dohraata hai. 'need' ke baad seedha 'is' lagao.",
+    "C": "'That' se yeh sentence shuru nahi hota. 'the thing which' ka matlab dena ho to 'What' se shuru karo."
+   }
+  },
+  "7": {
+   "why": "'It was' aur 'in Lucknow' jaisi jagah ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "B": "'in' pehle hi jagah bata deta hai, isliye 'where' se jagah do baar aa jaati hai. 'It was in Lucknow' ke baad 'that' lagao.",
+    "C": "'which' kisi cheez ki taraf ishaara karta hai. 'in Lucknow' jaisi jagah ke baad 'that' se jodo."
+   }
+  },
+  "8": {
+   "why": "'All the dal needs' matlab dal ko bas yahi chahiye. Seedha 'is', phir cheez: a pinch of salt.",
+   "wrong": {
+    "A": "'All what' use nahi hota. 'All the dal needs' ya 'All that the dal needs' bolo.",
+    "C": "'that' poore sentence se pehle aata hai. a pinch of salt jaisi sirf ek cheez se pehle ise hata do."
+   }
+  },
+  "9": {
+   "why": "Fatima ek insaan hai, isliye 'It was Fatima' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Fatima ek insaan hai, isliye 'who' lagao.",
+    "B": "'where' jagah ke liye hota hai. Fatima ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "10": {
+   "why": "Battery ek cheez hai, isliye 'It's the big battery' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "B": "'who' logon ke liye hota hai. Battery ek cheez hai, isliye 'that' lagao.",
+    "C": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao."
+   }
+  },
+  "11": {
+   "why": "'Who' pehle se Kunal ki jagah hai, isliye 'he' nahi jodte: It was Kunal who built the chatbot.",
+   "wrong": {
+    "A": "'Kunal' theek hai: wahi spotlight mein hai. 'who' ke theek baad dekho.",
+    "B": "'who' Kunal jaise insaan ke liye sahi hai. Extra word iske theek baad hai.",
+    "D": "'chatbot' theek hai: yahi usne banaya. 'who' ke baad wala word dekho."
+   }
+  },
+  "12": {
+   "why": "'Who' yahan my younger brothers ke liye hai, ek se zyada log, isliye verb mein '-s' nahi: 'help'.",
+   "wrong": {
+    "A": "'helps' ek insaan ke liye hai. Yahan 'who' matlab mere bhai, ek se zyada, isliye: 'help'.",
+    "C": "'is' ek insaan ke liye hai. 'Who' matlab mere bhai, ek se zyada, isliye: 'help'."
+   }
+  },
+  "13": {
+   "why": "'What this old laptop needs' ek idea hai, subject, isliye iske turant baad 'is': 'is more memory'.",
+   "wrong": {
+    "B": "'are' ek se zyada ke liye hai. 'What this laptop needs' ek idea hai, aur memory ek amount hai.",
+    "C": "'that' poore sentence se pehle aata hai. more memory jaisi sirf ek cheez se pehle 'is' bolo."
+   }
+  },
+  "14": {
+   "why": "'It was on Sunday night that...' time ko spotlight mein laata hai, jaise kisi ne socha ho ki koi aur din tha.",
+   "wrong": {
+    "A": "Yeh ek simple sentence hai. Isme kisi hisse ko spotlight mein nahi laaya gaya.",
+    "C": "'What was updated ... was the app' app ko spotlight mein laata hai, time ko nahi."
+   }
+  },
+  "15": {
+   "why": "'That' pehle se phone ki jagah hai, isliye 'sold' ke baad kuch nahi aata: It was this old phone that I sold.",
+   "wrong": {
+    "A": "'it' phone ko dohraata hai. 'That' pehle se uski jagah hai, isliye 'sold' ke baad 'it' hata do.",
+    "B": "'who' logon ke liye hota hai. Phone ek cheez hai, isliye 'that' lagao.",
+    "C": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao."
+   }
+  },
+  "16": {
+   "why": "Dhyan se likhi formal English mein 'The reason ... is' ke baad 'that' lagate hain, kyunki 'reason' ka matlab hi 'kyun' hai.",
+   "wrong": {
+    "A": "'because' 'reason' wali baat dohraata hai. Formal report mein 'the reason is that' bolo.",
+    "C": "'why' 'reason' ke theek baad aa sakta hai (the reason why it crashed). 'is' ke baad 'that' lagao."
+   }
+  },
+  "17": {
+   "why": "Project ek cheez hai, isliye 'It was my final-year project' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Project ek cheez hai, isliye 'that' lagao.",
+    "B": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao."
+   }
+  },
+  "18": {
+   "why": "'What' wale sentence ke andar order normal rakho, 'do' nahi lagta: What I like most about this job is...",
+   "wrong": {
+    "B": "'do I like' question wala order hai. Yeh ek statement hai, isliye normal order: I like.",
+    "C": "'it' kisi cheez ki taraf ishaara nahi karta, kyunki 'What' pehle se pasand wali cheez ki jagah hai."
+   }
+  },
+  "19": {
+   "why": "'All I want is...' matlab mujhe bas yahi chahiye, yaani stable job hi tumhara ek goal hai.",
+   "wrong": {
+    "A": "'one thing I want' matlab tumhe aur cheezein bhi chahiye.",
+    "C": "'too' matlab stable job bhi chahiye, baaki cheezon ke saath ek aur cheez."
+   }
+  },
+  "20": {
+   "why": "'The reason' ke baad 'why' laga sakte ho (ya kuch nahi), phir baaki baat: The reason why I applied here is that...",
+   "wrong": {
+    "B": "'The reason' ke theek baad 'because' se wajah do baar aa jaati hai. 'why' lagao, ya koi word nahi.",
+    "C": "'what' 'The reason' ke baad nahi aata. 'why' lagao, ya koi word nahi."
+   }
+  },
+  "21": {
+   "why": "Interview mein dhyan se English bolo: 'The reason ... was' ke baad 'that' bolo: was that the shifts were too long.",
+   "wrong": {
+    "A": "'reason' theek hai: isi se sentence shuru hota hai. 'was' ke baad wala word dekho.",
+    "B": "'left' theek hai: yeh past hai, 'was' ki tarah. 'was' ke baad wala word dekho.",
+    "D": "'shifts' theek hai: ek se zyada, 'were' ke saath. 'was' ke baad wala word dekho."
+   }
+  },
+  "22": {
+   "why": "'It's' kabhi nahi badalta. 'Who' yahan my parents ke liye hai, ek se zyada, isliye verb 'have' hai.",
+   "wrong": {
+    "A": "'has' ek insaan ke liye hai. 'Who' yahan mere parents hain, ek se zyada, isliye: 'have'.",
+    "B": "'It are' kabhi use nahi hota. Shuru hamesha 'It is' ya 'It's' rehta hai, ek se zyada ke liye bhi.",
+    "C": "'which' cheezon ke liye hota hai. Parents insaan hain, isliye 'who' lagao."
+   }
+  },
+  "23": {
+   "why": "'It was' aur 'during my internship' jaise time ke baad baaki sentence 'that' se jodo.",
+   "wrong": {
+    "A": "'during' pehle hi time bata deta hai, isliye 'when' se time do baar aa jaata hai. 'It was during...' ke baad 'that' lagao.",
+    "C": "'where' jagah ke liye hota hai. 'During my internship' ek time hai, aur jodne wala word 'that' hai."
+   }
+  },
+  "24": {
+   "why": "'what I did was' ke baad verb ka simple form: 'plan' (ya 'to plan'). 'Was' pehle hi past bata deta hai.",
+   "wrong": {
+    "B": "'was' pehle hi past bata deta hai, isliye uske baad verb simple rehta hai: 'plan'.",
+    "C": "'plans' 'he' ya 'she' ke liye, aaj ki baat ke liye hai. 'what I did was' ke baad 'plan' bolo."
+   }
+  },
+  "25": {
+   "why": "C. V. Raman ek insaan the, isliye 'It was C. V. Raman' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. C. V. Raman ek scientist, yaani insaan the, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. C. V. Raman ek insaan the, isliye 'who' lagao."
+   }
+  },
+  "26": {
+   "why": "Moon's pull ek cheez hai, ek force, isliye 'It's mainly the Moon's pull' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Moon's pull ek force hai, isliye 'that' lagao.",
+    "B": "'when' time ke liye hota hai. Moon's pull ek cheez hai, isliye 'that' se jodo."
+   }
+  },
+  "27": {
+   "why": "'It was' aur 'in 1969' jaise time ke baad baaki sentence 'that' se jodo: It was in 1969 that people...",
+   "wrong": {
+    "A": "'1969' theek hai: yahi time spotlight mein hai. Iske baad wala jodne wala word dekho.",
+    "C": "'walked' theek hai: yeh past hai, 1969 ki tarah. people se pehle wala jodne wala word dekho.",
+    "D": "'Moon' theek hai: yeh batata hai ki kahan chale. 1969 ke baad wala word dekho."
+   }
+  },
+  "28": {
+   "why": "'That' yahan green plants ke liye hai, ek se zyada, aur yeh general fact hai, isliye verb mein '-s' nahi: 'give'.",
+   "wrong": {
+    "A": "'plants' theek hai: yahi spotlight mein hain. 'that' ke baad wala verb dekho.",
+    "B": "'that' plants jaisi cheezon ke baad sahi hai. Iske baad wala verb check karo.",
+    "D": "'oxygen' theek hai: yahi plants bahar chhodte hain. 'out' se pehle wala verb dekho."
+   }
+  },
+  "29": {
+   "why": "'It's the Sun's light that...' Sun ki roshni ko spotlight mein laata hai, isliye yeh sudhaarta hai ki roshni kahan se aati hai.",
+   "wrong": {
+    "B": "'The Moon shines brightly at night' sach hai, par yeh nahi batata ki roshni kahan se aati hai.",
+    "C": "'What the Moon does is shine' chamakne par zor deta hai, roshni kahan se aati hai us par nahi."
+   }
+  },
+  "30": {
+   "why": "'What surprised the students most' ek idea hai, aur yeh past mein hua, isliye: 'was'.",
+   "wrong": {
+    "A": "'were' ek se zyada ke liye hai. 'What surprised the students' ek idea hai, isliye: 'was'.",
+    "C": "'it' 'What surprised the students' ko dohraata hai, jo pehle se subject hai. 'was' bolo."
+   }
+  },
+  "31": {
+   "why": "'The thing' ke baad 'that' se jodo, phir baaki baat, phir 'is': The thing that keeps us on the ground is gravity.",
+   "wrong": {
+    "B": "'what' ka matlab pehle se 'the thing that' hai, isliye 'The thing what' mein baat do baar hai. 'that' lagao.",
+    "C": "'it' 'The thing that keeps us on the ground' ko dohraata hai. Seedha 'is' lagao.",
+    "D": "'who' logon ke liye hota hai. Gravity ek force hai, isliye 'that' lagao."
+   }
+  },
+  "32": {
+   "why": "Formal report mein 'the reason ... is' ke baad 'that' lagao, kyunki 'reason' ka matlab hi 'kyun' hai: is that air scatters...",
+   "wrong": {
+    "A": "'report' theek hai: isse pata chalta hai ki yeh formal writing hai. 'is' ke baad wala word dekho.",
+    "B": "'sky' theek hai: yahi neela dikhta hai. 'is' ke baad wala word dekho.",
+    "D": "'scatters' theek hai: air ek cheez hai, isliye '-s'. 'is' ke baad wala word dekho."
+   }
+  },
+  "33": {
+   "why": "Young spinner ek insaan hai, ek player, isliye 'It was the young spinner' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. Spinner ek player, yaani insaan hai, isliye 'who' lagao.",
+    "C": "'what' kisi insaan ko baaki sentence se nahi jod sakta. 'who' lagao."
+   }
+  },
+  "34": {
+   "why": "Dew ek cheez hai, isliye 'It's the dew' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Dew ek cheez hai, isliye 'that' lagao.",
+    "C": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao."
+   }
+  },
+  "35": {
+   "why": "'Who' pehle se our captain ki jagah hai, isliye 'he' nahi jodte: It was our captain who chose to bat first.",
+   "wrong": {
+    "A": "'captain' theek hai: wahi spotlight mein hai. 'who' ke theek baad dekho.",
+    "B": "'who' captain jaise insaan ke liye sahi hai. Extra word iske theek baad hai.",
+    "D": "'toss' theek hai: yeh batata hai ki kab chuna. 'who' ke baad wala word dekho."
+   }
+  },
+  "36": {
+   "why": "Cleft sentence hamesha 'It is' ya 'It was' se shuru hota hai, ek se zyada ke liye bhi: It was the openers who...",
+   "wrong": {
+    "A": "'It were' kabhi use nahi hota. Ek se zyada (the openers) ke liye bhi 'It was' bolo.",
+    "C": "'They' ke saath 'were' aata hai, 'was' nahi, aur aisa sentence 'It' se shuru hota hai: 'It was'."
+   }
+  },
+  "37": {
+   "why": "'All we need' matlab humein bas yahi chahiye. Seedha 'is', phir zaroori baat: twelve runs.",
+   "wrong": {
+    "B": "'All what' use nahi hota. 'All we need' ya 'All that we need' bolo.",
+    "C": "'it' 'All we need' ko dohraata hai, jo pehle se subject hai. Seedha 'is' lagao."
+   }
+  },
+  "38": {
+   "why": "'It was at Eden Gardens that...' ground ko spotlight mein laata hai, jaise kisi ne socha ho ki match kahin aur hua.",
+   "wrong": {
+    "A": "Yeh ek simple sentence hai. Isme kisi hisse ko spotlight mein nahi laaya gaya.",
+    "B": "'It was the final that...' match ko spotlight mein laata hai, ground ko nahi."
+   }
+  },
+  "39": {
+   "why": "'Who' matlab the fans, ek se zyada log, isliye verb mein '-s' nahi: 'who keep' the players going.",
+   "wrong": {
+    "A": "'fans' theek hai: yahi log spotlight mein hain. 'who' ke baad wala verb dekho.",
+    "B": "'stands' yahan ground ke aas-paas ki seats hain, verb nahi. 'who' ke baad wala verb dekho.",
+    "D": "'players' theek hai: inhi ka josh bana rehta hai. 'who' ke baad wala verb dekho."
+   }
+  },
+  "40": {
+   "why": "'It was only' aur 'in the last over' jaise time ke baad baaki sentence 'that' se jodo.",
+   "wrong": {
+    "B": "'in the last over' pehle hi time bata deta hai, isliye 'when' se time do baar aa jaata hai. 'that' lagao.",
+    "C": "'then' ka matlab hai 'uske baad'. Yeh dono hisson ko nahi jod sakta. 'that' lagao."
+   }
+  },
+  "41": {
+   "why": "Warden ek insaan hai, isliye 'It was our hostel warden' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'where' jagah ke liye hota hai. Warden ek insaan hai, isliye 'who' lagao.",
+    "B": "'which' cheezon ke liye hota hai. Warden ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "42": {
+   "why": "'What I miss most' subject hai, ek idea, isliye iske turant baad 'is': is my mother's cooking.",
+   "wrong": {
+    "B": "'it' 'what I miss most' ko dohraata hai, jo pehle se subject hai. Seedha 'is' lagao.",
+    "C": "'are' ek se zyada ke liye hai. 'What I miss' ek idea hai, aur cooking ek cheez hai."
+   }
+  },
+  "43": {
+   "why": "Priya ek insaan hai, isliye 'It was Priya' ke baad 'who' lagate hain, 'which' nahi: It was Priya who topped the class.",
+   "wrong": {
+    "A": "'Priya' theek hai: wahi spotlight mein hai. Uske naam ke baad wala jodne wala word dekho.",
+    "C": "'topped' theek hai: matlab first aayi. Isse pehle wala word dekho.",
+    "D": "'physics' theek hai: yeh woh subject hai jisme woh first aayi. 'Priya' ke baad wala word dekho."
+   }
+  },
+  "44": {
+   "why": "'It was' aur 'in the college library' jaisi jagah ke baad baaki sentence 'that' se jodo.",
+   "wrong": {
+    "A": "'in' pehle hi jagah bata deta hai, isliye 'where' se jagah do baar aa jaati hai. 'It was in the library' ke baad 'that' lagao.",
+    "C": "'which' kisi cheez ki taraf ishaara karta hai. 'in the library' jaisi jagah ke baad 'that' se jodo."
+   }
+  },
+  "45": {
+   "why": "'That' pehle se assignment ki jagah hai, isliye 'finish' ke baad kuch nahi aata: that I have to finish tonight.",
+   "wrong": {
+    "A": "'it' assignment ko dohraata hai. 'That' pehle se uski jagah hai, isliye 'finish' ke baad 'it' hata do.",
+    "B": "'who' logon ke liye hota hai. Assignment ek cheez hai, isliye 'that' lagao."
+   }
+  },
+  "46": {
+   "why": "'What Neha did' past ka ek idea hai, isliye aage 'was', phir kaam: was email the professor.",
+   "wrong": {
+    "A": "'did' pehle se 'What Neha did' mein hai. Ise kaam se jodne ke liye 'was' lagao.",
+    "C": "'were' ek se zyada ke liye hai. 'What Neha did' ek idea hai, isliye: 'was'."
+   }
+  },
+  "47": {
+   "why": "Formal letter mein 'The reason ... was' ke baad 'that' lagao, kyunki 'reason' ka matlab hi 'kyun' hai.",
+   "wrong": {
+    "B": "'because' 'reason' wali baat dohraata hai. Formal letter mein 'the reason was that' bolo.",
+    "C": "'why' reason ke theek baad aa sakta hai (the reason why I missed it). 'was' ke baad 'that' lagao."
+   }
+  },
+  "48": {
+   "why": "'Who' yahan 'you' ke liye hai, aur hum 'you are' bolte hain, isliye 'who' ke baad 'are': It's you who are always late.",
+   "wrong": {
+    "A": "'is' 'you' ke saath nahi aata. 'Who' yahan 'you' hai, isliye 'who are' bolo.",
+    "C": "'which' cheezon ke liye hota hai. Tum ek insaan ho, isliye 'who' lagao."
+   }
+  },
+  "49": {
+   "why": "Team leader ek insaan hai, isliye 'It was our team leader' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Team leader ek insaan hai, isliye 'who' lagao.",
+    "C": "'what' kisi insaan ko baaki sentence se nahi jod sakta. 'who' lagao."
+   }
+  },
+  "50": {
+   "why": "Deadline ek cheez hai, isliye 'It's the deadline' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "B": "'who' logon ke liye hota hai. Deadline ek cheez hai, isliye 'that' lagao.",
+    "C": "'where' jagah ke liye hota hai. Deadline ek cheez hai, isliye 'that' lagao."
+   }
+  },
+  "51": {
+   "why": "'It was Lakshmi who...' Lakshmi ko spotlight mein laata hai: report usne likhi, Imran ne nahi.",
+   "wrong": {
+    "A": "'too' matlab Lakshmi ne bhi ek aur report likhi. Isse yeh nahi sudhrta ki yeh report kisne likhi.",
+    "B": "'It was the report that...' report par zor deta hai, likhne wale insaan par nahi."
+   }
+  },
+  "52": {
+   "why": "'What' wale sentence ke andar order normal rakho, 'do' nahi lagta: What we need before Friday is a clear plan.",
+   "wrong": {
+    "A": "'What' theek hai: isse 'the thing' wala hissa shuru hota hai. Agla word dekho.",
+    "C": "'need' 'we' ke baad theek hai. Dikkat 'we' se pehle wale extra word mein hai.",
+    "D": "'plan' theek hai: yahi end mein zaroori cheez hai. Shuru ke paas dekho."
+   }
+  },
+  "53": {
+   "why": "'Who' yahan Joseph aur Meera ke liye hai, do log, aur 'this week' abhi ki baat hai, isliye: 'are doing'.",
+   "wrong": {
+    "A": "'is' ek insaan ke liye hai. 'Who' yahan Joseph aur Meera hain, do log, isliye: 'are'.",
+    "C": "'does' ek insaan ke liye hai. Joseph aur Meera do hain, aur 'this week' ke saath 'are doing' aata hai."
+   }
+  },
+  "54": {
+   "why": "'All I asked for' matlab maine bas yahi maanga. Yeh past ka ek idea hai, isliye: 'was'.",
+   "wrong": {
+    "B": "'that' poore sentence se pehle aata hai. one day of leave jaisi sirf ek cheez se pehle 'was' bolo.",
+    "C": "'were' ek se zyada ke liye hai. 'All I asked for' ek idea hai, isliye: 'was'."
+   }
+  },
+  "55": {
+   "why": "'The thing' ke baad 'that' se jodo, phir baaki baat, phir 'is': The thing that annoys our clients is late replies.",
+   "wrong": {
+    "A": "'what' ka matlab pehle se 'the thing that' hai, isliye 'The thing what' mein baat do baar hai. 'that' lagao.",
+    "C": "'it' 'The thing that annoys our clients' ko dohraata hai. Seedha 'is' lagao."
+   }
+  },
+  "56": {
+   "why": "Meetings us jagah mein hoti hain, isliye 'The place' ke baad 'where' lagate hain: The place where we hold our meetings.",
+   "wrong": {
+    "B": "'which' akela yahan fit nahi hota, kyunki meetings ek jagah mein hoti hain. 'where' lagao, isme in shaamil hai.",
+    "C": "'what' 'The place' ke baad nahi aata. Jahan kuch hota hai us jagah ke liye 'where' lagao."
+   }
+  },
+  "57": {
+   "why": "Director ek insaan hai, isliye 'It was a young director from Kerala' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Director ek insaan hai, isliye 'who' lagao.",
+    "B": "'what' kisi insaan ko baaki sentence se nahi jod sakta. 'who' lagao."
+   }
+  },
+  "58": {
+   "why": "Songs cheezein hain, isliye 'It's the songs' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Songs cheezein hain, isliye 'that' lagao.",
+    "C": "'when' time ke liye hota hai. Songs cheezein hain, isliye 'that' se jodo."
+   }
+  },
+  "59": {
+   "why": "'Who' pehle se my cousin ki jagah hai, isliye 'she' nahi jodte: It was my cousin who booked the tickets.",
+   "wrong": {
+    "A": "'cousin' theek hai: wahi spotlight mein hai. 'who' ke theek baad dekho.",
+    "B": "'who' cousin jaise insaan ke liye sahi hai. Extra word iske theek baad hai.",
+    "D": "'show' theek hai: yeh film ka show hai. 'who' ke baad wala word dekho."
+   }
+  },
+  "60": {
+   "why": "'What I loved about the series' subject hai, ek idea, isliye iske turant baad 'was'.",
+   "wrong": {
+    "B": "'it' 'What I loved about the series' ko dohraata hai, jo pehle se subject hai. 'was' bolo.",
+    "C": "'were' ek se zyada ke liye hai. 'What I loved' ek idea hai, aur 'the way' ek cheez hai."
+   }
+  },
+  "61": {
+   "why": "'It was the songs that...' songs ko spotlight mein laata hai: kisi aur cheez ne nahi, songs ne film hit karayi.",
+   "wrong": {
+    "A": "Yeh songs aur story dono ko barabar credit deta hai, isliye sirf songs par zor nahi deta.",
+    "C": "'It was the film that...' is par zor deta hai ki kaun si film, is par nahi ki use hit kisne banaya."
+   }
+  },
+  "62": {
+   "why": "'It was' aur 'on Diwali' jaise time ke baad baaki sentence 'that' se jodo.",
+   "wrong": {
+    "A": "'on Diwali' pehle hi time bata deta hai, isliye 'when' se time do baar aa jaata hai. 'It was on Diwali' ke baad 'that' lagao.",
+    "C": "'where' jagah ke liye hota hai. 'On Diwali' ek time hai, aur jodne wala word 'that' hai."
+   }
+  },
+  "63": {
+   "why": "'That' pehle se song ki jagah hai, isliye 'humming' ke baad kuch nahi aata: It was this song that everyone was humming.",
+   "wrong": {
+    "A": "'it' song ko dohraata hai. 'That' pehle se uski jagah hai, isliye 'humming' ke baad 'it' hata do.",
+    "B": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao.",
+    "C": "'who' logon ke liye hota hai. Song ek cheez hai, isliye 'that' lagao."
+   }
+  },
+  "64": {
+   "why": "'What the director did was' ke baad verb ka simple form: 'shoot' (ya 'to shoot'). 'Was' pehle hi past bata deta hai.",
+   "wrong": {
+    "A": "'was' pehle hi past bata deta hai, isliye uske baad verb simple rehta hai: 'shoot'.",
+    "B": "'shoots' 'he' ya 'she' ke liye, aaj ki baat ke liye hai. 'What the director did was' ke baad 'shoot' bolo."
+   }
+  },
+  "65": {
+   "why": "Ticket checker ek insaan hai, isliye 'It was the ticket checker' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. Ticket checker ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Ticket checker ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "66": {
+   "why": "View ek cheez hai, isliye 'It's the view of the tea gardens' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "A": "'where' jagah wale hisse ke liye hota hai. Yahan zaroori hissa view hai, ek cheez, isliye 'that' lagao.",
+    "C": "'who' logon ke liye hota hai. View ek cheez hai, isliye 'that' lagao."
+   }
+  },
+  "67": {
+   "why": "'All I want' matlab mujhe bas yahi chahiye. Seedha 'is', phir cheez: some peace and quiet.",
+   "wrong": {
+    "A": "'that' poore sentence se pehle aata hai. some peace jaisi sirf ek cheez se pehle 'is' bolo.",
+    "B": "'it' 'All I want' ko dohraata hai, jo pehle se subject hai. Seedha 'is' lagao."
+   }
+  },
+  "68": {
+   "why": "'It was' aur 'in Jaipur' jaisi jagah ke baad baaki sentence 'that' se jodo: It was in Jaipur that we bought...",
+   "wrong": {
+    "A": "'Jaipur' theek hai: yahi jagah spotlight mein hai. Iske baad wala jodne wala word dekho.",
+    "C": "'bought' theek hai: yeh past hai, was ki tarah. 'we' se pehle wala word dekho.",
+    "D": "'plates' theek hai: yahi humne khareeda. 'Jaipur' ke baad wala word dekho."
+   }
+  },
+  "69": {
+   "why": "'What' se shuru karo, order normal rakho ('I remember'), phir 'is' aur zaroori baat: the clear night sky.",
+   "wrong": {
+    "B": "'What do I remember' question wala order hai. Is sentence ke andar normal order rakho: 'What I remember'.",
+    "C": "'it' 'What I remember most about Ladakh' ko dohraata hai. Seedha 'is' lagao."
+   }
+  },
+  "70": {
+   "why": "'It was the bus that...' bus ko spotlight mein laata hai: late bus thi, koi aur nahi.",
+   "wrong": {
+    "A": "'and so was the train' matlab bus aur train dono late the.",
+    "B": "'What was late was the train' train ki taraf ishaara karta hai, bus ki taraf nahi."
+   }
+  },
+  "71": {
+   "why": "Tumhe us jagah mein sukoon mila, isliye 'The place' ke baad 'where' lagate hain: The place where I felt most at peace.",
+   "wrong": {
+    "A": "'which' akela yahan fit nahi hota, kyunki sukoon ek jagah mein mila. 'where' lagao, isme in shaamil hai.",
+    "C": "'what' 'The place' ke baad nahi aata. Jahan kuch hota hai us jagah ke liye 'where' lagao."
+   }
+  },
+  "72": {
+   "why": "'That' yahan hill stations ke liye hai, ek se zyada, aur yeh har May hota hai, isliye verb mein '-s' nahi: 'get'.",
+   "wrong": {
+    "A": "'gets' ek jagah ke liye hai. 'That' yahan hill stations hain, ek se zyada, isliye: 'get'.",
+    "B": "'is' ek cheez ke liye hai, aur yeh har May hota hai. Hill stations kai hain: 'get'."
+   }
+  },
+  "73": {
+   "why": "My father ek insaan hain, isliye 'It was my father' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "B": "'what' kisi insaan ko baaki sentence se nahi jod sakta. 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. Papa ek insaan hain, isliye 'who' lagao."
+   }
+  },
+  "74": {
+   "why": "Delivery charge ek cheez hai, isliye 'It's the delivery charge' ke baad baaki sentence 'that' se jodte hain, aur kuch extra nahi.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Delivery charge ek cheez hai, isliye 'that' lagao.",
+    "B": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao.",
+    "C": "'it' delivery charge ko dohraata hai. 'That' pehle se uski jagah hai, isliye it hata do."
+   }
+  },
+  "75": {
+   "why": "'All' yahan matlab bas yahi ek cheez, isliye 'what' nahi jodte: All I have in my wallet, ya All that I have.",
+   "wrong": {
+    "A": "'All' theek hai: iska matlab hai bas yahi. Iske theek baad wala word dekho.",
+    "C": "'wallet' theek hai: yeh batata hai ki paise kahan hain. Shuru ke paas dekho.",
+    "D": "'rupees' theek hai: fifty ek se zyada hai. 'All' ke baad wala word dekho."
+   }
+  },
+  "76": {
+   "why": "'The reason' ke baad 'why' laga sakte ho (ya kuch nahi), phir baaki baat: The reason why I pay by UPI is that...",
+   "wrong": {
+    "A": "'what' 'The reason' ke baad nahi aata. 'why' lagao, ya koi word nahi.",
+    "B": "'The reason' ke theek baad 'because' se wajah do baar aa jaati hai. 'why' lagao, ya koi word nahi."
+   }
+  },
+  "77": {
+   "why": "'What' se shuru karo, order normal rakho ('I can't afford'), phir 'is' aur zaroori baat: a new phone.",
+   "wrong": {
+    "A": "'it' 'What I can't afford' ko dohraata hai. 'afford' ke baad seedha 'is' lagao.",
+    "B": "'What can't I afford' question wala order hai. Is sentence ke andar normal order rakho: 'I can't afford'.",
+    "C": "'That' se yeh sentence shuru nahi hota. 'the thing which' ka matlab dena ho to 'What' se shuru karo."
+   }
+  },
+  "78": {
+   "why": "'It's the price that...' price ko spotlight mein laata hai: fikr price ki hai, quality ki nahi.",
+   "wrong": {
+    "A": "Yeh price ke baare mein ek simple sentence hai. Isme kisi hisse ko spotlight mein nahi laaya gaya.",
+    "C": "'It's the quality that...' quality ko spotlight mein laata hai, price ko nahi."
+   }
+  },
+  "79": {
+   "why": "'That' yahan small daily expenses ke liye hai, ek se zyada, rent ke liye nahi, isliye verb mein '-s' nahi: 'eat up'.",
+   "wrong": {
+    "A": "'eats up' ek cheez ke liye hai, jaise rent. 'That' matlab expenses, ek se zyada: 'eat up'.",
+    "B": "'is' ek cheez ke liye hai. 'That' matlab expenses, ek se zyada, isliye: 'eat up'."
+   }
+  },
+  "80": {
+   "why": "'It was only after...' ke baad baaki sentence 'that' se jodo: It was only after I made a budget that...",
+   "wrong": {
+    "B": "'after' pehle hi time bata deta hai, isliye 'when' se time do baar aa jaata hai. 'that' lagao.",
+    "C": "'then' ka matlab hai 'uske baad'. Yeh yahan dono hisson ko nahi jod sakta. 'that' lagao."
+   }
+  },
+  "81": {
+   "why": "Yoga teacher ek insaan hain, isliye 'It was my yoga teacher' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Teacher ek insaan hain, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Teacher ek insaan hain, isliye 'who' lagao."
+   }
+  },
+  "82": {
+   "why": "Late nights cheezein hain, log nahi, isliye 'It's the late nights' ke baad baaki sentence 'that' se jodte hain.",
+   "wrong": {
+    "B": "'who' logon ke liye hota hai. Late nights log nahi hain, isliye 'that' lagao.",
+    "C": "'what' yahan cheez ko baaki sentence se nahi jod sakta. 'that' lagao."
+   }
+  },
+  "83": {
+   "why": "'All I need is...' matlab mujhe bas yahi chahiye, yaani tumhe sirf neend chahiye.",
+   "wrong": {
+    "A": "'one thing I need' matlab tumhe aur cheezein bhi chahiye.",
+    "B": "Yeh kehta hai ki tumhe do cheezein chahiye, neend aur khana, sirf neend nahi."
+   }
+  },
+  "84": {
+   "why": "'What my doctor told me' pehle se subject hai, isliye 'it' nahi jodte: What my doctor told me was to walk...",
+   "wrong": {
+    "A": "'doctor' theek hai: doctor ne hi salaah di. 'was' se pehle wala word dekho.",
+    "B": "'told' theek hai: yeh past hai, 'was' ki tarah. 'me' ke theek baad wala word dekho.",
+    "D": "'walk' 'to' ke baad theek hai. 'was' se pehle wala word dekho."
+   }
+  },
+  "85": {
+   "why": "'It was' aur 'at the gym' jaisi jagah ke baad baaki sentence 'that' se jodo.",
+   "wrong": {
+    "A": "'at' pehle hi jagah bata deta hai, isliye 'where' se jagah do baar aa jaati hai. 'It was at the gym' ke baad 'that' lagao.",
+    "C": "'which' kisi cheez ki taraf ishaara karta hai. 'at the gym' jaisi jagah ke baad 'that' se jodo."
+   }
+  },
+  "86": {
+   "why": "'Who' yahan my grandparents ke liye hai, ek se zyada log, aur yeh roz ki aadat hai, isliye: 'walk', bina '-s' ke.",
+   "wrong": {
+    "B": "'walks' ek insaan ke liye hai. 'Who' yahan dada-dadi hain, ek se zyada, isliye: 'walk'.",
+    "C": "'which' cheezon ke liye hota hai. Grandparents insaan hain, isliye 'who' lagao."
+   }
+  },
+  "87": {
+   "why": "Dhyan se likhi English mein 'The reason ... is' ke baad 'that' lagate hain, kyunki 'reason' ka matlab hi 'kyun' hai.",
+   "wrong": {
+    "A": "'because' 'reason' wali baat dohraata hai. Dhyan se likhi English mein 'the reason is that' bolo.",
+    "C": "'why' reason ke theek baad aa sakta hai (the reason why I feel tired). 'is' ke baad 'that' lagao."
+   }
+  },
+  "88": {
+   "why": "'what Fatima did was' ke baad verb ka simple form: 'sit', bilkul aage wale 'drink' ki tarah.",
+   "wrong": {
+    "B": "'was' pehle hi past bata deta hai, isliye uske baad verb simple rehta hai: 'sit'.",
+    "C": "'sits' 'she' ke liye, aaj ki baat ke liye hai. 'what Fatima did was' ke baad 'sit' bolo."
+   }
+  },
+  "89": {
+   "why": "Sarpanch ek insaan hain, isliye 'It was the sarpanch' ke baad baaki sentence 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Sarpanch ek insaan hain, isliye 'who' lagao.",
+    "B": "'what' kisi insaan ko baaki sentence se nahi jod sakta. 'who' lagao."
+   }
+  },
+  "90": {
+   "why": "Baarish ek cheez hai, insaan nahi, isliye 'It's the monsoon rain' ke baad baaki sentence 'that' se jodte hain, 'who' se nahi.",
+   "wrong": {
+    "A": "'rain' theek hai: yahi cheez spotlight mein hai. Iske baad wala jodne wala word dekho.",
+    "C": "'decides' theek hai: rain ek cheez hai, isliye '-s'. Isse pehle wala word dekho.",
+    "D": "'crop' theek hai: 'rain' ka asar isi par padta hai. rain ke baad wala word dekho."
+   }
+  },
+  "91": {
+   "why": "'That' pehle se two bullocks ki jagah hai, isliye 'them' nahi jodte: the bullocks that my uncle still uses.",
+   "wrong": {
+    "A": "'bullocks' theek hai: yahi jaanwar spotlight mein hain. Sentence ka end dekho.",
+    "B": "'uncle' theek hai: wahi inko use karte hain. 'uses' ke baad wala word dekho.",
+    "C": "'uses' theek hai: uncle ek insaan hain, isliye '-s'. Iske theek baad wala word dekho."
+   }
+  },
+  "92": {
+   "why": "'All we want' matlab humein bas yahi chahiye. Yeh ek idea hai, isliye: is a fair price.",
+   "wrong": {
+    "B": "'are' ek se zyada ke liye hai. 'All we want' ek idea hai, aur a fair price ek cheez hai.",
+    "C": "'that' poore sentence se pehle aata hai. a fair price jaisi sirf ek cheez se pehle 'is' bolo."
+   }
+  },
+  "93": {
+   "why": "'It's near the old temple that...' jagah ko spotlight mein laata hai, jaise kisi ne socha ho ki mela kahin aur lagta hai.",
+   "wrong": {
+    "A": "Yeh ek simple sentence hai. Isme kisi hisse ko spotlight mein nahi laaya gaya.",
+    "C": "'It's the fair that...' mele ko spotlight mein laata hai, jagah ko nahi."
+   }
+  },
+  "94": {
+   "why": "'It was' aur 'in July' jaise time ke baad baaki sentence 'that' se jodo.",
+   "wrong": {
+    "A": "'in July' pehle hi time bata deta hai, isliye 'when' se time do baar aa jaata hai. 'It was in July' ke baad 'that' lagao.",
+    "B": "'where' jagah ke liye hota hai. 'In July' ek time hai, aur jodne wala word 'that' hai."
+   }
+  },
+  "95": {
+   "why": "'The reason' se shuru karo, phir kya hua (the crop failed), phir 'was that' aur wajah.",
+   "wrong": {
+    "A": "'it' 'The reason the crop failed' ko dohraata hai, jo pehle se subject hai. Seedha 'was' lagao.",
+    "B": "'reason of' kya hua uske pehle nahi aata. 'The reason the crop failed' bolo, bina 'of' ke."
+   }
+  },
+  "96": {
+   "why": "'What worries the farmers most' ek idea hai, aur price ek cheez hai, isliye: 'is'.",
+   "wrong": {
+    "A": "'are' ek se zyada ke liye hai. 'What worries the farmers' ek idea hai, aur price ek cheez hai.",
+    "C": "'it' 'What worries the farmers most' ko dohraata hai, jo pehle se subject hai. 'is' bolo."
+   }
+  }
+ }
+}

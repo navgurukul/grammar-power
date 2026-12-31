@@ -1,0 +1,833 @@
+{
+ "title": "Past Perfect: pehle ho chuka tha",
+ "lesson": {
+  "1": "Past ki do baaton mein se kaun si pehle hui, yeh dikhana ho toh past perfect lagate hain. Jo kaam pehle hua, uske saath 'had' lagta hai: When we reached the station, the train had left. (Train pehle chali gayi, phir hum pahunche.)",
+  "2": "'had' bolo, phir verb ka third form, jo 'have' ke baad aata hai ('gone', 'eaten', 'finished', 'seen'). 'Had' sabke liye same hai: 'I had', 'she had', 'they had'. 'not' ke liye 'hadn't' bolo: She hadn't eaten. Sawaal poochhna ho toh 'Had' se shuru karo: Had you seen it before?",
+  "3": "I, she, they, the train ke saath had, phir left, eaten, finished jaisa third form: The train had left before we reached.",
+  "4": "'already', 'never' ... 'before', 'by the time' aur 'when' jaise words aksar order dikhate hain: By the time Papa came home, we had eaten dinner. I had never seen snow before I went to Manali.",
+  "5": "Past ke kisi moment tak koi kaam kuch der chalta raha, yeh bolna ho toh 'had been' aur '-ing' form lagao, aksar 'for' ya 'since' ke saath: She had been waiting for an hour when the bus came.",
+  "6": "I, he, they ke saath had been, phir waiting, playing, raining jaisa -ing form, aur for an hour ya since morning: Arjun had been playing for two hours when it got dark.",
+  "7": "Jab hum station pahunche, tab tak train ja chuki thi.",
+  "8": "Riya ne dinner se pehle apna homework poora kar liya tha.",
+  "9": "Manali jaane se pehle maine kabhi baraf nahi dekhi thi.",
+  "10": "Arjun thaka hua tha kyunki woh ek ghante se daud raha tha.",
+  "11": "'had' ke baad third form lagao, past form nahi: 'She had gone', 'She had went' nahi. Aur past ki kahani mein 'has' nahi, 'had' bolo: 'The bell had rung', 'The bell has rung' nahi.",
+  "12": "'had' tabhi lagao jab ek past kaam doosre se pehle hua ho. Ek hi khatam hua kaam ho toh past form kaafi hai: 'I sent the file yesterday', 'I had sent the file yesterday' nahi."
+ },
+ "questions": {
+  "1": {
+   "why": "Train hamare pahunchne se pehle chali gayi, aur dono past mein hain, isliye pehle wale kaam ke saath 'had' lagta hai: 'had left'.",
+   "wrong": {
+    "A": "'has left' abhi se juda hai. 'We reached' kahani ko past mein rakhta hai: 'had'.",
+    "C": "'have' 'I', 'you', 'we', 'they' ke liye hai, aur abhi ki baat karta hai. Past ki kahani mein 'had' lagao.",
+    "D": "'was left' ka matlab hota ki kisi ne train ko kahin chhod diya. Yahan train khud chali gayi: 'had left'."
+   }
+  },
+  "2": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'eat' ka third form 'eaten' hai: 'had eaten'.",
+   "wrong": {
+    "A": "'eat' simple form hai. 'had' ke baad third form lagao: 'eaten'.",
+    "B": "'ate' past form hai, jo akela aata hai (she ate). 'had' ke baad 'eaten' lagao.",
+    "D": "'eating' se pehle 'had been' chahiye. Yahan lunch khatam ho chuka tha: 'had eaten'."
+   }
+  },
+  "3": {
+   "why": "Intezaar past ke ek moment tak do ghante chala, jab bus aayi, isliye 'had been waiting' bolte hain.",
+   "wrong": {
+    "B": "'have been waiting' abhi tak pahunchta hai. 'The bus came' kahani ko past mein rakhta hai.",
+    "C": "'has been' 'he', 'she', 'it' ke liye hai, aur abhi tak pahunchta hai. Kahani past mein hai.",
+    "D": "'had waiting' mein 'been' nahi hai. Past moment se pehle lambe kaam ke liye 'had been waiting' bolo."
+   }
+  },
+  "4": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'see' ka third form 'seen' hai: 'had never seen'.",
+   "wrong": {
+    "B": "'saw' past form hai, jo akela aata hai (I saw). 'had' ke baad 'seen' lagao.",
+    "C": "'see' simple form hai. 'had' ke baad third form lagao: 'seen'.",
+    "D": "'seeing' se pehle 'had been' chahiye. Yahan third form chahiye: 'seen'."
+   }
+  },
+  "5": {
+   "why": "'By the time the guests arrived' dikhata hai ki cooking us past moment se pehle ho chuki thi: 'had cooked'.",
+   "wrong": {
+    "A": "'cooks' abhi ki aadat ke liye hai. Yeh kahani past mein hai.",
+    "C": "'has cooked' abhi se juda hai. 'The guests arrived' kahani ko past mein rakhta hai: 'had'.",
+    "D": "'cooking' akela action word nahi ban sakta. 'had cooked' lagao."
+   }
+  },
+  "6": {
+   "why": "Past ke ek moment par woh thaka hua tha, kyunki usse pehle woh poori dopahar khelta raha: 'had been playing'.",
+   "wrong": {
+    "A": "'has been playing' abhi tak pahunchta hai. 'Was tired' kahani ko past mein rakhta hai.",
+    "B": "'is playing' matlab abhi isi waqt. Kahani past mein hai.",
+    "C": "'plays' abhi ki aadat ke liye hai. Thakaan past mein thi."
+   }
+  },
+  "7": {
+   "why": "Past ke ek moment par zameen geeli thi, aur usse pehle poori raat baarish hoti rahi: 'had been raining'.",
+   "wrong": {
+    "B": "'has been raining' abhi tak pahunchta hai. 'Was wet' kahani ko past mein rakhta hai.",
+    "C": "'is raining' matlab abhi isi waqt. Kahani past mein hai.",
+    "D": "'rains' abhi ki aadat ya fact ke liye hai. Yeh past ki ek raat thi."
+   }
+  },
+  "8": {
+   "why": "Exam pehle khatam hua, isliye 'had finished'; ghar jaana baad mein hua, isliye past form: 'went'.",
+   "wrong": {
+    "A": "'has finished' abhi se juda hai, par 'went' past hai. 'had finished' lagao.",
+    "C": "'had finish' mein third form nahi hai. 'had' ke baad 'finished' bolo.",
+    "D": "'had go' saath mein nahi aate, aur ghar jaana baad mein hua. she went home bolo."
+   }
+  },
+  "9": {
+   "why": "'Know' ek state hai, isliye '-ing' nahi lagta, aur 'had' ke baad third form aata hai: 'had known'.",
+   "wrong": {
+    "A": "'know' mann ki ek state hai, isliye 'had been knowing' nahi bolte.",
+    "B": "'knew' past form hai. 'had' ke baad third form lagao: 'known'.",
+    "D": "'has' 'he', 'she', 'it' ke liye hai. 'I' ke saath 'have' ya 'had', 'has' nahi."
+   }
+  },
+  "10": {
+   "why": "'Reached' kahani ko past mein rakhta hai, aur ghanti usse pehle baji, isliye 'had' chahiye: 'had already rung'.",
+   "wrong": {
+    "A": "'reached' theek hai: yeh baad wala kaam hai, past form mein. 'has' ko dekho.",
+    "C": "'already' theek hai: yeh dikhata hai ki ghanti pehle baji. Usse pehle wala word dekho.",
+    "D": "'rung' theek hai: yeh 'ring' ka third form hai. 'already' se pehle wala word dekho."
+   }
+  },
+  "11": {
+   "why": "'had' ke baad verb ka third form lagta hai, past form nahi. 'go' ka third form 'gone' hai: 'had gone'.",
+   "wrong": {
+    "A": "'She' theek hai: wahi Delhi gayi thi. 'had' ke baad wala action word dekho.",
+    "B": "'had' sahi hai: Delhi jaana pehle hua. Uske baad wala word dekho.",
+    "D": "'met' theek hai: Arjun se milna baad wala kaam tha. 'went' ko dekho."
+   }
+  },
+  "12": {
+   "why": "'had been' ke baad action word mein '-ing' chahiye, taaki dikhe ki intezaar chalta raha: 'had been waiting'.",
+   "wrong": {
+    "A": "'We' theek hai: hum hi intezaar kar rahe the. Action word dekho.",
+    "B": "'had' sahi hai: intezaar doctor ke aane se pehle tha. Action word dekho.",
+    "C": "'been' 'had' ke baad sahi hai. Uske baad wala word dekho."
+   }
+  },
+  "13": {
+   "why": "'So chuke the' 'pahuncha' se pehle hua, isliye pehle wale kaam ke saath 'had' lagta hai: 'had gone to sleep'.",
+   "wrong": {
+    "A": "'went to sleep' ka matlab hai ki tumhare pahunchne ke baad sab soye. Hindi mein sab pehle se so chuke the.",
+    "C": "'goes' abhi ki aadat ke liye hai. Kahani past mein hai.",
+    "D": "'have reached' abhi se juda hai. Ghar pahunchna past ka kaam hai: 'reached'."
+   }
+  },
+  "14": {
+   "why": "'Do ghante se padh rahi thi' past ke ek moment tak chalta raha, isliye 'had been studying' for two hours lagta hai.",
+   "wrong": {
+    "A": "'has been studying' abhi tak pahunchta hai, par 'went off' past hai. 'had been' lagao.",
+    "B": "'since two hours' mein 'since' aur 'for' mix ho gaye. Time ki lambai ke liye 'for' bolo, 'had been' ke saath."
+   }
+  },
+  "15": {
+   "why": "'Had started' pehle wala kaam dikhata hai. Film pehle shuru hui, phir hum pahunche.",
+   "wrong": {
+    "A": "'arrived' past form hai, baad wala kaam. 'Had started' batata hai ki pehle kya hua.",
+    "C": "'Had' dikhata hai ki ek kaam doosre se pehle hua. Film pehle shuru hui."
+   }
+  },
+  "16": {
+   "why": "Amma ne chai tumhare pahunchne se pehle bana di thi, aur dono past mein hain, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "B": "'has made' abhi se juda hai. 'I reached' kahani ko past mein rakhta hai.",
+    "C": "'have' Amma ke saath nahi lagta, aur abhi ki baat karta hai. Past ki kahani mein 'had' lagao."
+   }
+  },
+  "17": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'fry' ka third form 'fried' hai: 'had fried'.",
+   "wrong": {
+    "A": "'fry' simple form hai. 'had' ke baad third form lagao: 'fried'.",
+    "C": "'frying' se pehle 'had been' chahiye. Yahan frying ho chuki thi: 'had fried'."
+   }
+  },
+  "18": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'drink' ka third form 'drunk' hai: 'had drunk'.",
+   "wrong": {
+    "A": "'drank' past form hai, jo akela aata hai (she drank). 'had' ke baad 'drunk' lagao.",
+    "C": "'drink' simple form hai. 'had' ke baad third form lagao: 'drunk'."
+   }
+  },
+  "19": {
+   "why": "'Opened' kahani ko past mein rakhta hai, aur cheentiyon ne usse pehle khaya, isliye 'had' chahiye: 'had eaten'.",
+   "wrong": {
+    "A": "'opened' theek hai: yeh baad wala kaam hai, past form mein. 'has' ko dekho.",
+    "B": "'box' theek hai: yahi Meera ne khola. 'eaten' se pehle wala word dekho.",
+    "D": "'eaten' theek hai: yeh 'eat' ka third form hai. Usse pehle wala word dekho."
+   }
+  },
+  "20": {
+   "why": "Past ke ek moment par chawal naram the, aur Dadi ne usse pehle bhigoye the, isliye 'had soaked' lagta hai.",
+   "wrong": {
+    "B": "'has soaked' abhi se juda hai. 'Was soft' kahani ko past mein rakhta hai.",
+    "C": "'soaks' abhi ki aadat ke liye hai. Yeh past ki ek baar ki baat hai."
+   }
+  },
+  "21": {
+   "why": "Taste karna trip se pehle hota, aur trip past mein hai, isliye 'had never', phir third form: 'tasted'.",
+   "wrong": {
+    "A": "'have never tasted' abhi se juda hai, par 'went' past ki trip hai. 'had' lagao.",
+    "B": "'had never taste' mein third form nahi hai. 'had' ke baad 'tasted' bolo."
+   }
+  },
+  "22": {
+   "why": "'Had boiled over' pehle wala kaam dikhata hai. Doodh pehle gira, tum baad mein aaye.",
+   "wrong": {
+    "A": "'came back' past form hai, baad wala kaam. 'Had' batata hai ki pehle kya hua.",
+    "C": "'Had' dikhata hai ki ek kaam doosre se pehle hua. Doodh pehle ubal kar gira."
+   }
+  },
+  "23": {
+   "why": "'Yesterday' ek khatam ho chuka time hai, compare karne ko koi pehle wala kaam nahi, isliye past form: 'made'.",
+   "wrong": {
+    "B": "'had made' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai: 'made'.",
+    "C": "'have made' 'yesterday' ke saath nahi lagta, woh khatam ho chuka time hai. 'made' bolo."
+   }
+  },
+  "24": {
+   "why": "Update tumhare uthne se pehle ho gaya, jo past ka moment hai, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "A": "'has installed' abhi se juda hai. 'I woke up' isse past mein rakhta hai.",
+    "C": "'have' abhi ki baat karta hai, aur phone ek cheez hai. Past ki kahani mein 'had' lagao."
+   }
+  },
+  "25": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'forget' ka third form 'forgotten' hai: 'had forgotten'.",
+   "wrong": {
+    "B": "'forgot' past form hai, jo akela aata hai (he forgot). 'had' ke baad 'forgotten' lagao.",
+    "C": "'forget' simple form hai. 'had' ke baad third form lagao: 'forgotten'."
+   }
+  },
+  "26": {
+   "why": "Aisha ne teacher ke check karne se pehle submit kiya, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "A": "'have submitted' abhi se juda hai aur Aisha ke saath nahi lagta. 'had' lagao.",
+    "B": "'did' ke saath simple form aata hai ('did submit'). 'submitted' aur 'already' ke saath 'had' lagao."
+   }
+  },
+  "27": {
+   "why": "'had' ke baad verb ka third form lagta hai, past form nahi. 'write' ka third form 'written' hai.",
+   "wrong": {
+    "A": "'had' sahi hai: program likhna pehle hua. Uske baad wala word dekho.",
+    "C": "'program' theek hai: yahi tumne likha. 'had' ke baad wala action word dekho.",
+    "D": "'went' theek hai: Wi-Fi baad mein gaya, past form mein. 'wrote' ko dekho."
+   }
+  },
+  "28": {
+   "why": "Use karna us past moment se pehle hota. 'not' ke saath 'hadn't' bolte hain, phir third form: 'hadn't used'.",
+   "wrong": {
+    "B": "'hasn't used' abhi se juda hai. 'Didn't know' kahani ko past mein rakhta hai.",
+    "C": "'didn't' ke saath simple form aata hai ('didn't use'), 'used' nahi."
+   }
+  },
+  "29": {
+   "why": "Save karna crash se pehle hua, jo past ka moment hai, isliye 'Had' se poochhte hain, phir third form: 'saved'.",
+   "wrong": {
+    "A": "'Have you saved' abhi se juda hai, par 'crashed' past hai. 'Had' se poochho.",
+    "B": "'Had you save' mein third form nahi hai. 'Had you' ke baad 'saved' bolo.",
+    "C": "'Did' aur 'had' saath nahi aate. 'Had you saved' se poochho."
+   }
+  },
+  "30": {
+   "why": "Kaam chhe mahine tak ek past moment, job offer, tak chala, isliye 'had been working' bolte hain.",
+   "wrong": {
+    "A": "'is working' matlab abhi isi waqt. 'Got' kahani ko past mein rakhta hai.",
+    "B": "'has been working' abhi tak pahunchta hai. 'Got' kahani ko past mein rakhta hai."
+   }
+  },
+  "31": {
+   "why": "'Last year' ek khatam ho chuka time hai, compare karne ko koi pehle wala kaam nahi, isliye past form kaafi hai: 'bought'.",
+   "wrong": {
+    "A": "'had bought' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai.",
+    "C": "'have bought' 'last year' ke saath nahi lagta, woh khatam ho chuka time hai. 'bought' lagao."
+   }
+  },
+  "32": {
+   "why": "'Before I applied' ek pehle ke past time ki taraf ishaara karta hai, isliye 'had never', phir third form: 'given'.",
+   "wrong": {
+    "A": "'have never given' abhi se juda hai, par 'applied' past hai. 'had' lagao.",
+    "C": "'has' 'he', 'she', 'it' ke liye hai. 'I' ke saath, aur past ki kahani mein, 'had' lagao."
+   }
+  },
+  "33": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'check' ka third form 'checked' hai: 'had checked'.",
+   "wrong": {
+    "B": "'check' simple form hai. 'had' ke baad third form lagao: 'checked'.",
+    "C": "'checking' se pehle 'had been' chahiye. Yahan checking ho chuki thi: 'had checked'."
+   }
+  },
+  "34": {
+   "why": "Interview tumhare pahunchne se pehle shuru ho gaya, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "A": "'has begun' abhi se juda hai. 'I reached' kahani ko past mein rakhta hai.",
+    "B": "'have' ek interview ke saath nahi lagta, aur abhi ki baat karta hai. 'had' lagao."
+   }
+  },
+  "35": {
+   "why": "'had' ke baad verb ka third form lagta hai, past form nahi. 'take' ka third form 'taken' hai.",
+   "wrong": {
+    "A": "'had' sahi hai: course job se pehle hua. Uske baad wala word dekho.",
+    "C": "'course' theek hai: yahi usne kiya. 'had' ke baad wala action word dekho.",
+    "D": "'joined' theek hai: bank join karna baad wala kaam tha. 'took' ko dekho."
+   }
+  },
+  "36": {
+   "why": "Bolna us past moment se pehle hota. 'not' ke saath 'hadn't' bolte hain, phir third form: 'hadn't spoken'.",
+   "wrong": {
+    "A": "'didn't' ke saath simple form aata hai ('didn't speak'), 'spoke' nahi.",
+    "C": "'hasn't spoken' abhi se juda hai. 'Was nervous' kahani ko past mein rakhta hai."
+   }
+  },
+  "37": {
+   "why": "Degree pehle poori hui, isliye 'had completed'; job baad mein shuru hui: 'started'.",
+   "wrong": {
+    "A": "'have completed' abhi se juda hai, par 'started' past hai. 'had' lagao.",
+    "B": "'had complete' mein third form nahi hai. 'had' ke baad 'completed' bolo.",
+    "C": "'had start' saath mein nahi aate, aur job baad mein aayi. 'started' bolo."
+   }
+  },
+  "38": {
+   "why": "'Know' ek state hai, isliye '-ing' nahi, aur yeh ek past moment tak chala, isliye 'had known' bolte hain.",
+   "wrong": {
+    "B": "'know' mann ki ek state hai, isliye 'had been knowing' nahi bolte.",
+    "C": "'have known' abhi tak pahunchta hai. 'Recommended' kahani ko past mein rakhta hai."
+   }
+  },
+  "39": {
+   "why": "'In 2024' ek khatam ho chuka time hai, aur compare karne ko koi pehle wala kaam nahi, isliye past form: 'finished'.",
+   "wrong": {
+    "A": "'have finished' 'in 2024' ke saath nahi lagta, woh khatam ho chuka time hai. 'finished' lagao.",
+    "B": "'had finished' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai."
+   }
+  },
+  "40": {
+   "why": "Fuel use hona space pahunchne se pehle hua, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "B": "'has used' abhi se juda hai. 'Reached' kahani ko past mein rakhta hai.",
+    "C": "'have' abhi ki baat karta hai aur ek rocket ke saath nahi lagta. 'had' lagao."
+   }
+  },
+  "41": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'grow' ka third form 'grown' hai: 'had grown'.",
+   "wrong": {
+    "B": "'grew' past form hai, jo akela aata hai (they grew). 'had' ke baad 'grown' lagao.",
+    "C": "'grow' simple form hai. 'had' ke baad third form lagao: 'grown'."
+   }
+  },
+  "42": {
+   "why": "'Before the telescope was invented' ek past time hai, aur usse pehle dekhna hua hi nahi, isliye 'had never seen'.",
+   "wrong": {
+    "A": "'have never seen' abhi se juda hai, par telescope bahut pehle aaya. 'had' lagao.",
+    "B": "'has' ek insaan ya cheez ke liye hai. People bahut saare hain, aur kahani past mein hai: 'had'."
+   }
+  },
+  "43": {
+   "why": "'Checked' past hai, aur barf usse pehle pighli, isliye 'had' chahiye: 'had melted'.",
+   "wrong": {
+    "A": "'ice' theek hai: yahi cheez pighli. Uske baad wala word dekho.",
+    "C": "'melted' theek hai: yeh 'melt' ka third form hai. Usse pehle wala word dekho.",
+    "D": "'checked' theek hai: check karna baad wala kaam tha, past form mein. 'has' ko dekho."
+   }
+  },
+  "44": {
+   "why": "Paudhe ke marne se pehle kisi ne paani nahi diya tha, jo past ki baat hai, isliye pehle wale hisse ke saath 'had': 'had watered'.",
+   "wrong": {
+    "A": "'waters' abhi ki aadat ke liye hai. Yeh past mein hua.",
+    "C": "'has watered' abhi se juda hai. 'Died' kahani ko past mein rakhta hai."
+   }
+  },
+  "45": {
+   "why": "Experiment karna steps padhne se pehle hota, jo past ka kaam hai. 'not' ke saath 'hadn't' bolo, phir third form: 'done'.",
+   "wrong": {
+    "A": "'hasn't done' abhi se juda hai, par yahan 'read' past hai. 'hadn't' lagao.",
+    "B": "'did' past form hai. 'hadn't' ke baad third form lagao: 'done'.",
+    "C": "'didn't' ke saath simple form aata hai ('didn't do'), 'done' nahi."
+   }
+  },
+  "46": {
+   "why": "Study saalon tak ek past moment tak chali, jab comet paas aaya, isliye 'had been studying' bolte hain.",
+   "wrong": {
+    "A": "'have been studying' abhi tak pahunchta hai. 'Came' kahani ko past mein rakhta hai.",
+    "B": "'has been' ek insaan ya cheez ke liye hai, aur abhi tak pahunchta hai. 'had been' lagao."
+   }
+  },
+  "47": {
+   "why": "'Had started' pehle wala kaam dikhata hai, isliye teacher ke aane tak experiment pehle se chal raha tha.",
+   "wrong": {
+    "B": "Iske liye 'the experiment started' hota, bina 'had' ke. 'Had' dikhata hai ki yeh pehle hua.",
+    "C": "'was starting' ka matlab hota usi moment par. 'Had' dikhata hai ki yeh pehle shuru hua."
+   }
+  },
+  "48": {
+   "why": "India ne toss hamare TV on karne se pehle jeeta, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "A": "'has won' abhi se juda hai. 'We switched on' kahani ko past mein rakhta hai.",
+    "C": "'have' abhi ki baat karta hai. Past ki kahani mein pehle wale kaam ke saath 'had' lagta hai."
+   }
+  },
+  "49": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'bowl' ka third form 'bowled' hai: 'had bowled'.",
+   "wrong": {
+    "B": "'bowl' simple form hai. 'had' ke baad third form lagao: 'bowled'.",
+    "C": "'bowling' se pehle 'had been' chahiye. Yahan 30 overs ho chuke the: 'had bowled'."
+   }
+  },
+  "50": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'score' ka third form 'scored' hai: 'had never scored'.",
+   "wrong": {
+    "A": "'score' simple form hai. 'had' ke baad third form lagao: 'scored'.",
+    "B": "'scoring' se pehle 'had been' chahiye. Yahan third form chahiye: 'scored'."
+   }
+  },
+  "51": {
+   "why": "'Stopped' past hai, aur match usse pehle call off hua, isliye 'had' chahiye: 'had called off'.",
+   "wrong": {
+    "A": "'time' theek hai: 'by the time' past moment set karta hai. 'umpires' ke baad wala word dekho.",
+    "B": "'stopped' theek hai: baarish baad mein ruki, past form mein. 'has' ko dekho.",
+    "D": "'called' theek hai: yeh 'call' ka third form hai. Usse pehle wala word dekho."
+   }
+  },
+  "52": {
+   "why": "Season bhar ki haar fans ke upset hone se pehle thi, jo past ka moment hai. 'not' ke saath 'hadn't won' bolo.",
+   "wrong": {
+    "A": "'hasn't won' abhi se juda hai. 'Were upset' kahani ko past mein rakhta hai.",
+    "C": "'didn't' ke saath simple form aata hai ('didn't win'), 'won' nahi."
+   }
+  },
+  "53": {
+   "why": "Bowling do ghante ek past moment tak chali, jab woh thaka hua tha, isliye 'had been bowling' bolte hain.",
+   "wrong": {
+    "A": "'has been bowling' abhi tak pahunchta hai, par 'was tired' past hai. 'had been' lagao.",
+    "B": "'had been bowl' mein '-ing' nahi hai. 'had been' ke baad 'bowling' bolo.",
+    "C": "'had been bowled' ka matlab hai kisi ne use out kiya. Bowling woh khud kar raha tha: 'had been bowling'."
+   }
+  },
+  "54": {
+   "why": "Match tumhari seats milne se pehle shuru ho gaya, dono past mein, isliye pehle wale kaam ke saath 'had started'.",
+   "wrong": {
+    "A": "'starts' abhi ke timetable aur aadat ke liye hai. Yeh kahani past mein hai.",
+    "C": "'has started' abhi se juda hai. 'Found' kahani ko past mein rakhta hai."
+   }
+  },
+  "55": {
+   "why": "'In 2011' ek khatam ho chuka time hai, compare karne ko koi pehle wala kaam nahi, isliye past form sahi hai: 'won'.",
+   "wrong": {
+    "B": "'had won' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai.",
+    "C": "'has won' 'in 2011' ke saath nahi lagta, woh khatam ho chuka time hai. 'won' lagao."
+   }
+  },
+  "56": {
+   "why": "Woh khush hone se pehle pass hui, aur 'was happy' past hai, isliye pehle wale kaam ke saath 'had': 'had passed'.",
+   "wrong": {
+    "A": "'has passed' abhi se juda hai. 'Was happy' kahani ko past mein rakhta hai.",
+    "B": "'have' Sana ke saath nahi lagta, aur abhi ki baat karta hai. 'had' lagao."
+   }
+  },
+  "57": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'go' ka third form 'gone' hai: 'had gone'.",
+   "wrong": {
+    "A": "'went' past form hai, jo akela aata hai (he went). 'had' ke baad 'gone' lagao.",
+    "C": "'go' simple form hai. 'had' ke baad third form lagao: 'gone'."
+   }
+  },
+  "58": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'write' ka third form 'written' hai: 'had written'.",
+   "wrong": {
+    "B": "'wrote' past form hai, jo akela aata hai (he wrote). 'had' ke baad 'written' lagao.",
+    "C": "'write' simple form hai. 'had' ke baad third form lagao: 'written'."
+   }
+  },
+  "59": {
+   "why": "'Arrived' past hai, aur Meera usse pehle ja chuki thi, isliye 'had' chahiye: 'had already left'.",
+   "wrong": {
+    "B": "'already' theek hai: yeh dikhata hai ki woh pehle gayi. Usse pehle wala word dekho.",
+    "C": "'left' theek hai: yeh 'leave' ka third form hai. 'already' se pehle wala word dekho.",
+    "D": "'arrived' theek hai: yeh baad wala kaam hai, past form mein. 'has' ko dekho."
+   }
+  },
+  "60": {
+   "why": "'Before you joined' ek pehle ke past time ki taraf ishaara karta hai, isliye sawaal 'Had' se shuru hota hai: 'Had you ever been'?",
+   "wrong": {
+    "A": "'Have you ever been' abhi se juda hai, par 'joined' past hai. 'Had' se poochho.",
+    "C": "'Did' ke saath simple form aata hai (Did you go?), 'been' nahi."
+   }
+  },
+  "61": {
+   "why": "Padhai subah se ek past moment tak chali, isliye 'had been studying'; morning ek shuruaat ka point hai: 'since'.",
+   "wrong": {
+    "A": "'have been studying' abhi tak pahunchta hai, par 'went off' past hai. 'had been' lagao.",
+    "B": "'had been study' mein '-ing' nahi hai. 'had been' ke baad 'studying' bolo.",
+    "C": "'for' time ki lambai ke saath aata hai ('for five hours'). Morning shuruaat ka point hai: 'since'."
+   }
+  },
+  "62": {
+   "why": "Seekhna ek saal tak ek past moment tak chala, jab woh Delhi gayi, isliye 'had been learning' bolte hain.",
+   "wrong": {
+    "A": "'has been learning' abhi tak pahunchta hai. 'Moved' kahani ko past mein rakhta hai.",
+    "B": "'is learning' matlab abhi isi waqt. Kahani past mein hai."
+   }
+  },
+  "63": {
+   "why": "'Had ended' pehle wala kaam dikhata hai, isliye Ravi ke aane tak lecture khatam ho chuka tha.",
+   "wrong": {
+    "A": "'ended when Ravi arrived' ka matlab hai lecture theek usi waqt khatam hua jab woh aaya.",
+    "C": "'was ending' ka matlab hai woh aate waqt khatam ho raha tha, abhi poora nahi hua tha."
+   }
+  },
+  "64": {
+   "why": "Manager ne report tumhare login karne se pehle bhej di, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "B": "'has sent' abhi se juda hai. 'I logged in' kahani ko past mein rakhta hai.",
+    "C": "'have' my manager ke saath nahi lagta, aur abhi ki baat karta hai. 'had' lagao."
+   }
+  },
+  "65": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'prepare' ka third form 'prepared' hai: 'had prepared'.",
+   "wrong": {
+    "B": "'prepare' simple form hai. 'had' ke baad third form lagao: 'prepared'.",
+    "C": "'preparing' se pehle 'had been' chahiye. Yahan kaam ho chuka tha: 'had prepared'."
+   }
+  },
+  "66": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'take' ka third form 'taken' hai: 'had taken'.",
+   "wrong": {
+    "A": "'take' simple form hai. 'had' ke baad third form lagao: 'taken'.",
+    "B": "'took' past form hai, jo akela aata hai (they took). 'had' ke baad 'taken' lagao."
+   }
+  },
+  "67": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'work' ka third form 'worked' hai: 'had worked'.",
+   "wrong": {
+    "A": "'had' sahi hai: Pune hamari team se pehle tha. Uske baad wala word dekho.",
+    "C": "'years' theek hai: 'for three years' lambai batata hai. Action word dekho.",
+    "D": "'joined' theek hai: join karna baad wala kaam tha, past form mein. 'work' ko dekho."
+   }
+  },
+  "68": {
+   "why": "'Couldn't pay' ek past moment hai, aur usse pehle salary nahi aayi thi. 'not' ke saath 'hadn't got' bolo.",
+   "wrong": {
+    "A": "'hasn't got' abhi se juda hai. 'Couldn't pay' kahani ko past mein rakhta hai.",
+    "C": "'didn't' ke saath simple form aata hai ('didn't get'), 'got' nahi."
+   }
+  },
+  "69": {
+   "why": "Kaam das saal tak chala jab tak bank band hua, jo past ka moment hai, isliye 'had been working'; ten years ke saath 'for'.",
+   "wrong": {
+    "A": "'has been working' abhi tak pahunchta hai, par 'closed' past hai. 'had been' lagao.",
+    "B": "'had been worked' mein '-ing' form chahiye. 'had been working' bolo.",
+    "C": "'since' shuruaat ke point ke saath aata hai ('since 2015'). Ten years time ki lambai hai: 'for'."
+   }
+  },
+  "70": {
+   "why": "Room khaali hone se pehle sab ja chuke the, jo past ka moment hai, isliye pehle wale kaam ke saath 'had': 'had gone'.",
+   "wrong": {
+    "A": "'has gone' abhi se juda hai. 'Was empty' kahani ko past mein rakhta hai.",
+    "C": "'have gone' abhi ki baat karta hai, aur everyone ke saath 'has' lagta hai, 'have' nahi. Past ki kahani mein 'had' lagao."
+   }
+  },
+  "71": {
+   "why": "'Yesterday' ek khatam ho chuka time hai, compare karne ko koi pehle wala past kaam nahi, isliye past form kaafi hai: 'sent'.",
+   "wrong": {
+    "A": "'had sent' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai: 'sent'.",
+    "B": "'have sent' 'yesterday' ke saath nahi lagta, woh khatam ho chuka time hai. 'sent' bolo."
+   }
+  },
+  "72": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'begin' ka third form 'begun' hai: 'had begun'.",
+   "wrong": {
+    "A": "'begin' simple form hai. 'had' ke baad third form lagao: 'begun'.",
+    "B": "'began' past form hai, jo akela aata hai (it began). 'had' ke baad 'begun' lagao."
+   }
+  },
+  "73": {
+   "why": "Kavya ne film OTT par aane se pehle dekhi thi, jo past ka time hai, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "B": "'has watched' abhi se juda hai. 'Came' kahani ko past mein rakhta hai.",
+    "C": "'have' Kavya ke saath nahi lagta, aur abhi ki baat karta hai. 'had' lagao."
+   }
+  },
+  "74": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'see' ka third form 'seen' hai: 'had never seen'.",
+   "wrong": {
+    "A": "'saw' past form hai, jo akela aata hai (I saw). 'had' ke baad 'seen' lagao.",
+    "C": "'see' simple form hai. 'had' ke baad third form lagao: 'seen'."
+   }
+  },
+  "75": {
+   "why": "'had' ke baad verb ka third form lagta hai, past form nahi. 'sing' ka third form 'sung' hai.",
+   "wrong": {
+    "A": "'had' sahi hai: gaana recording se pehle hua. Uske baad wala word dekho.",
+    "C": "'song' theek hai: yahi usne gaaya. 'had' ke baad wala action word dekho.",
+    "D": "'recorded' theek hai: recording baad wala kaam tha. 'sang' ko dekho."
+   }
+  },
+  "76": {
+   "why": "Intezaar ek ghante tak ek past moment tak chala, jab actor aaya, isliye 'had been waiting' bolte hain.",
+   "wrong": {
+    "B": "'has been waiting' ek insaan ke liye hai aur abhi tak pahunchta hai. Kahani past mein hai.",
+    "C": "'is waiting' matlab abhi isi waqt, aur fans bahut saare hain. 'had been waiting' lagao."
+   }
+  },
+  "77": {
+   "why": "Kitaab padhna film se pehle hua, isliye 'had already', phir 'read' ka third form, jiski spelling bhi 'read' hai.",
+   "wrong": {
+    "A": "'has already read' abhi se juda hai, par 'didn't enjoy' past hai. 'had' lagao.",
+    "B": "'readed' koi word nahi hai. 'read' ka third form read hi hai, spelling same.",
+    "C": "'reading' se pehle 'had been' chahiye. Yahan kitaab khatam ho chuki thi: 'had read'."
+   }
+  },
+  "78": {
+   "why": "'Had become' pehle wala kaam dikhata hai. Film pehle hit hui; gaana baad mein aaya.",
+   "wrong": {
+    "A": "'came out' past form hai, baad wala kaam. 'Had' batata hai ki pehle kya hua.",
+    "C": "'Had' dikhata hai ki ek kaam doosre se pehle hua, ek hi din nahi."
+   }
+  },
+  "79": {
+   "why": "'Last Sunday' ek khatam ho chuka time hai, compare karne ko koi pehle wala kaam nahi, isliye past form: 'watched'.",
+   "wrong": {
+    "B": "'had watched' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai.",
+    "C": "'have watched' 'last Sunday' ke saath nahi lagta, woh khatam ho chuka time hai. 'watched' bolo."
+   }
+  },
+  "80": {
+   "why": "Train hamare pahunchne se pehle chali gayi, dono past mein, isliye pehle wale kaam ke saath 'had': 'had left'.",
+   "wrong": {
+    "A": "'has left' abhi se juda hai. 'We got' kahani ko past mein rakhta hai.",
+    "C": "'have' abhi ki baat karta hai aur ek train ke saath nahi lagta. 'had' lagao."
+   }
+  },
+  "81": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'pack' ka third form 'packed' hai: 'had packed'.",
+   "wrong": {
+    "B": "'pack' simple form hai. 'had' ke baad third form lagao: 'packed'.",
+    "C": "'packing' se pehle 'had been' chahiye. Yahan bags taiyaar the: 'had packed'."
+   }
+  },
+  "82": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'fly' ka third form 'flown' hai: 'had never flown'.",
+   "wrong": {
+    "A": "'fly' simple form hai. 'had' ke baad third form lagao: 'flown'.",
+    "B": "'flew' past form hai, jo akela aata hai (I flew). 'had' ke baad 'flown' lagao."
+   }
+  },
+  "83": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'book' ka third form 'booked' hai: 'had booked'.",
+   "wrong": {
+    "A": "'had' sahi hai: booking pahunchne se pehle hui. Uske baad wala word dekho.",
+    "C": "'hotel' theek hai: yahi tumne book kiya. Action word dekho.",
+    "D": "'reached' theek hai: Ooty pahunchna baad wala kaam tha. 'book' ko dekho."
+   }
+  },
+  "84": {
+   "why": "Past ke ek moment par woh thaka hua tha, aur usse pehle das ghante safar chala, isliye 'had been travelling' bolte hain.",
+   "wrong": {
+    "A": "'has been travelling' abhi tak pahunchta hai. 'Was tired' kahani ko past mein rakhta hai.",
+    "C": "'is travelling' matlab abhi isi waqt. Kahani past mein hai."
+   }
+  },
+  "85": {
+   "why": "Barf tumhare pahunchne se pehle ruk gayi, dono past mein, isliye pehle wale kaam ke saath 'had stopped'.",
+   "wrong": {
+    "A": "'has stopped' abhi se juda hai. 'We reached' kahani ko past mein rakhta hai.",
+    "B": "'had stop' mein third form nahi hai. 'had' ke baad 'stopped' bolo.",
+    "C": "'was stopped' snowing ke saath nahi chalta. Barf pehle ruki: 'had stopped'."
+   }
+  },
+  "86": {
+   "why": "Dekhna us past trip se pehle hota. 'not' ke saath 'hadn't' bolte hain, phir third form: 'hadn't seen'.",
+   "wrong": {
+    "A": "'didn't' ke saath simple form aata hai ('didn't see'), 'saw' nahi.",
+    "B": "'hasn't seen' abhi se juda hai. 'Was excited' kahani ko past mein rakhta hai."
+   }
+  },
+  "87": {
+   "why": "'Had left' pehle wala kaam dikhata hai, isliye Harpreet ke pahunchne se pehle bus ja chuki thi.",
+   "wrong": {
+    "B": "'left when Harpreet reached' ka matlab hai bus theek usi waqt gayi jab woh aayi.",
+    "C": "'was leaving' ka matlab hai uske aate waqt bus nikal hi rahi thi."
+   }
+  },
+  "88": {
+   "why": "Salary tumhare check karne se pehle aa gayi, dono past mein, isliye pehle wale kaam ke saath 'had': 'had come'.",
+   "wrong": {
+    "A": "'has come' abhi se juda hai. 'I checked' kahani ko past mein rakhta hai.",
+    "B": "'have' salary ke saath nahi lagta, aur abhi ki baat karta hai. 'had' lagao."
+   }
+  },
+  "89": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'spend' ka third form 'spent' hai: 'had spent'.",
+   "wrong": {
+    "B": "'spend' simple form hai. 'had' ke baad third form lagao: 'spent'.",
+    "C": "'spending' se pehle 'had been' chahiye. Yahan paise khatam ho chuke the: 'had spent'."
+   }
+  },
+  "90": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'make' ka third form 'made' hai: 'had made'.",
+   "wrong": {
+    "A": "'make' simple form hai. 'had' ke baad third form lagao: 'made'.",
+    "C": "'making' se pehle 'had been' chahiye. Yahan list taiyaar thi: 'had made'."
+   }
+  },
+  "91": {
+   "why": "'Reached' past hai, aur dukaan usse pehle band hui, isliye 'had' chahiye: 'had closed'.",
+   "wrong": {
+    "A": "'shop' theek hai: yahi cheez band hui. Uske baad wala word dekho.",
+    "C": "'closed' theek hai: yeh 'close' ka third form hai. Usse pehle wala word dekho.",
+    "D": "'reached' theek hai: pahunchna baad wala kaam tha, past form mein. 'has' ko dekho."
+   }
+  },
+  "92": {
+   "why": "'Before you left' ek pehle ke past time ki taraf ishaara karta hai, isliye sawaal 'Had' se shuru hota hai, phir third form: 'paid'.",
+   "wrong": {
+    "B": "'Have you paid' abhi se juda hai, par 'left' past hai. 'Had' se poochho.",
+    "C": "'Did' ke saath simple form aata hai (Did you pay?), 'paid' nahi."
+   }
+  },
+  "93": {
+   "why": "Bachat ek saal tak ek past moment, bike khareedne, tak chali, isliye 'had been saving'; a year lambai hai: 'for'.",
+   "wrong": {
+    "A": "'has been saving' abhi tak pahunchta hai, par 'bought' past hai. 'had been' lagao.",
+    "B": "'had been saved' ka matlab hota kisi ne Imran ko bachaya. Bachat usne khud ki: 'had been saving'.",
+    "C": "'since' shuruaat ke point ke saath aata hai ('since March'). A year time ki lambai hai: 'for'."
+   }
+  },
+  "94": {
+   "why": "Check karna shock se pehle hota, jo past ka moment hai. 'not' ke saath 'hadn't' bolte hain, phir third form: 'checked'.",
+   "wrong": {
+    "A": "'haven't checked' abhi se juda hai. 'Was shocked' kahani ko past mein rakhta hai.",
+    "C": "'didn't' ke saath simple form aata hai ('didn't check'), 'checked' nahi."
+   }
+  },
+  "95": {
+   "why": "'On Monday' ek khatam ho chuka time hai, compare karne ko koi pehle wala kaam nahi, isliye past form kaafi hai: 'paid'.",
+   "wrong": {
+    "B": "'had paid' sirf do past kaamon mein se pehle wale ke liye hai. Yahan ek hi kaam hai.",
+    "C": "'have paid' 'on Monday' ke saath nahi lagta, woh khatam ho chuka time hai. 'paid' lagao."
+   }
+  },
+  "96": {
+   "why": "Nurse ne doctor ke aane se pehle check kiya, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "B": "'has checked' abhi se juda hai. 'The doctor arrived' kahani ko past mein rakhta hai.",
+    "C": "'have' nurse ke saath nahi lagta, aur abhi ki baat karta hai. 'had' lagao."
+   }
+  },
+  "97": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'drink' ka third form 'drunk' hai: 'had drunk'.",
+   "wrong": {
+    "A": "'drink' simple form hai. 'had' ke baad third form lagao: 'drunk'.",
+    "B": "'drank' past form hai, jo akela aata hai (he drank). 'had' ke baad 'drunk' lagao."
+   }
+  },
+  "98": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'run' ka third form 'run' hi hai: 'had run'.",
+   "wrong": {
+    "A": "'ran' past form hai, jo akela aata hai (she ran). 'had' ke baad 'run' lagao.",
+    "C": "'running' se pehle 'had been' chahiye. Yahan paanch kilometre ho chuke the: 'had run'."
+   }
+  },
+  "99": {
+   "why": "'had' ke baad verb ka third form lagta hai, past form nahi. 'do' ka third form 'done' hai: 'had never done'.",
+   "wrong": {
+    "A": "'had' sahi hai: saath saal se pehle ka time pehle aata hai. Action word dekho.",
+    "B": "'never' theek hai: yeh 'had' aur action word ke beech aata hai. 'did' ko dekho.",
+    "D": "'turned' theek hai: saath ke hona baad wala kaam tha. 'did' ko dekho."
+   }
+  },
+  "100": {
+   "why": "Past ke ek moment par uske pair dukh rahe the, aur usse pehle teen ghante exercise chali: 'had been exercising'.",
+   "wrong": {
+    "A": "'is exercising' matlab abhi isi waqt. 'Were sore' kahani ko past mein rakhta hai.",
+    "C": "'has been exercising' abhi tak pahunchta hai. 'Were sore' kahani ko past mein rakhta hai."
+   }
+  },
+  "101": {
+   "why": "Neend uske better feel karne se pehle hui, jo past ka moment hai, isliye 'had', phir third form: 'slept'.",
+   "wrong": {
+    "A": "'has slept' abhi se juda hai, par 'felt' past hai. 'had' lagao.",
+    "B": "'had sleep' mein third form nahi hai. 'had' ke baad 'slept' bolo.",
+    "C": "'sleeped' koi word nahi hai. 'sleep' ka third form 'slept' hai."
+   }
+  },
+  "102": {
+   "why": "'Since morning' ek past moment tak chalta hai, jab doctor ne kuch kiya, isliye 'hadn't eaten' bolte hain.",
+   "wrong": {
+    "A": "'hasn't eaten' abhi se juda hai. 'Gave' kahani ko past mein rakhta hai.",
+    "B": "'didn't eat' 'since morning' ke saath nahi lagta. 'Since' ke saath 'had' chahiye: 'hadn't eaten'."
+   }
+  },
+  "103": {
+   "why": "'Had finished' dikhata hai ki class tumhare pahunchne se pehle khatam ho gayi, isliye tumse chhoot gayi.",
+   "wrong": {
+    "B": "Iske liye 'the class finished when I reached' hota, bina 'had' ke.",
+    "C": "Iske liye 'the class was going on' hota. 'Had finished' matlab class pehle hi khatam ho chuki thi."
+   }
+  },
+  "104": {
+   "why": "Kisaanon ne baarish aane se pehle beej bo diye, dono past mein, isliye pehle wale kaam ke saath 'had' lagta hai.",
+   "wrong": {
+    "A": "'have sown' abhi se juda hai. 'The rain came' kahani ko past mein rakhta hai.",
+    "C": "'has' ek insaan ya cheez ke liye hai. Kisaan bahut saare hain, aur kahani past mein hai: 'had'."
+   }
+  },
+  "105": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'eat' ka third form 'eaten' hai: 'had eaten'.",
+   "wrong": {
+    "A": "'ate' past form hai, jo akela aata hai (they ate). 'had' ke baad 'eaten' lagao.",
+    "B": "'eat' simple form hai. 'had' ke baad third form lagao: 'eaten'."
+   }
+  },
+  "106": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'bring' ka third form 'brought' hai: 'had brought'.",
+   "wrong": {
+    "B": "'bring' simple form hai. 'had' ke baad third form lagao: 'brought'.",
+    "C": "'bringing' se pehle 'had been' chahiye. Yahan tamatar wahan pahunch chuke the: 'had brought'."
+   }
+  },
+  "107": {
+   "why": "'had' ke baad verb ka third form lagta hai. 'decide' ka third form 'decided' hai: 'had already decided'.",
+   "wrong": {
+    "A": "'had' sahi hai: faisla hamare pahunchne se pehle hua. Action word dekho.",
+    "B": "'already' theek hai: yeh dikhata hai ki faisla pehle hua. Uske baad wala word dekho.",
+    "D": "'reached' theek hai: pahunchna baad wala kaam tha. 'decide' ko dekho."
+   }
+  },
+  "108": {
+   "why": "Past ke ek moment par sadak keechad se bhari thi, aur usse pehle teen din baarish hoti rahi: 'had been raining'.",
+   "wrong": {
+    "B": "'has been raining' abhi tak pahunchta hai. 'Was full of mud' kahani ko past mein rakhta hai.",
+    "C": "'is raining' matlab abhi isi waqt. Kahani past mein hai."
+   }
+  },
+  "109": {
+   "why": "Fasal kaatna toofan se pehle hota, jo past ka moment hai, isliye 'Had' se poochhte hain, phir third form: 'harvested'.",
+   "wrong": {
+    "A": "'Have the farmers harvested' abhi se juda hai, par 'came' past hai. 'Had' se poochho.",
+    "B": "'Had the farmers harvest' mein third form nahi hai. 'harvested' bolo.",
+    "C": "'Did' aur 'had' saath nahi aate. 'Had the farmers harvested' se poochho."
+   }
+  },
+  "110": {
+   "why": "Gaon mein rehna chalees saal tak shift hone se pehle chala, jo past ka kaam hai, isliye 'had lived' lagate hain.",
+   "wrong": {
+    "A": "'has lived' abhi se juda hai. 'Moved' kahani ko past mein rakhta hai.",
+    "B": "'had been lived' mein do forms mix ho gaye. 'had lived' bolo, ya 'had been' living."
+   }
+  },
+  "111": {
+   "why": "'Last year' ek khatam ho chuka time hai, compare karne ko koi pehle wala kaam nahi, isliye we sold bolte hain, bina 'had' ke.",
+   "wrong": {
+    "A": "'Last' theek hai: 'last year' time batata hai. 'sold' se pehle wala word dekho.",
+    "C": "'sold' theek hai: yeh sell ka past form hai. Usse pehle wala word dekho.",
+    "D": "'fair' theek hai: wahin tumne gaay bechi. 'had' ko dekho."
+   }
+  }
+ }
+}

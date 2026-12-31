@@ -1,0 +1,837 @@
+{
+ "title": "सामान्य भूतकाल",
+ "lesson": {
+  "1": "जो काम past में शुरू हुआ और खत्म भी हो गया, उसके लिए past simple लगाते हैं। अक्सर साथ में 'yesterday', 'last week', 'in 2020' या 'two days ago' जैसा समय बताने वाला word होता है। Arjun played cricket yesterday.",
+  "2": "ज़्यादातर verbs में '-ed' लगाकर past form बनता है: 'play' से 'played', 'watch' से 'watched'. Verb के आखिर में 'e' हो तो सिर्फ़ '-d' लगाइए: 'like' से 'liked'. 'Study' से 'studied' ('y' की जगह 'i' आता है), और 'stop' जैसे छोटे words में आखिरी letter double होता है: 'stopped'.",
+  "3": "बहुत से common verbs का अपना अलग past form होता है, जो याद करना पड़ता है: 'go' से 'went', 'eat' से 'ate', 'see' से 'saw', 'buy' से 'bought'. Past form सबके लिए एक ही रहता है: I went, she went, they went.",
+  "4": "I, she, we, they सबके साथ एक ही past form (played, went, ate), और साथ में yesterday, last week, two days ago: We went to Jaipur last Diwali.",
+  "5": "'Not' कहना हो तो verb के simple form से पहले 'didn't' लगाइए। सवाल पूछना हो तो 'Did' से शुरू कीजिए। 'Did' और 'didn't' पहले से past दिखाते हैं, इसलिए उनके बाद verb simple रहता है: She didn't go. Did you eat?",
+  "6": "didn't या Did के बाद verb का simple form (go, eat, come): Did you watch the match last night?",
+  "7": "अर्जुन ने कल क्रिकेट खेला।",
+  "8": "हम पिछली दिवाली पर जयपुर गए।",
+  "9": "क्या तुमने नाश्ता किया? नहीं, मैंने नाश्ता नहीं किया।",
+  "10": "मीरा ने दो हफ़्ते पहले नया फ़ोन खरीदा।",
+  "11": "Past सिर्फ़ एक बार दिखाइए। 'Did she go?' कहिए, 'Did she went?' नहीं, और 'He didn't come' कहिए, 'He didn't came' नहीं।",
+  "12": "'Yesterday' या 'last year' जैसे खत्म हो चुके समय के साथ 'has' या 'have' मत लगाइए: 'I saw him yesterday' कहिए, 'I have seen him yesterday' नहीं। और 'two days ago' कहिए, 'before two days' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'Yesterday' past का खत्म हो चुका समय है, इसलिए 'play' में '-ed' लगता है: 'played'.",
+   "wrong": {
+    "A": "'play' अभी के लिए या 'did' के बाद आता है। 'Yesterday' के साथ past form चाहिए।",
+    "B": "'plays' अभी की आदत के लिए है (he plays every day)। 'Yesterday' past है।",
+    "D": "'playing' से पहले 'was' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "2": {
+   "why": "'Last year' खत्म हो चुका समय है, इसलिए past form चाहिए। 'Go' का अपना past form है: 'went'.",
+   "wrong": {
+    "B": "'go' अभी या आदतों के लिए है। 'Last year' past है, इसलिए 'went' कहिए।",
+    "C": "'goes' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'We' और 'last year' के साथ 'went' कहिए।",
+    "D": "'gone' 'have' या 'has' के बाद आता है (we have gone)। यहाँ यह अकेले नहीं आ सकता।"
+   }
+  },
+  "3": {
+   "why": "'Last week' खत्म हो चुका समय है, इसलिए past form लगता है। 'Write' का अपना past form है: 'wrote'.",
+   "wrong": {
+    "A": "'write' simple form है, अभी के लिए या 'did' के बाद। 'Last week' के साथ 'wrote'.",
+    "C": "'written' 'has', 'have' या 'had' के बाद आता है। अकेले में past 'wrote' है।",
+    "D": "'writes' अभी की आदत के लिए है। 'Last week' past है।"
+   }
+  },
+  "4": {
+   "why": "'Two days ago' past दिखाता है। 'Lose' में '-ed' नहीं लगता; इसका past form 'lost' है।",
+   "wrong": {
+    "A": "'losed' में '-ed' लगाया, पर 'lose' का अपना past form है: 'lost'.",
+    "B": "'lose' अभी या आदतों के लिए है। 'Two days ago' के साथ past form चाहिए।"
+   }
+  },
+  "5": {
+   "why": "'Did' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: Did you watch?",
+   "wrong": {
+    "A": "'watched' past दो बार दिखाता है। 'Did' यह काम पहले ही कर देता है, इसलिए 'watch' लगाइए।",
+    "C": "'watching' 'did' के बाद नहीं आ सकता। Did के बाद simple form: 'watch'.",
+    "D": "'watches' में '-s' है, पर 'did' के बाद verb पर कोई ending नहीं लगती।"
+   }
+  },
+  "6": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: 'didn't come'.",
+   "wrong": {
+    "B": "'came' past दो बार दिखाता है। 'Didn't' यह काम पहले ही कर देता है, इसलिए 'come' लगाइए।",
+    "C": "'comes' में '-s' है, पर 'didn't' के बाद verb पर कोई ending नहीं लगती।",
+    "D": "'coming' 'didn't' के बाद नहीं आ सकता। Simple form लगाइए: 'come'."
+   }
+  },
+  "7": {
+   "why": "'Yesterday' past है, इसलिए सवाल में 'did' आता है, फिर simple form: 'did you reach'.",
+   "wrong": {
+    "A": "'do' अभी या आदतों के बारे में पूछता है। 'Yesterday' के साथ 'did'.",
+    "C": "'does' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'You' और 'yesterday' के साथ 'did' लगाइए।",
+    "D": "'have' के बाद 'reached' चाहिए, और यह 'yesterday' के साथ नहीं आता। 'Did' लगाइए।"
+   }
+  },
+  "8": {
+   "why": "'Buy' में '-ed' नहीं लगता। इसका अपना past form 'bought' है, इसलिए she bought a new dress.",
+   "wrong": {
+    "A": "'buyed' में '-ed' लगाया, पर 'buy' का अपना past form है: 'bought'.",
+    "B": "'boughted' past दो बार दिखाता है। 'Bought' पहले से past है, इसलिए '-ed' नहीं।"
+   }
+  },
+  "9": {
+   "why": "Past का सवाल 'Did' से शुरू होता है, और 'did' के बाद verb simple रहता है: 'go'.",
+   "wrong": {
+    "A": "'went' past दो बार दिखाता है। 'Did' के बाद simple form लगाइए: 'go'.",
+    "C": "'Does' अभी के लिए है, और 'went' past है। दोनों साथ नहीं आ सकते।",
+    "D": "'goes' में '-s' है, पर 'did' के बाद verb पर कोई ending नहीं लगती।"
+   }
+  },
+  "10": {
+   "why": "'Yesterday' खत्म हो चुका समय है, इसलिए 'meet' का past form लगेगा: 'met'.",
+   "wrong": {
+    "A": "'Yesterday' ठीक है: यही बताता है कि बात past की है। Verb देखिए।",
+    "C": "'old' ठीक है: यह friend के बारे में बताता है। 'I' के बाद वाला verb देखिए।",
+    "D": "'station' ठीक है: यह बताता है कहाँ। 'I' के बाद वाला verb देखिए।"
+   }
+  },
+  "11": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: 'didn't see'.",
+   "wrong": {
+    "A": "'They' ठीक है: यही लोग हैं। Didn't के बाद वाला word देखिए।",
+    "C": "'the' 'film' से पहले ठीक है। 'Didn't' के बाद वाला verb देखिए।",
+    "D": "'film' ठीक है: यह बताता है क्या देखा। Didn't के बाद वाला word देखिए।"
+   }
+  },
+  "12": {
+   "why": "'Teach' में '-ed' नहीं लगता। इसका past form 'taught' है: My father taught me.",
+   "wrong": {
+    "A": "'My' ठीक है: यह बताता है किसके father. Verb देखिए।",
+    "B": "'father' ठीक है: यही सिखाने वाले हैं। उनके बाद वाला verb देखिए।",
+    "D": "'ride' ठीक है: 'to' के बाद simple form ही आता है। 'Teached' को देखिए।"
+   }
+  },
+  "13": {
+   "why": "'कल ... नहीं पी' कल की बात है, इसलिए 'not' के लिए 'didn't', फिर simple form: 'didn't drink'.",
+   "wrong": {
+    "A": "'don't' अभी या आदतों के लिए है। 'Yesterday' के साथ 'didn't'.",
+    "C": "'drank' past दो बार दिखाता है। 'Didn't' के बाद 'drink' लगाइए।",
+    "D": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'drink'."
+   }
+  },
+  "14": {
+   "why": "'Sing' का अपना past form है, 'sang'. 'Sung' सिर्फ़ 'has', 'have' या 'had' के बाद आता है।",
+   "wrong": {
+    "B": "'sung' से पहले 'has', 'have' या 'had' चाहिए (she has sung)। अकेले में past 'sang' है।",
+    "C": "'singed' में '-ed' लगाया, पर 'sing' का अपना past form है: 'sang'.",
+    "D": "Has के बाद 'sung' चाहिए ('has' sung), और वह past simple नहीं है। एक word लगाइए: 'sang'."
+   }
+  },
+  "15": {
+   "why": "'Last night' खत्म हो चुका समय है, इसलिए past simple लगता है: 'finished', 'have' के बिना।",
+   "wrong": {
+    "A": "'have finished' past को अभी से जोड़ता है, इसलिए 'last night' जैसे खत्म हो चुके समय के साथ नहीं आता।",
+    "B": "'finish' अभी या आदतों के लिए है। 'Last night' के साथ '-ed' वाला form चाहिए।",
+    "C": "'had finish' दो forms मिला देता है, और यहाँ 'had' की ज़रूरत नहीं। बस 'finished' कहिए।"
+   }
+  },
+  "16": {
+   "why": "'Yesterday' खत्म हो चुका समय है, इसलिए 'cook' में '-ed' लगता है: 'cooked'.",
+   "wrong": {
+    "A": "'cook' अभी के लिए या 'did' के बाद आता है। 'Yesterday' के साथ past form चाहिए।",
+    "B": "'cooks' अभी की आदत के लिए है (she cooks every day)। 'Yesterday' past है।"
+   }
+  },
+  "17": {
+   "why": "'Last night' past है। 'Drink' में '-ed' नहीं लगता; इसका past form 'drank' है।",
+   "wrong": {
+    "B": "'drinked' में '-ed' लगाया, पर 'drink' का अपना past form है: 'drank'.",
+    "C": "'drink' अभी या आदतों के लिए है। 'Last night' के साथ 'drank'."
+   }
+  },
+  "18": {
+   "why": "'Made' बताता है कि कहानी past की है। 'Fry' के आखिर में consonant + 'y' है, इसलिए 'y' की जगह 'i' आता है: 'fried'.",
+   "wrong": {
+    "A": "'fry' अभी के लिए 'I', 'you', 'we', 'they' के साथ आता है। 'Made' बताता है कि कहानी past की है।",
+    "B": "'fryed' में 'y' वैसा ही रह गया। Consonant के बाद '-ed' से पहले 'y' को 'i' कीजिए: 'fried'."
+   }
+  },
+  "19": {
+   "why": "'Last Diwali' past है। 'Make' में '-ed' नहीं लगता; इसका past form 'made' है।",
+   "wrong": {
+    "A": "'Dadi' ठीक है: यही खाना बनाने वाली हैं। Verb देखिए।",
+    "C": "'halwa' ठीक है: यही उन्होंने बनाया। Dadi के बाद वाला word देखिए।",
+    "D": "'last' ठीक है: 'last Diwali' past दिखाता है। Verb देखिए।"
+   }
+  },
+  "20": {
+   "why": "'Before you served it' past की बात है, इसलिए सवाल 'Did' से शुरू होता है, फिर simple form: 'add'.",
+   "wrong": {
+    "A": "'Do' अभी या आदतों के बारे में पूछता है। 'Served' दिखाता है कि यह past है, इसलिए 'Did'.",
+    "B": "'Does' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'You' के साथ, past में, 'Did' लगाइए।"
+   }
+  },
+  "21": {
+   "why": "Past में 'not' के लिए 'didn't' लगता है, और 'didn't' के बाद verb simple रहता है: 'didn't like'.",
+   "wrong": {
+    "A": "'liked' past दो बार दिखाता है। 'Didn't' के बाद 'like' लगाइए।",
+    "B": "'don't' अभी के लिए है, और 'liked' past है। दोनों साथ नहीं आ सकते।",
+    "C": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'like'."
+   }
+  },
+  "22": {
+   "why": "'Last Sunday' एक खत्म हो चुका समय बताता है, और 'baked' past form है, इसलिए यह past simple है।",
+   "wrong": {
+    "B": "'has baked' past को अभी से जोड़ता है और कोई खत्म हो चुका समय नहीं बताता।",
+    "C": "'bakes' और 'every Sunday' मतलब यह उसकी आज की ज़िंदगी की आदत है।"
+   }
+  },
+  "23": {
+   "why": "कहानी past में है ('turned'), इसलिए 'whistle' में भी '-d' लगेगा: the cooker whistled.",
+   "wrong": {
+    "B": "'times' ठीक है: three times, एक से ज़्यादा। पहला verb देखिए।",
+    "C": "'turned' ठीक है: यह कहानी की तरह past में है। पहला verb देखिए।",
+    "D": "'gas' ठीक है: यह बताता है मैंने क्या बंद किया। 'Cooker' के बाद वाला word देखिए।"
+   }
+  },
+  "24": {
+   "why": "'Last night' खत्म हो चुका समय है, इसलिए 'download' में '-ed' लगता है: 'downloaded'.",
+   "wrong": {
+    "B": "'downloads' अभी की आदत के लिए है। 'Last night' past है।",
+    "C": "'download' अभी के लिए या 'did' के बाद आता है। 'Last night' के साथ '-ed' वाला form चाहिए।"
+   }
+  },
+  "25": {
+   "why": "'Broke' दिखाता है कि यह past है। 'Drop' जैसे छोटे words में '-ed' से पहले आखिरी letter double होता है: 'dropped'.",
+   "wrong": {
+    "A": "'drop' अभी के लिए या 'did' के बाद आता है। 'Broke' दिखाता है कि यह past है।",
+    "B": "'droped' में 'p' double नहीं हुआ। 'Drop' और 'stop' जैसे छोटे words में यह double होता है: 'dropped'."
+   }
+  },
+  "26": {
+   "why": "'Yesterday' past है। 'Send' में '-ed' नहीं लगता; इसका past form 'sent' है।",
+   "wrong": {
+    "A": "'Yesterday' ठीक है: यही past का clue है। Verb देखिए।",
+    "C": "'file' ठीक है: यही 'Kabir' ने भेजी। Kabir के बाद वाला word देखिए।",
+    "D": "'WhatsApp' ठीक है: यह बताता है कैसे। 'Kabir' के बाद वाला verb देखिए।"
+   }
+  },
+  "27": {
+   "why": "'Last week' past है। 'Write' का अपना past form है: 'wrote'.",
+   "wrong": {
+    "A": "'writes' अभी की आदत के लिए है। 'Last week' के साथ past form चाहिए।",
+    "B": "'writed' में '-ed' लगाया, पर 'write' का अपना past form है: 'wrote'."
+   }
+  },
+  "28": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: 'start'.",
+   "wrong": {
+    "B": "'started' past दो बार दिखाता है। 'Didn't' के बाद 'start' लगाइए।",
+    "C": "'starts' में '-s' है, पर 'didn't' के बाद verb पर कोई ending नहीं लगती।"
+   }
+  },
+  "29": {
+   "why": "Past का सवाल 'Did' से शुरू होता है, और 'Did' के बाद verb simple रहता है: Did you pay?",
+   "wrong": {
+    "A": "'paid' past दो बार दिखाता है। 'Did' यह काम पहले ही कर देता है, इसलिए 'pay' लगाइए।",
+    "B": "'Do' अभी के लिए है, और 'paid' past है। दोनों साथ नहीं आ सकते।",
+    "C": "'payed' में दो दिक्कतें हैं: 'Did' के बाद 'pay' चाहिए, और 'pay' का past वैसे भी 'paid' होता है।"
+   }
+  },
+  "30": {
+   "why": "'Forget' का अपना past form है, 'forgot'. 'Forgotten' सिर्फ़ 'has', 'have' या 'had' के बाद आता है।",
+   "wrong": {
+    "A": "'forgetted' में '-ed' लगाया, पर 'forget' का अपना past form है: 'forgot'.",
+    "C": "'forgotten' से पहले 'has' या 'had' चाहिए। अकेले में past 'forgot' है।"
+   }
+  },
+  "31": {
+   "why": "'Two hours ago' खत्म हो चुका समय है, इसलिए सिर्फ़ past simple: Ananya fixed, 'has' के बिना।",
+   "wrong": {
+    "B": "'fixed' सही past form है। दिक्कत इससे पहले वाले word में है।",
+    "C": "'router' ठीक है: यह बताता है उसने क्या ठीक किया। 'Ananya' के बाद वाला word देखिए।",
+    "D": "'hours' ठीक है: 'two hours ago' समय का clue है। 'Ananya' के बाद वाला word देखिए।"
+   }
+  },
+  "32": {
+   "why": "'In 2023' खत्म हो चुका समय है, इसलिए 'complete' में '-d' लगता है: 'completed'.",
+   "wrong": {
+    "A": "'completes' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'I' और '2023' के साथ 'completed' कहिए।",
+    "B": "'complete' अभी के लिए या 'did' के बाद आता है। 'In 2023' past है।"
+   }
+  },
+  "33": {
+   "why": "'Last year' खत्म हो चुका समय है, इसलिए 'work' में '-ed' लगता है: 'worked'.",
+   "wrong": {
+    "B": "'works' उसकी अभी की नौकरी के लिए है। 'Last year' past है।",
+    "C": "'working' से पहले 'was' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "34": {
+   "why": "'Last month' past है। 'Give' का अपना past form है: 'gave'.",
+   "wrong": {
+    "A": "'Last' ठीक है: 'last month' समय का clue है। Verb देखिए।",
+    "C": "'first' ठीक है: यह बताता है कौन-सा interview. 'I' के बाद वाला word देखिए।",
+    "D": "'company' ठीक है: यह बताता है कहाँ। 'I' के बाद वाला verb देखिए।"
+   }
+  },
+  "35": {
+   "why": "'Yesterday' past का खत्म हो चुका समय है, इसलिए 'ask' में '-ed' लगता है: 'asked'.",
+   "wrong": {
+    "B": "'ask' अभी के लिए या 'did' के बाद आता है। 'Yesterday' के साथ 'asked'.",
+    "C": "'asks' अभी की आदत के लिए है। 'Yesterday' के साथ past form चाहिए।"
+   }
+  },
+  "36": {
+   "why": "पिछली job छोड़ना past में खत्म हो चुका है, इसलिए सवाल में 'did', फिर simple form: 'leave'.",
+   "wrong": {
+    "A": "'do' अभी की आदतों के बारे में पूछता है। पिछली job छोड़ना past की बात है।",
+    "B": "'does' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'You' के साथ, past में, 'did' लगाइए।"
+   }
+  },
+  "37": {
+   "why": "'Last year' past है। 'Lead' का अपना past form है, 'led' (यह 'red' जैसा बोला जाता है)।",
+   "wrong": {
+    "B": "'leaded' में '-ed' लगाया, पर 'lead' का अपना past form है: 'led'.",
+    "C": "'lead' अभी के लिए है। 'Last year' के साथ past form चाहिए: 'led'."
+   }
+  },
+  "38": {
+   "why": "'In May' एक खत्म हो चुका समय है, इसलिए जवाब past simple में: I finished, 'have' के बिना।",
+   "wrong": {
+    "A": "'have finished' 'in May' जैसे खत्म हो चुके समय के साथ नहीं आता।",
+    "C": "'finish' अभी या आदतों के लिए है। सवाल past के बारे में है।"
+   }
+  },
+  "39": {
+   "why": "सवाल 'Did' से शुरू होता है, जो पहले से past दिखाता है, इसलिए verb simple रहता है: 'tell'.",
+   "wrong": {
+    "A": "'Did' past के सवाल के लिए सही है। दिक्कत 'interviewer' के बाद वाले verb में है।",
+    "B": "'interviewer' ठीक है: हम इसी के बारे में पूछ रहे हैं। 'Told' को देखिए।",
+    "D": "'same' ठीक है: 'the same day' बताता है कब। Verb देखिए।"
+   }
+  },
+  "40": {
+   "why": "'In 2023' खत्म हो चुका समय है, इसलिए 'land' में '-ed' लगता है: 'landed'.",
+   "wrong": {
+    "A": "'land' अभी के लिए या 'did' के बाद आता है। '2023' के साथ past form चाहिए।",
+    "B": "'lands' अभी या आदत के लिए है। 'In 2023' past है।"
+   }
+  },
+  "41": {
+   "why": "'Last month' past है, इसलिए 'plant' में '-ed' लगता है: 'planted', बिल्कुल 'watched' की तरह।",
+   "wrong": {
+    "B": "'plant' अभी के लिए या 'did' के बाद आता है। 'Watched' दिखाता है कि कहानी past की है।",
+    "C": "'plants' अभी की आदत के लिए है। 'Last month' past है।"
+   }
+  },
+  "42": {
+   "why": "'Yesterday' past का खत्म हो चुका समय है, इसलिए 'rain' में '-ed' लगता है: it rained.",
+   "wrong": {
+    "A": "'Yesterday' ठीक है: यही past का clue है। Verb देखिए।",
+    "C": "'heavily' ठीक है: यह बताता है कैसे। It के बाद वाला word देखिए।",
+    "D": "'hours' ठीक है: six एक से ज़्यादा है। Verb देखिए।"
+   }
+  },
+  "43": {
+   "why": "कहानी past में है ('saw')। 'Think' का अपना past form है: 'thought'.",
+   "wrong": {
+    "A": "'thinked' में '-ed' लगाया, पर 'think' का अपना past form है: 'thought'.",
+    "B": "'thinks' अभी के लिए है। 'Saw' दिखाता है कि कहानी past की है।"
+   }
+  },
+  "44": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: 'find'.",
+   "wrong": {
+    "B": "'found' past दो बार दिखाता है। 'Didn't' के बाद 'find' लगाइए।",
+    "C": "'finding' 'didn't' के बाद नहीं आ सकता। Simple form लगाइए: 'find'."
+   }
+  },
+  "45": {
+   "why": "'Yesterday' past है। 'Study' के आखिर में consonant + 'y' है, इसलिए '-ed' से पहले 'y' की जगह 'i': 'studied'.",
+   "wrong": {
+    "A": "'studyed' में 'y' वैसा ही रह गया। Consonant के बाद 'y' को 'i' कीजिए: 'studied'.",
+    "B": "'study' अभी या आदतों के लिए है। 'Yesterday' के साथ past form चाहिए।",
+    "C": "'did studied' past दो बार दिखाता है। एक past word काफ़ी है: 'studied'."
+   }
+  },
+  "46": {
+   "why": "Past के सवाल में the rocket से पहले 'did' चाहिए, और फिर simple form: 'go'.",
+   "wrong": {
+    "A": "हिंदी में सवाल में भी सीधा order रहता है, पर English में the rocket से पहले 'did' चाहिए।",
+    "C": "'did ... went' past दो बार दिखाता है। 'Did' के बाद 'go' लगाइए।"
+   }
+  },
+  "47": {
+   "why": "'Did' पहले से past दिखाता है, इसलिए verb simple रहता है: When did she fly?",
+   "wrong": {
+    "A": "'When' ठीक है: यह समय पूछता है। नाम के बाद वाला verb देखिए।",
+    "B": "'did' past के सवाल के लिए सही है। दिक्कत 'Kalpana Chawla' के बाद वाले word में है।",
+    "D": "'first' ठीक है: 'the first time' सही है। 'Flew' को देखिए।"
+   }
+  },
+  "48": {
+   "why": "'In 2011' खत्म हो चुका समय है। 'Win' का अपना past form है: 'won'.",
+   "wrong": {
+    "B": "'win' अभी के लिए या 'did' के बाद आता है। '2011' past है।",
+    "C": "'wins' अभी की आदत या fact के लिए है। '2011' के साथ 'won'."
+   }
+  },
+  "49": {
+   "why": "'Raised' 'raise' का past form है (raise + d), इसलिए यह पहले हो चुकी बात बताता है।",
+   "wrong": {
+    "A": "'raises' present है: umpire अभी या आम तौर पर क्या करता है।",
+    "C": "'is raising' का मतलब है वह अभी यह कर रहा है।"
+   }
+  },
+  "50": {
+   "why": "'Last night' past है। 'Take' का अपना past form है: 'took'.",
+   "wrong": {
+    "A": "'Last' ठीक है: 'last night' past दिखाता है। Verb देखिए।",
+    "C": "'wickets' ठीक है: four एक से ज़्यादा है। 'Bowler' के बाद वाला word देखिए।",
+    "D": "'overs' ठीक है: two एक से ज़्यादा है। Verb देखिए।"
+   }
+  },
+  "51": {
+   "why": "'Yesterday' past है। 'Hit' past में भी वैसा ही रहता है: 'hit' today, 'hit' yesterday.",
+   "wrong": {
+    "A": "'hits' अभी की आदत के लिए है। 'Yesterday' के साथ past form चाहिए।",
+    "B": "'hitted' में '-ed' लगाया, पर 'hit' past में बदलता नहीं: 'hit'."
+   }
+  },
+  "52": {
+   "why": "'Yesterday' past है, इसलिए सवाल 'Did' से शुरू होता है, फिर simple form: 'bowl'.",
+   "wrong": {
+    "A": "'Do' अभी के लिए 'I', 'you', 'we', 'they' के साथ आता है। 'Harpreet' और 'yesterday' के साथ 'Did'.",
+    "B": "'Does' अभी की आदतों के बारे में पूछता है। 'Yesterday' के साथ 'Did'."
+   }
+  },
+  "53": {
+   "why": "Past में 'not' के लिए 'didn't' लगता है, और उसके बाद verb simple रहता है: 'didn't win'.",
+   "wrong": {
+    "A": "'won' past दो बार दिखाता है। 'Didn't' के बाद 'win' लगाइए।",
+    "B": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'win'.",
+    "C": "'doesn't' अभी के लिए है, और 'won' past है। Past का 'not' है 'didn't win'."
+   }
+  },
+  "54": {
+   "why": "जब 'who' ही काम करने वाला हो, तो 'did' की ज़रूरत नहीं: Who scored the most runs?",
+   "wrong": {
+    "A": "'did scored' past दो बार दिखाता है, और रन बनाने वाले के बारे में 'who' वाले सवाल में 'did' नहीं लगता।",
+    "B": "'score' simple form है, अभी के लिए। कल के match के लिए 'scored' चाहिए।"
+   }
+  },
+  "55": {
+   "why": "हिंदी में 'do saal pehle' (दो साल पहले) कहते हैं, पर English में समय के बाद 'ago' आता है: 'two years ago'.",
+   "wrong": {
+    "B": "'cousin' ठीक है: यही खेलने वाला है। शुरू के समय वाले words देखिए।",
+    "C": "'played' सही past form है। पहला word देखिए।",
+    "D": "'team' ठीक है: यह बताता है वह किसके लिए खेला। पहला word देखिए।"
+   }
+  },
+  "56": {
+   "why": "'Had to go back' past दिखाता है। 'Leave' का अपना past form है: 'left'.",
+   "wrong": {
+    "A": "'leaved' में '-ed' लगाया, पर 'leave' का अपना past form है: 'left'.",
+    "C": "'leaves' अभी की आदत के लिए है। 'Had to go back' past है।"
+   }
+  },
+  "57": {
+   "why": "'Last Friday' past है। 'Dance' के आखिर में 'e' है, इसलिए सिर्फ़ '-d' लगता है: 'danced'.",
+   "wrong": {
+    "A": "'dance' अभी के लिए या 'did' के बाद आता है। 'Last Friday' के साथ past form चाहिए।",
+    "B": "'dances' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'We' और 'last Friday' के साथ 'danced' कहिए।"
+   }
+  },
+  "58": {
+   "why": "'Yesterday' past है। 'Study' के आखिर में consonant + 'y' है, इसलिए यह 'studied' बन जाता है।",
+   "wrong": {
+    "A": "'Ayesha' ठीक है: यही पढ़ने वाली है। Verb देखिए।",
+    "C": "'hours' ठीक है: six एक से ज़्यादा है। 'Ayesha' के बाद वाला word देखिए।",
+    "D": "'exam' ठीक है: यह बताता है वह किसकी तैयारी कर रही थी। Verb देखिए।"
+   }
+  },
+  "59": {
+   "why": "Past में 'not' के लिए 'didn't' लगता है, और didn't के बाद verb simple रहता है: 'didn't sell'.",
+   "wrong": {
+    "B": "'sold' past दो बार दिखाता है। 'Didn't' के बाद 'sell' लगाइए।",
+    "C": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'sell'."
+   }
+  },
+  "60": {
+   "why": "'Yesterday' past है। 'Stop' जैसे छोटे words में '-ed' से पहले आखिरी letter double होता है: 'stopped'.",
+   "wrong": {
+    "A": "'stoped' में 'p' double नहीं हुआ। 'Stop' और 'plan' जैसे छोटे words में यह double होता है: 'stopped'.",
+    "B": "'stop' अभी के लिए या 'did' के बाद आता है। 'Yesterday' के साथ 'stopped'."
+   }
+  },
+  "61": {
+   "why": "Past का सवाल बनाने के लिए 'Kiran' से पहले 'Did' लगाइए और simple form: Did Kiran pass?",
+   "wrong": {
+    "A": "हिंदी में सवाल में भी सीधा order रहता है, पर English में 'Kiran' से पहले 'Did' आता है।",
+    "B": "'Does' अभी के लिए है, और 'passed' past है। दोनों साथ नहीं आ सकते।",
+    "C": "'passed' past दो बार दिखाता है। 'Did' के बाद 'pass' लगाइए।"
+   }
+  },
+  "62": {
+   "why": "'Two days ago' खत्म हो चुका समय है, इसलिए past simple: 'met', 'have' के बिना।",
+   "wrong": {
+    "A": "'have met' past को अभी से जोड़ता है, इसलिए 'two days ago' के साथ नहीं आता।",
+    "C": "'meet' अभी के लिए या 'did' के बाद आता है। 'Ago' के साथ past form चाहिए।"
+   }
+  },
+  "63": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए verb simple रहता है: 'didn't go'.",
+   "wrong": {
+    "A": "'roommate' ठीक है: यह बताता है कौन। Didn't के बाद वाला word देखिए।",
+    "C": "'home' ठीक है: 'go home' में 'to' नहीं लगता। Verb देखिए।",
+    "D": "'exams' ठीक है: यह वजह बताता है। Didn't के बाद वाला word देखिए।"
+   }
+  },
+  "64": {
+   "why": "'Yesterday' खत्म हो चुका समय है, इसलिए 'start' में '-ed' लगता है: 'started'.",
+   "wrong": {
+    "B": "'start' अभी के लिए या 'did' के बाद आता है। 'Yesterday' के साथ past form चाहिए।",
+    "C": "'starts' अभी के timetable या आदत के लिए है। 'Yesterday' past है।"
+   }
+  },
+  "65": {
+   "why": "'Last Monday' past है। 'Send' का अपना past form है: 'sent'.",
+   "wrong": {
+    "B": "'send' अभी के लिए या 'did' के बाद आता है। 'Last Monday' के साथ 'sent'.",
+    "C": "'sended' में '-ed' लगाया, पर 'send' का अपना past form है: 'sent'."
+   }
+  },
+  "66": {
+   "why": "'Yesterday' past का खत्म हो चुका समय है, इसलिए 'reach' में '-ed' लगता है: I reached.",
+   "wrong": {
+    "A": "'reach' अभी या आदतों के लिए है। 'Yesterday' के साथ past form चाहिए।",
+    "B": "'reaches' अभी के लिए 'he', 'she', 'it' के साथ आता है, और 'yesterday' के साथ past form चाहिए।"
+   }
+  },
+  "67": {
+   "why": "'Went to spam' past दिखाता है। Past का 'not' है 'didn't', फिर simple form: 'didn't see'.",
+   "wrong": {
+    "A": "'saw' past दो बार दिखाता है। 'Didn't' के बाद 'see' लगाइए।",
+    "C": "'don't' अभी के लिए है, और 'saw' past है। दोनों साथ नहीं आ सकते।"
+   }
+  },
+  "68": {
+   "why": "'Last year's party' past की बात है, इसलिए सवाल में 'did', फिर simple form: 'spend'.",
+   "wrong": {
+    "A": "'does' अभी या आदतों के बारे में पूछता है। पिछले साल की party के लिए 'did'.",
+    "B": "'was' के साथ '-ing' वाला word चाहिए (was spending)। 'Spend' के साथ 'did' से पूछिए।"
+   }
+  },
+  "69": {
+   "why": "'Plan' एक छोटा word है जिसके आखिर में एक vowel + 'n' है, इसलिए '-ed' से पहले 'n' double होता है: 'planned'.",
+   "wrong": {
+    "A": "'team' ठीक है: यही planning करने वाली है। Verb देखिए।",
+    "C": "'launch' ठीक है: यह बताता है उन्होंने क्या plan किया। Verb देखिए।",
+    "D": "'weeks' ठीक है: three एक से ज़्यादा है। 'Team' के बाद वाला word देखिए।"
+   }
+  },
+  "70": {
+   "why": "'In 2022' खत्म हो चुका समय है, इसलिए past simple: 'joined', 'has' के बिना।",
+   "wrong": {
+    "B": "'has joined' past को अभी से जोड़ता है, इसलिए '2022' जैसे खत्म हो चुके साल के साथ नहीं आता।",
+    "C": "'joins' अभी या किसी plan के लिए है। '2022' past है।"
+   }
+  },
+  "71": {
+   "why": "अभी से पीछे गिनने के लिए English में समय के बाद 'ago' आता है: 'two months ago'.",
+   "wrong": {
+    "A": "हिंदी में 'do mahine pehle' (दो महीने पहले) कहते हैं, पर English में 'two months ago' कहते हैं, 'before two months' नहीं।",
+    "B": "'since' के साथ शुरू होने का point चाहिए (since March), और यह 'has' या 'have' के साथ आता है, 'got' के साथ नहीं।"
+   }
+  },
+  "72": {
+   "why": "'Last Sunday' past है। 'See' का अपना past form है: 'saw'.",
+   "wrong": {
+    "B": "'see' अभी के लिए या 'did' के बाद आता है। 'Last Sunday' के साथ 'saw'.",
+    "C": "'seen' 'has', 'have' या 'had' के बाद आता है। अकेले में past 'saw' है।"
+   }
+  },
+  "73": {
+   "why": "'Sang' दिखाता है कि कहानी past की है। 'Clap' जैसे छोटे words में आखिरी letter double होता है: 'clapped'.",
+   "wrong": {
+    "A": "'clap' अभी के लिए या 'did' के बाद आता है। 'Sang' दिखाता है कि यह past है।",
+    "B": "'claps' अभी के लिए है। कहानी, 'sang' के साथ, past में है।"
+   }
+  },
+  "74": {
+   "why": "'Last night' past का खत्म हो चुका समय है, इसलिए 'watch' में '-ed' लगता है: 'watched'.",
+   "wrong": {
+    "A": "'Last' ठीक है: 'last night' past का clue है। Verb देखिए।",
+    "C": "'episodes' ठीक है: three एक से ज़्यादा है। 'Sister' के बाद वाला word देखिए।",
+    "D": "'show' ठीक है: यह बताता है उसने क्या देखा। Verb देखिए।"
+   }
+  },
+  "75": {
+   "why": "'Yesterday' past है। 'Sing' का अपना past form है: 'sang'.",
+   "wrong": {
+    "B": "'singed' में '-ed' लगाया, पर 'sing' का अपना past form है: 'sang'.",
+    "C": "'sings' अभी की आदत के लिए है। 'Yesterday' के साथ 'sang'."
+   }
+  },
+  "76": {
+   "why": "'Last night' past है, इसलिए सवाल 'Did' से शुरू होता है, फिर simple form: 'enjoy'.",
+   "wrong": {
+    "A": "'Do' अभी की आदतों के बारे में पूछता है। 'Last night' के साथ 'Did'.",
+    "B": "'Are' के साथ '-ing' वाला word आता है और इसका मतलब है अभी। 'Last night' के साथ 'Did'."
+   }
+  },
+  "77": {
+   "why": "Past में 'not' के लिए 'didn't' लगता है, और didn't के बाद verb simple रहता है: 'didn't release'.",
+   "wrong": {
+    "B": "'released' past दो बार दिखाता है। 'Didn't' के बाद 'release' लगाइए।",
+    "C": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'release'."
+   }
+  },
+  "78": {
+   "why": "Past के सवाल में 'you' से पहले 'did' आता है, और verb simple रहता है: 'watch'.",
+   "wrong": {
+    "A": "हिंदी में सवाल में भी सीधा order रहता है, पर English में 'you' से पहले 'did' आता है।",
+    "C": "'did ... watched' past दो बार दिखाता है। 'Did' के बाद 'watch' लगाइए।"
+   }
+  },
+  "79": {
+   "why": "'In 2019' खत्म हो चुका समय है, इसलिए सिर्फ़ past simple: the director won, 'has' के बिना।",
+   "wrong": {
+    "A": "'director' ठीक है: यह बताता है किसने जीता। इसके बाद वाला word देखिए।",
+    "C": "'award' ठीक है: यह बताता है क्या जीता। 2019 के आस-पास के words देखिए।",
+    "D": "'film' ठीक है: 'this film' सही है। 'Won' से पहले के words देखिए।"
+   }
+  },
+  "80": {
+   "why": "'Last month' past है। 'Take' का अपना past form है: 'took'.",
+   "wrong": {
+    "B": "'taked' में '-ed' लगाया, पर 'take' का अपना past form है: 'took'.",
+    "C": "'take' अभी के लिए या 'did' के बाद आता है। 'Last month' के साथ 'took'."
+   }
+  },
+  "81": {
+   "why": "'Last winter' past है। 'Stay' के आखिर में vowel + 'y' है, इसलिए 'y' वही रहता है और '-ed' लगता है: 'stayed'.",
+   "wrong": {
+    "A": "'stays' अभी की आदत के लिए है। 'Last winter' के साथ 'stayed'.",
+    "C": "'staied' में 'y' को 'i' कर दिया, पर vowel ('a', 'e', 'o') के बाद 'y' वही रहता है: 'stayed'."
+   }
+  },
+  "82": {
+   "why": "'Yesterday' past है। 'Leave' का अपना past form है: 'left'.",
+   "wrong": {
+    "A": "'leaved' में '-ed' लगाया, पर 'leave' का अपना past form है: 'left'.",
+    "B": "'leaves' अभी के timetable के लिए है। 'Yesterday' के साथ past form चाहिए।"
+   }
+  },
+  "83": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: 'didn't catch'.",
+   "wrong": {
+    "A": "'caught' past दो बार दिखाता है। 'Didn't' के बाद 'catch' लगाइए।",
+    "C": "'catched' English में होता ही नहीं, और 'didn't' के बाद simple form चाहिए: 'catch'."
+   }
+  },
+  "84": {
+   "why": "'Last year' past है, इसलिए सवाल में 'did', फिर simple form: 'travel'.",
+   "wrong": {
+    "A": "'do' अभी की आदतों के बारे में पूछता है। 'Last year' के साथ 'did'.",
+    "B": "'have' के बाद 'travelled' चाहिए और यह 'last year' के साथ नहीं आता। 'Did' लगाइए।"
+   }
+  },
+  "85": {
+   "why": "'Fly' का अपना past form है, 'flew': My parents flew to Goa.",
+   "wrong": {
+    "A": "'parents' ठीक है: यही सफ़र करने वाले हैं। Verb देखिए।",
+    "C": "'Goa' ठीक है: यह बताता है कहाँ। Verb देखिए।",
+    "D": "'anniversary' ठीक है: यह वजह बताता है। 'Parents' के बाद वाला word देखिए।"
+   }
+  },
+  "86": {
+   "why": "'Two days ago' खत्म हो चुका समय है, इसलिए past simple लगता है, और 'ago' समय के बाद आता है।",
+   "wrong": {
+    "A": "'have reached' past को अभी से जोड़ता है, इसलिए 'two days ago' के साथ नहीं आता।",
+    "B": "'reach' अभी या आदतों के लिए है। 'Two days ago' के साथ 'reached'.",
+    "C": "हिंदी में 'do din pehle' (दो दिन पहले) कहते हैं, पर English में 'two days ago' कहते हैं, 'before two days' नहीं।"
+   }
+  },
+  "87": {
+   "why": "'Last summer' खत्म हो चुका समय है, और 'Did' past के बारे में पूछता है: Did you go?",
+   "wrong": {
+    "B": "'Do you go ... every summer' अभी की आदत के बारे में पूछता है।",
+    "C": "'Are you going this summer' आगे के plan के बारे में पूछता है।"
+   }
+  },
+  "88": {
+   "why": "'Yesterday' past है। 'Spend' का अपना past form है: 'spent'.",
+   "wrong": {
+    "B": "'spend' अभी के लिए या 'did' के बाद आता है। 'Yesterday' के साथ 'spent'.",
+    "C": "'spended' में '-ed' लगाया, पर 'spend' का अपना past form है: 'spent'."
+   }
+  },
+  "89": {
+   "why": "'Last night' past है। 'Pay' का अपना past form है: 'paid'.",
+   "wrong": {
+    "A": "'payed' regular लगता है, पर 'pay' का past 'paid' है, 'i' के साथ।",
+    "B": "'pays' अभी की आदत के लिए है। 'Last night' के साथ 'paid'."
+   }
+  },
+  "90": {
+   "why": "'Last week' past है। 'Save' के आखिर में 'e' है, इसलिए सिर्फ़ '-d' लगता है: 'saved'.",
+   "wrong": {
+    "A": "'Last' ठीक है: 'last week' समय का clue है। Verb देखिए।",
+    "C": "'rupees' ठीक है: 500 एक से ज़्यादा है। 'Neha' के बाद वाला word देखिए।",
+    "D": "'money' ठीक है: 'pocket money' बताता है पैसे कहाँ से आए। Verb देखिए।"
+   }
+  },
+  "91": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए उसके बाद verb simple रहता है: 'accept'.",
+   "wrong": {
+    "A": "'accepted' past दो बार दिखाता है। 'Didn't' के बाद 'accept' लगाइए।",
+    "C": "'accepting' 'didn't' के बाद नहीं आ सकता। Simple form लगाइए: 'accept'."
+   }
+  },
+  "92": {
+   "why": "'Last week' past है, इसलिए सवाल में 'did', फिर simple form: 'pay'.",
+   "wrong": {
+    "A": "'do' अभी या आदतों के बारे में पूछता है। 'Last week' के साथ 'did'.",
+    "B": "'does' अभी के लिए 'he', 'she', 'it' के साथ आता है। 'You' और 'last week' के साथ 'did' लगाइए।"
+   }
+  },
+  "93": {
+   "why": "'Last month' खत्म हो चुका समय है। 'Buy' का अपना past form है, 'bought', और 'has' की ज़रूरत नहीं।",
+   "wrong": {
+    "B": "'buyed' में '-ed' लगाया, पर 'buy' का अपना past form है: 'bought'.",
+    "C": "'has bought' past को अभी से जोड़ता है, इसलिए 'last month' के साथ नहीं आता।"
+   }
+  },
+  "94": {
+   "why": "'Didn't' पहले से past दिखाता है, इसलिए verb simple रहता है: 'didn't reduce'.",
+   "wrong": {
+    "A": "'bargained' सही past form है। 'Didn't' के बाद वाला word देखिए।",
+    "B": "'seller' ठीक है: यही वह आदमी है। Didn't के बाद वाला word देखिए।",
+    "D": "'price' ठीक है: यह बताता है क्या कम नहीं हुआ। इससे पहले वाला word देखिए।"
+   }
+  },
+  "95": {
+   "why": "Short answer में main verb नहीं, 'did' दोहराया जाता है: Yes, I did.",
+   "wrong": {
+    "A": "'Yes, I got' में यह नहीं बताया कि क्या मिला। Short answer में 'did' लगता है।",
+    "C": "'did got' past दो बार दिखाता है। Short answer 'did' पर ही रुक जाता है।"
+   }
+  },
+  "96": {
+   "why": "'Yesterday' past है। 'Run' का अपना past form है: 'ran'.",
+   "wrong": {
+    "B": "'runs' अभी की आदत के लिए है। 'Yesterday' के साथ 'ran'.",
+    "C": "'run' simple form है, अभी के लिए या 'did' के बाद। 'Yesterday' के साथ 'ran'."
+   }
+  },
+  "97": {
+   "why": "'Last night' past है। 'Sleep' का अपना past form है: 'slept'.",
+   "wrong": {
+    "A": "'sleeped' में '-ed' लगाया, पर 'sleep' का अपना past form है: 'slept'.",
+    "B": "'sleep' अभी के लिए या 'did' के बाद आता है। 'Last night' के साथ 'slept'."
+   }
+  },
+  "98": {
+   "why": "'Yesterday' past का खत्म हो चुका समय है, इसलिए 'walk' में '-ed' लगता है: Dad walked.",
+   "wrong": {
+    "B": "'walks' अभी की रोज़ की आदत के लिए है। 'Yesterday' के साथ past form चाहिए।",
+    "C": "'walk' अभी के लिए 'I', 'you', 'we', 'they' के साथ आता है। 'Yesterday' के साथ 'walked'."
+   }
+  },
+  "99": {
+   "why": "'Hurt' past में भी वैसा ही रहता है: Harpreet hurt her ankle last week.",
+   "wrong": {
+    "A": "'Harpreet' ठीक है: यही वह इंसान है। Verb देखिए।",
+    "C": "'ankle' ठीक है: यह बताता है कहाँ चोट लगी। 'Harpreet' के बाद वाला word देखिए।",
+    "D": "'practice' ठीक है: यह बताता है कब। Verb देखिए।"
+   }
+  },
+  "100": {
+   "why": "Past का 'not' है 'didn't', और didn't के बाद verb simple रहता है: 'didn't sleep'.",
+   "wrong": {
+    "A": "'slept' past दो बार दिखाता है। 'Didn't' के बाद 'sleep' लगाइए।",
+    "B": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'sleep'."
+   }
+  },
+  "101": {
+   "why": "'Did' पहले से past दिखाता है, इसलिए verb simple रहता है: Did you go?",
+   "wrong": {
+    "A": "'Did' खत्म हो चुकी class के सवाल के लिए सही है। Verb देखिए।",
+    "C": "'yoga' ठीक है: यह बताता है कौन-सी class. 'You' के बाद वाला word देखिए।",
+    "D": "'morning' ठीक है: 'this morning' समय बताता है। 'You' के बाद वाला word देखिए।"
+   }
+  },
+  "102": {
+   "why": "'Last month' खत्म हो चुका समय है। 'Give' का अपना past form है, इसलिए 'give up' बन जाता है 'gave up'.",
+   "wrong": {
+    "B": "'gived' में '-ed' लगाया, पर 'give' का अपना past form है: 'gave'.",
+    "C": "'has given up' past को अभी से जोड़ता है, इसलिए 'last month' के साथ नहीं आता।"
+   }
+  },
+  "103": {
+   "why": "Past के लिए 'doesn't' की जगह 'didn't' आता है, और verb simple रहता है: 'didn't eat'.",
+   "wrong": {
+    "A": "'ate' past दो बार दिखाता है। 'Didn't' के बाद 'eat' लगाइए।",
+    "B": "'doesn't' अभी भी present है। इसे 'didn't' कीजिए, और 'eat' वैसा ही रखिए।"
+   }
+  },
+  "104": {
+   "why": "'Last July' past का खत्म हो चुका समय है, इसलिए 'rain' में '-ed' लगता है: it rained.",
+   "wrong": {
+    "B": "'rains' उस बात के लिए है जो आम तौर पर होती है। 'Last July' के साथ past form चाहिए।",
+    "C": "'rain' अभी के लिए या 'did' के बाद आता है। 'Last July' के साथ 'rained'."
+   }
+  },
+  "105": {
+   "why": "'Last week' past है। 'Sell' का अपना past form है: 'sold'.",
+   "wrong": {
+    "A": "'selled' में '-ed' लगाया, पर 'sell' का अपना past form है: 'sold'.",
+    "C": "'sells' अभी की आदत के लिए है। 'Last week' के साथ 'sold'."
+   }
+  },
+  "106": {
+   "why": "'Yesterday' past है। 'Eat' का अपना past form है: 'ate'.",
+   "wrong": {
+    "A": "'Yesterday' ठीक है: यही past का clue है। Verb देखिए।",
+    "B": "'cows' ठीक है: एक से ज़्यादा गाय। इसके बाद वाला word देखिए।",
+    "D": "'grass' ठीक है: यही उन्होंने खाई। Verb देखिए।"
+   }
+  },
+  "107": {
+   "why": "'Last month' past है। 'Carry' के आखिर में consonant + 'y' है, इसलिए '-ed' से पहले 'y' की जगह 'i': 'carried'.",
+   "wrong": {
+    "A": "'carryed' में 'y' वैसा ही रह गया। Consonant के बाद 'y' को 'i' कीजिए: 'carried'.",
+    "C": "'carries' अभी के लिए 'he', 'she', 'it' के साथ आता है, और farmers कई लोग हैं।"
+   }
+  },
+  "108": {
+   "why": "'Last year's monsoon' past है, इसलिए सवाल 'Did' से शुरू होता है, फिर simple form: 'fix'.",
+   "wrong": {
+    "A": "'Does' अभी की आदतों के बारे में पूछता है। पिछले साल के monsoon के लिए 'Did'.",
+    "B": "'Has' के बाद 'fixed' चाहिए और यह 'last year' के साथ नहीं आता। 'Did' लगाइए।"
+   }
+  },
+  "109": {
+   "why": "'Break' का अपना past form है, 'broke', इसलिए 'break down' बन जाता है 'broke down'.",
+   "wrong": {
+    "A": "'breaked' में '-ed' लगाया, पर 'break' का अपना past form है: 'broke'.",
+    "B": "'broken' से पहले 'has' या 'had' चाहिए। अकेले में past 'broke' है।"
+   }
+  },
+  "110": {
+   "why": "'Last year' past है। Past का 'not' है 'didn't', फिर simple form: 'didn't bring'.",
+   "wrong": {
+    "A": "'brought' past दो बार दिखाता है। 'Didn't' के बाद 'bring' लगाइए।",
+    "B": "'not' verb से पहले अकेले काम नहीं करता। 'Didn't' लगाइए, फिर 'bring'.",
+    "C": "'don't' अभी के लिए 'I', 'you', 'we', 'they' के साथ आता है। Past के लिए 'didn't' लगाइए।"
+   }
+  },
+  "111": {
+   "why": "अभी से पीछे गिनने के लिए English में समय के बाद 'ago' आता है: 'two weeks ago'.",
+   "wrong": {
+    "B": "हिंदी में 'do hafte pehle' (दो हफ़्ते पहले) कहते हैं, पर English में 'two weeks ago' कहते हैं, 'before two weeks' नहीं।",
+    "C": "'since' के साथ शुरू होने का point चाहिए (since March), और यह 'has' या 'have' के साथ आता है।"
+   }
+  }
+ }
+}

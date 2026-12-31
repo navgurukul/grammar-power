@@ -1,0 +1,2028 @@
+{
+ "id": "prepositions-time",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use 'at' for an exact time on the clock: 'at 7 o'clock', 'at 9:30', 'at noon', 'at midnight'. We also say 'at night'. Use 'on' for a day or a date: 'on Monday', 'on 15 August', 'on my birthday'."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "Use 'in' for longer times: months, years and seasons ('in June', 'in 2024', 'in winter', 'in the monsoon') and parts of the day ('in the morning', 'in the evening'). For the part of one named day, use 'on': 'on Monday morning'."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "at 7 o'clock / at noon / at night, on Monday / on 15 August, in June / in 2024 / in the morning → The exam starts at 9 o'clock on Monday."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "Use 'since' with the point when something started ('since 2019', 'since Monday', 'since 6 o'clock'). Use 'for' with how long it lasts ('for two hours', 'for three years'). Hindi uses 'se' for both, but English does not."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "since 2019 / since Monday (when it started), for two hours / for three years (how long) → We have lived in Pune since 2018."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "Use 'during' for something that happens inside an event or a period: 'during the exam', 'during the holidays'. Use 'by' for a deadline. It means 'not later than': finish it 'by Friday'."
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "by Friday / by 5 p.m. / by the end of the month (not later than) → Please submit your project by Friday."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "The exam starts at 9 o'clock on Monday."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "It rains a lot in July."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "We have lived in Pune since 2018."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "My phone rang during the class."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "Please finish your homework by 8 p.m."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Hindi 'se' covers both 'since' and 'for', so it is easy to mix them. Say 'for three years', not 'since three years'. 'Since' needs a starting point: 'since 2021'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Don't put 'at', 'on' or 'in' before today, tomorrow, yesterday, tonight, or a time with 'next', 'last' or 'this'. Say 'See you next Monday', not 'See you on next Monday'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The school bus comes ___ 7 o'clock.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "C",
+   "why": "7 o'clock is an exact time on the clock, so we use 'at': 'at 7 o'clock'.",
+   "wrong": {
+    "A": "'in' is for longer times like months and years ('in June'). A clock time takes 'at'.",
+    "B": "'on' is for days and dates ('on Monday'). A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "My birthday is ___ June.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "June is a month, and months are longer times, so we use 'in': 'in June'.",
+   "wrong": {
+    "B": "'on' is for one day or date ('on 5 June'). A whole month takes 'in'.",
+    "C": "'at' is for an exact clock time ('at 7 o'clock'). A month takes 'in'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "We have a holiday ___ Monday.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "Monday is a day of the week, and days take 'on': 'on Monday'.",
+   "wrong": {
+    "A": "'in' is for months, years and seasons. A day like Monday takes 'on'.",
+    "C": "'at' is for clock times ('at 9:30'). A day like Monday takes 'on'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Arjun was born ___ 2011.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "2011 is a year, and years are longer times, so we use 'in': 'in 2011'.",
+   "wrong": {
+    "A": "'on' is for a day or a date ('on 4 March 2011'). A year alone takes 'in'.",
+    "B": "'at' is for an exact clock time. A whole year takes 'in'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "I always feel sleepy ___ the afternoon.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "The afternoon is a part of the day, and parts of the day take 'in': 'in the afternoon'.",
+   "wrong": {
+    "B": "'on' is for days and dates. For a part of the day, say 'in the afternoon'.",
+    "C": "'at' is for clock times and 'at night'. The afternoon takes 'in'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Riya has lived in Bengaluru ___ 2019.",
+   "options": [
+    "for",
+    "since",
+    "during",
+    "by"
+   ],
+   "answer": "B",
+   "why": "2019 is the point when her stay started, so we use 'since': 'since 2019'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for five years'). 2019 is a starting point, so use 'since'.",
+    "C": "'during' means inside an event or period. Here we count from 2019 until now.",
+    "D": "'by' means a deadline, not later than. Here we count from 2019 until now."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "We waited at the station ___ two hours.",
+   "options": [
+    "for",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "Two hours tells us how long the waiting lasted, so we use 'for': 'for two hours'.",
+   "wrong": {
+    "B": "'since' needs a starting point, like 'since 6 o'clock'. Two hours is a length of time.",
+    "C": "'during' goes with an event or period ('during the trip'), not with a number of hours."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Please submit your project ___ Friday. It cannot be late.",
+   "options": [
+    "since",
+    "during",
+    "by"
+   ],
+   "answer": "C",
+   "why": "'It cannot be late' shows a deadline, and 'by' means not later than: 'by Friday'.",
+   "wrong": {
+    "A": "'since' means from that point until now. A deadline needs 'by'.",
+    "B": "'during' means inside a period, like 'during the week'. A deadline needs 'by'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "My phone rang ___ the maths exam.",
+   "options": [
+    "for",
+    "during",
+    "since"
+   ],
+   "answer": "B",
+   "why": "The exam is an event, and the phone rang at some time inside it, so we use 'during'.",
+   "wrong": {
+    "A": "'for' goes with how long something lasts ('for an hour'). The exam is an event.",
+    "C": "'since' needs a starting point and a time until now. The ringing happened inside the exam."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "See you on next Monday.",
+    "See you in next Monday.",
+    "See you next Monday.",
+    "See you at next Monday."
+   ],
+   "answer": "C",
+   "why": "'Next Monday' needs no 'at', 'on' or 'in'. Words like 'next', 'last' and 'this' already show the time.",
+   "wrong": {
+    "A": "'on' is fine with Monday alone, but next Monday takes nothing before it.",
+    "B": "'in' never goes with a day. And next Monday takes nothing before it.",
+    "D": "'at' is for clock times. Next Monday takes nothing before it."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Riya has been my friend since five years.",
+   "options": [
+    "has",
+    "been",
+    "since",
+    "years"
+   ],
+   "answer": "C",
+   "why": "Five years tells us how long the friendship has lasted, so we need 'for': 'for five years'.",
+   "wrong": {
+    "A": "'has' is fine: Riya is one person and the friendship is still going on. Look at 'since'.",
+    "B": "'been' is fine after has: 'has been my friend'. Look at the word before 'five years'.",
+    "D": "'years' is fine: five years is the length of time. The word before it should be 'for'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'हम रात को चाँद देखते हैं'?",
+   "options": [
+    "We see the moon at night.",
+    "We see the moon in night.",
+    "We see the moon on night."
+   ],
+   "answer": "A",
+   "why": "We say 'in the morning' and 'in the evening', but night is different: 'at night'.",
+   "wrong": {
+    "B": "'in' goes with the morning and the evening, but night takes 'at': 'at night'.",
+    "C": "'on' is for days and dates. For night, English says 'at night'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? Independence Day is in 15 August.",
+   "options": [
+    "Independence",
+    "is",
+    "in",
+    "August"
+   ],
+   "answer": "C",
+   "why": "15 August is a date, and dates take 'on': 'on 15 August'.",
+   "wrong": {
+    "A": "'Independence' is fine: it names the day. Look at the word before the date.",
+    "B": "'is' is fine: Independence Day is one day. Look at the word before '15 August'.",
+    "D": "'August' is fine. We say 'in August' for the month, but a date like 15 August takes 'on'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I go for a walk on the evening.",
+    "I go for a walk in the evening.",
+    "I go for a walk at the evening."
+   ],
+   "answer": "B",
+   "why": "The evening is a part of the day, and parts of the day take 'in': 'in the evening'.",
+   "wrong": {
+    "A": "'on' is for days and dates. Use 'on' only with a named day: 'on Sunday evening'.",
+    "C": "'at' goes with night and clock times. The evening takes 'in'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which means 'मैं तीन साल से अंग्रेज़ी सीख रहा हूँ'?",
+   "options": [
+    "I am learning English since three years.",
+    "I have been learning English since three years.",
+    "I have been learning English for three years.",
+    "I have been learning English from three years."
+   ],
+   "answer": "C",
+   "why": "Three years is how long, so we use 'for'. It started in the past and still goes on: 'have been learning'.",
+   "wrong": {
+    "A": "'am learning' doesn't show that it began three years ago, and 'since' needs a starting point.",
+    "B": "'have been learning' is right, but three years is a length of time, so use 'for'.",
+    "D": "'from' needs a 'to' ('from 2020 to 2023'). For how long until now, use 'for'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "We eat lunch ___ 1 o'clock every day.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "A",
+   "why": "1 o'clock is an exact time on the clock, so we use 'at': 'at 1 o'clock'.",
+   "wrong": {
+    "B": "'in' is for longer times like months and seasons. A clock time takes 'at'.",
+    "C": "'on' is for days and dates. A clock time like 1 o'clock takes 'at'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Mum makes mango pickle ___ May every year.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "May is a month, and months are longer times, so we use 'in': 'in May'.",
+   "wrong": {
+    "B": "'on' is for a day or a date ('on 5 May'). A whole month takes 'in'.",
+    "C": "'at' is for clock times ('at 5 o'clock'). A month takes 'in'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The new dosa restaurant opens ___ Saturday.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "B",
+   "why": "Saturday is a day of the week, and days take 'on': 'on Saturday'.",
+   "wrong": {
+    "A": "'at' is for clock times ('at 11 a.m.'). A day like Saturday takes 'on'.",
+    "C": "'in' is for months, years and seasons. A day like Saturday takes 'on'."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Soak the rajma ___ eight hours before you cook it.",
+   "options": [
+    "for",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "Eight hours tells us how long to soak the rajma, so we use 'for': 'for eight hours'.",
+   "wrong": {
+    "B": "'since' needs a starting point, like 'since morning'. Eight hours is a length of time.",
+    "C": "'during' goes with an event or a period ('during lunch'), not with a number of hours."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? Meera has run this tiffin service since six months.",
+   "options": [
+    "Meera",
+    "run",
+    "since",
+    "months"
+   ],
+   "answer": "C",
+   "why": "Six months tells us how long, so we need 'for': 'for six months'. 'Since' needs a starting point.",
+   "wrong": {
+    "A": "'Meera' is fine: she is the one who runs it. Look at the word before 'six months'.",
+    "B": "'run' is fine after has: 'has run'. Look at the word before 'six months'.",
+    "D": "'months' is fine: six months is the length of time. The word before it should be 'for'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The cake must be ready ___ 6 p.m. The party starts at 6:30.",
+   "options": [
+    "since",
+    "during",
+    "by"
+   ],
+   "answer": "C",
+   "why": "The party starts at 6:30, so 6 p.m. is a deadline. 'By' means not later than: 'by 6 p.m.'",
+   "wrong": {
+    "A": "'since' means from that point until now. Here we need a deadline, so use 'by'.",
+    "B": "'during' goes with an event or a period, not a clock time. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Amma makes idlis on Sunday mornings.",
+    "Amma makes idlis in Sunday mornings.",
+    "Amma makes idlis at Sunday mornings."
+   ],
+   "answer": "A",
+   "why": "We say 'in the morning', but when a day is named, it takes 'on': 'on Sunday mornings'.",
+   "wrong": {
+    "B": "'in' fits 'in the morning', but a named day like Sunday changes it to 'on'.",
+    "C": "'at' is for clock times and 'at night'. With a named day, use 'on'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sentence means the dal must be ready not later than 8 o'clock?",
+   "options": [
+    "Make the dal at 8 o'clock.",
+    "Make the dal since 8 o'clock.",
+    "Make the dal by 8 o'clock."
+   ],
+   "answer": "C",
+   "why": "'By' means not later than, so 'by 8 o'clock' means 'at 8' or before, which is a deadline.",
+   "wrong": {
+    "A": "'at 8 o'clock' means exactly 'at 8', not 'at 8 or before'. A deadline needs 'by'.",
+    "B": "'since' means 'from' a point until now. It can't give an order a deadline."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My phone alarm rings ___ 6:15 every morning.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "A",
+   "why": "6:15 is an exact time on the clock, so we use 'at': 'at 6:15'.",
+   "wrong": {
+    "B": "'on' is for days and dates ('on Monday'). A clock time takes 'at'.",
+    "C": "'in' is for longer times like months and years. A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The new phone comes out on tomorrow.",
+    "The new phone comes out tomorrow.",
+    "The new phone comes out in tomorrow."
+   ],
+   "answer": "B",
+   "why": "Tomorrow needs no 'at', 'on' or 'in' before it. The word already shows the time.",
+   "wrong": {
+    "A": "'on' goes with days like Monday, but tomorrow takes nothing before it.",
+    "C": "'in' goes with months and years. Tomorrow takes nothing before it."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? The app update is coming in Tuesday.",
+   "options": [
+    "app",
+    "update",
+    "coming",
+    "in"
+   ],
+   "answer": "D",
+   "why": "Tuesday is a day of the week, and days take 'on': 'on Tuesday'.",
+   "wrong": {
+    "A": "'app' is fine: it says which update. Look at the word before 'Tuesday'.",
+    "B": "'update' is fine: it is the thing that is coming. Look at the word before 'Tuesday'.",
+    "C": "'coming' is fine after 'is': 'is coming'. Look at the word before 'Tuesday'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "I have used this laptop ___ 2021.",
+   "options": [
+    "since",
+    "for",
+    "by"
+   ],
+   "answer": "A",
+   "why": "2021 is the point when I started using it, so we use 'since': 'since 2021'.",
+   "wrong": {
+    "B": "'for' goes with how long ('for four years'). 2021 is a starting point, so use 'since'.",
+    "C": "'by' means a deadline, not later than. Here we count from 2021 until now."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Please don't use your phone ___ the online class.",
+   "options": [
+    "during",
+    "since",
+    "by"
+   ],
+   "answer": "A",
+   "why": "The online class is an event, and the rule is for the time inside it, so we use 'during'.",
+   "wrong": {
+    "B": "'since' needs a starting point and a time until now. The class is an event: 'during'.",
+    "C": "'by' means a deadline, not later than. Here we mean inside the class: 'during'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The coding class is on 5 p.m. at Fridays.",
+    "The coding class is at 5 p.m. on Fridays.",
+    "The coding class is in 5 p.m. on Fridays."
+   ],
+   "answer": "B",
+   "why": "5 p.m. is a clock time, so it takes 'at'. Fridays are days, so they take 'on'.",
+   "wrong": {
+    "A": "'on 5 p.m.' and 'at Fridays' are swapped. Clock times take 'at'; days take 'on'.",
+    "C": "'in' is for months and years. A clock time like 5 p.m. takes 'at'."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "The coding contest closes at midnight, so send your code ___ 11:59 p.m.",
+   "options": [
+    "by",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "The contest closes at midnight, so 11:59 p.m. is a deadline. 'By' means not later than.",
+   "wrong": {
+    "B": "'since' means from that point until now. For a deadline, use 'by'.",
+    "C": "'during' goes with an event or period, not a clock time. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our Wi-Fi has not worked since two days.",
+   "options": [
+    "has",
+    "worked",
+    "since",
+    "days"
+   ],
+   "answer": "C",
+   "why": "Two days tells us how long, so we need 'for': 'for two days'. 'Since' needs a starting point.",
+   "wrong": {
+    "A": "'has' is fine: the Wi-Fi is one thing and the problem goes on until now. Look at 'since'.",
+    "B": "'worked' is fine after has not. Look at the word before 'two days'.",
+    "D": "'days' is fine: two days is the length of time. The word before it should be 'for'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "My job interview is ___ Thursday.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "C",
+   "why": "Thursday is a day of the week, and days take 'on': 'on Thursday'.",
+   "wrong": {
+    "A": "'in' is for months, years and seasons. A day like Thursday takes 'on'.",
+    "B": "'at' is for clock times ('at 10:30'). A day like Thursday takes 'on'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR round starts ___ 10:30.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "A",
+   "why": "10:30 is an exact time on the clock, so we use 'at': 'at 10:30'.",
+   "wrong": {
+    "B": "'on' is for days and dates ('on Monday'). A clock time takes 'at'.",
+    "C": "'in' is for longer times like months and years. A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Many companies hire freshers ___ July.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "July is a month, and months are longer times, so we use 'in': 'in July'.",
+   "wrong": {
+    "B": "'on' is for one day or date ('on 1 July'). A whole month takes 'in'.",
+    "C": "'at' is for clock times. A month like July takes 'in'."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "I have worked as a sales assistant ___ two years.",
+   "options": [
+    "since",
+    "during",
+    "for"
+   ],
+   "answer": "C",
+   "why": "Two years tells us how long I have worked there, so we use 'for': 'for two years'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since 2023'. Two years is a length of time.",
+    "B": "'during' goes with an event or a period ('during college'), not a number of years."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Please send your résumé ___ 15 March. We can't accept late forms.",
+   "options": [
+    "by",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "'We can't accept late forms' shows a deadline. 'By' means not later than: 'by 15 March'.",
+   "wrong": {
+    "B": "'since' means from that point until now. A deadline needs 'by'.",
+    "C": "'during' goes with an event or a period, not one date. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? Priya felt nervous in the group discussion on the morning.",
+   "options": [
+    "felt",
+    "group",
+    "on",
+    "morning"
+   ],
+   "answer": "C",
+   "why": "The morning is a part of the day, and parts of the day take 'in': 'in the morning'.",
+   "wrong": {
+    "A": "'felt' is fine: it tells us about her feeling then. Look at the word before 'the morning'.",
+    "B": "'group' is fine: a group discussion is one HR round. Look at the word before 'the morning'.",
+    "D": "'morning' is fine, but the word before it should be 'in': 'in the morning'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have been preparing for this interview since two weeks.",
+    "I am preparing for this interview since two weeks.",
+    "I have been preparing for this interview from two weeks.",
+    "I have been preparing for this interview for two weeks."
+   ],
+   "answer": "D",
+   "why": "Two weeks is how long, so we use 'for'. It started earlier and still goes on: 'have been preparing'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since Monday'. Two weeks is a length of time.",
+    "B": "'am preparing' doesn't show that it began two weeks ago, and 'since' needs a starting point.",
+    "C": "'from' needs a 'to' ('from May to June'). For how long until now, use 'for'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? I learned Excel at my internship in last summer.",
+   "options": [
+    "learned",
+    "Excel",
+    "internship",
+    "in"
+   ],
+   "answer": "D",
+   "why": "Last summer needs no 'at', 'on' or 'in'. Words with 'last', 'next' or 'this' already show the time.",
+   "wrong": {
+    "A": "'learned' is fine: last summer is a finished time. Look at the word before 'last summer'.",
+    "B": "'Excel' is fine: it is what I learned. Look at the word before 'last summer'.",
+    "C": "'internship' is fine: it says where I learned. Look at the word before 'last summer'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The sun sets early ___ winter.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "Winter is a season, and seasons are longer times, so we use 'in': 'in winter'.",
+   "wrong": {
+    "B": "'on' is for days and dates. A season like winter takes 'in'.",
+    "C": "'at' is for clock times and 'at night'. A season takes 'in'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Owls sleep in the day and hunt ___ night.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "B",
+   "why": "We say 'in the morning' and 'in the evening', but night is different: 'at night'.",
+   "wrong": {
+    "A": "'in' goes with the morning and the evening, but night takes 'at'.",
+    "C": "'on' is for days and dates. For night, English says 'at night'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Chandrayaan-3 landed on the Moon ___ 23 August 2023.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "23 August 2023 is a date, and dates take 'on': 'on 23 August'.",
+   "wrong": {
+    "B": "'in' is fine for August or 2023 alone, but a full date takes 'on'.",
+    "C": "'at' is for clock times. A date like 23 August takes 'on'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Our bean plant has grown 10 cm ___ Monday.",
+   "options": [
+    "since",
+    "for",
+    "by"
+   ],
+   "answer": "A",
+   "why": "Monday is the point when we started measuring, so we use 'since': 'since Monday'.",
+   "wrong": {
+    "B": "'for' goes with how long ('for five days'). Monday is a starting point, so use 'since'.",
+    "C": "'by' means a deadline, not later than. Here we count from Monday until now."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Leave the seeds in water ___ two days, then plant them.",
+   "options": [
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": "B",
+   "why": "Two days tells us how long to leave the seeds, so we use 'for': 'for two days'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since Monday'. Two days is a length of time.",
+    "C": "'during' goes with an event or a period ('during the class'), not a number of days."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? Many birds come to India on winter.",
+   "options": [
+    "birds",
+    "come",
+    "India",
+    "on"
+   ],
+   "answer": "D",
+   "why": "Winter is a season, and seasons take 'in': 'in winter'.",
+   "wrong": {
+    "A": "'birds' is fine: many birds means more than one, so come is right. Look at 'on'.",
+    "B": "'come' is fine: many birds do this every year. Look at the word before 'winter'.",
+    "C": "'India' is fine: it says where the birds go. Look at the word before 'winter'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The eclipse started at 2:15 and lasted for an hour.",
+    "The eclipse started at 2:15 and lasted since an hour.",
+    "The eclipse started on 2:15 and lasted for an hour.",
+    "The eclipse started in 2:15 and lasted for an hour."
+   ],
+   "answer": "A",
+   "why": "2:15 is a clock time, so it takes 'at'. An hour is how long it lasted, so it takes 'for'.",
+   "wrong": {
+    "B": "'since' needs a starting point. 'An hour' is a length of time, so use 'for'.",
+    "C": "'on' is for days and dates. A clock time like 2:15 takes 'at'.",
+    "D": "'in' is for months and years. A clock time like 2:15 takes 'at'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "The scientists had to finish the test ___ sunrise, before the heat began.",
+   "options": [
+    "since",
+    "in",
+    "by"
+   ],
+   "answer": "C",
+   "why": "'Before the heat began' shows a deadline. 'By' means not later than: 'by sunrise'.",
+   "wrong": {
+    "A": "'since' means from that point until now. Here we need a deadline, so use 'by'.",
+    "B": "'in' is for months, years and parts of the day. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The IPL final starts ___ 7:30 p.m.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "A",
+   "why": "7:30 p.m. is an exact time on the clock, so we use 'at': 'at 7:30 p.m.'",
+   "wrong": {
+    "B": "'in' is for longer times like months and years. A clock time takes 'at'.",
+    "C": "'on' is for days and dates ('on Sunday'). A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The Test match begins ___ Friday.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "Friday is a day of the week, and days take 'on': 'on Friday'.",
+   "wrong": {
+    "B": "'in' is for months, years and seasons. A day like Friday takes 'on'.",
+    "C": "'at' is for clock times ('at 9:30'). A day like Friday takes 'on'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "India won the World Cup on 2011.",
+    "India won the World Cup in 2011.",
+    "India won the World Cup at 2011."
+   ],
+   "answer": "B",
+   "why": "2011 is a year, and years are longer times, so we use 'in': 'in 2011'.",
+   "wrong": {
+    "A": "'on' is for a day or a date ('on 2 April 2011'). A year alone takes 'in'.",
+    "C": "'at' is for clock times. A year like 2011 takes 'in'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The players practised in the nets ___ three hours.",
+   "options": [
+    "for",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "Three hours tells us how long they practised, so we use 'for': 'for three hours'.",
+   "wrong": {
+    "B": "'since' needs a starting point, like 'since 6 a.m.' Three hours is a length of time.",
+    "C": "'during' goes with an event or a period ('during the match'), not a number of hours."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Our captain has played for the team since four seasons.",
+   "options": [
+    "captain",
+    "played",
+    "for",
+    "since"
+   ],
+   "answer": "D",
+   "why": "Four seasons tells us how long, so we need 'for': 'for four seasons'. 'Since' needs a starting point.",
+   "wrong": {
+    "A": "'captain' is fine: he is the one who has played. Look at the word before 'four seasons'.",
+    "B": "'played' is fine after has: 'has played'. Look at the word before 'four seasons'.",
+    "C": "'for' is fine here: 'played for the team' means 'in the team'. Look at 'since'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which one can follow 'since'? Our team has not lost a match since ___.",
+   "options": [
+    "two months",
+    "March",
+    "a long time"
+   ],
+   "answer": "B",
+   "why": "'Since' needs a starting point, and March is the point when the winning run began: 'since March'.",
+   "wrong": {
+    "A": "'two months' is a length of time, so it needs 'for': 'for two months'.",
+    "C": "'a long time' is a length of time, so it needs 'for': 'for a long time'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The team flies to Chennai next week.",
+    "The team flies to Chennai on next week.",
+    "The team flies to Chennai in next week.",
+    "The team flies to Chennai at next week."
+   ],
+   "answer": "A",
+   "why": "Next week needs no 'at', 'on' or 'in'. Words with 'next', 'last' or 'this' already show the time.",
+   "wrong": {
+    "B": "'on' goes with days like Monday, but next week takes nothing before it.",
+    "C": "'in' fits 'in a week', but next week takes nothing before it.",
+    "D": "'at' is for clock times. Next week takes nothing before it."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? Our team has been unbeaten for the start of the season.",
+   "options": [
+    "team",
+    "been",
+    "unbeaten",
+    "for"
+   ],
+   "answer": "D",
+   "why": "The start of the season is the point when the unbeaten run began, so we need 'since'.",
+   "wrong": {
+    "A": "'team' is fine: it is the one that has not lost. Look at the word before 'the start of the season'.",
+    "B": "'been' is fine after has: 'has been unbeaten'. Look at the word before 'the start of the season'.",
+    "C": "'unbeaten' is fine: it means not beaten. Look at the word before 'the start of the season'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Our first class starts ___ 8:45.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "B",
+   "why": "8:45 is an exact time on the clock, so we use 'at': 'at 8:45'.",
+   "wrong": {
+    "A": "'on' is for days and dates ('on Monday'). A clock time takes 'at'.",
+    "C": "'in' is for longer times like months and years. A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The college fest is ___ February.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "A",
+   "why": "February is a month, and months are longer times, so we use 'in': 'in February'.",
+   "wrong": {
+    "B": "'at' is for clock times. A month like February takes 'in'.",
+    "C": "'on' is for one day or date ('on 14 February'). A whole month takes 'in'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? We have no classes in Sunday.",
+   "options": [
+    "have",
+    "classes",
+    "in",
+    "Sunday"
+   ],
+   "answer": "C",
+   "why": "Sunday is a day of the week, and days take 'on': 'on Sunday'.",
+   "wrong": {
+    "A": "'have' is fine: we have no classes. Look at the word before 'Sunday'.",
+    "B": "'classes' is fine: it says what we don't have. Look at the word before 'Sunday'.",
+    "D": "'Sunday' is fine, but the word before it should be 'on': 'on Sunday'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "I have stayed in this hostel ___ last July.",
+   "options": [
+    "for",
+    "since",
+    "during"
+   ],
+   "answer": "B",
+   "why": "Last July is the point when my stay started, so we use 'since': 'since last July'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for a year'). Last July is a starting point, so use 'since'.",
+    "C": "'during' means inside a period. Here we count from last July until now."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Submit your assignment ___ Monday, or you will lose marks.",
+   "options": [
+    "by",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "'Or you will lose marks' shows a deadline. 'By' means not later than: 'by Monday'.",
+   "wrong": {
+    "B": "'since' means from that point until now. A deadline needs 'by'.",
+    "C": "'during' goes with an event or a period. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our results came out on yesterday.",
+    "Our results came out at yesterday.",
+    "Our results came out yesterday."
+   ],
+   "answer": "C",
+   "why": "Yesterday needs no 'at', 'on' or 'in' before it. The word already shows the time.",
+   "wrong": {
+    "A": "'on' goes with days like Monday, but yesterday takes nothing before it.",
+    "B": "'at' is for clock times. Yesterday takes nothing before it."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? Kabir slept in the library during two hours.",
+   "options": [
+    "slept",
+    "library",
+    "during",
+    "hours"
+   ],
+   "answer": "C",
+   "why": "Two hours tells us how long he slept, so we need 'for': 'for two hours'.",
+   "wrong": {
+    "A": "'slept' is fine: it is a finished action. Look at the word before 'two hours'.",
+    "B": "'library' is fine: 'in the library' says where. Look at the word before 'two hours'.",
+    "D": "'hours' is fine: two hours is the length of time. The word before it should be 'for'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which one can follow 'on'? The canteen is closed on ___.",
+   "options": [
+    "the afternoon",
+    "Friday afternoon",
+    "night"
+   ],
+   "answer": "B",
+   "why": "'On' goes with a named day, so Friday afternoon takes 'on'. Without a day, we say 'in the afternoon'.",
+   "wrong": {
+    "A": "'the afternoon' alone takes 'in': 'in the afternoon'. 'On' needs a named day.",
+    "C": "'night' takes 'at': 'at night'. 'On' needs a named day, like Friday night."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Our team meeting is ___ 11 o'clock.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "A",
+   "why": "11 o'clock is an exact time on the clock, so we use 'at': 'at 11 o'clock'.",
+   "wrong": {
+    "B": "'on' is for days and dates ('on Monday'). A clock time takes 'at'.",
+    "C": "'in' is for longer times like months and years. A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "We get our salary ___ the first of every month.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "'The first of every month' is a date, and dates take 'on': 'on the first'.",
+   "wrong": {
+    "A": "'in' fits a whole month ('in May'), but the first of the month is one date: 'on'.",
+    "C": "'at' is for clock times. A date takes 'on'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? I joined this company on 2022.",
+   "options": [
+    "joined",
+    "company",
+    "on",
+    "2022"
+   ],
+   "answer": "C",
+   "why": "2022 is a year, and years take 'in': 'in 2022'.",
+   "wrong": {
+    "A": "'joined' is fine: it is a finished action. Look at the word before '2022'.",
+    "B": "'company' is fine: it says where I work. Look at the word before '2022'.",
+    "D": "'2022' is fine, but the word before a year should be 'in': 'in 2022'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Mr. Rao has been our manager ___ six years.",
+   "options": [
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": "B",
+   "why": "Six years tells us how long he has been manager, so we use 'for': 'for six years'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since 2019'. Six years is a length of time.",
+    "C": "'during' goes with an event or a period ('during the project'), not a number of years."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Your boss says, 'Send the report by 4 p.m.' Which time is too late?",
+   "options": [
+    "3:30 p.m.",
+    "4 p.m.",
+    "4:30 p.m."
+   ],
+   "answer": "C",
+   "why": "'By' means not later than, so 4 p.m. or earlier is fine. 4:30 p.m. comes after the deadline.",
+   "wrong": {
+    "A": "'3:30 p.m.' is before 4, so it is in time. 'By 4' means 'at 4' or earlier.",
+    "B": "'4 p.m.' is in time. 'By 4' means not later than 4, so 4 itself is fine."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Everyone kept their phones on silent ___ the meeting.",
+   "options": [
+    "since",
+    "during",
+    "by"
+   ],
+   "answer": "B",
+   "why": "The meeting is an event, and the phones were silent inside it, so we use 'during'.",
+   "wrong": {
+    "A": "'since' needs a starting point and a time until now. The meeting is an event.",
+    "C": "'by' means a deadline, not later than. Here we mean inside the meeting: 'during'."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Neha is on leave since Monday.",
+    "Neha has been on leave since two days.",
+    "Neha has been on leave for Monday.",
+    "Neha has been on leave since Monday."
+   ],
+   "answer": "D",
+   "why": "Monday is the point when her leave started, so we use 'since', with 'has been' for a time until now.",
+   "wrong": {
+    "A": "'is' doesn't show that it began on Monday and goes on until now. Say 'has been'.",
+    "B": "'since' needs a starting point. Two days is a length of time, so use 'for'.",
+    "C": "'for' goes with how long, like 'for two days'. Monday is a starting point: 'since'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? The office stays closed in Sundays and on 26 January.",
+   "options": [
+    "closed",
+    "in",
+    "Sundays",
+    "on"
+   ],
+   "answer": "B",
+   "why": "Sundays are days of the week, and days take 'on': 'on Sundays'.",
+   "wrong": {
+    "A": "'closed' is fine: it says the office does not open. Look at the word before 'Sundays'.",
+    "C": "'Sundays' is fine, but the word before it should be 'on': 'on Sundays'.",
+    "D": "'on' is right before 26 January, because a date takes 'on'. Look at the word before 'Sundays'."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The film starts ___ 9:15 p.m.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "B",
+   "why": "9:15 p.m. is an exact time on the clock, so we use 'at': 'at 9:15 p.m.'",
+   "wrong": {
+    "A": "'in' is for longer times like months and years. A clock time takes 'at'.",
+    "C": "'on' is for days and dates ('on Friday'). A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "The new Tamil film releases ___ Friday.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "C",
+   "why": "Friday is a day of the week, and days take 'on': 'on Friday'.",
+   "wrong": {
+    "A": "'at' is for clock times ('at 9 a.m.'). A day like Friday takes 'on'.",
+    "B": "'in' is for months, years and seasons. A day like Friday takes 'on'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? Sholay came out on 1975.",
+   "options": [
+    "Sholay",
+    "came",
+    "on",
+    "1975"
+   ],
+   "answer": "C",
+   "why": "1975 is a year, and years take 'in': 'in 1975'.",
+   "wrong": {
+    "A": "'Sholay' is fine: it is the film's name. Look at the word before '1975'.",
+    "B": "'came' is fine: 'came out' means the film was released. Look at the word before '1975'.",
+    "D": "'1975' is fine, but the word before a year should be 'in': 'in 1975'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The film is three hours long. Which sentence is correct?",
+   "options": [
+    "We watched it for three hours.",
+    "We watched it since three hours.",
+    "We watched it during three hours."
+   ],
+   "answer": "A",
+   "why": "Three hours tells us how long we watched, so we use 'for': 'for three hours'.",
+   "wrong": {
+    "B": "'since' needs a starting point, like 'since 6 o'clock'. Three hours is a length of time.",
+    "C": "'during' goes with an event or a period ('during the film'), not a number of hours."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Please don't talk since the film.",
+    "Please don't talk during the film.",
+    "Please don't talk by the film."
+   ],
+   "answer": "B",
+   "why": "The film is an event, and we mean the time inside it, so we use 'during': 'during the film'.",
+   "wrong": {
+    "A": "'since' needs a starting point and a time until now. The film is an event: 'during'.",
+    "C": "'by' means a deadline, not later than. Here we mean inside the film: 'during'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? I watched the new web series in last night.",
+   "options": [
+    "watched",
+    "new",
+    "series",
+    "in"
+   ],
+   "answer": "D",
+   "why": "Last night needs no 'at', 'on' or 'in'. Words with 'last', 'next' or 'this' already show the time.",
+   "wrong": {
+    "A": "'watched' is fine: last night is a finished time. Look at the word before 'last night'.",
+    "B": "'new' is fine: it describes the web series. Look at the word before 'last night'.",
+    "C": "'series' is fine: it is what I watched. Look at the word before 'last night'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The concert is at Saturday night.",
+    "The concert is on Saturday night.",
+    "The concert is in Saturday night."
+   ],
+   "answer": "B",
+   "why": "We say 'at night', but when a day is named, it takes 'on': 'on Saturday night'.",
+   "wrong": {
+    "A": "'at' fits 'at night', but a named day like Saturday changes it to 'on'.",
+    "C": "'in' is for months, years and seasons. With a named day, use 'on'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "This theatre has shown only Marathi films ___ it opened.",
+   "options": [
+    "for",
+    "during",
+    "since"
+   ],
+   "answer": "C",
+   "why": "'It opened' is the point when this started, so we use 'since': 'since it opened'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for ten years'). 'It opened' is a starting point.",
+    "B": "'during' means inside an event or period. Here we count from the opening until now."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our train leaves ___ 6:40 a.m.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "C",
+   "why": "6:40 a.m. is an exact time on the clock, so we use 'at': 'at 6:40 a.m.'",
+   "wrong": {
+    "A": "'on' is for days and dates ('on Monday'). A clock time takes 'at'.",
+    "B": "'in' is for longer times like months and years. A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Shimla is very cold ___ January.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "A",
+   "why": "January is a month, and months are longer times, so we use 'in': 'in January'.",
+   "wrong": {
+    "B": "'on' is for one day or date ('on 26 January'). A whole month takes 'in'.",
+    "C": "'at' is for clock times. A month like January takes 'in'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? We reach Goa at Tuesday.",
+   "options": [
+    "reach",
+    "Goa",
+    "at",
+    "Tuesday"
+   ],
+   "answer": "C",
+   "why": "Tuesday is a day of the week, and days take 'on': 'on Tuesday'.",
+   "wrong": {
+    "A": "'reach' is fine: it says what we do. Look at the word before 'Tuesday'.",
+    "B": "'Goa' is fine: it says where we go. Look at the word before 'Tuesday'.",
+    "D": "'Tuesday' is fine, but the word before a day should be 'on': 'on Tuesday'."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The bus was late, so we stood at the stop ___ forty minutes.",
+   "options": [
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": "B",
+   "why": "Forty minutes tells us how long we stood there, so we use 'for': 'for forty minutes'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since 8 o'clock'. Forty minutes is a length of time.",
+    "C": "'during' goes with an event or a period ('during the trip'), not a number of minutes."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Check out of the hotel ___ 11 a.m., or you pay for one more day.",
+   "options": [
+    "by",
+    "since",
+    "during"
+   ],
+   "answer": "A",
+   "why": "'Or you pay for one more day' shows a deadline. 'By' means not later than: 'by 11 a.m.'",
+   "wrong": {
+    "B": "'since' means from that point until now. A deadline needs 'by'.",
+    "C": "'during' goes with an event or a period, not a clock time. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? We visited Kerala in the monsoon on last year.",
+   "options": [
+    "visited",
+    "Kerala",
+    "monsoon",
+    "on"
+   ],
+   "answer": "D",
+   "why": "Last year needs no 'at', 'on' or 'in'. Words with 'last', 'next' or 'this' already show the time.",
+   "wrong": {
+    "A": "'visited' is fine: last year is a finished time. Look at the word before 'last year'.",
+    "B": "'Kerala' is fine: it says where we went. Look at the word before 'last year'.",
+    "C": "'monsoon' is fine: 'in the monsoon' is a season, so 'in' is right. Look at the word before 'last year'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Our flight is on 3 May at 6 in the morning.",
+    "Our flight is in 3 May at 6 in the morning.",
+    "Our flight is on 3 May on 6 in the morning.",
+    "Our flight is at 3 May at 6 in the morning."
+   ],
+   "answer": "A",
+   "why": "3 May is a date, so 'on'. 6 is a clock time, so 'at'. The morning is a part of the day, so 'in'.",
+   "wrong": {
+    "B": "'in' is for a month alone ('in May'). A date like 3 May takes 'on'.",
+    "C": "'on 6' uses 'on' for a clock time. Clock times take 'at': 'at 6'.",
+    "D": "'at' is for clock times. A date like 3 May takes 'on'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Tenzin has not been home to Sikkim ___ last October.",
+   "options": [
+    "for",
+    "from",
+    "since"
+   ],
+   "answer": "C",
+   "why": "Last October is the point when he was last home, so we use 'since': 'since last October'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for a year'). Last October is a starting point, so use 'since'.",
+    "B": "'from' needs a 'to' ('from May to June'). For a time until now, use 'since'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The shop opens ___ 10 a.m.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "B",
+   "why": "10 a.m. is an exact time on the clock, so we use 'at': 'at 10 a.m.'",
+   "wrong": {
+    "A": "'in' is for longer times like months and years. A clock time takes 'at'.",
+    "C": "'on' is for days and dates ('on Sunday'). A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which one can follow 'in'? Shops have big sales in ___.",
+   "options": [
+    "Friday",
+    "10 a.m.",
+    "October"
+   ],
+   "answer": "C",
+   "why": "October is a month, and months take 'in': 'in October'.",
+   "wrong": {
+    "A": "'Friday' is a day, and days take 'on': 'on Friday'.",
+    "B": "'10 a.m.' is a clock time, and clock times take 'at': 'at 10 a.m.'"
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "The vegetable market is closed ___ Mondays.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "A",
+   "why": "Mondays are days of the week, and days take 'on': 'on Mondays'.",
+   "wrong": {
+    "B": "'in' is for months, years and seasons. A day like Monday takes 'on'.",
+    "C": "'at' is for clock times ('at 8 p.m.'). A day like Monday takes 'on'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "I have kept my savings in this bank ___ 2020.",
+   "options": [
+    "for",
+    "since",
+    "by"
+   ],
+   "answer": "B",
+   "why": "2020 is the point when I started keeping money there, so we use 'since': 'since 2020'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for five years'). 2020 is a starting point, so use 'since'.",
+    "C": "'by' means a deadline, not later than. Here we count from 2020 until now."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Pay your electricity bill ___ the 10th, or you pay a late fee.",
+   "options": [
+    "since",
+    "during",
+    "by"
+   ],
+   "answer": "C",
+   "why": "'Or you pay a late fee' shows a deadline. 'By' means not later than: 'by the 10th'.",
+   "wrong": {
+    "A": "'since' means from that point until now. A deadline needs 'by'.",
+    "B": "'during' goes with an event or a period, not one date. For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? Ravi has paid his rent through UPI since one year.",
+   "options": [
+    "paid",
+    "rent",
+    "UPI",
+    "since"
+   ],
+   "answer": "D",
+   "why": "One year tells us how long, so we need 'for': 'for one year'. 'Since' needs a starting point.",
+   "wrong": {
+    "A": "'paid' is fine after has: 'has paid'. Look at the word before 'one year'.",
+    "B": "'rent' is fine: it is what he pays. Look at the word before 'one year'.",
+    "C": "'UPI' is fine: it says how he pays. Look at the word before 'one year'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I paid the bill in this morning.",
+    "I paid the bill on this morning.",
+    "I paid the bill at this morning.",
+    "I paid the bill this morning."
+   ],
+   "answer": "D",
+   "why": "This morning needs no 'at', 'on' or 'in'. Words with 'this', 'next' or 'last' already show the time.",
+   "wrong": {
+    "A": "'in' fits 'in the morning', but this morning takes nothing before it.",
+    "B": "'on' goes with a named day ('on Monday morning'). This morning takes nothing.",
+    "C": "'at' is for clock times. This morning takes nothing before it."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? The online sale starts at midnight in Friday.",
+   "options": [
+    "sale",
+    "starts",
+    "at",
+    "in"
+   ],
+   "answer": "D",
+   "why": "Friday is a day of the week, and days take 'on': 'on Friday'.",
+   "wrong": {
+    "A": "'sale' is fine: it is the thing that starts. Look at the word before 'Friday'.",
+    "B": "'starts' is fine: the sale is one thing. Look at the word before 'Friday'.",
+    "C": "'at' is right before midnight, a clock time. Look at the word before 'Friday'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "I go to the gym ___ 6 o'clock every evening.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "A",
+   "why": "6 o'clock is an exact time on the clock, so we use 'at': 'at 6 o'clock'.",
+   "wrong": {
+    "B": "'in' is for longer times like months and years. A clock time takes 'at'.",
+    "C": "'on' is for days and dates ('on Monday'). A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "International Yoga Day is ___ 21 June.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "B",
+   "why": "21 June is a date, and dates take 'on': 'on 21 June'.",
+   "wrong": {
+    "A": "'in' is fine for June alone, but a date like 21 June takes 'on'.",
+    "C": "'at' is for clock times. A date like 21 June takes 'on'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Many people catch colds ___ winter.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "C",
+   "why": "Winter is a season, and seasons are longer times, so we use 'in': 'in winter'.",
+   "wrong": {
+    "A": "'on' is for days and dates. A season like winter takes 'in'.",
+    "B": "'at' is for clock times and 'at night'. A season takes 'in'."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Do yoga ___ twenty minutes every day.",
+   "options": [
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": "B",
+   "why": "Twenty minutes tells us how long to do yoga, so we use 'for': 'for twenty minutes'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since Monday'. Twenty minutes is a length of time.",
+    "C": "'during' goes with an event or a period ('during lunch'), not a number of minutes."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "I have not eaten any sugar ___ 1 January, when my diet started.",
+   "options": [
+    "for",
+    "by",
+    "since"
+   ],
+   "answer": "C",
+   "why": "1 January is the point when the diet started, so we use 'since': 'since 1 January'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for two months'). 1 January is a starting point, so use 'since'.",
+    "B": "'by' means a deadline, not later than. Here we count from 1 January until now."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Drink water during the day and don't eat late in night.",
+   "options": [
+    "Drink",
+    "during",
+    "eat",
+    "in"
+   ],
+   "answer": "D",
+   "why": "We say 'in the morning' and 'in the evening', but night is different: 'at night'.",
+   "wrong": {
+    "A": "'Drink' is fine: it tells someone what to do. Look at the word before 'night'.",
+    "B": "'during' is fine: 'during the day' means inside the day. Look at the word before 'night'.",
+    "C": "'eat' is fine after don't. Look at the word before 'night'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Meera has been running every morning since two months.",
+    "Meera is running every morning since two months.",
+    "Meera has been running every morning from two months.",
+    "Meera has been running every morning for two months."
+   ],
+   "answer": "D",
+   "why": "Two months is how long, so we use 'for'. It started earlier and still goes on: 'has been running'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since March'. Two months is a length of time.",
+    "B": "'is running' doesn't show that it began two months ago, and 'since' needs a starting point.",
+    "C": "'from' needs a 'to' ('from May to June'). For how long until now, use 'for'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Your blood test report will be ready ___ Thursday evening.",
+   "options": [
+    "since",
+    "in",
+    "by"
+   ],
+   "answer": "C",
+   "why": "'By' means not later than: the report will be ready on Thursday evening or earlier.",
+   "wrong": {
+    "A": "'since' means from that point until now. It can't look forward to Thursday.",
+    "B": "'in' fits 'in the evening', but a named day like Thursday takes 'on', and a deadline takes 'by'."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Farmers in our village sow rice ___ June.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "B",
+   "why": "June is a month, and months are longer times, so we use 'in': 'in June'.",
+   "wrong": {
+    "A": "'at' is for clock times. A month like June takes 'in'.",
+    "C": "'on' is for one day or date ('on 5 June'). A whole month takes 'in'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The mandi opens ___ 5 a.m.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "A",
+   "why": "5 a.m. is an exact time on the clock, so we use 'at': 'at 5 a.m.'",
+   "wrong": {
+    "B": "'on' is for days and dates ('on Sunday'). A clock time takes 'at'.",
+    "C": "'in' is for longer times like months and years. A clock time takes 'at'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which one can follow 'on'? The village fair is on ___.",
+   "options": [
+    "June",
+    "the evening",
+    "Sunday"
+   ],
+   "answer": "C",
+   "why": "Sunday is a day of the week, and days take 'on': 'on Sunday'.",
+   "wrong": {
+    "A": "'June' is a month, and months take 'in': 'in June'.",
+    "B": "'the evening' is a part of the day, and it takes 'in': 'in the evening'."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "It has not rained in our village ___ three weeks.",
+   "options": [
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": "B",
+   "why": "Three weeks tells us how long there has been no rain, so we use 'for': 'for three weeks'.",
+   "wrong": {
+    "A": "'since' needs a starting point, like 'since May'. Three weeks is a length of time.",
+    "C": "'during' goes with an event or a period ('during the monsoon'), not a number of weeks."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Our village has had electricity ___ 2005.",
+   "options": [
+    "for",
+    "by",
+    "since"
+   ],
+   "answer": "C",
+   "why": "2005 is the point when electricity came, so we use 'since': 'since 2005'.",
+   "wrong": {
+    "A": "'for' goes with how long ('for twenty years'). 2005 is a starting point, so use 'since'.",
+    "B": "'by' means a deadline, not later than. Here we count from 2005 until now."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? Grandpa feeds the cows at the morning.",
+   "options": [
+    "feeds",
+    "cows",
+    "at",
+    "morning"
+   ],
+   "answer": "C",
+   "why": "The morning is a part of the day, and parts of the day take 'in': 'in the morning'.",
+   "wrong": {
+    "A": "'feeds' is fine: Grandpa is one person, so the verb has -s. Look at 'at'.",
+    "B": "'cows' is fine: it says what he feeds. Look at the word before 'the morning'.",
+    "D": "'morning' is fine, but the word before it should be 'in': 'in the morning'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Cut the wheat ___ the end of April, before the summer heat.",
+   "options": [
+    "by",
+    "since",
+    "in"
+   ],
+   "answer": "A",
+   "why": "'Before the summer heat' shows a deadline. 'By' means not later than: 'by the end of April'.",
+   "wrong": {
+    "B": "'since' means from that point until now. A deadline needs 'by'.",
+    "C": "'in' is for a month alone ('in April'). For a deadline, use 'by'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The rains came late in this year.",
+    "The rains came late this year.",
+    "The rains came late on this year."
+   ],
+   "answer": "B",
+   "why": "This year needs no 'at', 'on' or 'in'. Words with 'this', 'next' or 'last' already show the time.",
+   "wrong": {
+    "A": "'in' fits a year alone ('in 2024'), but this year takes nothing before it.",
+    "C": "'on' is for days and dates. This year takes nothing before it."
+   }
+  }
+ ]
+}

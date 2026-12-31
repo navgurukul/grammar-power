@@ -1,0 +1,696 @@
+{
+ "title": "કેટલું અને કેટલાં: some, any, much, many",
+ "lesson": {
+  "1": "અમુક વસ્તુઓ આપણે એક-એક કરીને ગણી શકીએ: one egg, two eggs. અમુક ગણી ન શકાય, એને આપણે માપીએ છીએ: water, rice, money, information, advice, furniture, luggage, homework. આ words ને ક્યારેય '-s' નથી લાગતો, અને 'a' કે 'an' પણ નહીં.",
+  "2": "Positive વાક્યમાં, અને કંઈક offer કરતી વખતે કે માગતી વખતે, 'some' વાપરો: We have some rice. Would you like some chai? 'Not' વાળા વાક્યમાં અને મોટા ભાગના સવાલોમાં 'any' વાપરો: There isn't any milk. Do you have any questions?",
+  "3": "eggs, rotis જેવી ગણી શકાય એવી વસ્તુઓ સાથે પણ, અને rice, milk જેવી ન ગણી શકાય એવી વસ્તુઓ સાથે પણ some કે any: We have some rice, but we don't have any eggs.",
+  "4": "ગણી શકાય એવી વસ્તુઓ માટે 'many', અને ન ગણી શકાય એવી વસ્તુઓ માટે 'much', મોટા ભાગે 'not' અને સવાલોમાં: not many people, not much time. 'A lot of' બંને સાથે ચાલે છે, અને positive વાક્યમાં કુદરતી લાગે છે: a lot of friends, a lot of fun.",
+  "5": "વસ્તુઓની સંખ્યા પૂછવી હોય તો 'How many' (How many rotis?), અને પ્રમાણ કે ભાવ પૂછવો હોય તો 'How much' (How much rice? How much is this?). થોડી સંખ્યા માટે 'a few' (a few friends), થોડા પ્રમાણ માટે 'a little' (a little salt).",
+  "6": "eggs, people, rupees જેવી ગણી શકાય એવી વસ્તુઓ સાથે many, a few કે How many: How many people are coming to the party?",
+  "7": "water, time, money જેવી ન ગણી શકાય એવી વસ્તુઓ સાથે much, a little કે How much: I don't have much time today.",
+  "8": "ફ્રિજમાં જરાય દૂધ નથી.",
+  "9": "મને થોડું પાણી મળશે, પ્લીઝ?",
+  "10": "ટ્રિપ માટે તારે કેટલા પૈસા જોઈએ?",
+  "11": "થોડા મિત્રો આવ્યા, અને અમે બહુ મજા કરી.",
+  "12": "'information', 'advice', 'luggage', 'furniture' અને 'homework' ને '-s' ન લગાડો. 'some information' બોલો, 'some informations' નહીં. એક માટે 'a piece of advice' બોલો.",
+  "13": "People ગણી શકાય, એટલે 'many people' કે 'a lot of people' બોલો, 'much people' નહીં."
+ },
+ "questions": {
+  "1": {
+   "why": "આ positive વાક્ય છે, આપણી પાસે eggs છે, એટલે 'some' વપરાય છે: 'some eggs'.",
+   "wrong": {
+    "A": "'any' 'not' વાળાં વાક્યો અને સવાલો માટે છે. આ વાક્ય કહે છે કે eggs છે.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે milk. Eggs ગણી શકાય."
+   }
+  },
+  "2": {
+   "why": "'Isn't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: There isn't any milk.",
+   "wrong": {
+    "A": "'some' positive વાક્યો માટે છે. 'Isn't' સાથે 'any' બોલો.",
+    "B": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે cups. Milk એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "3": {
+   "why": "Rotis ગણી શકાય (one roti, two rotis), એટલે 'How many' પૂછીએ છીએ.",
+   "wrong": {
+    "A": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે rice કે dal. Rotis ગણી શકાય."
+   }
+  },
+  "4": {
+   "why": "Salt એક-એક કરીને ગણી ન શકાય, એટલે થોડા salt માટે 'a little salt' બોલીએ છીએ.",
+   "wrong": {
+    "A": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે 'a few chillies'. Salt મપાય છે, ગણાતું નથી.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Salt એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "5": {
+   "why": "Vegetables ગણી શકાય, એટલે અહીં 'much' બેસતું નથી. 'A lot of vegetables' કે 'many vegetables' બોલો.",
+   "wrong": {
+    "A": "'bought' બરાબર છે: આ આજે પહેલાં થયું. 'Vegetables' પહેલાંનો word જુઓ.",
+    "C": "'vegetables' બરાબર છે: એને આપણે ગણીએ છીએ. એની પહેલાંનો word જુઓ.",
+    "D": "'market' બરાબર છે: એ ક્યાં તે કહે છે. 'Vegetables' પહેલાંનો word જુઓ."
+   }
+  },
+  "6": {
+   "why": "આ કંઈક માગવાની polite request છે, એટલે સવાલ હોવા છતાં 'some' વપરાય છે.",
+   "wrong": {
+    "B": "'any' મોટા ભાગના સવાલોમાં વપરાય છે, પણ વિનયથી કંઈક માગીએ ત્યારે 'some' બોલીએ છીએ.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. પાણી એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "7": {
+   "why": "Onions ગણી શકાય, એટલે 'a few onions'. Ghee ગણી ન શકાય, એટલે 'a little ghee'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે, પણ onions ગણી શકાય: 'a few onions'.",
+    "C": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. Ghee મપાય છે, ગણાતું નથી: 'a little ghee'."
+   }
+  },
+  "8": {
+   "why": "આપણે one 'tomato', two tomatoes બોલી શકીએ, એટલે tomato ગણી શકાય.",
+   "wrong": {
+    "B": "Rice cups કે kilo માં મપાય છે. આપણે 'two rices' નથી બોલતા.",
+    "C": "Flour મપાય છે, ગણાતો નથી. આપણે 'two flours' નથી બોલતા.",
+    "D": "Oil litre કે ચમચીમાં મપાય છે. અહીં આપણે 'two oils' નથી બોલતા."
+   }
+  },
+  "9": {
+   "why": "'Don't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: I don't have any apps.",
+   "wrong": {
+    "B": "'some' positive વાક્યો માટે છે. 'Don't' પછી 'any' વાપરો.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Apps ગણી શકાય: one app, two apps."
+   }
+  },
+  "10": {
+   "why": "Storage એક પ્રમાણ છે, અલગ-અલગ ગણી શકાય એવી વસ્તુઓ નહીં, એટલે 'How much' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે photos. Storage એક પ્રમાણ છે."
+   }
+  },
+  "11": {
+   "why": "આ bugs વિશેનો સવાલ છે, અને bugs ગણી શકાય, એટલે 'any' વપરાય છે: Are there any bugs?",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Bugs ગણી શકાય: one bug, two bugs.",
+    "B": "'a' એક વસ્તુ માટે છે, પણ 'Are there' અને 'bugs' એટલે એકથી વધારે."
+   }
+  },
+  "12": {
+   "why": "Software ગણી ન શકાય, એટલે એને ક્યારેય '-s' નથી લાગતો: 'a lot of software'.",
+   "wrong": {
+    "A": "'laptop' બરાબર છે: એ એક વસ્તુ છે. 'a lot of' પછીનો word જુઓ.",
+    "B": "'has' એક laptop માટે બરાબર છે. 'a lot of' પછીનો word જુઓ.",
+    "C": "'a lot of' બરાબર છે: એ દરેક જાતના word સાથે ચાલે છે. પછીનો word જુઓ."
+   }
+  },
+  "13": {
+   "why": "'Information' ગણી ન શકાય, એટલે એને 'an' ન લાગે. Positive વાક્યમાં 'some information' બોલો.",
+   "wrong": {
+    "A": "'an' એટલે એક ગણી શકાય એવી વસ્તુ. Information ગણી ન શકાય.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Information એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "14": {
+   "why": "Feedback ગણી ન શકાય, એટલે '-s' ન લાગે. 'A lot of' એની સાથે ચાલે છે: 'a lot of feedback'.",
+   "wrong": {
+    "A": "English માં feedback નું plural નથી હોતું. '-s' વગર 'a lot of feedback' બોલો.",
+    "B": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Feedback ગણી ન શકાય, એટલે 'a lot of' બોલો."
+   }
+  },
+  "15": {
+   "why": "Apps ગણી શકાય, એટલે 'not' વાળા વાક્યમાં 'many' વપરાય છે: 'not many good apps'.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Apps ગણી શકાય.",
+    "B": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Apps એક-એક કરીને ગણાય છે."
+   }
+  },
+  "16": {
+   "why": "Hours ગણી શકાય (one hour, two hours), એટલે 'How many hours' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'hours' બરાબર છે: કલાક આપણે ગણીએ છીએ. એની પહેલાંનો word જુઓ.",
+    "C": "'spend' 'do you' પછી બરાબર છે. 'Hours' પહેલાંનો word જુઓ.",
+    "D": "'phone' બરાબર છે. 'How' પછી તરત આવતો word જુઓ."
+   }
+  },
+  "17": {
+   "why": "આ positive વાક્ય છે, અને અહીં 'experience' એક પ્રમાણ છે, એટલે 'some experience' બોલીએ છીએ.",
+   "wrong": {
+    "A": "'any' 'not' વાળાં વાક્યો અને સવાલો માટે છે. આ વાક્ય કહે છે કે experience છે.",
+    "B": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. અહીં experience એક પ્રમાણ છે, ગણાતો નથી."
+   }
+  },
+  "18": {
+   "why": "આ સવાલ છે, અને questions ગણી શકાય, એટલે 'any' થી પૂછીએ છીએ: 'any questions'?",
+   "wrong": {
+    "B": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Questions ગણી શકાય.",
+    "C": "'a' એક વસ્તુ માટે છે, પણ 'questions' ને '-s' છે: એકથી વધારે."
+   }
+  },
+  "19": {
+   "why": "Advice ગણી ન શકાય, એટલે એને ન 'a' લાગે ન '-s': 'some good advice'.",
+   "wrong": {
+    "A": "'a' એક ગણી શકાય એવી વસ્તુ માટે છે. Advice ગણી ન શકાય: 'some advice', કે 'a piece of advice'.",
+    "C": "English માં advice નું plural નથી હોતું. '-s' વગર 'some advice' બોલો."
+   }
+  },
+  "20": {
+   "why": "Candidates ગણી શકાય (one candidate, two candidates), એટલે 'How many' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે time. Candidates લોકો છે, એમને ગણીએ છીએ."
+   }
+  },
+  "21": {
+   "why": "'Information' ગણી ન શકાય, એટલે એને ક્યારેય '-s' નથી લાગતો: 'much information'.",
+   "wrong": {
+    "A": "'don't' 'I' સાથે બરાબર છે. 'Much' પછીનો word જુઓ.",
+    "B": "'much' બરાબર છે: એ ન ગણી શકાય એવી વસ્તુઓ સાથે વપરાય છે. પછીનો word જુઓ.",
+    "D": "'company' બરાબર છે. 'Much' પછીનો word જુઓ."
+   }
+  },
+  "22": {
+   "why": "Questions ગણી શકાય, એટલે થોડા questions માટે 'a few questions'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે time. Questions ગણી શકાય.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Questions એક-એક કરીને ગણી શકાય."
+   }
+  },
+  "23": {
+   "why": "'People' એટલે એકથી વધારે લોકો, અને એમને ગણી શકાય, એટલે 'many people' બોલીએ છીએ.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. People ગણી શકાય: 'many people'.",
+    "B": "'People' નો અર્થ પહેલેથી જ એકથી વધારે લોકો છે, એટલે '-s' ન લાગે."
+   }
+  },
+  "24": {
+   "why": "Skills ગણી શકાય અને અહીં experience નહીં. 'A lot of' બંને સાથે ચાલે છે, એટલે બંને જગ્યાએ બેસે છે.",
+   "wrong": {
+    "B": "'much' 'experience' સાથે બેસે છે, પણ skills ગણી શકાય, એટલે 'much skills' ન ચાલે.",
+    "C": "'many' 'skills' સાથે બેસે છે, પણ અહીં experience ગણી ન શકાય, એટલે 'many experience' ન ચાલે."
+   }
+  },
+  "25": {
+   "why": "Drops ગણી શકાય (one drop, two drops), એટલે થોડાં drops માટે 'a few drops'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Drops ગણાય છે: 'a few'.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Drops એક-એક કરીને ગણી શકાય."
+   }
+  },
+  "26": {
+   "why": "Planets ગણી શકાય (one planet, eight planets), એટલે 'How many' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે water. Planets ગણી શકાય."
+   }
+  },
+  "27": {
+   "why": "'Isn't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: There isn't any oxygen.",
+   "wrong": {
+    "A": "'some' positive વાક્યો માટે છે. 'Isn't' સાથે 'any' બોલો.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Oxygen એક gas છે: એને એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "28": {
+   "why": "Homework ગણી ન શકાય, એટલે એને ક્યારેય '-s' નથી લાગતો: 'a lot of homework'.",
+   "wrong": {
+    "A": "'teacher' બરાબર છે: homework એમણે આપ્યું. 'a lot of' પછીનો word જુઓ.",
+    "B": "'gave' બરાબર છે: કામ પૂરું થઈ ગયું છે. 'a lot of' પછીનો word જુઓ.",
+    "C": "'a lot of' બરાબર છે: એ દરેક જાતના word સાથે ચાલે છે. પછીનો word જુઓ."
+   }
+  },
+  "29": {
+   "why": "આ experiments વિશેનું positive વાક્ય છે, એટલે 'some' વપરાય છે: 'some experiments'.",
+   "wrong": {
+    "A": "'any' 'not' વાળાં વાક્યો અને સવાલો માટે છે. આ વાક્ય કહે છે કે experiments કર્યા.",
+    "B": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Experiments ગણી શકાય."
+   }
+  },
+  "30": {
+   "why": "અહીં rain એટલે પાણીનું પ્રમાણ, અલગ-અલગ વસ્તુઓ નહીં, એટલે 'How much' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે days. વરસાદ મપાય છે, ગણાતો નથી."
+   }
+  },
+  "31": {
+   "why": "સવાલમાં 'any' વપરાય છે, અને water ગણી ન શકાય, એટલે '-s' ન લાગે: 'any water'.",
+   "wrong": {
+    "A": "Water ગણી ન શકાય, એટલે અહીં '-s' ન લાગે: 'any water'.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. પાણી એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "32": {
+   "why": "Electricity power નું પ્રમાણ છે, અલગ-અલગ વસ્તુઓ નહીં, એટલે 'two electricities' ન બોલી શકાય.",
+   "wrong": {
+    "B": "'star' ગણી શકાય: one star, two stars.",
+    "C": "'battery' ગણી શકાય: one battery, two batteries.",
+    "D": "'planet' ગણી શકાય: one planet, eight planets."
+   }
+  },
+  "33": {
+   "why": "Runs ગણી શકાય, અને 'a lot of' positive વાક્યોમાં ચાલે છે: 'a lot of runs'.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Runs ગણી શકાય: one run, two runs.",
+    "C": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Runs એક-એક કરીને ગણાય છે."
+   }
+  },
+  "34": {
+   "why": "Wickets ગણી શકાય (one wicket, two wickets), એટલે 'How many' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Wickets ગણી શકાય."
+   }
+  },
+  "35": {
+   "why": "'Didn't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: We didn't buy any tickets.",
+   "wrong": {
+    "A": "'some' positive વાક્યો માટે છે. 'Didn't' પછી 'any' વાપરો.",
+    "B": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Tickets ગણી શકાય."
+   }
+  },
+  "36": {
+   "why": "Fans ગણી શકાય, એટલે અહીં 'much' બેસતું નથી. 'Many fans' કે 'a lot of fans' બોલો.",
+   "wrong": {
+    "A": "'were' બરાબર છે: 'fans' એકથી વધારે છે. Fans પહેલાંનો word જુઓ.",
+    "C": "'fans' બરાબર છે: fans આપણે ગણીએ છીએ. એની પહેલાંનો word જુઓ.",
+    "D": "'stadium' બરાબર છે: એ ક્યાં તે કહે છે. 'Fans' પહેલાંનો word જુઓ."
+   }
+  },
+  "37": {
+   "why": "અહીં time એક પ્રમાણ છે જે ગણી ન શકાય, એટલે થોડા time માટે 'a little time'.",
+   "wrong": {
+    "A": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે 'a few overs'. અહીં time એક પ્રમાણ છે.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. અહીં time એક પ્રમાણ છે જે ગણી ન શકાય."
+   }
+  },
+  "38": {
+   "why": "આ સવાલ છે, અને news ગણી ન શકાય, એટલે 'any' થી પૂછીએ છીએ: 'any news'.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. News ના છેડે 's' છે, છતાં એ ગણી ન શકાય.",
+    "B": "News ગણી ન શકાય, એટલે એને 'a' ન લાગે."
+   }
+  },
+  "39": {
+   "why": "Equipment એટલે bats, pads વગેરે બધું ભેગું. એ ગણી ન શકાય, એટલે '-s' નહીં: 'a lot of equipment'.",
+   "wrong": {
+    "B": "English માં equipment નું plural નથી હોતું. '-s' વગર 'a lot of equipment' બોલો.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Equipment ગણી ન શકાય, એટલે 'a lot of' બોલો."
+   }
+  },
+  "40": {
+   "why": "Practice એક પ્રમાણ છે, અલગ-અલગ વસ્તુઓ નહીં, એટલે 'How much practice' પૂછીએ છીએ.",
+   "wrong": {
+    "A": "Sixes ગણી શકાય, એટલે અહીં 'How many' છે: આ સંખ્યા વિશે છે.",
+    "C": "Players ગણી શકાય, એટલે અહીં 'How many' છે: આ સંખ્યા વિશે છે."
+   }
+  },
+  "41": {
+   "why": "Homework ગણી ન શકાય, અને આ positive વાક્ય છે, એટલે 'some homework' બોલીએ છીએ.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Homework એક-એક કરીને ગણી ન શકાય.",
+    "B": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. Homework ગણી ન શકાય."
+   }
+  },
+  "42": {
+   "why": "Students ગણી શકાય, એટલે 'not' વાળા વાક્યમાં 'many' વપરાય છે: 'not many students'.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Students ગણી શકાય.",
+    "B": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Students એક-એક કરીને ગણાય છે."
+   }
+  },
+  "43": {
+   "why": "Assignments ગણી શકાય, એટલે અહીં 'much' બેસતું નથી. 'A lot of assignments' બોલો.",
+   "wrong": {
+    "A": "'has' Riya માટે બરાબર છે, એ એક વ્યક્તિ છે. 'Assignments' પહેલાંનો word જુઓ.",
+    "C": "'assignments' બરાબર છે: એને આપણે ગણીએ છીએ. એની પહેલાંનો word જુઓ.",
+    "D": "'submit' 'to' પછી બરાબર છે. 'Assignments' પહેલાંનો word જુઓ."
+   }
+  },
+  "44": {
+   "why": "ભાવ કે પૈસાનું પ્રમાણ પૂછીએ ત્યારે 'How much' બોલીએ છીએ.",
+   "wrong": {
+    "B": "'How many' વસ્તુઓ ગણવા માટે છે, જેમ કે rooms. ભાવ માટે 'How much' બોલો."
+   }
+  },
+  "45": {
+   "why": "Furniture એટલે beds, tables અને chairs બધું ભેગું. એ ગણી ન શકાય, એટલે '-s' ન લાગે.",
+   "wrong": {
+    "B": "English માં furniture નું plural નથી હોતું. '-s' વગર 'a lot of furniture' બોલો.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Furniture ગણી ન શકાય, એટલે 'a lot of' બોલો."
+   }
+  },
+  "46": {
+   "why": "આ friends વિશેનો સવાલ છે, અને friends ગણી શકાય, એટલે 'any' થી પૂછીએ છીએ: 'any new friends'?",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Friends ગણી શકાય.",
+    "C": "'a' એક વસ્તુ માટે છે, પણ 'friends' ને '-s' છે: એકથી વધારે."
+   }
+  },
+  "47": {
+   "why": "Students ગણી શકાય, એટલે થોડા students માટે 'a few': 'only a few students'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Students ગણી શકાય.",
+    "B": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Students એક-એક કરીને ગણાય છે."
+   }
+  },
+  "48": {
+   "why": "Wasn't ને લીધે આ 'not' વાળું વાક્ય છે, એટલે 'any' વપરાય છે: there 'wasn't' any food left.",
+   "wrong": {
+    "A": "'a lot of fun' બરાબર છે: 'a lot of', 'fun' સાથે ચાલે છે. વાક્યનો છેલ્લો ભાગ જુઓ.",
+    "B": "'fun' બરાબર છે: એ ગણી ન શકાય, એટલે '-s' ન લાગે. 'Wasn't' પછી જુઓ.",
+    "C": "'wasn't' food માટે બરાબર છે, food એક પ્રમાણ છે. એના પછીનો word જુઓ."
+   }
+  },
+  "49": {
+   "why": "Meetings ગણી શકાય, અને 'a lot of' positive વાક્યોમાં ચાલે છે: 'a lot of meetings'.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Meetings ગણી શકાય.",
+    "C": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Meetings એક-એક કરીને ગણાય છે."
+   }
+  },
+  "50": {
+   "why": "અહીં time ગણી ન શકાય, અને આ 'not' વાળું વાક્ય છે, એટલે 'much' બોલીએ છીએ: 'not much time'.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે emails. અહીં time ગણી ન શકાય.",
+    "B": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. અહીં time એક પ્રમાણ છે."
+   }
+  },
+  "51": {
+   "why": "આ photos વિશેની positive request છે, એટલે 'some' વપરાય છે: 'some photos'.",
+   "wrong": {
+    "B": "'any' 'not' વાળાં વાક્યો અને સવાલો માટે છે. આ વાક્ય photos લાવવાનું કહે છે.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Photos ગણી શકાય."
+   }
+  },
+  "52": {
+   "why": "'Work' એટલે કરવાનું કામ, એ ગણી ન શકાય, એટલે '-s' ન લાગે: 'a lot of work'.",
+   "wrong": {
+    "A": "'have' 'I' સાથે બરાબર છે. 'a lot of' પછીનો word જુઓ.",
+    "B": "'a lot of' બરાબર છે: એ દરેક જાતના word સાથે ચાલે છે. પછીનો word જુઓ.",
+    "D": "'deadline' બરાબર છે: એ એક તારીખ છે. 'a lot of' પછીનો word જુઓ."
+   }
+  },
+  "53": {
+   "why": "Emails ગણી શકાય (one email, two emails), એટલે 'How many' પૂછીએ છીએ.",
+   "wrong": {
+    "A": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Emails ગણી શકાય."
+   }
+  },
+  "54": {
+   "why": "આ polite request છે, એટલે 'some' વપરાય છે, અને help ગણી ન શકાય: 'some help'.",
+   "wrong": {
+    "B": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Help ગણી ન શકાય.",
+    "C": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. Help એક પ્રમાણ છે."
+   }
+  },
+  "55": {
+   "why": "Traffic ગણી ન શકાય, એટલે એની સાથે 'isn't' અને 'much' આવે: There isn't much traffic.",
+   "wrong": {
+    "A": "Traffic ગણી ન શકાય, એટલે એ એક વસ્તુની જેમ ચાલે છે: 'isn't', 'aren't' નહીં.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે cars. Traffic ગણી ન શકાય."
+   }
+  },
+  "56": {
+   "why": "Days ગણી શકાય, એટલે થોડા દિવસ માટે 'a few days'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Days ગણી શકાય.",
+    "B": "'a few' એટલે એકથી વધારે, એટલે એના પછીના word ને '-s' જોઈએ: 'days'."
+   }
+  },
+  "57": {
+   "why": "આ offer છે, અને અહીં popcorn એક પ્રમાણ છે, એટલે 'some' વપરાય છે: Would you like some popcorn?",
+   "wrong": {
+    "B": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. અહીં popcorn એક પ્રમાણ છે, એને આપણે ગણતા નથી.",
+    "C": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. અહીં popcorn એક પ્રમાણ છે."
+   }
+  },
+  "58": {
+   "why": "ભાવ પૂછવો હોય તો 'How much' બોલીએ છીએ: How much did they cost?",
+   "wrong": {
+    "B": "'How many' વસ્તુઓ ગણવા માટે છે, જેમ કે tickets. ભાવ માટે 'How much' બોલો."
+   }
+  },
+  "59": {
+   "why": "'Aren't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: There aren't any good films.",
+   "wrong": {
+    "A": "'aren't' બરાબર છે: films એકથી વધારે છે. એના પછીનો word જુઓ.",
+    "C": "'good' બરાબર છે: એ films વિશે કહે છે. એની પહેલાંનો word જુઓ.",
+    "D": "'films' બરાબર છે: films આપણે ગણીએ છીએ. 'Aren't' પછીનો word જુઓ."
+   }
+  },
+  "60": {
+   "why": "Music ગણી ન શકાય, અને 'a lot of' positive વાક્યોમાં એની સાથે ચાલે છે: 'a lot of music'.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે songs. Music એક-એક કરીને ગણી ન શકાય.",
+    "B": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે 'a few songs'. Music ગણી ન શકાય."
+   }
+  },
+  "61": {
+   "why": "Actors ગણી શકાય, એટલે થોડા actors માટે 'a few': 'a few more actors'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Actors ગણી શકાય.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Actors એક-એક કરીને ગણાય છે."
+   }
+  },
+  "62": {
+   "why": "News ના છેડે 's' છે, છતાં એ ગણી ન શકાય, એટલે ન 'a' લાગે ન વધારાનો '-s': 'any news'.",
+   "wrong": {
+    "A": "News ના છેડે પહેલેથી 's' છે, અને એ ગણી ન શકાય, એટલે બીજો '-s' ક્યારેય ન લાગે.",
+    "B": "News ગણી ન શકાય, એટલે એને 'a' ન લાગે. 'Any news' બોલો."
+   }
+  },
+  "63": {
+   "why": "People ગણી શકાય, એટલે એમની સંખ્યા સાથે 'not' હોય તો 'not many': Not many people.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. People ગણી શકાય: 'many people'.",
+    "C": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. People એક-એક કરીને ગણાય છે."
+   }
+  },
+  "64": {
+   "why": "Songs ગણી શકાય અને chai નહીં. Positive વાક્યમાં 'some' બંને સાથે ચાલે છે.",
+   "wrong": {
+    "A": "'many' 'songs' સાથે બેસે છે, પણ chai ગણી ન શકાય, એટલે 'many chai' ન ચાલે.",
+    "C": "'much' 'not' વાળાં વાક્યોમાં 'chai' સાથે બેસે છે, પણ songs ગણી શકાય: 'much songs' ન ચાલે."
+   }
+  },
+  "65": {
+   "why": "Luggage ગણી ન શકાય, એટલે 'two luggages' ન બોલી શકાય. Bags ગણી શકાય: 'two bags'.",
+   "wrong": {
+    "A": "Luggage નું plural નથી હોતું. ગણવા માટે 'bags' બોલો: 'two bags'.",
+    "B": "Luggage ને number સાથે ગણી ન શકાય. 'Two bags' બોલો, કે 'some luggage'."
+   }
+  },
+  "66": {
+   "why": "આ trains વિશેનો સવાલ છે, અને trains ગણી શકાય, એટલે 'any' થી પૂછીએ છીએ: 'any trains'?",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Trains ગણી શકાય.",
+    "B": "'a' એક વસ્તુ માટે છે, પણ 'Are there' અને 'trains' એટલે એકથી વધારે."
+   }
+  },
+  "67": {
+   "why": "આ snacks વિશેનું positive વાક્ય છે, એટલે 'some' વપરાય છે: 'some snacks'.",
+   "wrong": {
+    "A": "'any' 'not' વાળાં વાક્યો અને સવાલો માટે છે. આ વાક્ય કહે છે કે snacks pack કર્યા.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Snacks ગણી શકાય."
+   }
+  },
+  "68": {
+   "why": "Luggage ગણી ન શકાય, એટલે પ્રમાણ પૂછીએ છીએ: 'How much luggage'?",
+   "wrong": {
+    "B": "'How many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે bags. Luggage ગણી ન શકાય."
+   }
+  },
+  "69": {
+   "why": "અહીં space એટલે જગ્યા, જે ગણી ન શકાય, એટલે 'isn't much space' બોલીએ છીએ.",
+   "wrong": {
+    "A": "'isn't' બરાબર છે: space એક પ્રમાણ છે. એના પછીનો word જુઓ.",
+    "C": "'space' બરાબર છે: અહીં એનો અર્થ જગ્યા છે. એની પહેલાંનો word જુઓ.",
+    "D": "'bags' બરાબર છે: bags આપણે ગણીએ છીએ. 'Space' પહેલાંનો word જુઓ."
+   }
+  },
+  "70": {
+   "why": "Days ગણી શકાય, એટલે થોડા દિવસ માટે 'a few days'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Days ગણી શકાય.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Days એક-એક કરીને ગણાય છે."
+   }
+  },
+  "71": {
+   "why": "Scenery એટલે બધાં દૃશ્યો ભેગાં. એ ગણી ન શકાય, એટલે ન '-s' લાગે ન 'a'.",
+   "wrong": {
+    "A": "Scenery એટલે બધાં દૃશ્યો ભેગાં, અને એ ગણી ન શકાય, એટલે '-s' નહીં.",
+    "B": "Scenery ગણી ન શકાય, એટલે એને 'a' ન લાગે."
+   }
+  },
+  "72": {
+   "why": "Rupees આપણે ગણીએ છીએ, પણ money એક પ્રમાણ છે જે ગણી ન શકાય, એટલે 'How much money' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How many' ગણી શકાય એવી વસ્તુઓ માટે છે. Money એક પ્રમાણ છે, એટલે 'How much' બોલો.",
+    "C": "Rupees ગણી શકાય, એટલે અહીં 'How many rupees' થાત."
+   }
+  },
+  "73": {
+   "why": "'Don't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: I don't have any money.",
+   "wrong": {
+    "A": "'some' positive વાક્યો માટે છે. 'Don't' પછી 'any' વાપરો.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે coins. Money ગણી ન શકાય."
+   }
+  },
+  "74": {
+   "why": "ભાવ પૂછવો હોય તો 'How much' બોલીએ છીએ: How much is this kurta?",
+   "wrong": {
+    "B": "'How many' વસ્તુઓ ગણવા માટે છે. ભાવ માટે 'How much' બોલો."
+   }
+  },
+  "75": {
+   "why": "Shops ગણી શકાય, અને 'a lot of' positive વાક્યોમાં ચાલે છે: 'a lot of shops'.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Shops ગણી શકાય.",
+    "B": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Shops એક-એક કરીને ગણાય છે."
+   }
+  },
+  "76": {
+   "why": "Jewellery એટલે rings, chains વગેરે બધું ભેગું. એ ગણી ન શકાય: 'some silver jewellery'.",
+   "wrong": {
+    "A": "'bought' બરાબર છે: કામ પૂરું થઈ ગયું છે. 'at' પહેલાંનો છેલ્લો word જુઓ.",
+    "B": "'some' positive વાક્યમાં બરાબર છે. 'Silver' પછીનો word જુઓ.",
+    "C": "'silver' બરાબર છે: એ કઈ જાતનું તે કહે છે. એના પછીનો word જુઓ."
+   }
+  },
+  "77": {
+   "why": "Coins ગણી શકાય, એટલે થોડા coins માટે 'a few coins'.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Coins ગણી શકાય.",
+    "B": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Coins એક-એક કરીને ગણાય છે."
+   }
+  },
+  "78": {
+   "why": "આ સવાલ છે, અને change (પાછા મળેલા પૈસા) ગણી ન શકાય, એટલે 'any' થી પૂછીએ છીએ: 'any change'?",
+   "wrong": {
+    "B": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Change, એટલે પાછા મળેલા પૈસા, ગણી ન શકાય.",
+    "C": "અહીં change એટલે પાછા મળેલા પૈસા. એ ગણી ન શકાય, એટલે એને 'a' ન લાગે."
+   }
+  },
+  "79": {
+   "why": "Money ગણી ન શકાય, એટલે 'not much money'. Ideas ગણી શકાય, અને positive વાક્યમાં 'a lot of' બેસે છે.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Money એક પ્રમાણ છે: 'not much money'.",
+    "C": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Ideas ગણી શકાય: 'a lot of ideas'."
+   }
+  },
+  "80": {
+   "why": "'How many' ગણી શકાય એવી વસ્તુઓની સંખ્યા પૂછે છે, જેમ કે packets.",
+   "wrong": {
+    "A": "ભાવ માટે એ 'How much?' પૂછત, 'How many?' નહીં.",
+    "B": "Oil ગણી ન શકાય, એટલે એ 'How much oil?' પૂછત."
+   }
+  },
+  "81": {
+   "why": "Water ગણી ન શકાય, અને આ positive વાક્ય છે, એટલે 'some water' બોલીએ છીએ.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. પાણી એક-એક કરીને ગણી ન શકાય.",
+    "B": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે glasses. પાણી એક પ્રમાણ છે."
+   }
+  },
+  "82": {
+   "why": "Push-ups ગણી શકાય (one push-up, ten push-ups), એટલે 'How many' પૂછીએ છીએ.",
+   "wrong": {
+    "B": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Push-ups ગણી શકાય."
+   }
+  },
+  "83": {
+   "why": "Sweets ગણી શકાય, એટલે 'not' વાળા વાક્યમાં 'many' વપરાય છે: 'not many sweets'.",
+   "wrong": {
+    "A": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Sweets ગણી શકાય.",
+    "B": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Sweets એક-એક કરીને ગણાય છે."
+   }
+  },
+  "84": {
+   "why": "Advice ગણી ન શકાય, એટલે એને 'an' ન લાગે. 'Some advice' કે 'a piece of advice' બોલો.",
+   "wrong": {
+    "A": "'doctor' બરાબર છે: 'advice' એમણે આપી. Advice પહેલાંનો word જુઓ.",
+    "B": "'gave' બરાબર છે: કામ પૂરું થઈ ગયું છે. 'Advice' પહેલાંનો word જુઓ.",
+    "D": "'sleep' બરાબર છે. 'Advice' પહેલાંનો નાનો word જુઓ."
+   }
+  },
+  "85": {
+   "why": "Honey ગણી ન શકાય, એટલે થોડા honey માટે 'a little honey'.",
+   "wrong": {
+    "A": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. Honey મપાય છે, ગણાતું નથી.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Honey એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "86": {
+   "why": "આ સવાલ છે, અને sugar ગણી ન શકાય, એટલે 'any' થી પૂછીએ છીએ: 'any sugar'?",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Sugar એક-એક કરીને ગણી ન શકાય.",
+    "B": "Sugar ગણી ન શકાય, એટલે એને 'a' ન લાગે. 'Any' થી પૂછો."
+   }
+  },
+  "87": {
+   "why": "Calories ગણી શકાય, એટલે 'How many' પૂછીએ છીએ, અને word ને '-s' લાગે: 'How many calories'.",
+   "wrong": {
+    "B": "'How much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Calories ગણી શકાય.",
+    "C": "'How many' પછી word ને '-s' જોઈએ, કારણ કે અર્થ એકથી વધારે છે: 'calories'."
+   }
+  },
+  "88": {
+   "why": "Hours ગણી શકાય, એટલે થોડા કલાક માટે 'a few hours', '-s' સાથે.",
+   "wrong": {
+    "A": "'a little' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Hours ગણી શકાય.",
+    "C": "'a few' એટલે એકથી વધારે, એટલે એના પછીના word ને '-s' જોઈએ: 'hours'."
+   }
+  },
+  "89": {
+   "why": "આ cows વિશેનું positive વાક્ય છે, એટલે 'some' વપરાય છે: 'some cows'.",
+   "wrong": {
+    "A": "'any' 'not' વાળાં વાક્યો અને સવાલો માટે છે. આ વાક્ય કહે છે કે એમની પાસે cows છે.",
+    "B": "'much' ન ગણી શકાય એવી વસ્તુઓ માટે છે. Cows ગણી શકાય."
+   }
+  },
+  "90": {
+   "why": "'Wasn't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: There wasn't any rain.",
+   "wrong": {
+    "A": "'some' positive વાક્યો માટે છે. 'Wasn't' સાથે 'any' બોલો.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે days. વરસાદ ગણી ન શકાય."
+   }
+  },
+  "91": {
+   "why": "Wheat kilo કે quintal માં મપાય છે, દાણે-દાણા ગણાતા નથી, એટલે 'How much' પૂછીએ છીએ.",
+   "wrong": {
+    "A": "'How many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે sacks. Wheat kilo માં મપાય છે."
+   }
+  },
+  "92": {
+   "why": "'Doesn't' થી આ 'not' વાળું વાક્ય બને છે, એટલે 'any' વપરાય છે: 'doesn't have any doctors'.",
+   "wrong": {
+    "A": "'doesn't' બરાબર છે: આપણું ગામ એક જગ્યા છે. 'Have' પછીનો word જુઓ.",
+    "B": "'have' 'doesn't' પછી બરાબર છે. પછીનો word જુઓ.",
+    "D": "'doctors' બરાબર છે: doctors આપણે ગણીએ છીએ. એની પહેલાંનો word જુઓ."
+   }
+  },
+  "93": {
+   "why": "Diesel ગણી ન શકાય, એટલે થોડા diesel માટે 'a little diesel'.",
+   "wrong": {
+    "B": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. Diesel litre માં મપાય છે.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Diesel એક-એક કરીને ગણી ન શકાય."
+   }
+  },
+  "94": {
+   "why": "સવાલમાં 'any' વપરાય છે, અને information ગણી ન શકાય, એટલે '-s' ન લાગે.",
+   "wrong": {
+    "A": "Information નું plural નથી હોતું. '-s' વગર 'any information' બોલો.",
+    "C": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે. Information ગણી ન શકાય."
+   }
+  },
+  "95": {
+   "why": "Water ગણી ન શકાય, એટલે એના પ્રમાણ સાથે 'not' હોય તો 'not much': Not much water.",
+   "wrong": {
+    "A": "'many' ગણી શકાય એવી વસ્તુઓ માટે છે, જેમ કે buckets. પાણી ગણી ન શકાય.",
+    "B": "'a few' ગણી શકાય એવી વસ્તુઓ માટે છે. પાણી એક પ્રમાણ છે."
+   }
+  },
+  "96": {
+   "why": "Milk litre માં મપાય છે, ગણાતું નથી, એટલે 'two milks' ન બોલી શકાય.",
+   "wrong": {
+    "B": "'goat' ગણી શકાય: one goat, two goats.",
+    "C": "'tractor' ગણી શકાય: one tractor, two tractors.",
+    "D": "'farmer' ગણી શકાય: one farmer, many farmers."
+   }
+  }
+ }
+}

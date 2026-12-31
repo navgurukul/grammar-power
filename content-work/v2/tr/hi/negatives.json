@@ -1,0 +1,851 @@
+{
+ "title": "नकारात्मक वाक्य",
+ "lesson": {
+  "1": "Negative sentence बताता है कि कोई बात सच नहीं है या हुई नहीं। अगर sentence में पहले से 'is', 'am', 'are', 'was', 'were', 'has', 'have', 'will', 'can' या 'should' जैसा helping word है, तो 'not' उसके ठीक बाद लगाइए: Arjun is not at home. We cannot come.",
+  "2": "अगर कोई helping word नहीं है, तो एक जोड़िए: अभी की बात और आदतों के लिए 'don't' ('I', 'you', 'we', 'they') या 'doesn't' ('he', 'she', 'it', एक व्यक्ति), और past के लिए 'didn't'. फिर verb का simple form ('go', 'eat', 'like'): She doesn't drink coffee. We didn't go.",
+  "3": "is, are, was, has, will, can के बाद not लगाइए (isn't, wasn't, hasn't, won't, can't): Arjun isn't at home today.",
+  "4": "don't, doesn't, didn't के बाद go, eat, like जैसा simple verb, बिना -s और बिना past form: Riya didn't come to school yesterday.",
+  "5": "बोलने और messages में दो words जुड़ जाते हैं: 'is not' बन जाता है 'isn't', 'do not' बन जाता है 'don't', 'will not' बन जाता है 'won't', 'cannot' बन जाता है 'can't'. 'I am' के साथ 'I'm not' बोलिए। 'amn't' जैसा कोई word नहीं होता।",
+  "6": "'Never' का मतलब है 'not ever' (कभी नहीं), इसलिए यह पहले से negative है। इसे action word से पहले, या 'has', 'have', 'is' या 'will' के बाद लगाइए: I never eat chips. We have never seen snow. एक sentence में सिर्फ़ एक 'not' वाला word.",
+  "7": "मैं मांस नहीं खाता।",
+  "8": "रिया कल स्कूल नहीं आई।",
+  "9": "दुकान रविवार को खुली नहीं होती।",
+  "10": "हमने कभी बर्फ़ नहीं देखी।",
+  "11": "सिर्फ़ एक 'not' वाला word लगाइए। 'Never', 'nothing' और 'nobody' पहले से negative हैं, इसलिए 'I never eat chips' बोलिए, 'I don't never eat chips' नहीं, और 'I didn't buy anything' बोलिए, 'I didn't buy nothing' नहीं।",
+  "12": "'didn't' के बाद past पहले ही दिख जाता है, इसलिए verb simple रहता है: 'She didn't go', 'She didn't went' नहीं। और 'hungry' जैसी feelings के लिए 'am not': 'I'm not hungry', 'I don't hungry' नहीं।"
+ },
+ "questions": {
+  "1": {
+   "why": "'I' के साथ आदत या feeling के लिए 'not' वाला word 'don't' है, फिर simple verb: I don't like.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' या एक व्यक्ति के लिए है। 'I' के साथ 'don't' लगाइए।",
+    "C": "'not' 'like' से पहले अकेला नहीं आ सकता। English में उससे पहले 'don't' चाहिए।",
+    "D": "'isn't' 'he', 'she' या 'it' के लिए है, और 'like' जैसे action word से पहले नहीं आता।"
+   }
+  },
+  "2": {
+   "why": "My sister एक व्यक्ति है ('she'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't drink'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' के लिए है। My sister 'she' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'isn't' 'drink' जैसे simple verb से पहले नहीं आता। आदत के लिए 'doesn't' लगाइए।",
+    "D": "'not' अकेला 'drink' से पहले नहीं आ सकता। 'doesn't' जोड़िए: 'doesn't drink'."
+   }
+  },
+  "3": {
+   "why": "'Yesterday' past है, इसलिए 'not' वाला word 'didn't' है, और verb simple रहता है: 'didn't go'.",
+   "wrong": {
+    "A": "'don't' अभी या आदतों की बात करता है। 'Yesterday' past है, इसलिए 'didn't' लगाइए।",
+    "B": "'doesn't' present में 'he', 'she', 'it' के लिए है। 'We' और 'yesterday' के साथ 'didn't'.",
+    "C": "'weren't' 'go' जैसे simple verb से पहले नहीं आता। Past में 'go' के साथ 'didn't' लगाइए।"
+   }
+  },
+  "4": {
+   "why": "'At home right now' में कोई action word नहीं है, इसलिए 'is' के बाद 'not' लगाते हैं: Arjun isn't at home.",
+   "wrong": {
+    "A": "'doesn't' के बाद action word चाहिए ('doesn't live')। यहाँ कोई नहीं है, इसलिए 'isn't' लगाइए।",
+    "C": "'don't' 'I', 'you', 'we', 'they' के लिए है, और इसके बाद action word चाहिए।",
+    "D": "'didn't' past की बात करता है। 'Right now' के लिए present चाहिए: 'isn't'."
+   }
+  },
+  "5": {
+   "why": "'doesn't' के बाद verb अपने simple form में आ जाता है, बिना '-s': 'doesn't live'.",
+   "wrong": {
+    "B": "'lives' में '-s' रह गया, पर 'doesn't' में पहले से है। 'doesn't live' बोलिए।",
+    "C": "'living' 'doesn't' के बाद नहीं आ सकता। Simple form लगाइए: 'live'.",
+    "D": "'lived' past form है। 'doesn't' के बाद simple form लगाइए: 'live'."
+   }
+  },
+  "6": {
+   "why": "'Yet' दिखाता है कि काम अभी तक नहीं हुआ, और 'they' के साथ 'have' आता है: they haven't finished.",
+   "wrong": {
+    "A": "'hasn't' 'he', 'she', 'it' के लिए है। 'They' के साथ 'haven't'.",
+    "B": "'didn't' के बाद simple form चाहिए ('didn't finish'), पर यहाँ finished है।",
+    "D": "'don't' के बाद simple form चाहिए, और 'finished' 'have' के साथ आता है: 'haven't finished'."
+   }
+  },
+  "7": {
+   "why": "'Never' का मतलब है 'not at any time' (कभी नहीं)। यह 'has' और 'been' के बीच आता है: has never been.",
+   "wrong": {
+    "B": "'no' किसी naming word से पहले आता है ('no money')। यह 'been' से पहले नहीं आ सकता।",
+    "C": "'nothing' का मतलब है 'not anything' (कुछ नहीं)। यह चीज़ है, समय नहीं, इसलिए 'never' लगाइए।",
+    "D": "'none' का मतलब है 'not one' ('none of us')। यह 'been' से पहले नहीं आ सकता।"
+   }
+  },
+  "8": {
+   "why": "'Tomorrow' future है, इसलिए 'not' वाला word 'won't' (will not) है, फिर simple verb: 'won't come'.",
+   "wrong": {
+    "A": "'don't' आदतों और अभी के लिए है। कल के plan के लिए 'won't' लगाइए।",
+    "C": "'didn't' past की बात करता है। 'Tomorrow' future है, इसलिए 'won't' लगाइए।",
+    "D": "'haven't' के बाद third form चाहिए ('haven't come'), और 'tomorrow' के लिए 'won't' चाहिए।"
+   }
+  },
+  "9": {
+   "why": "She एक व्यक्ति है, इसलिए 'doesn't' लगाते हैं, फिर बिना '-s' का simple verb: 'doesn't know'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' के लिए है। 'She' के साथ 'doesn't' लगाइए।",
+    "B": "'doesn't knows' में दो बार '-s' है। 'doesn't' के बाद simple form: 'know'.",
+    "D": "'not' अकेला 'know' से पहले नहीं आ सकता। पहले 'doesn't' लगाइए।"
+   }
+  },
+  "10": {
+   "why": "'Never' का मतलब पहले से 'not ever' है, इसलिए कोई और 'not' वाला word नहीं चाहिए: I never eat.",
+   "wrong": {
+    "A": "'don't never' में दो 'not' वाले words हैं। 'Never' अकेला काफ़ी है।",
+    "C": "'not never' में दो 'not' वाले words हैं, और 'not' यहाँ अकेला नहीं आ सकता।",
+    "D": "'never don't' में दो 'not' वाले words हैं। बस 'never eat' बोलिए।"
+   }
+  },
+  "11": {
+   "why": "'Didn't' पहले ही past दिखा देता है, इसलिए verb simple रहता है: Riya didn't go to the market.",
+   "wrong": {
+    "A": "'Riya' ठीक है: वह व्यक्ति है। 'didn't' के बाद वाला verb देखिए।",
+    "C": "'to' ठीक है: हम किसी जगह to जाते हैं। 'didn't' के बाद वाला verb देखिए।",
+    "D": "'market' ठीक है: यह जगह है। 'didn't' के बाद वाला verb देखिए।"
+   }
+  },
+  "12": {
+   "why": "'The students' मतलब एक से ज़्यादा ('they'), इसलिए 'not' वाला word 'don't' है: the students don't have.",
+   "wrong": {
+    "A": "'The' ठीक है: यह इन students की ओर इशारा करता है। 'not' वाला word देखिए।",
+    "C": "'have' 'not' वाले word के बाद सही है, बिना '-s'. उससे पहले वाला word देखिए।",
+    "D": "'today' ठीक है: यह समय बताता है। students के बाद वाला 'not' word देखिए।"
+   }
+  },
+  "13": {
+   "why": "'can't' के बाद verb simple form में रहता है, बिना '-s': Arjun can't play.",
+   "wrong": {
+    "A": "'Arjun' ठीक है: वह व्यक्ति है। 'can't' के बाद वाला verb देखिए।",
+    "B": "'can't' ठीक है: मतलब वह नहीं कर पाता। उसके बाद वाला verb देखिए।",
+    "D": "'guitar' ठीक है: यही वह बजाता है। 'can't' के बाद वाला verb देखिए।"
+   }
+  },
+  "14": {
+   "why": "'Went' past है, इसलिए negative में 'didn't' लगता है, और 'went' वापस simple form बन जाता है: 'didn't go'.",
+   "wrong": {
+    "A": "'not' verb से पहले अकेला नहीं आ सकता। 'didn't' लगाइए, फिर 'go'.",
+    "B": "'didn't went' में past दो बार दिख रहा है। 'didn't' के बाद 'go' लगाइए।",
+    "C": "'doesn't' present के लिए है, और 'went' के साथ नहीं आता। 'didn't go' बोलिए।"
+   }
+  },
+  "15": {
+   "why": "'Kabhi nahin aati' (कभी नहीं आती) एक आदत है। अकेला 'never' sentence को negative बना देता है, और 'she' के साथ verb पर '-s' लगता है: 'never comes'.",
+   "wrong": {
+    "A": "'doesn't never' में दो 'not' वाले words हैं। 'Never' काफ़ी है: she never comes.",
+    "B": "'come' पर '-s' नहीं है, पर she एक व्यक्ति है। 'never comes' बोलिए।",
+    "D": "'is' और 'comes' साथ नहीं आ सकते। बस she never comes बोलिए।"
+   }
+  },
+  "16": {
+   "why": "My grandmother एक व्यक्ति है ('she'), इसलिए आदत के लिए 'not' वाला word 'doesn't' है, फिर simple verb: 'eat'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। My grandmother 'she' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'isn't' 'eat' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "17": {
+   "why": "'Ready' दाल के बारे में बताता है; यह action word नहीं है। इसलिए 'is' के बाद 'not' लगाते हैं: the dal isn't ready.",
+   "wrong": {
+    "B": "'doesn't' के बाद action word चाहिए। 'Ready' दाल के बारे में बताता है, इसलिए 'isn't' लगाइए।",
+    "C": "'didn't' past की बात करता है और उसके बाद action word चाहिए। अभी के लिए 'isn't' लगाइए।"
+   }
+  },
+  "18": {
+   "why": "'Last night' past है, इसलिए 'not' वाला word 'didn't' है, और verb simple रहता है: 'didn't order'.",
+   "wrong": {
+    "B": "'don't' अभी या आदतों के लिए है। 'Last night' past है, इसलिए 'didn't' लगाइए।",
+    "C": "'weren't' 'order' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "19": {
+   "why": "'Didn't' पहले ही past दिखा देता है, इसलिए verb simple रहता है: Rahul didn't add salt.",
+   "wrong": {
+    "A": "'Rahul' ठीक है: वह खाना बना रहा है। 'didn't' के बाद वाला verb देखिए।",
+    "B": "'didn't' past के काम के लिए ठीक है। दिक्कत उसके बाद वाले verb में है।",
+    "D": "'rice' ठीक है: यही उसने बनाया। 'didn't' के बाद वाला verb देखिए।"
+   }
+  },
+  "20": {
+   "why": "'Hungry' बताता है कि मैं कैसा महसूस कर रहा हूँ; यह action नहीं है। इसलिए 'am' के साथ 'not': I'm not hungry.",
+   "wrong": {
+    "A": "'don't' के बाद action word चाहिए। 'Hungry' एक feeling है, इसलिए 'I'm not' बोलिए।",
+    "B": "'not' I के बाद अकेला नहीं आ सकता। इसे 'am' चाहिए: 'I'm not'.",
+    "C": "English में 'amn't' जैसा कोई word नहीं है। 'I'm not' या 'I am not' बोलिए।"
+   }
+  },
+  "21": {
+   "why": "Pressure cooker एक चीज़ है ('it'), और 'whistle' action word है, इसलिए 'doesn't whistle' लगाते हैं।",
+   "wrong": {
+    "A": "'isn't' 'whistle' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।",
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। Cooker 'it' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'not' अकेला 'whistle' से पहले नहीं आ सकता। उससे पहले 'doesn't' जोड़िए।"
+   }
+  },
+  "22": {
+   "why": "'Never' 'has' के साथ अब तक की पूरी ज़िंदगी को cover करता है: she has never tried dosa, एक बार भी नहीं।",
+   "wrong": {
+    "B": "'doesn't try' अभी की उसकी आदत बताता है, पूरी ज़िंदगी नहीं।",
+    "C": "'didn't try ... yesterday' सिर्फ़ एक दिन की बात है, पूरी ज़िंदगी की नहीं।"
+   }
+  },
+  "23": {
+   "why": "सिर्फ़ एक 'not' वाला word लगाइए। 'isn't' के बाद 'any' बोलिए: there isn't any milk.",
+   "wrong": {
+    "B": "'isn't no' में दो 'not' वाले words हैं। 'isn't' के बाद 'any' लगाइए।",
+    "C": "'is not milk' अधूरा लगता है। there isn't any milk बोलिए, या there is no milk."
+   }
+  },
+  "24": {
+   "why": "My phone एक चीज़ है ('it'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't charge'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। My phone 'it' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'isn't' 'charge' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "25": {
+   "why": "'Yesterday' past है, इसलिए 'not' वाला word 'didn't' है, और verb simple रहता है: 'didn't get'.",
+   "wrong": {
+    "B": "'don't' अभी या आदतों की बात करता है। 'Yesterday' past है, इसलिए 'didn't' लगाइए।",
+    "C": "'wasn't' 'get' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "26": {
+   "why": "Aarav एक व्यक्ति है ('he'), इसलिए आदत के लिए 'doesn't' लगाते हैं, फिर simple verb: 'doesn't use'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। Aarav 'he' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'not' अकेला 'use' से पहले नहीं आ सकता। इसे 'doesn't' चाहिए।"
+   }
+  },
+  "27": {
+   "why": "'Can' पहले से helping word है, इसलिए बस उसके साथ 'not' जोड़िए: 'can't run', simple verb के साथ।",
+   "wrong": {
+    "A": "'not' 'can' के बाद आता है, पहले नहीं: 'cannot' या 'can't'.",
+    "B": "'isn't' 'run' जैसे simple verb से पहले नहीं आता। 'can't' लगाइए।",
+    "C": "'can' के साथ कभी 'do' या 'does' नहीं आता। बस 'can't run' बोलिए।"
+   }
+  },
+  "28": {
+   "why": "'doesn't' के बाद verb का '-s' हट जाता है, क्योंकि 'doesn't' में पहले से है: 'doesn't understand'.",
+   "wrong": {
+    "A": "'robot' ठीक है: इसी की बात हो रही है। 'doesn't' के बाद वाला verb देखिए।",
+    "B": "'doesn't' एक robot के लिए सही है। दिक्कत उसके बाद वाले verb में है।",
+    "D": "'commands' ठीक है: यही robot सुनता है। 'understands' देखिए।"
+   }
+  },
+  "29": {
+   "why": "'Yet' दिखाता है कि काम अभी तक नहीं हुआ। 'haven't' के बाद third form लगाइए: 'haven't installed'.",
+   "wrong": {
+    "A": "'install' simple form है। 'haven't' के बाद third form लगाइए: 'installed'.",
+    "B": "'didn't installed' में past दो बार दिख रहा है। 'didn't' के बाद verb simple रहता है।",
+    "C": "'not' verb से पहले अकेला नहीं आ सकता। 'haven't installed' लगाइए।"
+   }
+  },
+  "30": {
+   "why": "'Till he was eighteen' past है, इसलिए 'didn't' लगाते हैं, और verb simple रहता है: 'didn't have'.",
+   "wrong": {
+    "A": "'didn't had' में past दो बार दिख रहा है। 'didn't' के बाद 'have' लगाइए।",
+    "B": "'wasn't' 'have' जैसे simple verb से पहले नहीं आता। 'didn't have' लगाइए।"
+   }
+  },
+  "31": {
+   "why": "Sentence में पहले से 'has' है, इसलिए बस उसके साथ 'not' जोड़िए: 'hasn't replied'. 'Replied' वैसा ही रहता है।",
+   "wrong": {
+    "A": "'didn't replied' में past दो बार दिख रहा है। और 'not' लेने के लिए 'has' पहले से है।",
+    "B": "'doesn't' 'replied' के साथ नहीं आता। यहाँ helping word 'has' है: 'hasn't replied'.",
+    "C": "'hasn't' के बाद third form लगाइए: 'replied', 'reply' नहीं।"
+   }
+  },
+  "32": {
+   "why": "'I' के साथ 'not' वाला word 'don't' है, फिर simple verb: I don't understand.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' के लिए है। 'I' के साथ 'don't' लगाइए।",
+    "C": "'am not' 'understand' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "33": {
+   "why": "'Nervous' बताता है कि उसे कैसा लगा, यह action नहीं है, और 'yesterday' past है, इसलिए 'wasn't' लगाते हैं।",
+   "wrong": {
+    "A": "'didn't' के बाद action word चाहिए। 'Nervous' एक feeling है, इसलिए 'wasn't' लगाइए।",
+    "B": "'isn't' अभी के लिए है। 'Yesterday' past है, इसलिए 'wasn't' लगाइए।"
+   }
+  },
+  "34": {
+   "why": "'Many companies' मतलब एक से ज़्यादा ('they'), इसलिए 'not' वाला word 'don't' है, फिर simple verb: 'hire'.",
+   "wrong": {
+    "B": "'doesn't' एक व्यक्ति या चीज़ के लिए है। Many companies एक से ज़्यादा हैं।",
+    "C": "'aren't' 'hire' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "35": {
+   "why": "Priya एक व्यक्ति है ('she'), इसलिए 'not' वाला word 'doesn't' है: Priya doesn't speak French.",
+   "wrong": {
+    "A": "'Priya' ठीक है: वह व्यक्ति है। उसके नाम के बाद वाला 'not' word देखिए।",
+    "C": "'speak' 'not' वाले word के बाद सही है, बिना '-s'. उससे पहले वाला word देखिए।",
+    "D": "'speaks' ठीक है: 'she' के साथ और बिना 'not' word के verb पर '-s' लगता है। पहले देखिए।"
+   }
+  },
+  "36": {
+   "why": "'Last week' past है, इसलिए 'not' वाला word 'didn't' है, फिर simple verb: 'didn't call'.",
+   "wrong": {
+    "A": "'doesn't' अभी या आदतों की बात करता है। 'Last week' past है, इसलिए 'didn't' लगाइए।",
+    "B": "'wasn't' 'call' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "37": {
+   "why": "'Will' पहले से helping word है, इसलिए उसके साथ 'not' जोड़िए: 'will not', या 'won't', फिर simple verb: 'give'.",
+   "wrong": {
+    "A": "'to' 'will not' के बाद नहीं आता। will not give up बोलिए।",
+    "B": "'will' के साथ कभी 'do' नहीं आता। 'will' के बाद 'not' लगाइए: 'won't'.",
+    "C": "English में 'willn't' जैसा कोई word नहीं है। 'Will not' छोटा होकर 'won't' बनता है।"
+   }
+  },
+  "38": {
+   "why": "'Never' का मतलब पहले से 'not ever' है, इसलिए कोई और 'not' वाला word नहीं चाहिए। 'have' के बाद third form: 'worked'.",
+   "wrong": {
+    "A": "'haven't never' में दो 'not' वाले words हैं। 'Never' अकेला काफ़ी है।",
+    "B": "'have never' के बाद third form लगाइए: 'worked', 'work' नहीं।",
+    "C": "'didn't never' में दो 'not' वाले words हैं। 'have never worked' बोलिए।"
+   }
+  },
+  "39": {
+   "why": "'Can't' का मतलब है नहीं कर सकते। यह दिखाता है कि आप चाहते हैं, पर कोई बात रोक रही है: I can't join.",
+   "wrong": {
+    "A": "'don't join' हर हफ़्ते की आदत जैसा लगता है, कर पाने की बात नहीं।",
+    "C": "'didn't join' past के किसी Monday की बात करता है, कर पाने की नहीं।"
+   }
+  },
+  "40": {
+   "why": "'Plants' मतलब एक से ज़्यादा ('they'), इसलिए 'not' वाला word 'don't' है, फिर simple verb: 'grow'.",
+   "wrong": {
+    "B": "'doesn't' एक चीज़ के लिए है। Plants एक से ज़्यादा हैं, इसलिए 'don't' लगाइए।",
+    "C": "'aren't' 'grow' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "41": {
+   "why": "The Moon एक चीज़ है ('it'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'have'.",
+   "wrong": {
+    "A": "'isn't' 'have' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।",
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। The Moon 'it' है, इसलिए 'doesn't' लगाइए।"
+   }
+  },
+  "42": {
+   "why": "'A planet' naming word है, action नहीं, इसलिए 'is' के बाद 'not' लगाते हैं: Pluto isn't a planet.",
+   "wrong": {
+    "A": "'doesn't' के बाद action word चाहिए। यहाँ 'is' चाहिए: 'isn't'.",
+    "C": "'not' Pluto के बाद अकेला नहीं आ सकता। इसे 'is' चाहिए: 'isn't'."
+   }
+  },
+  "43": {
+   "why": "'Didn't' पहले ही past दिखा देता है, इसलिए verb simple रहता है: the experiment didn't work.",
+   "wrong": {
+    "A": "'experiment' ठीक है: यही काम नहीं किया। 'didn't' के बाद वाला verb देखिए।",
+    "B": "'didn't' past की बात के लिए ठीक है। दिक्कत उसके बाद वाले verb में है।",
+    "D": "'wires' ठीक है: एक से ज़्यादा हैं, 'were' के साथ। 'didn't' के बाद वाला verb देखिए।"
+   }
+  },
+  "44": {
+   "why": "'Snakes' मतलब एक से ज़्यादा ('they'), और यहाँ 'have' main verb है, इसलिए 'don't have' लगाते हैं।",
+   "wrong": {
+    "A": "'doesn't' एक चीज़ के लिए है। Snakes एक से ज़्यादा हैं, इसलिए 'don't' लगाइए।",
+    "B": "'haven't have' में 'have' दो बार आ गया। यहाँ 'have' main verb है, इसलिए 'don't' लगाइए।",
+    "C": "'aren't' 'have' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "45": {
+   "why": "Sound एक चीज़ है ('it'), इसलिए 'doesn't' लगाते हैं, फिर बिना '-s' का simple verb: 'doesn't travel'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' के लिए है। Sound 'it' है, इसलिए 'doesn't' लगाइए।",
+    "B": "'not' अकेला 'travel' से पहले नहीं आ सकता। 'doesn't' लगाइए।",
+    "C": "'doesn't travels' में दो बार '-s' है। 'doesn't' के बाद 'travel' लगाइए।"
+   }
+  },
+  "46": {
+   "why": "'Yesterday' past है, और 'launch' action word है, इसलिए 'didn't' लगाते हैं, फिर simple verb: 'launch'.",
+   "wrong": {
+    "B": "'wasn't' 'launch' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।",
+    "C": "'hasn't' के बाद third form चाहिए ('hasn't launched'), और 'yesterday' के लिए 'didn't' चाहिए।"
+   }
+  },
+  "47": {
+   "why": "जो fact हमेशा सच हो उसके लिए present लगता है, और nail it है: an iron nail doesn't float.",
+   "wrong": {
+    "A": "'didn't float' past के एक समय की बात है, जैसे एक experiment.",
+    "B": "'isn't floating' अभी इस पल की बात है, general fact नहीं।"
+   }
+  },
+  "48": {
+   "why": "Our captain एक व्यक्ति है ('he'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't like'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' के लिए है। Our captain 'he' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'isn't' simple verb 'like' से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "49": {
+   "why": "'In the nets' में कोई action word नहीं है, players एक से ज़्यादा हैं, और बात past की है: 'weren't'.",
+   "wrong": {
+    "B": "'didn't' के बाद action word चाहिए ('didn't practise')। यहाँ कोई नहीं है।",
+    "C": "'doesn't' एक व्यक्ति के लिए और अभी के लिए है। Players कई हैं, और this morning past है।"
+   }
+  },
+  "50": {
+   "why": "'The 2023 World Cup' past में है, इसलिए 'didn't' लगाते हैं, फिर simple verb: 'didn't lose'.",
+   "wrong": {
+    "A": "'doesn't' अभी या आदतों की बात करता है। '2023' past है, इसलिए 'didn't' लगाइए।",
+    "B": "'wasn't' 'lose' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "51": {
+   "why": "Rahul एक व्यक्ति है ('he'), इसलिए helping word 'has' है: Rahul hasn't scored a fifty.",
+   "wrong": {
+    "A": "'Rahul' ठीक है: वह batter है। उसके नाम के बाद वाला helping word देखिए।",
+    "C": "'scored' 'has not' के बाद सही है: यह third form है। उससे पहले वाला word देखिए।",
+    "D": "'season' ठीक है: यह समय बताता है। Rahul के बाद वाला word देखिए।"
+   }
+  },
+  "52": {
+   "why": "'Tonight' आगे का समय है, और 'start' action word है, इसलिए 'won't' (will not) लगाते हैं, फिर 'start'.",
+   "wrong": {
+    "A": "'isn't' 'start' जैसे simple verb से पहले नहीं आता। 'won't' लगाइए।",
+    "B": "'not' अकेला 'start' से पहले नहीं आ सकता। 'won't' लगाइए।",
+    "C": "'don't' 'I', 'you', 'we', 'they' के लिए है। Match 'it' है, और 'tonight' के लिए 'won't' चाहिए।"
+   }
+  },
+  "53": {
+   "why": "'Didn't' पहले ही past दिखा देता है, इसलिए 'win' अपने simple form में रहता है: 'didn't win'.",
+   "wrong": {
+    "A": "'didn't won' में past दो बार दिख रहा है। 'didn't' के बाद 'win' लगाइए।",
+    "B": "'not' अकेला 'won' से पहले नहीं आ सकता। 'didn't win' लगाइए।",
+    "C": "'doesn't' present के लिए है, और 'won' के साथ नहीं आता। 'didn't win' लगाइए।"
+   }
+  },
+  "54": {
+   "why": "'Never' 'has' के साथ अब तक का पूरा career cover करता है: he has never taken a wicket.",
+   "wrong": {
+    "A": "'didn't take ... today' सिर्फ़ एक match की बात है, पूरे career की नहीं।",
+    "C": "'doesn't take many' मतलब वह थोड़े लेता है, यानी कुछ wickets तो लिए हैं।"
+   }
+  },
+  "55": {
+   "why": "सिर्फ़ एक 'not' वाला word लगाइए। 'isn't' के बाद 'anyone' बोलिए: there isn't anyone in the stands.",
+   "wrong": {
+    "A": "'isn't no one' में दो 'not' वाले words हैं। 'isn't' के बाद 'anyone' लगाइए।",
+    "B": "'There not' में 'is' छूट गया। there isn't anyone बोलिए।",
+    "C": "'no anyone' दो words को मिला देता है। there is no one बोलिए, या there isn't anyone."
+   }
+  },
+  "56": {
+   "why": "Sneha एक व्यक्ति है ('she'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't live'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। Sneha 'she' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'isn't' 'live' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "57": {
+   "why": "'Crowded' library के बारे में बताता है, action नहीं, और 'yesterday' past है, इसलिए 'wasn't' लगाते हैं।",
+   "wrong": {
+    "A": "'didn't' के बाद action word चाहिए। 'Crowded' library के बारे में बताता है, इसलिए 'wasn't' लगाइए।",
+    "B": "'weren't' एक से ज़्यादा के लिए है। Library एक जगह है, इसलिए 'wasn't' लगाइए।"
+   }
+  },
+  "58": {
+   "why": "'Yet' का मतलब है अब तक, और 'I' के साथ 'have' आता है: I haven't finished.",
+   "wrong": {
+    "A": "'hasn't' 'he', 'she', 'it' के लिए है। 'I' के साथ 'haven't' लगाइए।",
+    "C": "'don't' के बाद simple form चाहिए ('don't finish')। 'finished' और 'yet' के साथ 'haven't' लगाइए।"
+   }
+  },
+  "59": {
+   "why": "'My roommates' मतलब एक से ज़्यादा ('they'), इसलिए 'not' वाला word 'don't' है: they don't wake up.",
+   "wrong": {
+    "A": "'roommates' ठीक है: यही लोग हैं। इसके बाद वाला 'not' word देखिए।",
+    "C": "'wake' 'not' वाले word के बाद सही है, बिना '-s'. उससे पहले वाला word देखिए।",
+    "D": "'Sundays' ठीक है: यह समय बताता है। 'not' वाला word देखिए।"
+   }
+  },
+  "60": {
+   "why": "'Should' helping word है, इसलिए बस उसके बाद 'not' जोड़िए: 'shouldn't copy'.",
+   "wrong": {
+    "B": "'should' के साथ कभी 'do' नहीं आता। उसके बाद 'not' लगाइए: 'shouldn't'.",
+    "C": "'not' 'should' के बाद आता है, पहले नहीं: 'should not' या 'shouldn't'."
+   }
+  },
+  "61": {
+   "why": "Past के लिए 'didn't' लगाइए, और फिर simple verb: 'didn't attend'.",
+   "wrong": {
+    "A": "'not' verb से पहले अकेला नहीं आ सकता। 'didn't attend' लगाइए।",
+    "B": "'didn't attended' में past दो बार दिख रहा है। 'didn't' के बाद 'attend' लगाइए।"
+   }
+  },
+  "62": {
+   "why": "Sentence में 'are' है, इसलिए उसके बाद 'not' लगाइए: 'aren't'. 'Results' एक से ज़्यादा हैं।",
+   "wrong": {
+    "A": "'don't' के बाद action word चाहिए। 'Out' action word नहीं है, इसलिए 'aren't' लगाइए।",
+    "B": "'isn't' एक चीज़ के लिए है। Results एक से ज़्यादा हैं, इसलिए 'aren't' लगाइए।",
+    "C": "'not' results के बाद अकेला नहीं आ सकता। इसे 'are' चाहिए: 'aren't'."
+   }
+  },
+  "63": {
+   "why": "'Nobody' का मतलब पहले से 'not anybody' है, इसलिए verb positive रहता है: 'nobody came'.",
+   "wrong": {
+    "A": "'Nobody didn't' में दो 'not' वाले words हैं। 'Nobody' काफ़ी है: 'nobody came'.",
+    "B": "'not' 'nobody' के साथ दो 'not' वाले words बना देता है। 'nobody came' बोलिए।",
+    "C": "'don't' 'nobody' के साथ दूसरा 'not' जोड़ देता है। बस 'nobody came' बोलिए।"
+   }
+  },
+  "64": {
+   "why": "My manager एक व्यक्ति है, इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't reply'.",
+   "wrong": {
+    "A": "'isn't' 'reply' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।",
+    "C": "'don't' 'I', 'you', 'we', 'they' के लिए है। My manager एक व्यक्ति है, इसलिए 'doesn't' लगाइए।"
+   }
+  },
+  "65": {
+   "why": "'At my desk' में कोई action word नहीं है, और 'when the client called' past है, इसलिए I के साथ: 'wasn't'.",
+   "wrong": {
+    "B": "'didn't' के बाद action word चाहिए। यहाँ 'was' चाहिए: 'wasn't'.",
+    "C": "'weren't' 'you', 'we', 'they' के लिए है। 'I' के साथ 'wasn't' लगाइए।"
+   }
+  },
+  "66": {
+   "why": "'Working' '-ing' form है, इसलिए उससे पहले 'is' चाहिए: the printer isn't working.",
+   "wrong": {
+    "A": "'doesn't' के बाद simple form चाहिए ('doesn't work'), 'working' नहीं।",
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है, और 'working' से पहले नहीं आ सकता।"
+   }
+  },
+  "67": {
+   "why": "'don't' के बाद verb simple form में होता है: we don't have a meeting today.",
+   "wrong": {
+    "A": "'We' ठीक है: यह team है। 'don't' के बाद वाला verb देखिए।",
+    "B": "'don't' we के लिए सही है। दिक्कत उसके बाद वाले verb में है।",
+    "D": "'boss' ठीक है: यह बताता है कि छुट्टी पर कौन है। 'don't' के बाद वाला verb देखिए।"
+   }
+  },
+  "68": {
+   "why": "'Last month' past है, इसलिए 'not' वाला word 'didn't' है, फिर simple verb: 'didn't take'.",
+   "wrong": {
+    "A": "'hasn't' के बाद third form चाहिए ('hasn't taken'), और 'last month' के लिए 'didn't' चाहिए।",
+    "B": "'doesn't' अभी या आदतों की बात करता है। 'Last month' past है, इसलिए 'didn't' लगाइए।",
+    "C": "'wasn't' 'take' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "69": {
+   "why": "'Yet' का मतलब है अब तक, इसलिए 'hasn't' लगाते हैं, फिर 'come' का third form, जो 'come' ही है।",
+   "wrong": {
+    "A": "'came' past form है। 'hasn't' के बाद third form लगाइए: 'come'.",
+    "B": "'didn't came' में past दो बार दिख रहा है। 'Yet' के साथ 'hasn't come' बोलिए।",
+    "C": "'not' salary के बाद अकेला नहीं आ सकता। इसे 'hasn't' चाहिए: 'hasn't come'."
+   }
+  },
+  "70": {
+   "why": "'Since he joined' past को अभी से जोड़ता है, इसलिए 'has' के साथ 'not' लगाते हैं: 'hasn't been'.",
+   "wrong": {
+    "A": "'didn't' के बाद simple form चाहिए ('didn't go'), और 'since' के साथ 'hasn't' चाहिए।",
+    "B": "'doesn't' 'been' से पहले नहीं आ सकता। 'Since he joined' के साथ 'hasn't' चाहिए।",
+    "C": "'isn't' 'been' से पहले नहीं आ सकता। 'hasn't been' लगाइए।"
+   }
+  },
+  "71": {
+   "why": "'Doesn't take ... to work' office जाने का उसका रोज़ का तरीका बताता है, इसलिए यह आदत है।",
+   "wrong": {
+    "A": "'didn't take ... today' past के एक दिन की बात है, आदत नहीं।",
+    "C": "'isn't taking ... today' सिर्फ़ आज की बात है, उसकी आदत नहीं।"
+   }
+  },
+  "72": {
+   "why": "'My parents' मतलब दो लोग ('they'), इसलिए 'not' वाला word 'don't' है, फिर simple verb: 'watch'.",
+   "wrong": {
+    "B": "'doesn't' एक व्यक्ति के लिए है। My parents दो हैं, इसलिए 'don't' लगाइए।",
+    "C": "'aren't' 'watch' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "73": {
+   "why": "'Very good' songs के बारे में बताता है, action नहीं, और songs एक से ज़्यादा हैं: 'weren't'.",
+   "wrong": {
+    "A": "'didn't' के बाद action word चाहिए। यहाँ 'were' चाहिए: 'weren't'.",
+    "B": "'wasn't' एक चीज़ के लिए है। Songs एक से ज़्यादा हैं, इसलिए 'weren't' लगाइए।"
+   }
+  },
+  "74": {
+   "why": "'Yet' का मतलब है अब तक, इसलिए 'I' के साथ 'haven't' लगाते हैं, फिर third form: 'seen'.",
+   "wrong": {
+    "A": "'didn't seen' दो forms को मिला देता है। 'seen' और 'yet' के साथ 'haven't' लगाइए।",
+    "C": "'don't' 'seen' के साथ नहीं आता। 'Yet' के साथ 'haven't' लगाइए।"
+   }
+  },
+  "75": {
+   "why": "'doesn't' के बाद verb का '-s' हट जाता है: the singer doesn't sing old songs.",
+   "wrong": {
+    "A": "'singer' ठीक है: वह व्यक्ति है। 'doesn't' के बाद वाला verb देखिए।",
+    "B": "'doesn't' एक singer के लिए सही है। दिक्कत उसके बाद वाले verb में है।",
+    "D": "'concerts' ठीक है: यह बताता है कहाँ। 'doesn't' के बाद वाला verb देखिए।"
+   }
+  },
+  "76": {
+   "why": "'Last Friday' past है, इसलिए 'not' वाला word 'didn't' है, फिर simple verb: 'didn't get'.",
+   "wrong": {
+    "B": "'don't' अभी या आदतों की बात करता है। 'Last Friday' past है, इसलिए 'didn't' लगाइए।",
+    "C": "'weren't' 'get' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "77": {
+   "why": "'On that app' में कोई action word नहीं है, इसलिए 'is' के बाद 'not' लगाते हैं: the show isn't on that app.",
+   "wrong": {
+    "A": "'doesn't' के बाद action word चाहिए। यहाँ 'is' लगाइए: 'isn't'.",
+    "B": "'not' show के बाद अकेला नहीं आ सकता। इसे 'is' चाहिए: 'isn't'.",
+    "C": "'don't' 'I', 'you', 'we', 'they' के लिए है, और इसके बाद action word चाहिए।"
+   }
+  },
+  "78": {
+   "why": "'Never' action word से पहले आता है, और Raj एक व्यक्ति है, इसलिए verb पर '-s' रहता है: 'never watches'.",
+   "wrong": {
+    "A": "'never' action word से पहले आता है, बाद में नहीं: 'never watches'.",
+    "B": "'watch' पर यहाँ '-s' चाहिए, क्योंकि 'never', 'doesn't' नहीं है। Raj 'he' है: 'never watches'.",
+    "C": "'doesn't never' में दो 'not' वाले words हैं। अकेला 'never' काफ़ी है।"
+   }
+  },
+  "79": {
+   "why": "'The actors' मतलब एक से ज़्यादा, इसलिए past का 'not' वाला word 'weren't' है: the actors weren't happy.",
+   "wrong": {
+    "A": "'actors' ठीक है: यही लोग हैं। इसके बाद वाला word देखिए।",
+    "C": "'happy' ठीक है: यह बताता है उन्हें कैसा लगा। उससे पहले वाला word देखिए।",
+    "D": "'changes' ठीक है: इसी से वे परेशान थे। actors के बाद वाला word देखिए।"
+   }
+  },
+  "80": {
+   "why": "This train एक चीज़ है ('it'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't stop'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' के लिए है। Train 'it' है, इसलिए 'doesn't' लगाइए।",
+    "B": "'isn't' 'stop' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "81": {
+   "why": "'In Shimla' में कोई action word नहीं है, और past में 'we' के साथ 'were' आता है: we weren't in Shimla.",
+   "wrong": {
+    "A": "'didn't' के बाद action word चाहिए। यहाँ 'were' लगाइए: 'weren't'.",
+    "C": "'wasn't' 'I', 'he', 'she', 'it' के लिए है। 'We' के साथ 'weren't' लगाइए।"
+   }
+  },
+  "82": {
+   "why": "'Can' helping word है, इसलिए 'not' उसके ठीक बाद आता है: 'can't find'.",
+   "wrong": {
+    "B": "'can' के साथ कभी 'do' नहीं आता। बस 'can't find' बोलिए।",
+    "C": "'not' 'can' के बाद आता है, पहले नहीं: 'can't' या 'cannot'."
+   }
+  },
+  "83": {
+   "why": "'Didn't' पहले ही past दिखा देता है, इसलिए verb simple रहता है: the bus didn't stop.",
+   "wrong": {
+    "A": "'bus' ठीक है: इसी की बात हो रही है। 'didn't' के बाद वाला verb देखिए।",
+    "B": "'didn't' past की बात के लिए ठीक है। दिक्कत उसके बाद वाले verb में है।",
+    "D": "'walked' ठीक है: बिना 'not' word के past form सही है। पहले देखिए।"
+   }
+  },
+  "84": {
+   "why": "'Never' का मतलब है 'not at any time' (कभी नहीं)। यह 'have' और 'travelled' के बीच आता है: have never travelled.",
+   "wrong": {
+    "A": "'no' किसी naming word से पहले आता है ('no tickets')। यह 'travelled' से पहले नहीं आ सकता।",
+    "B": "'nothing' एक चीज़ है, समय नहीं। 'never' लगाइए।"
+   }
+  },
+  "85": {
+   "why": "'Hotels' मतलब एक से ज़्यादा, इसलिए हम बोलते हैं there aren't any hotels near the temple.",
+   "wrong": {
+    "A": "'isn't' एक चीज़ के लिए है। Hotels एक से ज़्यादा हैं, इसलिए 'aren't' लगाइए।",
+    "B": "'There don't have' दो तरीके मिला देता है। there aren't any hotels बोलिए।",
+    "C": "'There not' में 'are' छूट गया। there aren't बोलिए।"
+   }
+  },
+  "86": {
+   "why": "'Yet' का मतलब है अब तक, और Tenzin एक व्यक्ति है, इसलिए 'hasn't' लगाते हैं, फिर 'booked'.",
+   "wrong": {
+    "A": "'didn't booked' में past दो बार दिख रहा है। 'Yet' के साथ 'hasn't booked' लगाइए।",
+    "B": "'doesn't' 'booked' के साथ नहीं आता। 'Yet' के साथ 'hasn't' लगाइए।",
+    "C": "'haven't' 'I', 'you', 'we', 'they' के लिए है। Tenzin 'he' है, इसलिए 'hasn't' लगाइए।"
+   }
+  },
+  "87": {
+   "why": "Sentence में 'was' है, इसलिए उसके साथ 'not' जोड़िए: the flight wasn't on time.",
+   "wrong": {
+    "A": "'didn't' के बाद action word चाहिए। On time action word नहीं है, इसलिए 'wasn't' लगाइए।",
+    "C": "'weren't' एक से ज़्यादा के लिए है। Flight एक है, इसलिए 'wasn't' लगाइए।"
+   }
+  },
+  "88": {
+   "why": "'I' के साथ आदत के लिए 'not' वाला word 'don't' है, फिर simple verb: I don't carry.",
+   "wrong": {
+    "B": "'doesn't' 'he', 'she', 'it' के लिए है। 'I' के साथ 'don't' लगाइए।",
+    "C": "'am not' 'carry' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "89": {
+   "why": "'Yesterday' past है, इसलिए 'not' वाला word 'didn't' है, फिर simple verb: 'didn't give'.",
+   "wrong": {
+    "A": "'doesn't' अभी या आदतों की बात करता है। 'Yesterday' past है, इसलिए 'didn't' लगाइए।",
+    "B": "'wasn't' 'give' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।"
+   }
+  },
+  "90": {
+   "why": "'Expensive' shoes के बारे में बताता है, action नहीं, और shoes एक से ज़्यादा हैं: 'aren't'.",
+   "wrong": {
+    "A": "'don't' के बाद action word चाहिए। 'Expensive' shoes के बारे में बताता है, इसलिए 'aren't' लगाइए।",
+    "C": "'isn't' एक चीज़ के लिए है। These shoes एक से ज़्यादा हैं, इसलिए 'aren't' लगाइए।"
+   }
+  },
+  "91": {
+   "why": "My brother एक व्यक्ति है ('he'), इसलिए 'not' वाला word 'doesn't' है: he doesn't save any money.",
+   "wrong": {
+    "A": "'brother' ठीक है: वह व्यक्ति है। इसके बाद वाला 'not' word देखिए।",
+    "C": "'save' 'not' वाले word के बाद सही है, बिना '-s'. उससे पहले वाला word देखिए।",
+    "D": "'salary' ठीक है: पैसा यहीं से आता है। 'not' वाला word देखिए।"
+   }
+  },
+  "92": {
+   "why": "'Yet' का मतलब है अब तक, और Priya एक व्यक्ति है, इसलिए 'hasn't' लगाते हैं, फिर 'paid'.",
+   "wrong": {
+    "B": "'haven't' 'I', 'you', 'we', 'they' के लिए है। Priya 'she' है, इसलिए 'hasn't' लगाइए।",
+    "C": "'didn't paid' में past दो बार दिख रहा है। 'Yet' के साथ 'hasn't paid' लगाइए।"
+   }
+  },
+  "93": {
+   "why": "'No', money जैसे naming word से पहले आता है: I have no money. सिर्फ़ एक 'not' वाला word लगाइए।",
+   "wrong": {
+    "A": "'not' सीधे 'money' से पहले नहीं आ सकता। 'have no money' बोलिए, या 'don't have any money'.",
+    "B": "'don't have no' में दो 'not' वाले words हैं। एक लगाइए: I have no money.",
+    "C": "'haven't no' में दो 'not' वाले words हैं। I have no money बोलिए।"
+   }
+  },
+  "94": {
+   "why": "'Bought' past है, इसलिए 'didn't' लगाते हैं, और 'bought' वापस simple form बन जाता है: 'didn't buy'.",
+   "wrong": {
+    "A": "'didn't bought' में past दो बार दिख रहा है। 'didn't' के बाद 'buy' लगाइए।",
+    "B": "'doesn't' present के लिए है, और 'bought' के साथ नहीं आता।",
+    "C": "'not' अकेला 'bought' से पहले नहीं आ सकता। 'didn't buy' लगाइए।"
+   }
+  },
+  "95": {
+   "why": "Blank के बाद 'arrived' है, इसलिए 'has' चाहिए: the order hasn't arrived, यानी वह अभी तक नहीं आया।",
+   "wrong": {
+    "A": "'didn't arrived' में past दो बार दिख रहा है। 'arrived' के साथ 'hasn't' लगाइए।",
+    "B": "'isn't' 'arrived' से पहले नहीं आ सकता। 'hasn't arrived' लगाइए।"
+   }
+  },
+  "96": {
+   "why": "'Should' helping word है, इसलिए उसके ठीक बाद 'not' जोड़िए: children shouldn't drink.",
+   "wrong": {
+    "A": "'should' के साथ कभी 'do' नहीं आता। उसके बाद 'not' लगाइए: 'shouldn't'.",
+    "C": "'not' 'should' के बाद आता है, पहले नहीं: 'should not' या 'shouldn't'."
+   }
+  },
+  "97": {
+   "why": "My father एक व्यक्ति है ('he'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'doesn't eat'.",
+   "wrong": {
+    "B": "'don't' 'I', 'you', 'we', 'they' के लिए है। My father 'he' है, इसलिए 'doesn't' लगाइए।",
+    "C": "'isn't' 'eat' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "98": {
+   "why": "'Yesterday' past है, और यहाँ 'feel' action word है, इसलिए 'didn't' लगाते हैं, फिर 'feel'.",
+   "wrong": {
+    "A": "'wasn't' 'feel' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।",
+    "B": "'don't' अभी या आदतों की बात करता है। 'Yesterday' past है, इसलिए 'didn't' लगाइए।"
+   }
+  },
+  "99": {
+   "why": "'Agree' action word है, इसलिए 'not' वाला word 'don't' है, 'am' नहीं: I don't agree.",
+   "wrong": {
+    "A": "'am not' बताने वाले words के साथ आता है ('am not tired')। 'Agree' verb है: 'don't agree'.",
+    "B": "'not' अकेला 'agree' से पहले नहीं आ सकता। 'don't' लगाइए।",
+    "C": "'doesn't' 'he', 'she', 'it' के लिए है। 'I' के साथ 'don't' लगाइए।"
+   }
+  },
+  "100": {
+   "why": "'Since his exams started' past को अभी से जोड़ता है, इसलिए 'hasn't' लगाते हैं, फिर 'slept'.",
+   "wrong": {
+    "A": "'didn't slept' में past दो बार दिख रहा है, और 'since' के साथ 'hasn't' चाहिए।",
+    "C": "'doesn't' 'slept' के साथ नहीं आता। 'hasn't slept' लगाइए।"
+   }
+  },
+  "101": {
+   "why": "Yoga एक चीज़ है ('it'), इसलिए 'not' वाला word 'doesn't' है: yoga doesn't need costly equipment.",
+   "wrong": {
+    "A": "'Yoga' ठीक है: इसी की बात हो रही है। 'not' वाला word देखिए।",
+    "C": "'need' 'not' वाले word के बाद सही है, बिना '-s'. उससे पहले वाला word देखिए।",
+    "D": "'equipment' ठीक है: यही yoga को नहीं चाहिए। 'not' वाला word देखिए।"
+   }
+  },
+  "102": {
+   "why": "'Doesn't ... any more' का मतलब है पहले वह smoke करता था, पर अब यह उसकी आदत बिल्कुल नहीं है।",
+   "wrong": {
+    "B": "'didn't smoke yesterday' सिर्फ़ एक दिन की बात है; हो सकता है बाकी दिनों में करता हो।",
+    "C": "'isn't smoking right now' सिर्फ़ इस पल की बात है, उसकी आदत की नहीं।"
+   }
+  },
+  "103": {
+   "why": "You के साथ 'not' वाला word 'don't' है, और verb simple रहता है: 'you' don't need to run.",
+   "wrong": {
+    "A": "'don't' के बाद verb पर '-s' नहीं लगता: 'need', 'needs' नहीं।",
+    "B": "'not' अकेला 'need' से पहले नहीं आ सकता। 'don't' लगाइए।",
+    "C": "'aren't' 'need' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "104": {
+   "why": "Our village एक जगह है ('it'), इसलिए 'not' वाला word 'doesn't' है, फिर simple verb: 'have'.",
+   "wrong": {
+    "A": "'don't' 'I', 'you', 'we', 'they' के लिए है। Village 'it' है, इसलिए 'doesn't' लगाइए।",
+    "B": "'isn't' 'have' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "105": {
+   "why": "'Last year' past है, इसलिए 'not' वाला word 'didn't' है, फिर simple verb: 'didn't come'.",
+   "wrong": {
+    "A": "'weren't' 'come' जैसे simple verb से पहले नहीं आता। 'didn't' लगाइए।",
+    "C": "'don't' अभी या आदतों की बात करता है। 'Last year' past है, इसलिए 'didn't' लगाइए।"
+   }
+  },
+  "106": {
+   "why": "'In the shed' में कोई action word नहीं है, और cows एक से ज़्यादा हैं, इसलिए 'aren't' लगाते हैं।",
+   "wrong": {
+    "B": "'don't' के बाद action word चाहिए। यहाँ 'are' लगाइए: 'aren't'.",
+    "C": "'isn't' एक चीज़ के लिए है। Cows एक से ज़्यादा हैं, इसलिए 'aren't' लगाइए।"
+   }
+  },
+  "107": {
+   "why": "'can't' के बाद verb simple रहता है, बिना '-s': Ramesh can't drive the tractor.",
+   "wrong": {
+    "A": "'Ramesh' ठीक है: वह व्यक्ति है। 'can't' के बाद वाला verb देखिए।",
+    "B": "'can't' ठीक है: मतलब वह अभी चला नहीं पाता। उसके बाद वाला verb देखिए।",
+    "D": "'tractor' ठीक है: यही वह चलाता है। 'can't' के बाद वाला verb देखिए।"
+   }
+  },
+  "108": {
+   "why": "'For two months' अब तक, और blank के बाद 'rained', इसलिए 'hasn't' चाहिए: it hasn't rained.",
+   "wrong": {
+    "A": "'didn't rained' में past दो बार दिख रहा है। अब तक दो महीने के लिए 'hasn't' लगाइए।",
+    "B": "'doesn't' 'rained' के साथ नहीं आता। 'hasn't rained' लगाइए।",
+    "C": "'isn't' 'rained' के साथ नहीं आता। 'hasn't rained' लगाइए।"
+   }
+  },
+  "109": {
+   "why": "'No', water जैसे naming word से पहले आता है: there is no water. या बोलिए there isn't any water.",
+   "wrong": {
+    "A": "'not water' अधूरा लगता है। Naming word से पहले 'no' लगाइए: 'no water'.",
+    "B": "'isn't no' में दो 'not' वाले words हैं। there is no water बोलिए।"
+   }
+  },
+  "110": {
+   "why": "'Believe' action word है, इसलिए 'not' वाला word 'doesn't' है: Dadi doesn't believe in chemical fertilisers.",
+   "wrong": {
+    "A": "'Dadi' ठीक है: वह व्यक्ति हैं। उनके बाद वाला 'not' word देखिए।",
+    "C": "'believe' 'doesn't' जैसे 'not' वाले word के बाद सही है। उससे पहले वाला word देखिए।",
+    "D": "'fertilisers' ठीक है: यही उन्हें पसंद नहीं। 'not' वाला word देखिए।"
+   }
+  },
+  "111": {
+   "why": "'For another week' future की बात है, इसलिए 'not' वाला word 'won't' (will not) है, फिर 'come'.",
+   "wrong": {
+    "A": "'doesn't' आदतों और facts के लिए है। अगले हफ़्ते की बारिश future है, इसलिए 'won't' लगाइए।",
+    "C": "'isn't' 'come' जैसे simple verb से पहले नहीं आता। 'won't' लगाइए।"
+   }
+  }
+ }
+}

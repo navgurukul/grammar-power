@@ -1,0 +1,850 @@
+{
+ "title": "Sawaal banana (Questions)",
+ "lesson": {
+  "1": "Yes/no question se pata karte hain ki koi baat sach hai ya nahin. Iske liye helping verb ('am', 'is', 'are', 'was', 'were', 'can', 'will', 'has', 'have') ko aage le aao, person ya cheez se pehle: You are tired ban jaata hai Are you tired? Riya can swim ban jaata hai Can Riya swim?",
+  "2": "Pehle Are, Is, Was, Can ya Will, phir you, Riya ya the bus, phir ready, coming, swim jaise words: Can Riya swim?",
+  "3": "Agar helping verb nahin hai (I like, she plays, they went), to question 'Do' (I, you, we, they), 'Does' (he, she, it) ya 'Did' (past ke liye) se shuru karo. Inke baad verb wapas simple form mein aa jaata hai: Does she play? Did you go?",
+  "4": "Pehle Do, Does ya Did, phir you, she ya they, phir like, play, go jaisa simple form: Did you eat lunch?",
+  "5": "Jaankari poochhni ho to question word sabse pehle rakho, phir wahi order jo yes/no question mein hota hai: Where are you going? What did Riya buy? 'Who' insaan ke baare mein poochhta hai, 'where' jagah, 'when' time, 'why' reason, 'how much' daam ya maatra, 'how many' ginti.",
+  "6": "Pehle Where, What ya Why, phir do, does, did ya is, phir you ya Riya, phir live, buy, going: Where does Riya live?",
+  "7": "Jab 'who' ya 'what' khud kaam karne wala ho, to 'do', 'does' ya 'did' mat lagao. Normal sentence wala order rakho: Who made this kheer? What happened? (Who did make, What did happen nahin).",
+  "8": "Kya tum exam ke liye taiyaar ho?",
+  "9": "Kya Arjun cricket khelta hai?",
+  "10": "Tumhari metro kyun chhoot gayi?",
+  "11": "Yeh kitaab kitne ki hai?",
+  "12": "Yeh kheer kisne banayi?",
+  "13": "Hindi mein hum bas 'kya' jod dete hain aur order wahi rehta hai. English mein order badalta hai: 'You are coming?' ban jaata hai 'Are you coming?', aur 'Where you are going?' ban jaata hai 'Where are you going?'",
+  "14": "'do', 'does' ya 'did' ke baad verb par na '-s' lagta hai, na past form aata hai. 'Did you see?' bolo, 'Did you saw?' nahin, aur 'Does he work?' bolo, 'Does he works?' nahin."
+ },
+ "questions": {
+  "1": {
+   "why": "'you' ke saath, aur 'like' verb hai, isliye question 'Do' se shuru hota hai: Do you like?",
+   "wrong": {
+    "B": "'Does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Do' lagao.",
+    "C": "'Are' 'like' jaise simple verb ke saath nahin aata. 'Do' se poochho.",
+    "D": "'Is' 'he', 'she', 'it' ke liye hai, aur 'like' ke saath nahin aata. 'Do' lagao."
+   }
+  },
+  "2": {
+   "why": "'She' ek insaan hai, aur 'live' simple verb hai, isliye question 'Does' se shuru hota hai.",
+   "wrong": {
+    "A": "'Do' 'I', 'you', 'we', 'they' ke liye hai. 'She' ke saath 'Does' lagao.",
+    "C": "'Is' 'live' jaise simple verb ke saath nahin aata. 'Does' se poochho.",
+    "D": "'Are' 'you', 'we', 'they' ke liye hai, aur 'live' ke saath nahin aata."
+   }
+  },
+  "3": {
+   "why": "Yahan koi verb nahin hai, 'yesterday' past hai, aur 'they' ek se zyada hain, isliye 'Were' se poochhte hain.",
+   "wrong": {
+    "A": "'Did' ke baad 'they' ke saath 'go' jaisa verb chahiye. Yahan sirf 'at home' hai.",
+    "B": "'Was' 'I', 'he', 'she', 'it' ke liye hai. 'They' ek se zyada hain, isliye 'Were' lagao.",
+    "C": "'Are' abhi ke liye hai. 'Yesterday' past hai, isliye 'Were' lagao."
+   }
+  },
+  "4": {
+   "why": "'Last Sunday' past hai, isliye 'did' se poochhte hain, aur 'go' simple rehta hai: Where did you go?",
+   "wrong": {
+    "A": "'do' abhi ya aadat ke liye hai. 'Last Sunday' past hai, isliye 'did' lagao.",
+    "C": "'does' 'he', 'she', 'it' aur abhi ke liye hai. Past mein 'you' ke saath 'did' lagao.",
+    "D": "'were' 'go' jaise simple verb ke saath nahin aata. 'did' se poochho."
+   }
+  },
+  "5": {
+   "why": "'does' ke baad verb simple rehta hai, bina '-s': Does Arjun speak?",
+   "wrong": {
+    "B": "'speaks' mein ek extra '-s' hai. 'Does' mein -s pehle se hai, isliye 'speak' bolo.",
+    "C": "'spoke' past form hai. 'does' ke baad simple form lagao: 'speak'.",
+    "D": "'speaking' se pehle 'is' chahiye. 'does' ke baad simple form lagao."
+   }
+  },
+  "6": {
+   "why": "Tumhara favourite cricketer ek insaan hai, isliye 'Who' se poochhte hain.",
+   "wrong": {
+    "A": "'Where' jagah poochhta hai. Cricketer ek insaan hai.",
+    "B": "'When' time poochhta hai. Yahan hum insaan ke baare mein poochh rahe hain.",
+    "D": "'Why' reason poochhta hai. Yahan jaanna hai ki kaun sa insaan."
+   }
+  },
+  "7": {
+   "why": "Jawaab ek time hai ('at 6:30'), isliye 'When' se poochhte hain.",
+   "wrong": {
+    "A": "'Where' jagah poochhta hai, jaise platform. Jawaab ek time hai.",
+    "C": "'Who' insaan ke baare mein poochhta hai. Yahan jawaab ek time hai.",
+    "D": "'Which' ke baad koi cheez chahiye, jaise 'which train'. Jawaab ek time hai."
+   }
+  },
+  "8": {
+   "why": "Yahan daam poochh rahe hain, aur daam ke liye 'How much' bolte hain: How much does it cost?",
+   "wrong": {
+    "A": "'How many' ginne wali cheezon ke liye hai, jaise books. Daam ke liye 'How much' bolo.",
+    "C": "'How long' time poochhta hai, daam nahin.",
+    "D": "'How far' doori poochhta hai, daam nahin."
+   }
+  },
+  "9": {
+   "why": "Question mein 'are', 'you' se pehle aata hai, phir '-ing' wala word: Where are you going?",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English question mein 'are', 'you' se pehle aata hai.",
+    "B": "'are' end mein nahin aa sakta. Ise 'Where' ke turant baad, 'you' se pehle rakho.",
+    "C": "'going' 'you' ke baad aata hai, pehle nahin. Order hai 'Where', 'are', 'you', 'going'."
+   }
+  },
+  "10": {
+   "why": "Past ke liye Riya se pehle 'did' rakho, aur verb simple rehta hai: What did Riya buy?",
+   "wrong": {
+    "B": "'bought' se past do baar dikhta hai. 'did' ke baad simple form lagao: 'buy'.",
+    "C": "Yeh Hindi wala order hai. English mein Riya se pehle 'did' chahiye.",
+    "D": "'does' abhi ke liye hai, aur 'bought' past hai. 'did' ke saath 'buy' lagao."
+   }
+  },
+  "11": {
+   "why": "Question 'Does' se shuru hota hai, jismein '-s' pehle se hai, isliye verb simple rehta hai: 'work'.",
+   "wrong": {
+    "A": "'Does' your brother ke liye sahi hai, woh ek insaan hai. Uske baad wala verb dekho.",
+    "B": "'brother' theek hai: hum usi ke baare mein poochh rahe hain. 'works' ko check karo.",
+    "D": "'Delhi' theek hai: yeh jagah batata hai. 'works' ko dekho."
+   }
+  },
+  "12": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: Did you see?",
+   "wrong": {
+    "A": "'Did' past ke question ke liye sahi hai. Problem agle verb mein hai.",
+    "C": "'new' theek hai: yeh film ke baare mein batata hai. 'saw' ko dekho.",
+    "D": "'film' theek hai: yahi tumne dekhi. you ke baad wala verb check karo."
+   }
+  },
+  "13": {
+   "why": "Riya aur Arjun do log hain, isliye 'Do' se poochhte hain, aur verb par '-s' nahin lagta: 'live'.",
+   "wrong": {
+    "A": "'Do' do logon ke liye sahi hai. Unke naam ke baad wala verb dekho.",
+    "B": "'and' theek hai: yeh dono naam jodta hai. 'lives' ko check karo.",
+    "D": "'school' theek hai: yeh jagah batata hai. 'lives' ko dekho."
+   }
+  },
+  "14": {
+   "why": "Jawaab ek jagah batata hai, isliye 'Where' poochho, phir 'you' se pehle 'do', aur 'live' simple rehta hai.",
+   "wrong": {
+    "B": "Yeh Hindi wala order hai. English mein 'you' se pehle 'do' chahiye.",
+    "C": "'does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'do' lagao.",
+    "D": "'are' 'live' jaise simple verb ke saath nahin aata. 'do' lagao."
+   }
+  },
+  "15": {
+   "why": "'Khaya' past ki baat hai, isliye 'did' se poochhte hain, aur 'eat' simple rehta hai: What did you eat?",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Past ke liye English mein 'you' se pehle 'did' chahiye.",
+    "C": "'did' ke saath 'ate' se past do baar dikhta hai. 'did' ke baad 'eat' lagao.",
+    "D": "'do you eat' abhi ki aadat poochhta hai. 'Khaya' past ki baat hai."
+   }
+  },
+  "16": {
+   "why": "Your mother ek insaan ('she') hai, aur 'make' simple verb hai, isliye question 'Does' se shuru hota hai.",
+   "wrong": {
+    "A": "'Do' 'I', 'you', 'we', 'they' ke liye hai. Your mother 'she' hai, isliye 'Does' lagao.",
+    "B": "'Is' 'make' jaise simple verb ke saath nahin aata. 'Does' se poochho."
+   }
+  },
+  "17": {
+   "why": "Yahan koi verb nahin, sirf 'ready' hai, aur chai ek cheez hai, isliye 'Is' se poochhte hain.",
+   "wrong": {
+    "A": "'Does' ke baad 'make' ya 'taste' jaisa verb chahiye. Yahan sirf 'ready' hai.",
+    "B": "'Are' 'you', 'we', 'they' ya bahut saari cheezon ke liye hai. Chai ek cheez hai."
+   }
+  },
+  "18": {
+   "why": "Jawaab ek jagah hai ('in the blue box'), isliye 'Where' se poochhte hain.",
+   "wrong": {
+    "B": "'Who' insaan ke baare mein poochhta hai. Yahan jawaab ek jagah hai.",
+    "C": "'When' time poochhta hai. 'In the blue box' ek jagah hai."
+   }
+  },
+  "19": {
+   "why": "Onions gine ja sakte hain (one onion, two onions), isliye 'How many' poochhte hain.",
+   "wrong": {
+    "B": "'How much' un cheezon ke liye hai jo ek-ek karke nahin ginte, jaise oil. Onions gine jaate hain.",
+    "C": "'How long' time poochhta hai, jaise kitni der pakega. Yahan onions gin rahe hain."
+   }
+  },
+  "20": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai, aur 'did' 'you' se pehle aata hai: Did you add?",
+   "wrong": {
+    "A": "'added' se past do baar dikhta hai. 'did' ke baad simple form lagao: 'add'.",
+    "B": "'adding' se pehle 'is' ya 'are' chahiye. 'did' ke baad simple form lagao: 'add'.",
+    "C": "'Do' abhi ke liye hai, aur 'added' past hai. Past ke liye 'did' ke saath 'add' lagao."
+   }
+  },
+  "21": {
+   "why": "Question 'Does' se shuru hota hai, jismein '-s' pehle se hai, isliye verb simple rehta hai: 'cook'.",
+   "wrong": {
+    "A": "'Does' Imran ke liye sahi hai, woh ek insaan hai. Uske naam ke baad wala verb dekho.",
+    "B": "'Imran' theek hai: hum usi ke baare mein poochh rahe hain. 'cooks' ko check karo.",
+    "D": "'function' theek hai: yeh batata hai ki woh kab banata hai. 'cooks' ko dekho."
+   }
+  },
+  "22": {
+   "why": "'Who' yahan cook ke baare mein poochhta hai, jo kaam kar raha hai, isliye 'did' nahin lagta. Bas past form lagao: 'made'.",
+   "wrong": {
+    "A": "'did made' se past do baar dikhta hai. Aur yahan 'who' hi cook hai, kaam karne wala, isliye 'did' nahin.",
+    "B": "'make' se past nahin dikhta, par jawaab ka 'did' past dikhata hai. Past form lagao: 'made'."
+   }
+  },
+  "23": {
+   "why": "Jawaab ek time batata hai, isliye 'What time' poochho, phir 'you' se pehle 'do', aur 'cook' simple rehta hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein 'you' se pehle 'do' chahiye.",
+    "B": "'do' ke baad verb simple rehta hai: 'cook', 'cooking' nahin.",
+    "C": "'are' 'cook' jaise simple verb ke saath nahin aata. Aadat ke liye 'do' lagta hai."
+   }
+  },
+  "24": {
+   "why": "'you' ke saath, aur 'use' verb hai, isliye question 'Do' se shuru hota hai.",
+   "wrong": {
+    "A": "'Does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Do' lagao.",
+    "C": "'Are' 'use' jaise simple verb ke saath nahin aata. 'Do' se poochho."
+   }
+  },
+  "25": {
+   "why": "'Working' ek '-ing' wala word hai, aur laptop ek cheez hai, isliye question 'Is' se shuru hota hai.",
+   "wrong": {
+    "B": "'Does' simple verb ke saath aata hai (Does it work?). 'Working' ke saath 'Is' lagao.",
+    "C": "'Do' 'I', 'you', 'we', 'they' aur simple verb ke liye hai. Yahan 'working' hai."
+   }
+  },
+  "26": {
+   "why": "Bahut saare apps mein se ek chun rahe hain, aur blank ke turant baad 'app' hai, isliye 'Which app' poochhte hain.",
+   "wrong": {
+    "B": "'Who' insaan ke baare mein poochhta hai. App ek cheez hai.",
+    "C": "'Where' jagah poochhta hai, aur yeh 'app' se theek pehle nahin aa sakta."
+   }
+  },
+  "27": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'fix'.",
+   "wrong": {
+    "A": "'Did' sahi hai: 'yesterday' past hai. Problem agle verb mein hai.",
+    "B": "'brother' theek hai: hum usi ke baare mein poochh rahe hain. 'fixed' ko dekho.",
+    "D": "'yesterday' theek hai: yeh past dikhata hai, jo 'did' pehle hi dikha raha hai. 'fixed' check karo."
+   }
+  },
+  "28": {
+   "why": "'How' ke baad 'this robot' se pehle 'does' rakho, aur verb simple rehta hai: 'know'.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein 'this robot' se pehle 'does' chahiye.",
+    "B": "'does' ke baad verb ka '-s' hat jaata hai: 'know', 'knows' nahin.",
+    "C": "'do' 'I', 'you', 'we', 'they' ke liye hai. This robot 'it' hai, isliye 'does' lagao."
+   }
+  },
+  "29": {
+   "why": "Jawaab karne ka tareeka batata hai (click 'Forgot password'), isliye 'How' se poochhte hain.",
+   "wrong": {
+    "A": "'Why' reason poochhta hai. Yahan jawaab karne ka tareeka hai.",
+    "C": "'Who' insaan ke baare mein poochhta hai. Jawaab karne ka tareeka batata hai."
+   }
+  },
+  "30": {
+   "why": "'Who' yahan bhejne wale ke baare mein poochhta hai, jo kaam kar raha hai, isliye 'did' nahin lagta. Bas past form lagao: 'sent'.",
+   "wrong": {
+    "B": "'did sent' se past do baar dikhta hai. Aur yahan 'who' hi bhejne wala hai, isliye 'did' nahin.",
+    "C": "'send' se past nahin dikhta, par jawaab ka 'did' past dikhata hai. Past form lagao: 'sent'."
+   }
+  },
+  "31": {
+   "why": "Yahan 'what' matlab poochh raha hai, kaam karne wala nahin hai, isliye 'AI' se pehle 'does' aata hai, aur 'mean' simple rehta hai.",
+   "wrong": {
+    "A": "Yahan 'what' kaam karne wala nahin hai: yeh matlab hai. Isliye English mein 'AI' se pehle 'does' chahiye.",
+    "B": "'does' ke baad verb ka '-s' hat jaata hai: 'mean', 'means' nahin.",
+    "C": "'is' 'mean' jaise simple verb ke saath nahin aata. 'does' se poochho."
+   }
+  },
+  "32": {
+   "why": "Yahan koi verb nahin, sirf 'free' hai, aur 'you' ke saath 'Are' lagta hai.",
+   "wrong": {
+    "A": "'Do' ke baad 'you' ke saath 'come' ya 'have' jaisa verb chahiye. Yahan sirf 'free' hai.",
+    "B": "'Is' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Are' lagao."
+   }
+  },
+  "33": {
+   "why": "'you' ke saath, aur 'have' verb hai, isliye question 'Do' se shuru hota hai.",
+   "wrong": {
+    "A": "'Are' 'have' jaise simple verb ke saath nahin aata. 'Do' se poochho.",
+    "C": "'Does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Do' lagao."
+   }
+  },
+  "34": {
+   "why": "Jawaab ek reason deta hai ('I want to grow in sales'), isliye 'Why' se poochhte hain.",
+   "wrong": {
+    "A": "'Where' jagah poochhta hai. Yahan jawaab ek reason hai.",
+    "C": "'When' time poochhta hai. Jawaab ek reason deta hai."
+   }
+  },
+  "35": {
+   "why": "Jawaab kitne samay tak hai ('for three years'), isliye 'How long' poochhte hain.",
+   "wrong": {
+    "A": "'How much' maatra ya daam poochhta hai, kitna samay nahin.",
+    "B": "'How many' ke baad ginne wali cheez chahiye, jaise 'how many years'."
+   }
+  },
+  "36": {
+   "why": "Question mein pehle se 'does' hai, jismein '-s' hai, isliye verb simple rehta hai: 'want'.",
+   "wrong": {
+    "A": "'Why' theek hai: yeh uska reason poochhta hai. Ananya ke baad wala verb dekho.",
+    "B": "'does' Ananya ke liye sahi hai, woh ek insaan hai. Problem uske baad wale '-s' mein hai.",
+    "D": "'current' theek hai: yeh batata hai kaun si job. 'wants' ko check karo."
+   }
+  },
+  "37": {
+   "why": "'Strengths' matlab ek se zyada, isliye 'are' lagta hai, aur 'are' 'your strengths' se pehle aata hai.",
+   "wrong": {
+    "B": "Yeh Hindi wala order hai. Question mein 'are', 'your strengths' se pehle aata hai.",
+    "C": "'is' ek cheez ke liye hai. 'Strengths' ek se zyada hain, isliye 'are' lagao."
+   }
+  },
+  "38": {
+   "why": "Jawaab past ki baat hai, isliye 'How did you' poochho, phir simple form: 'hear'.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Past ke liye English mein 'you' se pehle 'did' chahiye.",
+    "B": "'did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'hear'.",
+    "C": "'do' abhi ke liye hai, aur 'heard' past hai. Past ke liye 'did' ke saath 'hear' lagao."
+   }
+  },
+  "39": {
+   "why": "'Who' yahan call karne wale ke baare mein poochhta hai, jo kaam kar raha hai, isliye 'did' nahin lagta. Bas past form lagao: 'called'.",
+   "wrong": {
+    "B": "'did called' se past do baar dikhta hai. Aur yahan 'who' hi call karne wala hai, isliye 'did' nahin.",
+    "C": "'does call' abhi ki baat karta hai, par jawaab ka 'did' past dikhata hai."
+   }
+  },
+  "40": {
+   "why": "Plants ek se zyada hain ('they'), aur 'need' simple verb hai, isliye 'Do' se poochhte hain.",
+   "wrong": {
+    "A": "'Does' ek cheez ke liye hai. Plants ek se zyada hain, isliye 'Do' lagao.",
+    "C": "'Are' 'need' jaise simple verb ke saath nahin aata. 'Do' se poochho."
+   }
+  },
+  "41": {
+   "why": "Yahan koi verb nahin, sirf 'bigger' hai, aur Moon ek cheez hai, isliye 'Is' se poochhte hain.",
+   "wrong": {
+    "A": "'Does' ke baad the Moon ke saath koi verb chahiye. Yahan sirf 'bigger' hai.",
+    "C": "'Are' ek se zyada cheezon ke liye hai. Moon ek hai, isliye 'Is' lagao."
+   }
+  },
+  "42": {
+   "why": "Jawaab ek time hai ('in July 2023'), isliye 'When' se poochhte hain.",
+   "wrong": {
+    "A": "'Where' jagah poochhta hai, jaise Sriharikota. Jawaab ek time hai.",
+    "B": "'Who' insaan ke baare mein poochhta hai. Yahan jawaab ek time hai."
+   }
+  },
+  "43": {
+   "why": "Bones gini ja sakti hain, aur jawaab ek number hai, isliye 'How many' poochhte hain.",
+   "wrong": {
+    "B": "'How much' un cheezon ke liye hai jo ek-ek karke nahin ginte, jaise water. Bones gini jaati hain.",
+    "C": "'How long' time ya lambai poochhta hai, cheezon ki ginti nahin."
+   }
+  },
+  "44": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'find'.",
+   "wrong": {
+    "A": "'Did' past ke question ke liye sahi hai. Agla verb dekho.",
+    "B": "'scientists' theek hai: hum unhi ke baare mein poochh rahe hain. 'found' ko check karo.",
+    "D": "'Moon' theek hai: yeh jagah batata hai. 'found' ko dekho."
+   }
+  },
+  "45": {
+   "why": "Ice ek cheez ('it') hai, isliye 'Why' ke baad 'ice' se pehle 'does' rakho, aur 'float' simple rehta hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein 'ice' se pehle 'does' chahiye.",
+    "B": "'does' ke baad verb ka '-s' hat jaata hai: 'float', 'floats' nahin.",
+    "C": "'do' 'I', 'you', 'we', 'they' ke liye hai. Ice 'it' hai, isliye 'does' lagao."
+   }
+  },
+  "46": {
+   "why": "Jawaab ek doori hai ('150 million kilometres'), isliye 'How far' poochhte hain.",
+   "wrong": {
+    "B": "'How long' time poochhta hai, jaise trip mein kitna time lagta hai. Jawaab ek doori hai.",
+    "C": "'How much' maatra ya daam poochhta hai, doori nahin."
+   }
+  },
+  "47": {
+   "why": "'does' ke baad verb simple rehta hai, isliye 'has' wapas 'have' ban jaata hai: does it have.",
+   "wrong": {
+    "A": "'many' sahi hai: planets gine ja sakte hain. Aakhri verb dekho.",
+    "B": "'planets' theek hai: 'How many' ke baad ek se zyada. 'has' ko check karo.",
+    "C": "'does' our solar system ke liye sahi hai, woh ek cheez hai. Problem 'has' mein hai."
+   }
+  },
+  "48": {
+   "why": "2011 past mein hai, aur 'win' simple verb hai, isliye 'Did' se poochhte hain.",
+   "wrong": {
+    "A": "'Does' abhi ya aadat ke liye hai. 2011 past hai, isliye 'Did' lagao.",
+    "C": "'Was' 'win' jaise simple verb ke saath nahin aata. Past ke liye 'Did' se poochho."
+   }
+  },
+  "49": {
+   "why": "Yahan koi verb nahin hai, aur players ek se zyada hain, isliye 'Are' se poochhte hain.",
+   "wrong": {
+    "A": "'Is' ek insaan ya cheez ke liye hai. Players ek se zyada hain, isliye 'Are' lagao.",
+    "C": "'Do' ke baad the players ke saath koi verb chahiye. Yahan koi verb nahin hai."
+   }
+  },
+  "50": {
+   "why": "Jawaab ek insaan hai (Harpreet), isliye 'Who' se poochhte hain.",
+   "wrong": {
+    "A": "'Whose' poochhta hai ki cheez kiski hai, jaise 'whose bat'. Yahan insaan chahiye.",
+    "B": "'Where' jagah poochhta hai. Jawaab ek insaan hai."
+   }
+  },
+  "51": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'give'.",
+   "wrong": {
+    "A": "'Why' theek hai: yeh reason poochhta hai. umpire ke baad wala verb dekho.",
+    "B": "'did' past ke question ke liye sahi hai. Problem agle verb mein hai.",
+    "D": "'out' theek hai: yeh batata hai ki umpire ne kya faisla diya. 'gave' ko check karo."
+   }
+  },
+  "52": {
+   "why": "Jawaab batata hai kitni baar ('four times a week'), isliye 'How often' poochhte hain.",
+   "wrong": {
+    "B": "'How much' maatra ya daam poochhta hai, kitni baar nahin.",
+    "C": "'How long' time poochhta hai, jaise two hours. 'Four times a week' 'How often' ka jawaab hai."
+   }
+  },
+  "53": {
+   "why": "Yahan 'which team' hi kaam karne wala hai, isliye 'did' nahin lagta. 'Last year' past hai, isliye 'won' lagta hai.",
+   "wrong": {
+    "A": "'winned' koi word nahin hai. 'Win' ka past form alag hai: 'won'.",
+    "B": "'did won' se past do baar dikhta hai. Aur yahan 'which team' hi kaam karne wala hai, isliye 'did' nahin.",
+    "C": "'wins' abhi ya aadat ki baat karta hai, par 'last year' past hai."
+   }
+  },
+  "54": {
+   "why": "Hum bowler ke baare mein poochh rahe hain, jo kaam karne wala hai, isliye 'Who' pehle aata hai, past form ke saath, bina 'did': 'bowled'.",
+   "wrong": {
+    "A": "'did bowled' se past do baar dikhta hai. 'Who' kaam karne wala hai, isliye bas 'bowled' lagao.",
+    "B": "'bowl' simple form hai, par jawaab past mein hai: 'bowled'.",
+    "C": "'Whom' us insaan ke liye hai jiske saath kuch hota hai. Bowler kaam karne wala hai: 'Who'."
+   }
+  },
+  "55": {
+   "why": "Kabir and his brother do log hain ('they'), isliye question 'Do' se shuru hota hai, 'Does' se nahin.",
+   "wrong": {
+    "B": "'brother' theek hai: woh doosra insaan hai. Pehla word dekho, jo do logon se match hona chahiye.",
+    "C": "'play' sahi hai: 'Do' ya 'Does' ke baad '-s' nahin lagta. Pehla word dekho.",
+    "D": "'Sundays' theek hai: yeh batata hai ki woh kab khelte hain. Pehla word check karo."
+   }
+  },
+  "56": {
+   "why": "Yahan koi verb nahin hai, aur Priya aur Ravi do log hain, isliye 'Are' se poochhte hain.",
+   "wrong": {
+    "A": "'Is' ek insaan ke liye hai. Priya aur Ravi do hain, isliye 'Are' lagao.",
+    "C": "'Do' ke baad naamon ke saath koi verb chahiye. Yahan koi verb nahin hai."
+   }
+  },
+  "57": {
+   "why": "'Last week' past hai, aur 'go' simple verb hai, isliye 'Did' se poochhte hain.",
+   "wrong": {
+    "A": "'Do' abhi ya aadat ke liye hai. 'Last week' past hai, isliye 'Did' lagao.",
+    "C": "'Were' 'go' jaise simple verb ke saath nahin aata. 'Did' se poochho."
+   }
+  },
+  "58": {
+   "why": "Jawaab ek jagah hai ('next to the library'), isliye 'Where' se poochhte hain.",
+   "wrong": {
+    "A": "'When' time poochhta hai. 'Next to the library' ek jagah hai.",
+    "B": "'What' kisi cheez ke baare mein poochhta hai. 'Next to the library' ek jagah hai."
+   }
+  },
+  "59": {
+   "why": "Exam ek cheez ('it') hai, aur 'start' simple verb hai, isliye 'does' se poochhte hain.",
+   "wrong": {
+    "B": "'do' 'I', 'you', 'we', 'they' ke liye hai. Exam 'it' hai, isliye 'does' lagao.",
+    "C": "'is' 'start' jaise simple verb ke saath nahin aata. 'does' se poochho."
+   }
+  },
+  "60": {
+   "why": "Your roommates ek se zyada hain ('they'), isliye question mein 'do' chahiye, 'does' nahin.",
+   "wrong": {
+    "B": "'roommates' theek hai: ek se zyada, aur 'their' isse match karta hai. 'Where' ke baad wala word dekho.",
+    "C": "'keep' sahi hai: 'do' ya 'does' ke baad '-s' nahin lagta. 'your' se pehle wala word dekho.",
+    "D": "'their' theek hai: yeh 'roommates' se match karta hai. 'Where' ke baad wala word check karo."
+   }
+  },
+  "61": {
+   "why": "'Who' pehle aata hai, phir 'is', kyunki your favourite teacher ek insaan hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Question mein 'is', 'Who' ke turant baad aata hai.",
+    "C": "'are' ek se zyada ke liye hai. Your favourite teacher ek insaan hai: 'is'."
+   }
+  },
+  "62": {
+   "why": "Jawaab ek din hai (Friday), isliye 'When' poochho, phir 'the project' se pehle 'is'.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Question mein 'is', 'the project' se pehle aata hai.",
+    "B": "'due' verb nahin hai, isliye 'does' nahin lagta. 'is' lagao.",
+    "C": "'Where' jagah poochhta hai. Yahan jawaab ek din hai."
+   }
+  },
+  "63": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'study'.",
+   "wrong": {
+    "A": "'did' past ke question ke liye sahi hai. Agla verb dekho.",
+    "B": "'Fatima' theek hai: woh un logon mein se ek hai jinke baare mein poochh rahe hain. 'studied' ko check karo.",
+    "D": "'test' theek hai: yeh batata hai ki kis cheez ke liye padhai ki. 'studied' ko dekho."
+   }
+  },
+  "64": {
+   "why": "Koi kar sakta hai ya nahin, yeh poochhne ke liye 'you' se pehle 'can' rakho, aur 'join' simple rehta hai.",
+   "wrong": {
+    "B": "'Does' 'he', 'she', 'it' ke liye hai. Yeh 'you' ke saath nahin aata.",
+    "C": "'Are' 'join' jaise simple verb ke saath nahin aata."
+   }
+  },
+  "65": {
+   "why": "Yahan koi verb nahin hai, aur meeting ek cheez hai, isliye 'Is' se poochhte hain.",
+   "wrong": {
+    "A": "'Does' ke baad the meeting ke saath koi verb chahiye. Yahan koi verb nahin hai.",
+    "C": "'Are' ek se zyada cheezon ke liye hai. Meeting ek hai, isliye 'Is' lagao."
+   }
+  },
+  "66": {
+   "why": "Jawaab ek reason deta hai ('I had a fever'), isliye 'Why' se poochhte hain.",
+   "wrong": {
+    "A": "'When' time poochhta hai. Jawaab ek reason deta hai.",
+    "B": "'Where' jagah poochhta hai. Jawaab ek reason deta hai."
+   }
+  },
+  "67": {
+   "why": "'Tomorrow' future hai, aur naam ke baad 'be' aata hai, isliye 'Will' se poochhte hain.",
+   "wrong": {
+    "B": "'Does' 'be' se pehle nahin aa sakta. Tomorrow ke liye 'Will' se poochho.",
+    "C": "'Is' ek aur 'be' se pehle nahin aa sakta. Tomorrow ke liye 'Will' lagao."
+   }
+  },
+  "68": {
+   "why": "'has' ke baad verb ka third form aata hai, jo 'have' ke baad lagta hai: 'finished'.",
+   "wrong": {
+    "A": "'Has' the team ke liye sahi hai, woh ek group hai. Uske baad wala verb dekho.",
+    "B": "'team' theek hai: yahi woh group hai jiske baare mein poochh rahe hain. 'finish' ko check karo.",
+    "D": "'presentation' theek hai: yahi unhone banaya. 'finish' ko dekho."
+   }
+  },
+  "69": {
+   "why": "'Leave' (kaam se chhutti) ek-ek karke nahin ginte, isliye 'How much leave' poochhte hain.",
+   "wrong": {
+    "A": "'How many' ke liye ginne wali cheezein chahiye, jaise days. 'Leave' khud gini nahin jaati.",
+    "C": "'How long' 'leave' se pehle aise nahin aata. 'How much leave' poochho."
+   }
+  },
+  "70": {
+   "why": "Yahan 'how many people' hi kaam karne wale hain, isliye 'do' nahin lagta. People bahut hain, isliye 'work' par '-s' nahin.",
+   "wrong": {
+    "A": "'does' yahan fit nahin hota: people hi kaam karne wale hain, isliye 'does' nahin.",
+    "B": "'works' ek insaan ke liye hai. People bahut hain, isliye '-s' nahin: 'work'.",
+    "C": "'are' 'work' jaise simple verb ke saath nahin aata."
+   }
+  },
+  "71": {
+   "why": "Jawaab maalik batata hai (Tenzin's), isliye 'Whose' se poochhte hain, phir cheez: Whose laptop.",
+   "wrong": {
+    "B": "'Who's' ka matlab hai 'who is'. 'Who is laptop' ka koi matlab nahin banta; hume maalik wala word chahiye.",
+    "C": "'Who' insaan ke baare mein poochhta hai, par uske turant baad 'laptop' hai, isliye maalik wala word 'Whose' chahiye."
+   }
+  },
+  "72": {
+   "why": "Yahan koi verb nahin hai, aur songs ek se zyada hain, isliye 'Are' se poochhte hain.",
+   "wrong": {
+    "A": "'Is' ek cheez ke liye hai. Songs ek se zyada hain, isliye 'Are' lagao.",
+    "C": "'Do' ke baad the songs ke saath koi verb chahiye. Yahan sirf 'good' hai."
+   }
+  },
+  "73": {
+   "why": "Jawaab ek time hai ('at 9:15'), isliye 'When' se poochhte hain.",
+   "wrong": {
+    "A": "'Where' jagah poochhta hai, jaise kaun sa hall. Jawaab ek time hai.",
+    "B": "'Why' reason poochhta hai. Yahan jawaab ek time hai."
+   }
+  },
+  "74": {
+   "why": "Question 'Does' se shuru hota hai, jismein '-s' pehle se hai, isliye verb simple rehta hai: 'like'.",
+   "wrong": {
+    "A": "'Does' your sister ke liye sahi hai, woh ek insaan hai. Uske baad wala verb dekho.",
+    "B": "'sister' theek hai: hum usi ke baare mein poochh rahe hain. 'likes' ko check karo.",
+    "D": "'songs' theek hai: yahi use pasand hain. 'likes' ko dekho."
+   }
+  },
+  "75": {
+   "why": "Jawaab kitne samay ka hai ('almost three hours'), isliye 'How long' poochhte hain.",
+   "wrong": {
+    "B": "'How much' maatra ya daam poochhta hai, jaise ticket ka.",
+    "C": "'How far' doori poochhta hai. Three hours ek samay ki lambai hai."
+   }
+  },
+  "76": {
+   "why": "Past ke liye 'they' se pehle 'did' rakho, aur verb simple rehta hai: Where did they shoot?",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Past ke liye English mein 'they' se pehle 'did' chahiye.",
+    "B": "'did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'shoot'.",
+    "C": "'do' abhi ke liye hai, aur 'shot' past hai. 'did' ke saath 'shoot' lagao."
+   }
+  },
+  "77": {
+   "why": "Film ke songs mein se ek song chun rahe hain, isliye 'Which song' poochhte hain.",
+   "wrong": {
+    "A": "'Who' insaan ke baare mein poochhta hai. Song ek cheez hai.",
+    "C": "'Whose' poochhta hai ki cheez kiski hai. Yahan film ke songs mein se ek chun rahe hain."
+   }
+  },
+  "78": {
+   "why": "Question mein pehle se 'does' hai, jismein '-s' hai, isliye verb simple rehta hai: 'begin'.",
+   "wrong": {
+    "A": "'time' theek hai: 'What time' ghanta poochhta hai. Verb dekho.",
+    "B": "'does' concert ke liye sahi hai, woh ek cheez hai. Problem uske baad wale '-s' mein hai.",
+    "D": "'Saturday' theek hai: yeh batata hai kaun sa din. 'begins' ko check karo."
+   }
+  },
+  "79": {
+   "why": "Jawaab mein 'are watching' hai, isliye question mein 'are', 'you' se pehle aata hai aur 'watching' waisa hi rehta hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Question mein 'are', 'you' se pehle aata hai.",
+    "B": "'are' ke baad verb par '-ing' chahiye: 'watching'.",
+    "C": "'do' '-ing' wale word ke saath nahin aata. 'watching' ke saath 'are' lagao."
+   }
+  },
+  "80": {
+   "why": "This train ek cheez ('it') hai, aur 'go' simple verb hai, isliye 'Does' se poochhte hain.",
+   "wrong": {
+    "A": "'Do' 'I', 'you', 'we', 'they' ke liye hai. This train 'it' hai, isliye 'Does' lagao.",
+    "C": "'Is' 'go' jaise simple verb ke saath nahin aata. 'Does' se poochho."
+   }
+  },
+  "81": {
+   "why": "Yahan koi verb nahin, sirf 'late' hai, aur 'we' ke saath 'Are' lagta hai.",
+   "wrong": {
+    "B": "'Do' ke baad 'we' ke saath koi verb chahiye. Yahan sirf 'late' hai.",
+    "C": "'Is' 'he', 'she', 'it' ke liye hai. 'We' ke saath 'Are' lagao."
+   }
+  },
+  "82": {
+   "why": "Jawaab ek jagah hai ('near the bus stand'), isliye 'Where' se poochhte hain.",
+   "wrong": {
+    "B": "'Who' insaan ke baare mein poochhta hai. Yahan jawaab ek jagah hai.",
+    "C": "'When' time poochhta hai. 'Near the bus stand' ek jagah hai."
+   }
+  },
+  "83": {
+   "why": "Jawaab kitne samay ka hai ('about four hours'), isliye 'How long' poochhte hain.",
+   "wrong": {
+    "A": "'How far' doori poochhta hai. Four hours ek samay ki lambai hai.",
+    "C": "'How often' poochhta hai kitni baar. Jawaab ek samay ki lambai hai."
+   }
+  },
+  "84": {
+   "why": "Your parents ek se zyada hain, isliye question mein 'are' chahiye, 'is' nahin.",
+   "wrong": {
+    "B": "'parents' theek hai: hum unhi ke baare mein poochh rahe hain. 'Where' ke baad wala word dekho.",
+    "C": "'going' 'is' ya 'are' ke saath sahi hai. 'Where' ke baad wala word dekho.",
+    "D": "'holidays' theek hai: yeh batata hai kab. 'Where' ke baad wala word check karo."
+   }
+  },
+  "85": {
+   "why": "Flight ek cheez ('it') hai, isliye uske pehle 'does' rakho, aur 'leave' simple rehta hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein the flight se pehle 'does' chahiye.",
+    "B": "'does' ke baad verb ka '-s' hat jaata hai: 'leave', 'leaves' nahin.",
+    "C": "'do' 'I', 'you', 'we', 'they' ke liye hai. Flight 'it' hai, isliye 'does' lagao."
+   }
+  },
+  "86": {
+   "why": "'Ever been' ke liye 'you' se pehle 'have' chahiye, kyunki 'been' woh form hai jo 'have' ke baad aata hai.",
+   "wrong": {
+    "A": "'Did' ke baad simple form aata hai (Did you go?). 'Been' 'have' ke saath aata hai.",
+    "B": "'Are' 'been' se pehle nahin aa sakta. 'Been' 'have' ke baad aata hai."
+   }
+  },
+  "87": {
+   "why": "'Luggage' ek-ek karke nahin ginte ('luggages' nahin bolte), isliye 'How much luggage' poochhte hain.",
+   "wrong": {
+    "B": "'luggage' theek hai: iska plural nahin hota ('luggages' nahin). Problem isse pehle wale word mein hai.",
+    "C": "'take' 'can' ke baad sahi hai. 'How' ke baad wala word dekho.",
+    "D": "'flight' theek hai: yeh batata hai kahan. 'How' ke baad wala word check karo."
+   }
+  },
+  "88": {
+   "why": "Koi cheez ho sakti hai ya nahin, yeh poochhne ke liye 'I' se pehle 'can' rakho, aur 'pay' simple rehta hai.",
+   "wrong": {
+    "A": "'Am' 'pay' jaise simple verb ke saath nahin aata.",
+    "C": "'Does' 'he', 'she', 'it' ke liye hai. Yeh 'I' ke saath nahin aata."
+   }
+  },
+  "89": {
+   "why": "Yahan koi verb nahin hai, aur vegetables ek se zyada hain, isliye 'Are' se poochhte hain.",
+   "wrong": {
+    "A": "'Is' ek cheez ke liye hai. Vegetables ek se zyada hain, isliye 'Are' lagao.",
+    "B": "'Do' ke baad the vegetables ke saath koi verb chahiye. Yahan sirf 'fresh' hai."
+   }
+  },
+  "90": {
+   "why": "Jawaab ek daam hai ('two hundred rupees'), isliye 'How much' poochhte hain.",
+   "wrong": {
+    "A": "'How many' ginne wali cheezon ke liye hai, jaise covers. Daam ke liye 'How much' bolo.",
+    "C": "'How long' time ya lambai poochhta hai, daam nahin."
+   }
+  },
+  "91": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'pay'.",
+   "wrong": {
+    "A": "'Did' past ke question ke liye sahi hai. Agla verb dekho.",
+    "B": "'Rohan' theek hai: hum usi ke baare mein poochh rahe hain. 'paid' ko check karo.",
+    "D": "'time' theek hai: 'on time' batata hai kab. 'paid' ko dekho."
+   }
+  },
+  "92": {
+   "why": "Jawaab tareeka batata hai ('I put some in a piggy bank'), isliye 'How' se poochhte hain.",
+   "wrong": {
+    "A": "'Why' reason poochhta hai. Jawaab tareeka batata hai, reason nahin.",
+    "C": "'Who' insaan ke baare mein poochhta hai. Jawaab tareeka batata hai."
+   }
+  },
+  "93": {
+   "why": "Money ek-ek karke nahin ginte, isliye 'How much' poochhte hain, phir 'you' se pehle 'do' aata hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein 'you' se pehle 'do' chahiye.",
+    "B": "'many' ginne wali cheezon ke liye hai, jaise coins. Money ke saath 'much' lagta hai.",
+    "C": "'does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'do' lagao."
+   }
+  },
+  "94": {
+   "why": "Jawaab past ki baat hai aur ek jagah batata hai ('online'), isliye 'Where did you' poochho, phir 'buy'.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. Past ke liye English mein 'you' se pehle 'did' chahiye.",
+    "B": "'did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'buy'.",
+    "C": "'do you buy' abhi ki aadat poochhta hai. Jawaab mein 'Bought' past hai."
+   }
+  },
+  "95": {
+   "why": "Prices ek se zyada hain ('they'), isliye question mein 'do' chahiye, 'does' nahin.",
+   "wrong": {
+    "B": "'prices' theek hai: hum unhi ke baare mein poochh rahe hain. 'Why' ke baad wala word dekho.",
+    "C": "'go' sahi hai: 'do' ya 'does' ke baad '-s' nahin lagta. 'Why' ke baad wala word check karo.",
+    "D": "'Diwali' theek hai: yeh batata hai kab. 'Why' ke baad wala word dekho."
+   }
+  },
+  "96": {
+   "why": "'Every morning' aadat hai, aur 'you' ke saath question 'Do' se shuru hota hai.",
+   "wrong": {
+    "A": "'Are' 'do' jaise simple verb ke saath nahin aata. 'Do' se poochho.",
+    "B": "'Does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Do' lagao."
+   }
+  },
+  "97": {
+   "why": "'Feeling' ek '-ing' wala word hai, aur your father ek insaan hai, isliye question 'Is' se shuru hota hai.",
+   "wrong": {
+    "A": "'Does' simple verb ke saath aata hai (Does he feel?). 'Feeling' ke saath 'Is' lagao.",
+    "B": "'Are' 'you', 'we', 'they' ke liye hai. Your father ek insaan hai, isliye 'Is' lagao."
+   }
+  },
+  "98": {
+   "why": "Jawaab ek time hai ('before and after the run'), isliye 'When' se poochhte hain.",
+   "wrong": {
+    "B": "'Who' insaan ke baare mein poochhta hai. Yahan jawaab ek time hai.",
+    "C": "'Where' jagah poochhta hai. 'Before and after the run' ek time hai."
+   }
+  },
+  "99": {
+   "why": "Jawaab doctor ki baat batata hai ('it needs rest'), isliye 'What' se poochhte hain.",
+   "wrong": {
+    "A": "'Who' insaan ke baare mein poochhta hai. Jawaab woh hai jo doctor ne kaha.",
+    "C": "'When' time poochhta hai. Jawaab woh hai jo doctor ne kaha."
+   }
+  },
+  "100": {
+   "why": "Your grandfather ek insaan ('he') hai, isliye question 'Does' se shuru hota hai, aur 'walk' simple rehta hai.",
+   "wrong": {
+    "B": "'grandfather' theek hai: hum usi ke baare mein poochh rahe hain. Pehla word dekho.",
+    "C": "'walk' sahi hai: 'Do' ya 'Does' ke baad '-s' nahin lagta. Pehla word dekho.",
+    "D": "'park' theek hai: yeh jagah batata hai. Pehla word check karo."
+   }
+  },
+  "101": {
+   "why": "'you' aur '-ing' wale word 'going' ke saath question 'Are' se shuru hota hai.",
+   "wrong": {
+    "A": "'are' ke baad verb par '-ing' chahiye: 'going'.",
+    "B": "'Do' '-ing' wale word ke saath nahin aata. 'going' ke saath 'Are' lagao.",
+    "C": "'Is' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'Are' lagao."
+   }
+  },
+  "102": {
+   "why": "Jawaab ek doori hai ('five kilometres'), isliye 'How far' poochho, phir 'you' se pehle 'do'.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein 'you' se pehle 'do' chahiye.",
+    "B": "'are' 'run' jaise simple verb ke saath nahin aata. 'do' lagao.",
+    "C": "'How long' time poochhta hai, jaise thirty minutes. Jawaab ek doori hai."
+   }
+  },
+  "103": {
+   "why": "'you' ke saath question mein 'do' chahiye, 'does' nahin: 'do you prefer'.",
+   "wrong": {
+    "A": "'Have' sahi hai: Have you ever tried. Doosra question dekho.",
+    "B": "'tried' 'have' ke baad sahi hai. 'you prefer' se pehle wala word check karo.",
+    "D": "'prefer' sahi hai: 'do' ya 'does' ke baad '-s' nahin lagta. 'you' se pehle wala word dekho."
+   }
+  },
+  "104": {
+   "why": "Your cows ek se zyada hain ('they'), aur 'give' simple verb hai, isliye 'Do' se poochhte hain.",
+   "wrong": {
+    "A": "'Does' ek jaanwar ya cheez ke liye hai. Your cows ek se zyada hain.",
+    "C": "'Are' 'give' jaise simple verb ke saath nahin aata. 'Do' se poochho."
+   }
+  },
+  "105": {
+   "why": "'Raining' ek '-ing' wala word hai, aur 'it' ke saath 'Is' lagta hai.",
+   "wrong": {
+    "A": "'Does' simple verb ke saath aata hai (Does it rain?). 'Raining' ke saath 'Is' lagao.",
+    "B": "'Are' 'you', 'we', 'they' ke liye hai. 'It' ke saath 'Is' lagao."
+   }
+  },
+  "106": {
+   "why": "Jawaab ek time hai ('next Monday'), isliye 'When' se poochhte hain.",
+   "wrong": {
+    "B": "'Where' jagah poochhta hai. Jawaab ek din hai.",
+    "C": "'Who' insaan ke baare mein poochhta hai. Yahan jawaab ek din hai."
+   }
+  },
+  "107": {
+   "why": "'Last year' past hai, koi verb nahin hai, aur farmers bahut hain, isliye 'Were' se poochhte hain.",
+   "wrong": {
+    "A": "'Did' ke baad the farmers ke saath koi verb chahiye. Yahan sirf 'happy' hai.",
+    "C": "'Was' ek insaan ya cheez ke liye hai. Farmers ek se zyada hain."
+   }
+  },
+  "108": {
+   "why": "'Did' se past pehle hi dikh jaata hai, isliye verb simple rehta hai: 'buy'.",
+   "wrong": {
+    "A": "'When' theek hai: yeh time poochhta hai. Verb dekho.",
+    "B": "'grandfather' theek hai: hum unhi ke baare mein poochh rahe hain. 'bought' ko check karo.",
+    "D": "'land' theek hai: yahi unhone li. 'bought' ko dekho."
+   }
+  },
+  "109": {
+   "why": "Crops ek se zyada hain, isliye 'are' lagta hai, aur 'are' 'the crops' se pehle aata hai.",
+   "wrong": {
+    "B": "Yeh Hindi wala order hai. Question mein 'are', 'the crops' se pehle aata hai.",
+    "C": "'is' ek cheez ke liye hai. Crops ek se zyada hain, isliye 'are' lagao."
+   }
+  },
+  "110": {
+   "why": "Jawaab ek jagah batata hai ('the mandi'), isliye 'Where' poochho, phir 'you' se pehle 'do', aur 'sell' simple rehta hai.",
+   "wrong": {
+    "A": "Yeh Hindi wala order hai. English mein 'you' se pehle 'do' chahiye.",
+    "B": "'does' 'he', 'she', 'it' ke liye hai. 'You' ke saath 'do' lagao.",
+    "C": "'are' 'sell' jaise simple verb ke saath nahin aata. 'do' lagao."
+   }
+  },
+  "111": {
+   "why": "'Who' kaam karne wale ke baare mein poochhta hai, isliye 'does' nahin lagta, aur 'who' 'he' ya 'she' ki tarah chalta hai: 'milks'.",
+   "wrong": {
+    "A": "'does milks' mein do baar '-s' hai, aur yahan 'who' hi kaam karne wala hai, isliye 'does' nahin.",
+    "C": "'milk' par '-s' nahin hai, par yahan 'who' 'he' ya 'she' ki tarah chalta hai, isliye '-s' lagao."
+   }
+  }
+ }
+}

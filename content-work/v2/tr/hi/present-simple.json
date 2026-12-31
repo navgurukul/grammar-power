@@ -1,0 +1,842 @@
+{
+ "title": "सामान्य वर्तमान काल",
+ "lesson": {
+  "1": "Present simple उन बातों के लिए है जो बार-बार होती हैं (आदतें, रोज़ का routine) और जो हमेशा सच होती हैं (facts)। I drink chai every morning. Water boils at 100 degrees.",
+  "2": "जब काम करने वाला he, she, it या कोई एक व्यक्ति या चीज़ हो (Riya, my father, the train), तो verb पर '-s' या '-es' लगता है: 'work' से 'works', 'watch' से 'watches', 'go' से 'goes', 'study' से 'studies'. 'Have' बन जाता है 'has'.",
+  "3": "I, you, we, they के साथ play, eat, go जैसा simple verb, बिना -s: We play cricket on Sundays.",
+  "4": "he, she, it या Riya जैसे एक व्यक्ति के साथ verb पर -s या -es (plays, eats, goes): Riya plays badminton.",
+  "5": "'not' कहने के लिए verb से पहले 'don't' (I, you, we, they) या 'doesn't' (he, she, it) लगाइए। सवाल पूछने के लिए 'Do' या 'Does' से शुरू कीजिए। 'don't', 'doesn't', 'do' और 'does' के बाद verb पर '-s' नहीं लगता: She doesn't like tea. Does he play?",
+  "6": "doesn't या Does के बाद like, play, go बिना -s के: Does your brother play cricket?",
+  "7": "वह हर रविवार क्रिकेट खेलती है।",
+  "8": "सूरज पूरब में उगता है।",
+  "9": "मेरे पापा कॉफ़ी नहीं पीते।",
+  "10": "क्या तुम कॉलेज मेट्रो से जाते हो?",
+  "11": "हिंदी में '-s' जैसा कोई ending नहीं होता, इसलिए इसे भूलना आसान है। 'He works' कहिए, 'He work' नहीं। पर 'does' या 'doesn't' के बाद '-s' हट जाता है: 'Does he work?', 'Does he works?' नहीं।",
+  "12": "आदत के लिए '-ing' form मत लगाइए। 'I go to the gym daily' एक आदत है। 'I am going to the gym' का मतलब है अभी जा रहा हूँ।"
+ },
+ "questions": {
+  "1": {
+   "why": "'Every day' आदत बताता है, और she एक व्यक्ति है, इसलिए verb पर '-es' लगता है: 'goes'.",
+   "wrong": {
+    "A": "'go' I, you, we, they के साथ आता है। She के साथ '-es' लगाइए।",
+    "C": "'going' से पहले 'is' या 'am' चाहिए, और इसका मतलब है अभी। 'Every day' आदत है।",
+    "D": "'gone' 'has' या 'have' के बाद आता है (she has gone)। यहाँ यह अकेले नहीं आ सकता।"
+   }
+  },
+  "2": {
+   "why": "'Every morning' आदत बताता है, और I के साथ verb simple रहता है, बिना '-s': I drink.",
+   "wrong": {
+    "B": "'-s' सिर्फ़ he, she, it या एक व्यक्ति के लिए है। I के साथ '-s' नहीं।",
+    "C": "'drinking' से पहले 'am' चाहिए, और इसका मतलब है अभी। 'Every morning' आदत है।"
+   }
+  },
+  "3": {
+   "why": "'After dinner' उसका रोज़ का routine है, और Arjun एक व्यक्ति (he) है, इसलिए 'do' बन जाता है 'does'.",
+   "wrong": {
+    "A": "'doing' से पहले 'is' चाहिए और इसका मतलब है अभी। यह उसका रोज़ का routine है।",
+    "B": "'do' I, you, we, they के लिए है। Arjun he है, इसलिए 'does' लगाइए।"
+   }
+  },
+  "4": {
+   "why": "यह हमेशा सच रहने वाली बात है, और water एक चीज़ (it) है, इसलिए verb पर '-s' लगता है: 'boils'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'boil' I, you, we, they के लिए है। Water it है, इसलिए '-s' लगाइए।",
+    "C": "'boiling' से पहले 'is' चाहिए, और इसका मतलब है अभी। यह हमेशा सच रहने वाली बात है।",
+    "D": "'is' और 'boil' साथ नहीं आते। Fact के लिए सिर्फ़ '-s' वाला verb चाहिए।"
+   }
+  },
+  "5": {
+   "why": "'My parents' मतलब दो लोग (they), इसलिए verb पर '-s' नहीं लगता: 'work'.",
+   "wrong": {
+    "A": "'-s' सिर्फ़ एक व्यक्ति या चीज़ के लिए है। My parents दो लोग हैं, इसलिए '-s' नहीं।",
+    "C": "'working' से पहले 'are' चाहिए ('are working')। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "6": {
+   "why": "Riya एक व्यक्ति है, इसलिए verb पर '-s' चाहिए। 'Study' में y को i करके '-es' लगाइए: 'studies'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'study' I, you, we, they के लिए है। Riya she है, इसलिए '-s' चाहिए।",
+    "B": "'studys' में '-s' लगा है, पर study जैसे words में पहले y को i करते हैं: 'studies', 'carries', 'tries'."
+   }
+  },
+  "7": {
+   "why": "He एक व्यक्ति है, इसलिए 'not' के लिए 'doesn't' लगता है। 'doesn't' के बाद verb पर '-s' नहीं: 'like'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they के लिए है। He के साथ 'doesn't' कहिए।",
+    "B": "'doesn't likes' में '-s' दो बार आ गया। 'doesn't' के बाद simple form: 'like'.",
+    "D": "English में यहाँ अकेला 'not' नहीं चलता। He के साथ like से पहले 'doesn't' लगाइए।"
+   }
+  },
+  "8": {
+   "why": "Your brother एक व्यक्ति (he) है, और 'play' पर '-s' नहीं है, इसलिए सवाल 'Does' से शुरू होता है।",
+   "wrong": {
+    "A": "'Do' I, you, we, they के लिए है। Your brother he है, इसलिए 'Does' लगाइए।",
+    "C": "'Is' के साथ '-ing' वाला word आता है (Is he playing?), जिसका मतलब है अभी। 'Play' के साथ 'Does' लगाइए।",
+    "D": "'Are' you, we, they के लिए है और इसके साथ '-ing' word आता है। Your brother एक व्यक्ति है।"
+   }
+  },
+  "9": {
+   "why": "My sister she है, और 'every night' आदत है, इसलिए 'watch' पर '-es' लगता है: 'watches'.",
+   "wrong": {
+    "A": "'My' ठीक है: यह बताता है किसकी sister. Verb को देखिए।",
+    "C": "'TV' ठीक है: वह यही देखती है। My sister के बाद वाला verb check कीजिए।",
+    "D": "'night' ठीक है: 'every night' आदत बताता है। Verb को देखिए।"
+   }
+  },
+  "10": {
+   "why": "सवाल 'Does' से शुरू होता है, जिसमें पहले से '-s' है, इसलिए verb simple रहता है: 'live'.",
+   "wrong": {
+    "A": "'Does' Arjun (एक व्यक्ति) के लिए सही है। दिक्कत verb पर लगे '-s' में है।",
+    "B": "'Arjun' ठीक है: इसी के बारे में पूछ रहे हैं। 'lives' को देखिए।",
+    "D": "'near' ठीक है: यह जगह बताता है। 'Arjun' के बाद वाला verb check कीजिए।"
+   }
+  },
+  "11": {
+   "why": "'रोज़ जाता है' उसकी आज की ज़िंदगी की आदत है, और he एक व्यक्ति है, इसलिए 'goes' कहते हैं।",
+   "wrong": {
+    "A": "'go' I, you, we, they के लिए है। He के साथ '-es' लगाइए: 'goes'.",
+    "B": "'is going' का मतलब है अभी। 'रोज़ जाता है' रोज़ की आदत है।",
+    "C": "'went' बीते समय की बात है (जाता था)। 'जाता है' उसकी आज की ज़िंदगी की बात है।"
+   }
+  },
+  "12": {
+   "why": "हर सुबह दोहराया जाने वाला timetable present simple लेता है, और the train it है, इसलिए 'leaves'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'leave' I, you, we, they या कई trains के लिए है। The train it है।",
+    "C": "'leaving' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "13": {
+   "why": "Riya and Meena दो लोग (they) हैं, इसलिए सवाल 'Do' से, और verb बिना '-s': 'live'.",
+   "wrong": {
+    "B": "'Does' एक व्यक्ति के लिए है। Riya और Meena दो हैं, इसलिए 'Do' लगाइए।",
+    "C": "'Do' के बाद verb पर '-s' नहीं लगता: 'live', 'lives' नहीं।",
+    "D": "'Does' एक व्यक्ति के लिए है, और 'lives' में extra '-s' है। दो लोगों के लिए 'Do' ... live."
+   }
+  },
+  "14": {
+   "why": "यह 'not' वाली आदत है। We के साथ 'don't', फिर verb का simple form: 'don't go'.",
+   "wrong": {
+    "A": "'doesn't' he, she, it के लिए है। We के साथ 'don't' लगाइए।",
+    "B": "'aren't' go जैसे simple verb से पहले नहीं आता। आदत के लिए 'don't' लगाइए।",
+    "D": "'don't' के बाद verb पर '-s' नहीं लगता: 'go', 'goes' नहीं।"
+   }
+  },
+  "15": {
+   "why": "'Everyone' मतलब हर एक व्यक्ति, इसलिए यह he या she की तरह चलता है, और verb पर '-s' लगता है: 'gets up'.",
+   "wrong": {
+    "A": "'Everyone' subject के रूप में ठीक है। पर यह he की तरह चलता है, इसलिए verb को देखिए।",
+    "B": "'family' ठीक है: यह बताता है किसकी family. इसके बाद वाला verb देखिए।",
+    "D": "'six' ठीक है: यह time बताता है। 'family' के बाद वाला verb check कीजिए।"
+   }
+  },
+  "16": {
+   "why": "My mother she है, और 'every night' आदत है, इसलिए verb पर '-s' लगता है: 'makes'.",
+   "wrong": {
+    "B": "'make' I, you, we, they के लिए है। My mother she है, इसलिए '-s' लगाइए।",
+    "C": "'making' से पहले 'is' चाहिए और इसका मतलब है अभी। यह रोज़ रात होता है।"
+   }
+  },
+  "17": {
+   "why": "'Always' आदत बताता है, और my brothers एक से ज़्यादा (they) हैं, इसलिए verb पर '-s' नहीं: 'drink'.",
+   "wrong": {
+    "B": "'-s' सिर्फ़ एक व्यक्ति या चीज़ के लिए है। My brothers एक से ज़्यादा हैं।",
+    "C": "'drinking' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "18": {
+   "why": "यह आम fact है, और rice एक चीज़ (it) है, इसलिए verb पर '-s' लगता है: 'takes'.",
+   "wrong": {
+    "A": "'is' और 'take' साथ नहीं आते। Fact के लिए सिर्फ़ verb चाहिए: 'takes'.",
+    "B": "'take' I, you, we, they या कई चीज़ों के लिए है। Rice it है, इसलिए '-s' लगाइए।"
+   }
+  },
+  "19": {
+   "why": "Dadi एक व्यक्ति (she) हैं, और यह उनके बारे में हमेशा सच है, इसलिए verb पर '-s' लगता है: 'makes'.",
+   "wrong": {
+    "A": "'Dadi' ठीक है: काम करने वाली वही हैं। Verb को देखिए।",
+    "C": "'best' ठीक है: मतलब उनका अचार बाकी सबसे अच्छा है। 'make' को check कीजिए।",
+    "D": "'pickle' ठीक है: वह यही बनाती हैं। 'Dadi' के बाद वाला verb देखिए।"
+   }
+  },
+  "20": {
+   "why": "Your father एक व्यक्ति (he) हैं, और 'cook' पर '-s' नहीं है, इसलिए सवाल 'Does' से शुरू होता है।",
+   "wrong": {
+    "B": "'Do' I, you, we, they के लिए है। Your father he हैं, इसलिए 'Does' लगाइए।",
+    "C": "'Is' के साथ '-ing' वाला word आता है (Is he cooking?)। 'Cook' के साथ 'Does' से पूछिए।"
+   }
+  },
+  "21": {
+   "why": "The restaurant एक जगह (it) है, इसलिए 'not' के लिए 'doesn't', फिर simple form: 'doesn't open'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they के लिए है। The restaurant it है, इसलिए 'doesn't' कहिए।",
+    "B": "'doesn't opens' में '-s' दो बार आ गया। 'doesn't' के बाद simple form: 'open'.",
+    "C": "Verb से पहले अकेला 'not' नहीं चलता। 'doesn't' लगाइए, फिर 'open'."
+   }
+  },
+  "22": {
+   "why": "'When it rains' बताता है कि यह बार-बार होता है, इसलिए present simple: 'fries'.",
+   "wrong": {
+    "A": "'is frying' का मतलब है वह अभी कर रही है, बार-बार नहीं।",
+    "B": "'fried' और 'yesterday' बीते समय की एक बार की बात है, आदत नहीं।"
+   }
+  },
+  "23": {
+   "why": "My uncle एक व्यक्ति (he) हैं, इसलिए 'have' बन जाता है 'has'. किसी चीज़ के मालिक होने पर '-ing' form नहीं लगाते।",
+   "wrong": {
+    "A": "'have' I, you, we, they के लिए है। My uncle he हैं, इसलिए 'have' बन जाता है 'has'.",
+    "B": "किसी चीज़ के मालिक होने के लिए 'is having' नहीं कहते। जो उनका है, उसके लिए 'has' कहिए।"
+   }
+  },
+  "24": {
+   "why": "This app एक चीज़ (it) है, और यह हमेशा यही करता है, इसलिए verb पर '-s' लगता है: 'translates'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'translate' I, you, we, they के लिए है। This app it है।",
+    "C": "'translating' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "25": {
+   "why": "'For every small payment' आदत बताता है, और my friends एक से ज़्यादा (they) हैं, इसलिए '-s' नहीं: use.",
+   "wrong": {
+    "B": "'-s' सिर्फ़ एक व्यक्ति या चीज़ के लिए है। My friends एक से ज़्यादा हैं।",
+    "C": "'using' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "26": {
+   "why": "Meera एक व्यक्ति है, और 'every morning' आदत है, इसलिए 'check' पर '-s' लगता है: 'checks'.",
+   "wrong": {
+    "A": "'Meera' ठीक है: काम करने वाली वही है। Verb को देखिए।",
+    "C": "'messages' ठीक है: वह यही check करती है। 'Meera' के बाद वाला word देखिए।",
+    "D": "'morning' ठीक है: 'every morning' आदत बताता है। Verb check कीजिए।"
+   }
+  },
+  "27": {
+   "why": "My laptop एक चीज़ (it) है, इसलिए 'not' के लिए simple form से पहले 'doesn't': 'doesn't start'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they के लिए है। My laptop it है, इसलिए 'doesn't' कहिए।",
+    "B": "'isn't' 'start' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "28": {
+   "why": "This robot एक चीज़ (it) है, और 'understand' पर '-s' नहीं है, इसलिए 'Does' से पूछते हैं।",
+   "wrong": {
+    "A": "'Is' 'understand' जैसे simple verb के साथ नहीं आता। 'Does' से पूछिए।",
+    "B": "'Do' I, you, we, they के लिए है। This robot it है, इसलिए 'Does' लगाइए।"
+   }
+  },
+  "29": {
+   "why": "Tenzin एक व्यक्ति है, और यह उसकी regular job है, इसलिए verb पर '-s' लगता है: 'writes'.",
+   "wrong": {
+    "A": "'write' पर '-s' नहीं है, पर Tenzin he है। एक व्यक्ति के लिए '-s' लगाइए।",
+    "B": "'is' और 'write' साथ नहीं आते। Regular job के लिए सिर्फ़ 'writes' कहिए।",
+    "C": "'writing' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "30": {
+   "why": "सवाल 'Does' से शुरू होता है, जिसमें पहले से '-s' है, इसलिए verb simple रहता है: 'know'.",
+   "wrong": {
+    "A": "'Does' your sister (एक व्यक्ति) के लिए सही है। अगले verb पर लगे '-s' को देखिए।",
+    "B": "'sister' ठीक है: इसी के बारे में पूछ रहे हैं। 'knows' को check कीजिए।",
+    "D": "'use' ठीक है: 'how to' के बाद simple form ही आता है। 'knows' को देखिए।"
+   }
+  },
+  "31": {
+   "why": "'Know' दिमाग़ की एक हालत (state) है, चलता हुआ काम नहीं, इसलिए '-ing' नहीं। I के साथ: 'know'.",
+   "wrong": {
+    "A": "'know' एक state है, अभी चल रहा काम नहीं, इसलिए 'am knowing' नहीं कहते।",
+    "B": "'-s' he, she, it के लिए है। I के साथ verb पर '-s' नहीं।",
+    "C": "अकेले 'knowing' verb का काम नहीं कर सकता। I के साथ सिर्फ़ 'know' कहिए।"
+   }
+  },
+  "32": {
+   "why": "यह आपकी आज की ज़िंदगी का fact है। I के साथ verb पर '-s' नहीं: 'live'.",
+   "wrong": {
+    "B": "'-s' सिर्फ़ he, she, it या किसी और एक व्यक्ति के लिए है। I के साथ '-s' नहीं।",
+    "C": "'living' से पहले 'am' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "33": {
+   "why": "'Usually' बताता है कि आम तौर पर क्या होता है, और the HR round it है, इसलिए 'takes'.",
+   "wrong": {
+    "A": "'take' I, you, we, they के लिए है। The HR round it है, इसलिए '-s' लगाइए।",
+    "B": "'taking' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "34": {
+   "why": "Fatima एक व्यक्ति है, और यह उसके बारे में हमेशा सच है, इसलिए verb पर '-s' लगता है: 'speaks'.",
+   "wrong": {
+    "B": "'speak' I, you, we, they के लिए है। Fatima she है, इसलिए '-s' लगाइए।",
+    "C": "'speaking' से पहले 'is' चाहिए, और इसका मतलब है अभी। यह हमेशा सच है।"
+   }
+  },
+  "35": {
+   "why": "I के साथ 'not' वाला word don't है। Doesn't सिर्फ़ he, she, it या Riya जैसे नाम के लिए है।",
+   "wrong": {
+    "A": "'I' ठीक है: यह बोलने वाला व्यक्ति है। इसके बाद वाले 'not' word को देखिए।",
+    "C": "'have' 'not' word के बाद सही है, बिना '-s'. इससे पहले वाला word check कीजिए।",
+    "D": "'learn' ठीक है: I के साथ '-s' नहीं चाहिए। 'not' वाले word को देखिए।"
+   }
+  },
+  "36": {
+   "why": "The company एक organisation (it) है, और 'give' पर '-s' नहीं है, इसलिए सवाल 'Does' से शुरू होता है।",
+   "wrong": {
+    "B": "'Is' 'give' जैसे simple verb के साथ नहीं आता। 'Does' से पूछिए।",
+    "C": "'Do' I, you, we, they के लिए है। The company it है, इसलिए 'Does' लगाइए।"
+   }
+  },
+  "37": {
+   "why": "My father एक व्यक्ति (he) हैं, और यह उनकी अभी की job है, इसलिए verb पर '-s' लगता है: 'works'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'work' I, you, we, they के लिए है। My father he हैं।",
+    "B": "'is' और 'work' साथ नहीं आते। Regular job के लिए 'works' कहिए।",
+    "D": "'working' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "38": {
+   "why": "English के सवाल में you से पहले 'do' आता है, और verb simple रहता है: 'do you see'.",
+   "wrong": {
+    "A": "हिंदी के सवाल में words का order वही रहता है, पर English में you से पहले 'do' चाहिए।",
+    "B": "'are' 'see' जैसे simple verb के साथ नहीं आता। 'do' लगाइए।",
+    "C": "'does' he, she, it के लिए है। You के साथ 'do' लगाइए।"
+   }
+  },
+  "39": {
+   "why": "A good candidate एक व्यक्ति है, इसलिए 'reply' पर '-s' चाहिए। Reply में y को i करके '-es': 'replies'.",
+   "wrong": {
+    "A": "'good' ठीक है: यह candidate के बारे में बताता है। Verb को देखिए।",
+    "B": "'always' ठीक है और सही जगह पर है, verb से पहले। 'reply' को check कीजिए।",
+    "D": "'within' ठीक है: यह time limit बताता है। always के बाद वाला verb देखिए।"
+   }
+  },
+  "40": {
+   "why": "यह हमेशा सच रहने वाली बात है, और the Earth एक चीज़ (it) है, इसलिए 'moves'.",
+   "wrong": {
+    "B": "'move' I, you, we, they या कई चीज़ों के लिए है। The Earth it है।",
+    "C": "'moving' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "41": {
+   "why": "Plants एक से ज़्यादा (they) हैं, और यह हमेशा सच है, इसलिए verb पर '-s' नहीं: 'need'.",
+   "wrong": {
+    "B": "'-s' सिर्फ़ एक व्यक्ति या चीज़ के लिए है। Plants बहुत सारे हैं, इसलिए '-s' नहीं।",
+    "C": "अकेले 'needing' verb का काम नहीं कर सकता। Fact के लिए 'need' कहिए।"
+   }
+  },
+  "42": {
+   "why": "The Moon एक चीज़ (it) है, और यह fact है, इसलिए 'go' पर '-es' लगता है: 'goes'.",
+   "wrong": {
+    "A": "'Moon' ठीक है: काम करने वाली चीज़ यही है। Verb को देखिए।",
+    "C": "'around' ठीक है: यह रास्ता बताता है। 'Moon' के बाद वाला verb check कीजिए।",
+    "D": "'days' ठीक है: 27 एक से ज़्यादा दिन हैं। Verb को देखिए।"
+   }
+  },
+  "43": {
+   "why": "Snakes एक से ज़्यादा (they) हैं, इसलिए 'not' के लिए 'don't', फिर simple form: 'don't have'.",
+   "wrong": {
+    "B": "'doesn't' he, she, it या एक चीज़ के लिए है। Snakes बहुत सारे हैं।",
+    "C": "'aren't' 'have' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "44": {
+   "why": "ISRO एक organisation (it) है, और 'launch' पर '-s' नहीं है, इसलिए सवाल 'Does' से शुरू होता है।",
+   "wrong": {
+    "B": "'Do' I, you, we, they के लिए है। ISRO it है, इसलिए 'Does' लगाइए।",
+    "C": "'Is' के साथ '-ing' वाला word आता है (Is ISRO launching?)। 'Launch' के साथ 'Does' से पूछिए।"
+   }
+  },
+  "45": {
+   "why": "यह fact है, और ice एक चीज़ (it) है, इसलिए 'melt' पर '-s' लगता है। 'Gets' पर भी इसी वजह से '-s' है।",
+   "wrong": {
+    "A": "बिना '-s' वाला 'melt' कई चीज़ों के लिए है। Ice it है, इसलिए '-s' लगाइए।",
+    "B": "'is' और 'melt' साथ नहीं आते। Fact के लिए सिर्फ़ 'melts' चाहिए।",
+    "C": "'melting' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "46": {
+   "why": "यह science का fact है, और light एक चीज़ (it) है, इसलिए 'travel' पर '-s' लगता है: 'travels'.",
+   "wrong": {
+    "A": "'Light' ठीक है: काम करने वाली चीज़ यही है। Verb को देखिए।",
+    "C": "'faster' ठीक है: यह light की तुलना sound से करता है। 'travel' को check कीजिए।",
+    "D": "'see' ठीक है: we के साथ '-s' नहीं चाहिए। 'Light' के बाद वाला verb देखिए।"
+   }
+  },
+  "47": {
+   "why": "An adult human body एक चीज़ (it) है, इसलिए सवाल में 'does' आता है, और have simple रहता है।",
+   "wrong": {
+    "B": "'do' I, you, we, they या कई चीज़ों के लिए है। एक adult body it है।",
+    "C": "'is' 'have' जैसे simple verb के साथ नहीं आता। 'does' से पूछिए।"
+   }
+  },
+  "48": {
+   "why": "'Every morning' आदत बताता है, और Kabir एक व्यक्ति है, इसलिए verb पर '-s' लगता है: 'practises'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'practise' I, you, we, they के लिए है। Kabir he है।",
+    "C": "'practising' से पहले 'is' चाहिए, और इसका मतलब है अभी, आदत नहीं।"
+   }
+  },
+  "49": {
+   "why": "'The players' मतलब एक से ज़्यादा लोग (they), इसलिए verb पर '-s' नहीं: 'wear'.",
+   "wrong": {
+    "B": "'-s' एक व्यक्ति या चीज़ के लिए है। 'The players' बहुत सारे हैं।",
+    "C": "'are' और 'wear' साथ नहीं आते। जो वे हमेशा करते हैं, उसके लिए सिर्फ़ 'wear' कहिए।"
+   }
+  },
+  "50": {
+   "why": "'Always' आदत बताता है, और our captain एक व्यक्ति (he) है, इसलिए 'choose' पर '-s' लगता है: 'chooses'.",
+   "wrong": {
+    "B": "'choose' I, you, we, they के लिए है। Our captain he है, इसलिए '-s' लगाइए।",
+    "C": "'choosing' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "51": {
+   "why": "My brother he है, और he के साथ 'not' वाला word doesn't है: 'doesn't watch'.",
+   "wrong": {
+    "A": "'brother' ठीक है, यह बताता है कौन। अब 'not' word देखिए: he के साथ 'doesn't' आता है।",
+    "C": "'watch' 'doesn't' के बाद सही है, क्योंकि '-s' does पर लगता है। दिक्कत don't में है।",
+    "D": "'phone' ठीक है। 'watch' से पहले वाला 'not' word देखिए।"
+   }
+  },
+  "52": {
+   "why": "The match एक चीज़ (it) है, और fixed timetable present simple लेता है, इसलिए 'Does' से पूछते हैं।",
+   "wrong": {
+    "B": "'Do' I, you, we, they के लिए है। The match it है, इसलिए 'Does' लगाइए।",
+    "C": "'Is' के साथ '-ing' वाला word आता है (Is the match starting?)। 'Start' के साथ 'Does' से पूछिए।"
+   }
+  },
+  "53": {
+   "why": "'Always' आदत बताता है, और Sameer एक व्यक्ति है, इसलिए 'opens'. 'Always' verb से पहले आता है।",
+   "wrong": {
+    "A": "'open' पर '-s' नहीं है, पर Sameer he है। 'opens' कहिए।",
+    "B": "यहाँ 'is' और 'open' साथ नहीं आते। 'is' हटाइए और '-s' लगाइए: 'opens'.",
+    "C": "'opening' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "54": {
+   "why": "Train करने वाले players हैं, एक से ज़्यादा (they), इसलिए 'do' से पूछते हैं। Harpreet's सिर्फ़ बताता है किसके।",
+   "wrong": {
+    "B": "'does' एक व्यक्ति के लिए है, पर यहाँ subject the players हैं, Harpreet नहीं। 'do' लगाइए।",
+    "C": "'is' 'train' जैसे simple verb के साथ नहीं आता। 'do' से पूछिए।"
+   }
+  },
+  "55": {
+   "why": "'Each team' मतलब हर एक team, एक-एक करके, इसलिए यह it की तरह चलता है: 'plays'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'play' कई चीज़ों के लिए है। Each team एक-एक करके है, it की तरह।",
+    "B": "'are' और 'play' साथ नहीं आते। Each team it की तरह चलता है: 'plays'."
+   }
+  },
+  "56": {
+   "why": "Our first class एक चीज़ (it) है, और यह fixed timetable है, इसलिए verb पर '-s' लगता है: 'starts'.",
+   "wrong": {
+    "B": "'start' I, you, we, they या कई चीज़ों के लिए है। The class it है।",
+    "C": "'starting' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "57": {
+   "why": "'Most hostel students' मतलब बहुत सारे लोग (they), इसलिए verb पर '-s' नहीं: 'eat'.",
+   "wrong": {
+    "B": "'-s' एक व्यक्ति या चीज़ के लिए है। Students बहुत सारे हैं, इसलिए '-s' नहीं।",
+    "C": "'eating' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "58": {
+   "why": "Joseph एक व्यक्ति है, और यह उसका routine है, इसलिए 'go' पर '-es' लगता है: 'goes'.",
+   "wrong": {
+    "A": "'Joseph' ठीक है: काम करने वाला वही है। Verb को देखिए।",
+    "C": "'library' ठीक है: यह बताता है वह कहाँ जाता है। Verb check कीजिए।",
+    "D": "'class' ठीक है: यह बताता है कब। 'Joseph' के बाद वाला verb देखिए।"
+   }
+  },
+  "59": {
+   "why": "My roommate एक व्यक्ति (she) है, इसलिए 'not' के लिए simple form से पहले 'doesn't': 'doesn't like'.",
+   "wrong": {
+    "B": "'don't' I, you, we, they के लिए है। My roommate she है, इसलिए 'doesn't' कहिए।",
+    "C": "'isn't' like जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "60": {
+   "why": "'You and your friends' मतलब एक से ज़्यादा लोग, इसलिए सवाल 'Do' से शुरू होता है।",
+   "wrong": {
+    "B": "'Does' he, she, it या एक व्यक्ति के लिए है। You and your friends बहुत सारे हैं।",
+    "C": "'Are' के साथ '-ing' वाला word आता है (Are you studying?)। 'Study' के साथ 'Do' से पूछिए।"
+   }
+  },
+  "61": {
+   "why": "'Every year' बताता है कि यह बार-बार होता है, और the fest एक चीज़ (it) है, इसलिए 'happens'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'happen' कई चीज़ों के लिए है। The fest it है।",
+    "B": "'is' और 'happen' साथ नहीं आते। सिर्फ़ 'happens' कहिए।",
+    "D": "'happening' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "62": {
+   "why": "Lakshmi's brother एक व्यक्ति (he) है, इसलिए 'teach' पर '-es' लगता है: 'teaches'. बाद वाला doesn't ठीक है।",
+   "wrong": {
+    "A": "'brother' ठीक है: काम करने वाला वही है। Verb को देखिए।",
+    "C": "'Physics' ठीक है: वह यही पढ़ाता है। 'teach' को check कीजिए।",
+    "D": "'doesn't' he के लिए सही है। पहला verb देखिए, 'brother' के बाद वाला।"
+   }
+  },
+  "63": {
+   "why": "The library एक जगह (it) है, इसलिए 'What time' के बाद 'does' से पूछते हैं, और close simple रहता है।",
+   "wrong": {
+    "A": "'is' 'close' जैसे simple verb के साथ नहीं आता। 'does' से पूछिए।",
+    "B": "'do' I, you, we, they के लिए है। The library it है, इसलिए 'does' लगाइए।"
+   }
+  },
+  "64": {
+   "why": "Our manager एक व्यक्ति है, और 'every Monday' आदत बताता है, इसलिए 'have' बन जाता है 'has'.",
+   "wrong": {
+    "B": "'have' I, you, we, they के लिए है। Our manager एक व्यक्ति है, इसलिए 'has' कहिए।",
+    "C": "'having' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "65": {
+   "why": "'Every month' बताता है कि यह बार-बार होता है, और we के साथ verb पर '-s' नहीं: 'get'.",
+   "wrong": {
+    "B": "'-s' सिर्फ़ he, she, it या एक व्यक्ति के लिए है। We के साथ '-s' नहीं।",
+    "C": "'getting' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "66": {
+   "why": "'Every day' आदत बताता है, और Rahul एक व्यक्ति है, इसलिए 'reach' पर '-es' लगता है: 'reaches'.",
+   "wrong": {
+    "A": "'Rahul' ठीक है: काम करने वाला वही है। Verb को देखिए।",
+    "C": "'office' ठीक है: यह जगह बताता है। 'Rahul' के बाद वाला verb check कीजिए।",
+    "D": "'day' ठीक है: 'every day' आदत बताता है। Verb को देखिए।"
+   }
+  },
+  "67": {
+   "why": "The canteen एक जगह (it) है, इसलिए 'not' के लिए simple form से पहले 'doesn't': 'doesn't serve'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they के लिए है। The canteen it है, इसलिए 'doesn't' कहिए।",
+    "C": "'isn't' 'serve' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "68": {
+   "why": "'How often' आदत के बारे में पूछता है। You के साथ 'do' से पूछते हैं, और check simple रहता है।",
+   "wrong": {
+    "B": "'does' he, she, it या एक व्यक्ति के लिए है। You के साथ 'do' लगाइए।",
+    "C": "'are' के साथ '-ing' वाला word आता है, check के साथ नहीं। आदत के लिए 'do' लगाइए।"
+   }
+  },
+  "69": {
+   "why": "Mr. Iyer एक व्यक्ति हैं, इसलिए verb पर '-s' लगता है। -sh पर ख़त्म होने वाले words में '-es' लगता है: 'finishes'.",
+   "wrong": {
+    "A": "'finishs' में सिर्फ़ '-s' लगा है, पर -sh, -ch, '-s' या -x वाले words में '-es' लगता है।",
+    "B": "बिना '-s' वाला 'finish' I, you, we, they के लिए है। Mr. Iyer he हैं।",
+    "D": "'is' और 'finish' साथ नहीं आते। उनके routine के लिए 'finishes' कहिए।"
+   }
+  },
+  "70": {
+   "why": "Doesn't में पहले से '-s' है, इसलिए उसके बाद verb simple रहता है: 'doesn't allow'.",
+   "wrong": {
+    "A": "'team' ठीक है: यह बताता है किसका leader. 'doesn't' के बाद वाला verb देखिए।",
+    "B": "'doesn't' एक leader (he या she) के लिए सही है। दिक्कत इसके बाद वाले word में है।",
+    "D": "'meetings' ठीक है: यह जगह बताता है। 'doesn't' के बाद वाला verb check कीजिए।"
+   }
+  },
+  "71": {
+   "why": "'Every Friday' बताता है कि यह बार-बार होता है, इसलिए यह routine है: 'sends'.",
+   "wrong": {
+    "A": "'is writing' का मतलब है वह अभी कर रहा है, हर हफ़्ते नहीं।",
+    "B": "'wrote' और 'yesterday' बीते समय की एक बार की बात है।"
+   }
+  },
+  "72": {
+   "why": "'Every evening' आदत बताता है, और my sister एक व्यक्ति (she) है, इसलिए '-s' लगता है: 'listens'.",
+   "wrong": {
+    "A": "'listen' I, you, we, they के लिए है। My sister she है, इसलिए '-s' लगाइए।",
+    "C": "'listening' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "73": {
+   "why": "'Many people' मतलब एक से ज़्यादा (they), इसलिए verb पर '-s' नहीं: 'watch'.",
+   "wrong": {
+    "B": "'-s' एक व्यक्ति या चीज़ के लिए है। Many people एक से ज़्यादा हैं।",
+    "C": "'watching' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "74": {
+   "why": "The evening show एक चीज़ (it) है, और यह fixed timetable है, इसलिए 'start' पर '-s' लगता है: 'starts'.",
+   "wrong": {
+    "A": "'starting' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।",
+    "B": "'start' I, you, we, they या कई shows के लिए है। The show it है।"
+   }
+  },
+  "75": {
+   "why": "This singer एक व्यक्ति (he या she) है, इसलिए 'sing' पर '-s' लगता है: 'sings'.",
+   "wrong": {
+    "A": "'This' ठीक है: यह एक singer की तरफ़ इशारा करता है। Verb को देखिए।",
+    "B": "'singer' ठीक है: काम करने वाला वही है। इसके बाद वाला word check कीजिए।",
+    "D": "'Tamil' ठीक है: यह एक language है। Verb को देखिए।"
+   }
+  },
+  "76": {
+   "why": "My parents दो लोग (they) हैं, इसलिए 'not' के लिए simple form से पहले 'don't': 'don't watch'.",
+   "wrong": {
+    "A": "'doesn't' he, she, it या एक व्यक्ति के लिए है। My parents दो हैं।",
+    "C": "'aren't' 'watch' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "77": {
+   "why": "Imran एक व्यक्ति है, इसलिए 'Does' से पूछते हैं, और उसके बाद verb पर '-s' नहीं: 'sing'.",
+   "wrong": {
+    "B": "'Does ... sings' में '-s' दो बार आ गया। 'Does' के बाद simple form: 'sing'.",
+    "C": "'Do' I, you, we, they के लिए है। Imran he है, इसलिए 'Does' लगाइए।",
+    "D": "'Is' 'sing' जैसे simple verb के साथ नहीं आता। 'Does' से पूछिए।"
+   }
+  },
+  "78": {
+   "why": "'Everybody' मतलब हर एक व्यक्ति, इसलिए यह he या she की तरह चलता है, और 'love' पर '-s' लगता है: 'loves'.",
+   "wrong": {
+    "A": "'Everybody' subject के रूप में ठीक है। पर यह he की तरह चलता है, इसलिए verb को देखिए।",
+    "B": "'hostel' ठीक है: यह जगह बताता है। इसके बाद वाला verb check कीजिए।",
+    "D": "'songs' ठीक है: film में कई गाने हैं। Verb को देखिए।"
+   }
+  },
+  "79": {
+   "why": "यहाँ think का मतलब है राय रखना, एक state, अभी चल रहा काम नहीं, इसलिए 'thinks' कहते हैं।",
+   "wrong": {
+    "A": "'is thinking' तब कहते हैं जब दिमाग़ में अभी कोई बात चल रही हो। राय के लिए thinks.",
+    "B": "बिना '-s' वाला 'think' I, you, we, they के लिए है। My cousin एक व्यक्ति है।",
+    "C": "अकेले 'thinking' verb का काम नहीं कर सकता। राय के लिए 'thinks' कहिए।"
+   }
+  },
+  "80": {
+   "why": "This bus एक चीज़ (it) है, और यह हर trip पर ऐसा करती है, इसलिए 'stop' पर '-s' लगता है: 'stops'.",
+   "wrong": {
+    "A": "'stop' I, you, we, they या कई buses के लिए है। This bus it है।",
+    "C": "'stopping' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "81": {
+   "why": "'Every winter' आदत बताता है, और my grandparents दो लोग (they) हैं, इसलिए '-es' नहीं: 'go'.",
+   "wrong": {
+    "B": "'-es' एक व्यक्ति या चीज़ के लिए है। My grandparents दो लोग हैं।",
+    "C": "'going' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "82": {
+   "why": "'Always' आदत बताता है, और Tenzin एक व्यक्ति है, इसलिए 'carry' में y को i करके '-es': 'carries'.",
+   "wrong": {
+    "A": "'always' ठीक है और सही जगह पर है, verb से पहले। 'carry' को check कीजिए।",
+    "C": "'map' ठीक है: वह यही साथ रखता है। always के बाद वाला verb देखिए।",
+    "D": "'trekking' ठीक है: 'goes trekking' आम phrase है। 'carry' को देखिए।"
+   }
+  },
+  "83": {
+   "why": "The hotel एक जगह (it) है, इसलिए 'not' के लिए simple form से पहले 'doesn't': 'doesn't give'.",
+   "wrong": {
+    "A": "'isn't' 'give' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।",
+    "B": "'don't' I, you, we, they के लिए है। The hotel it है, इसलिए 'doesn't' कहिए।"
+   }
+  },
+  "84": {
+   "why": "This train एक चीज़ (it) है, और 'stop' पर '-s' नहीं है, इसलिए सवाल 'Does' से शुरू होता है।",
+   "wrong": {
+    "A": "'Is' 'stop' जैसे simple verb के साथ नहीं आता। 'Does' से पूछिए।",
+    "B": "'Do' I, you, we, they या कई trains के लिए है। This train it है।"
+   }
+  },
+  "85": {
+   "why": "'Usually' आदत बताता है, और we के साथ verb पर '-s' नहीं: 'travel'.",
+   "wrong": {
+    "A": "'-s' सिर्फ़ he, she, it या एक व्यक्ति के लिए है। We के साथ '-s' नहीं।",
+    "C": "'are' और 'travel' साथ नहीं आते। आदत के लिए सिर्फ़ 'travel' कहिए।"
+   }
+  },
+  "86": {
+   "why": "सवाल में पहले से does है, जिसमें '-s' है, इसलिए verb simple रहता है: 'cost'.",
+   "wrong": {
+    "A": "'much' ठीक है: 'How much' पैसों के बारे में पूछता है। आख़िरी verb देखिए।",
+    "B": "'does' एक ticket के लिए सही है। दिक्कत इसके बाद वाले '-s' में है।",
+    "C": "'ticket' ठीक है: इसी के बारे में पूछ रहे हैं। 'costs' को check कीजिए।"
+   }
+  },
+  "87": {
+   "why": "'Is packing' और 'right now' बताते हैं कि काम अभी चल रहा है। Present simple आदत बताता है।",
+   "wrong": {
+    "A": "'packs ... before every trip' आदत है, जो वह बार-बार करती है।",
+    "B": "'packed' और 'last night' बीते समय की ख़त्म हो चुकी बात है।"
+   }
+  },
+  "88": {
+   "why": "'Every month' आदत बताता है, और Ananya एक व्यक्ति (she) है, इसलिए 'save' पर '-s' लगता है: 'saves'.",
+   "wrong": {
+    "A": "'save' I, you, we, they के लिए है। Ananya she है, इसलिए '-s' लगाइए।",
+    "C": "'saving' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "89": {
+   "why": "The vegetable sellers एक से ज़्यादा (they) हैं, इसलिए verb पर '-s' नहीं: 'accept'.",
+   "wrong": {
+    "A": "'-s' एक व्यक्ति या चीज़ के लिए है। Sellers बहुत सारे हैं, इसलिए '-s' नहीं।",
+    "C": "'accepting' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "90": {
+   "why": "This shop एक चीज़ (it) है, इसलिए 'sell' पर '-s' लगता है: 'sells'.",
+   "wrong": {
+    "A": "'This' ठीक है: यह एक shop की तरफ़ इशारा करता है। Verb को देखिए।",
+    "B": "'shop' ठीक है: काम करने वाली चीज़ यही है। इसके बाद वाला word check कीजिए।",
+    "D": "'prices' ठीक है: दाम कई हैं। Verb को देखिए।"
+   }
+  },
+  "91": {
+   "why": "My father एक व्यक्ति (he) हैं, इसलिए 'not' के लिए simple form से पहले 'doesn't': 'doesn't like'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they के लिए है। My father he हैं, इसलिए 'doesn't' कहिए।",
+    "C": "'isn't' like जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "92": {
+   "why": "A kilo एक मात्रा (it) है, इसलिए 'How much' के बाद 'does' से पूछते हैं, और cost simple रहता है।",
+   "wrong": {
+    "A": "'do' I, you, we, they के लिए है। यहाँ subject a kilo है, जो it है।",
+    "C": "'is' 'cost' जैसे simple verb के साथ नहीं आता। 'does' से पूछिए।"
+   }
+  },
+  "93": {
+   "why": "Your parents दो लोग (they) हैं, इसलिए 'Do' से पूछते हैं, और 'give' पर '-s' नहीं।",
+   "wrong": {
+    "A": "'Do' के बाद verb पर '-s' नहीं लगता: 'give', 'gives' नहीं।",
+    "B": "'Does' एक व्यक्ति के लिए है। Your parents दो हैं, इसलिए 'Do' लगाइए।"
+   }
+  },
+  "94": {
+   "why": "'Never' आदत बताता है, और Harpreet एक व्यक्ति है, इसलिए 'spend' पर '-s': 'spends'. Never से '-s' नहीं हटता।",
+   "wrong": {
+    "A": "'never' ठीक है और सही जगह पर है। पर इससे '-s' नहीं हटता; spend को check कीजिए।",
+    "C": "'things' ठीक है: यह बताता है वह क्या ख़रीदती है। never के बाद वाला verb देखिए।",
+    "D": "'need' 'doesn't' के बाद सही है, बिना '-s'. never के बाद वाला verb देखिए।"
+   }
+  },
+  "95": {
+   "why": "Subject the price है, एक चीज़ (it), onions नहीं, इसलिए 'go' पर '-es' लगता है: 'goes up'.",
+   "wrong": {
+    "A": "'go up' onions के साथ ठीक होता, पर subject the price है, जो it है।",
+    "B": "'going up' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "96": {
+   "why": "'Every morning' आदत बताता है, और my grandfather एक व्यक्ति (he) हैं, इसलिए 'do' बन जाता है 'does'.",
+   "wrong": {
+    "A": "'do' I, you, we, they के लिए है। My grandfather he हैं, इसलिए 'does' लगाइए।",
+    "C": "'doing' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "97": {
+   "why": "Doctors एक से ज़्यादा (they) हैं, इसलिए verb पर '-s' नहीं: say.",
+   "wrong": {
+    "A": "'-s' एक व्यक्ति या चीज़ के लिए है। Doctors बहुत सारे हैं, इसलिए '-s' नहीं।",
+    "C": "'saying' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "98": {
+   "why": "'Every Sunday' आदत बताता है, और Priya एक व्यक्ति (she) है, इसलिए 'run' पर '-s' लगता है: 'runs'.",
+   "wrong": {
+    "A": "'Priya' ठीक है: काम करने वाली वही है। Verb को देखिए।",
+    "C": "'kilometres' ठीक है: पाँच एक से ज़्यादा है। Verb check कीजिए।",
+    "D": "'morning' ठीक है: यह बताता है कब। 'Priya' के बाद वाला verb देखिए।"
+   }
+  },
+  "99": {
+   "why": "I के साथ 'not' वाली आदत के लिए simple form से पहले 'don't': 'don't eat'.",
+   "wrong": {
+    "A": "'doesn't' he, she, it के लिए है। I के साथ 'don't' लगाइए।",
+    "C": "'am not' 'eat' जैसे simple verb से पहले नहीं आता। 'don't' लगाइए।"
+   }
+  },
+  "100": {
+   "why": "Your trainer एक व्यक्ति है, और 'give' पर '-s' नहीं है, इसलिए सवाल 'Does' से शुरू होता है।",
+   "wrong": {
+    "A": "'Do' I, you, we, they के लिए है। Your trainer एक व्यक्ति है, इसलिए 'Does' लगाइए।",
+    "C": "'Is' 'give' जैसे simple verb के साथ नहीं आता। 'Does' से पूछिए।"
+   }
+  },
+  "101": {
+   "why": "यह fact है, और a good night's sleep एक चीज़ (it) है, इसलिए 'help' पर '-s' लगता है: 'helps'.",
+   "wrong": {
+    "B": "बिना '-s' वाला 'help' कई चीज़ों के लिए है। Sleep it है, इसलिए '-s' लगाइए।",
+    "C": "'is' और 'help' साथ नहीं आते। Fact के लिए सिर्फ़ 'helps' चाहिए।",
+    "D": "'helping' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "102": {
+   "why": "Fatima's doctor एक व्यक्ति है, इसलिए 'say' पर '-s' लगता है: 'says'. 'Needs' पहले से सही है।",
+   "wrong": {
+    "A": "'doctor' ठीक है: काम करने वाला वही है। इसके बाद वाला word देखिए।",
+    "C": "'needs' ठीक है: she एक व्यक्ति है, इसलिए '-s' है। 'doctor' के बाद वाला word देखिए।",
+    "D": "'less' ठीक है: यह screen time के साथ जाता है। 'doctor' के बाद वाला verb check कीजिए।"
+   }
+  },
+  "103": {
+   "why": "English के सवाल में you से पहले 'do' आता है, और sleep simple रहता है: 'do you sleep'.",
+   "wrong": {
+    "A": "हिंदी के सवाल में words का order वही रहता है, पर English में you से पहले 'do' चाहिए।",
+    "B": "'does' he, she, it के लिए है। You के साथ 'do' लगाइए।",
+    "C": "'are' 'sleep' जैसे simple verb के साथ नहीं आता। 'do' लगाइए।"
+   }
+  },
+  "104": {
+   "why": "My uncle एक व्यक्ति (he) हैं, और वे हर साल यही करते हैं, इसलिए 'grow' पर '-s' लगता है: 'grows'.",
+   "wrong": {
+    "A": "'grow' I, you, we, they के लिए है। My uncle he हैं, इसलिए '-s' लगाइए।",
+    "C": "'growing' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "105": {
+   "why": "'Every afternoon' आदत बताता है, और the cows एक से ज़्यादा (they) हैं, इसलिए '-s' नहीं: 'eat'.",
+   "wrong": {
+    "A": "'-s' एक व्यक्ति या चीज़ के लिए है। Cows बहुत सारी हैं, इसलिए '-s' नहीं।",
+    "C": "'eating' से पहले 'are' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "106": {
+   "why": "'Usually' बताता है कि आम तौर पर क्या होता है, और the monsoon it है, इसलिए 'arrive' पर '-s': 'arrives'.",
+   "wrong": {
+    "A": "'monsoon' ठीक है: काम करने वाली चीज़ यही है। Verb को देखिए।",
+    "B": "'usually' ठीक है और सही जगह पर है, verb से पहले। 'arrive' को check कीजिए।",
+    "D": "'June' ठीक है: यह बताता है कब। usually के बाद वाला verb देखिए।"
+   }
+  },
+  "107": {
+   "why": "Our village एक जगह (it) है, इसलिए 'not' के लिए simple form से पहले 'doesn't': 'doesn't have'.",
+   "wrong": {
+    "A": "'don't' I, you, we, they के लिए है। Our village it है, इसलिए 'doesn't' कहिए।",
+    "C": "'isn't' 'have' जैसे simple verb से पहले नहीं आता। 'doesn't' लगाइए।"
+   }
+  },
+  "108": {
+   "why": "Farmers एक से ज़्यादा (they) हैं, इसलिए 'When' के बाद 'do' से पूछते हैं, और sow simple रहता है।",
+   "wrong": {
+    "A": "'does' he, she, it या एक व्यक्ति के लिए है। Farmers बहुत सारे हैं।",
+    "C": "'are' 'sow' जैसे simple verb के साथ नहीं आता। 'do' से पूछिए।"
+   }
+  },
+  "109": {
+   "why": "यह Lakshmi का रोज़ का routine है, और वह एक व्यक्ति है, इसलिए 'feed' पर '-s' लगता है: 'feeds'.",
+   "wrong": {
+    "A": "बिना '-s' वाला 'feed' I, you, we, they के लिए है। Lakshmi she है।",
+    "B": "'is' और 'feed' साथ नहीं आते। Routine के लिए सिर्फ़ 'feeds' कहिए।",
+    "C": "'feeding' से पहले 'is' चाहिए। अकेले यह verb का काम नहीं कर सकता।"
+   }
+  },
+  "110": {
+   "why": "सवाल 'Does' से शुरू होता है, जिसमें पहले से '-s' है, इसलिए verb simple रहता है: 'open'.",
+   "wrong": {
+    "A": "'Does' the mandi (एक जगह) के लिए सही है। इसके बाद वाला verb देखिए।",
+    "B": "'mandi' ठीक है: इसी जगह के बारे में पूछ रहे हैं। 'opens' को check कीजिए।",
+    "D": "'market' ठीक है: 'market days' बताता है कौन से दिन। 'opens' को देखिए।"
+   }
+  },
+  "111": {
+   "why": "'Know' एक state है, अभी चल रहा काम नहीं, इसलिए '-ing' नहीं। Grandmother she है, इसलिए knows.",
+   "wrong": {
+    "A": "'is knowing' 'जानती है' जैसा लगता है, पर know एक state है, इसलिए English में 'is knowing' नहीं कहते।",
+    "B": "बिना '-s' वाला 'know' I, you, we, they के लिए है। My grandmother she हैं।"
+   }
+  }
+ }
+}

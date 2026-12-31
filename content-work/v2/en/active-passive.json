@@ -1,0 +1,2077 @@
+{
+ "id": "active-passive",
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "Use the passive when what happened matters more than who did it, or when we don't know who did it. 'The police caught the thief' puts the police first. 'The thief was caught' puts the thief first and tells us what happened to him."
+  },
+  {
+   "n": 2,
+   "type": "rule",
+   "en": "To make the passive, start with the thing the action happens to. Then put a form of 'be' and the third form of the verb ('made', 'written', 'built', 'cleaned'). Choose 'be' by the time: 'is' / 'are' for now and habits, 'was' / 'were' for the past, 'will be' for the future."
+  },
+  {
+   "n": 3,
+   "type": "pattern",
+   "en": "Tea / These phones / The bridge + is / are / was / were + grown, made, built → Tea is grown in Assam."
+  },
+  {
+   "n": 4,
+   "type": "rule",
+   "en": "For other times, only the 'be' part changes, never the third form: 'is being built' (the work is going on now), 'has been finished' (it is done now), 'will be announced' (later). After 'can', 'must' or 'should', put 'be': 'must be filled', 'can be used'."
+  },
+  {
+   "n": 5,
+   "type": "pattern",
+   "en": "is being / has been / will be / must be + cleaned, finished, sent → The results will be announced next week."
+  },
+  {
+   "n": 6,
+   "type": "rule",
+   "en": "To say who did the action, add 'by' and the person: The letter was written by Riya. Leave 'by' out when the doer is not known or not important: My phone was stolen. To ask, put 'is', 'was', 'has' or 'will' first: Was the match cancelled?"
+  },
+  {
+   "n": 7,
+   "type": "pattern",
+   "en": "Was / Were / Is / Are + the match, the tickets + cancelled, sold, booked → Were the tickets booked online?"
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "The police caught the thief. → The thief was caught by the police."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "They are building a new metro line. → A new metro line is being built."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "Arjun has finished the work. → The work has been finished by Arjun."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "This form must be filled in with a blue pen."
+  },
+  {
+   "n": 12,
+   "type": "tip",
+   "en": "After be, always use the third form: 'was written', not 'was wrote'; 'is made', not 'is make'. And match be to the thing: 'The windows were cleaned', not 'The windows was cleaned'."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't add 'by them', 'by people' or 'by someone' when the doer doesn't matter. Say 'English is spoken in many countries', not 'English is spoken by people in many countries'."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "",
+   "difficulty": 1,
+   "question": "This temple ___ in 1850.",
+   "options": [
+    "built",
+    "was built",
+    "has build",
+    "is building"
+   ],
+   "answer": "B",
+   "why": "A temple can't build anything; people built it. 1850 is in the past, so we say 'was built'.",
+   "wrong": {
+    "A": "'built' alone makes the temple the builder. People built it, so add 'was': 'was built'.",
+    "C": "'has build' mixes two forms. The temple didn't build anything, and 1850 needs 'was built'.",
+    "D": "'is building' means the temple is building something now. People built it in 1850."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "",
+   "difficulty": 1,
+   "question": "English ___ in many countries.",
+   "options": [
+    "is spoken",
+    "speaks",
+    "is speaking",
+    "spoke"
+   ],
+   "answer": "A",
+   "why": "English doesn't speak; people speak it. This is true now, so we use 'is' and the third form: 'is spoken'.",
+   "wrong": {
+    "B": "'speaks' makes English the speaker. People speak English, so say 'is spoken'.",
+    "C": "'is speaking' means English is talking right now. A language is spoken by people.",
+    "D": "'spoke' is the past, and it makes English the speaker. For a fact now, say 'is spoken'."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the passive form: Riya cooks dinner.",
+   "options": [
+    "Dinner was cooked by Riya.",
+    "Dinner is cooking by Riya.",
+    "Dinner is cooked by Riya.",
+    "Dinner cooked by Riya."
+   ],
+   "answer": "C",
+   "why": "'Cooks' is about now or a habit, so the passive uses 'is' and the third form: Dinner is cooked by Riya.",
+   "wrong": {
+    "A": "'was cooked' moves it to the past. 'Riya cooks' is about now, so use 'is'.",
+    "B": "'is cooking' means the dinner is doing the cooking. Use the third form: 'is cooked'.",
+    "D": "Without is, 'Dinner cooked' makes the dinner the cook. Put 'is' before 'cooked'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "",
+   "difficulty": 1,
+   "question": "The letters ___ by the postman every morning.",
+   "options": [
+    "is delivered",
+    "are delivered",
+    "delivered",
+    "are delivering"
+   ],
+   "answer": "B",
+   "why": "'The letters' are more than one, and 'every morning' is a habit, so we say 'are delivered'.",
+   "wrong": {
+    "A": "'is' is for one thing. The letters are more than one, so use 'are'.",
+    "C": "'delivered' alone makes the letters the ones delivering. Add 'are': 'are delivered'.",
+    "D": "'are delivering' means the letters deliver something. The postman delivers them."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "",
+   "difficulty": 1,
+   "question": "Choose the passive form: The police caught the thief.",
+   "options": [
+    "The thief is caught by the police.",
+    "The thief has caught by the police.",
+    "The thief was catching by the police.",
+    "The thief was caught by the police."
+   ],
+   "answer": "D",
+   "why": "'Caught' is a finished past action, so the passive uses 'was' and the third form: The thief was caught.",
+   "wrong": {
+    "A": "'is caught' is about now. The police caught him in the past, so use 'was'.",
+    "B": "'has caught' means the thief did the catching. The police caught him, so say 'was caught'.",
+    "C": "'was catching' means the thief was catching something. Use the third form: 'was caught'."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "",
+   "difficulty": 2,
+   "question": "A new flyover ___ near our school these days.",
+   "options": [
+    "is being built",
+    "is built",
+    "has built",
+    "was building"
+   ],
+   "answer": "A",
+   "why": "'These days' shows work that is still going on now, so we put 'being' in: 'is being built'.",
+   "wrong": {
+    "B": "'is built' is for facts and habits, not work going on these days. Add 'being'.",
+    "C": "'has built' means the flyover built something. Workers build a flyover.",
+    "D": "'was building' is the past, and it makes the flyover the builder. Say 'is being built'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Which word is wrong? The windows was cleaned yesterday.",
+   "options": [
+    "The",
+    "was",
+    "cleaned",
+    "yesterday"
+   ],
+   "answer": "B",
+   "why": "'The windows' are more than one, so in the past the 'be' word must be 'were': 'were cleaned'.",
+   "wrong": {
+    "A": "'The' is fine: it points to the windows. Look at the word right after 'windows'.",
+    "C": "'cleaned' is the right third form after 'be'. Check the word before it.",
+    "D": "'yesterday' is fine: it shows the past. Look at 'was', because windows are more than one."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the passive form: Arjun has finished the project.",
+   "options": [
+    "The project has finished by Arjun.",
+    "The project has been finished by Arjun.",
+    "The project had been finished by Arjun.",
+    "The project is finished by Arjun."
+   ],
+   "answer": "B",
+   "why": "'Has finished' means it is done now, so the passive keeps 'has' and adds 'been': 'has been finished'.",
+   "wrong": {
+    "A": "'has finished' without been makes the project the one finishing. Add 'been'.",
+    "C": "'had been' moves it further back into the past. 'Has finished' is about now.",
+    "D": "'is finished' loses the meaning of 'has', 'done by now'. Keep 'has' and add 'been'."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "",
+   "difficulty": 2,
+   "question": "The results ___ next week.",
+   "options": [
+    "will announce",
+    "will been announced",
+    "will be announced",
+    "are announcing"
+   ],
+   "answer": "C",
+   "why": "'Next week' is the future, and someone announces the results, so we say 'will be announced'.",
+   "wrong": {
+    "A": "'will announce' means the results will announce something. They are announced, so add 'be'.",
+    "B": "After 'will', use the simple form 'be', not 'been': 'will be announced'.",
+    "D": "'are announcing' makes the results the ones announcing. Someone announces them."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "",
+   "difficulty": 2,
+   "question": "Choose the passive form: They are painting the house.",
+   "options": [
+    "The house is painted.",
+    "The house is being painted.",
+    "The house was being painted.",
+    "The house has been painting."
+   ],
+   "answer": "B",
+   "why": "'Are painting' is going on now, so the passive is 'is being painted'. 'By them' is not needed.",
+   "wrong": {
+    "A": "'is painted' is for facts and habits. The painting is going on now, so add 'being'.",
+    "C": "'was being painted' moves it to the past. 'Are painting' is about now.",
+    "D": "'has been painting' means the house itself is painting. Use 'being painted'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Which word is wrong? The match was watch by millions of people.",
+   "options": [
+    "match",
+    "was",
+    "watch",
+    "millions"
+   ],
+   "answer": "C",
+   "why": "After 'was' in a passive sentence, the verb takes its third form: 'was watched' by millions.",
+   "wrong": {
+    "A": "'match' is fine: it is the thing that was watched. Look at the verb after 'was'.",
+    "B": "'was' is right: the match is one thing, in the past. Check the verb after it.",
+    "D": "'millions' is fine: it tells us who watched. Look at the verb after 'was'."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "",
+   "difficulty": 3,
+   "question": "This form must ___ in ink.",
+   "options": [
+    "fill",
+    "been filled",
+    "filled",
+    "be filled"
+   ],
+   "answer": "D",
+   "why": "The form doesn't fill anything; someone fills it. After 'must', put 'be' and the third form: 'must be filled'.",
+   "wrong": {
+    "A": "'must fill' means the form has to fill something. Someone fills the form.",
+    "B": "After 'must', use the simple form 'be', not 'been': 'must be filled'.",
+    "C": "'must filled' is missing 'be'. After 'must', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the active form: The cake was cut by Meera.",
+   "options": [
+    "Meera cut the cake.",
+    "Meera cuts the cake.",
+    "Meera has cut the cake.",
+    "Meera was cutting the cake."
+   ],
+   "answer": "A",
+   "why": "'Was cut' is one finished action in the past, so the active is also the past: Meera cut the cake.",
+   "wrong": {
+    "B": "'cuts' is about habits or now. 'Was cut' is the past, so use 'cut'.",
+    "C": "'has cut' means done by now. 'Was cut' is a plain past, so use 'cut'.",
+    "D": "'was cutting' means she was in the middle of cutting. 'Was cut' is one finished action."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My phone was stole yesterday.",
+    "My phone stolen yesterday.",
+    "My phone is stolen yesterday.",
+    "My phone was stolen yesterday."
+   ],
+   "answer": "D",
+   "why": "'Yesterday' is the past, so use 'was' and the third form, 'stolen'. We don't know the thief, so there is no 'by'.",
+   "wrong": {
+    "A": "'stole' is the past form. After was, use the third form: 'stolen'.",
+    "B": "'My phone stolen' is missing was. Put 'was' before 'stolen'.",
+    "C": "'is' is for now. 'Yesterday' is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "",
+   "difficulty": 3,
+   "question": "Choose the passive form: Who wrote this poem?",
+   "options": [
+    "Who was this poem written?",
+    "By whom was this poem written?",
+    "By whom this poem was written?",
+    "By whom was this poem wrote?"
+   ],
+   "answer": "B",
+   "why": "Who becomes 'by whom', and in a question 'was' comes before the poem: By whom was this poem written?",
+   "wrong": {
+    "A": "This is missing 'by'. The poet is the doer, so the question needs 'by whom'.",
+    "C": "In a question, 'was' comes before 'this poem', not after it.",
+    "D": "'wrote' is the past form. After 'was', use the third form: 'written'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Idlis ___ from rice and urad dal.",
+   "options": [
+    "make",
+    "are made",
+    "are making"
+   ],
+   "answer": "B",
+   "why": "Idlis don't make anything; people make them. This is a general fact about many idlis, so we say 'are made'.",
+   "wrong": {
+    "A": "'make' says the idlis do the making. Idlis don't make anything; people make them.",
+    "C": "'are making' means the idlis are making something right now. People make idlis."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "The vegetables ___ by my father yesterday morning.",
+   "options": [
+    "were cut",
+    "are cut",
+    "was cut"
+   ],
+   "answer": "A",
+   "why": "'Yesterday morning' is the past, and the vegetables are more than one, so we say 'were cut'.",
+   "wrong": {
+    "B": "'are cut' is for now or habits. 'Yesterday morning' is the past, so use 'were'.",
+    "C": "'was' is for one thing. The vegetables are more than one, so use 'were'."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "In most Indian homes, tea ___ with milk and ginger.",
+   "options": [
+    "is making",
+    "made",
+    "is made"
+   ],
+   "answer": "C",
+   "why": "Tea doesn't make anything; people make it, and this is a habit in many homes, so we say 'is made'.",
+   "wrong": {
+    "A": "'is making' means the tea is making something. People make the tea.",
+    "B": "'Tea made' is missing 'is'. In a passive sentence, put 'is' before the third form."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Which word is wrong? The biryani was cook by Imran's uncle for the wedding.",
+   "options": [
+    "cook",
+    "Imran's",
+    "uncle",
+    "wedding"
+   ],
+   "answer": "A",
+   "why": "After 'was' in a passive sentence, the verb takes its third form: 'was cooked' by Imran's uncle.",
+   "wrong": {
+    "B": "'Imran's' is fine: it says whose uncle. Look at the verb after 'was'.",
+    "C": "'uncle' is fine: he is the cook, after 'by'. Look at the verb after 'was'.",
+    "D": "'wedding' is fine: it says what the biryani was for. Look at the verb."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Your pizza ___ right now, and it will reach you in twenty minutes.",
+   "options": [
+    "is baked",
+    "has baked",
+    "is being baked"
+   ],
+   "answer": "C",
+   "why": "'Right now' shows the work is going on, so we use 'is being' and the third form: 'is being baked'.",
+   "wrong": {
+    "A": "'is baked' is for facts and habits. 'Right now' needs 'being': 'is being baked'.",
+    "B": "'has baked' says the pizza baked something. The cook bakes the pizza."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Look! The whole cake has eaten.",
+    "Look! The whole cake has been ate.",
+    "Look! The whole cake have been eaten.",
+    "Look! The whole cake has been eaten."
+   ],
+   "answer": "D",
+   "why": "The cake is finished now, and someone ate it, so we say 'has been' and the third form: 'has been eaten'.",
+   "wrong": {
+    "A": "'has eaten' says the cake ate something. Add 'been': 'has been eaten'.",
+    "B": "'ate' is the past form. After 'been', use the third form: 'eaten'.",
+    "C": "'have' is for more than one. The cake is one thing, so use 'has'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the passive form: Meera's grandmother makes this pickle every summer.",
+   "options": [
+    "This pickle was made by Meera's grandmother every summer.",
+    "This pickle is made by Meera's grandmother every summer.",
+    "This pickle is making by Meera's grandmother every summer.",
+    "This pickle made by Meera's grandmother every summer."
+   ],
+   "answer": "B",
+   "why": "'Makes every summer' is a habit now, so the passive uses 'is' and the third form: 'is made'.",
+   "wrong": {
+    "A": "'was made' moves it to the past. 'Makes every summer' is a habit now, so use 'is'.",
+    "C": "'is making' means the pickle is making something. Use the third form: 'is made'.",
+    "D": "Without is, the sentence has no proper verb. Put 'is' before 'made'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Rajma should soaked overnight before cooking.",
+    "Rajma should be soak overnight before cooking.",
+    "Rajma should be soaked overnight before cooking.",
+    "Rajma should been soaked overnight before cooking."
+   ],
+   "answer": "C",
+   "why": "Someone soaks the rajma, so after 'should' we put 'be' and the third form: 'should be soaked'.",
+   "wrong": {
+    "A": "'should soaked' is missing 'be'. After 'should', put 'be' before the third form.",
+    "B": "'soak' is the simple form. After 'should be', use the third form: 'soaked'.",
+    "D": "After 'should', use the simple form 'be', not 'been': 'should be soaked'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Millions of UPI payments ___ in India every day.",
+   "options": [
+    "make",
+    "are made",
+    "is made"
+   ],
+   "answer": "B",
+   "why": "People make the payments, and millions are more than one, and 'every day' is a habit, so we say 'are made'.",
+   "wrong": {
+    "A": "'make' says the payments do something. People make payments, so say 'are made'.",
+    "C": "'is' is for one thing. Millions of payments are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "This phone ___ in a factory near Chennai last year.",
+   "options": [
+    "was made",
+    "is made",
+    "made"
+   ],
+   "answer": "A",
+   "why": "'Last year' is the past, and the phone didn't make anything, so we say 'was' and the third form: 'was made'.",
+   "wrong": {
+    "B": "'is made' is for now. 'Last year' is the past, so use 'was'.",
+    "C": "'This phone made' says the phone made something. A factory made it, so add 'was'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "My Instagram account ___ by someone last night.",
+   "options": [
+    "hacked",
+    "is hacked",
+    "was hacked"
+   ],
+   "answer": "C",
+   "why": "'Last night' is the past, and someone else did it to my account, so we say 'was hacked'.",
+   "wrong": {
+    "A": "'My account hacked' says the account did the hacking. Someone hacked it, so add 'was'.",
+    "B": "'is hacked' is for now. 'Last night' is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which word is wrong? The new update will be install on all the phones tonight.",
+   "options": [
+    "update",
+    "will",
+    "be",
+    "install"
+   ],
+   "answer": "D",
+   "why": "After 'will be', the verb takes its third form, because someone installs the update: 'will be installed'.",
+   "wrong": {
+    "A": "'update' is fine: it is the thing that will be installed. Look at the verb after 'be'.",
+    "B": "'will' is right: 'tonight' is in the future. Check the verb after 'be'.",
+    "C": "'be' is right after 'will'. Check the verb that comes after it."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Don't worry, your photos ___. They are safe in the cloud.",
+   "options": [
+    "haven't deleted",
+    "haven't been deleted",
+    "hasn't been deleted"
+   ],
+   "answer": "B",
+   "why": "The photos are more than one, and nobody has deleted them up to now, so we say 'haven't been deleted'.",
+   "wrong": {
+    "A": "'haven't deleted' says the photos didn't delete something. Add 'been': 'haven't been deleted'.",
+    "C": "'hasn't' is for one thing. Your photos are more than one, so use 'haven't'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Which sentence is in the passive?",
+   "options": [
+    "The floor is cleaned by the robot every night.",
+    "The robot cleans the floor every night.",
+    "The robot is cleaning the floor now."
+   ],
+   "answer": "A",
+   "why": "In the passive, the thing the action happens to comes first, with 'is' and the third form: The floor is cleaned.",
+   "wrong": {
+    "B": "Here the robot, the doer, comes first. That is the active form.",
+    "C": "'is cleaning' has the robot doing the action now. That is active, not passive."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where was the first computer made?",
+    "Where the first computer was made?",
+    "Where was the first computer make?",
+    "Where did the first computer made?"
+   ],
+   "answer": "A",
+   "why": "This asks about a past passive, so 'was' comes before 'the first computer', then the third form: 'made'.",
+   "wrong": {
+    "B": "In a question, 'was' comes before 'the first computer', not after it.",
+    "C": "'make' is the simple form. After 'was', use the third form: 'made'.",
+    "D": "'did' can't go with a passive. Use 'was' and the third form: 'was made'."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Your OTP must not ___ with anyone, not even the bank.",
+   "options": [
+    "share",
+    "be shared",
+    "been shared",
+    "shared"
+   ],
+   "answer": "B",
+   "why": "Someone shares an OTP; it doesn't share anything. After 'must not', put 'be' and the third form: 'be shared'.",
+   "wrong": {
+    "A": "'must not share' says the OTP shares something. You share an OTP, so add 'be'.",
+    "C": "After 'must not', use the simple form 'be', not 'been': 'must not be shared'.",
+    "D": "'must not shared' is missing 'be'. After 'must not', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "I ___ in Lucknow, but I grew up in Kanpur.",
+   "options": [
+    "was born",
+    "am born",
+    "born"
+   ],
+   "answer": "A",
+   "why": "Being born is something that happened to you, in the past, so we always say 'was born'.",
+   "wrong": {
+    "B": "'am born' is for now. Your birth happened in the past, so say 'was born'.",
+    "C": "'I born' has no 'be' word. Being born happened to you, so say 'was born'."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "All candidates ___ to bring two photos to the interview.",
+   "options": [
+    "ask",
+    "are asking",
+    "are asked"
+   ],
+   "answer": "C",
+   "why": "The company asks the candidates; they don't ask. They are more than one, so we say 'are asked'.",
+   "wrong": {
+    "A": "'ask' says the candidates do the asking. The company asks them, so say 'are asked'.",
+    "B": "'are asking' means the candidates are asking someone. Here someone asks them."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The interview results ___ to you by email next Monday.",
+   "options": [
+    "will send",
+    "will be sent",
+    "will sent"
+   ],
+   "answer": "B",
+   "why": "'Next Monday' is the future, and someone sends the results, so we say 'will be' and the third form: sent.",
+   "wrong": {
+    "A": "'will send' says the results will send something. Someone sends them, so add 'be'.",
+    "C": "'will sent' is missing 'be'. After 'will', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Which word is wrong? I was select for the final HR round last week.",
+   "options": [
+    "was",
+    "select",
+    "final",
+    "week"
+   ],
+   "answer": "B",
+   "why": "The company selected you, so after 'was' the verb takes its third form: 'was selected'.",
+   "wrong": {
+    "A": "'was' is right: you are one person, and 'last week' is the past. Look at the next verb.",
+    "C": "'final' is fine: it says which round. Look at the verb after 'was'.",
+    "D": "'week' is fine: 'last week' shows the past. Check the verb after 'was'."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "At this company, group discussions ___ in English.",
+   "options": [
+    "are conducted",
+    "conduct",
+    "is conducted"
+   ],
+   "answer": "A",
+   "why": "Group discussions are more than one, and the company runs them as a habit, so we say 'are conducted'.",
+   "wrong": {
+    "B": "'conduct' says the discussions do the conducting. The company conducts them.",
+    "C": "'is' is for one thing. Group discussions are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Ten people have been called for the second round.",
+    "Ten people have called for the second round.",
+    "Ten people has been called for the second round.",
+    "Ten people have been call for the second round."
+   ],
+   "answer": "A",
+   "why": "The company called them, it is done now, and ten people are more than one, so we say 'have been called'.",
+   "wrong": {
+    "B": "'have called' means the ten people phoned someone. Add 'been': 'have been called'.",
+    "C": "'has' is for one person. Ten people are more than one, so use 'have'.",
+    "D": "'call' is the simple form. After 'been', use the third form: 'called'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Choose the passive form: The manager will interview you tomorrow.",
+   "options": [
+    "You will interview by the manager tomorrow.",
+    "You will be interview by the manager tomorrow.",
+    "You will be interviewed by the manager tomorrow.",
+    "You will been interviewed by the manager tomorrow."
+   ],
+   "answer": "C",
+   "why": "'Will interview' is the future, so the passive uses 'will be' and the third form: 'will be interviewed'.",
+   "wrong": {
+    "A": "'will interview' says you do the interviewing. Add 'be': 'will be interviewed'.",
+    "B": "'interview' is the simple form. After 'will be', use the third form: 'interviewed'.",
+    "D": "After 'will', use the simple form 'be', not 'been': 'will be interviewed'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? My résumé were checked by three people before I sent it.",
+   "options": [
+    "were",
+    "checked",
+    "people",
+    "sent"
+   ],
+   "answer": "A",
+   "why": "'My résumé' is one thing, so in the past the 'be' word is 'was': My résumé was checked.",
+   "wrong": {
+    "B": "'checked' is the right third form after 'be'. Check the word before it.",
+    "C": "'people' is fine: they did the checking. Look at the 'be' word after 'résumé'.",
+    "D": "'sent' is fine: it is the past of send. Look at the 'be' word after 'résumé'."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Chandrayaan-3 ___ by ISRO in July 2023.",
+   "options": [
+    "launched",
+    "was launched",
+    "is launched"
+   ],
+   "answer": "B",
+   "why": "ISRO did the launching, and July 2023 is the past, so we say 'was' and the third form: 'was launched'.",
+   "wrong": {
+    "A": "'Chandrayaan-3 launched' makes the spacecraft the launcher. ISRO launched it, so add 'was'.",
+    "C": "'is launched' is for now or habits. July 2023 is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Oxygen ___ by green plants during the day.",
+   "options": [
+    "produces",
+    "are produced",
+    "is produced"
+   ],
+   "answer": "C",
+   "why": "Plants make the oxygen; oxygen doesn't make anything. It is a fact, and oxygen is 'it', so we say 'is produced'.",
+   "wrong": {
+    "A": "'produces' makes oxygen the maker. Plants make the oxygen, so say 'is produced'.",
+    "B": "'are' is for more than one thing. Oxygen is one thing ('it'), so use 'is'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The telephone ___ by Alexander Graham Bell.",
+   "options": [
+    "was invented",
+    "invented",
+    "is invented"
+   ],
+   "answer": "A",
+   "why": "Bell invented the telephone long ago, and the telephone comes first, so we say 'was invented'.",
+   "wrong": {
+    "B": "'The telephone invented' makes the telephone the inventor. Add 'was': 'was invented'.",
+    "C": "'is invented' is for now. The telephone was invented long ago, so use 'was'."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Which word is wrong? In the lab, the water is boil to kill all the germs.",
+   "options": [
+    "lab",
+    "water",
+    "boil",
+    "germs"
+   ],
+   "answer": "C",
+   "why": "Someone boils the water, so after 'is' the verb takes its third form: the water 'is boiled'.",
+   "wrong": {
+    "A": "'lab' is fine: it tells us where. Look at the verb after 'is'.",
+    "B": "'water' is fine: it is the thing being boiled. Check the verb after 'is'.",
+    "D": "'germs' is fine: they are what gets killed. Look at the verb after 'is'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "A new vaccine ___ by scientists in Pune at the moment.",
+   "options": [
+    "is tested",
+    "is being tested",
+    "has tested"
+   ],
+   "answer": "B",
+   "why": "'At the moment' shows the testing is going on now, so we use 'is being' and the third form: 'is being tested'.",
+   "wrong": {
+    "A": "'is tested' is for facts and habits. 'At the moment' needs 'being': 'is being tested'.",
+    "C": "'has tested' says the vaccine tested something. Scientists test the vaccine."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Choose the active form: The experiment was done by Class 10 students.",
+   "options": [
+    "Class 10 students do the experiment.",
+    "Class 10 students have done the experiment.",
+    "Class 10 students did the experiment."
+   ],
+   "answer": "C",
+   "why": "'Was done' is a finished past action, so the active form is also the past: Class 10 students did it.",
+   "wrong": {
+    "A": "'do' is for habits or now. 'Was done' is the past, so use 'did'.",
+    "B": "'have done' means done by now. 'Was done' is a plain past, so use 'did'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Many new kinds of frogs has been found in the Western Ghats.",
+    "Many new kinds of frogs have found in the Western Ghats.",
+    "Many new kinds of frogs have been find in the Western Ghats.",
+    "Many new kinds of frogs have been found in the Western Ghats."
+   ],
+   "answer": "D",
+   "why": "Scientists found the frogs, the frogs are more than one, and it is true by now, so we say 'have been found'.",
+   "wrong": {
+    "A": "'has' is for one thing. Many kinds of frogs are more than one, so use 'have'.",
+    "B": "'have found' says the frogs found something. Scientists found them, so add 'been'.",
+    "C": "'find' is the simple form. After 'been', use the third form: 'found'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Samples from the Moon can ___ only in a very clean lab.",
+   "options": [
+    "study",
+    "been studied",
+    "studied",
+    "be studied"
+   ],
+   "answer": "D",
+   "why": "Scientists study the samples, so after 'can' we put 'be' and the third form: 'can be studied'.",
+   "wrong": {
+    "A": "'can study' says the samples do the studying. Scientists study them, so add 'be'.",
+    "B": "After 'can', use the simple form 'be', not 'been': 'can be studied'.",
+    "C": "'can studied' is missing 'be'. After 'can', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The match ___ because of heavy rain yesterday.",
+   "options": [
+    "was cancelled",
+    "cancelled",
+    "is cancelled"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is the past, and the officials cancelled the match, so we say 'was cancelled'.",
+   "wrong": {
+    "B": "'The match cancelled' makes the match the one cancelling. Someone cancelled it, so add 'was'.",
+    "C": "'is cancelled' is for now. 'Yesterday' is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "The IPL ___ by millions of people every year.",
+   "options": [
+    "watches",
+    "are watched",
+    "is watched"
+   ],
+   "answer": "C",
+   "why": "People watch the IPL, it is one thing, and 'every year' is a habit, so we say 'is watched'.",
+   "wrong": {
+    "A": "'watches' makes the IPL the watcher. People watch the IPL, so say 'is watched'.",
+    "B": "'are' is for more than one thing. The IPL is one thing, so use 'is'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Our captain ___ Player of the Match in the last game.",
+   "options": [
+    "named",
+    "was named",
+    "is named"
+   ],
+   "answer": "B",
+   "why": "Someone gave our captain the award, and 'the last game' is the past, so we say 'was named'.",
+   "wrong": {
+    "A": "'Our captain named' says the captain gave a name to someone. Someone named him, so add 'was'.",
+    "C": "'is named' is for now. 'The last game' is in the past, so use 'was'."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Which word is wrong? Three wickets was taken by the young spinner in his first spell.",
+   "options": [
+    "Three",
+    "wickets",
+    "was",
+    "spell"
+   ],
+   "answer": "C",
+   "why": "'Three wickets' are more than one, so in the past the 'be' word must be 'were': 'were taken'.",
+   "wrong": {
+    "A": "'Three' is fine: it says how many wickets. Look at the 'be' word after 'wickets'.",
+    "B": "'wickets' is fine: they are what the spinner took. Look at the 'be' word after it.",
+    "D": "'spell' is fine: it tells us when. Look at the 'be' word after 'wickets'."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The new stadium ___ now, so we still play in the old ground.",
+   "options": [
+    "is being built",
+    "is built",
+    "built"
+   ],
+   "answer": "A",
+   "why": "'Now' shows the work is still going on, so we use 'is being' and the third form: 'is being built'.",
+   "wrong": {
+    "B": "'is built' is for facts and habits. The work is going on now, so add 'being'.",
+    "C": "'The new stadium built' makes the stadium the builder. Workers build it."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The trophy will given to the winning team.",
+    "The trophy will be given to the winning team.",
+    "The trophy will be give to the winning team.",
+    "The trophy will be gave to the winning team."
+   ],
+   "answer": "B",
+   "why": "This is the future, and someone gives the trophy, so we say 'will be' and the third form: given.",
+   "wrong": {
+    "A": "'will given' is missing 'be'. After 'will', put 'be' before the third form.",
+    "C": "'give' is the simple form. After 'will be', use the third form: 'given'.",
+    "D": "'gave' is the past form. After 'will be', use the third form: 'given'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Our team's captain ___ for one match because of a slow over rate.",
+   "options": [
+    "has been banned",
+    "has banned",
+    "have been banned",
+    "has been ban"
+   ],
+   "answer": "A",
+   "why": "The officials banned him, and it is true now, and the captain is one person, so we say 'has been banned'.",
+   "wrong": {
+    "B": "'has banned' says the captain banned someone. Someone banned him, so add 'been'.",
+    "C": "'have' is for more than one. Our captain is one person, so use 'has'.",
+    "D": "'ban' is the simple form. After 'been', use the third form: 'banned'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Choose the passive form: The fielder dropped an easy catch.",
+   "options": [
+    "An easy catch dropped by the fielder.",
+    "An easy catch is dropped by the fielder.",
+    "An easy catch was dropped by the fielder.",
+    "An easy catch was drop by the fielder."
+   ],
+   "answer": "C",
+   "why": "'Dropped' is a finished past action, so the passive uses 'was' and the third form: 'was dropped'.",
+   "wrong": {
+    "A": "Without was, the sentence has no proper verb. Put 'was' before 'dropped'.",
+    "B": "'is dropped' is for now. 'Dropped' in the active is the past, so use 'was'.",
+    "D": "'drop' is the simple form. After 'was', use the third form: 'dropped'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "The exam results ___ on the college website tomorrow.",
+   "options": [
+    "will upload",
+    "uploaded",
+    "will be uploaded"
+   ],
+   "answer": "C",
+   "why": "'Tomorrow' is the future, and the college uploads the results, so we say 'will be uploaded'.",
+   "wrong": {
+    "A": "'will upload' says the results will upload something. The college uploads them, so add 'be'.",
+    "B": "'uploaded' alone is the past and makes the results the doers. 'Tomorrow' needs 'will be uploaded'."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Our hostel rooms ___ every Saturday.",
+   "options": [
+    "clean",
+    "are cleaned",
+    "is cleaned"
+   ],
+   "answer": "B",
+   "why": "Someone cleans the rooms, the rooms are more than one, and 'every Saturday' is a habit, so we say 'are cleaned'.",
+   "wrong": {
+    "A": "'clean' says the rooms do the cleaning. Someone cleans the rooms, so say 'are cleaned'.",
+    "C": "'is' is for one thing. Our hostel rooms are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Last year, the college fest ___ by the student council.",
+   "options": [
+    "organised",
+    "was organised",
+    "is organised"
+   ],
+   "answer": "B",
+   "why": "'Last year' is the past, and the student council did the work, so we say 'was organised'.",
+   "wrong": {
+    "A": "'The fest organised' makes the fest the organiser. The council organised it, so add 'was'.",
+    "C": "'is organised' is for now or habits. 'Last year' is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which word is wrong? Free Wi-Fi is give to all students in the library.",
+   "options": [
+    "Free",
+    "Wi-Fi",
+    "is",
+    "give"
+   ],
+   "answer": "D",
+   "why": "The college gives the Wi-Fi, so after 'is' the verb takes its third form: 'is given'.",
+   "wrong": {
+    "A": "'Free' is fine: it says the Wi-Fi costs nothing. Look at the verb after 'is'.",
+    "B": "'Wi-Fi' is fine: it is the thing that is given. Look at the verb after 'is'.",
+    "C": "'is' is right: Wi-Fi is one thing, and this is true now. Check the verb after it."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Sorry, the canteen is closed today. It ___.",
+   "options": [
+    "is painted",
+    "painted",
+    "is being painted"
+   ],
+   "answer": "C",
+   "why": "The canteen is closed because the work is going on now, so we use 'is being' and the third form: 'is being painted'.",
+   "wrong": {
+    "A": "'is painted' is for facts and habits. The work is going on today, so add 'being'.",
+    "B": "'It painted' makes the canteen the painter. Painters paint it, so say 'is being painted'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Was your project choose for the science fair?",
+    "Did your project chosen for the science fair?",
+    "Was your project chosen for the science fair?",
+    "Were your project chosen for the science fair?"
+   ],
+   "answer": "C",
+   "why": "To ask about a past passive, put 'was' first, then the project, then the third form: 'chosen'.",
+   "wrong": {
+    "A": "'choose' is the simple form. After 'was', use the third form: 'chosen'.",
+    "B": "'did' can't make a passive question. Use 'was' and the third form: Was ... chosen?",
+    "D": "'were' is for more than one. Your project is one thing, so use 'was'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Mobile phones ___ inside the exam hall.",
+   "options": [
+    "must not be used",
+    "must not use",
+    "must not been used",
+    "must not used"
+   ],
+   "answer": "A",
+   "why": "Students use phones; phones don't use anything. After 'must not', put 'be' and the third form: 'must not be used'.",
+   "wrong": {
+    "B": "'must not use' says the phones must not use something. Students use phones, so add 'be'.",
+    "C": "After 'must not', use the simple form 'be', not 'been': 'must not be used'.",
+    "D": "'must not used' is missing 'be'. After 'must not', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? The prizes have been gave to the winners of the quiz.",
+   "options": [
+    "been",
+    "gave",
+    "winners",
+    "quiz"
+   ],
+   "answer": "B",
+   "why": "After 'have been', the verb takes its third form, not its past form: 'have been given'.",
+   "wrong": {
+    "A": "'been' is right after 'have'. Check the verb that comes after it.",
+    "C": "'winners' is fine: they got the prizes. Look at the verb after 'been'.",
+    "D": "'quiz' is fine: it says which winners. Look at the verb after 'been'."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Yesterday, all the client emails ___ by Priya.",
+   "options": [
+    "were sent",
+    "sent",
+    "was sent"
+   ],
+   "answer": "A",
+   "why": "'Yesterday' is the past, Priya did the sending, and the emails are more than one, so we say 'were sent'.",
+   "wrong": {
+    "B": "'all the client emails sent' has no 'be' word. Priya sent them, so say 'were sent'.",
+    "C": "'was' is for one thing. All the emails are more than one, so use 'were'."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Salaries ___ on the last day of every month.",
+   "options": [
+    "pay",
+    "is paid",
+    "are paid"
+   ],
+   "answer": "C",
+   "why": "The company pays the salaries, they are more than one, and it happens every month, so we say 'are paid'.",
+   "wrong": {
+    "A": "'pay' says the salaries do the paying. The company pays them, so say 'are paid'.",
+    "B": "'is' is for one thing. Salaries are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "The team meeting ___ yesterday because the manager was ill.",
+   "options": [
+    "postponed",
+    "was postponed",
+    "is postponed"
+   ],
+   "answer": "B",
+   "why": "'Yesterday' is the past, and someone moved the meeting to a later day, so we say 'was postponed'.",
+   "wrong": {
+    "A": "'The meeting postponed' makes the meeting the one doing it. Someone postponed it, so add 'was'.",
+    "C": "'is postponed' is for now. 'Yesterday' is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which word is wrong? The report will be finish by Monday evening.",
+   "options": [
+    "report",
+    "will",
+    "be",
+    "finish"
+   ],
+   "answer": "D",
+   "why": "After 'will be', the verb takes its third form, because someone finishes the report: 'will be finished'.",
+   "wrong": {
+    "A": "'report' is fine: it is the thing that will be finished. Look at the verb after 'be'.",
+    "B": "'will' is right: Monday evening is in the future. Check the verb after 'be'.",
+    "C": "'be' is right after 'will'. Check the verb that comes after it."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "This week, new laptops ___ to all the team members.",
+   "options": [
+    "are being given",
+    "are giving",
+    "is being given"
+   ],
+   "answer": "A",
+   "why": "'This week' shows it is going on now, laptops are more than one, and someone gives them: 'are being given'.",
+   "wrong": {
+    "B": "'are giving' says the laptops are giving something. The company gives them, so add 'being'.",
+    "C": "'is' is for one thing. New laptops are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Which sentence does NOT tell us who did the action?",
+   "options": [
+    "Ramesh cleaned the office at 7 a.m.",
+    "The office was cleaned at 7 a.m.",
+    "The office was cleaned by Ramesh at 7 a.m."
+   ],
+   "answer": "B",
+   "why": "The passive can leave out 'by' and the doer. 'The office was cleaned' only tells us what happened.",
+   "wrong": {
+    "A": "Here Ramesh comes first as the doer, so we know who cleaned it.",
+    "C": "'by Ramesh' tells us who cleaned it. This sentence names the doer."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The team hasn't told about the new shift timings yet.",
+    "The team hasn't been told about the new shift timings yet.",
+    "The team hasn't been tell about the new shift timings yet.",
+    "The team didn't been told about the new shift timings yet."
+   ],
+   "answer": "B",
+   "why": "'Yet' shows up to now, and nobody has told the team, so we say 'hasn't been' and the third form: told.",
+   "wrong": {
+    "A": "'hasn't told' says the team didn't tell someone. Add 'been': 'hasn't been told'.",
+    "C": "'tell' is the simple form. After 'been', use the third form: 'told'.",
+    "D": "'didn't' can't go with been. With 'yet', say 'hasn't been told'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Leave applications should ___ at least a week before.",
+   "options": [
+    "send",
+    "been sent",
+    "sent",
+    "be sent"
+   ],
+   "answer": "D",
+   "why": "People send leave applications; they don't send anything. After 'should', put 'be' and the third form: 'be sent'.",
+   "wrong": {
+    "A": "'should send' says the applications send something. People send them, so add 'be'.",
+    "B": "After 'should', use the simple form 'be', not 'been': 'should be sent'.",
+    "C": "'should sent' is missing 'be'. After 'should', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Sholay ___ in 1975.",
+   "options": [
+    "made",
+    "is made",
+    "was made"
+   ],
+   "answer": "C",
+   "why": "A film doesn't make anything; people make it. 1975 is the past, so we say 'was made'.",
+   "wrong": {
+    "A": "'Sholay made' says the film made something. People made the film, so add 'was'.",
+    "B": "'is made' is for now. 1975 is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Every year, many Telugu films ___ into Hindi.",
+   "options": [
+    "are dubbed",
+    "dub",
+    "is dubbed"
+   ],
+   "answer": "A",
+   "why": "People dub the films, many films are more than one, and 'every year' is a habit, so we say 'are dubbed'.",
+   "wrong": {
+    "B": "'dub' says the films do the dubbing. People dub the films, so say 'are dubbed'.",
+    "C": "'is' is for one thing. Many films are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "In its first week, the film ___ by more than ten lakh people.",
+   "options": [
+    "saw",
+    "is seen",
+    "was seen"
+   ],
+   "answer": "C",
+   "why": "People watched the film, and its first week is in the past, so we say 'was' and the third form: 'was seen'.",
+   "wrong": {
+    "A": "'saw' makes the film the one watching. People saw the film, so say 'was seen'.",
+    "B": "'is seen' is for now or habits. The first week is over, so use 'was'."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Which word is wrong? The songs of this film was sung by a new singer from Assam.",
+   "options": [
+    "songs",
+    "film",
+    "was",
+    "sung"
+   ],
+   "answer": "C",
+   "why": "The subject is 'the songs', more than one, so in the past the 'be' word is 'were': 'were sung'.",
+   "wrong": {
+    "A": "'songs' is fine: they are what was sung. Look at the 'be' word after 'film'.",
+    "B": "'film' is fine: it says whose songs. Look at the 'be' word right after it.",
+    "D": "'sung' is the right third form of sing. Check the 'be' word before it."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "A new web series ___ in Kerala at the moment.",
+   "options": [
+    "is being shot",
+    "is shot",
+    "has shot"
+   ],
+   "answer": "A",
+   "why": "'At the moment' shows the filming is going on now, so we use 'is being' and the third form: 'is being shot'.",
+   "wrong": {
+    "B": "'is shot' is for facts and habits. 'At the moment' needs 'being': 'is being shot'.",
+    "C": "'has shot' says the series filmed something. A crew films the series."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This year, the best film award has given to a Marathi film.",
+    "This year, the best film award have been given to a Marathi film.",
+    "This year, the best film award has been given to a Marathi film.",
+    "This year, the best film award has been gave to a Marathi film."
+   ],
+   "answer": "C",
+   "why": "'This year' is not over, the judges gave the award, and it is one thing, so we say 'has been given'.",
+   "wrong": {
+    "A": "'has given' says the award gave something. Add 'been': 'has been given'.",
+    "B": "'have' is for more than one. The award is one thing, so use 'has'.",
+    "D": "'gave' is the past form. After 'been', use the third form: 'given'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Choose the passive form: Will they show the film on OTT?",
+   "options": [
+    "Will the film shown on OTT?",
+    "Will the film be shown on OTT?",
+    "Will the film be show on OTT?",
+    "Is the film be shown on OTT?"
+   ],
+   "answer": "B",
+   "why": "A future question in the passive starts with 'Will', then 'the film', then 'be' and the third form: 'be shown'.",
+   "wrong": {
+    "A": "'Will the film shown' is missing 'be'. After 'will' and 'the film', put 'be'.",
+    "C": "'show' is the simple form. After 'be', use the third form: 'shown'.",
+    "D": "'Is' and 'be' can't sit together. For the future, start with 'Will'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The film's story was wrote by two college friends from Pune.",
+   "options": [
+    "wrote",
+    "college",
+    "friends",
+    "Pune"
+   ],
+   "answer": "A",
+   "why": "After 'was' in a passive sentence, use the third form, not the past form: 'was written'.",
+   "wrong": {
+    "B": "'college' is fine: it describes the friends. Look at the verb after 'was'.",
+    "C": "'friends' is fine: they are the writers, after 'by'. Look at the verb after 'was'.",
+    "D": "'Pune' is fine: it says where the friends are from. Look at the verb after 'was'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Our train tickets ___ last week.",
+   "options": [
+    "booked",
+    "were booked",
+    "was booked"
+   ],
+   "answer": "B",
+   "why": "'Last week' is the past, someone booked the tickets, and they are more than one, so we say 'were booked'.",
+   "wrong": {
+    "A": "'Our tickets booked' makes the tickets the bookers. Someone booked them, so add 'were'.",
+    "C": "'was' is for one thing. Our tickets are more than one, so use 'were'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "The Taj Mahal ___ by thousands of people every day.",
+   "options": [
+    "is visited",
+    "visits",
+    "are visited"
+   ],
+   "answer": "A",
+   "why": "People visit the Taj Mahal, it is one place, and 'every day' is a habit, so we say 'is visited'.",
+   "wrong": {
+    "B": "'visits' makes the Taj Mahal the visitor. People visit it, so say 'is visited'.",
+    "C": "'are' is for more than one. The Taj Mahal is one place, so use 'is'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Your bags ___ at the airport before the flight tomorrow.",
+   "options": [
+    "will check",
+    "will be checked",
+    "will checked"
+   ],
+   "answer": "B",
+   "why": "'Tomorrow' is the future, and security checks the bags, so we say 'will be' and the third form: checked.",
+   "wrong": {
+    "A": "'will check' says the bags will check something. Security checks the bags, so add 'be'.",
+    "C": "'will checked' is missing 'be'. After 'will', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Which word is wrong? The road to Manali were closed because of snow last night.",
+   "options": [
+    "road",
+    "were",
+    "closed",
+    "snow"
+   ],
+   "answer": "B",
+   "why": "The subject is 'the road', one thing, so in the past the 'be' word is 'was': The road was closed.",
+   "wrong": {
+    "A": "'road' is fine: it is the thing that was closed. Look at the 'be' word after 'Manali'.",
+    "C": "'closed' is the right third form after 'be'. Check the word before it.",
+    "D": "'snow' is fine: it gives the reason. Look at the 'be' word after 'Manali'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Our train is late because the track near Itarsi ___ right now.",
+   "options": [
+    "is repaired",
+    "has repaired",
+    "is being repaired"
+   ],
+   "answer": "C",
+   "why": "'Right now' shows the work is going on, so we use 'is being' and the third form: 'is being repaired'.",
+   "wrong": {
+    "A": "'is repaired' is for facts and habits. 'Right now' needs 'being': 'is being repaired'.",
+    "B": "'has repaired' says the track repaired something. Workers repair the track."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the passive form: They built this fort in the 16th century.",
+   "options": [
+    "This fort built in the 16th century.",
+    "This fort is built in the 16th century.",
+    "This fort was build in the 16th century.",
+    "This fort was built in the 16th century."
+   ],
+   "answer": "D",
+   "why": "'Built' is the past, so the passive uses 'was' and the third form. 'By them' is not needed.",
+   "wrong": {
+    "A": "Without was, 'This fort built' makes the fort the builder. Add 'was'.",
+    "B": "'is built' is for now. The 16th century is the past, so use 'was'.",
+    "C": "'build' is the simple form. After 'was', use the third form: 'built'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Has your seat been confirmed yet?",
+    "Has your seat confirmed yet?",
+    "Have your seat been confirmed yet?",
+    "Is your seat been confirmed yet?"
+   ],
+   "answer": "A",
+   "why": "'Yet' asks about up to now, so we start with 'Has', then 'your seat', then 'been' and the third form: 'confirmed'.",
+   "wrong": {
+    "B": "'Has your seat confirmed' makes the seat the one confirming. Add 'been'.",
+    "C": "'Have' is for more than one. Your seat is one thing, so use 'Has'.",
+    "D": "'Is' and 'been' can't sit together. With 'yet', ask with 'Has'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Seat belts must ___ during the whole bus journey.",
+   "options": [
+    "wear",
+    "worn",
+    "be wear",
+    "be worn"
+   ],
+   "answer": "D",
+   "why": "People wear seat belts, so after 'must' we put 'be' and the third form of wear: 'be worn'.",
+   "wrong": {
+    "A": "'must wear' says the seat belts wear something. People wear belts, so add 'be'.",
+    "B": "'must worn' is missing 'be'. After 'must', put 'be' before the third form.",
+    "C": "'wear' is the simple form. After 'must be', use the third form: 'worn'."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Fresh vegetables ___ to this market every morning.",
+   "options": [
+    "are brought",
+    "bring",
+    "is brought"
+   ],
+   "answer": "A",
+   "why": "Farmers bring the vegetables, the vegetables are more than one, and it happens every morning: 'are brought'.",
+   "wrong": {
+    "B": "'bring' says the vegetables do the bringing. Farmers bring them, so say 'are brought'.",
+    "C": "'is' is for one thing. Fresh vegetables are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "My order ___ on Monday, and it reached me on Wednesday.",
+   "options": [
+    "placed",
+    "is placed",
+    "was placed"
+   ],
+   "answer": "C",
+   "why": "'Reached' shows this is the past, and I placed the order, so we say 'was' and the third form: 'was placed'.",
+   "wrong": {
+    "A": "'My order placed' makes the order the one doing it. I placed it, so add 'was'.",
+    "B": "'is placed' is for now. Monday is in the past here, so use 'was'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "This sweet shop ___ by a family from Gujarat.",
+   "options": [
+    "runs",
+    "is run",
+    "are run"
+   ],
+   "answer": "B",
+   "why": "A family runs the shop now, and the shop is one place, so we say 'is' and the third form of 'run': 'is run'.",
+   "wrong": {
+    "A": "'runs' makes the shop the one running something. A family runs it, so say 'is run'.",
+    "C": "'are' is for more than one. This shop is one place, so use 'is'."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Which word is wrong? The money was send to my brother's account through UPI.",
+   "options": [
+    "send",
+    "brother's",
+    "account",
+    "UPI"
+   ],
+   "answer": "A",
+   "why": "After 'was' in a passive sentence, the verb takes its third form: 'was sent'.",
+   "wrong": {
+    "B": "'brother's' is fine: it says whose account. Look at the verb after 'was'.",
+    "C": "'account' is fine: it says where the money went. Look at the verb after 'was'.",
+    "D": "'UPI' is fine: it says how the money went. Look at the verb after 'was'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Your refund ___ to your bank account within five days.",
+   "options": [
+    "will be sent",
+    "will send",
+    "will be send"
+   ],
+   "answer": "A",
+   "why": "'Within five days' is the future, and the shop sends the refund, so we say 'will be sent'.",
+   "wrong": {
+    "B": "'will send' says the refund will send something. The shop sends it, so add 'be'.",
+    "C": "'send' is the simple form. After 'will be', use the third form: 'sent'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "This week, prices has been cut on all phones.",
+    "This week, prices have cut on all phones.",
+    "This week, prices have been cut on all phones.",
+    "This week, prices have been cutted on all phones."
+   ],
+   "answer": "C",
+   "why": "The shops cut the prices, prices are more than one, and 'this week' is not over, so we say 'have been cut'.",
+   "wrong": {
+    "A": "'has' is for one thing. Prices are more than one, so use 'have'.",
+    "B": "'have cut' says the prices cut something. The shops cut prices, so add 'been'.",
+    "D": "'cut' stays 'cut' in the third form. There is no 'cutted'."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "This old coin can no longer ___ in shops.",
+   "options": [
+    "use",
+    "be used",
+    "been used",
+    "used"
+   ],
+   "answer": "B",
+   "why": "People use coins; coins don't use anything. After 'can', put 'be' and the third form: 'can no longer be used'.",
+   "wrong": {
+    "A": "'can no longer use' says the coin uses something. People use coins, so add 'be'.",
+    "C": "After 'can', use the simple form 'be', not 'been': 'can be used'.",
+    "D": "'can no longer used' is missing 'be'. After 'can', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the active form: My salary is paid by the company on the 1st of every month.",
+   "options": [
+    "The company paid my salary on the 1st of every month.",
+    "The company is paying my salary on the 1st of every month.",
+    "The company pays my salary on the 1st of every month."
+   ],
+   "answer": "C",
+   "why": "'Is paid' is a habit now, and the company is one thing, so the active form is 'pays'.",
+   "wrong": {
+    "A": "'paid' is the past. 'Is paid' is about a habit now, so use 'pays'.",
+    "B": "'is paying' means right now. 'Every month' is a habit, so use 'pays'."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Yoga ___ by millions of people around the world.",
+   "options": [
+    "practises",
+    "is practised",
+    "are practised"
+   ],
+   "answer": "B",
+   "why": "People practise yoga; yoga doesn't practise anything. It is true now, so we say 'is practised'.",
+   "wrong": {
+    "A": "'practises' makes yoga the one practising. People practise yoga, so say 'is practised'.",
+    "C": "'are' is for more than one. Yoga is one thing, so use 'is'."
+   }
+  },
+  {
+   "n": 97,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Last night, my grandfather ___ to hospital in an ambulance.",
+   "options": [
+    "was taken",
+    "took",
+    "is taken"
+   ],
+   "answer": "A",
+   "why": "'Last night' is the past, and someone else took him, so we say 'was' and the third form: 'was taken'.",
+   "wrong": {
+    "B": "'took' makes my grandfather the one taking someone. Someone took him, so say 'was taken'.",
+    "C": "'is taken' is for now or habits. 'Last night' is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 98,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Your blood test report ___ to you tomorrow morning.",
+   "options": [
+    "will give",
+    "will be given",
+    "will given"
+   ],
+   "answer": "B",
+   "why": "'Tomorrow morning' is the future, and the lab gives the report, so we say 'will be given'.",
+   "wrong": {
+    "A": "'will give' says the report will give something. The lab gives it, so add 'be'.",
+    "C": "'will given' is missing 'be'. After 'will', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 99,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Which word is wrong? Fruits and vegetables should be eat every day.",
+   "options": [
+    "Fruits",
+    "vegetables",
+    "should",
+    "eat"
+   ],
+   "answer": "D",
+   "why": "After 'should be', the verb takes its third form, because people eat them: 'should be eaten'.",
+   "wrong": {
+    "A": "'Fruits' is fine: fruits and vegetables are what we eat. Look at the verb after 'be'.",
+    "B": "'vegetables' is fine: they are what we should eat. Look at the verb after 'be'.",
+    "C": "'should' is fine: it gives advice. Check the verb after 'should be'."
+   }
+  },
+  {
+   "n": 100,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Free eye check-ups ___ in the school hall right now.",
+   "options": [
+    "are done",
+    "are doing",
+    "are being done"
+   ],
+   "answer": "C",
+   "why": "'Right now' shows it is going on, and check-ups are more than one, so we say 'are being done'.",
+   "wrong": {
+    "A": "'are done' is for facts and habits. 'Right now' needs 'being': 'are being done'.",
+    "B": "'are doing' says the check-ups do something. Doctors do the check-ups."
+   }
+  },
+  {
+   "n": 101,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The patient has been sent home by the doctor.",
+    "The patient has sent home by the doctor.",
+    "The patient have been sent home by the doctor.",
+    "The patient has been send home by the doctor."
+   ],
+   "answer": "A",
+   "why": "The doctor sent the patient home, it is true now, and the patient is one person: 'has been sent'.",
+   "wrong": {
+    "B": "'has sent' says the patient sent something. Add 'been': 'has been sent'.",
+    "C": "'have' is for more than one. The patient is one person, so use 'has'.",
+    "D": "'send' is the simple form. After 'been', use the third form: 'sent'."
+   }
+  },
+  {
+   "n": 102,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the passive form: The doctor has checked your X-ray.",
+   "options": [
+    "Your X-ray has checked by the doctor.",
+    "Your X-ray was being checked by the doctor.",
+    "Your X-ray is checked by the doctor.",
+    "Your X-ray has been checked by the doctor."
+   ],
+   "answer": "D",
+   "why": "'Has checked' means done by now, so the passive keeps 'has' and adds 'been': 'has been checked'.",
+   "wrong": {
+    "A": "'has checked' says the X-ray checked something. Add 'been': 'has been checked'.",
+    "B": "'was being checked' is the past, in the middle of the work. 'Has checked' is done now.",
+    "C": "'is checked' loses the meaning of 'has', 'done by now'. Keep 'has' and add 'been'."
+   }
+  },
+  {
+   "n": 103,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? The gym equipment are cleaned after every class.",
+   "options": [
+    "equipment",
+    "are",
+    "cleaned",
+    "class"
+   ],
+   "answer": "B",
+   "why": "'Equipment' has no plural and works like one thing (it), so the 'be' word is 'is': The equipment is cleaned.",
+   "wrong": {
+    "A": "'equipment' is fine, but it has no plural. Look at the 'be' word after it.",
+    "C": "'cleaned' is the right third form after 'be'. Check the word before it.",
+    "D": "'class' is fine: 'every class' shows a habit. Look at the 'be' word."
+   }
+  },
+  {
+   "n": 104,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "The cows ___ twice a day by my uncle.",
+   "options": [
+    "are milked",
+    "milk",
+    "is milked"
+   ],
+   "answer": "A",
+   "why": "My uncle milks the cows, they are more than one, and 'twice a day' is a habit, so we say 'are milked'.",
+   "wrong": {
+    "B": "'milk' says the cows do the milking. My uncle milks them, so say 'are milked'.",
+    "C": "'is' is for one thing. The cows are more than one, so use 'are'."
+   }
+  },
+  {
+   "n": 105,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "This well ___ by the villagers in 1980.",
+   "options": [
+    "dug",
+    "is dug",
+    "was dug"
+   ],
+   "answer": "C",
+   "why": "1980 is the past, and the villagers did the digging, so we say 'was' and the third form of 'dig': 'dug'.",
+   "wrong": {
+    "A": "'This well dug' makes the well the one digging. The villagers dug it, so add 'was'.",
+    "B": "'is dug' is for now. 1980 is the past, so use 'was'."
+   }
+  },
+  {
+   "n": 106,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Our crops ___ to the mandi tomorrow.",
+   "options": [
+    "will take",
+    "will be taken",
+    "will taken"
+   ],
+   "answer": "B",
+   "why": "'Tomorrow' is the future, and someone takes the crops, so we say 'will be' and the third form: 'taken'.",
+   "wrong": {
+    "A": "'will take' says the crops will take something. Farmers take the crops, so add 'be'.",
+    "C": "'will taken' is missing 'be'. After 'will', put 'be' before the third form."
+   }
+  },
+  {
+   "n": 107,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Which word is wrong? The wheat was cutted by a big machine this year.",
+   "options": [
+    "wheat",
+    "was",
+    "cutted",
+    "machine"
+   ],
+   "answer": "C",
+   "why": "'Cut' doesn't change: its past and third forms are both 'cut'. So we say 'was cut', never 'cutted'.",
+   "wrong": {
+    "A": "'wheat' is fine: it is the crop that was cut. Look at the verb after 'was'.",
+    "B": "'was' is right: wheat is one thing, in the past. Check the verb after it.",
+    "D": "'machine' is fine: it did the cutting. Look at the verb after 'was'."
+   }
+  },
+  {
+   "n": 108,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "This month, a new water pipeline ___ in our village.",
+   "options": [
+    "is laid",
+    "has laid",
+    "is being laid"
+   ],
+   "answer": "C",
+   "why": "'This month' shows the work is still going on now, so we use 'is being' and the third form: 'is being laid'.",
+   "wrong": {
+    "A": "'is laid' is for facts and habits. The work is going on this month, so add 'being'.",
+    "B": "'has laid' says the pipeline laid something. Workers lay the pipeline."
+   }
+  },
+  {
+   "n": 109,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The village fair is held every year in March.",
+    "The village fair holds every year in March.",
+    "The village fair is hold every year in March.",
+    "The village fair are held every year in March."
+   ],
+   "answer": "A",
+   "why": "The village holds the fair, it is one event, and 'every year' is a habit, so we say 'is held'.",
+   "wrong": {
+    "B": "'holds' makes the fair the one holding it. The village holds the fair, so say 'is held'.",
+    "C": "'hold' is the simple form. After 'is', use the third form: 'held'.",
+    "D": "'are' is for more than one. The fair is one event, so use 'is'."
+   }
+  },
+  {
+   "n": 110,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Choose the passive form: The panchayat has repaired the old school building.",
+   "options": [
+    "The old school building has repaired by the panchayat.",
+    "The old school building has been repaired by the panchayat.",
+    "The old school building was repairing by the panchayat.",
+    "The old school building have been repaired by the panchayat."
+   ],
+   "answer": "B",
+   "why": "'Has repaired' means done by now, so the passive keeps 'has' and adds 'been': 'has been repaired'.",
+   "wrong": {
+    "A": "'has repaired' says the building repaired something. Add 'been': 'has been repaired'.",
+    "C": "'was repairing' makes the building the repairer, in the past. Use 'has been repaired'.",
+    "D": "'have' is for more than one. The building is one thing, so use 'has'."
+   }
+  },
+  {
+   "n": 111,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Tractors can ___ from the panchayat office for a small fee.",
+   "options": [
+    "hire",
+    "been hired",
+    "be hired",
+    "hired"
+   ],
+   "answer": "C",
+   "why": "Farmers hire the tractors; tractors don't hire anything. After 'can', put 'be' and the third form: 'be hired'.",
+   "wrong": {
+    "A": "'can hire' says the tractors hire something. Farmers hire tractors, so add 'be'.",
+    "B": "After 'can', use the simple form 'be', not 'been': 'can be hired'.",
+    "D": "'can hired' is missing 'be'. After 'can', put 'be' before the third form."
+   }
+  }
+ ]
+}

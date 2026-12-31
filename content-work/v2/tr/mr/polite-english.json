@@ -1,0 +1,729 @@
+{
+ "title": "नम्रपणे विचारणं आणि ऑफर करणं: Could you, Would you like",
+ "lesson": {
+  "1": "एखाद्याला नम्रपणे काही करायला सांगायचं असेल, तर 'Could you' किंवा 'Would you' ने सुरुवात करा, मग verb चा simple form: Could you send me the notes? हे 'Can you' पेक्षा जास्त मऊ वाटतं. 'please', 'just', 'a bit' आणि 'possibly' सारखे शब्द ते आणखी मऊ करतात: Could you just wait a bit?",
+  "2": "'Would you mind' खूप polite आहे. त्याचा अर्थ 'Is it a problem for you?', म्हणून त्याच्यानंतर verb ला '-ing' लागतं: Would you mind waiting? हो म्हणायचं असेल तर 'Not at all' किंवा 'Sure' म्हणा. कुठल्याही request ला प्रेमाने नाही म्हणायचं असेल तर 'I'm afraid I can't' म्हणा.",
+  "3": "स्वतः काही करायची परवानगी मागायची असेल तर 'Can I' (मैत्रीत), 'Could I' (जास्त polite) किंवा 'May I' (formal) म्हणा, मग verb चा simple form: May I come in? Could I borrow your pen?",
+  "4": "काही offer करायचं असेल तर 'Would you like' नंतर वस्तू सांगा (Would you like some chai?) किंवा 'to' + verb (Would you like to sit?). काही मागायचं असेल तर 'I'd like' ('I would like') हे 'I want' पेक्षा जास्त छान वाटतं: I'd like a masala dosa, please.",
+  "5": "Could you किंवा Would you, हवं तर please, मग send, check, help सारखं simple verb: Could you please check my form?",
+  "6": "Would you mind नंतर -ing वालं verb, जसं waiting, closing, helping: Would you mind closing the door?",
+  "7": "Would you like किंवा I'd like नंतर एखादी वस्तू (some chai) किंवा to + sit, join: Would you like to join us for lunch?",
+  "8": "मी काही मिनिटांसाठी तुमचा charger वापरू का?",
+  "9": "तुम्ही मला आज रात्री notes पाठवाल का?",
+  "10": "मला दोन प्लेट इडली हवी आहे, please.",
+  "11": "माफ करा, मी रविवारी येऊ शकणार नाही, पण विचारल्याबद्दल thank you.",
+  "12": "'Would you mind to help me?' म्हणू नका. 'Would you mind helping me?' म्हणा. 'mind' नंतर नेहमी '-ing' form येतो.",
+  "13": "'Kindly do the needful' आणि 'Please revert' हे बऱ्याच English बोलणाऱ्यांना कळत नाहीत. तुम्हाला नक्की काय हवंय ते स्पष्ट सांगा: 'Could you please send the form by Friday?'"
+ },
+ "questions": {
+  "1": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you pass the salt?",
+   "wrong": {
+    "A": "'passing' हा '-ing' form आहे. 'Could you' नंतर simple form वापरा: 'pass'.",
+    "C": "'Could you' नंतर 'to' लागत नाही. फक्त 'pass' म्हणा."
+   }
+  },
+  "2": {
+   "why": "जेवण प्रेमाने offer करताना 'Would you like' म्हणतात: Would you like some more dal?",
+   "wrong": {
+    "A": "'Do you like' म्हणजे तुम्हाला एखादी गोष्ट आवडते का, असं विचारणं. त्याने काही offer होत नाही.",
+    "B": "'Are' इथे 'like' बरोबर येत नाही. offer साठी 'Would you like' म्हणा."
+   }
+  },
+  "3": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind turning?",
+   "wrong": {
+    "B": "'turn' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'turning'.",
+    "C": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'turning'."
+   }
+  },
+  "4": {
+   "why": "'I'd like' बरोबर please polite आणि friendly वाटतं. 'I want' आणि 'Give me' waiter ला खूप थेट वाटतात.",
+   "wrong": {
+    "A": "order देताना 'I want' रुक्ष वाटतं. 'I'd like' जास्त मऊ आहे.",
+    "C": "'Give me' हा हुकूम आहे, म्हणून waiter ला rude वाटतो."
+   }
+  },
+  "5": {
+   "why": "'Could you please' नंतर 'to' शिवाय simple form येतो: Could you please add?",
+   "wrong": {
+    "A": "'Could' बरोबर आहे: त्याने polite request सुरू होते. 'add' च्या आधीचा शब्द बघा.",
+    "B": "'please' 'Could you' नंतर बरोबर आहे. 'add' च्या अगदी आधीचा शब्द बघा.",
+    "D": "'add' हा योग्य simple form आहे. जास्तीचा शब्द त्याच्या आधी आहे."
+   }
+  },
+  "6": {
+   "why": "स्वतः काही करायची परवानगी मागायची असेल तर 'May I' + simple form म्हणा: May I taste?",
+   "wrong": {
+    "B": "'Would I' ने परवानगी मागत नाहीत. 'May I', 'Can I' किंवा 'Could I' म्हणा.",
+    "C": "'Am' 'taste' बरोबर येत नाही. परवानगीसाठी 'May I taste' म्हणा."
+   }
+  },
+  "7": {
+   "why": "'Would you like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: Would you like to join?",
+   "wrong": {
+    "A": "'joining' हे 'Would you mind' नंतर येतं, 'Would you like' नंतर नाही.",
+    "C": "'would like' नंतर कामाच्या आधी 'to' लावा: 'to join'."
+   }
+  },
+  "8": {
+   "why": "'Would you mind' नंतर नेहमी '-ing' form येतो: 'washing'.",
+   "wrong": {
+    "A": "'mind to wash' खूप लोक म्हणतात, पण English मध्ये 'mind' नंतर '-ing' येतं: 'washing'.",
+    "B": "'wash' हा simple form आहे. 'mind' नंतर 'washing' वापरा.",
+    "C": "'washed' हा past form आहे. 'mind' नंतर 'washing' वापरा."
+   }
+  },
+  "9": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s' ना '-ing': 'charge'.",
+   "wrong": {
+    "B": "'charging' हा '-ing' form आहे. 'Could you' नंतर 'charge' वापरा.",
+    "C": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'charge'."
+   }
+  },
+  "10": {
+   "why": "स्वतः काही करायच्या परवानगीसाठी 'Can I' ने सुरुवात करा, मग simple form: Can I use?",
+   "wrong": {
+    "A": "'Am I' 'use' बरोबर येत नाही. परवानगीसाठी 'Can I use' म्हणा.",
+    "B": "'Does' 'he', 'she', 'it' बरोबर येतं, 'I' बरोबर नाही. परवानगीसाठी 'Can I' म्हणा."
+   }
+  },
+  "11": {
+   "why": "Sure ही request ला हो म्हणायची friendly पद्धत आहे, आणि 'here it is' ने password दिला जातो.",
+   "wrong": {
+    "A": "'I'm afraid not' म्हणजे नम्रपणे नाही म्हणणं, हो नाही.",
+    "B": "'No, thank you' ने offer नाकारतात. इथे मित्राने तुमच्याकडे काहीतरी मागितलंय."
+   }
+  },
+  "12": {
+   "why": "'Would you mind' नंतर verb ला '-ing' लागतं: Would you mind checking my code?",
+   "wrong": {
+    "A": "'Would' बरोबर आहे: त्याने polite request सुरू होते. 'mind' नंतरचा शब्द बघा.",
+    "B": "'mind' बरोबर आहे: 'Would you mind' हा polite phrase आहे. पुढचा शब्द बघा.",
+    "D": "'deadline' बरोबर आहे: ते कधीपर्यंत हे सांगतं. 'mind' नंतरचं verb बघा."
+   }
+  },
+  "13": {
+   "why": "मदत offer करायची असेल तर 'Would you like me' + 'to' + simple form म्हणा: 'to install'.",
+   "wrong": {
+    "A": "'would like me' नंतर 'to' + simple form वापरा, '-ing' नाही.",
+    "C": "'would like me' नंतर कामाच्या आधी 'to' लावा: 'to install'."
+   }
+  },
+  "14": {
+   "why": "'can't' नंतर verb चा simple form येतो: I'm afraid I can't fix your phone.",
+   "wrong": {
+    "A": "'afraid' बरोबर आहे: 'I'm afraid' मुळे नाही म्हणणं polite वाटतं. 'can't' नंतरचं verb बघा.",
+    "B": "'can't' नम्रपणे नाही म्हणायला बरोबर आहे. त्याच्या नंतरचा शब्द बघा.",
+    "D": "'today' बरोबर आहे: ते कधी हे सांगतं. 'can't' नंतरचं verb बघा."
+   }
+  },
+  "15": {
+   "why": "'Could you' बरोबर 'possibly' request मऊ करतं, म्हणून ते हुकूम नाही, प्रेमळ वाटतं.",
+   "wrong": {
+    "B": "'Fix my laptop' हा हुकूम आहे. शेजाऱ्याला ते rude वाटेल.",
+    "C": "'You fix ... today' हुकमासारखं वाटतं, ना प्रश्न ना please."
+   }
+  },
+  "16": {
+   "why": "'May I' नंतर verb चा simple form येतो: May I borrow?",
+   "wrong": {
+    "A": "'May I' नंतर 'to' लागत नाही. फक्त 'borrow' म्हणा.",
+    "B": "'borrowing' हा '-ing' form आहे. 'May I' नंतर 'borrow' वापरा.",
+    "C": "'May I' नंतर verb ला '-s' लागत नाही: 'borrow'."
+   }
+  },
+  "17": {
+   "why": "नम्रपणे परवानगी मागायला 'May I' + simple form म्हणा: May I come in?",
+   "wrong": {
+    "B": "'Am I' इथे 'come' बरोबर येत नाही. परवानगीसाठी 'May I come in' म्हणा.",
+    "C": "'Does' 'he', 'she', 'it' बरोबर येतं, 'I' बरोबर नाही. परवानगीसाठी 'May I' म्हणा."
+   }
+  },
+  "18": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you repeat?",
+   "wrong": {
+    "A": "'repeating' हा '-ing' form आहे. 'Could you' नंतर 'repeat' वापरा.",
+    "C": "'Could you' नंतर 'to' लागत नाही. फक्त 'repeat' म्हणा."
+   }
+  },
+  "19": {
+   "why": "नम्रपणे इच्छा सांगायची असेल तर 'I would like' ('I'd like') म्हणा, 'I will like' नाही: I would like to tell you.",
+   "wrong": {
+    "B": "'like' बरोबर आहे: 'would like' हा polite phrase आहे. त्याच्या आधीचा शब्द बघा.",
+    "C": "'tell' 'to' नंतर बरोबर आहे. 'like' च्या आधीचा शब्द बघा.",
+    "D": "'project' बरोबर आहे: तुम्ही त्याबद्दलच सांगणार आहात. 'like' च्या आधीचा शब्द बघा."
+   }
+  },
+  "20": {
+   "why": "'Would you mind' चा अर्थ 'Is it a problem?', म्हणून 'Not at all' म्हणजे तुम्ही आनंदाने wait कराल.",
+   "wrong": {
+    "A": "'Yes, I mind' म्हणजे wait करणं तुम्हाला problem आहे.",
+    "C": "'Yes, I would' म्हणजे तुम्हाला problem आहे, म्हणून तुम्ही नाही म्हणताय असं वाटतं."
+   }
+  },
+  "21": {
+   "why": "'slower' च्या आधी 'A bit' request मऊ करतं, आणि हाच natural phrase आहे: 'a bit slower'.",
+   "wrong": {
+    "B": "'a few' मोजता येणाऱ्या गोष्टींबरोबर येतं, जसं a 'few' questions, 'slower' बरोबर नाही.",
+    "C": "'a much slower' म्हणत नाहीत. 'a bit slower' म्हणा."
+   }
+  },
+  "22": {
+   "why": "'Could you please' reply मध्ये नक्की काय हवंय ते स्पष्ट आहे, ते polite आहे, आणि सगळ्यांना कळतं.",
+   "wrong": {
+    "A": "'revert back' हे Indian office English आहे. बहुतेक लोक 'reply' म्हणतात; 'revert' म्हणजे परत जाणं.",
+    "C": "'Do the needful' जुनं आणि गोलगोल वाटतं. नक्की काय हवंय ते सांगा."
+   }
+  },
+  "23": {
+   "why": "'Would you like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: Would you like to have?",
+   "wrong": {
+    "A": "'having' हे 'Would you mind' नंतर येतं, 'Would you like' नंतर नाही.",
+    "B": "'would like' नंतर कामाच्या आधी 'to' लावा: 'to have'."
+   }
+  },
+  "24": {
+   "why": "'would like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: 'would like to apply'.",
+   "wrong": {
+    "A": "'would like' नंतर कामाच्या आधी 'to' लावा: 'to apply'.",
+    "B": "'applying' हा '-ing' form आहे. 'would like' नंतर 'to apply' वापरा.",
+    "C": "'would' नंतर verb ला '-s' लागत नाही: 'would like'."
+   }
+  },
+  "25": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s' ना '-ing': Could you give?",
+   "wrong": {
+    "A": "'giving' हा '-ing' form आहे. 'Could you' नंतर 'give' वापरा.",
+    "C": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'give'."
+   }
+  },
+  "26": {
+   "why": "'May I' नंतर verb चा simple form येतो: May I use the telescope?",
+   "wrong": {
+    "A": "'May' बरोबर आहे: त्याने परवानगी मागतात. 'I' नंतरचं verb बघा.",
+    "C": "'telescope' बरोबर आहे: तीच वस्तू तुम्हाला वापरायची आहे. verb बघा.",
+    "D": "'next' बरोबर आहे: ते कधी हे सांगतं. 'May I' नंतरचं verb बघा."
+   }
+  },
+  "27": {
+   "why": "'Would you like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: Would you like to visit?",
+   "wrong": {
+    "B": "'visiting' हे 'Would you mind' नंतर येतं, 'Would you like' नंतर नाही.",
+    "C": "'would like' नंतर कामाच्या आधी 'to' लावा: 'to visit'."
+   }
+  },
+  "28": {
+   "why": "'may I' नंतर '-s' शिवाय simple form येतो: May I ask a question?",
+   "wrong": {
+    "A": "'may' बरोबर आहे: त्याने नम्रपणे परवानगी मागतात. 'I' नंतरचं verb बघा.",
+    "C": "'question' बरोबर आहे: तेच तुम्हाला विचारायचं आहे. verb बघा.",
+    "D": "'holes' बरोबर आहे: black holes हा विषय आहे. 'may I' नंतरचं verb बघा."
+   }
+  },
+  "29": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind opening?",
+   "wrong": {
+    "A": "'open' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'opening'.",
+    "B": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'opening'."
+   }
+  },
+  "30": {
+   "why": "काही करायची offer स्वीकारायची असेल तर 'Yes, I'd love to' किंवा 'Yes, please' म्हणा.",
+   "wrong": {
+    "B": "'would like' नंतर काहीतरी हवं: I would like to. एकटं ते अर्धवट वाटतं.",
+    "C": "'Yes, I like' हे 'Do you like ...?' चं उत्तर आहे, offer चं नाही."
+   }
+  },
+  "31": {
+   "why": "मदत offer करायची polite पद्धत म्हणजे 'Would you like me to' + simple form: me to show.",
+   "wrong": {
+    "A": "'You want I show' हा English चा word order नाही. 'Would you like me to show' म्हणा.",
+    "B": "'want that I show' हे English नाही. 'Would you like me to show' म्हणा."
+   }
+  },
+  "32": {
+   "why": "'Could you please' नंतर verb त्याच्या simple form मध्ये राहतं: 'check'.",
+   "wrong": {
+    "A": "'checking' हा '-ing' form आहे. 'Could you please' नंतर 'check' वापरा.",
+    "B": "'please' नंतर 'to' लावू नका. फक्त 'check' म्हणा.",
+    "C": "'checked' हा past form आहे. 'Could you please' नंतर 'check' वापरा."
+   }
+  },
+  "33": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you pass me the bat?",
+   "wrong": {
+    "B": "'passing' हा '-ing' form आहे. 'Could you' नंतर 'pass' वापरा.",
+    "C": "'passed' हा past form आहे. 'Could you' नंतर 'pass' वापरा."
+   }
+  },
+  "34": {
+   "why": "'Can I' नंतर verb simple राहतं, ना '-s' ना '-ing': Can I practise?",
+   "wrong": {
+    "A": "'practising' हा '-ing' form आहे. 'Can I' नंतर 'practise' वापरा.",
+    "B": "'Can I' नंतर verb ला कधीच '-s' लागत नाही: 'practise'."
+   }
+  },
+  "35": {
+   "why": "एखाद्याला invite करताना 'Would you like to' + simple form म्हणतात: Would you like to watch?",
+   "wrong": {
+    "A": "'Are' 'like' बरोबर येत नाही. invite करायला 'Would you like' म्हणा.",
+    "B": "'Will you like' invitation साठी म्हणत नाहीत. 'Would you like' म्हणा."
+   }
+  },
+  "36": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you bowl a few overs?",
+   "wrong": {
+    "A": "'Could' बरोबर आहे: त्याने polite request सुरू होते. 'you' नंतरचं verb बघा.",
+    "C": "'slow' बरोबर आहे: ते कसल्या overs हे सांगतं. verb बघा.",
+    "D": "'overs' बरोबर आहे: त्याच तुम्हाला टाकून हव्या आहेत. 'you' नंतरचं verb बघा."
+   }
+  },
+  "37": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you watch?",
+   "wrong": {
+    "A": "'watching' हा '-ing' form आहे. 'Could you' नंतर 'watch' वापरा.",
+    "B": "'Could you' नंतर 'to' लागत नाही. फक्त 'watch' म्हणा.",
+    "C": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'watch'."
+   }
+  },
+  "38": {
+   "why": "'I'm afraid I can't' म्हणजे request ला नम्रपणे नाही म्हणणं; त्यात वाईट वाटल्याचं दिसतं, rudeness नाही.",
+   "wrong": {
+    "B": "'No. I don't want' rude आणि अर्धवट वाटतं. 'I'm afraid I can't' म्हणा.",
+    "C": "'Not possible' खूप छोटं आहे आणि कोरडं वाटतं. 'I'm afraid I can't' जोडा."
+   }
+  },
+  "39": {
+   "why": "एखाद्याला काही थांबवायला सांगायचं असेल तर '-ing' form च्या आधी 'not' लावा: Would you mind not shouting?",
+   "wrong": {
+    "B": "'don't shout' हा हुकूम आहे, आणि 'mind' नंतर '-ing' form लागतो: 'not shouting'.",
+    "C": "'mind' नंतर '-ing' form येतो, म्हणून 'not shouting', 'not to shout' नाही."
+   }
+  },
+  "40": {
+   "why": "स्वतः काही करायची offer द्यायची असेल तर 'Would you like me to' + simple form म्हणा: 'me to bowl'.",
+   "wrong": {
+    "A": "'would like me' नंतर कामाच्या आधी 'to' लावा: 'to bowl'.",
+    "B": "'like that I bowl' हे English नाही. 'Would you like me to bowl' म्हणा.",
+    "C": "'bowling' हा '-ing' form आहे. 'would like me' नंतर 'to bowl' वापरा."
+   }
+  },
+  "41": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s' ना '-ing': Could you lend?",
+   "wrong": {
+    "A": "'lending' हा '-ing' form आहे. 'Could you' नंतर 'lend' वापरा.",
+    "B": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'lend'."
+   }
+  },
+  "42": {
+   "why": "स्वतः काही करायच्या परवानगीसाठी 'can I' + simple form म्हणा: 'can I' sit?",
+   "wrong": {
+    "A": "'am I' 'sit' बरोबर येत नाही. परवानगीसाठी 'can I sit' म्हणा.",
+    "C": "'does' 'he', 'she', 'it' बरोबर येतं, 'I' बरोबर नाही. परवानगीसाठी 'can I' म्हणा."
+   }
+  },
+  "43": {
+   "why": "'Could I' आणि please ने परवानगी प्रेमाने मागितली जाते, म्हणून हे सगळ्यात polite आहे.",
+   "wrong": {
+    "A": "'Give me' हा हुकूम आहे, म्हणून मित्रालाही rude वाटतो.",
+    "C": "'I want' मागणी केल्यासारखं वाटतं. 'Could I' जास्त मऊ आहे."
+   }
+  },
+  "44": {
+   "why": "'would like to' नंतर verb चा simple form येतो: Would you like to come?",
+   "wrong": {
+    "A": "'Would' बरोबर आहे: त्याने polite invitation सुरू होतं. 'to' नंतरचं verb बघा.",
+    "B": "'like' बरोबर आहे: 'Would you like' ने invite करतात. 'to' नंतरचा शब्द बघा.",
+    "D": "'fest' बरोबर आहे: तो event आहे. 'to' नंतरचं verb बघा."
+   }
+  },
+  "45": {
+   "why": "'could I' नंतर verb चा simple form येतो: could I submit my project?",
+   "wrong": {
+    "A": "'could' बरोबर आहे: 'Could I' ने नम्रपणे परवानगी मागतात. 'I' नंतरचं verb बघा.",
+    "C": "'project' बरोबर आहे: तेच तुम्हाला submit करायचं आहे. verb बघा.",
+    "D": "'late' बरोबर आहे: 'a day late' कधी ते सांगतं. 'I' नंतरचं verb बघा."
+   }
+  },
+  "46": {
+   "why": "उत्तर मागायचं असेल तर 'reply' म्हणा, आणि 'Could you' नंतर verb simple राहतं: 'reply'.",
+   "wrong": {
+    "B": "Indian offices मध्ये 'revert' म्हणजे 'reply', पण बहुतेक English बोलणारे ते 'go back' साठी वापरतात.",
+    "C": "'replying' हा '-ing' form आहे. 'Could you' नंतर 'reply' वापरा."
+   }
+  },
+  "47": {
+   "why": "'Would you mind' नंतर नेहमी '-ing' form येतो: 'lending'.",
+   "wrong": {
+    "A": "'lend' हा simple form आहे. 'mind' नंतर 'lending' वापरा.",
+    "B": "'mind to lend' खूप लोक म्हणतात, पण English मध्ये 'mind' नंतर '-ing' येतं: 'lending'."
+   }
+  },
+  "48": {
+   "why": "'Would you mind' + '-ing', सोबत 'a bit', ही विचारायची सगळ्यात मऊ पद्धत आहे; समोरच्याला नाही म्हणायला जागा राहते.",
+   "wrong": {
+    "B": "'Turn the music down' हा हुकूम आहे, त्यात प्रश्नच नाही.",
+    "C": "मित्रांशी 'Can you' चालतं, पण ते 'Would you mind' पेक्षा जास्त थेट आहे."
+   }
+  },
+  "49": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you send me the file?",
+   "wrong": {
+    "A": "'sending' हा '-ing' form आहे. 'Could you' नंतर 'send' वापरा.",
+    "C": "'sent' हा past form आहे. 'Could you' नंतर 'send' वापरा."
+   }
+  },
+  "50": {
+   "why": "'May I' नंतर verb चा simple form येतो: May I take?",
+   "wrong": {
+    "A": "'May I' नंतर 'to' लागत नाही. फक्त 'take' म्हणा.",
+    "B": "'taking' हा '-ing' form आहे. 'May I' नंतर 'take' वापरा.",
+    "C": "'took' हा past form आहे. 'May I' नंतर 'take' वापरा."
+   }
+  },
+  "51": {
+   "why": "'Could I' नंतर verb त्याच्या simple form मध्ये राहतं: Could I speak?",
+   "wrong": {
+    "B": "'speaking' हा '-ing' form आहे. 'Could I' नंतर 'speak' वापरा.",
+    "C": "'spoke' हा past form आहे. 'Could I' नंतर 'speak' वापरा."
+   }
+  },
+  "52": {
+   "why": "'could you please' नंतर verb चा simple form येतो: could you please switch off?",
+   "wrong": {
+    "A": "'leave' बरोबर आहे: 'before you leave' कधी ते सांगतं. 'please' नंतरचं verb बघा.",
+    "B": "'could' बरोबर आहे: त्याने polite request सुरू होते. 'please' नंतरचं verb बघा.",
+    "C": "'please' 'could you' नंतर बरोबर आहे. त्याच्या नंतरचं verb बघा."
+   }
+  },
+  "53": {
+   "why": "'Would you mind' नंतर '-ing' form येतो, आणि earlier साठी 'move' म्हणा: Would you mind moving the meeting?",
+   "wrong": {
+    "A": "'move' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'moving'.",
+    "B": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'moving'.",
+    "C": "'Prepone' हे Indian office English आहे, भारताबाहेर बऱ्याच लोकांना ते माहीत नाही. 'moving' ... earlier म्हणा."
+   }
+  },
+  "54": {
+   "why": "'Could you please' वापरून नक्की काय हवंय ते सांगणं स्पष्टही आहे आणि polite ही. 'Do the needful' काय ते सांगत नाही.",
+   "wrong": {
+    "A": "'Do the needful' अजूनही काय करायचं ते सांगत नाही, आणि 'fast' हुकमासारखं वाटतं.",
+    "B": "'Kindly do needful' अजूनही गोलगोल आहे; काय हवंय ते कधीच सांगत नाही."
+   }
+  },
+  "55": {
+   "why": "पुढच्या एखाद्या वेळेसाठी नम्रपणे नाही म्हणायचं असेल तर 'won't be able to' + simple form वापरा: won't be able to join.",
+   "wrong": {
+    "A": "'not able' नंतर 'to' लागतं: not able to join.",
+    "C": "'Can't' आणि 'able' चा अर्थ एकच आहे, म्हणून एकच वापरा: can't join किंवा won't be able to join."
+   }
+  },
+  "56": {
+   "why": "'Just' request मऊ करतं, आणि 'Could you just' नंतर verb simple राहतं: 'check'.",
+   "wrong": {
+    "A": "'checking' हा '-ing' form आहे. 'Could you just' नंतर 'check' वापरा.",
+    "B": "'just' नंतर 'to' लावू नका. फक्त 'check' म्हणा.",
+    "C": "'checked' हा past form आहे. 'Could you just' नंतर 'check' वापरा."
+   }
+  },
+  "57": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s' ना '-ing': Could you lower?",
+   "wrong": {
+    "B": "'lowering' हा '-ing' form आहे. 'Could you' नंतर 'lower' वापरा.",
+    "C": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'lower'."
+   }
+  },
+  "58": {
+   "why": "नम्रपणे काही मागायचं असेल तर 'I'd like' (I would like) म्हणा: I'd like two tickets.",
+   "wrong": {
+    "A": "'I like' म्हणजे तुम्हाला एखादी गोष्ट साधारणपणे आवडते. tickets मागायला 'I'd like' म्हणा.",
+    "B": "'I liking' मध्ये योग्य verb च नाही. 'I'd like' म्हणा."
+   }
+  },
+  "59": {
+   "why": "'Can I' नंतर verb चा simple form येतो: Can I borrow?",
+   "wrong": {
+    "A": "'borrowing' हा '-ing' form आहे. 'Can I' नंतर 'borrow' वापरा.",
+    "B": "'borrowed' हा past form आहे. 'Can I' नंतर 'borrow' वापरा."
+   }
+  },
+  "60": {
+   "why": "'Would you mind not' नंतर '-ing' form येतो: Would you mind not talking?",
+   "wrong": {
+    "A": "'Would' बरोबर आहे: त्याने polite request सुरू होते. शेवटचं verb बघा.",
+    "B": "'mind' बरोबर आहे: 'Would you mind' हा polite phrase आहे. 'not' नंतरचं verb बघा.",
+    "C": "'not' बरोबर आहे: ते समोरच्याला थांबायला सांगतं. त्याच्या नंतरचं verb बघा."
+   }
+  },
+  "61": {
+   "why": "'would like me to' नंतर verb चा simple form येतो: Would you like me to book?",
+   "wrong": {
+    "A": "'like' बरोबर आहे: 'Would you like' ने मदत offer करतात. 'to' नंतरचं verb बघा.",
+    "B": "'me' बरोबर आहे: तुम्ही स्वतः करायची offer देताय. 'to' नंतरचं verb बघा.",
+    "D": "'online' बरोबर आहे: ते कसं हे सांगतं. 'to' नंतरचं verb बघा."
+   }
+  },
+  "62": {
+   "why": "offer नम्रपणे नाकारायची असेल तर 'No, thank you' म्हणा. ते छोटं आणि गोड आहे.",
+   "wrong": {
+    "B": "'I don't like' नंतर एक शब्द हवा (I don't like it), आणि इथे ते rude वाटतं.",
+    "C": "'I don't want it' रुक्ष वाटतं. 'No, thank you' जास्त मऊ आहे."
+   }
+  },
+  "63": {
+   "why": "'Possibly' request मऊ करतं, आणि 'Could you possibly' नंतर verb simple राहतं: 'move'.",
+   "wrong": {
+    "A": "'moving' हा '-ing' form आहे. 'Could you possibly' नंतर 'move' वापरा.",
+    "B": "'possibly' नंतर 'to' लावू नका. फक्त 'move' म्हणा.",
+    "C": "'moved' हा past form आहे. 'Could you possibly' नंतर 'move' वापरा."
+   }
+  },
+  "64": {
+   "why": "'Would you mind' नम्रपणे विचारतं की काही problem आहे का, आणि 'a bit' म्हणजे थोडासा वेळ.",
+   "wrong": {
+    "A": "'Do you enjoy waiting?' आवडतं का हे विचारतं, ही polite request नाही.",
+    "C": "'Must' हुकूम देतं, आणि 'a bit' म्हणजे थोडा वेळ, जास्त नाही."
+   }
+  },
+  "65": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s', ना '-ing', ना to: Could you tell me?",
+   "wrong": {
+    "A": "'telling' हा '-ing' form आहे. 'Could you' नंतर 'tell' वापरा.",
+    "B": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'tell'.",
+    "C": "'Could you' नंतर 'to' लागत नाही. फक्त 'tell' म्हणा."
+   }
+  },
+  "66": {
+   "why": "'May I' नंतर verb चा simple form येतो: May I see your ticket?",
+   "wrong": {
+    "A": "'seeing' हा '-ing' form आहे. 'May I' नंतर 'see' वापरा.",
+    "B": "'saw' हा past form आहे. 'May I' नंतर 'see' वापरा.",
+    "C": "'May I' नंतर 'to' लागत नाही. फक्त 'see' म्हणा."
+   }
+  },
+  "67": {
+   "why": "'I'd like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: I'd like to book.",
+   "wrong": {
+    "A": "'booking' हा '-ing' form आहे. 'I'd like' नंतर 'to book' वापरा.",
+    "C": "'I'd like' नंतर कामाच्या आधी 'to' लावा: 'to book'."
+   }
+  },
+  "68": {
+   "why": "'would you mind' नंतर verb चा '-ing' form येतो: would you mind helping me?",
+   "wrong": {
+    "A": "'Excuse' बरोबर आहे: Excuse me ने बोलणं नम्रपणे सुरू होतं. 'mind' नंतरचं verb बघा.",
+    "B": "'would' बरोबर आहे: त्याने polite request सुरू होते. 'mind' नंतरचं verb बघा.",
+    "C": "'mind' बरोबर आहे: 'would you mind' हा polite phrase आहे. त्याच्या नंतरचं verb बघा."
+   }
+  },
+  "69": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind taking?",
+   "wrong": {
+    "B": "'take' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'taking'.",
+    "C": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'taking'."
+   }
+  },
+  "70": {
+   "why": "offer नम्रपणे स्वीकारायची असेल तर Yes, please म्हणा, आणि thank you म्हणा किंवा छान वाटेल असं सांगा.",
+   "wrong": {
+    "A": "'would like' नंतर काहीतरी हवं: I would like one. एकटं ते अर्धवट वाटतं.",
+    "C": "'Yes, give' हा हुकूम आहे आणि rude वाटतो. Yes, please म्हणा."
+   }
+  },
+  "71": {
+   "why": "'Please' थेट 'Could you' नंतर येऊ शकतं, आणि verb simple राहतं: Could you please slow down?",
+   "wrong": {
+    "A": "'Could you please' नंतर 'to' लावू नका: 'please slow down'.",
+    "B": "'Could you' नंतर 'to' लावू नका. 'Could you please slow down' म्हणा."
+   }
+  },
+  "72": {
+   "why": "'I'm afraid' वाईट बातमी मऊ करतं. मग 'we' बरोबर नेहमीचा 'not' वाला form वापरा: 'we don't have'.",
+   "wrong": {
+    "A": "'have' इथे जवळ असणं या अर्थाने आहे, म्हणून त्याला '-ing' लागत नाही. 'we don't have' म्हणा.",
+    "B": "'no' ने 'have' negative होत नाही. 'we don't have' म्हणा.",
+    "C": "'doesn't' 'he', 'she', 'it' साठी आहे. 'we' बरोबर 'don't have' म्हणा."
+   }
+  },
+  "73": {
+   "why": "'Could you' नंतर verb चा simple form येतो: Could you bring me the bill?",
+   "wrong": {
+    "A": "'bringing' हा '-ing' form आहे. 'Could you' नंतर 'bring' वापरा.",
+    "B": "'brought' हा past form आहे. 'Could you' नंतर 'bring' वापरा.",
+    "C": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'bring'."
+   }
+  },
+  "74": {
+   "why": "'Can I' नंतर verb चा simple form येतो: Can I pay?",
+   "wrong": {
+    "A": "'paying' हा '-ing' form आहे. 'Can I' नंतर 'pay' वापरा.",
+    "B": "'paid' हा past form आहे. 'Can I' नंतर 'pay' वापरा.",
+    "C": "'Can I' नंतर 'to' लागत नाही. फक्त 'pay' म्हणा."
+   }
+  },
+  "75": {
+   "why": "'Could you' आणि please मुळे request एक प्रेमळ प्रश्न बनते, म्हणून हे सगळ्यात polite आहे.",
+   "wrong": {
+    "B": "'Show me' हा हुकूम आहे, म्हणून दुकानदाराला rude वाटतो.",
+    "C": "'I want see' रुक्ष वाटतं आणि त्यात 'to' नाही: I want to see. 'Could you' जास्त चांगलं."
+   }
+  },
+  "76": {
+   "why": "'Could you please' नंतर verb चा simple form येतो: Could you please give me a discount?",
+   "wrong": {
+    "A": "'Could' बरोबर आहे: त्याने polite request सुरू होते. 'please' नंतरचं verb बघा.",
+    "B": "'please' 'Could you' नंतर बरोबर आहे. त्याच्या नंतरचं verb बघा.",
+    "D": "'discount' बरोबर आहे: तेच तुम्ही मागताय. 'please' नंतरचं verb बघा."
+   }
+  },
+  "77": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind changing?",
+   "wrong": {
+    "B": "'change' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'changing'.",
+    "C": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'changing'."
+   }
+  },
+  "78": {
+   "why": "'I'd like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: I'd like to exchange.",
+   "wrong": {
+    "A": "'exchanging' हा '-ing' form आहे. 'I'd like' नंतर 'to exchange' वापरा.",
+    "C": "'I'd like' नंतर कामाच्या आधी 'to' लावा: 'to exchange'."
+   }
+  },
+  "79": {
+   "why": "'I'm afraid' हळुवारपणे नाही म्हणतं, आणि पैसे द्यायचा दुसरा मार्ग सुचवल्याने बोलणं friendly राहतं.",
+   "wrong": {
+    "A": "'Yes, I mind' grammar मध्ये बरोबर आहे पण rude वाटतं. 'I'm afraid' जास्त मऊ आहे.",
+    "C": "'Not at all' म्हणजे तुम्ही आनंदाने cash द्याल, जे इथे खरं नाही."
+   }
+  },
+  "80": {
+   "why": "'Could I' नंतर verb चा simple form येतो: Could I have the bill?",
+   "wrong": {
+    "A": "'having' हा '-ing' form आहे. 'Could I' नंतर 'have' वापरा.",
+    "B": "'Could I' नंतर 'to' लागत नाही. फक्त 'have' म्हणा.",
+    "C": "'has' 'he', 'she', 'it' साठी आहे. 'Could I' नंतर 'have' वापरा."
+   }
+  },
+  "81": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s', ना '-ing', ना to: Could you check?",
+   "wrong": {
+    "A": "'checking' हा '-ing' form आहे. 'Could you' नंतर 'check' वापरा.",
+    "B": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'check'.",
+    "C": "'Could you' नंतर 'to' लागत नाही. फक्त 'check' म्हणा."
+   }
+  },
+  "82": {
+   "why": "'Would you like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: Would you like to do?",
+   "wrong": {
+    "A": "'doing' हे 'Would you mind' नंतर येतं, 'Would you like' नंतर नाही.",
+    "B": "'would like' नंतर कामाच्या आधी 'to' लावा: 'to do'."
+   }
+  },
+  "83": {
+   "why": "'May I' नंतर verb चा simple form येतो: May I have some water?",
+   "wrong": {
+    "A": "'having' हा '-ing' form आहे. 'May I' नंतर 'have' वापरा.",
+    "B": "'has' 'he', 'she', 'it' साठी आहे. 'May I' नंतर 'have' वापरा.",
+    "C": "'had' हा past form आहे. 'May I' नंतर 'have' वापरा."
+   }
+  },
+  "84": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind opening the window?",
+   "wrong": {
+    "A": "'hot' बरोबर आहे: ते विचारण्याचं कारण सांगतं. 'mind' नंतरचं verb बघा.",
+    "B": "'gym' बरोबर आहे: ते कुठे हे सांगतं. 'mind' नंतरचं verb बघा.",
+    "C": "'mind' बरोबर आहे: 'Would you mind' हा polite phrase आहे. त्याच्या नंतरचं verb बघा."
+   }
+  },
+  "85": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind running?",
+   "wrong": {
+    "B": "'run' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'running'.",
+    "C": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'running'."
+   }
+  },
+  "86": {
+   "why": "'Would you like me to' + simple form ने तुम्ही समोरच्यासाठी काही करायची offer देता.",
+   "wrong": {
+    "A": "'Could you hold my bottle' समोरच्याकडे स्वतःसाठी मदत मागतं.",
+    "B": "'Can I have your bottle' स्वतःसाठी काही घेण्याबद्दल आहे."
+   }
+  },
+  "87": {
+   "why": "'Could I' बरोबर 'possibly' request मऊ आणि polite करतं, busy doctor ला विचारायला छान आहे.",
+   "wrong": {
+    "B": "'I want' मागणी केल्यासारखं वाटतं. 'Could I' जास्त मऊ आहे.",
+    "C": "'Give me' हा हुकूम आहे, ना प्रश्न ना please."
+   }
+  },
+  "88": {
+   "why": "'Would you mind' नंतर नेहमी '-ing' form येतो: 'showing'.",
+   "wrong": {
+    "A": "'mind to show' खूप लोक म्हणतात, पण English मध्ये 'mind' नंतर '-ing' येतं: 'showing'.",
+    "C": "'show' हा simple form आहे. 'mind' नंतर 'showing' वापरा.",
+    "D": "'showed' हा past form आहे. 'mind' नंतर 'showing' वापरा."
+   }
+  },
+  "89": {
+   "why": "'Could you' नंतर verb simple राहतं, ना '-s', ना '-ing', ना to: Could you take?",
+   "wrong": {
+    "A": "'taking' हा '-ing' form आहे. 'Could you' नंतर 'take' वापरा.",
+    "C": "'Could you' नंतर verb ला कधीच '-s' लागत नाही: 'take'.",
+    "D": "'Could you' नंतर 'to' लागत नाही. फक्त 'take' म्हणा."
+   }
+  },
+  "90": {
+   "why": "'May I' नंतर verb चा simple form येतो: May I 'use' your tractor?",
+   "wrong": {
+    "B": "'using' हा '-ing' form आहे. 'May I' नंतर simple form वापरा: 'use'.",
+    "C": "'used' हा past form आहे. 'May I' नंतर simple form वापरा: 'use'."
+   }
+  },
+  "91": {
+   "why": "'Would you like' नंतर एखादं काम सांगायचं असेल तर 'to' + simple form येतो: Would you like to come?",
+   "wrong": {
+    "A": "'coming' हे 'Would you mind' नंतर येतं, 'Would you like' नंतर नाही.",
+    "B": "'would like' नंतर कामाच्या आधी 'to' लावा: 'to come'."
+   }
+  },
+  "92": {
+   "why": "'Could you please' नंतर verb चा simple form येतो: Could you please tell the sarpanch?",
+   "wrong": {
+    "A": "'Could' बरोबर आहे: त्याने polite request सुरू होते. 'please' नंतरचं verb बघा.",
+    "B": "'please' 'Could you' नंतर बरोबर आहे. त्याच्या नंतरचं verb बघा.",
+    "D": "'handpump' बरोबर आहे: तोच बिघडलेला आहे. 'please' नंतरचं verb बघा."
+   }
+  },
+  "93": {
+   "why": "'Would you mind' नंतर verb चा '-ing' form येतो: Would you mind looking after?",
+   "wrong": {
+    "B": "'look' हा simple form आहे. 'Would you mind' ला '-ing' form लागतो: 'looking'.",
+    "C": "'mind to' म्हणणं सोपं वाटतं, पण English मध्ये 'mind' नंतर '-ing' येतं: 'looking'."
+   }
+  },
+  "94": {
+   "why": "'Of course' ही request ला हो म्हणायची प्रेमळ पद्धत आहे, आणि वेळ विचारल्याने तुम्ही मदत करणार हे दिसतं.",
+   "wrong": {
+    "A": "'I'm afraid not' म्हणजे नम्रपणे नाही म्हणणं, हो नाही.",
+    "C": "'No, thanks' ने offer नाकारतात. इथे काकांनी तुमच्याकडे मदत मागितली आहे."
+   }
+  },
+  "95": {
+   "why": "'Could you please let us know' polite आहे आणि तुम्हाला नक्की काय ऐकायचंय ते स्पष्ट सांगतं.",
+   "wrong": {
+    "A": "'Revert back' हे Indian office English आहे, आणि 'revert' चा अर्थच 'go back' आहे. 'let us know' म्हणा.",
+    "B": "'Revert fast' हुकमासारखं वाटतं, आणि बऱ्याच English बोलणाऱ्यांना 'revert' कळणार नाही."
+   }
+  },
+  "96": {
+   "why": "एखाद्याला काही करणं थांबवायला सांगायचं असेल तर 'Would you mind not' + '-ing' form म्हणा: not 'letting'.",
+   "wrong": {
+    "A": "'don't let' हा हुकूम आहे, आणि 'mind' नंतर '-ing' form लागतो: 'not letting'.",
+    "B": "'mind' नंतर '-ing' form येतो, म्हणून 'not letting', 'not to let' नाही.",
+    "C": "'no' ने verb negative होत नाही. 'not' वापरा: 'not letting'."
+   }
+  }
+ }
+}

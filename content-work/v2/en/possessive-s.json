@@ -1,0 +1,1763 @@
+{
+ "id": "possessive-s",
+ "topic": {
+  "title": "Riya's Bag: 's and of",
+  "summary": "Showing whose: Riya's phone, my parents' house, the top of the hill"
+ },
+ "lesson": [
+  {
+   "n": 1,
+   "type": "rule",
+   "en": "To say whose something is, add 's to the owner, then name the thing: 'Riya's phone' means the phone that belongs to Riya. It does the job of 'ka', 'ki' and 'ke' in Hindi: mere dost ka ghar is my friend's house."
+  },
+  {
+   "n": 2,
+   "type": "pattern",
+   "en": "Riya / my brother / the teacher + 's + phone, bike, bag → This is my brother's bike."
+  },
+  {
+   "n": 3,
+   "type": "rule",
+   "en": "When the owners are more than one and the word already ends in '-s' ('parents', 'students', 'girls'), add only an apostrophe after the 's': my parents' house, the students' hostel. Words for more than one with no '-s' ('children', 'men', 'women', 'people') take 's: the children's park, the women's team."
+  },
+  {
+   "n": 4,
+   "type": "pattern",
+   "en": "parents' / students' / girls' (only ') or children's / women's / people's ('s) + room, hostel, team → The girls' hostel is near the canteen."
+  },
+  {
+   "n": 5,
+   "type": "rule",
+   "en": "For a part of a thing or place, we usually use 'of': the top of the hill, the back of the bus, the end of the film. For people, 's sounds natural: say 'my uncle's house', not 'the house of my uncle'."
+  },
+  {
+   "n": 6,
+   "type": "pattern",
+   "en": "the top / the back / the end + of + the page, the bus, the road → We sat at the back of the bus."
+  },
+  {
+   "n": 7,
+   "type": "rule",
+   "en": "'s can also be short for 'is'. If a noun comes right after it (Riya's bag), it shows whose. If not (Riya's here, Riya's coming), it means 'is'. To ask about the owner, use 'Whose': Whose phone is this? 'Who's' means 'who is'."
+  },
+  {
+   "n": 8,
+   "type": "example",
+   "en": "Meera's mother teaches Maths."
+  },
+  {
+   "n": 9,
+   "type": "example",
+   "en": "My parents' room is upstairs."
+  },
+  {
+   "n": 10,
+   "type": "example",
+   "en": "The children's books are on the top shelf."
+  },
+  {
+   "n": 11,
+   "type": "example",
+   "en": "Whose bag is this? It's Imran's."
+  },
+  {
+   "n": 12,
+   "type": "example",
+   "en": "We waited at the end of the street."
+  },
+  {
+   "n": 13,
+   "type": "tip",
+   "en": "Don't drop the 's. In Hindi, 'ka' sits in the middle, so it's easy to say 'my friend house'. Say 'my friend's house'."
+  },
+  {
+   "n": 14,
+   "type": "tip",
+   "en": "Don't use an apostrophe just to make more than one. Say 'two apples', not 'two apple's'. The apostrophe shows whose, not how many."
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "This is ___ recipe for aloo paratha.",
+   "options": [
+    "my mother",
+    "my mother's",
+    "my mothers"
+   ],
+   "answer": "B",
+   "why": "The recipe belongs to my mother, so we add 's to the owner: 'my mother's recipe'.",
+   "wrong": {
+    "A": "'my mother recipe' leaves out 's. In English, 's does the job of 'ka' or 'ki': 'my mother's'.",
+    "C": "'mothers' with no apostrophe means more than one mother. To show whose, add 's."
+   }
+  },
+  {
+   "n": 2,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "Which word is wrong? Ravi wife makes the best biryani in our building.",
+   "options": [
+    "wife",
+    "best",
+    "building",
+    "Ravi"
+   ],
+   "answer": "D",
+   "why": "The wife is 'Ravi's', so we add 's to the owner: Ravi's wife makes the best biryani.",
+   "wrong": {
+    "A": "'wife' is fine: she is the one who cooks. Look at the word before it.",
+    "B": "'best' is fine: it says her biryani beats all the others. Look at the first word.",
+    "C": "'building' is fine: it says where. Look at whose wife she is."
+   }
+  },
+  {
+   "n": 3,
+   "theme": "kitchen",
+   "difficulty": 1,
+   "question": "___ spoon is this? It was in the sink.",
+   "options": [
+    "Who's",
+    "Whose",
+    "Who"
+   ],
+   "answer": "B",
+   "why": "We are asking about the owner of the spoon, so we use 'Whose' before the noun 'spoon'.",
+   "wrong": {
+    "A": "'Who's' is short for 'who is'. 'Who is spoon is this' makes no sense.",
+    "C": "'Who' asks about a person. To ask who owns the spoon, use 'Whose'."
+   }
+  },
+  {
+   "n": 4,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "My grandmother and grandfather live upstairs. My ___ room is very big.",
+   "options": [
+    "grandparent's",
+    "grandparents",
+    "grandparents'"
+   ],
+   "answer": "C",
+   "why": "'Grandparents' means two people and already ends in '-s', so we add only an apostrophe after the 's'.",
+   "wrong": {
+    "A": "'grandparent's' is for one grandparent. Here there are two, so the apostrophe goes after the 's'.",
+    "B": "'grandparents' with no apostrophe only means more than one. To show whose room, add ' after the 's'."
+   }
+  },
+  {
+   "n": 5,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The childrens' lunch is ready.",
+    "The children's lunch is ready.",
+    "The childrens lunch is ready."
+   ],
+   "answer": "B",
+   "why": "'Children' already means more than one, without '-s', so we add 's to show whose: 'the children's lunch'.",
+   "wrong": {
+    "A": "'childrens'' adds an 's' that 'children' doesn't need. 'Children' is already more than one: 'children's'.",
+    "C": "'childrens' is not a word. 'Children' is already more than one, so add 's to show whose."
+   }
+  },
+  {
+   "n": 6,
+   "theme": "kitchen",
+   "difficulty": 2,
+   "question": "The rice is stuck to the bottom ___ the pan.",
+   "options": [
+    "from",
+    "in",
+    "of"
+   ],
+   "answer": "C",
+   "why": "The bottom is a part of the pan, and for parts of things we use 'of': 'the bottom of the pan'.",
+   "wrong": {
+    "A": "'from' shows where something comes from. For a part of a thing, use 'of': 'the bottom of'.",
+    "B": "'in the pan' alone works, but after 'the bottom' we need 'of'."
+   }
+  },
+  {
+   "n": 7,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which word is wrong? Lakshmi's stall sells samosa's and chai near the station.",
+   "options": [
+    "Lakshmi's",
+    "stall",
+    "samosa's",
+    "station"
+   ],
+   "answer": "C",
+   "why": "'Samosas' here just means more than one 'samosa', so we add '-s' with no apostrophe: 'samosas'.",
+   "wrong": {
+    "A": "'Lakshmi's' is fine: the stall belongs to Lakshmi. Look for a word that only means more than one.",
+    "B": "'stall' is fine: it is what Lakshmi owns. Look at what the stall sells.",
+    "D": "'station' is fine: it says where. Look at the word before 'and'."
+   }
+  },
+  {
+   "n": 8,
+   "theme": "kitchen",
+   "difficulty": 3,
+   "question": "Which sounds most natural in English?",
+   "options": [
+    "the kitchen of my aunt",
+    "my aunt's kitchen",
+    "my aunt kitchen"
+   ],
+   "answer": "B",
+   "why": "For a person who owns something, English adds 's: 'my aunt's kitchen'. 'Of' is mostly for parts of things.",
+   "wrong": {
+    "A": "'the kitchen of my aunt' is understood, but for people English says 'my aunt's kitchen'.",
+    "C": "'my aunt kitchen' leaves out 's. Add 's to the owner, like 'ki' in Hindi."
+   }
+  },
+  {
+   "n": 9,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "I borrowed my ___ charger last night.",
+   "options": [
+    "sister",
+    "sisters",
+    "sister's"
+   ],
+   "answer": "C",
+   "why": "The charger belongs to my sister, so we add 's to the owner: 'my sister's charger'.",
+   "wrong": {
+    "A": "'my sister charger' leaves out 's. To show whose charger, add 's: 'sister's'.",
+    "B": "'sisters' with no apostrophe only means more than one sister. To show whose, add 's."
+   }
+  },
+  {
+   "n": 10,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "___ phone is ringing? It's on my desk.",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "A",
+   "why": "We want to know the owner of the phone, so we ask with 'Whose' before the noun 'phone'.",
+   "wrong": {
+    "B": "'Who's' is short for 'who is'. 'Who is phone is ringing' makes no sense.",
+    "C": "'Who' asks about a person. To ask who owns the phone, use 'Whose'."
+   }
+  },
+  {
+   "n": 11,
+   "theme": "tech",
+   "difficulty": 1,
+   "question": "Which word is wrong? Imran sent me his brother number on WhatsApp.",
+   "options": [
+    "Imran",
+    "his",
+    "brother",
+    "number"
+   ],
+   "answer": "C",
+   "why": "The number belongs to his brother, so we add 's to the owner: 'his brother's number'.",
+   "wrong": {
+    "A": "'Imran' is fine: he is the one who sent it. Look at whose number it is.",
+    "B": "'his' is fine: it says the brother is Imran's. Look at the next word.",
+    "D": "'number' is fine: it is what Imran sent. Look at the word before it."
+   }
+  },
+  {
+   "n": 12,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "Forty girls live in the hostel. The ___ common room has fast Wi-Fi.",
+   "options": [
+    "girl's",
+    "girls'",
+    "girls"
+   ],
+   "answer": "B",
+   "why": "Forty girls share the common room, and 'girls' already ends in '-s', so we add only an apostrophe: 'girls''.",
+   "wrong": {
+    "A": "'girl's' is for one girl. Forty girls share it, so the apostrophe goes after the 's'.",
+    "C": "'girls' with no apostrophe only means more than one. To show whose room, add ' after the 's'."
+   }
+  },
+  {
+   "n": 13,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "This app shows ___ reviews of every phone.",
+   "options": [
+    "peoples'",
+    "peoples",
+    "people's"
+   ],
+   "answer": "C",
+   "why": "'People' already means more than one, without '-s', so we add 's to show whose: 'people's reviews'.",
+   "wrong": {
+    "A": "'peoples'' adds an 's' that 'people' doesn't need. 'People' is already more than one: 'people's'.",
+    "B": "'peoples' with no apostrophe can't show whose. 'People' takes 's: 'people's reviews'."
+   }
+  },
+  {
+   "n": 14,
+   "theme": "tech",
+   "difficulty": 2,
+   "question": "In 'Tenzin's online now', what does 's mean?",
+   "options": [
+    "Tenzin is",
+    "belonging to Tenzin",
+    "more than one Tenzin"
+   ],
+   "answer": "A",
+   "why": "No noun comes after 'Tenzin's', and 'online now' describes him, so 's is short for 'is': Tenzin is online.",
+   "wrong": {
+    "B": "'s shows whose only when a noun comes next, like 'Tenzin's phone'. Here none does.",
+    "C": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 15,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Which word is wrong? The womens' coding team won the hackathon at our college.",
+   "options": [
+    "womens'",
+    "coding",
+    "hackathon",
+    "college"
+   ],
+   "answer": "A",
+   "why": "'Women' already means more than one, without '-s', so we add 's: 'the women's coding team'.",
+   "wrong": {
+    "B": "'coding' is fine: it says what kind of team. Look at the word before it.",
+    "C": "'hackathon' is fine: it is what the team won. Look at whose team it is.",
+    "D": "'college' is fine: it says where. Look at the word right after 'The'."
+   }
+  },
+  {
+   "n": 16,
+   "theme": "tech",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My two brother's phones are both new.",
+    "My two brothers' phones are both new.",
+    "My two brothers phones are both new."
+   ],
+   "answer": "B",
+   "why": "'Two brothers' is more than one and ends in '-s', so we add only an apostrophe after the 's': 'brothers''.",
+   "wrong": {
+    "A": "'brother's' is for one brother. With two brothers, the apostrophe goes after the 's'.",
+    "C": "'brothers' with no apostrophe only means more than one. To show whose phones, add ' after the 's'."
+   }
+  },
+  {
+   "n": 17,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "The HR form asks for my ___ name.",
+   "options": [
+    "father",
+    "fathers",
+    "father's"
+   ],
+   "answer": "C",
+   "why": "The name belongs to my father, so we add 's to the owner: 'my father's name'.",
+   "wrong": {
+    "A": "'my father name' leaves out 's. To show whose name, add 's: 'father's'.",
+    "B": "'fathers' with no apostrophe means more than one father. Add 's to show whose."
+   }
+  },
+  {
+   "n": 18,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "___ interview is next? Is it mine?",
+   "options": [
+    "Whose",
+    "Who",
+    "Who's"
+   ],
+   "answer": "A",
+   "why": "We are asking which person the interview belongs to, so we use 'Whose' before the noun 'interview'.",
+   "wrong": {
+    "B": "'Who' asks about a person. Before the noun 'interview', use 'Whose' to ask about the owner.",
+    "C": "'Who's' is short for 'who is'. 'Who is interview is next' makes no sense."
+   }
+  },
+  {
+   "n": 19,
+   "theme": "interview",
+   "difficulty": 1,
+   "question": "Which word is wrong? I worked in my uncle shop for two years before college.",
+   "options": [
+    "worked",
+    "uncle",
+    "shop",
+    "years"
+   ],
+   "answer": "B",
+   "why": "The shop belongs to my uncle, so we add 's: 'my uncle's shop'. 's does the job of ki in Hindi.",
+   "wrong": {
+    "A": "'worked' is fine: it is the past form of work. Look at whose shop it was.",
+    "C": "'shop' is fine: it is the place. Look at the word before it.",
+    "D": "'years' is fine: two years, so more than one, with no apostrophe. Look at whose shop it was."
+   }
+  },
+  {
+   "n": 20,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My managers advice helped me a lot.",
+    "My manager's advice helped me a lot.",
+    "My manager advice's helped me a lot."
+   ],
+   "answer": "B",
+   "why": "The advice belongs to my manager, so 's goes on the owner: 'my manager's advice'.",
+   "wrong": {
+    "A": "'managers' with no apostrophe means more than one manager. To show whose advice, write 'manager's'.",
+    "C": "'s goes on the owner, not on the thing: 'manager's advice', not 'manager advice's'."
+   }
+  },
+  {
+   "n": 21,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "In 'Meera's ready for the HR round', what does 's mean?",
+   "options": [
+    "belonging to Meera",
+    "more than one Meera",
+    "Meera is"
+   ],
+   "answer": "C",
+   "why": "No noun comes right after 'Meera's', and 'ready' describes her, so 's is short for 'is': Meera is ready.",
+   "wrong": {
+    "A": "'s shows whose only when a noun comes next, like 'Meera's résumé'. Here 'ready' follows.",
+    "B": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 22,
+   "theme": "interview",
+   "difficulty": 2,
+   "question": "At the end ___ the interview, ask the panel a good question.",
+   "options": [
+    "of",
+    "from",
+    "in"
+   ],
+   "answer": "A",
+   "why": "The end is a part of the interview, and for parts of things we use 'of': 'the end of the interview'.",
+   "wrong": {
+    "B": "'from' shows where something starts or comes from. After 'the end', use 'of'.",
+    "C": "'in the interview' alone works, but after 'the end' we need 'of'."
+   }
+  },
+  {
+   "n": 23,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "All the candidates wait in the ___ room before the HR round.",
+   "options": [
+    "candidate's",
+    "candidates'",
+    "candidates"
+   ],
+   "answer": "B",
+   "why": "All the candidates share the room, and 'candidates' ends in '-s', so we add only an apostrophe: 'candidates''.",
+   "wrong": {
+    "A": "'candidate's' is for one candidate. All the candidates use it, so put ' after the 's'.",
+    "C": "'candidates' with no apostrophe only means more than one. To show whose room, add ' after the 's'."
+   }
+  },
+  {
+   "n": 24,
+   "theme": "interview",
+   "difficulty": 3,
+   "question": "Which word is wrong? The company's HR team checks every candidates' documents carefully.",
+   "options": [
+    "company's",
+    "team",
+    "candidates'",
+    "documents"
+   ],
+   "answer": "C",
+   "why": "'Every' points to one 'candidate' at a time, so the apostrophe goes before the 's': 'every candidate's documents'.",
+   "wrong": {
+    "A": "'company's' is fine: the HR team belongs to one company. Look at the word after 'every'.",
+    "B": "'team' is fine: it says who does the checking. Look at the word after 'every'.",
+    "D": "'documents' is fine: one candidate has many papers. Look at the word before it."
+   }
+  },
+  {
+   "n": 25,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Our teacher showed the class ___ drawing of a plant cell.",
+   "options": [
+    "Aditi",
+    "Aditis",
+    "Aditi's"
+   ],
+   "answer": "C",
+   "why": "The drawing belongs to Aditi, so we add 's to her name: 'Aditi's drawing'.",
+   "wrong": {
+    "A": "'Aditi drawing' leaves out 's. To show whose drawing, add 's: 'Aditi's'.",
+    "B": "'Aditis' has no apostrophe, so it can't show whose. Add 's: 'Aditi's'."
+   }
+  },
+  {
+   "n": 26,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "Which word is wrong? My sister project on solar energy won first prize.",
+   "options": [
+    "project",
+    "solar",
+    "prize",
+    "sister"
+   ],
+   "answer": "D",
+   "why": "The project belongs to my sister, so we add 's to the owner: 'my sister's project'.",
+   "wrong": {
+    "A": "'project' is fine: it is what won. Look at whose project it is.",
+    "B": "'solar' is fine: it says what kind of energy. Look at the first two words.",
+    "C": "'prize' is fine: it is what the project won. Look at whose project it is."
+   }
+  },
+  {
+   "n": 27,
+   "theme": "science",
+   "difficulty": 1,
+   "question": "The heart is in the middle ___ the chest, a little to the left.",
+   "options": [
+    "of",
+    "from",
+    "on"
+   ],
+   "answer": "A",
+   "why": "The middle is a part of the chest, and for parts of things we use 'of': 'the middle of the chest'.",
+   "wrong": {
+    "B": "'from' shows where something comes from. After 'the middle', use 'of'.",
+    "C": "'on' is for a surface (on the table). After 'the middle', we need 'of'."
+   }
+  },
+  {
+   "n": 28,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Five scientists work in this lab. The ___ coats hang near the door.",
+   "options": [
+    "scientist's",
+    "scientists'",
+    "scientists"
+   ],
+   "answer": "B",
+   "why": "Five scientists own the coats, and 'scientists' ends in '-s', so we add only an apostrophe: 'scientists''.",
+   "wrong": {
+    "A": "'scientist's' is for one scientist. Five scientists own the coats, so put ' after the 's'.",
+    "C": "'scientists' with no apostrophe only means more than one. To show whose coats, add ' after the 's'."
+   }
+  },
+  {
+   "n": 29,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "Our science fair has a special corner for ___ experiments.",
+   "options": [
+    "childrens'",
+    "childrens",
+    "children's"
+   ],
+   "answer": "C",
+   "why": "'Children' already means more than one, without '-s', so we add 's to show whose: 'children's experiments'.",
+   "wrong": {
+    "A": "'childrens'' adds an 's' that 'children' doesn't need. 'Children' is already more than one: 'children's'.",
+    "B": "'childrens' is not a word. 'Children' is already more than one, so add 's to show whose."
+   }
+  },
+  {
+   "n": 30,
+   "theme": "science",
+   "difficulty": 2,
+   "question": "In which sentence does 's mean is?",
+   "options": [
+    "Kavya's in the science lab.",
+    "Kavya's microscope is new.",
+    "Kavya's notes are neat."
+   ],
+   "answer": "A",
+   "why": "In 'Kavya's in the science lab', no noun follows 'Kavya's', so 's is short for 'is': Kavya is in the lab.",
+   "wrong": {
+    "B": "Here a noun ('microscope') comes right after, so 's shows whose: 'the microscope is Kavya's'.",
+    "C": "Here a noun ('notes') comes right after, so 's shows whose: the notes belong to Kavya."
+   }
+  },
+  {
+   "n": 31,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which word is wrong? ISRO's scientists studied the Moon's surface and the planet's around the Sun.",
+   "options": [
+    "ISRO's",
+    "scientists",
+    "Moon's",
+    "planet's"
+   ],
+   "answer": "D",
+   "why": "'Planets' here just means more than one 'planet', so we add '-s' with no apostrophe: the planets around the Sun.",
+   "wrong": {
+    "A": "'ISRO's' is fine: the scientists work for ISRO. Look for a word that only means more than one.",
+    "B": "'scientists' is fine: more than one scientist, with no apostrophe. Look at the last part.",
+    "C": "'Moon's' is fine: the surface belongs to the Moon. Look at the word before 'around'."
+   }
+  },
+  {
+   "n": 32,
+   "theme": "science",
+   "difficulty": 3,
+   "question": "Which sounds most natural in English?",
+   "options": [
+    "the microscope of my teacher",
+    "my teacher's microscope",
+    "my teacher microscope"
+   ],
+   "answer": "B",
+   "why": "For a person who owns something, English adds 's: 'my teacher's microscope'. 'Of' is mostly for parts of things.",
+   "wrong": {
+    "A": "'the microscope of my teacher' is understood, but for people English says 'my teacher's microscope'.",
+    "C": "'my teacher microscope' leaves out 's. Add 's to the owner, like 'ka' in Hindi."
+   }
+  },
+  {
+   "n": 33,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "This is ___ new bat. He bought it for the IPL season.",
+   "options": [
+    "Kabir",
+    "Kabirs",
+    "Kabir's"
+   ],
+   "answer": "C",
+   "why": "The bat belongs to Kabir, so we add 's to his name: 'Kabir's new bat'.",
+   "wrong": {
+    "A": "'Kabir new bat' leaves out 's. To show whose bat, add 's: 'Kabir's'.",
+    "B": "'Kabirs' has no apostrophe, so it can't show whose. Add 's: 'Kabir's'."
+   }
+  },
+  {
+   "n": 34,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "___ helmet is this? Someone left it in the nets.",
+   "options": [
+    "Whose",
+    "Who",
+    "Who's"
+   ],
+   "answer": "A",
+   "why": "We are asking about the owner of the helmet, so we use 'Whose' before the noun 'helmet'.",
+   "wrong": {
+    "B": "'Who' asks about a person. To ask who owns the helmet, use 'Whose'.",
+    "C": "'Who's' is short for 'who is'. 'Who is helmet is this' makes no sense."
+   }
+  },
+  {
+   "n": 35,
+   "theme": "cricket",
+   "difficulty": 1,
+   "question": "Which word is wrong? Our captain wife watched every match from the stands.",
+   "options": [
+    "captain",
+    "wife",
+    "match",
+    "stands"
+   ],
+   "answer": "A",
+   "why": "The wife is 'the captain's', so we add 's to the owner: 'our captain's wife'.",
+   "wrong": {
+    "B": "'wife' is fine: she is the one who watched. Look at the word before it.",
+    "C": "'match' is fine: it is what she watched. Look at whose wife she is.",
+    "D": "'stands' is fine: it says where she sat. Look at the word before wife."
+   }
+  },
+  {
+   "n": 36,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The womens team won the series.",
+    "The women's team won the series.",
+    "The womens' team won the series."
+   ],
+   "answer": "B",
+   "why": "'Women' already means more than one, without '-s', so we add 's to show whose: 'the women's team'.",
+   "wrong": {
+    "A": "'womens' is not a word. 'Women' is already more than one, so add 's: 'women's'.",
+    "C": "'womens'' adds an 's' that 'women' doesn't need. Say 'women's'."
+   }
+  },
+  {
+   "n": 37,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "Both openers scored fifty. The ___ families cheered from the stands.",
+   "options": [
+    "opener's",
+    "openers",
+    "openers'"
+   ],
+   "answer": "C",
+   "why": "'Both openers' means more than one, ending in '-s', so we add only an apostrophe: 'the openers' families'.",
+   "wrong": {
+    "A": "'opener's' is for one opener. Both openers have families here, so put ' after the 's'.",
+    "B": "'openers' with no apostrophe only means more than one. To show whose families, add ' after the 's'."
+   }
+  },
+  {
+   "n": 38,
+   "theme": "cricket",
+   "difficulty": 2,
+   "question": "The ball rolled to the far end ___ the ground.",
+   "options": [
+    "of",
+    "from",
+    "in"
+   ],
+   "answer": "A",
+   "why": "The far end is a part of the ground, and for parts of places we use 'of': 'the far end of the ground'.",
+   "wrong": {
+    "B": "'from' shows where something comes from. After 'the far end', use 'of'.",
+    "C": "'in' is for inside a place. After 'the far end', we need 'of'."
+   }
+  },
+  {
+   "n": 39,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "Which word is wrong? The umpire's decision upset both team's captains.",
+   "options": [
+    "umpire's",
+    "decision",
+    "team's",
+    "captains"
+   ],
+   "answer": "C",
+   "why": "'Both teams' means more than one, ending in '-s', so the apostrophe goes after the 's': 'both teams' captains'.",
+   "wrong": {
+    "A": "'umpire's' is fine: the decision belongs to one umpire. Look at the word after 'both'.",
+    "B": "'decision' is fine: it is what upset them. Look at the word after 'both'.",
+    "D": "'captains' is fine: two teams, two captains, with no apostrophe. Look at the word before it."
+   }
+  },
+  {
+   "n": 40,
+   "theme": "cricket",
+   "difficulty": 3,
+   "question": "In 'Rahul's batting next', what does 's mean?",
+   "options": [
+    "belonging to Rahul",
+    "Rahul is",
+    "more than one Rahul"
+   ],
+   "answer": "B",
+   "why": "'Next' shows something will happen soon, so 's is short for 'is': Rahul is batting next.",
+   "wrong": {
+    "A": "'Rahul's batting' can mean his way of batting, but 'next' shows it means Rahul is batting.",
+    "C": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 41,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "I left my notebook in ___ room last night.",
+   "options": [
+    "Ananya",
+    "Ananyas",
+    "Ananya's"
+   ],
+   "answer": "C",
+   "why": "The room belongs to Ananya, so we add 's to her name: 'Ananya's room'.",
+   "wrong": {
+    "A": "'Ananya room' leaves out 's. To show whose room, add 's: 'Ananya's'.",
+    "B": "'Ananyas' has no apostrophe, so it can't show whose. Add 's: 'Ananya's'."
+   }
+  },
+  {
+   "n": 42,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "Which word is wrong? My roommate brother studies at the same college.",
+   "options": [
+    "brother",
+    "same",
+    "college",
+    "roommate"
+   ],
+   "answer": "D",
+   "why": "The brother is 'my roommate's', so we add 's to the owner: 'my roommate's brother'.",
+   "wrong": {
+    "A": "'brother' is fine: he is the one who studies. Look at the word before it.",
+    "B": "'same' is fine: it says they share a college. Look at the first two words.",
+    "C": "'college' is fine: it says where. Look at whose brother he is."
+   }
+  },
+  {
+   "n": 43,
+   "theme": "college",
+   "difficulty": 1,
+   "question": "___ notes are these? They are very neat.",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "A",
+   "why": "We are asking about the owner of the notes, so we use 'Whose' before the noun 'notes'.",
+   "wrong": {
+    "B": "'Who's' is short for 'who is'. 'Who is notes are these' makes no sense.",
+    "C": "'Who' asks about a person. To ask who owns the notes, use 'Whose'."
+   }
+  },
+  {
+   "n": 44,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "All the boys stay in the ___ hostel near the canteen.",
+   "options": [
+    "boy's",
+    "boys'",
+    "boys"
+   ],
+   "answer": "B",
+   "why": "All the boys share the hostel, and 'boys' ends in '-s', so we add only an apostrophe: 'the boys' hostel'.",
+   "wrong": {
+    "A": "'boy's' is for one boy. All the boys stay there, so the apostrophe goes after the 's'.",
+    "C": "'boys' with no apostrophe only means more than one. To show whose hostel, add ' after the 's'."
+   }
+  },
+  {
+   "n": 45,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The mens hockey team practises every evening.",
+    "The mens' hockey team practises every evening.",
+    "The men's hockey team practises every evening."
+   ],
+   "answer": "C",
+   "why": "'Men' already means more than one, without '-s', so we add 's to show whose: 'the men's hockey team'.",
+   "wrong": {
+    "A": "'mens' is not a word. 'Men' is already more than one, so add 's: 'men's'.",
+    "B": "'mens'' adds an 's' that 'men' doesn't need. Say 'men's'."
+   }
+  },
+  {
+   "n": 46,
+   "theme": "college",
+   "difficulty": 2,
+   "question": "Which sounds most natural in English?",
+   "options": [
+    "the back of the canteen",
+    "the canteen's back",
+    "the back the canteen"
+   ],
+   "answer": "A",
+   "why": "The back is a part of the canteen, a place, so we use 'of': 'the back of the canteen'.",
+   "wrong": {
+    "B": "'the canteen's back' sounds odd. For a part of a place, English uses 'of'.",
+    "C": "'the back the canteen' is missing 'of'. Say 'the back of the canteen'."
+   }
+  },
+  {
+   "n": 47,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Which word is wrong? The college gives free book's to students from poor families.",
+   "options": [
+    "college",
+    "book's",
+    "students",
+    "families"
+   ],
+   "answer": "B",
+   "why": "'Books' here just means more than one 'book', so we add '-s' with no apostrophe: 'free books'.",
+   "wrong": {
+    "A": "'college' is fine: it is the one giving. Look for a word that only means more than one.",
+    "C": "'students' is fine: more than one student, with no apostrophe. Look at the word after free.",
+    "D": "'families' is fine: more than one family, with no apostrophe. Look at the word after free."
+   }
+  },
+  {
+   "n": 48,
+   "theme": "college",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My parent's anniversary is next week, so I'm going home.",
+    "My parents' anniversary is next week, so I'm going home.",
+    "My parents anniversary is next week, so I'm going home."
+   ],
+   "answer": "B",
+   "why": "An anniversary belongs to both parents, more than one and ending in '-s', so we add only an apostrophe: 'parents''.",
+   "wrong": {
+    "A": "'parent's' is for one parent, but an anniversary belongs to both, so put ' after the 's'.",
+    "C": "'parents' with no apostrophe only means more than one. To show whose, add ' after the 's'."
+   }
+  },
+  {
+   "n": 49,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Please send the file to ___ email address.",
+   "options": [
+    "Mr Shah",
+    "Mr Shahs",
+    "Mr Shah's"
+   ],
+   "answer": "C",
+   "why": "The email address belongs to Mr Shah, so we add 's to his name: 'Mr Shah's email address'.",
+   "wrong": {
+    "A": "'Mr Shah email address' leaves out 's. To show whose address, add 's: 'Mr Shah's'.",
+    "B": "'Shahs' has no apostrophe, so it can't show whose. Add 's: 'Mr Shah's'."
+   }
+  },
+  {
+   "n": 50,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "Which word is wrong? My manager car is parked outside the office.",
+   "options": [
+    "car",
+    "parked",
+    "office",
+    "manager"
+   ],
+   "answer": "D",
+   "why": "The car belongs to my manager, so we add 's to the owner: 'my manager's car'.",
+   "wrong": {
+    "A": "'car' is fine: it is the thing that is parked. Look at the word before it.",
+    "B": "'parked' is fine: it says where the car is. Look at whose car it is.",
+    "C": "'office' is fine: it says where. Look at whose car it is."
+   }
+  },
+  {
+   "n": 51,
+   "theme": "office",
+   "difficulty": 1,
+   "question": "___ laptop is on my desk? Someone left it here.",
+   "options": [
+    "Whose",
+    "Who",
+    "Who's"
+   ],
+   "answer": "A",
+   "why": "We want to know the owner of the laptop, so we ask with 'Whose' before the noun 'laptop'.",
+   "wrong": {
+    "B": "'Who' asks about a person. To ask who owns the laptop, use 'Whose'.",
+    "C": "'Who's' is short for 'who is'. 'Who is laptop' makes no sense."
+   }
+  },
+  {
+   "n": 52,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "The company gives a Diwali gift to all the ___ families.",
+   "options": [
+    "worker's",
+    "workers'",
+    "workers"
+   ],
+   "answer": "B",
+   "why": "'All the workers' means more than one, ending in '-s', so we add only an apostrophe: 'the workers' families'.",
+   "wrong": {
+    "A": "'worker's' is for one worker. All the workers have families here, so put ' after the 's'.",
+    "C": "'workers' with no apostrophe only means more than one. To show whose families, add ' after the 's'."
+   }
+  },
+  {
+   "n": 53,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "In 'Joseph's on leave today', what does 's mean?",
+   "options": [
+    "belonging to Joseph",
+    "more than one Joseph",
+    "Joseph is"
+   ],
+   "answer": "C",
+   "why": "No noun comes right after 'Joseph's', and 'on leave' describes him, so 's is short for 'is': Joseph is on leave.",
+   "wrong": {
+    "A": "'s shows whose only when a noun comes next, like 'Joseph's desk'. Here none does.",
+    "B": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 54,
+   "theme": "office",
+   "difficulty": 2,
+   "question": "Please sign at the bottom ___ the page.",
+   "options": [
+    "of",
+    "on",
+    "from"
+   ],
+   "answer": "A",
+   "why": "The bottom is a part of the page, and for parts of things we use 'of': 'the bottom of the page'.",
+   "wrong": {
+    "B": "'on the page' alone works, but after 'the bottom' we need 'of'.",
+    "C": "'from' shows where something comes from. After 'the bottom', use 'of'."
+   }
+  },
+  {
+   "n": 55,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which word is wrong? All the employee's salaries came on time this month.",
+   "options": [
+    "All",
+    "employee's",
+    "salaries",
+    "month"
+   ],
+   "answer": "B",
+   "why": "'All the employees' means more than one, so the apostrophe goes after the 's': 'all the employees' salaries'.",
+   "wrong": {
+    "A": "'All' is fine: it shows there are many employees. Look at the word after 'the'.",
+    "C": "'salaries' is fine: many people, many salaries, with no apostrophe. Look at the word before it.",
+    "D": "'month' is fine: it says when. Look at the word after 'the'."
+   }
+  },
+  {
+   "n": 56,
+   "theme": "office",
+   "difficulty": 3,
+   "question": "Which sounds most natural in English?",
+   "options": [
+    "the desk of my colleague",
+    "my colleague's desk",
+    "my colleague desk"
+   ],
+   "answer": "B",
+   "why": "For a person who owns something, English adds 's: 'my colleague's desk'. 'Of' is mostly for parts of things.",
+   "wrong": {
+    "A": "'the desk of my colleague' is understood, but for people English says 'my colleague's desk'.",
+    "C": "'my colleague desk' leaves out 's. Add 's to the owner, like 'ki' or 'ka' in Hindi."
+   }
+  },
+  {
+   "n": 57,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "We watched the new Telugu film at ___ house.",
+   "options": [
+    "Rohan",
+    "Rohans",
+    "Rohan's"
+   ],
+   "answer": "C",
+   "why": "The house belongs to Rohan, so we add 's to his name: 'Rohan's house'.",
+   "wrong": {
+    "A": "'Rohan house' leaves out 's. To show whose house, add 's: 'Rohan's'.",
+    "B": "'Rohans' has no apostrophe, so it can't show whose. Add 's: 'Rohan's'."
+   }
+  },
+  {
+   "n": 58,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "Which word is wrong? In the film, the hero sister is a doctor.",
+   "options": [
+    "film",
+    "hero",
+    "sister",
+    "doctor"
+   ],
+   "answer": "B",
+   "why": "The sister is 'the hero's', so we add 's to the owner: 'the hero's sister'.",
+   "wrong": {
+    "A": "'film' is fine: it says where this happens. Look at whose sister she is.",
+    "C": "'sister' is fine: she is the doctor. Look at the word before it.",
+    "D": "'doctor' is fine: it is her job. Look at whose sister she is."
+   }
+  },
+  {
+   "n": 59,
+   "theme": "movies",
+   "difficulty": 1,
+   "question": "___ ticket is this? I found it under my seat.",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "A",
+   "why": "We are asking about the owner of the ticket, so we use 'Whose' before the noun 'ticket'.",
+   "wrong": {
+    "B": "'Who's' is short for 'who is'. 'Who is ticket is this' makes no sense.",
+    "C": "'Who' asks about a person. To ask who owns the ticket, use 'Whose'."
+   }
+  },
+  {
+   "n": 60,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "The film won the ___ choice award at the festival.",
+   "options": [
+    "peoples'",
+    "people's",
+    "peoples"
+   ],
+   "answer": "B",
+   "why": "'People' already means more than one, without '-s', so we add 's to show whose: 'the people's choice award'.",
+   "wrong": {
+    "A": "'peoples'' adds an 's' that 'people' doesn't need. 'People' is already more than one: 'people's'.",
+    "C": "'peoples' with no apostrophe can't show whose. 'People' takes 's: 'people's'."
+   }
+  },
+  {
+   "n": 61,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My three cousins started a band. My ___ band plays at weddings.",
+   "options": [
+    "cousin's",
+    "cousins",
+    "cousins'"
+   ],
+   "answer": "C",
+   "why": "Three cousins own the band, and cousins ends in '-s', so we add only an apostrophe: 'my cousins' band'.",
+   "wrong": {
+    "A": "'cousin's' is for one cousin. Three cousins own the band, so the apostrophe goes after the 's'.",
+    "B": "'cousins' with no apostrophe only means more than one. To show whose band, add ' after the 's'."
+   }
+  },
+  {
+   "n": 62,
+   "theme": "movies",
+   "difficulty": 2,
+   "question": "My phone rang in the middle ___ the movie.",
+   "options": [
+    "of",
+    "in",
+    "from"
+   ],
+   "answer": "A",
+   "why": "The middle is a part of the movie, and for parts of things we use 'of': 'the middle of the movie'.",
+   "wrong": {
+    "B": "'in' already comes before the middle. After 'the middle', we need 'of'.",
+    "C": "'from' shows where something comes from. After 'the middle', use 'of'."
+   }
+  },
+  {
+   "n": 63,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which word is wrong? The actor's fans waited outside the theatre for hour's.",
+   "options": [
+    "actor's",
+    "fans",
+    "theatre",
+    "hour's"
+   ],
+   "answer": "D",
+   "why": "Hours here just means more than one hour, so we add '-s' with no apostrophe: for hours.",
+   "wrong": {
+    "A": "'actor's' is fine: the fans belong to the actor. Look at the last word.",
+    "B": "'fans' is fine: more than one fan, with no apostrophe. Look at the last word.",
+    "C": "'theatre' is fine: it says where they waited. Look at the last word."
+   }
+  },
+  {
+   "n": 64,
+   "theme": "movies",
+   "difficulty": 3,
+   "question": "Which sentence shows that the film belongs to two directors?",
+   "options": [
+    "The director's film won an award.",
+    "The directors' film won an award.",
+    "The directors film won an award."
+   ],
+   "answer": "B",
+   "why": "In directors', the apostrophe comes after the 's', which shows more than one director owns the film.",
+   "wrong": {
+    "A": "'director's', with the apostrophe before the 's', means only one director.",
+    "C": "'directors' with no apostrophe only means more than one. It doesn't show whose film."
+   }
+  },
+  {
+   "n": 65,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "We stayed at my ___ house in Shimla.",
+   "options": [
+    "aunt",
+    "aunts",
+    "aunt's"
+   ],
+   "answer": "C",
+   "why": "The house belongs to my aunt, so we add 's to the owner: 'my aunt's house'.",
+   "wrong": {
+    "A": "'my aunt house' leaves out 's. In English, 's does the job of 'ka' or 'ki': 'aunt's'.",
+    "B": "'aunts' with no apostrophe only means more than one aunt. To show whose, add 's."
+   }
+  },
+  {
+   "n": 66,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "Which word is wrong? Fatima forgot her friend ticket at the hotel.",
+   "options": [
+    "Fatima",
+    "her",
+    "friend",
+    "hotel"
+   ],
+   "answer": "C",
+   "why": "The ticket belongs to her friend, so we add 's to the owner: 'her friend's ticket'.",
+   "wrong": {
+    "A": "'Fatima' is fine: she is the one who forgot. Look at whose ticket it is.",
+    "B": "'her' is fine: it says the friend is Fatima's. Look at the next word.",
+    "D": "'hotel' is fine: it says where. Look at whose ticket it is."
+   }
+  },
+  {
+   "n": 67,
+   "theme": "travel",
+   "difficulty": 1,
+   "question": "___ suitcase is this? It has no name tag.",
+   "options": [
+    "Whose",
+    "Who",
+    "Who's"
+   ],
+   "answer": "A",
+   "why": "We are asking about the owner of the suitcase, so we use 'Whose' before the noun 'suitcase'.",
+   "wrong": {
+    "B": "'Who' asks about a person. To ask who owns the suitcase, use 'Whose'.",
+    "C": "'Who's' is short for 'who is'. 'Who is suitcase is this' makes no sense."
+   }
+  },
+  {
+   "n": 68,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "The airline called out the two ___ names at the gate.",
+   "options": [
+    "passenger's",
+    "passengers'",
+    "passengers"
+   ],
+   "answer": "B",
+   "why": "Two passengers means more than one, ending in '-s', so we add only an apostrophe: 'the two passengers' names'.",
+   "wrong": {
+    "A": "'passenger's' is for one passenger. There are two passengers, so put ' after the 's'.",
+    "C": "'passengers' with no apostrophe only means more than one. To show whose names, add ' after the 's'."
+   }
+  },
+  {
+   "n": 69,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "We reached the top from the hill at sunrise.",
+    "We reached the top the hill at sunrise.",
+    "We reached the top of the hill at sunrise."
+   ],
+   "answer": "C",
+   "why": "The top is a part of the hill, and for parts of things and places we use 'of': 'the top of the hill'.",
+   "wrong": {
+    "A": "'from the hill' says where you came from. For the highest part of it, say the top of the hill.",
+    "B": "'the top the hill' is missing 'of'. Say the top of the hill."
+   }
+  },
+  {
+   "n": 70,
+   "theme": "travel",
+   "difficulty": 2,
+   "question": "In 'Our guide's waiting at the gate', what does 's mean?",
+   "options": [
+    "Our guide is",
+    "belonging to our guide",
+    "more than one guide"
+   ],
+   "answer": "A",
+   "why": "'Waiting at the gate' tells us what the guide is doing now, so 's is short for 'is': our guide is waiting.",
+   "wrong": {
+    "B": "'s shows whose only when a noun comes next, like our guide's map. Here waiting follows.",
+    "C": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 71,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? The childrens' seats on the bus are near the driver.",
+   "options": [
+    "seats",
+    "bus",
+    "driver",
+    "childrens'"
+   ],
+   "answer": "D",
+   "why": "'Children' already means more than one, without '-s', so we add 's: 'the children's seats'.",
+   "wrong": {
+    "A": "'seats' is fine: more than one seat, with no apostrophe. Look at the word before it.",
+    "B": "'bus' is fine: it says where the seats are. Look at whose seats they are.",
+    "C": "'driver' is fine: it says where the seats are. Look at whose seats they are."
+   }
+  },
+  {
+   "n": 72,
+   "theme": "travel",
+   "difficulty": 3,
+   "question": "Which word is wrong? We took photo's of the sunset from the top of the hill.",
+   "options": [
+    "photo's",
+    "sunset",
+    "top",
+    "hill"
+   ],
+   "answer": "A",
+   "why": "Photos here just means more than one photo, so we add '-s' with no apostrophe: photos.",
+   "wrong": {
+    "B": "'sunset' is fine: it is what they took photos of. Look at the word after took.",
+    "C": "'top' is fine: 'the top of the hill' is the natural way to name that part. Look after took.",
+    "D": "'hill' is fine: it says the place. Look at the word after took."
+   }
+  },
+  {
+   "n": 73,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "I paid for ___ ice cream with UPI.",
+   "options": [
+    "my brother",
+    "my brother's",
+    "my brothers"
+   ],
+   "answer": "B",
+   "why": "The ice cream belongs to my brother, so we add 's to the owner: 'my brother's ice cream'.",
+   "wrong": {
+    "A": "'my brother ice cream' leaves out 's. To show whose ice cream, add 's: 'brother's'.",
+    "C": "'brothers' with no apostrophe only means more than one brother. To show whose, add 's."
+   }
+  },
+  {
+   "n": 74,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "Which word is wrong? This shop sells mobile cover's at low prices.",
+   "options": [
+    "shop",
+    "cover's",
+    "low",
+    "prices"
+   ],
+   "answer": "B",
+   "why": "Covers here just means more than one cover, so we add '-s' with no apostrophe: mobile covers.",
+   "wrong": {
+    "A": "'shop' is fine: it is the one selling. Look for a word that only means more than one.",
+    "C": "'low' is fine: it describes the prices. Look at what the shop sells.",
+    "D": "'prices' is fine: more than one price, with no apostrophe. Look at what the shop sells."
+   }
+  },
+  {
+   "n": 75,
+   "theme": "money",
+   "difficulty": 1,
+   "question": "___ paying for the chai today?",
+   "options": [
+    "Whose",
+    "Who",
+    "Who's"
+   ],
+   "answer": "C",
+   "why": "Here we mean 'Who is paying for the chai?', so we use 'Who's', short for 'who is'.",
+   "wrong": {
+    "A": "'Whose' asks about an owner and needs a noun after it (whose money). Here we mean who is.",
+    "B": "'Who paying' has no is. We need who is, or 'who's' for short."
+   }
+  },
+  {
+   "n": 76,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "This shop on the corner sells only ___ clothes.",
+   "options": [
+    "men's",
+    "mens'",
+    "mans"
+   ],
+   "answer": "A",
+   "why": "'Men' already means more than one, without '-s', so we add 's to show whose: 'men's clothes'.",
+   "wrong": {
+    "B": "'mens'' adds an 's' that 'men' doesn't need. 'Men' is already more than one: 'men's'.",
+    "C": "'mans' is not a word. For more than one man, say men, then add 's: 'men's'."
+   }
+  },
+  {
+   "n": 77,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "My two ___ pocket money goes into one piggy bank.",
+   "options": [
+    "sister's",
+    "sisters'",
+    "sisters"
+   ],
+   "answer": "B",
+   "why": "Two sisters means more than one, ending in '-s', so we add only an apostrophe: 'my two sisters' pocket money'.",
+   "wrong": {
+    "A": "'sister's' is for one sister. With two sisters, the apostrophe goes after the 's'.",
+    "C": "'sisters' with no apostrophe only means more than one. To show whose money, add ' after the 's'."
+   }
+  },
+  {
+   "n": 78,
+   "theme": "money",
+   "difficulty": 2,
+   "question": "In 'The price's too high', what does 's mean?",
+   "options": [
+    "belonging to the price",
+    "more than one price",
+    "The price is"
+   ],
+   "answer": "C",
+   "why": "No noun follows price's, and 'too high' describes it, so 's is short for 'is': the price is too high.",
+   "wrong": {
+    "A": "'s shows whose only when a noun comes next. Here 'too high' follows, so it means is.",
+    "B": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 79,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The shopkeeper's son gave me the change.",
+    "The shopkeepers son gave me the change.",
+    "The shopkeeper son's gave me the change."
+   ],
+   "answer": "A",
+   "why": "The son is the shopkeeper's, so 's goes on the owner, not on the son: 'the shopkeeper's son'.",
+   "wrong": {
+    "B": "'shopkeepers' with no apostrophe means more than one. To show whose son, write shopkeeper's.",
+    "C": "'s goes on the owner, not on the person or thing owned: 'the shopkeeper's son'."
+   }
+  },
+  {
+   "n": 80,
+   "theme": "money",
+   "difficulty": 3,
+   "question": "Which word is wrong? Write the price at the top from the bill.",
+   "options": [
+    "price",
+    "top",
+    "from",
+    "bill"
+   ],
+   "answer": "C",
+   "why": "The top is a part of the bill, and for parts of things we use 'of': 'the top of the bill'.",
+   "wrong": {
+    "A": "'price' is fine: it is what to write. Look at the word after top.",
+    "B": "'top' is fine: it names the part of the bill. Look at the word after it.",
+    "D": "'bill' is fine: it is the thing. Look at the word before 'the bill'."
+   }
+  },
+  {
+   "n": 81,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "This is ___ yoga mat. She uses it every morning.",
+   "options": [
+    "Priya",
+    "Priya's",
+    "Priyas"
+   ],
+   "answer": "B",
+   "why": "The mat belongs to Priya, so we add 's to her name: 'Priya's yoga mat'.",
+   "wrong": {
+    "A": "'Priya yoga mat' leaves out 's. To show whose mat, add 's: 'Priya's'.",
+    "C": "'Priyas' has no apostrophe, so it can't show whose. Add 's: 'Priya's'."
+   }
+  },
+  {
+   "n": 82,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "Which word is wrong? My doctor clinic opens at nine every morning.",
+   "options": [
+    "clinic",
+    "opens",
+    "morning",
+    "doctor"
+   ],
+   "answer": "D",
+   "why": "The clinic belongs to my doctor, so we add 's to the owner: 'my doctor's clinic'.",
+   "wrong": {
+    "A": "'clinic' is fine: it is the place that opens. Look at the word before it.",
+    "B": "'opens' is fine: the clinic is one place, so opens has -s. Look at whose clinic it is.",
+    "C": "'morning' is fine: it says when. Look at whose clinic it is."
+   }
+  },
+  {
+   "n": 83,
+   "theme": "health",
+   "difficulty": 1,
+   "question": "___ coming to the morning run tomorrow?",
+   "options": [
+    "Whose",
+    "Whos",
+    "Who's"
+   ],
+   "answer": "C",
+   "why": "Here we mean 'Who is coming?', so we use 'Who's', short for 'who is'.",
+   "wrong": {
+    "A": "'Whose' asks about an owner and needs a noun after it (whose shoes). Here we mean who is.",
+    "B": "'Whos' has no apostrophe. Who is gets shorter as 'who's'."
+   }
+  },
+  {
+   "n": 84,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "The ___ ward is on the second floor of the hospital.",
+   "options": [
+    "children's",
+    "childrens'",
+    "childrens"
+   ],
+   "answer": "A",
+   "why": "'Children' already means more than one, without '-s', so we add 's to show whose: 'the children's ward'.",
+   "wrong": {
+    "B": "'childrens'' adds an 's' that 'children' doesn't need. 'Children' is already more than one: 'children's'.",
+    "C": "'childrens' is not a word. 'Children' is already more than one, so add 's to show whose."
+   }
+  },
+  {
+   "n": 85,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "In 'Dadi's feeling better today', what does 's mean?",
+   "options": [
+    "belonging to Dadi",
+    "Dadi is",
+    "more than one Dadi"
+   ],
+   "answer": "B",
+   "why": "'Feeling better today' tells us how Dadi is now, so 's is short for 'is': Dadi is feeling better.",
+   "wrong": {
+    "A": "'s shows whose only when a noun comes next, like Dadi's medicine. Here feeling follows.",
+    "C": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 86,
+   "theme": "health",
+   "difficulty": 2,
+   "question": "Put the ice pack on the back ___ your neck.",
+   "options": [
+    "on",
+    "from",
+    "of"
+   ],
+   "answer": "C",
+   "why": "The back is a part of your neck, and for parts of things we use 'of': the back of your neck.",
+   "wrong": {
+    "A": "'on' already comes before the back. After 'the back', we need 'of'.",
+    "B": "'from' shows where something comes from. After 'the back', use 'of'."
+   }
+  },
+  {
+   "n": 87,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Which word is wrong? All twenty runner's shoes were wet after the rain.",
+   "options": [
+    "twenty",
+    "runner's",
+    "shoes",
+    "rain"
+   ],
+   "answer": "B",
+   "why": "Twenty runners means more than one, ending in '-s', so the apostrophe goes after the 's': 'runners''.",
+   "wrong": {
+    "A": "'twenty' is fine: it tells us there are many runners. Look at the word after it.",
+    "C": "'shoes' is fine: more than one shoe, with no apostrophe. Look at the word before it.",
+    "D": "'rain' is fine: it says why. Look at the word after twenty."
+   }
+  },
+  {
+   "n": 88,
+   "theme": "health",
+   "difficulty": 3,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "My trainer's advice is simple: sleep well.",
+    "My trainers advice is simple: sleep well.",
+    "My trainer advice's is simple: sleep well."
+   ],
+   "answer": "A",
+   "why": "The advice belongs to my trainer, so 's goes on the owner: 'my trainer's advice'.",
+   "wrong": {
+    "B": "'trainers' with no apostrophe means more than one trainer. To show whose advice, write trainer's.",
+    "C": "'s goes on the owner, not on the thing: trainer's advice, not trainer advice's."
+   }
+  },
+  {
+   "n": 89,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "We buy fresh milk from ___ cows.",
+   "options": [
+    "Gopal",
+    "Gopal's",
+    "Gopals"
+   ],
+   "answer": "B",
+   "why": "The cows belong to Gopal, so we add 's to his name: 'Gopal's cows'.",
+   "wrong": {
+    "A": "'Gopal cows' leaves out 's. To show whose cows, add 's: 'Gopal's'.",
+    "C": "'Gopals' has no apostrophe, so it can't show whose. Add 's: 'Gopal's'."
+   }
+  },
+  {
+   "n": 90,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "Which word is wrong? My grandfather farm is next to the river.",
+   "options": [
+    "farm",
+    "next",
+    "river",
+    "grandfather"
+   ],
+   "answer": "D",
+   "why": "The farm belongs to my grandfather, so we add 's: my grandfather's farm. 's does the job of ka.",
+   "wrong": {
+    "A": "'farm' is fine: it is the place. Look at the word before it.",
+    "B": "'next' is fine: 'next to' says where the farm is. Look at whose farm it is.",
+    "C": "'river' is fine: it says where. Look at whose farm it is."
+   }
+  },
+  {
+   "n": 91,
+   "theme": "village",
+   "difficulty": 1,
+   "question": "___ tractor is this? It is blocking the road.",
+   "options": [
+    "Who's",
+    "Who",
+    "Whose"
+   ],
+   "answer": "C",
+   "why": "We are asking about the owner of the tractor, so we use 'Whose' before the noun 'tractor'.",
+   "wrong": {
+    "A": "'Who's' is short for 'who is'. 'Who is tractor is this' makes no sense.",
+    "B": "'Who' asks about a person. To ask who owns the tractor, use 'Whose'."
+   }
+  },
+  {
+   "n": 92,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "The village ___ group sells pickles at the fair.",
+   "options": [
+    "women's",
+    "womens'",
+    "womens"
+   ],
+   "answer": "A",
+   "why": "'Women' already means more than one, without '-s', so we add 's to show whose: 'the women's group'.",
+   "wrong": {
+    "B": "'womens'' adds an 's' that 'women' doesn't need. 'Women' is already more than one: 'women's'.",
+    "C": "'womens' is not a word. 'Women' is already more than one, so add 's: 'women's'."
+   }
+  },
+  {
+   "n": 93,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The cow's drink water from the pond at the end of the village.",
+    "The cows drink water from the pond at the end of the village.",
+    "The cows drink water from the pond at the end from the village."
+   ],
+   "answer": "B",
+   "why": "Cows just means more than one, so no apostrophe, and the end is a part of the village, so we use 'of'.",
+   "wrong": {
+    "A": "'cow's' shows whose. Here we only mean more than one cow: cows.",
+    "C": "'from the village' doesn't name a part. For the last part of the village, say the end of."
+   }
+  },
+  {
+   "n": 94,
+   "theme": "village",
+   "difficulty": 2,
+   "question": "In 'Lakshmi's at the mandi', what does 's mean?",
+   "options": [
+    "belonging to Lakshmi",
+    "more than one Lakshmi",
+    "Lakshmi is"
+   ],
+   "answer": "C",
+   "why": "No noun comes right after Lakshmi's, and 'at the mandi' says where she is, so 's means is.",
+   "wrong": {
+    "A": "'s shows whose only when a noun comes next, like Lakshmi's stall. Here 'at the mandi' follows.",
+    "B": "An apostrophe never makes a word mean more than one. Here 's is short for 'is'."
+   }
+  },
+  {
+   "n": 95,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which word is wrong? The panchayat fixed the school's roof and planted mango tree's near the gate.",
+   "options": [
+    "panchayat",
+    "school's",
+    "tree's",
+    "gate"
+   ],
+   "answer": "C",
+   "why": "Trees here just means more than one tree, so we add '-s' with no apostrophe: mango trees.",
+   "wrong": {
+    "A": "'panchayat' is fine: it did the work. Look for a word that only means more than one.",
+    "B": "'school's' is fine: the roof belongs to the school. Look at the word before near.",
+    "D": "'gate' is fine: it says where. Look at the word before near."
+   }
+  },
+  {
+   "n": 96,
+   "theme": "village",
+   "difficulty": 3,
+   "question": "Which sounds most natural in English?",
+   "options": [
+    "my uncle's field",
+    "the field of my uncle",
+    "my uncle field"
+   ],
+   "answer": "A",
+   "why": "For a person who owns something, English adds 's: my uncle's field. Of is mostly for parts of things.",
+   "wrong": {
+    "B": "'the field of my uncle' is understood, but for people English says my uncle's field.",
+    "C": "'my uncle field' leaves out 's. Add 's to the owner, like 'ka' in Hindi."
+   }
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "title": "पूर्ण चालू वर्तमानकाळ",
+ "lesson": {
+  "1": "जे काम past मध्ये सुरू झालं आणि अजूनही चालू आहे, किंवा आत्ताच थांबलं आहे, त्यासाठी present perfect continuous वापरतात. हा काळ अनेकदा किती वेळापासून ते सांगतो: I have been waiting for an hour (आणि मी अजूनही वाट बघतोय).",
+  "2": "'have been' (I, you, we, they सोबत) किंवा 'has been' (he, she, it, एका व्यक्तीसोबत) म्हणा, मग verb चं '-ing' रूप: 'have been waiting', 'has been studying'. 'not' म्हणायला 'haven't been' किंवा 'hasn't been' वापरा: He hasn't been sleeping well.",
+  "3": "I, you, we, they सोबत have been, मग waiting, playing, studying सारखं -ing रूप: They have been playing cricket for two hours.",
+  "4": "he, she, it किंवा Riya सारख्या एका व्यक्तीसोबत has been, मग working, raining, cooking सारखं -ing रूप: It has been raining since Monday.",
+  "5": "किती वेळापासून ते सांगायला, वेळेच्या लांबीसोबत 'for' ('for two hours', 'for a week') आणि सुरुवातीच्या वेळेसोबत 'since' ('since 6 a.m.', 'since Monday') वापरा. प्रश्न विचारायला 'How long have' किंवा 'How long has' ने सुरुवात करा: How long have you been learning English?",
+  "6": "How long नंतर have you किंवा has she, मग been आणि learning, living, waiting सारखं -ing रूप: How long has she been living in Pune?",
+  "7": "आत्ता दिसणाऱ्या गोष्टीचं कारण सांगण्यासाठीही हा काळ वापरतात: Her eyes are red. She 'has' been crying. पण किती झाले, किंवा काम पूर्ण झालं, हे सांगायचं असेल तर 'have' किंवा has सोबत third form वापरा: She has written three emails.",
+  "8": "रिया सकाळी 6 वाजल्यापासून अभ्यास करतेय.",
+  "9": "ते दोन तासांपासून क्रिकेट खेळतायत.",
+  "10": "तू किती दिवसांपासून इंग्रजी शिकतोयस?",
+  "11": "माझ्या आजोबांची तब्येत या आठवड्यात बरी नाहीये.",
+  "12": "'know', 'like', 'want', 'believe', 'own' आणि 'have' (म्हणजे जवळ असणं) सारखी verbs एखादी स्थिती सांगतात, त्यांना '-ing' लागत नाही. 'I have known him for years' म्हणा, 'I have been knowing him for years' नाही.",
+  "13": "हिंदीतलं 'main subah se intezaar kar raha hoon' ऐकायला 'I am waiting since morning' सारखं वाटतं. English मध्ये एखाद्या वेळेपासून आत्तापर्यंत चालू असलेल्या कामासाठी 'have been' लागतं: 'I have been waiting since morning'."
+ },
+ "questions": {
+  "1": {
+   "why": "'Since morning' सांगतं की काम आधी सुरू झालं आणि अजूनही चालू आहे. Riya म्हणजे she: 'has been studying'.",
+   "wrong": {
+    "B": "'have been' I, you, we, they साठी आहे. Riya एक व्यक्ती आहे, म्हणून 'has been' वापरा.",
+    "C": "'has studying' मध्ये 'been' नाहीये. 'has been' म्हणा, मग '-ing' रूप.",
+    "D": "'is been' दोन रूपं एकत्र करतं. आत्तापर्यंत चालू असलेल्या कामासाठी 'has been' वापरा."
+   }
+  },
+  "2": {
+   "why": "'20 minutes' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for 20 minutes'.",
+   "wrong": {
+    "A": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since 9 o'clock'.",
+    "C": "'from 20 minutes' हे हिंदी 'bees minute se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "3": {
+   "why": "Monday ही सुरुवातीची वेळ आहे, आणि पाऊस अजूनही पडतोय, म्हणून 'since' वापरा: 'since Monday'.",
+   "wrong": {
+    "A": "'for' वेळेच्या लांबीसोबत येतं ('for three days'). Monday ही सुरुवातीची वेळ आहे.",
+    "B": "'from' सोबत शेवटही लागतो ('from Monday to Friday'). आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "4": {
+   "why": "I सोबत 'have been' म्हणा, मग '-ing' रूप: 'have been working'.",
+   "wrong": {
+    "A": "'has' he, she, it किंवा दुसऱ्या एका व्यक्तीसाठी आहे. I सोबत 'have' वापरा.",
+    "B": "'am been' दोन रूपं एकत्र करतं. आत्तापर्यंतच्या वेळेसाठी 'have been' म्हणा.",
+    "D": "'was been' दोन रूपं एकत्र करतं. आत्तापर्यंतच्या वेळेसाठी 'have been' म्हणा."
+   }
+  },
+  "5": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been learning'.",
+   "wrong": {
+    "A": "'learn' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'learning'.",
+    "C": "'learnt' फक्त 'has' नंतर येतं ('has learnt'). 'has been' नंतर 'learning' वापरा.",
+    "D": "'learns' he सोबत सवयीसाठी आहे. 'has been' नंतर '-ing' रूप वापरा."
+   }
+  },
+  "6": {
+   "why": "एखादं काम किती वेळापासून चालू आहे हे विचारायला How long have you been म्हणा, मग '-ing' रूप.",
+   "wrong": {
+    "B": "'are' इथे 'been' सोबत येत नाही. 'have' ने विचारा: 'have you been living'.",
+    "C": "'did' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'have' ने विचारा.",
+    "D": "'has' he, she, it साठी आहे. you सोबत 'have' वापरा."
+   }
+  },
+  "7": {
+   "why": "'Know' ही मनाची स्थिती आहे, activity नाही, म्हणून '-ing' नाही. आत्तापर्यंतच्या वेळेसाठी 'for' सोबत 'have known' म्हणा.",
+   "wrong": {
+    "A": "'know' ही एक स्थिती आहे, म्हणून त्याला '-ing' लावत नाही: 'have known', 'have been knowing' नाही.",
+    "C": "'am knowing' हे हिंदी 'jaanta hoon' ची नक्कल आहे. 'Know' ला '-ing' लागत नाही, आणि आत्तापर्यंतच्या वेळेसाठी 'have known' लागतं.",
+    "D": "'know ... since ten years' मध्ये दोन गोष्टी बदलायला हव्यात: आत्तापर्यंतच्या वेळेसाठी 'have known', आणि ten years सोबत 'for'."
+   }
+  },
+  "8": {
+   "why": "आत्ताचे लाल डोळे आत्तापर्यंत चाललेल्या कामाचा परिणाम आहेत. she सोबत: 'has been crying'.",
+   "wrong": {
+    "A": "'have been' I, you, we, they साठी आहे. She एक व्यक्ती आहे, म्हणून 'has been' वापरा.",
+    "C": "'is cry' एकत्र येत नाहीत. 'has been' सोबत '-ing' रूप वापरा: 'crying'.",
+    "D": "'been crying' एकटं येऊ शकत नाही. त्याच्या आधी 'has' लागतं."
+   }
+  },
+  "9": {
+   "why": "'Two hours' ही वेळेची लांबी आहे, म्हणून 'for' वापरा. he सोबत 'has been playing' म्हणा.",
+   "wrong": {
+    "A": "'since' ला सुरुवातीची वेळ लागते ('since 4 p.m.'). 'Two hours' ही लांबी आहे, म्हणून 'for' वापरा.",
+    "B": "'has playing' मध्ये 'been' नाहीये. 'has been' म्हणा, मग '-ing' रूप.",
+    "D": "'have been' I, you, we, they साठी आहे. he सोबत 'has been' वापरा."
+   }
+  },
+  "10": {
+   "why": "'has been' नंतर verb ला '-ing' लागतं: 'has been working'.",
+   "wrong": {
+    "A": "'has' she सोबत बरोबर आहे. 'been' नंतरचं verb बघा.",
+    "B": "'been' इथे लागतं: 'has been working'. त्यानंतरचा शब्द बघा.",
+    "D": "'since' ठीक आहे: 2019 ही सुरुवातीची वेळ आहे. 'been' नंतरचं verb बघा."
+   }
+  },
+  "11": {
+   "why": "'Forty minutes' ही वेळेची लांबी आहे, म्हणून 'since' नाही, 'for' लागतं: 'for forty minutes'.",
+   "wrong": {
+    "A": "'have' we सोबत बरोबर आहे. 'forty minutes' च्या आधीचा वेळेचा शब्द बघा.",
+    "B": "'been' आत्तापर्यंत चालू असलेल्या कामासाठी लागतं. वेळेचा शब्द बघा.",
+    "C": "'waiting' हे 'have been' नंतरचं बरोबर '-ing' रूप आहे. 'since' बघा."
+   }
+  },
+  "12": {
+   "why": "'My parents' म्हणजे दोन लोक (they), म्हणून 'has' नाही, 'have' वापरा: 'have been travelling'.",
+   "wrong": {
+    "A": "'My' ठीक आहे: ते सांगतं कोणाचे parents. parents नंतरचा शब्द बघा.",
+    "C": "'been' आत्तापर्यंत चालू असलेल्या कामासाठी लागतं. has बघा.",
+    "D": "'travelling' हे बरोबर '-ing' रूप आहे. parents नंतरचा शब्द बघा."
+   }
+  },
+  "13": {
+   "why": "'Subah se ... kar raha hoon' म्हणजे सकाळी सुरू झालं आणि अजूनही चालू आहे: 'have been waiting since'.",
+   "wrong": {
+    "A": "'am waiting from morning' ही हिंदीची नक्कल आहे. आत्तापर्यंतच्या वेळेसाठी 'have been waiting' 'since' लागतं.",
+    "C": "'was waiting' past बद्दल आहे. 'Kar raha hoon' म्हणजे तुम्ही अजूनही वाट बघताय.",
+    "D": "'have been' नंतर verb ला '-ing' लागतं: 'waiting', 'wait' नाही."
+   }
+  },
+  "14": {
+   "why": "'Do ghante se' ही आत्तापर्यंतची वेळेची लांबी आहे, म्हणून 'have been playing' for two hours वापरा.",
+   "wrong": {
+    "A": "'were playing' past बद्दल आहे. 'Khel rahe hain' म्हणजे ते अजूनही खेळतायत.",
+    "B": "'played' म्हणजे खेळणं संपलं. 'Khel rahe hain' म्हणजे अजूनही चालू आहे.",
+    "C": "'since' ला सुरुवातीची वेळ लागते. 'Two hours' ही वेळेची लांबी आहे, म्हणून 'for' वापरा."
+   }
+  },
+  "15": {
+   "why": "'Have been painting' आत्तापर्यंत चाललेली activity दाखवतं, म्हणून काम कदाचित अजून पूर्ण झालेलं नाही.",
+   "wrong": {
+    "B": "'have painted' म्हणजे काम आता पूर्ण झालंय: खोली तयार आहे.",
+    "C": "'painted' past मध्ये पूर्ण झालेल्या कामाबद्दल सांगतं.",
+    "D": "'had painted' म्हणजे काम past मधल्या दुसऱ्या एका वेळेआधीच पूर्ण झालं होतं."
+   }
+  },
+  "16": {
+   "why": "'Since 7 a.m.' सांगतं की cooking तेव्हा सुरू झालं आणि अजूनही चालू आहे. Mummy म्हणजे she: 'has been cooking'.",
+   "wrong": {
+    "A": "'have been' I, you, we, they साठी आहे. Mummy एक व्यक्ती आहे, म्हणून 'has been' वापरा.",
+    "C": "'is cooking since' हे हिंदी 'kar rahi hai' ची नक्कल आहे. 'since' सोबत 'has been cooking' वापरा."
+   }
+  },
+  "17": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been boiling'.",
+   "wrong": {
+    "B": "'boil' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'boiling'.",
+    "C": "'boils' सवयी आणि facts साठी आहे. 'has been' नंतर '-ing' रूप वापरा."
+   }
+  },
+  "18": {
+   "why": "'Forty minutes' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for forty minutes'.",
+   "wrong": {
+    "A": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since 8 o'clock'.",
+    "B": "'from forty minutes' हे हिंदी 'chalis minute se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "19": {
+   "why": "'has been' नंतर verb ला '-ing' लागतं: 'has been teaching'.",
+   "wrong": {
+    "A": "'has' Chef Imran, एक व्यक्ती, साठी बरोबर आहे. 'been' नंतरचं verb बघा.",
+    "B": "'been' आत्तापर्यंत चालू असलेल्या कामासाठी लागतं. त्यानंतरचा शब्द बघा.",
+    "D": "'since' ठीक आहे: 2020 ही सुरुवातीची वेळ आहे. 'been' नंतरचं verb बघा."
+   }
+  },
+  "20": {
+   "why": "आत्ताचा वास थोड्या वेळापूर्वीच्या activity मुळे येतोय. विचारायला 'Have' ने सुरुवात करा: Have you been chopping?",
+   "wrong": {
+    "A": "'Are' 'been' सोबत येत नाही. आत्तापर्यंतच्या activity बद्दल विचारायला 'Have' वापरा.",
+    "C": "'Did' 'been' सोबत येत नाही. आत्तापर्यंतच्या activity बद्दल विचारायला 'Have' वापरा."
+   }
+  },
+  "21": {
+   "why": "'Since morning' म्हणजे काम तेव्हा सुरू झालं आणि अजूनही चालू आहे. Dadi म्हणजे she: 'has been making'.",
+   "wrong": {
+    "A": "'is making since' हे हिंदी 'bana rahi hai' ची नक्कल आहे. 'since' सोबत 'has been making' वापरा.",
+    "B": "'have been' I, you, we, they साठी आहे. Dadi एक व्यक्ती आहे, म्हणून 'has been' वापरा.",
+    "D": "'has been' नंतर verb ला '-ing' लावा: 'making', 'make' नाही."
+   }
+  },
+  "22": {
+   "why": "'Twenty rotis so far' पूर्ण झालेल्या गोष्टी मोजतं, म्हणून 'has' सोबत third form वापरा: 'has made'.",
+   "wrong": {
+    "A": "'has been making' किती वेळापासून ते सांगतं, किती ते नाही. मोजण्यासाठी 'has made' वापरा.",
+    "C": "'is making' म्हणजे आत्ता या क्षणी, आणि ते 'so far' च्या मोजणीसोबत जात नाही."
+   }
+  },
+  "23": {
+   "why": "'Know' ही मनाची स्थिती आहे, activity नाही, म्हणून त्याला '-ing' लागत नाही. 'since' सोबत 'have known' वापरा.",
+   "wrong": {
+    "B": "'know' ही एक स्थिती आहे, म्हणून 'have been knowing' म्हणत नाहीत. 'have known' वापरा.",
+    "C": "'am knowing' हे हिंदी 'jaanta hoon' ची नक्कल आहे. 'Know' ला '-ing' लागत नाही, आणि 'since' सोबत 'have known' लागतं."
+   }
+  },
+  "24": {
+   "why": "I सोबत 'have been' म्हणा, मग '-ing' रूप: 'have been trying'.",
+   "wrong": {
+    "B": "'has' he, she, it किंवा एका व्यक्तीसाठी आहे. I सोबत 'have' वापरा.",
+    "C": "'am been' दोन रूपं एकत्र करतं. आत्तापर्यंतच्या वेळेसाठी 'have been' म्हणा."
+   }
+  },
+  "25": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been building'.",
+   "wrong": {
+    "A": "'build' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'building'.",
+    "C": "'built' इथे 'has been' नंतर बसत नाही. अजूनही चालू असलेल्या activity साठी 'building' वापरा."
+   }
+  },
+  "26": {
+   "why": "Monday ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा: 'since Monday'.",
+   "wrong": {
+    "A": "'for' वेळेच्या लांबीसोबत येतं ('for three days'). Monday ही सुरुवातीची वेळ आहे.",
+    "B": "'from' सोबत शेवटही लागतो ('from Monday to Friday'). आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "27": {
+   "why": "'The kids' म्हणजे एकापेक्षा जास्त (they), म्हणून 'has' नाही, 'have' वापरा: 'have been playing'.",
+   "wrong": {
+    "A": "'kids' ठीक आहे: तेच खेळतायत. त्यानंतरचा शब्द बघा.",
+    "C": "'playing' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा.",
+    "D": "'hours' ठीक आहे: 'three hours' ही 'for' सोबतची वेळेची लांबी आहे. has बघा."
+   }
+  },
+  "28": {
+   "why": "Priya एक व्यक्ती आहे, म्हणून How long has विचारा, मग 'been' आणि '-ing' रूप: 'has Priya been working'.",
+   "wrong": {
+    "A": "'have' I, you, we, they साठी आहे. Priya एक व्यक्ती आहे, म्हणून 'has' वापरा.",
+    "C": "'is' 'been' सोबत येत नाही. How long विचारायला 'has' वापरा."
+   }
+  },
+  "29": {
+   "why": "2022 ही सुरुवातीची वेळ आहे, आणि तुम्ही फोन अजूनही वापरताय, म्हणून 'since' सोबत 'have been using' म्हणा.",
+   "wrong": {
+    "A": "'am using since' हे हिंदी 'use kar raha hoon' ची नक्कल आहे. 'since' सोबत 'have been using' वापरा.",
+    "B": "'for' वेळेच्या लांबीसोबत येतं. 2022 ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा.",
+    "C": "'was using' फक्त past बद्दल आहे. तुम्ही अजूनही वापरताय, म्हणून 'have been using' म्हणा."
+   }
+  },
+  "30": {
+   "why": "'Has been downloading for ten minutes' अशी activity दाखवतं जी आधी सुरू झाली आणि अजूनही चालू आहे.",
+   "wrong": {
+    "B": "'has downloaded' म्हणजे download आता पूर्ण झालंय, आणि game तयार आहे.",
+    "C": "'downloaded last night' past मधल्या संपलेल्या वेळेबद्दल सांगतं."
+   }
+  },
+  "31": {
+   "why": "'own' या अर्थाचं 'have' ही एक स्थिती आहे, activity नाही, म्हणून '-ing' नाही. 'for' सोबत 'have had' वापरा.",
+   "wrong": {
+    "A": "'own' या अर्थाचं 'have' ही एक स्थिती आहे, म्हणून 'have been having' म्हणत नाहीत. 'have had' वापरा.",
+    "C": "'am having ... for two years' ही हिंदीची नक्कल आहे. मालकी सांगताना '-ing' लागत नाही, आणि 'for' सोबत 'have had' लागतं."
+   }
+  },
+  "32": {
+   "why": "'For two weeks' सांगतं की काम आधी सुरू झालं आणि अजूनही चालू आहे. I सोबत: 'have been preparing'.",
+   "wrong": {
+    "B": "'has been' he, she, it किंवा एका व्यक्तीसाठी आहे. I सोबत 'have been' वापरा.",
+    "C": "'am preparing for two weeks' ही हिंदीची नक्कल आहे. आत्तापर्यंतच्या वेळेसाठी 'have been preparing' लागतं."
+   }
+  },
+  "33": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been looking'.",
+   "wrong": {
+    "A": "'look' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'looking'.",
+    "C": "'looked' इथे 'has been' नंतर बसत नाही. आत्ता चालू असलेल्या activity साठी 'looking' वापरा."
+   }
+  },
+  "34": {
+   "why": "2022 ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा: 'since 2022'.",
+   "wrong": {
+    "B": "'for' वेळेच्या लांबीसोबत येतं ('for three years'). 2022 ही सुरुवातीची वेळ आहे.",
+    "C": "'from' सोबत शेवटही लागतो ('from 2022 to 2024'). आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "35": {
+   "why": "we सोबत 'has been' नाही, 'have been' म्हणा: We have been waiting.",
+   "wrong": {
+    "A": "'We' ठीक आहे: ते सांगतं कोण वाट बघतंय. त्यानंतरचा शब्द बघा.",
+    "C": "'waiting' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा.",
+    "D": "'since' ठीक आहे: ten o'clock ही सुरुवातीची वेळ आहे. 'We' नंतरचा शब्द बघा."
+   }
+  },
+  "36": {
+   "why": "प्रश्नात been working आहे आणि ते आत्तापर्यंतचं आहे, म्हणून सुरुवात 'Have' ने होते: Have you been working?",
+   "wrong": {
+    "B": "'Are' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेबद्दल विचारायला 'Have' वापरा.",
+    "C": "'Did' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेबद्दल विचारायला 'Have' वापरा."
+   }
+  },
+  "37": {
+   "why": "आत्तापर्यंतच्या वेळेसाठी 'not' म्हणायचं असेल तर 'haven't been' वापरा, मग '-ing' रूप: 'haven't been sleeping'.",
+   "wrong": {
+    "A": "'haven't sleeping' मध्ये 'been' नाहीये. 'haven't been' म्हणा, मग '-ing' रूप.",
+    "B": "'am not been' दोन रूपं एकत्र करतं. आत्तापर्यंतच्या वेळेसाठी 'haven't been' म्हणा.",
+    "D": "'haven't been' नंतर verb ला '-ing' लावा: 'sleeping', 'sleep' नाही."
+   }
+  },
+  "38": {
+   "why": "'Forty applications' पूर्ण झालेल्या गोष्टी मोजतं, म्हणून 'have' सोबत third form वापरा: 'have sent'.",
+   "wrong": {
+    "A": "'have been sending' किती वेळापासून ते सांगतं, किती ते नाही. मोजण्यासाठी 'have sent' वापरा.",
+    "B": "'have' नंतर verb चं third form वापरा: 'sent', 'send' नाही."
+   }
+  },
+  "39": {
+   "why": "'How long have you been working' सुरुवातीपासून आत्तापर्यंतच्या वेळेबद्दल विचारतं.",
+   "wrong": {
+    "A": "'When did you start' past मधला एक क्षण विचारतं, आत्तापर्यंतचा वेळ नाही.",
+    "B": "'Do you work there' हा आत्ताबद्दलचा हो किंवा नाही असा प्रश्न आहे, किती वेळापासून ते नाही."
+   }
+  },
+  "40": {
+   "why": "'For three days' सांगतं की पाऊस आधी सुरू झाला आणि अजूनही पडतोय. it सोबत: 'has been raining'.",
+   "wrong": {
+    "A": "'is raining for three days' ही हिंदीची नक्कल आहे. आत्तापर्यंतच्या वेळेसाठी 'has been raining' लागतं.",
+    "C": "'have been' I, you, we, they साठी आहे. it सोबत 'has been' वापरा."
+   }
+  },
+  "41": {
+   "why": "'have been' नंतर verb चं '-ing' रूप वापरा: 'have been testing'.",
+   "wrong": {
+    "B": "'test' हे simple form आहे. 'have been' नंतर '-ing' लावा: 'testing'.",
+    "C": "'tested' इथे 'have been' नंतर बसत नाही. अजूनही चालू असलेल्या activity साठी 'testing' वापरा."
+   }
+  },
+  "42": {
+   "why": "'Many years' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for many years'.",
+   "wrong": {
+    "A": "'since' ला सुरुवातीची वेळ लागते ('since 1990'). 'Many years' ही वेळेची लांबी आहे.",
+    "C": "'from many years' हे हिंदी 'kai saalon se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "43": {
+   "why": "'has been' नंतर verb ला '-ing' लागतं: 'has been studying'.",
+   "wrong": {
+    "A": "'has' Dr Sen, एक व्यक्ती, साठी बरोबर आहे. 'been' नंतरचं verb बघा.",
+    "B": "'been' आत्तापर्यंत चालू असलेल्या कामासाठी लागतं. त्यानंतरचा शब्द बघा.",
+    "D": "'years' ठीक आहे: 'thirty years' ही 'for' सोबतची वेळेची लांबी आहे. study बघा."
+   }
+  },
+  "44": {
+   "why": "Space station ही एक वस्तू आहे (it), म्हणून How long has विचारा, मग 'been' आणि '-ing' रूप.",
+   "wrong": {
+    "B": "'have' I, you, we, they साठी आहे. Space station ही एक वस्तू आहे, म्हणून 'has' वापरा.",
+    "C": "'is' 'been' सोबत येत नाही. How long विचारायला 'has' वापरा."
+   }
+  },
+  "45": {
+   "why": "'Since the sun came out' म्हणजे तेव्हा सुरू झालं आणि अजूनही चालू आहे: 'has been melting'.",
+   "wrong": {
+    "A": "'is melting since' हे हिंदी 'pighal rahi hai' ची नक्कल आहे. 'since' सोबत 'has been melting' वापरा.",
+    "B": "'has melting' मध्ये 'been' नाहीये. 'has been' म्हणा, मग '-ing' रूप.",
+    "C": "'have been' एकापेक्षा जास्तसाठी आहे. Ice ही एक वस्तू आहे, म्हणून 'has been' वापरा."
+   }
+  },
+  "46": {
+   "why": "आत्ताचं ओलं गवत थोड्या वेळापूर्वीपर्यंत पडणाऱ्या पावसाचा परिणाम आहे: 'has been raining'.",
+   "wrong": {
+    "A": "'is raining' म्हणजे आत्ता पाऊस पडतोय, पण आकाश स्वच्छ आहे.",
+    "B": "'rains' सवयी आणि facts साठी आहे, म्हणून ते आत्ताच्या ओल्या गवताचं कारण सांगू शकत नाही."
+   }
+  },
+  "47": {
+   "why": "'Belong' ही एक स्थिती आहे, activity नाही, म्हणून '-ing' नाही. आत्तापर्यंतच्या वेळेसाठी 'has belonged' वापरा.",
+   "wrong": {
+    "A": "'belong' ही एक स्थिती आहे, म्हणून 'has been belonging' म्हणत नाहीत. 'has belonged' वापरा.",
+    "C": "'is belonging since' ही हिंदीची नक्कल आहे. 'Belong' ला '-ing' लागत नाही, आणि 'since' सोबत 'has belonged' लागतं."
+   }
+  },
+  "48": {
+   "why": "Players एकापेक्षा जास्त आहेत (they), म्हणून 'have been' वापरा: 'have been practising'.",
+   "wrong": {
+    "A": "'has' एका व्यक्ती किंवा वस्तूसाठी आहे. Players अनेक आहेत, म्हणून 'have' वापरा.",
+    "C": "'are' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'have been' वापरा."
+   }
+  },
+  "49": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been playing'.",
+   "wrong": {
+    "B": "'play' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'playing'.",
+    "C": "'played' इथे 'has been' नंतर बसत नाही. आत्तापर्यंतच्या activity साठी 'playing' वापरा."
+   }
+  },
+  "50": {
+   "why": "Morning ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा: 'since morning'.",
+   "wrong": {
+    "A": "'for' वेळेच्या लांबीसोबत येतं ('for four hours'). Morning ही सुरुवातीची वेळ आहे.",
+    "B": "'from morning' हे हिंदी 'subah se' ची नक्कल आहे. सुरुवातीपासून आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "51": {
+   "why": "'Our bowlers' म्हणजे एकापेक्षा जास्त (they), म्हणून 'has' नाही, 'have' वापरा: 'have been bowling'.",
+   "wrong": {
+    "A": "'bowlers' ठीक आहे: तेच bowling करतायत. त्यानंतरचा शब्द बघा.",
+    "C": "'bowling' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा.",
+    "D": "'season' ठीक आहे: ते कधी ते सांगतं. 'bowlers' नंतरचा शब्द बघा."
+   }
+  },
+  "52": {
+   "why": "'Since his injury' आत्तापर्यंत चालतं, आणि पुढे been batting आहे, म्हणून 'hasn't been' वापरा.",
+   "wrong": {
+    "A": "'isn't' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'hasn't been' वापरा.",
+    "C": "'didn't' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'hasn't been' वापरा."
+   }
+  },
+  "53": {
+   "why": "Fans एकापेक्षा जास्त आहेत, आणि 'three hours' ही वेळेची लांबी आहे: 'have been waiting for three hours'.",
+   "wrong": {
+    "B": "'are waiting since' ही हिंदीची नक्कल आहे, आणि 'three hours' सोबत 'for' लागतं. 'have been waiting' for वापरा.",
+    "C": "'has' एका व्यक्ती किंवा वस्तूसाठी आहे. Fans अनेक आहेत, म्हणून 'have' वापरा.",
+    "D": "'have been' नंतर verb ला '-ing' लावा: 'waiting', 'wait' नाही."
+   }
+  },
+  "54": {
+   "why": "'Six sixes so far' पूर्ण झालेले shots मोजतं, म्हणून 'has' सोबत third form वापरा: 'has hit'.",
+   "wrong": {
+    "A": "'has been hitting' किती वेळापासून ते सांगतं, किती ते नाही. मोजण्यासाठी 'has hit' वापरा.",
+    "C": "'is hitting' म्हणजे आत्ता या क्षणी, आणि ते 'so far' च्या मोजणीसोबत जात नाही."
+   }
+  },
+  "55": {
+   "why": "'Has been bowling' आत्तापर्यंत चाललेली activity दाखवतं, आणि त्यातून आत्ता दिसणाऱ्या घामाचं कारण कळतं.",
+   "wrong": {
+    "A": "'bowls very fast' त्याच्या skill बद्दल आहे, आत्ता घाम का येतोय त्याबद्दल नाही.",
+    "B": "'will bowl the next over' future बद्दल आहे, म्हणून ते आत्ताच्या घामाचं कारण सांगू शकत नाही."
+   }
+  },
+  "56": {
+   "why": "Kiran एक व्यक्ती आहे, म्हणून 'has been' वापरा, मग '-ing' रूप: 'has been living'.",
+   "wrong": {
+    "A": "'have' I, you, we, they साठी आहे. Kiran एक व्यक्ती आहे, म्हणून 'has' वापरा.",
+    "C": "'is' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'has been' वापरा."
+   }
+  },
+  "57": {
+   "why": "'have been' नंतर verb चं '-ing' रूप वापरा: 'have been revising'.",
+   "wrong": {
+    "B": "'revise' हे simple form आहे. 'have been' नंतर '-ing' लावा: 'revising'.",
+    "C": "'revised' इथे 'have been' नंतर बसत नाही. आत्तापर्यंतच्या activity साठी 'revising' वापरा."
+   }
+  },
+  "58": {
+   "why": "'Six months' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for six months'.",
+   "wrong": {
+    "B": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since July'.",
+    "C": "'from six months' हे हिंदी 'chhah mahine se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "59": {
+   "why": "'Two hours' ही वेळेची लांबी आहे, म्हणून 'from' नाही, 'for' लागतं: 'for two hours'.",
+   "wrong": {
+    "A": "'has' Rahul, एक व्यक्ती, साठी बरोबर आहे. वेळेचा शब्द बघा.",
+    "B": "'sitting' हे 'has been' नंतरचं बरोबर '-ing' रूप आहे. from बघा.",
+    "C": "'library' ठीक आहे: ते कुठे ते सांगतं. 'two hours' च्या आधीचा शब्द बघा."
+   }
+  },
+  "60": {
+   "why": "प्रश्नात 'have', you च्या आधी येतं, मग 'been' आणि '-ing' रूप: 'have you been studying'.",
+   "wrong": {
+    "A": "हिंदी-मराठीत प्रश्नातही शब्दांचा क्रम तसाच राहतो, पण English मध्ये 'have', you च्या आधी येतं.",
+    "B": "'being' 'have' नंतर येत नाही. 'been' वापरा: 'have you been studying'.",
+    "C": "'has' he, she, it साठी आहे. you सोबत 'have' वापरा."
+   }
+  },
+  "61": {
+   "why": "आत्तापर्यंत चाललेल्या activity बद्दल विचारायला 'Have' you been म्हणा, मग '-ing' रूप.",
+   "wrong": {
+    "A": "'being' 'have' नंतर येत नाही. 'been' वापरा: Have you been playing?",
+    "C": "'be' 'have' नंतर येत नाही. 'been' वापरा: Have you been playing?"
+   }
+  },
+  "62": {
+   "why": "'Three chapters' पूर्ण झालेलं काम मोजतं, म्हणून 'has' सोबत third form वापरा: 'has written'.",
+   "wrong": {
+    "A": "'has been writing' किती वेळापासून ते सांगतं, किती ते नाही. मोजण्यासाठी 'has written' वापरा.",
+    "B": "'writes' सवयीसाठी आहे. इथे आपण मोजतोय की आज तिने किती पूर्ण केलं."
+   }
+  },
+  "63": {
+   "why": "'Has been sitting ... for an hour' past ला आत्ताशी जोडतं, म्हणजे ती अजूनही तिथे बसलीये.",
+   "wrong": {
+    "B": "'sat ... for an hour' past मधल्या संपलेल्या वेळेबद्दल आहे, आत्ताबद्दल नाही.",
+    "C": "'had sat' past मधल्या दुसऱ्या एका क्षणाआधीचं आहे, आत्ताचं नाही."
+   }
+  },
+  "64": {
+   "why": "I सोबत 'have been' म्हणा, मग '-ing' रूप: 'have been working'.",
+   "wrong": {
+    "A": "'am been' दोन रूपं एकत्र करतं. आत्तापर्यंतच्या वेळेसाठी 'have been' म्हणा.",
+    "C": "'has' he, she, it किंवा एका व्यक्तीसाठी आहे. I सोबत 'have' वापरा."
+   }
+  },
+  "65": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been ringing'.",
+   "wrong": {
+    "B": "'ring' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'ringing'.",
+    "C": "'rang' हे past form आहे, ते एकटं येतं. 'has been' नंतर 'ringing' वापरा."
+   }
+  },
+  "66": {
+   "why": "Last Monday ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा: 'since last Monday'.",
+   "wrong": {
+    "A": "'for' वेळेच्या लांबीसोबत येतं ('for a week'). Last Monday ही सुरुवातीची वेळ आहे.",
+    "B": "'from' सोबत शेवटही लागतो ('from Monday to Friday'). आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "67": {
+   "why": "आत्तापर्यंतच्या वेळेसाठी 'is been' नाही, 'has been' वापरा: Our boss has been talking.",
+   "wrong": {
+    "A": "'boss' ठीक आहे: तेच बोलतायत. 'been' च्या आधीचा शब्द बघा.",
+    "C": "'talking' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा.",
+    "D": "'hour' ठीक आहे: 'an hour' ही 'for' सोबतची वेळेची लांबी आहे. is बघा."
+   }
+  },
+  "68": {
+   "why": "Printer ही एक वस्तू आहे (it), आणि पुढे been making आहे, म्हणून 'Has' ने विचारा.",
+   "wrong": {
+    "B": "'Is' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेबद्दल विचारायला 'Has' वापरा.",
+    "C": "'Have' I, you, we, they साठी आहे. Printer म्हणजे it, म्हणून 'Has' वापरा."
+   }
+  },
+  "69": {
+   "why": "'Two months' ही आत्तापर्यंतची वेळेची लांबी आहे, म्हणून 'for' सोबत 'have been working' वापरा.",
+   "wrong": {
+    "A": "'since' ला सुरुवातीची वेळ लागते ('since March'). 'Two months' ही लांबी आहे, म्हणून 'for' वापरा.",
+    "B": "'were working' फक्त past बद्दल आहे, आणि 'two months' सोबत 'since' नाही, 'for' लागतं.",
+    "D": "'has' एका व्यक्तीसाठी आहे. we सोबत 'have been' वापरा."
+   }
+  },
+  "70": {
+   "why": "'Fifty emails' पूर्ण झालेलं काम मोजतं, म्हणून 'have' सोबत third form वापरा: 'have answered'.",
+   "wrong": {
+    "A": "'have been answering' किती वेळापासून ते सांगतं, किती ते नाही. मोजण्यासाठी 'have answered' वापरा.",
+    "C": "'am answering since' ही हिंदीची नक्कल आहे. पूर्ण झालेले emails मोजायला 'have answered' लागतं."
+   }
+  },
+  "71": {
+   "why": "past पासून आत्तापर्यंत वाट बघण्याबद्दल विचारायला 'Have' you been waiting वापरा. 'Long' सोबत 'since' लागत नाही.",
+   "wrong": {
+    "A": "'Are you waiting since long' हे हिंदी 'kab se' ची नक्कल आहे. 'Have' you been waiting ने विचारा.",
+    "C": "'Did you wait' past मधल्या संपलेल्या वेळेबद्दल आहे, आणि 'since long' नेहमीचं English नाही."
+   }
+  },
+  "72": {
+   "why": "My sister एक व्यक्ती आहे, म्हणून 'has been' वापरा, मग '-ing' रूप: 'has been watching'.",
+   "wrong": {
+    "B": "'have' I, you, we, they साठी आहे. My sister एक व्यक्ती आहे, म्हणून 'has' वापरा.",
+    "C": "'is' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'has been' वापरा."
+   }
+  },
+  "73": {
+   "why": "'have been' नंतर verb चं '-ing' रूप वापरा: 'have been standing'.",
+   "wrong": {
+    "A": "'stand' हे simple form आहे. 'have been' नंतर '-ing' लावा: 'standing'.",
+    "C": "'stood' हे past form आहे, ते एकटं येतं. 'have been' नंतर 'standing' वापरा."
+   }
+  },
+  "74": {
+   "why": "'An hour' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for an hour'.",
+   "wrong": {
+    "A": "'from an hour' हे हिंदी 'ek ghante se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा.",
+    "B": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since 5 p.m.'"
+   }
+  },
+  "75": {
+   "why": "'The actors' म्हणजे एकापेक्षा जास्त (they), म्हणून 'has' नाही, 'have' वापरा: 'have been shooting'.",
+   "wrong": {
+    "A": "'actors' ठीक आहे: तेच shooting करतायत. त्यानंतरचा शब्द बघा.",
+    "C": "'shooting' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा.",
+    "D": "'month' ठीक आहे: 'a month' ही 'for' सोबतची वेळेची लांबी आहे. has बघा."
+   }
+  },
+  "76": {
+   "why": "Ravi एक व्यक्ती आहे, म्हणून How long has विचारा, मग 'been' आणि '-ing' रूप: 'has Ravi been learning'.",
+   "wrong": {
+    "A": "'is' 'been' सोबत येत नाही. How long विचारायला 'has' वापरा.",
+    "B": "'have' I, you, we, they साठी आहे. Ravi एक व्यक्ती आहे, म्हणून 'has' वापरा."
+   }
+  },
+  "77": {
+   "why": "'Since Monday' म्हणजे तेव्हा सुरू झालं आणि अजूनही चालू आहे: 'has been practising'.",
+   "wrong": {
+    "A": "'is practising since' ही हिंदीची नक्कल आहे. 'since' सोबत 'has been practising' वापरा.",
+    "B": "'has practising' मध्ये 'been' नाहीये. 'has been' म्हणा, मग '-ing' रूप.",
+    "C": "'was practising' फक्त past बद्दल आहे, पण 'since' Monday आत्तापर्यंत चालतं."
+   }
+  },
+  "78": {
+   "why": "'Five times' पूर्ण झालेल्या गोष्टी मोजतं, म्हणून 'has' सोबत third form वापरा: 'has sung'.",
+   "wrong": {
+    "A": "'has been singing' किती वेळापासून ते सांगतं, किती वेळा ते नाही. मोजण्यासाठी 'has sung' वापरा.",
+    "B": "'sings' सवयीसाठी आहे. इथे आपण मोजतोय की आज तिने किती वेळा केलं."
+   }
+  },
+  "79": {
+   "why": "'Has been watching ... since lunch' म्हणजे lunch नंतर सुरू झालं आणि अजूनही चालू आहे.",
+   "wrong": {
+    "A": "'watched ... after lunch' past मधल्या संपलेल्या वेळेबद्दल सांगतं.",
+    "C": "'has watched' म्हणजे तिने series पूर्ण बघून झालीये."
+   }
+  },
+  "80": {
+   "why": "we सोबत 'have been' म्हणा, मग '-ing' रूप: 'have been travelling'.",
+   "wrong": {
+    "A": "'are' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'have been' वापरा.",
+    "B": "'has' he, she, it किंवा एका व्यक्तीसाठी आहे. we सोबत 'have' वापरा."
+   }
+  },
+  "81": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been searching'.",
+   "wrong": {
+    "B": "'search' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'searching'.",
+    "C": "'searched' इथे 'has been' नंतर बसत नाही. आत्तापर्यंतच्या activity साठी 'searching' वापरा."
+   }
+  },
+  "82": {
+   "why": "3 p.m. ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा: 'since' 3 p.m.",
+   "wrong": {
+    "A": "'for' वेळेच्या लांबीसोबत येतं ('for an hour'). 3 p.m. ही सुरुवातीची वेळ आहे.",
+    "C": "'from' सोबत शेवटही लागतो ('from 3 to 4'). आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "83": {
+   "why": "'Harpreet and her family' एकापेक्षा जास्त आहेत (they), म्हणून 'have' वापरा: 'have been exploring'.",
+   "wrong": {
+    "A": "'Harpreet' ठीक आहे: ती फिरणाऱ्यांपैकी एक आहे. 'family' नंतरचा शब्द बघा.",
+    "B": "'family' ठीक आहे, पण Harpreet आणि तिची family मिळून they आहेत. has बघा.",
+    "D": "'exploring' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा."
+   }
+  },
+  "84": {
+   "why": "आत्तापर्यंत चाललेल्या activity बद्दल विचारायला 'Have' ने सुरुवात करा: Have you been driving?",
+   "wrong": {
+    "A": "'Did' 'been' सोबत येत नाही. आत्तापर्यंतच्या activity साठी 'Have' ने विचारा.",
+    "C": "'Are' 'been' सोबत येत नाही. आत्तापर्यंतच्या activity साठी 'Have' ने विचारा."
+   }
+  },
+  "85": {
+   "why": "'Since 6 a.m.' म्हणजे वाट बघणं तेव्हा सुरू झालं आणि अजूनही चालू आहे: 'have been waiting'.",
+   "wrong": {
+    "A": "'am waiting since' हे हिंदी 'kar raha hoon' ची नक्कल आहे. 'since' सोबत 'have been waiting' वापरा.",
+    "B": "'I waiting' मध्ये 'have been' नाहीये. 'have been' म्हणा, मग '-ing' रूप.",
+    "C": "'have been' नंतर '-ing' रूप वापरा: 'waiting', 'waited' नाही."
+   }
+  },
+  "86": {
+   "why": "'Has been trekking all day' आत्तापर्यंत चाललेली activity दाखवतं, आणि त्यातून दुखण्याचं कारण कळतं.",
+   "wrong": {
+    "B": "'treks every summer' ही सवय आहे, म्हणून ती आत्ताच्या दुखण्याचं कारण सांगत नाही.",
+    "C": "'will trek ... tomorrow' future मध्ये आहे, म्हणून ते आत्ताच्या दुखण्याचं कारण सांगू शकत नाही."
+   }
+  },
+  "87": {
+   "why": "'Four states so far' पूर्ण झालेल्या भेटी मोजतं, म्हणून 'have' सोबत third form वापरा: 'have visited'.",
+   "wrong": {
+    "A": "'have been visiting' किती वेळापासून ते सांगतं, किती ते नाही. मोजण्यासाठी 'have visited' वापरा.",
+    "B": "'visit' सवयीसाठी आहे. 'So far' सोबत 'have visited' लागतं."
+   }
+  },
+  "88": {
+   "why": "I सोबत 'have been' म्हणा, मग '-ing' रूप: 'have been saving'.",
+   "wrong": {
+    "B": "'has' he, she, it किंवा एका व्यक्तीसाठी आहे. I सोबत 'have' वापरा.",
+    "C": "'am been' दोन रूपं एकत्र करतं. आत्तापर्यंतच्या वेळेसाठी 'have been' म्हणा."
+   }
+  },
+  "89": {
+   "why": "'have been' नंतर verb चं '-ing' रूप वापरा: 'have been rising'.",
+   "wrong": {
+    "A": "'rise' हे simple form आहे. 'have been' नंतर '-ing' लावा: 'rising'.",
+    "C": "'rose' हे past form आहे, ते एकटं येतं. 'have been' नंतर 'rising' वापरा."
+   }
+  },
+  "90": {
+   "why": "'Thirty years' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for thirty years'.",
+   "wrong": {
+    "B": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since 1995'.",
+    "C": "'from thirty years' हे हिंदी 'tees saal se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "91": {
+   "why": "My brother एक व्यक्ती आहे (he), म्हणून 'have' नाही, 'has' वापरा: 'has been paying'.",
+   "wrong": {
+    "A": "'brother' ठीक आहे: तोच pay करतोय. त्यानंतरचा शब्द बघा.",
+    "C": "'paying' हे 'been' नंतरचं बरोबर '-ing' रूप आहे. 'been' च्या आधीचा शब्द बघा.",
+    "D": "'UPI' ठीक आहे: तो कसा pay करतो ते सांगतं. 'brother' नंतरचा शब्द बघा."
+   }
+  },
+  "92": {
+   "why": "Your parents म्हणजे दोन लोक (they), म्हणून How long have विचारा, मग 'been' आणि '-ing' रूप.",
+   "wrong": {
+    "A": "'has' एका व्यक्तीसाठी आहे. Your parents दोघं आहेत, म्हणून 'have' वापरा.",
+    "C": "'are' 'been' सोबत येत नाही. How long विचारायला 'have' वापरा."
+   }
+  },
+  "93": {
+   "why": "'Since last week' म्हणजे तेव्हा सुरू झालं आणि अजूनही चालू आहे: 'has been looking'.",
+   "wrong": {
+    "A": "'is looking since' हे हिंदी 'dhoondh rahi hai' ची नक्कल आहे. 'since' सोबत 'has been looking' वापरा.",
+    "B": "'for' वेळेच्या लांबीसोबत येतं. Last week ही सुरुवातीची वेळ आहे, म्हणून 'since' वापरा.",
+    "D": "'have' I, you, we, they साठी आहे. Sana एक व्यक्ती आहे, म्हणून 'has' वापरा."
+   }
+  },
+  "94": {
+   "why": "'Has been paying ... since March' दाखवतं की payments तेव्हा सुरू झाले आणि अजूनही चालू आहेत.",
+   "wrong": {
+    "A": "'has paid' म्हणजे पैसे देणं आता पूर्ण झालंय.",
+    "C": "'paid ... in cash' past मध्ये एकदा झालेल्या payment बद्दल सांगतं."
+   }
+  },
+  "95": {
+   "why": "'Three years' ही वेळेची लांबी आहे, म्हणून 'since' नाही, 'for' लागतं: 'for three years'.",
+   "wrong": {
+    "A": "'have' we सोबत बरोबर आहे. वेळेचा शब्द बघा.",
+    "B": "'saving' हे 'have been' नंतरचं बरोबर '-ing' रूप आहे. 'three years' च्या आधीचा शब्द बघा.",
+    "C": "'car' ठीक आहे: त्यासाठीच पैसे साठवतायत. 'since' बघा."
+   }
+  },
+  "96": {
+   "why": "Grandma एक व्यक्ती आहे (she), म्हणून 'has been' वापरा, मग '-ing' रूप: 'has been doing'.",
+   "wrong": {
+    "A": "'is' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'has been' वापरा.",
+    "C": "'have' I, you, we, they साठी आहे. Grandma एक व्यक्ती आहे, म्हणून 'has' वापरा."
+   }
+  },
+  "97": {
+   "why": "'have been' नंतर verb चं '-ing' रूप वापरा: 'have been running'.",
+   "wrong": {
+    "B": "'run' इथे simple form आहे. 'have been' नंतर '-ing' लावा: 'running'.",
+    "C": "'ran' हे past form आहे, ते एकटं येतं. 'have been' नंतर 'running' वापरा."
+   }
+  },
+  "98": {
+   "why": "'Two months' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for two months'.",
+   "wrong": {
+    "A": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since March'.",
+    "B": "'from two months' हे हिंदी 'do mahine se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "99": {
+   "why": "'has been' नंतर verb ला '-ing' लागतं: 'has been sleeping'.",
+   "wrong": {
+    "A": "'has' Ayaan, एक व्यक्ती, साठी बरोबर आहे. 'been' नंतरचं verb बघा.",
+    "B": "'been' आत्तापर्यंत चालू असलेल्या कामासाठी लागतं. त्यानंतरचा शब्द बघा.",
+    "D": "'badly' ठीक आहे: तो कसा झोपतो ते सांगतं. त्याच्या आधीचं verb बघा."
+   }
+  },
+  "100": {
+   "why": "'Since Diwali' आत्तापर्यंत चालतं, म्हणून 'not' म्हणायला 'haven't been' वापरा, मग '-ing' रूप.",
+   "wrong": {
+    "A": "'am not eating since' हे हिंदी 'nahi kha raha' ची नक्कल आहे. 'since' सोबत 'haven't been eating' वापरा.",
+    "C": "'didn't' '-ing' रूपाच्या आधी येत नाही. 'since' सोबत 'haven't been eating' वापरा."
+   }
+  },
+  "101": {
+   "why": "'Since 8 a.m.' म्हणजे तेव्हा सुरू झालं आणि अजूनही चालू आहे: 'has been seeing patients'.",
+   "wrong": {
+    "A": "'is seeing since' हे हिंदी 'dekh rahe hain' ची नक्कल आहे. 'since' सोबत 'has been seeing' वापरा.",
+    "B": "'has been' नंतर verb ला '-ing' लावा: 'seeing', 'see' नाही.",
+    "C": "'have' I, you, we, they साठी आहे. Doctor एक व्यक्ती आहेत, म्हणून 'has' वापरा."
+   }
+  },
+  "102": {
+   "why": "'Has walked 10,000 steps' पूर्ण झालेलं प्रमाण मोजतं, म्हणून 'has' सोबत third form येतं.",
+   "wrong": {
+    "A": "'has been walking all morning' किती वेळापासून ते सांगतं, किती ते नाही.",
+    "B": "'is walking' ती आत्ता काय करतेय ते सांगतं, किती ते नाही."
+   }
+  },
+  "103": {
+   "why": "'He started yoga' ही एक घटना आहे जी सुरुवातीची वेळ दाखवते, म्हणून 'since' वापरा: 'since he started yoga'.",
+   "wrong": {
+    "A": "'for' वेळेच्या लांबीसोबत येतं ('for a month'), yoga सुरू करण्यासारख्या घटनेसोबत नाही.",
+    "B": "'from' सोबत शेवटही लागतो. सुरुवातीपासून आत्तापर्यंतसाठी 'since' वापरा."
+   }
+  },
+  "104": {
+   "why": "Farmers एकापेक्षा जास्त आहेत (they), म्हणून 'have been' वापरा: 'have been waiting'.",
+   "wrong": {
+    "B": "'has' एका व्यक्ती किंवा वस्तूसाठी आहे. Farmers अनेक आहेत, म्हणून 'have' वापरा.",
+    "C": "'are' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेसाठी 'have been' वापरा."
+   }
+  },
+  "105": {
+   "why": "'has been' नंतर verb चं '-ing' रूप वापरा: 'has been milking'.",
+   "wrong": {
+    "A": "'milk' हे simple form आहे. 'has been' नंतर '-ing' लावा: 'milking'.",
+    "C": "'milked' इथे 'has been' नंतर बसत नाही. आत्तापर्यंतच्या activity साठी 'milking' वापरा."
+   }
+  },
+  "106": {
+   "why": "'Forty years' ही वेळेची लांबी आहे, म्हणून 'for' वापरा: 'for forty years'.",
+   "wrong": {
+    "B": "हिंदीत 'se' दोन्हीसाठी चालतं, पण 'since' ला सुरुवातीची वेळ लागते, जसं 'since 1985'.",
+    "C": "'from forty years' हे हिंदी 'chalis saal se' ची नक्कल आहे. वेळेच्या लांबीसोबत 'for' वापरा."
+   }
+  },
+  "107": {
+   "why": "'has been' नंतर verb ला '-ing' लागतं: 'has been making'.",
+   "wrong": {
+    "A": "'tractor' ठीक आहे: तोच आवाज करतोय. 'been' नंतरचं verb बघा.",
+    "B": "'has' tractor, एक वस्तू, साठी बरोबर आहे. 'been' नंतरचं verb बघा.",
+    "D": "'since' ठीक आहे: morning ही सुरुवातीची वेळ आहे. 'been' नंतरचं verb बघा."
+   }
+  },
+  "108": {
+   "why": "It ही एक गोष्ट आहे, आणि पुढे been raining आहे, म्हणून प्रश्नाची सुरुवात 'Has' ने होते.",
+   "wrong": {
+    "A": "'Is' 'been' सोबत येत नाही. आत्तापर्यंतच्या वेळेबद्दल विचारायला 'Has' वापरा.",
+    "C": "'Have' I, you, we, they साठी आहे. it सोबत 'Has' वापरा."
+   }
+  },
+  "109": {
+   "why": "'The women' एकापेक्षा जास्त आहेत, आणि 'since' 2015 आत्तापर्यंत चालतं: 'have been running'.",
+   "wrong": {
+    "A": "'are running since' हे हिंदी 'chala rahi hain' ची नक्कल आहे. 'since' सोबत 'have been running' वापरा.",
+    "B": "'has' एका व्यक्ती किंवा वस्तूसाठी आहे. Women अनेक आहेत, म्हणून 'have' वापरा.",
+    "D": "'have been' नंतर verb ला '-ing' लावा: 'running', 'run' नाही."
+   }
+  },
+  "110": {
+   "why": "आत्ताचा चिखल थोड्या वेळापूर्वीपर्यंत पडणाऱ्या पावसाचा परिणाम आहे: 'has been raining'.",
+   "wrong": {
+    "A": "'is raining' म्हणजे आत्ता पाऊस पडतोय, पण ऊन पडलंय.",
+    "C": "'rains' सवयी आणि facts साठी आहे, म्हणून ते आत्ताच्या चिखलाचं कारण सांगू शकत नाही."
+   }
+  },
+  "111": {
+   "why": "'Own' ही एक स्थिती आहे, activity नाही, म्हणून '-ing' नाही. आत्तापर्यंतच्या वेळेसाठी 'for' सोबत 'has owned' वापरा.",
+   "wrong": {
+    "A": "'own' ही एक स्थिती आहे, म्हणून 'has been owning' म्हणत नाहीत. 'has owned' वापरा.",
+    "B": "'is owning' ही हिंदीची नक्कल आहे. 'Own' ला '-ing' लागत नाही, आणि 'for 100 years' सोबत 'has owned' लागतं."
+   }
+  }
+ }
+}

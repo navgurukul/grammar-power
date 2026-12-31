@@ -1,0 +1,721 @@
+{
+ "title": "Who, Which, That, Where: extra jaankari jodna",
+ "lesson": {
+  "1": "Kaun sa insaan, cheez ya jagah, yeh saaf batane ke liye 'who', 'which', 'that', 'where' ya 'whose' se extra jaankari jodte hain. Do chhote sentences ek ban jaate hain: The girl won the quiz. She is my cousin. → The girl who won the quiz is my cousin.",
+  "2": "Logon ke liye 'who', aur cheezon ke liye 'which'. 'That' dono ke liye chalta hai. Jis jagah kuch hota hai uske liye 'where' (the shop where we buy rice), aur kuch kiska hai yeh batane ke liye 'whose' (the boy whose father is a pilot).",
+  "3": "the girl, my friend, the doctor jaise insaan ke baad who, phir won, lives, teaches jaisa verb: The girl who won the quiz is my cousin.",
+  "4": "the bus, the phone, the film jaisi cheez ke baad which ya that, phir goes, costs, I bought: The bus that goes to Pune leaves at six.",
+  "5": "the village, the shop, the hotel jaisi jagah ke baad where, phir I was born, we stayed jaisa poora idea: This is the village where I was born.",
+  "6": "'Who', 'which' aur 'that' pehle se hi us insaan ya cheez ki jagah hote hain, isliye 'him', 'her', 'it' ya 'them' dobara mat lagao: the phone which I bought, the phone which I bought it nahi. Aur yahan 'what' mat lagao: the phone that I bought, the phone what I bought nahi.",
+  "7": "Jab extra hissa kisi pehle se saaf insaan ya cheez (my mother, Mumbai) ke baare mein sirf jaankari jodta hai, to uske dono taraf commas lagao aur 'who' ya 'which' lagao, 'that' kabhi nahi: My mother, who is a nurse, works at night.",
+  "8": "Jis ladki ne quiz jeeta, woh meri cousin hai.",
+  "9": "Yeh woh bus hai jo Pune jaati hai.",
+  "10": "Pune woh shehar hai jahan meri behen padhti hai.",
+  "11": "Mera ek dost hai jiske papa pilot hain.",
+  "12": "Mere dadaji, jo 80 saal ke hain, ab bhi har subah tehelne jaate hain.",
+  "13": "'Which' sirf cheezon ke liye hai. 'the man which sells chai' mat bolo. Bolo 'the man who sells chai'.",
+  "14": "Jis jagah kuch hota hai, uske liye 'where' lagao: 'the village where I was born' bolo, 'the village which I was born' nahi. Par jo jagah aap ghoomne jaate ho ya dekhte ho, uske liye 'which': the fort which we visited."
+ },
+ "questions": {
+  "1": {
+   "why": "The woman ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis woman ki baat hai: the woman who runs this dhaba.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. The woman ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "2": {
+   "why": "Pressure cooker ek cheez hai, isliye 'which' lagate hain, yeh batane ke liye ki kis cooker ki baat hai.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Pressure cooker ek cheez hai, isliye 'which' lagao.",
+    "C": "'where' jagah ke liye hota hai. Cooker ek cheez hai jo khareeda gaya: 'which'."
+   }
+  },
+  "3": {
+   "why": "Shop ek jagah hai, aur hum wahan paneer khareedte hain, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "B": "'who' logon ke liye hota hai. Shop ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "4": {
+   "why": "'Which' pehle se hi dal ki jagah hai, isliye 'it' extra hai. Bolo: the dal which my aunt made was very tasty.",
+   "wrong": {
+    "A": "'which' theek hai: dal ek cheez hai. Woh word dhoondo jo dal ko dobara bolta hai.",
+    "B": "'aunt' theek hai: dal unhone banayi. Woh word dhoondo jo dal ko dobara bolta hai.",
+    "D": "'tasty' theek hai: yeh dal ke baare mein batata hai. was se pehle wala extra word dhoondo."
+   }
+  },
+  "5": {
+   "why": "Father mere friend ke hain, isliye 'whose' lagate hain, yeh dikhane ke liye ki kiske father: a friend whose father.",
+   "wrong": {
+    "A": "'who father' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'A friend who is father' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "6": {
+   "why": "Recipe ek cheez hai, isliye use extra words se 'that' (ya 'which') se jodte hain, 'what' se kabhi nahi.",
+   "wrong": {
+    "B": "'what' kisi cheez ko extra words se nahi jod sakta. the recipe 'that' ya 'which' bolo.",
+    "C": "'who' logon ke liye hota hai. Recipe ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "7": {
+   "why": "Commas ke beech wala hissa sirf my grandmother (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. My grandmother ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "8": {
+   "why": "'There' ek jagah dikhata hai, isliye 'where' se jodte hain. 'Where' ka matlab pehle se hi 'there' hai, isliye there hata dete hain.",
+   "wrong": {
+    "B": "Akela 'which' jagah wali baat kho deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "C": "'where' ka matlab pehle se hi 'there' hai, isliye end mein 'there' se baat do baar ho jaati hai."
+   }
+  },
+  "9": {
+   "why": "Meera ek insaan hai, isliye uske baare mein jaankari jodne ke liye 'who' lagate hain: the girl who made the app.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Meera ek insaan hai, isliye 'who' lagao.",
+    "C": "'what' kisi insaan ko extra words se nahi jod sakta. Insaan ke liye 'who' lagao."
+   }
+  },
+  "10": {
+   "why": "Charger ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: a charger that works.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Charger ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "B": "'where' jagah ke liye hota hai. Charger ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "11": {
+   "why": "Cyber cafe ek jagah hai, aur maine wahan apna form bhara, isliye 'where' lagate hain.",
+   "wrong": {
+    "B": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Cyber cafe ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "12": {
+   "why": "The man ek insaan hai, isliye 'which' ki jagah 'who' aayega: the man who repaired my laptop.",
+   "wrong": {
+    "A": "'man' theek hai: yeh woh insaan hai jiski baat ho rahi hai. Jodne wala word dekho.",
+    "C": "'repaired' theek hai: yeh batata hai ki usne kya kiya. 'man' ke baad wala word dekho.",
+    "D": "'rupees' theek hai: yeh daam batata hai. 'man' ke baad wala jodne wala word dekho."
+   }
+  },
+  "13": {
+   "why": "App ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: an app that turns notes into text.",
+   "wrong": {
+    "A": "'what' kisi cheez ko extra words se nahi jod sakta. 'that' ya 'which' lagao.",
+    "B": "'who' logon ke liye hota hai. App ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "14": {
+   "why": "'Which' laptop ki jagah hai, isliye extra 'it' nahi chahiye. Cheez ke liye yahan 'what' aur 'who' nahi chalte.",
+   "wrong": {
+    "A": "'it' laptop ko dobara bolta hai. 'Which' pehle se hi uski jagah hai, isliye it hatao.",
+    "B": "'what' kisi cheez ko extra words se nahi jod sakta. 'which' ya 'that' lagao.",
+    "C": "'who' logon ke liye hota hai. Laptop ek cheez hai, isliye 'which' ya 'that' lagao."
+   }
+  },
+  "15": {
+   "why": "Apps Ananya ke hain, isliye 'whose' lagate hain, yeh dikhane ke liye ki apps kiske hain.",
+   "wrong": {
+    "A": "'who apps' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is apps' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "16": {
+   "why": "Commas ke beech wala hissa sirf my phone (ek cheez) ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Cheez ke liye 'which' lagao.",
+    "C": "'who' logon ke liye hota hai. My phone ek cheez hai, isliye 'which' lagao."
+   }
+  },
+  "17": {
+   "why": "The HR manager ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis manager ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. The HR manager ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "18": {
+   "why": "Yahan job ek cheez hai, aur use achhi English chahiye, isliye 'that' (ya 'which') se jodte hain.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Job ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "B": "'where' ke baad poora idea chahiye (where I can grow). Yahan job ko English chahiye: 'that'."
+   }
+  },
+  "19": {
+   "why": "Office ek jagah hai, aur mera interview wahin hua, isliye 'where' lagate hain.",
+   "wrong": {
+    "B": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Office ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "20": {
+   "why": "Candidates log hain, isliye unhe extra words se 'who' (ya 'that') se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Candidates log hain, isliye 'who' lagao.",
+    "C": "'what' logon ko extra words se nahi jod sakta. Logon ke liye 'who' lagao."
+   }
+  },
+  "21": {
+   "why": "'Which' pehle se hi company ki jagah hai, isliye 'it' extra hai: the company which I joined last month.",
+   "wrong": {
+    "A": "'company' theek hai: isi ki baat ho rahi hai. Woh word dhoondo jo ise dobara bolta hai.",
+    "B": "'which' company ke liye theek hai. Woh word dhoondo jo company ko dobara bolta hai.",
+    "D": "'panels' theek hai: yeh woh cheez hai jo company banati hai. Extra word dhoondo."
+   }
+  },
+  "22": {
+   "why": "Manager ek insaan hai, aur feedback wahi deta ya deti hai, isliye 'who' lagate hain.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. Manager ek insaan hai, isliye 'who' lagao.",
+    "C": "'whose' batata hai ki kuch kiska hai (whose team). Yahan manager khud feedback deta hai: 'who'."
+   }
+  },
+  "23": {
+   "why": "Commas ke beech wala hissa sirf Ms Iyer (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. Ms Iyer ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "24": {
+   "why": "'Her résumé' batata hai ki résumé kiska hai, isliye 'her' ki jagah 'whose' lagate hain: a candidate whose résumé.",
+   "wrong": {
+    "A": "'who her' mein ek kaam ke liye do words hain. Yahan 'whose' ka matlab hi 'her' hai.",
+    "B": "'who's' ka matlab hai 'who is'. Résumé kiska hai, yeh dikhane ke liye 'whose' likho."
+   }
+  },
+  "25": {
+   "why": "A scientist ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis tarah ka scientist.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. A scientist ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "26": {
+   "why": "Star ek cheez hai, insaan nahi, isliye 'who' ki jagah 'which' ya 'that' aayega: a star which gives us light.",
+   "wrong": {
+    "A": "'Sun' theek hai: isi ki baat ho rahi hai. Jodne wala word dekho.",
+    "B": "'is' theek hai: Sun ek hi cheez hai. 'star' ke baad wala jodne wala word dekho.",
+    "C": "'star' theek hai: Sun ek star hai. Uske theek baad wala word dekho."
+   }
+  },
+  "27": {
+   "why": "Sriharikota ek jagah hai, aur ISRO wahan se rockets launch karta hai, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Sriharikota ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "28": {
+   "why": "'Which' pehle se hi rocket ki jagah hai, isliye 'it' extra hai: the rocket which ISRO launched last week.",
+   "wrong": {
+    "A": "'rocket' theek hai: isi ki baat ho rahi hai. Woh word dhoondo jo ise dobara bolta hai.",
+    "B": "'which' theek hai: rocket ek cheez hai. Woh word dhoondo jo rocket ko dobara bolta hai.",
+    "D": "'satellite' theek hai: yeh woh cheez hai jo rocket le gaya. Extra word dhoondo."
+   }
+  },
+  "29": {
+   "why": "Kaam Marie Curie ka tha, isliye 'whose' lagate hain, yeh dikhane ke liye ki kaam kiska tha.",
+   "wrong": {
+    "A": "'who work' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is work' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "30": {
+   "why": "Animals ko extra words se 'that' (ya 'which') se jodte hain. 'What' aur 'where' yeh kaam nahi kar sakte.",
+   "wrong": {
+    "B": "'what' 'animals' jaise word ko extra words se nahi jod sakta. 'that' ya 'which' lagao.",
+    "C": "'where' jagah ke liye hota hai, aur uske baad poora idea chahiye. 'that' ya 'which' lagao."
+   }
+  },
+  "31": {
+   "why": "Commas ke beech wala hissa sirf water (ek cheez) ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Cheez ke liye 'which' lagao.",
+    "C": "'who' logon ke liye hota hai. Water ek cheez hai, isliye 'which' lagao."
+   }
+  },
+  "32": {
+   "why": "Commas ke beech wala hissa Kalpana Chawla (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "B": "'which' cheezon ke liye hota hai. Kalpana Chawla ek insaan thi, isliye 'who' lagao."
+   }
+  },
+  "33": {
+   "why": "The bowler ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis bowler ki baat hai.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. The bowler ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "34": {
+   "why": "Bat ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: the bat that my uncle gave me.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Bat ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "C": "'where' jagah ke liye hota hai. Bat ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "35": {
+   "why": "Eden Gardens ek jagah hai, aur humne wahan match dekha, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "B": "'who' logon ke liye hota hai. Eden Gardens ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "36": {
+   "why": "The player ek insaan hai, isliye 'which' ki jagah 'who' aayega: the player who hit the last ball.",
+   "wrong": {
+    "A": "'player' theek hai: yeh woh insaan hai jiski baat ho rahi hai. Jodne wala word dekho.",
+    "C": "'ball' theek hai: yeh woh cheez hai jo usne maari. player ke baad wala word dekho.",
+    "D": "'nineteen' theek hai: yeh uski umar batata hai. 'player' ke baad wala jodne wala word dekho."
+   }
+  },
+  "37": {
+   "why": "Bat Arjun ka tha, isliye 'whose' lagate hain, yeh dikhane ke liye ki bat kiska tha.",
+   "wrong": {
+    "B": "'who bat' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "C": "'who's' ka matlab hai 'who is'. 'Who is bat' ka koi matlab nahi banta, isliye 'whose' lagao."
+   }
+  },
+  "38": {
+   "why": "The team ko extra words se 'that' (ya 'which') se jodte hain. 'What' aur 'where' yeh kaam nahi kar sakte.",
+   "wrong": {
+    "A": "'what' 'team' jaise word ko extra words se nahi jod sakta. 'that' ya 'which' lagao.",
+    "B": "'where' jagah ke liye hota hai, aur uske baad poora idea chahiye. 'that' ya 'which' lagao."
+   }
+  },
+  "39": {
+   "why": "Commas ke beech wala hissa sirf our coach (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. Our coach ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "40": {
+   "why": "'Who' pehle se hi boy ki jagah hai, isliye 'he' extra hai: the boy who took the catch.",
+   "wrong": {
+    "A": "'boy' theek hai: isi insaan ki baat ho rahi hai. Woh word dhoondo jo use dobara bolta hai.",
+    "B": "'who' theek hai: boy ek insaan hai. Agla word dekho.",
+    "D": "'neighbour' theek hai: yeh batata hai ki boy kaun hai. Extra word dhoondo."
+   }
+  },
+  "41": {
+   "why": "The professor ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis professor ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. The professor ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "42": {
+   "why": "ID card ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: the ID card that the college gave me.",
+   "wrong": {
+    "B": "'who' logon ke liye hota hai. ID card ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "C": "'where' jagah ke liye hota hai. ID card ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "43": {
+   "why": "Canteen ek jagah hai, aur hum wahan milte hain, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Canteen ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "44": {
+   "why": "Friend ek insaan hai jisne madad ki, isliye 'who' lagate hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Friend ek insaan hai, isliye 'who' lagao.",
+    "B": "'whose' batata hai ki kuch kiska hai (whose notes). Yahan friend ne khud madad ki: 'who'."
+   }
+  },
+  "45": {
+   "why": "'What' notes ko extra words se nahi jod sakta. 'which' ya 'that' lagao: the notes that you sent me.",
+   "wrong": {
+    "A": "'notes' theek hai: inhi ki baat ho rahi hai. Jodne wala word dekho.",
+    "C": "'sent' theek hai: yeh batata hai ki tumne kya kiya. notes ke baad wala word dekho.",
+    "D": "'useful' theek hai: yeh 'notes' ke baare mein batata hai. notes ke baad wala jodne wala word dekho."
+   }
+  },
+  "46": {
+   "why": "Rules warden ke hain, isliye 'whose' lagate hain, yeh dikhane ke liye ki rules kiske hain.",
+   "wrong": {
+    "A": "'who rules' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is rules' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "47": {
+   "why": "Commas ke beech wala hissa sirf the college ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. 'which' lagao.",
+    "C": "'where' ke baad poora idea chahiye (where I study). Yahan college Pune mein hai: 'which'."
+   }
+  },
+  "48": {
+   "why": "'In it' ek jagah dikhata hai, isliye 'where' se jodte hain. 'Where' ka matlab pehle se hi 'in it' hai, isliye use hata dete hain.",
+   "wrong": {
+    "A": "Akela 'which' jagah wali baat kho deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "B": "'where' ka matlab pehle se hi 'in it' hai, isliye 'in it' se baat do baar ho jaati hai."
+   }
+  },
+  "49": {
+   "why": "Colleague ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis colleague ki baat hai.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. Colleague ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "50": {
+   "why": "File ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: the file that has the figures.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. File ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "C": "'where' jagah ke liye hota hai. File ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "51": {
+   "why": "Room ek jagah hai, aur hamari meeting wahan hoti hai, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "B": "'who' logon ke liye hota hai. Room ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "52": {
+   "why": "Mrs Rao ek insaan hain, isliye 'which' ki jagah 'who' aayega: the client who called this morning.",
+   "wrong": {
+    "A": "'Rao' theek hai: yeh woh insaan hain jinki baat ho rahi hai. Jodne wala word dekho.",
+    "B": "'client' theek hai: yeh batata hai ki Mrs Rao kaun hain. Uske baad wala word dekho.",
+    "D": "'morning' theek hai: yeh batata hai ki unhone kab call kiya. Jodne wala word dekho."
+   }
+  },
+  "53": {
+   "why": "Team manager ki hai, isliye 'whose' lagate hain, yeh dikhane ke liye ki team kiski hai.",
+   "wrong": {
+    "A": "'who team' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is team' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "54": {
+   "why": "'That' email ki jagah hai, isliye extra 'it' nahi chahiye. 'What' kisi cheez ko extra words se nahi jod sakta.",
+   "wrong": {
+    "B": "'it' email ko dobara bolta hai. 'That' pehle se hi uski jagah hai, isliye it hatao.",
+    "C": "'what' kisi cheez ko extra words se nahi jod sakta. 'that' ya 'which' lagao."
+   }
+  },
+  "55": {
+   "why": "Commas ke beech wala hissa sirf Mr Joseph (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. Mr Joseph ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "56": {
+   "why": "Everything ke baad 'that' se jodte hain. 'What' ka matlab pehle se hi 'the thing that' hai, isliye yeh 'everything' ke baad nahi aata.",
+   "wrong": {
+    "B": "'what' ka matlab pehle se hi 'the thing that' hai, isliye 'everything what' mein baat do baar ho jaati hai. 'that' lagao.",
+    "C": "'who' logon ke liye hota hai. Yahan 'everything' ka matlab cheezein hain, isliye 'that' lagao."
+   }
+  },
+  "57": {
+   "why": "The actor ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis actor ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Actor ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "58": {
+   "why": "Film ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: the film that won the award.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Film ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "B": "'where' jagah ke liye hota hai. Film ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "59": {
+   "why": "Cinema hall ek jagah hai, aur maine wahan apni pehli film dekhi, isliye 'where' lagate hain.",
+   "wrong": {
+    "B": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Cinema hall ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "60": {
+   "why": "Songs singer ke hain, isliye 'whose' lagate hain, yeh dikhane ke liye ki songs kiske hain.",
+   "wrong": {
+    "A": "'who songs' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is songs' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "61": {
+   "why": "'Which' pehle se hi song ki jagah hai, isliye 'it' extra hai: the song which we danced to.",
+   "wrong": {
+    "A": "'song' theek hai: isi ki baat ho rahi hai. Woh word dhoondo jo ise dobara bolta hai.",
+    "B": "'which' theek hai: song ek cheez hai. Woh word dhoondo jo song ko dobara bolta hai.",
+    "D": "'wedding' theek hai: yeh batata hai ki hum kahan naache. Extra word dhoondo."
+   }
+  },
+  "62": {
+   "why": "Films cheezein hain, isliye unhe extra words se 'that' (ya 'which') se jodte hain.",
+   "wrong": {
+    "A": "'what' cheezon ko extra words se nahi jod sakta. 'that' ya 'which' lagao.",
+    "C": "'who' logon ke liye hota hai. Films cheezein hain, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "63": {
+   "why": "Commas ke beech wala hissa sirf Sholay (ek film) ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Cheez ke liye 'which' lagao.",
+    "C": "'who' logon ke liye hota hai. Sholay ek film hai, isliye 'which' lagao."
+   }
+  },
+  "64": {
+   "why": "'Who's' ka matlab hai 'who is'. Film kiski hai, yeh dikhane ke liye 'whose' likho: the director whose film won.",
+   "wrong": {
+    "A": "'director' theek hai: yeh woh insaan hai jiski baat ho rahi hai. Agla word dekho.",
+    "C": "'film' theek hai: yeh director ki cheez hai. Uske pehle wala word dekho.",
+    "D": "'award' theek hai: yeh woh cheez hai jo film ne jeeti. 'director' ke baad wala word dekho."
+   }
+  },
+  "65": {
+   "why": "The driver ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis driver ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. The driver ek insaan hai, isliye 'who' lagao.",
+    "B": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "66": {
+   "why": "Train ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: the train that goes there.",
+   "wrong": {
+    "B": "'who' logon ke liye hota hai. Train ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "C": "'where' jagah ke liye hota hai. Train ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "67": {
+   "why": "Rishikesh ek jagah hai, aur humne wahan river rafting ki, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Rishikesh ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "68": {
+   "why": "Hotel ek cheez hai, insaan nahi, isliye 'who' ki jagah 'which' aayega: the hotel which we stayed at.",
+   "wrong": {
+    "A": "'hotel' theek hai: yeh woh jagah hai jiski baat ho rahi hai. Jodne wala word dekho.",
+    "C": "'stayed' theek hai: yeh batata hai ki humne wahan kya kiya. hotel ke baad wala word dekho.",
+    "D": "'lake' theek hai: yeh batata hai ki hotel kahan hai. Jodne wala word dekho."
+   }
+  },
+  "69": {
+   "why": "Humne khud fort dekha (kya dekha? fort), isliye 'which' lagate hain, 'where' nahi.",
+   "wrong": {
+    "A": "'where' us jagah ke liye hai jahan kuch hota hai. Yahan fort woh cheez hai jo humne dekhi: 'which'.",
+    "B": "'who' logon ke liye hota hai. Fort ek cheez hai, isliye 'which' lagao."
+   }
+  },
+  "70": {
+   "why": "Family mere friend ki hai, isliye 'whose' lagate hain, yeh dikhane ke liye ki family kiski hai.",
+   "wrong": {
+    "B": "'who family' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "C": "'who's' ka matlab hai 'who is'. Family kiski hai, yeh dikhane ke liye 'whose' likho."
+   }
+  },
+  "71": {
+   "why": "Commas ke beech wala hissa sirf Goa ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. 'which' lagao.",
+    "B": "'where' ke baad poora idea chahiye (where we swam). Yahan Goa famous hai: 'which'."
+   }
+  },
+  "72": {
+   "why": "'There' ek jagah dikhata hai, isliye 'where' se jodte hain: the bus stop where I lost my bag.",
+   "wrong": {
+    "B": "Akela 'which' jagah wali baat kho deta hai. Jis jagah kuch hua, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Bus stop ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "73": {
+   "why": "The shopkeeper ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis shopkeeper ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Shopkeeper ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "74": {
+   "why": "'What' kisi cheez ko extra words se nahi jod sakta. 'that' ya 'which' lagao: a bag that costs less than 500 rupees.",
+   "wrong": {
+    "A": "'want' theek hai: yeh batata hai ki main kya chahta hoon. Jodne wala word dekho.",
+    "B": "'school' theek hai: yeh batata hai ki kaun sa 'bag'. bag ke baad wala word dekho.",
+    "C": "'bag' theek hai: isi cheez ki baat ho rahi hai. Uske theek baad wala word dekho."
+   }
+  },
+  "75": {
+   "why": "Market ek jagah hai, aur meri mummy wahan sasti sabziyan khareedti hain, isliye 'where' lagate hain.",
+   "wrong": {
+    "A": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "B": "'who' logon ke liye hota hai. Market ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "76": {
+   "why": "'Which' pehle se hi money ki jagah hai, isliye 'it' extra hai: the money which I saved last year.",
+   "wrong": {
+    "A": "'money' theek hai: isi ki baat ho rahi hai. Woh word dhoondo jo ise dobara bolta hai.",
+    "B": "'which' theek hai: money ek cheez hai. Woh word dhoondo jo money ko dobara bolta hai.",
+    "D": "'course' theek hai: isi ke liye paise diye. Extra word dhoondo."
+   }
+  },
+  "77": {
+   "why": "Customers log hain, aur pay wahi karte hain, isliye 'who' lagate hain.",
+   "wrong": {
+    "B": "'which' cheezon ke liye hota hai. Customers log hain, isliye 'who' lagao.",
+    "C": "'whose' batata hai ki kuch kiska hai (whose card). Yahan customers khud pay karte hain: 'who'."
+   }
+  },
+  "78": {
+   "why": "Watch ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: the watch that you showed me.",
+   "wrong": {
+    "A": "'what' kisi cheez ko extra words se nahi jod sakta. 'that' ya 'which' lagao.",
+    "C": "'who' logon ke liye hota hai. Watch ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "79": {
+   "why": "Commas ke beech wala hissa sirf my bank ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. 'which' lagao.",
+    "C": "'where' ke baad poora idea chahiye (where I keep my money). Yahan bank paas mein hai: 'which'."
+   }
+  },
+  "80": {
+   "why": "Shop Fatima ki hai, isliye 'whose' lagate hain, yeh dikhane ke liye ki shop kiski hai.",
+   "wrong": {
+    "A": "'who shop' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is shop' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "81": {
+   "why": "The doctor ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis doctor ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Doctor ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "82": {
+   "why": "Food ek cheez hai, isliye use 'that' (ya 'which') se jodte hain: food that has lots of fibre.",
+   "wrong": {
+    "A": "'who' logon ke liye hota hai. Food ek cheez hai, isliye 'that' ya 'which' lagao.",
+    "B": "'where' jagah ke liye hota hai. Food ek cheez hai, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "83": {
+   "why": "Park ek jagah hai, aur wahan mera yoga hota hai, isliye 'where' lagate hain.",
+   "wrong": {
+    "B": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Park ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "84": {
+   "why": "The trainer ek insaan hai, isliye 'which' ki jagah 'who' aayega: the trainer who comes to our gym.",
+   "wrong": {
+    "A": "'trainer' theek hai: yeh woh insaan hai jiski baat ho rahi hai. Jodne wala word dekho.",
+    "C": "'gym' theek hai: yeh batata hai ki woh kahan aata hai. 'trainer' ke baad wala word dekho.",
+    "D": "'strict' theek hai: yeh trainer ke baare mein batata hai. Jodne wala word dekho."
+   }
+  },
+  "85": {
+   "why": "Knee Joseph ka tha, isliye 'whose' lagate hain, yeh dikhane ke liye ki knee kiska tha.",
+   "wrong": {
+    "A": "'who knee' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is knee' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "86": {
+   "why": "Tablets cheezein hain, isliye unhe extra words se 'that' (ya 'which') se jodte hain.",
+   "wrong": {
+    "A": "'what' cheezon ko extra words se nahi jod sakta. 'that' ya 'which' lagao.",
+    "B": "'who' logon ke liye hota hai. Tablets cheezein hain, isliye 'that' ya 'which' lagao."
+   }
+  },
+  "87": {
+   "why": "Commas ke beech wala hissa sirf my grandfather (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. My grandfather ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "88": {
+   "why": "'Who' pehle se hi yoga teacher ki jagah hai, isliye 'she' extra hai: the yoga teacher who trained me.",
+   "wrong": {
+    "A": "'teacher' theek hai: isi insaan ki baat ho rahi hai. Woh word dhoondo jo use dobara bolta hai.",
+    "B": "'who' theek hai: teacher ek insaan hai. Agla word dekho.",
+    "D": "'Mysuru' theek hai: yeh batata hai ki woh kahan rehti hain. Extra word dhoondo."
+   }
+  },
+  "89": {
+   "why": "The farmer ek insaan hai, isliye 'who' lagate hain, yeh batane ke liye ki kis farmer ki baat hai.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. Farmer ek insaan hai, isliye 'who' lagao.",
+    "C": "'where' jagah ke liye hota hai. Yahan ek insaan ki baat hai, isliye 'who' lagao."
+   }
+  },
+  "90": {
+   "why": "Tractor ek cheez hai, insaan nahi, isliye 'who' ki jagah 'which' ya 'that' aayega: a tractor which runs on diesel.",
+   "wrong": {
+    "A": "'bought' theek hai: yeh batata hai ki humne kya kiya. Jodne wala word dekho.",
+    "B": "'new' theek hai: yeh 'tractor' ke baare mein batata hai. tractor ke baad wala word dekho.",
+    "C": "'tractor' theek hai: isi cheez ki baat ho rahi hai. Uske theek baad wala word dekho."
+   }
+  },
+  "91": {
+   "why": "Field ek jagah hai, aur mere papa wahan gehun ugaate hain, isliye 'where' lagate hain.",
+   "wrong": {
+    "B": "Yahan akela 'which' sentence ko adhoora chhod deta hai. Jis jagah kuch hota hai, uske liye 'where' lagao.",
+    "C": "'who' logon ke liye hota hai. Field ek jagah hai, isliye 'where' lagao."
+   }
+  },
+  "92": {
+   "why": "'Which' pehle se hi crop ki jagah hai, isliye 'it' extra hai: the crop which we planted in June.",
+   "wrong": {
+    "A": "'crop' theek hai: isi ki baat ho rahi hai. Woh word dhoondo jo ise dobara bolta hai.",
+    "B": "'which' theek hai: crop ek cheez hai. Woh word dhoondo jo crop ko dobara bolta hai.",
+    "D": "'rain' theek hai: yeh woh cheez hai jo crop ko chahiye. Extra word dhoondo."
+   }
+  },
+  "93": {
+   "why": "The man ek insaan hai, isliye use extra words se 'who' se jodte hain.",
+   "wrong": {
+    "A": "'which' cheezon ke liye hota hai. The man ek insaan hai, isliye 'who' lagao.",
+    "C": "'what' kisi insaan ko extra words se nahi jod sakta. Insaan ke liye 'who' lagao."
+   }
+  },
+  "94": {
+   "why": "Cows Ramesh ki hain, isliye 'whose' lagate hain, yeh dikhane ke liye ki cows kiski hain.",
+   "wrong": {
+    "A": "'who cows' nahi chalta. Kiska hai, yeh batane ke liye 'whose' lagao.",
+    "B": "'who's' ka matlab hai 'who is'. 'Who is cows' ka koi matlab nahi banta, isliye 'whose' lagao.",
+    "C": "'which' cheezon ke liye hota hai, aur yeh nahi bata sakta ki kuch kiska hai. 'whose' lagao."
+   }
+  },
+  "95": {
+   "why": "Commas ke beech wala hissa sirf our sarpanch (ek insaan) ke baare mein extra jaankari deta hai, isliye 'who' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "B": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. Insaan ke liye 'who' lagao.",
+    "C": "'which' cheezon ke liye hota hai. Our sarpanch ek insaan hai, isliye 'who' lagao."
+   }
+  },
+  "96": {
+   "why": "Commas ke beech wala hissa sirf the fair ke baare mein extra jaankari deta hai, isliye 'which' lagate hain, 'that' kabhi nahi.",
+   "wrong": {
+    "A": "'that' commas ke beech wali extra jaankari shuru nahi kar sakta. 'which' lagao.",
+    "C": "'where' ke baad poora idea chahiye (where we buy toys). Yahan fair hota hai: 'which'."
+   }
+  }
+ }
+}

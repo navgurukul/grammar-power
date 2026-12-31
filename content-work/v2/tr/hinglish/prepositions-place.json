@@ -1,0 +1,824 @@
+{
+ "title": "Prepositions of Place: kahan hai?",
+ "lesson": {
+  "1": "'in', 'on', 'at' jaise words batate hain ki cheez kahan hai. Kisi space ya area ke andar ho to 'in': in the box, in the kitchen, in Delhi, in India. Kisi surface ko chhoo rahi ho to 'on': on the table, on the wall, on the second floor.",
+  "2": "Kisi point ke liye 'at' lagta hai, yaani aisi jagah jahan hum milte hain, wait karte hain ya kuch karte hain: at the bus stop, at the door, at the counter, at the end of the road. 'At home', 'at work' aur 'at school' bhi bolte hain, bina the ke.",
+  "3": "is ya are ke baad in, on ya at, phir jagah (the box, the wall, the gate): My phone is in my bag.",
+  "4": "Kuch aur words batate hain ki ek cheez doosri ke hisaab se kahan hai: 'under' (uske neeche), 'above' (upar, bina chhue), 'next to' (uske bagal mein), 'near' (thodi doori par), 'in front of' (uske saamne), 'behind' (uske peeche), 'between' (do cheezon ke beech) aur 'among' (teen ya zyada ke group ke andar).",
+  "5": "between ke baad ek cheez, phir and, phir doosri cheez: The bank is between the post office and the school.",
+  "6": "Meri kitaabein mere bag mein hain.",
+  "7": "Deewar par ek calendar laga hai.",
+  "8": "Arjun bus stop par wait kar raha hai.",
+  "9": "Bank post office aur school ke beech mein hai.",
+  "10": "Shehar aur desh ke saath 'in' lagta hai: 'in Mumbai' bolo, 'at Mumbai' nahi. 'next to the park' bolo, 'next the park' nahi, aur 'above the table' bolo, 'above of the table' nahi. 'Under', 'behind' aur 'near' ke baad bhi 'of' nahi lagta.",
+  "11": "'at home' bolo, 'in home' ya 'at the home' nahi. Bus, train ya plane ke liye 'on' bolte hain: 'on the bus'. Car ya auto ke liye 'in': 'in the car'."
+ },
+ "questions": {
+  "1": {
+   "why": "Keys table ke upar rakhi hain, uski surface ko chhoo rahi hain, isliye 'on' lagega.",
+   "wrong": {
+    "A": "'in' matlab kisi cheez ke andar, jaise in a box. Keys table ke upar rakhi hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Surface ke liye 'on' lagta hai."
+   }
+  },
+  "2": {
+   "why": "Students room ke andar hain, chaaron taraf deewarein hain, isliye 'in' lagega.",
+   "wrong": {
+    "B": "'on' surface ke liye hai, jaise on the floor. Students room ke andar hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Room ke andar ho to 'in'."
+   }
+  },
+  "3": {
+   "why": "Kolkata ek shehar hai, bada area, aur shehar aur desh ke saath 'in' lagta hai: in Kolkata.",
+   "wrong": {
+    "A": "'at' point ke liye hai, jaise at the bus stop. Shehar bada area hai, isliye 'in'.",
+    "B": "'on' surface ke liye hai, jaise on the wall. Shehar ke saath 'in' lagta hai."
+   }
+  },
+  "4": {
+   "why": "Bus stop ek point hai jahan log wait karte hain, isliye 'at' lagega: at the bus stop.",
+   "wrong": {
+    "A": "'in' kisi space ke andar ke liye hai, jaise in a room. Bus stop ek point hai, isliye 'at'.",
+    "B": "'on' surface ke liye hai, jaise on the table. Wait karne wale point ke liye 'at'."
+   }
+  },
+  "5": {
+   "why": "Tasveer deewar par tangi hai, uski surface ko chhoo rahi hai, isliye 'on' lagega: on the wall.",
+   "wrong": {
+    "A": "'in the wall' ka matlab hoga eenton ke andar. Tasveer deewar ki surface par hai.",
+    "C": "'at' point ke liye hai, jaise at the door. Deewar ek surface hai, isliye 'on'."
+   }
+  },
+  "6": {
+   "why": "B do letters, A aur C, ke beech mein hai, isliye 'between' lagega.",
+   "wrong": {
+    "A": "'under' matlab kisi cheez ke neeche. B to A aur C ke beech mein hai.",
+    "C": "'on' surface ke liye hai, jaise on the table. B do letters ke beech mein hai.",
+    "D": "'next' ke baad 'to' lagta hai (next to A), aur iska matlab ek side mein hai, beech mein nahi."
+   }
+  },
+  "7": {
+   "why": "'at the side of' kehne ke liye English mein hamesha do words saath aate hain: 'next to' the park.",
+   "wrong": {
+    "A": "Akela 'next' jagah nahi bata sakta. Uske baad 'to' chahiye: next to.",
+    "B": "'next at' use nahi hota. 'next' ke baad hamesha 'to' aata hai.",
+    "C": "'next of' mein 'in front of' wala of mix ho gaya. 'next' ke saath 'to' lagta hai."
+   }
+  },
+  "8": {
+   "why": "Mumbai ek shehar hai, bada area, aur shehar ke saath 'in' lagta hai: lives in Mumbai.",
+   "wrong": {
+    "A": "'uncle' theek hai: yahi wo insaan hai jo wahan rehta hai. 'Mumbai' se pehle wala word dekho.",
+    "B": "'lives' theek hai: uncle ek insaan hai, isliye -s laga hai. 'Mumbai' se pehle wala word check karo.",
+    "D": "'family' theek hai: 'with his family' batata hai wo kiske saath rehta hai. 'Mumbai' se pehle dekho."
+   }
+  },
+  "9": {
+   "why": "'Ke neeche' matlab kisi cheez se neeche, aur English mein ise 'under' kehte hain: the ball is under the chair.",
+   "wrong": {
+    "B": "'on the chair' matlab seat ke upar (kursi par), neeche nahi.",
+    "C": "'behind the chair' matlab uske peeche (kursi ke peeche), neeche nahi.",
+    "D": "'in the chair' tab bolte hain jab koi badi kursi mein baitha ho. 'Ke neeche' ke liye under."
+   }
+  },
+  "10": {
+   "why": "Riya do logon, Meena aur Arjun, ke beech mein baithi, isliye 'between' lagega.",
+   "wrong": {
+    "A": "'among' teen ya zyada logon ke group ke liye hai. Yahan sirf do log hain.",
+    "C": "'under' matlab kisi cheez ke neeche. Riya same level par, beech mein baithi.",
+    "D": "'at' point ke liye hai, jaise at the door. Do logon ke beech ke liye 'between'."
+   }
+  },
+  "11": {
+   "why": "Building ke floor ke saath 'on' lagta hai: on the ground floor, on the second floor.",
+   "wrong": {
+    "A": "Bahut log 'in second floor' bolte hain, par English mein floor ke saath 'on' lagta hai.",
+    "C": "'at' point ke liye hai, jaise at the gate. Floor ke saath 'on' lagta hai."
+   }
+  },
+  "12": {
+   "why": "'Ke saamne' matlab kisi cheez ke aage, uski taraf face karke, aur English mein ise 'in front of' kehte hain.",
+   "wrong": {
+    "A": "'behind' matlab peeche (ke peeche), yaani 'ke saamne' ka ulta.",
+    "B": "'front of' mein 'in' chhoot gaya. Poora phrase 'in front of' hai."
+   }
+  },
+  "13": {
+   "why": "'Above' akela kaam karta hai, uske baad 'of' nahi lagta: the fan is above the table.",
+   "wrong": {
+    "A": "'fan' theek hai: isi cheez ki baat ho rahi hai. above ke baad wala word dekho.",
+    "B": "'above' sahi hai: fan table se upar hai, use chhoo nahi raha. Agla word check karo.",
+    "D": "'table' theek hai: batata hai fan kiske upar hai. Usse pehle wala word check karo."
+   }
+  },
+  "14": {
+   "why": "Bus, train aur plane ke liye 'on' lagta hai: I was sitting on the bus.",
+   "wrong": {
+    "A": "'at the bus' aisa lagta hai jaise bus ke bagal mein khade ho. Bus mein safar ke liye 'on'.",
+    "C": "'under the bus' matlab bus ke neeche. Tum usme safar kar rahe the, isliye 'on'."
+   }
+  },
+  "15": {
+   "why": "'Home' bhi 'school' aur 'work' jaisa hai: 'at home' bolte hain, bina 'the' ke.",
+   "wrong": {
+    "A": "'in home' use nahi hota. Apne ghar ke liye 'at home' bolo.",
+    "B": "'at the home' mein 'the' extra hai. 'at home' bolte hain, bina 'the' ke.",
+    "D": "'on' surface ke liye hai, jaise on the table. Apne ghar ke liye 'at home'."
+   }
+  },
+  "16": {
+   "why": "Doodh fridge ke andar hai, darwaza band hai, isliye 'in' lagega.",
+   "wrong": {
+    "B": "'on the fridge' matlab fridge ke upar, uski surface par. Doodh andar hai.",
+    "C": "'at' point ke liye hai, jaise at the door. Kisi cheez ke andar ho to 'in'."
+   }
+  },
+  "17": {
+   "why": "Shelf ek flat surface hai, aur masale ka dabba uske upar rakha hai, isliye 'on' the shelf.",
+   "wrong": {
+    "B": "'at' point ke liye hai, jaise at the door. Shelf ek surface hai, isliye 'on'.",
+    "C": "'in' band jagah ke andar ke liye hai, jaise in the cupboard. Shelf ek flat surface hai."
+   }
+  },
+  "18": {
+   "why": "Kitchen ek kamra hai aur Dadi uske andar hain, isliye 'in' lagega: in the kitchen.",
+   "wrong": {
+    "A": "'on' surface ke liye hai, jaise on the table. Kitchen ek kamra hai, isliye 'in'.",
+    "B": "'at' point ke liye hai, jaise at the door. Kamre ke andar ho to 'in'."
+   }
+  },
+  "19": {
+   "why": "'Above' akela kaam karta hai, uske baad 'of' nahi lagta: the chimney is above the gas stove.",
+   "wrong": {
+    "A": "'chimney' theek hai: isi cheez ki jagah bata rahe hain. above ke baad wala word dekho.",
+    "B": "'above' sahi hai: chimney stove se upar hai, use chhoo nahi rahi. Agla word check karo.",
+    "D": "'kitchen' theek hai: 'in our kitchen' mein kamre ke liye 'in' laga hai. above ke baad wala word dekho."
+   }
+  },
+  "20": {
+   "why": "Sugar jar do jars ke beech mein hai, isliye 'between' lagega, aur dono ko 'and' se jodte hain.",
+   "wrong": {
+    "A": "'among' teen ya zyada ke group ke liye hai. Yahan har side ek hi jar hai.",
+    "B": "'next' ke baad 'to' lagta hai, aur iska matlab ek side mein, beech mein nahi."
+   }
+  },
+  "21": {
+   "why": "'Under' matlab kisi cheez ke neeche, aur iske baad 'of' nahi lagta: under the sink.",
+   "wrong": {
+    "A": "'down the sink' matlab naali ke chhed ke andar. Neeche batane ke liye 'under'.",
+    "B": "'under of' mein ek extra 'of' hai. 'under' seedha cheez se pehle aata hai."
+   }
+  },
+  "22": {
+   "why": "Paanch grandchildren teen ya zyada ka group hai, aur Dadi us group ke andar hain, isliye 'among'.",
+   "wrong": {
+    "A": "'between' do logon ke beech ke liye hai. Yahan paanch grandchildren hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Group ke andar ke liye 'among'."
+   }
+  },
+  "23": {
+   "why": "Pune ek shehar hai, bada area, aur shehar ke saath 'in' lagta hai: our new restaurant is in Pune.",
+   "wrong": {
+    "B": "'on' floor ke saath sahi hai: on the ground floor. Pune se pehle wala word dekho.",
+    "C": "'floor' theek hai: batata hai kaunsa level. Pune se pehle wala word check karo.",
+    "D": "'mall' theek hai: batata hai kaunsi building. Pune se pehle wala word dekho."
+   }
+  },
+  "24": {
+   "why": "Screen ek flat surface hai jise hum dekhte hain, isliye icons aur pictures screen par hote hain: on the screen.",
+   "wrong": {
+    "A": "'in' kisi space ke andar ke liye hai. Icons aur pictures screen par dikhte hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Screen ke liye 'on'."
+   }
+  },
+  "25": {
+   "why": "Earphones bag ke andar hain, isliye 'in' lagega: in my bag.",
+   "wrong": {
+    "B": "'on my bag' matlab bag ke upar, bahar. Earphones andar hain.",
+    "C": "'at' point ke liye hai, jaise at the gate. Bag ke andar ho to 'in'."
+   }
+  },
+  "26": {
+   "why": "Router TV ke bagal mein hai, aur iske liye do words saath chahiye: 'next to'.",
+   "wrong": {
+    "A": "Akela 'next' jagah nahi bata sakta. Uske baad 'to' lagao: next to.",
+    "C": "'among' teen ya zyada ke group ke liye hai. Yahan ek hi TV hai."
+   }
+  },
+  "27": {
+   "why": "Building ke floor ke saath 'on' lagta hai: on the ground floor, on the third floor.",
+   "wrong": {
+    "A": "Bahut log 'in the third floor' bolte hain, par English mein floor ke saath 'on' lagta hai.",
+    "B": "'at' point ke liye hai, jaise at the gate. Floor ke saath 'on' lagta hai."
+   }
+  },
+  "28": {
+   "why": "Folder ke andar files hoti hain, box ki tarah, isliye 'in' the Projects folder.",
+   "wrong": {
+    "A": "'saved' theek hai: ye action hai. 'the Projects folder' se pehle wala word dekho.",
+    "C": "'on her laptop' sahi hai: files computer par hoti hain. Folder se pehle wala word dekho.",
+    "D": "'laptop' theek hai: batata hai kiska computer. Folder se pehle wala word check karo."
+   }
+  },
+  "29": {
+   "why": "Floor wala robot sofa ke neeche chala gaya aur nikal nahi pa raha, isliye stuck under the sofa.",
+   "wrong": {
+    "B": "'above' matlab sofa se upar, bina chhue. Floor wala robot to neeche phasta hai.",
+    "C": "'among' teen ya zyada cheezon ke group ke liye hai. Yahan ek hi sofa hai."
+   }
+  },
+  "30": {
+   "why": "'Above' matlab kisi cheez se upar, bina chhue, jaise chhat ke upar hawa mein drone.",
+   "wrong": {
+    "A": "'on the building' matlab drone chhat par utar gaya, use chhoo raha hai.",
+    "C": "'in the building' matlab wo andar hai, kisi kamre mein."
+   }
+  },
+  "31": {
+   "why": "Photo ya picture ke andar dikhne wale log aur cheezein in hoti hain: in the photo, in the picture.",
+   "wrong": {
+    "B": "'on the photo' matlab printed photo ke upar padi koi cheez. Photo mein dikhne wale log in hote hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Picture ke liye 'in'."
+   }
+  },
+  "32": {
+   "why": "Jis desk par log wait karte hain ya madad maangte hain, wo ek point hai, isliye 'at' the reception desk.",
+   "wrong": {
+    "A": "'in' kisi space ke andar ke liye hai. Desk ke andar to koi nahi ho sakta.",
+    "C": "'on the desk' matlab desk ke upar, jaise papers. Log desk par wait karte hain: at."
+   }
+  },
+  "33": {
+   "why": "Bengaluru ek shehar hai, bada area, aur shehar ke saath 'in' lagta hai: in Bengaluru.",
+   "wrong": {
+    "B": "'at' point ke liye hai, jaise at the gate. Shehar bada area hai, isliye 'in'.",
+    "C": "'on' surface ke liye hai, jaise on the table. Shehar ke saath 'in' lagta hai."
+   }
+  },
+  "34": {
+   "why": "Bolte waqt tum panel ki taraf face karte ho, isliye 'in front of' them baithte ho. Poora phrase in front of hai.",
+   "wrong": {
+    "B": "'front of' mein 'in' chhoot gaya. Poora phrase 'in front of' hai.",
+    "C": "'behind the panel' matlab unki peeth ki taraf. Unhe dekhne ke liye unke saamne baithna hoga."
+   }
+  },
+  "35": {
+   "why": "'Behind' matlab kisi cheez ke peeche, aur iske baad 'of' nahi lagta: behind the office building.",
+   "wrong": {
+    "A": "'behind of' mein ek extra 'of' hai. 'behind' seedha jagah se pehle aata hai.",
+    "C": "'back of' mein words kam hain. 'behind' bolo, ya 'at' the back of."
+   }
+  },
+  "36": {
+   "why": "Phones bags ke andar jaate hain, isliye 'in' their bags, 'at' nahi.",
+   "wrong": {
+    "A": "'wait' theek hai: must ke baad verb ka simple form aata hai. 'their bags' se pehle wala word dekho.",
+    "B": "'in the hall' sahi hai: hall ek kamra hai. 'their bags' se pehle wala word dekho.",
+    "D": "'bags' theek hai: har candidate ke paas ek bag hai. Usse pehle wala word check karo."
+   }
+  },
+  "37": {
+   "why": "List kaagaz ki sheet par likhi hoti hai, jo ek surface hai, isliye naam on the list hote hain.",
+   "wrong": {
+    "A": "Bahut log 'in the list' bolte hain, par sheet par likhe naam on the list hote hain.",
+    "C": "'at' point ke liye hai, jaise at the door. List ke liye 'on'."
+   }
+  },
+  "38": {
+   "why": "Aath aur candidates ek bada group hai, aur teen ya zyada ke group ke andar 'among' lagta hai.",
+   "wrong": {
+    "A": "'between' do logon ke beech ke liye hai. Yahan aath log hain.",
+    "B": "'next' ke baad 'to' lagta hai, aur iska matlab ek insaan ke bagal mein, group ke andar nahi."
+   }
+  },
+  "39": {
+   "why": "Resume table ki surface par hai, aur do files ke beech mein hai, isliye 'between'.",
+   "wrong": {
+    "B": "'in the table' matlab lakdi ke andar. Papers table par rakhe jaate hain.",
+    "C": "'among' teen ya zyada ke liye hai. Do files ke liye 'between'.",
+    "D": "'between of' mein ek extra 'of' hai. 'between' seedha cheezon se pehle aata hai."
+   }
+  },
+  "40": {
+   "why": "Namak poore paani mein mila hua hai, uske andar, isliye 'in' sea water.",
+   "wrong": {
+    "B": "'on' matlab kisi surface ke upar. Namak paani ke andar mila hua hai.",
+    "C": "'at' point ke liye hai, jaise at the door. Namak paani ke andar hai, isliye 'in'."
+   }
+  },
+  "41": {
+   "why": "Footprints Moon ki surface par hain, wo zameen jis par wo chale, isliye 'on' lagega.",
+   "wrong": {
+    "B": "'in the Moon' matlab Moon ke andar. Footprints uski surface par hain.",
+    "C": "'at' point ke liye hai. Moon ki zameen ek surface hai, isliye 'on'."
+   }
+  },
+  "42": {
+   "why": "Jadein mitti ke andar badhti hain, chaaron taraf mitti hoti hai, isliye 'in' the soil.",
+   "wrong": {
+    "A": "'on the soil' matlab zameen ke upar pada hua. Jadein andar jaati hain.",
+    "B": "'at' point ke liye hai. Jadein mitti ke andar hain, isliye 'in'."
+   }
+  },
+  "43": {
+   "why": "Earth do planets ke beech mein hai, isliye 'between', aur dono ko 'and' se jodte hain.",
+   "wrong": {
+    "A": "'among' teen ya zyada ke group ke liye hai. Do planets ke liye 'between'.",
+    "B": "'between of' mein ek extra 'of' hai. 'between' seedha naamon se pehle aata hai.",
+    "D": "'between' apni do cheezon ko 'and' se jodta hai, 'or' se nahi."
+   }
+  },
+  "44": {
+   "why": "Satellite Earth se bahut upar hai aur use chhoota nahi, isliye 'above' lagega.",
+   "wrong": {
+    "B": "'under' matlab kisi cheez se neeche. Satellite to upar space mein hai.",
+    "C": "'among' teen ya zyada cheezon ke group ke liye hai. Yahan ek hi Earth hai."
+   }
+  },
+  "45": {
+   "why": "Machhliyan paani ke andar hoti hain, chaaron taraf paani, isliye fish live in water.",
+   "wrong": {
+    "A": "'live' theek hai: fish bahut saari hain, isliye -s nahi. Agla word dekho.",
+    "C": "'build' theek hai: birds bahut saare hain, isliye -s nahi. water se pehle wala word check karo.",
+    "D": "'in trees' sahi hai: ghonsle shaakhon ke beech hote hain. water se pehle wala word dekho."
+   }
+  },
+  "46": {
+   "why": "Taara aasmaan mein bahut upar hai, Pole se upar aur use chhoota nahi, isliye 'above'.",
+   "wrong": {
+    "A": "'on' matlab surface ko chhoona, jaise Pole par baraf. Taara to bahut upar hai.",
+    "B": "'in the North Pole' matlab us area ke andar. Taara upar aasmaan mein hai."
+   }
+  },
+  "47": {
+   "why": "Aasmaan ek bahut bada khula space hai, isliye clouds in the sky hote hain, 'on' nahi.",
+   "wrong": {
+    "A": "'In the photo' sahi hai: picture mein dikhne wali cheezein in hoti hain. 'the sky' se pehle wala word dekho.",
+    "C": "'above' theek hai: clouds pahadon se upar hain. 'the sky' se pehle wala word check karo.",
+    "D": "'Himalayas' theek hai: ye pahadon ka naam hai. 'the sky' se pehle wala word dekho."
+   }
+  },
+  "48": {
+   "why": "Bowler ne ball band haath ke andar pakdi hai, isliye 'in' his hand.",
+   "wrong": {
+    "B": "'on his hand' matlab haath ke upar rakhi, jaise makkhi. Pakdi hui ball haath mein hoti hai: in.",
+    "C": "'at' point ke liye hai, jaise at the gate. Pakdi hui cheez ke liye 'in'."
+   }
+  },
+  "49": {
+   "why": "Ghaas pitch ke upar, uski surface par phaili hai, isliye on the pitch.",
+   "wrong": {
+    "B": "'in the pitch' matlab zameen ke andar. Ghaas surface par ugti hai.",
+    "C": "'at' point ke liye hai. Pitch ek surface hai, isliye 'on'."
+   }
+  },
+  "50": {
+   "why": "Numbers scoreboard ke face par dikhte hain, screen ki tarah, isliye 'on' lagega.",
+   "wrong": {
+    "A": "'at' point ke liye hai, jaise at the gate. Board ek surface hai, isliye 'on'.",
+    "B": "'in' kisi space ke andar ke liye hai. Numbers board par dikhte hain, isliye 'on'."
+   }
+  },
+  "51": {
+   "why": "Kisi ke bagal mein batane ke liye English mein do words saath aate hain: 'next to' the captain.",
+   "wrong": {
+    "A": "Akela 'next' jagah nahi bata sakta. Uske baad 'to' chahiye.",
+    "B": "'near of' mein ek extra 'of' hai. 'near' seedha insaan se pehle aata hai.",
+    "C": "'next of' use nahi hota. 'next' ke baad to aata hai."
+   }
+  },
+  "52": {
+   "why": "Ahmedabad ek shehar hai, bada area, aur shehar ke saath 'in' lagta hai: the final is in Ahmedabad.",
+   "wrong": {
+    "B": "'in a huge stadium' theek hai: match stadium ke andar hota hai. Ahmedabad se pehle wala word dekho.",
+    "C": "'huge' theek hai: ye stadium ke baare mein batata hai. Ahmedabad se pehle wala word check karo.",
+    "D": "'stadium' theek hai: ye jagah ka naam hai. Ahmedabad se pehle wala word dekho."
+   }
+  },
+  "53": {
+   "why": "Wicketkeeper stumps ke peeche khada hota hai, isliye 'behind' the stumps.",
+   "wrong": {
+    "B": "'in front of the stumps' wahan batter khada hota hai, bowler ki taraf face karke.",
+    "C": "'under' matlab kisi cheez ke neeche. Keeper stumps ke peeche khada hota hai."
+   }
+  },
+  "54": {
+   "why": "List ya table ka top ek point hai, isliye 'at' lagta hai: at the top, at the bottom.",
+   "wrong": {
+    "A": "'in the top of' use nahi hota. Table mein sabse upar wali jagah ke liye 'at' the top.",
+    "B": "'under' matlab kisi cheez ke neeche. Pehli jagah at the top hoti hai."
+   }
+  },
+  "55": {
+   "why": "Dressing room ek kamra hai, aur players uske andar the, isliye 'in' the dressing room.",
+   "wrong": {
+    "A": "'During' theek hai: ye batata hai kab. 'the dressing room' se pehle wala word check karo.",
+    "B": "'waited' theek hai: ye batata hai unhone kya kiya. Agla word dekho.",
+    "D": "'next to' sahi hai: ye batata hai kaunsi side. waited ke baad wala word dekho."
+   }
+  },
+  "56": {
+   "why": "Notice board ek flat surface hai, aur papers us par lage hote hain, isliye 'on' the notice board.",
+   "wrong": {
+    "A": "'in' kisi space ke andar ke liye hai. Papers board ki surface par lage hote hain.",
+    "B": "'at' point ke liye hai, jaise at the gate. Board ek surface hai, isliye 'on'."
+   }
+  },
+  "57": {
+   "why": "Pune ek shehar hai, aur shehar ke saath 'in' lagta hai, bilkul jaise sentence mein aage 'in Nashik' hai.",
+   "wrong": {
+    "A": "'at' point ke liye hai, jaise at the bus stop. Shehar bada area hai, isliye 'in'.",
+    "B": "'on' surface ke liye hai, jaise on the wall. Shehar ke saath 'in' lagta hai."
+   }
+  },
+  "58": {
+   "why": "Row seats ki ek line hai, aur tum us line ke andar baithte ho, isliye 'in' the front row.",
+   "wrong": {
+    "B": "'on' surface ke liye hai, jaise on the desk. Seats ki row ke liye 'in'.",
+    "C": "'at' point ke liye hai, jaise at the door. Row ke saath 'in' lagta hai."
+   }
+  },
+  "59": {
+   "why": "Building ke floor ke saath 'on' lagta hai: the library is on the second floor.",
+   "wrong": {
+    "B": "'second' theek hai: batata hai kaunsa floor. 'the second floor' se pehle wala word dekho.",
+    "C": "'next to' sahi hai: batata hai kaunsi side. 'the second floor' se pehle wala word dekho.",
+    "D": "'lab' theek hai: paas wale kamre ka naam hai. 'the second floor' se pehle wala word check karo."
+   }
+  },
+  "60": {
+   "why": "Canteen do jagahon, library aur gate, ke beech mein hai, isliye 'between' lagega.",
+   "wrong": {
+    "B": "'among' teen ya zyada ke group ke liye hai. Yahan do jagah hain.",
+    "C": "'under' matlab kisi cheez ke neeche. Canteen beech mein hai, same level par."
+   }
+  },
+  "61": {
+   "why": "Kisi jagah ke saamne batane ke liye English mein teen words saath aate hain: 'in front of'.",
+   "wrong": {
+    "A": "'front of' mein 'in' chhoot gaya. Poora phrase 'in front of' hai.",
+    "B": "'in front the' mein 'of' chhoot gaya. Poora phrase 'in front of' hai."
+   }
+  },
+  "62": {
+   "why": "'Between' thik do logon ke beech ke liye hai, yahan ek taraf Aman aur doosri taraf Joseph.",
+   "wrong": {
+    "B": "'among his friends' matlab teen ya zyada logon ke bade group ke andar.",
+    "C": "'next to Aman' matlab Aman ke bagal mein, doosri side kisi ka naam nahi."
+   }
+  },
+  "63": {
+   "why": "Yahan do log hain, Fatima aur Tenzin, isliye seat unke between hai, 'among' nahi.",
+   "wrong": {
+    "A": "'In the exam hall' sahi hai: hall ek kamra hai. Do naamon se pehle wala word dekho.",
+    "C": "'near the window' theek hai: matlab window se thodi doori par. Fatima se pehle wala word check karo.",
+    "D": "'window' theek hai. Fatima aur Tenzin ke naam se pehle wala word dekho."
+   }
+  },
+  "64": {
+   "why": "ID card drawer ke andar hai, isliye 'in' lagega: in the desk drawer.",
+   "wrong": {
+    "B": "'on the drawer' matlab drawer ke upar. Card andar hai.",
+    "C": "'at' point ke liye hai, jaise at the door. Drawer ke andar ho to 'in'."
+   }
+  },
+  "65": {
+   "why": "'At home' aur 'at school' ki tarah, 'at work' bolte hain, bina 'the' ke.",
+   "wrong": {
+    "A": "'at the work' mein 'the' extra hai. 'at work' bolte hain, bilkul at home ki tarah.",
+    "C": "'on' surface ke liye hai, jaise on the desk. Kaam ki jagah ke liye 'at work'."
+   }
+  },
+  "66": {
+   "why": "Page ek flat surface hai, aur logo us par printed hai, isliye 'on' every page.",
+   "wrong": {
+    "A": "Bahut log 'in every page' bolte hain, par kaagaz par printed cheezein on the page hoti hain.",
+    "B": "'at' point ke liye hai, jaise at the door. Page ek surface hai, isliye 'on'."
+   }
+  },
+  "67": {
+   "why": "Gurugram ek shehar hai, isliye 'in'; building ke floor ke saath 'on' lagta hai: on the fourth floor.",
+   "wrong": {
+    "B": "'at Gurugram' mein shehar ke saath 'at' laga hai. Shehar ke saath 'in' lagta hai.",
+    "C": "'in the fourth floor' mein floor ke saath 'in' laga hai. Floor ke saath 'on' lagta hai."
+   }
+  },
+  "68": {
+   "why": "Corridor ka end ek point hai, isliye 'at' lagega: at the end of the corridor.",
+   "wrong": {
+    "B": "'in the end' matlab aakhir mein, sab ke baad. Jagah ke liye 'at' the end bolo.",
+    "C": "'on' surface ke liye hai. Corridor ka end ek point hai, isliye 'at'."
+   }
+  },
+  "69": {
+   "why": "'Behind' ke baad 'of' nahi lagta: my bag is behind my chair.",
+   "wrong": {
+    "A": "'leave' theek hai: I ke saath roz ki aadat ke liye. Sentence ka end dekho.",
+    "B": "'on my desk' sahi hai: desk ek surface hai. 'my bag' ke baad wale words dekho.",
+    "C": "'behind' sahi hai: bag chair ke peeche hai. Agla word check karo."
+   }
+  },
+  "70": {
+   "why": "'In the middle' se pata chalta hai ki do teams ke beech between lagega. Hamari team ki har side ek team hai.",
+   "wrong": {
+    "A": "'among' teen ya zyada ke group ke liye hai. Yahan do aur teams hain.",
+    "C": "'behind' matlab peeche. 'In the middle' batata hai ki wo teams ke between baithte hain."
+   }
+  },
+  "71": {
+   "why": "'In' matlab kisi space ke andar, isliye 'in the office' batata hai ki Joseph building ke andar hai.",
+   "wrong": {
+    "A": "'at the office gate' matlab wo entrance par hai, abhi bhi bahar.",
+    "B": "'near the office' matlab office se thodi doori par, andar nahi."
+   }
+  },
+  "72": {
+   "why": "Poster ek flat sheet hai, aur naam uski surface par printed hai, isliye 'on' lagega.",
+   "wrong": {
+    "B": "'in' kisi space ke andar ke liye hai. Sheet par printed words on hote hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Poster ek surface hai, isliye 'on'."
+   }
+  },
+  "73": {
+   "why": "Stage ek uncha floor hai, ek surface, isliye performers on the stage khade hote hain.",
+   "wrong": {
+    "A": "'in the stage' matlab stage ke andar. Stage par khada hua jaata hai, wo surface hai.",
+    "C": "Bahut log 'at the stage' bolte hain, par performers on the stage khade hote hain."
+   }
+  },
+  "74": {
+   "why": "Counter ek point hai jahan hum kuch khareedte ya poochhte hain, isliye 'at' the counter.",
+   "wrong": {
+    "A": "'in the counter' matlab counter ke andar. Khareedne ke liye hum at the counter khade hote hain.",
+    "C": "'under the counter' matlab uske neeche, chhupa hua. Yahan log khule mein khareedte hain."
+   }
+  },
+  "75": {
+   "why": "Baarish uske chaaron taraf gir rahi hai, isliye 'in' the rain bolte hain, jaise in the sun.",
+   "wrong": {
+    "A": "'In the last scene' sahi hai: film mein dikhne wali cheezein in hoti hain. 'the rain' se pehle wala word dekho.",
+    "C": "'front' sahi hai: 'in front of' matlab wo uske ghar ki taraf face kar raha hai. 'the rain' se pehle wala word check karo.",
+    "D": "'house' theek hai: batata hai wo kis taraf face kar raha hai. 'the rain' se pehle wala word dekho."
+   }
+  },
+  "76": {
+   "why": "Jo log film ka hissa hote hain, wo in the film hote hain, jaise photo mein log.",
+   "wrong": {
+    "A": "'on' surface ke liye hai, ya TV aur radio ke liye (on TV). Film ke liye 'in' bolo.",
+    "B": "'at' point ke liye hai, jaise at the door. Film ka hissa hone ke liye 'in'."
+   }
+  },
+  "77": {
+   "why": "TV, radio aur screen par dikhne ya chalne wali cheezon ke liye 'on' bolte hain: 'on' TV, on the radio, on the screen.",
+   "wrong": {
+    "A": "Bahut log 'in TV' bolte hain, par shows aur films on TV chalti hain.",
+    "B": "'at' point ke liye hai, jaise at the door. TV par dikhne wali cheezon ke liye 'on' TV."
+   }
+  },
+  "78": {
+   "why": "'One on each side' matlab director do actors ke beech mein hai, isliye 'between' lagega.",
+   "wrong": {
+    "A": "'among' teen ya zyada ke group ke liye hai. Yahan do actors hain.",
+    "C": "'next' ke baad 'to' lagta hai, aur iska matlab ek insaan ke bagal mein, beech mein nahi."
+   }
+  },
+  "79": {
+   "why": "'Under' seedha cheez se pehle aata hai, bina 'of' ke: her name is under the photo.",
+   "wrong": {
+    "A": "'on the poster' sahi hai: poster ek surface hai. under ke baad wala word dekho.",
+    "B": "'under' sahi hai: naam photo ke neeche hai. Agla word check karo.",
+    "D": "'name' theek hai: yahi photo ke neeche hai. under ke baad wala word dekho."
+   }
+  },
+  "80": {
+   "why": "Manali ek town hai, aur town aur shehar ke saath 'in' lagta hai: in Manali.",
+   "wrong": {
+    "B": "'at' point ke liye hai, jaise at the bus stop. Town ek area hai, isliye 'in'.",
+    "C": "'on' surface ke liye hai, jaise on the wall. Town aur shehar ke saath 'in' lagta hai."
+   }
+  },
+  "81": {
+   "why": "Kapde suitcase ke andar pack hain, isliye 'in' lagega: in the suitcase.",
+   "wrong": {
+    "A": "'on the suitcase' matlab suitcase ke upar, bahar. Kapde andar hain.",
+    "B": "'at' point ke liye hai, jaise at the door. Bag ya box ke andar ho to 'in'."
+   }
+  },
+  "82": {
+   "why": "Pahadi aisi zameen hai jis par hum khade hote hain aur kuch banate hain, isliye mandir on the hill hai.",
+   "wrong": {
+    "B": "'in the hill' matlab pahadi ke andar, jaise gufa.",
+    "C": "'at' point ke liye hai, jaise at the gate. Pahadi par bane mandir ke liye 'on'."
+   }
+  },
+  "83": {
+   "why": "Auto ek chhoti gaadi hai jiske andar hum baithte hain, car ki tarah, isliye 'in' the auto.",
+   "wrong": {
+    "A": "'left' theek hai: ye 'leave' ka past form hai. 'the auto' se pehle wala word dekho.",
+    "C": "'under the seat' sahi hai: matlab seat ke neeche. 'the auto' se pehle wala word dekho.",
+    "D": "'seat' theek hai. 'the auto' se pehle wala word check karo."
+   }
+  },
+  "84": {
+   "why": "Queue logon ki ek line hai, aur tum us line ke andar khade hote ho, isliye 'in' a queue.",
+   "wrong": {
+    "B": "'on' surface ke liye hai. Logon ki line ke liye 'in'.",
+    "C": "'at' point ke liye hai. Tum queue ka hissa ho, isliye 'in'."
+   }
+  },
+  "85": {
+   "why": "Car ek chhoti gaadi hai, usme hum in baithte hain, par bus, train ya plane mein on.",
+   "wrong": {
+    "A": "'on the car' matlab car ki chhat par. Car ke andar baithne ke liye 'in'.",
+    "C": "'at the car' matlab car ke bagal mein khade hona, andar safar karna nahi."
+   }
+  },
+  "86": {
+   "why": "Kisi area ke beech wale hisse ke liye 'in' the middle bolte hain: in the middle of the market.",
+   "wrong": {
+    "A": "'at' point ke liye hai, jaise at the end. Area ke beech ke liye 'in' the middle.",
+    "C": "'on' surface ke liye hai. Area ke beech ke liye 'in' the middle."
+   }
+  },
+  "87": {
+   "why": "India ka south ek bada area hai, aur Kerala uske andar hai, isliye 'in' lagega.",
+   "wrong": {
+    "A": "'at' point ke liye hai. India ka south bada area hai, isliye 'in'.",
+    "B": "'on' surface ke liye hai. Desh ke kisi hisse ke liye 'in'."
+   }
+  },
+  "88": {
+   "why": "Paise wallet ke andar hain, isliye 'in' lagega: in my wallet.",
+   "wrong": {
+    "B": "'on my wallet' matlab wallet ke upar, bahar. Paise andar hain.",
+    "C": "'at' point ke liye hai, jaise at the counter. Wallet ke andar ho to 'in'."
+   }
+  },
+  "89": {
+   "why": "Tag ek chhota flat card hai, aur price us par printed hai, isliye 'on' the tag.",
+   "wrong": {
+    "A": "'in' kisi space ke andar ke liye hai. Card par printed words on hote hain.",
+    "B": "'at' point ke liye hai, jaise at the door. Tag ek surface hai, isliye 'on'."
+   }
+  },
+  "90": {
+   "why": "ATM ek point hai jahan log paise nikaalne rukte hain, isliye 'at' the ATM.",
+   "wrong": {
+    "B": "'on the ATM' matlab machine ke upar. Log ATM par khade hote hain: at.",
+    "C": "'under the ATM' matlab machine ke neeche. Log ATM par wait karte hain: at."
+   }
+  },
+  "91": {
+   "why": "Account ko hum aisi jagah maante hain jiske andar paise rehte hain, isliye paise in the account hote hain.",
+   "wrong": {
+    "A": "'at' point ke liye hai, jaise bank ke counter par (at the counter). Paise account mein hote hain: in.",
+    "B": "'on' surface ke liye hai. Paise account mein rakhe jaate hain: in."
+   }
+  },
+  "92": {
+   "why": "Jagah batane ke liye 'next' ke baad 'to' chahiye: the shop is next to the bank.",
+   "wrong": {
+    "A": "'shop' theek hai: isi jagah ki baat ho rahi hai. 'the bank' se pehle wala word dekho.",
+    "C": "'on the main road' sahi hai: dukaanein road par hoti hain. 'the bank' se pehle wala word dekho.",
+    "D": "'road' theek hai. 'the bank' se pehle wala word check karo."
+   }
+  },
+  "93": {
+   "why": "Page ya bill ka bottom ek point hai, isliye 'at' the bottom bolte hain, jaise at the top.",
+   "wrong": {
+    "A": "Page ke liye 'in the bottom' use nahi hota. 'at' the bottom bolo.",
+    "C": "'on the bottom' matlab kisi cheez ki neeche wali side par. Bill ke end ke liye 'at'."
+   }
+  },
+  "94": {
+   "why": "'All the shops' ek bada group hai, aur teen ya zyada ke group ke andar 'among' lagta hai.",
+   "wrong": {
+    "A": "'between' do cheezon ke beech ke liye hai. Yahan bahut saari dukaanein hain.",
+    "C": "'at' point ke liye hai, jaise at the door. Group ke andar ke liye 'among'."
+   }
+  },
+  "95": {
+   "why": "Phrase 'in front of' hai, end mein 'of' ke saath: in front of the building.",
+   "wrong": {
+    "A": "'kept' theek hai: orders wahan rakhe jaate hain. Sentence ka end dekho.",
+    "B": "'at the security cabin' sahi hai: ye ek point hai jahan se cheezein lete hain. front ke baad dekho.",
+    "C": "'front' sahi hai, ye 'in front of' ka hissa hai. Uske baad wala chhota word check karo."
+   }
+  },
+  "96": {
+   "why": "Dard body ke kisi hisse ke andar mehsoos hota hai, isliye a pain in my knee.",
+   "wrong": {
+    "B": "'on my knee' skin ke upar wali cheez ke liye hai, jaise bandage. Dard andar hota hai.",
+    "C": "'at' point ke liye hai, jaise at the door. Body ke andar dard ke liye 'in'."
+   }
+  },
+  "97": {
+   "why": "Kaata skin par hota hai, haath ke bahar wale hisse par, isliye 'on' her arm.",
+   "wrong": {
+    "A": "'in her arm' matlab haath ke andar, jaise dard. Kaata skin par hota hai.",
+    "B": "'at' point ke liye hai, jaise at the door. Skin par wali cheez ke liye 'on'."
+   }
+  },
+  "98": {
+   "why": "Yoga mat ek flat surface hai, aur wo uske upar yoga karti hai, isliye 'on' lagega.",
+   "wrong": {
+    "B": "'in her mat' matlab mat ke andar. Mat par baitha aur khada hua jaata hai, wo surface hai.",
+    "C": "'at' point ke liye hai, jaise at the door. Mat ek surface hai, isliye 'on'."
+   }
+  },
+  "99": {
+   "why": "'Near' matlab thodi doori par, aur ye seedha jagah se pehle aata hai: near my house.",
+   "wrong": {
+    "A": "'near of' mein ek extra 'of' hai. 'near' ke baad kuch nahi chahiye.",
+    "C": "'nearly' matlab lagbhag (nearly ten). Thodi doori ke liye 'near' bolo."
+   }
+  },
+  "100": {
+   "why": "Tairne wale pool ke paani ke andar hote hain, isliye she swims in the pool.",
+   "wrong": {
+    "A": "'on the pool' matlab paani ke upar, jaise patta.",
+    "C": "'between' ke liye do cheezein chahiye, jaise between two lanes. Yahan ek hi pool hai."
+   }
+  },
+  "101": {
+   "why": "Ghaas zameen ki surface ko dhakti hai, isliye hum on the grass baithte hain.",
+   "wrong": {
+    "A": "'sat' theek hai: ye 'sit' ka past form hai. 'the grass' se pehle wala word dekho.",
+    "C": "'under a big tree' sahi hai: shaakhon ke neeche. 'the grass' se pehle wala word dekho.",
+    "D": "'tree' theek hai. 'the grass' se pehle wala word check karo."
+   }
+  },
+  "102": {
+   "why": "Do lungs hain, har side ek, isliye heart unke between hai.",
+   "wrong": {
+    "A": "'among' teen ya zyada ke group ke liye hai. Lungs do hain.",
+    "B": "'under' matlab unke neeche. Heart beech mein hai, same level par."
+   }
+  },
+  "103": {
+   "why": "'Among' matlab teen ya zyada ke group ke andar, jaise sainkdon runners.",
+   "wrong": {
+    "A": "'between two runners' matlab sirf do logon ke beech mein.",
+    "C": "'next to a runner' matlab ek insaan ke bagal mein."
+   }
+  },
+  "104": {
+   "why": "Cowshed ek building hai, aur gaayein uske andar hain, isliye 'in' lagega.",
+   "wrong": {
+    "B": "'on the cowshed' matlab uski chhat par. Gaayein andar hain.",
+    "C": "'at' point ke liye hai, jaise at the gate. Building ke andar ho to 'in'."
+   }
+  },
+  "105": {
+   "why": "Gaon ek area hai jahan log rehte hain, isliye 'in' a village bolte hain, jaise in a city.",
+   "wrong": {
+    "A": "'at' point ke liye hai, jaise at the bus stop. Gaon ek area hai, isliye 'in'.",
+    "C": "'on' surface ke liye hai, jaise on the wall. Gaon ke liye 'in'."
+   }
+  },
+  "106": {
+   "why": "Kisan ped ki shaakhon ke neeche, uski chhaon mein hain, isliye 'under' the tree.",
+   "wrong": {
+    "A": "'above the tree' matlab ped se upar, hawa mein. Kisan uske neeche aaraam kar rahe hain.",
+    "C": "'among' teen ya zyada ke group ke liye hai. Yahan ek hi ped hai."
+   }
+  },
+  "107": {
+   "why": "Kisi jagah ke bagal mein batane ke liye 'next to' bolte hain, 'next' ke baad 'to'.",
+   "wrong": {
+    "A": "Akela 'next' jagah nahi bata sakta. Uske baad 'to' chahiye.",
+    "B": "'beside of' mein ek extra 'of' hai. Beside bhi next to ki tarah seedha jagah se pehle aata hai."
+   }
+  },
+  "108": {
+   "why": "Beej dabbe ke andar hain, dhakkan band hai, isliye 'in' lagega: in a tin box.",
+   "wrong": {
+    "A": "'on a box' matlab dabbe ke upar, bahar. Beej andar hain.",
+    "B": "'at' point ke liye hai, jaise at the gate. Box ke andar ho to 'in'."
+   }
+  },
+  "109": {
+   "why": "Paani khet mein bhar jaata hai, jo ek khula area hai, isliye water in the fields.",
+   "wrong": {
+    "A": "'Every monsoon' theek hai: ye batata hai kab. 'the fields' se pehle wala word dekho.",
+    "C": "'on the village roads' sahi hai: paani road ki surface par hota hai. 'the fields' se pehle dekho.",
+    "D": "'roads' theek hai. 'the fields' se pehle wala word check karo."
+   }
+  },
+  "110": {
+   "why": "'Behind' matlab kisi cheez ke peeche, isliye billi bhoose ke dher ke peeche hai.",
+   "wrong": {
+    "A": "'in front of' matlab saamne, behind ka ulta.",
+    "B": "'on the haystack' matlab dher ke upar baithi hai."
+   }
+  },
+  "111": {
+   "why": "'Near' seedha jagah se pehle aata hai, bina 'of' ke: near the old well.",
+   "wrong": {
+    "A": "'parked' theek hai: batata hai tractor kahan khada kiya. Sentence ka end dekho.",
+    "B": "'behind' sahi hai: tractor office ke peeche hai. Uske baad wale words dekho.",
+    "C": "'near' sahi hai: tractor kuein se thodi doori par hai. Agla word check karo."
+   }
+  }
+ }
+}
