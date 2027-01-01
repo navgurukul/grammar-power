@@ -1,4 +1,4 @@
-package org.navgurukul.grammarpower.voice
+package org.navgurukul.voice.engine
 
 /**
  * Checks the voice's tokens.txt the way the engine reads it. On a bad line the engine ends the whole app

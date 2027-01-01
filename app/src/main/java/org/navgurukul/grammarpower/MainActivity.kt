@@ -4,8 +4,6 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.activity.SystemBarStyle
-import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
@@ -17,9 +15,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // One light look: dark status and navigation icons, even when the phone is in dark mode.
-        val light = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT)
-        enableEdgeToEdge(light, light)
+        // The status and navigation bars come from the theme (res/values*/themes.xml): the app's light background
+        // with dark icons, even when the phone is in dark mode. Android 15 and later draw the app behind the bars by
+        // themselves, and the screens pad for them. No enableEdgeToEdge(): it calls window APIs that Android 15
+        // deprecates (status/navigation bar colours, the cutout mode), and Play lists them as a recommended fix.
         Foreground.activity = WeakReference(this)
         if (savedInstanceState == null) { logOpen(intent); shortcut(intent); appLink(intent) }
         setContent { GrammarPowerApp(vm) }

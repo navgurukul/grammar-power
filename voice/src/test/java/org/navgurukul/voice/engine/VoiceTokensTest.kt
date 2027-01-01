@@ -1,4 +1,4 @@
-package org.navgurukul.grammarpower.voice
+package org.navgurukul.voice.engine
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -9,8 +9,8 @@ import java.io.File
 class VoiceTokensTest {
     private val good = "_ 0\n^ 1\n$ 2\n  3\na 14\n3 133\n"
 
-    @Test fun theVoicePackWeShipIsReadable() =
-        assertTrue(VoiceTokens.valid(File("../voicepack/src/main/assets/voice/tokens.txt").readText()))
+    @Test fun theVoiceWeShipIsReadable() =
+        assertTrue(VoiceTokens.valid(File("src/main/assets/voice/tokens.txt").readText()))
 
     @Test fun aGoodFilePasses() = assertTrue(VoiceTokens.valid(good))
 

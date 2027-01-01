@@ -59,6 +59,13 @@
             android:grantUriPermissions="true">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share_paths" />
         </provider>
+        <!-- Speaks for NavGurukul's other apps on this phone, so only one of them keeps the voice (VoiceProvider checks who
+             asks; docs/shared-voice.md). -->
+        <provider
+            android:name="org.navgurukul.voice.VoiceProvider"
+            android:authorities="${applicationId}.voice"
+            android:exported="true"
+            tools:ignore="ExportedContentProvider" />
         <receiver android:name=".ReminderReceiver" android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />

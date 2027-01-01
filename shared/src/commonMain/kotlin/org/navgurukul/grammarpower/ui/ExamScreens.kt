@@ -1,5 +1,6 @@
 package org.navgurukul.grammarpower.ui
 
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -103,7 +104,29 @@ fun ExamScreen(vm: AppViewModel, exam: Exam) {
     val left = exam.left(now)
     val low = left < 60_000L
     val section = Exams.section(exam, i)
-    Box(Modifier.fillMaxSize().background(Ella.bg)) {
+    @Composable
+    fun Numbers() {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            exam.refs.indices.forEach { j ->
+                val done = exam.picks.containsKey(j)
+                val here = j == i
+                Box(
+                    Modifier.size(42.dp).press(shrink = true) { vm.examGo(exam, j); grid = false }.clip(CircleShape)
+                        .background(if (done) Ella.purple else Ella.white)
+                        .border(if (here) 2.5.dp else 1.5.dp, if (here) Ella.orange else if (done) Ella.purple else Ella.edge, CircleShape),
+                    contentAlignment = Alignment.Center,
+                ) { Txt("${j + 1}", sans(14.sp, FontWeight.Bold), color = if (done) Ella.white else Ella.ink) }
+            }
+        }
+    }
+    OnKey(enabled = !finishing && !leaving) { key ->
+        when {
+            key == "ArrowLeft" && i > 0 -> { vm.examGo(exam, i - 1); true }
+            (key == "ArrowRight" || key == "Enter") && i < exam.refs.lastIndex -> { vm.examGo(exam, i + 1); true }
+            else -> false
+        }
+    }
+    CompositionLocalProvider(LocalPane provides if (laptop) Wide.page else Wide.study) { Box(Modifier.fillMaxSize().background(Ella.bg)) {
         Column(Modifier.fillMaxSize()) {
             TopBar(exam.paper.title, section?.title ?: "Levels 1-${exam.upToLevel}", onBack = null) {
                 TimerPill(left)
@@ -111,53 +134,46 @@ fun ExamScreen(vm: AppViewModel, exam: Exam) {
                 RoundButton(EllaIcons.close, "Stop", Modifier.testTag("exam_stop")) { leaving = true }
             }
             Bar(
-                1f - left.toFloat() / exam.paper.millis, Modifier.padding(horizontal = Dims.gutter, vertical = 6.dp),
+                1f - left.toFloat() / exam.paper.millis, Modifier.paned().padding(horizontal = gutter, vertical = 6.dp),
                 color = if (low) Ella.missText else Ella.orange, track = if (low) Ella.missWash else Ella.orangeWash,
             )
-            Row(Modifier.fillMaxWidth().padding(start = Dims.gutter, end = Dims.gutter - 4.dp, top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth().paned().padding(start = gutter, end = if (laptop) gutter else gutter - 4.dp, top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                 Txt("Question ${i + 1} of ${exam.refs.size}", sans(15.sp, FontWeight.Bold), Modifier.weight(1f))
-                TextAction(if (grid) "Hide" else "${exam.answeredCount} answered · See all", Modifier.testTag("exam_grid")) { grid = !grid }
+                // A laptop has the numbers beside the question all the time.
+                if (laptop) Note("${exam.answeredCount} answered") else TextAction(if (grid) "Hide" else "${exam.answeredCount} answered · See all", Modifier.testTag("exam_grid")) { grid = !grid }
             }
             Column(
-                Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter).padding(top = 6.dp, bottom = 8.dp),
+                Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter).padding(top = 6.dp, bottom = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                if (grid) {
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        exam.refs.indices.forEach { j ->
-                            val done = exam.picks.containsKey(j)
-                            val here = j == i
-                            Box(
-                                Modifier.size(42.dp).press(shrink = true) { vm.examGo(exam, j); grid = false }.clip(CircleShape)
-                                    .background(if (done) Ella.purple else Ella.white)
-                                    .border(if (here) 2.5.dp else 1.5.dp, if (here) Ella.orange else if (done) Ella.purple else Ella.edge, CircleShape),
-                                contentAlignment = Alignment.Center,
-                            ) { Txt("${j + 1}", sans(14.sp, FontWeight.Bold), color = if (done) Ella.white else Ella.ink) }
+                if (grid && !laptop) Numbers()
+                Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+                    Column(Modifier.weight(1f)) {
+                        Panel {
+                            if (q == null) {
+                                Note("This question isn't available any more. Skip it.")
+                            } else {
+                                QuestionHead(q)
+                                val picked = exam.picks[i]
+                                Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                    Choices(q.options.indices.toList(), enabled = true, { k -> vm.pick(exam, i, k) }) { k, _, m -> ExamOption(k, q.options[k], picked == k, m.testTag("option_$k")) { vm.pick(exam, i, k) } }
+                                }
+                            }
                         }
                     }
+                    if (laptop) Panel(Modifier.width(290.dp)) { Label("Questions", Modifier.padding(bottom = 12.dp)); Numbers() }
                 }
-                Panel {
-                    if (q == null) {
-                        Note("This question isn't available any more. Skip it.")
-                    } else {
-                        QuestionHead(q)
-                        val picked = exam.picks[i]
-                        Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                            q.options.forEachIndexed { k, opt -> ExamOption(k, opt, picked == k, Modifier.testTag("option_$k")) { vm.pick(exam, i, k) } }
-                        }
-                    }
-                }
-                if (q != null) Note("Tap an answer again to clear it. Marked at the end: −¼ for a wrong answer, 0 for a skipped one.", size = 13.5f)
+                if (q != null) Note("${if (wide) "Choose" else "Tap"} an answer again to clear it. Marked at the end: −¼ for a wrong answer, 0 for a skipped one.", size = 13.5f)
             }
             Row(
-                Modifier.navigationBarsPadding().padding(horizontal = Dims.gutter, vertical = 12.dp),
+                Modifier.navigationBarsPadding().footPane().padding(horizontal = gutter, vertical = 12.dp),
                 horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically,
             ) {
                 SecondaryButton("Back", Modifier.weight(1f), enabled = i > 0) { vm.examGo(exam, i - 1) }
                 if (i < exam.refs.lastIndex) {
-                    PrimaryButton(if (exam.picks.containsKey(i)) "Next" else "Skip", Modifier.weight(1.4f).testTag("exam_next")) { vm.examGo(exam, i + 1) }
+                    PrimaryButton(if (exam.picks.containsKey(i)) "Next" else "Skip", Modifier.weight(if (wide) 1f else 1.4f).testTag("exam_next")) { vm.examGo(exam, i + 1) }
                 } else {
-                    PrimaryButton("Finish", Modifier.weight(1.4f).testTag("exam_finish")) { finishing = true }
+                    PrimaryButton("Finish", Modifier.weight(if (wide) 1f else 1.4f).testTag("exam_finish")) { finishing = true }
                 }
             }
         }
@@ -182,7 +198,7 @@ fun ExamScreen(vm: AppViewModel, exam: Exam) {
             }
         }
     }
-}
+} }
 
 /** One answer on the paper: a lettered row, purple once picked. No right or wrong until the end. */
 @Composable
@@ -213,7 +229,7 @@ fun ExamResultScreen(vm: AppViewModel, exam: Exam, score: ExamScore, before: Int
     Column(Modifier.fillMaxSize().background(Ella.bg)) {
         TopBar(exam.paper.title, onBack = { vm.back() })
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter).padding(top = 8.dp, bottom = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter).padding(top = 8.dp, bottom = 12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             EllaSays(
@@ -254,9 +270,9 @@ fun ExamResultScreen(vm: AppViewModel, exam: Exam, score: ExamScore, before: Int
             SecondaryButton(if (review) "Hide the answers" else "See every answer", Modifier.testTag("exam_review")) { review = !review }
             if (review) exam.refs.forEachIndexed { k, r -> ReviewItem(vm, k, r, exam.picks[k]) }
         }
-        Row(Modifier.navigationBarsPadding().padding(horizontal = Dims.gutter, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(Modifier.navigationBarsPadding().footPane().padding(horizontal = gutter, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             SecondaryButton("Done", Modifier.weight(1f)) { vm.back() }
-            PrimaryButton("New paper", Modifier.weight(1.4f).testTag("exam_again")) { vm.back(); vm.startExam(exam.paper) }
+            PrimaryButton("New paper", Modifier.weight(if (wide) 1f else 1.4f).testTag("exam_again")) { vm.back(); vm.startExam(exam.paper) }
         }
     }
 }
@@ -332,3 +348,7 @@ private fun ScoreRow(s: TopicScore, weakOne: Boolean, open: () -> Unit) {
         EllaIcon(EllaIcons.chevron, 16.dp, Ella.inkA(0.35f))
     }
 }
+
+/** Where the two buttons under a test sit: side by side in the middle of a wide window. */
+@Composable
+private fun Modifier.footPane() = if (wide) pane(Wide.button * 2) else paned()

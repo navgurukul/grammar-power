@@ -1,5 +1,6 @@
 package org.navgurukul.grammarpower.ui
 
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -79,24 +80,34 @@ fun LookUpTab(vm: AppViewModel) {
     val verbs = found.verbs
     val pairs = found.pairs
     val mistakes = found.mistakes
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = TabBarClearance)) {
+    BoxWithConstraints {
+    val side = if (wide) maxOf(0.dp, (maxWidth - Wide.page) / 2) else 0.dp
+    val columns = if (wide) columnsIn(maxWidth - side * 2 - gutter * 2, 330.dp, 10.dp) else 1
+    // Beside each other, cards get their margins from the row.
+    val cell = if (columns == 1) Modifier.padding(horizontal = gutter, vertical = 5.dp) else Modifier
+    val pad = Modifier.padding(horizontal = gutter, vertical = 5.dp)
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(start = side, end = side, bottom = pageEnd)) {
         item { Header(vm, "Look up") }
-        item { SearchField(query, { query = it }, Modifier.padding(horizontal = Dims.gutter).padding(top = 8.dp, bottom = 4.dp)) }
+        item { SearchField(query, { query = it }, Modifier.padding(horizontal = gutter).padding(top = 8.dp, bottom = 4.dp)) }
         item {
             LazyRow(
-                contentPadding = PaddingValues(horizontal = Dims.gutter), horizontalArrangement = Arrangement.spacedBy(6.dp),
+                contentPadding = PaddingValues(horizontal = gutter), horizontalArrangement = Arrangement.spacedBy(6.dp),
                 modifier = Modifier.padding(vertical = 6.dp),
             ) {
                 items(Part.entries) { p -> PartChip(p.label, p == part, Modifier.testTag("part_${p.name.lowercase()}")) { part = p } }
             }
         }
-        val pad = Modifier.padding(horizontal = Dims.gutter, vertical = 5.dp)
         when {
             part == Part.ALL && q.isEmpty() -> {
-                item { Entry(pad, EllaIcons.book, Ella.purple, Ella.lilac, "Rules", "All ${course.topics.size} lessons") { part = Part.RULES } }
-                item { Entry(pad, EllaIcons.again, Ella.blue, Ella.blueWash, "Verb forms", "${course.verbs.size} verbs: go, went, gone") { part = Part.VERBS } }
-                item { Entry(pad, EllaIcons.bubble, Ella.orange, Ella.orangeWash, "Confused words", "${course.words.count { !it.isMistake }} pairs: since / for, say / tell") { part = Part.PAIRS } }
-                item { Entry(pad, EllaIcons.close, Ella.pink, Ella.missWash, "Common mistakes", "${course.words.count { it.isMistake }} slips: discuss about, revert back") { part = Part.MISTAKES } }
+                rows(Part.entries.drop(1), columns.coerceAtMost(2), key = { it.name }) { p, m ->
+                    val at = m.then(cell)
+                    when (p) {
+                        Part.RULES -> Entry(at, EllaIcons.book, Ella.purple, Ella.lilac, "Rules", "All ${course.topics.size} lessons") { part = Part.RULES }
+                        Part.VERBS -> Entry(at, EllaIcons.again, Ella.blue, Ella.blueWash, "Verb forms", "${course.verbs.size} verbs: go, went, gone") { part = Part.VERBS }
+                        Part.PAIRS -> Entry(at, EllaIcons.bubble, Ella.orange, Ella.orangeWash, "Confused words", "${course.words.count { !it.isMistake }} pairs: since / for, say / tell") { part = Part.PAIRS }
+                        else -> Entry(at, EllaIcons.close, Ella.pink, Ella.missWash, "Common mistakes", "${course.words.count { it.isMistake }} slips: discuss about, revert back") { part = Part.MISTAKES }
+                    }
+                }
             }
             part == Part.ALL -> {
                 val total = rules.size + verbs.size + pairs.size + mistakes.size
@@ -104,21 +115,21 @@ fun LookUpTab(vm: AppViewModel) {
                 // Searching a verb form (went, written) wants its table first; other searches put the word notes first.
                 val verbFirst = verbs.firstOrNull()?.forms?.any { f -> f.split('/').any { LookUp.norm(it) == LookUp.norm(q) } } == true
                 if (verbFirst) { item { Head(pad, "Verb forms", verbs.size) }; items(verbs.take(8), key = { "v" + it.base + it.example.hashCode() }) { VerbRow(vm, it, pad) } }
-                if (pairs.isNotEmpty()) { item { Head(pad, "Confused words", pairs.size) }; items(pairs.take(5), key = { "p" + it.id }) { WordCard(vm, it, pad) } }
-                if (mistakes.isNotEmpty()) { item { Head(pad, "Common mistakes", mistakes.size) }; items(mistakes.take(5), key = { "m" + it.id }) { WordCard(vm, it, pad) } }
+                if (pairs.isNotEmpty()) { item { Head(pad, "Confused words", pairs.size) }; rows(pairs.take(5), columns, key = { "p" + it.id }) { n, m -> WordCard(vm, n, m.then(cell)) } }
+                if (mistakes.isNotEmpty()) { item { Head(pad, "Common mistakes", mistakes.size) }; rows(mistakes.take(5), columns, key = { "m" + it.id }) { n, m -> WordCard(vm, n, m.then(cell)) } }
                 if (!verbFirst && verbs.isNotEmpty()) { item { Head(pad, "Verb forms", verbs.size) }; items(verbs.take(8), key = { "v" + it.base + it.example.hashCode() }) { VerbRow(vm, it, pad) } }
-                if (rules.isNotEmpty()) { item { Head(pad, "Rules", rules.size) }; items(rules.take(10), key = { "r" + it.topic.id }) { RuleCard(vm, it, pad) } }
+                if (rules.isNotEmpty()) { item { Head(pad, "Rules", rules.size) }; rows(rules.take(10), columns, key = { "r" + it.topic.id }) { r, m -> RuleCard(vm, r, m.then(cell)) } }
             }
             part == Part.RULES && q.isEmpty() -> {
                 course.levelNumbers.forEach { n ->
                     item { LevelHead(pad, n, course.level(n).title) }
-                    items(course.inLevel(n), key = { "t" + it.id }) { t -> RuleCard(vm, RuleHit(t, null), pad, showLevel = false) }
+                    rows(course.inLevel(n), columns, key = { "t" + it.id }) { t, m -> RuleCard(vm, RuleHit(t, null), m.then(cell), showLevel = false) }
                 }
             }
-            part == Part.RULES -> { if (rules.isEmpty()) item { Nothing(pad, q) }; items(rules, key = { "r" + it.topic.id }) { RuleCard(vm, it, pad) } }
+            part == Part.RULES -> { if (rules.isEmpty()) item { Nothing(pad, q) }; rows(rules, columns, key = { "r" + it.topic.id }) { r, m -> RuleCard(vm, r, m.then(cell)) } }
             part == Part.VERBS -> {
                 if (verbs.isEmpty()) item { Nothing(pad, q) } else item {
-                    Row(Modifier.padding(start = Dims.gutter + 16.dp, end = Dims.gutter + 16.dp, top = 8.dp, bottom = 2.dp)) {
+                    Row(Modifier.padding(start = gutter + 16.dp, end = gutter + 16.dp, top = 8.dp, bottom = 2.dp)) {
                         listOf("Base", "Past", "Third form").forEach { Label(it, Modifier.weight(1f)) }
                     }
                 }
@@ -127,9 +138,10 @@ fun LookUpTab(vm: AppViewModel) {
             else -> {
                 val list = if (part == Part.PAIRS) pairs else mistakes
                 if (list.isEmpty()) item { Nothing(pad, q) }
-                items(list, key = { it.id }) { WordCard(vm, it, pad) }
+                rows(list, columns, key = { it.id }) { n, m -> WordCard(vm, n, m.then(cell)) }
             }
         }
+    }
     }
 }
 

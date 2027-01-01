@@ -30,8 +30,8 @@ rootProject.name = "GrammarPower"
 // app: the Android app around it. desktop: the Windows (later Linux) app around it.
 include(":shared")
 include(":app")
-// voicepack: NavGurukul's own voice for reading sentences aloud, delivered by Play right after install.
-include(":voicepack")
+// voice: NavGurukul's own voice and its engine, downloaded by Play when no other app of ours on the phone has them.
+include(":voice")
 include(":desktop")
 // web: the web app around it (grammar.navgurukul.org).
 include(":web")

@@ -1,0 +1,7 @@
+<resources>
+    <!-- Android 8.1 and later: a light navigation bar with dark icons, like the status bar. -->
+    <style name="Theme.GrammarPower" parent="Base.Theme.GrammarPower">
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -50,6 +50,7 @@ dependencies {
     implementation(project(":shared"))
     implementation(compose.desktop.currentOs)
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-swing:1.11.0")
+    testImplementation("junit:junit:4.13.2")
 }
 
 compose.desktop {

@@ -42,6 +42,10 @@ import com.google.firebase.analytics.FirebaseAnalytics
 import com.google.firebase.messaging.FirebaseMessaging
 import com.google.firebase.messaging.FirebaseMessagingService
 import com.google.firebase.messaging.RemoteMessage
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 import org.navgurukul.grammarpower.domain.DAY_MS
 import org.navgurukul.grammarpower.domain.Days
 import org.navgurukul.grammarpower.domain.Growth
@@ -50,6 +54,7 @@ import org.navgurukul.grammarpower.domain.Nudges
 import org.navgurukul.grammarpower.domain.Practice
 import org.navgurukul.grammarpower.domain.Share
 import org.navgurukul.grammarpower.voice.NavVoice
+import org.navgurukul.voice.SharedVoice
 import org.navgurukul.grammarpower.voice.SpeechText
 import java.io.File
 import java.util.Calendar
@@ -107,8 +112,8 @@ object Links {
 }
 
 /**
- * Reads English aloud. By default with NavGurukul's own voice ([NavVoice], offline, arrives from Play just after
- * install); with the phone's own voice when the learner picks Indian or British English, while NavGurukul's voice is
+ * Reads English aloud. By default with NavGurukul's own voice ([NavVoice], offline; it comes from Play, or from
+ * another NavGurukul app on the phone that has it); with the phone's own voice when the learner picks Indian or British English, while NavGurukul's voice is
  * still downloading, or if it can't run on this phone.
  */
 class Speaker(ctx: Context) : TextToSpeech.OnInitListener, Voice, AccentVoice {
@@ -160,9 +165,9 @@ class Speaker(ctx: Context) : TextToSpeech.OnInitListener, Voice, AccentVoice {
     }
 
     override fun ownVoice(): OwnVoice = when (own.state) {
-        NavVoice.State.READY -> OwnVoice.READY
-        NavVoice.State.DOWNLOADING -> OwnVoice.DOWNLOADING
-        NavVoice.State.MISSING -> OwnVoice.MISSING
+        SharedVoice.State.READY -> OwnVoice.READY
+        SharedVoice.State.DOWNLOADING -> OwnVoice.DOWNLOADING
+        SharedVoice.State.MISSING -> OwnVoice.MISSING
     }
 
     override fun hasIndian(): Boolean {
@@ -451,12 +456,30 @@ object Reminders {
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(ctx: Context, intent: Intent) {
         when (intent.action) {
-            FIRE -> { Reminders.maybeShow(ctx, "alarm"); Reminders.rearm(ctx) }
+            // Tomorrow's alarm first: it must be set even if the lessons can't be read or Android stops the app midway.
+            FIRE -> { Reminders.rearm(ctx); showInBackground(ctx.applicationContext) }
             Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED,
             Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED -> Reminders.rearm(ctx)
         }
     }
-    companion object { const val FIRE = "org.navgurukul.grammarpower.REMIND" }
+
+    /**
+     * The reminder names the next lesson, so it may read every lesson: too slow for the main thread, where this runs.
+     * [goAsync] keeps the app alive meanwhile, but Android expects an answer within 10 seconds. After [LIMIT_MS] the
+     * work goes on without that promise, and if it is cut off, [ReminderWorker] shows the reminder later.
+     */
+    private fun showInBackground(ctx: Context) {
+        val alarm: PendingResult? = goAsync()
+        CoroutineScope(Dispatchers.IO).launch {
+            val work = launch { Reminders.maybeShow(ctx, "alarm") }
+            try { withTimeoutOrNull(LIMIT_MS) { work.join() } } finally { alarm?.finish() }
+        }
+    }
+
+    companion object {
+        const val FIRE = "org.navgurukul.grammarpower.REMIND"
+        private const val LIMIT_MS = 9_000L
+    }
 }
 
 /** The backup check: shows a reminder the alarm missed, and sets the alarm again in case the phone cleared it. */

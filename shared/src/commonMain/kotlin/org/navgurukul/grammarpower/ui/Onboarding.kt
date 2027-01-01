@@ -84,7 +84,7 @@ private fun TickDisc(on: Boolean) {
 /** The fixed foot of a screen: its one main action, above Android's own buttons. */
 @Composable
 private fun Foot(content: @Composable () -> Unit) {
-    Column(Modifier.navigationBarsPadding().padding(horizontal = Dims.gutter).padding(top = 8.dp, bottom = 14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.navigationBarsPadding().paned().padding(horizontal = gutter).padding(top = 8.dp, bottom = 14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         content()
     }
 }
@@ -92,9 +92,9 @@ private fun Foot(content: @Composable () -> Unit) {
 /** First run's head: Ella with a line, the question, and at most one short note. It does not scroll. */
 @Composable
 private fun Ask(title: String, note: String?, ella: @Composable () -> Unit) {
-    Column(Modifier.statusBarsPadding().padding(horizontal = Dims.gutter).padding(top = 14.dp, bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(Modifier.statusBarsPadding().paned().padding(horizontal = gutter).padding(top = if (wide) 40.dp else 14.dp, bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         ella()
-        Txt(title, display(27.sp, lineHeight = 30.sp))
+        Txt(title, if (wide) display(36.sp, lineHeight = 39.sp) else display(27.sp, lineHeight = 30.sp))
         if (note != null) Note(note)
     }
 }
@@ -111,13 +111,13 @@ fun LanguageScreen(vm: AppViewModel, again: Boolean) {
                 mood = if (pokes == 0) EllaMood.HAPPY else EllaMood.PROUD, size = 96.dp, hop = pokes) { pokes++ }
         }
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            Language.entries.forEach { l ->
+            TileGrid(Language.entries, phone = 1, min = 320.dp) { l, m ->
                 val on = l == pick
                 Row(
-                    Modifier.fillMaxWidth().press(role = Role.RadioButton) { pick = l }.choiceRow(on)
+                    m.fillMaxWidth().press(role = Role.RadioButton) { pick = l }.choiceRow(on)
                         .padding(horizontal = 14.dp, vertical = 13.dp).testTag("lang_${l.code}"),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -166,7 +166,7 @@ fun TourScreen(vm: AppViewModel) {
     val scope = rememberCoroutineScope()
     val last = pager.currentPage == TOUR.lastIndex
     Column(Modifier.fillMaxSize().background(Ella.bg).statusBarsPadding()) {
-        Row(Modifier.fillMaxWidth().height(60.dp).padding(horizontal = Dims.gutter), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth().height(if (wide) 84.dp else 60.dp).paned().padding(horizontal = gutter), verticalAlignment = Alignment.CenterVertically) {
             Steps(TOUR.size, pager.currentPage, Modifier.weight(1f))
             Spacer(Modifier.width(14.dp))
             // Skip only where it differs from the main button: on the last page that already finishes the tour.
@@ -177,7 +177,7 @@ fun TourScreen(vm: AppViewModel) {
         HorizontalPager(pager, Modifier.weight(1f)) { i ->
             val p = TOUR[i]
             Column(
-                Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 12.dp),
+                Modifier.fillMaxSize().verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 12.dp),
                 horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 Ella(Modifier.padding(top = 8.dp).size(200.dp, 104.dp), p.mood, hop = pager.currentPage == i)
@@ -241,13 +241,13 @@ fun ThemeScreen(vm: AppViewModel, again: Boolean) {
             EllaSays("I'll make your practice sentences about it.", mood = EllaMood.HAPPY, size = 84.dp)
         }
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            vm.course.themes.forEach { t ->
+            TileGrid(vm.course.themes, phone = 1, min = 320.dp) { t, m ->
                 val on = t.id == pick
                 Row(
-                    Modifier.fillMaxWidth().press(role = Role.RadioButton) { pick = t.id }.choiceRow(on)
+                    m.fillMaxWidth().press(role = Role.RadioButton) { pick = t.id }.choiceRow(on)
                         .padding(horizontal = 14.dp, vertical = 12.dp).testTag("theme_${t.id}"),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -281,14 +281,14 @@ fun LevelScreen(vm: AppViewModel, again: Boolean) {
             EllaSays("A 2-minute test finds the lessons you already know. About 4 questions per level.", mood = EllaMood.THINKING, size = 84.dp)
         }
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Label("Or choose a level", Modifier.padding(top = 4.dp, bottom = 2.dp))
-            vm.course.levels.filter { it.n in vm.course.levelNumbers }.forEach { lv ->
+            TileGrid(vm.course.levels.filter { it.n in vm.course.levelNumbers }, phone = 1, min = 320.dp) { lv, m ->
                 val current = lv.n == vm.progress.level
                 Row(
-                    Modifier.fillMaxWidth().press(role = Role.RadioButton) { vm.chooseLevel(lv.n, "picked") }.choiceRow(current)
+                    m.fillMaxWidth().press(role = Role.RadioButton) { vm.chooseLevel(lv.n, "picked") }.choiceRow(current)
                         .padding(horizontal = 14.dp, vertical = 14.dp).testTag("level_${lv.n}"),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -339,7 +339,7 @@ fun PlacementScreen(vm: AppViewModel, test: Placement) {
         Box(Modifier.fillMaxSize().background(Ella.bg)) {
             Column(Modifier.fillMaxSize().statusBarsPadding()) {
                 Column(
-                    Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 24.dp),
+                    Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 24.dp),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
                 ) {
                     Ella(Modifier.size(200.dp, 104.dp), EllaMood.CHEER, hop = test.result)
@@ -348,6 +348,7 @@ fun PlacementScreen(vm: AppViewModel, test: Placement) {
                     Note(lv.description, align = TextAlign.Center, color = Ella.ink, size = 16f)
                     Note("Earlier lessons stay open for revision. You can change level in Settings.", align = TextAlign.Center, size = 14f)
                 }
+                OnKey { key -> (key == "Enter").also { if (it) vm.chooseLevel(test.result, "test") } }
                 Foot { PrimaryButton("Start learning", Modifier.testTag("start_learning")) { vm.chooseLevel(test.result, "test") } }
             }
             Confetti(test.result)
@@ -360,12 +361,13 @@ fun PlacementScreen(vm: AppViewModel, test: Placement) {
     Column(Modifier.fillMaxSize().background(Ella.bg)) {
         TopBar("Level test", "${vm.course.level(test.level).title} · ${test.pos + 1} of ${test.questions.size}", onBack = { vm.back() })
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             ChooseQuestion(q, picked) { i -> picked = i }
             TextLink("I don't know this yet", Modifier.align(Alignment.CenterHorizontally).testTag("placement_skip")) { vm.answerPlacement(test, false) }
         }
+        OnKey(picked != null) { key -> (key == "Enter").also { if (it) vm.answerPlacement(test, picked == q.answer) } }
         Foot {
             PrimaryButton("Next", Modifier.testTag("placement_next"), enabled = picked != null) { vm.answerPlacement(test, picked == q.answer) }
         }
