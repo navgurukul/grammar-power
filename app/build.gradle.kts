@@ -65,7 +65,8 @@ android {
     // NavGurukul's own voice comes in its own Play asset pack, right after install (voicepack/build.gradle.kts).
     assetPacks += listOf(":voicepack")
     // Robolectric runs the app's screens as plain unit tests, with no emulator (LaunchSmokeTest).
-    testOptions { unitTests.isIncludeAndroidResources = true }
+    // 1 GB: every test class shares one process, many load all the lessons, and the usual 512 MB ran out once on main.
+    testOptions { unitTests { isIncludeAndroidResources = true; all { it.maxHeapSize = "1g" } } }
 }
 
 kotlin { compilerOptions { jvmTarget.set(JvmTarget.JVM_17) } }
