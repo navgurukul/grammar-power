@@ -1,5 +1,10 @@
 package org.navgurukul.grammarpower.ui
 
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.background
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -25,12 +30,29 @@ fun GrammarPowerApp(vm: AppViewModel) {
                 val notice = remember { Notice() }
                 CompositionLocalProvider(LocalNotice provides notice) {
                     Box(Modifier.fillMaxSize()) {
-                        Screens(vm)
+                        Roomy(vm)
                         NoticePill(notice, Modifier.align(Alignment.BottomCenter).padding(bottom = 120.dp))
                     }
                 }
             } else {
-                Screens(vm)
+                Roomy(vm)
+            }
+        }
+    }
+}
+
+/** Reads how much room the window has, and puts the side bar beside the screen when it is wide. */
+@Composable
+private fun Roomy(vm: AppViewModel) {
+    BoxWithConstraints(Modifier.fillMaxSize().background(Ella.bg).noticePointer(), contentAlignment = Alignment.TopCenter) {
+        // The tallest it has been at this width: a tablet's keyboard makes the window short, and must not turn it into a phone.
+        val width = maxWidth
+        val tallest = remember(width) { arrayOf(0.dp) }.also { it[0] = maxOf(it[0], maxHeight) }[0]
+        val room = roomFor(width, tallest)
+        CompositionLocalProvider(LocalRoom provides room) {
+            Row(if (room == Room.PHONE && width >= 600.dp) Modifier.fillMaxHeight().width(560.dp) else Modifier.fillMaxSize()) {
+                if (room != Room.PHONE && hasSideBar(vm)) SideBar(vm)
+                Box(Modifier.weight(1f).fillMaxHeight()) { Screens(vm) }
             }
         }
     }
@@ -39,7 +61,10 @@ fun GrammarPowerApp(vm: AppViewModel) {
 /** The screen on top of the stack. */
 @Composable
 private fun Screens(vm: AppViewModel) {
-    when (val s = vm.screen) {
+    val s = vm.screen
+    // The lessons are still being read. Home shows its own frame meanwhile; these two need none.
+    if (!vm.ready && s !is Screen.Home && s !is Screen.Languages && s != Screen.Tour) { LessonsOnTheWay(vm); return }
+    when (s) {
         is Screen.Home -> HomeScreen(vm, s.tab)
         is Screen.Languages -> LanguageScreen(vm, s.again)
         Screen.Tour -> TourScreen(vm)

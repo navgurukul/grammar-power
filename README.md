@@ -41,7 +41,7 @@ messages or analytics.
 - `app/`: the Android app. The lessons are in `app/src/main/assets/content`.
 - `desktop/`: the Windows and Linux app. `web/`: the web app.
 - `content-work/`: the sources of the lessons. How we write explanations: `docs/content-style.md`.
-- `voicepack/`: NavGurukul's own Hindi and English voice.
+- `voice/`: NavGurukul's own Hindi and English voice. One voice for several apps: `docs/shared-voice.md`.
 - `fonts/open/`: the open font used when Synonym isn't there.
 
 ## Licence
@@ -57,7 +57,7 @@ These parts have their own licences:
 |---|---|
 | Synonym (not in this repository) | ITF Free Font License. The GPL does not cover it |
 | Baloo 2, Hind, Noto Sans, Noto Color Emoji | SIL Open Font License 1.1 |
-| The voice (`voicepack/src/main/assets/voice/model.onnx`, `tokens.txt`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit: NavGurukul. [Its page](https://huggingface.co/abhishekgupta92/hindi-english-piper-voice) |
+| The voice (`voice/src/main/assets/voice/model.onnx`, `tokens.txt`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit: NavGurukul. [Its page](https://huggingface.co/abhishekgupta92/hindi-english-piper-voice) |
 | `espeak-ng-data/` | GPL-3.0-or-later, from [espeak-ng](https://github.com/espeak-ng/espeak-ng), with changes described on the voice's page |
 | sherpa-onnx (downloaded by the build) | Apache-2.0 |
 | Google's Firebase and Play libraries (downloaded by the build) | Google's own terms; they are not free software |

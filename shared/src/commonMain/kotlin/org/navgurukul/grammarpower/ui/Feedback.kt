@@ -76,7 +76,7 @@ fun FeedbackScreen(vm: AppViewModel) {
     Column(Modifier.fillMaxSize().background(Ella.bg).imePadding().testTag("feedback_screen")) {
         TopBar("Send feedback", null, onBack = { vm.back() })
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             EllaSays("Tell us what to fix or what you'd like next. We read every message.", mood = EllaMood.CURIOUS, size = 84.dp)
@@ -99,7 +99,7 @@ fun FeedbackScreen(vm: AppViewModel) {
             Note("This opens your email app with the message ready. Nothing is sent until you tap Send there. We see your email address so we can reply to you.", size = 13f)
             if (noMailApp) Note("No email app found. Write to ${Feedback.ADDRESS}.", color = Ella.missText, size = 14f)
         }
-        Box(Modifier.navigationBarsPadding().padding(horizontal = Dims.gutter).padding(top = 8.dp, bottom = 14.dp)) {
+        Box(Modifier.navigationBarsPadding().paned().padding(horizontal = gutter).padding(top = 8.dp, bottom = 14.dp)) {
             PrimaryButton("Write email", Modifier.testTag("feedback_send"), enabled = message.isNotBlank()) {
                 host.event("feedback_send", "kind" to kind.lowercase().replace(' ', '_'))
                 noMailApp = !Feedback.send(host, kind, message, includeDevice)

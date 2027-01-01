@@ -1,5 +1,6 @@
 package org.navgurukul.grammarpower.ui
 
+import androidx.compose.runtime.SideEffect
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -91,16 +92,29 @@ fun LessonDeck(vm: AppViewModel, t: Topic, modifier: Modifier = Modifier) {
         }
     }
 
-    Column(modifier.fillMaxSize()) {
+    var span by remember { mutableStateOf(1000f) } // the deck's width, so a card thrown by a button leaves a wide window's deck too
+    val away = if (wide) span * 1.4f else 1400f
+    fun forward() { scope.launch { drag.animateTo(away, tween(220)); if (index < cards.lastIndex) index++; drag.snapTo(0f) } }
+    OnKey { key ->
+        when {
+            drag.isRunning -> false
+            key == "ArrowLeft" && index > 0 -> { index--; true }
+            (key == "ArrowRight" || key == "Enter") && card != LessonCard.Done -> { forward(); true }
+            key == "Enter" && questions > 0 -> { vm.startTopic(t.id); true }
+            else -> false
+        }
+    }
+    Column(modifier.fillMaxSize().paned()) {
         // Story-style progress: one segment per card.
-        Row(Modifier.fillMaxWidth().padding(horizontal = Dims.gutter, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = gutter, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             cards.indices.forEach { i ->
                 Box(Modifier.weight(1f).height(5.dp).clip(CircleShape).background(if (i <= index) Ella.purple else Ella.inkA(0.08f)))
             }
         }
-        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(horizontal = Dims.gutter, vertical = 10.dp)) {
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(horizontal = gutter, vertical = 10.dp)) {
             val width = with(LocalDensity.current) { maxWidth.toPx() }
             val throwAt = width * 0.28f
+            SideEffect { span = width }
             fun go(to: Int) { if (to in cards.indices) index = to }
             fun fling(dir: Float) = scope.launch {
                 drag.animateTo(dir * width * 1.4f, tween(220))
@@ -143,13 +157,13 @@ fun LessonDeck(vm: AppViewModel, t: Topic, modifier: Modifier = Modifier) {
         }
         // Back / count / next, for anyone who prefers buttons to swiping.
         Row(
-            Modifier.fillMaxWidth().navigationBarsPadding().padding(start = Dims.gutter, end = Dims.gutter, bottom = 14.dp),
+            Modifier.fillMaxWidth().navigationBarsPadding().padding(start = gutter, end = gutter, bottom = 14.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (index > 0) RoundButton(EllaIcons.back, "Previous card") { index-- } else Spacer(Modifier.size(Dims.round))
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
                 Note(
-                    when { index == 0 -> "Swipe the card to start"; card == LessonCard.Done -> ""; else -> "$index of ${cards.size - 2}" },
+                    when { index == 0 -> if (wide) "Press the arrow to start" else "Swipe the card to start"; card == LessonCard.Done -> ""; else -> "$index of ${cards.size - 2}" },
                     Modifier.fillMaxWidth(), align = TextAlign.Center, size = 14f,
                 )
                 // Its room is kept from the first card on, so the deck doesn't jump when it appears.
@@ -164,7 +178,7 @@ fun LessonDeck(vm: AppViewModel, t: Topic, modifier: Modifier = Modifier) {
             if (card != LessonCard.Done) {
                 Box(
                     Modifier.size(52.dp).semantics { contentDescription = "Next card" }
-                        .press(shrink = true) { scope.launch { drag.animateTo(1400f, tween(220)); if (index < cards.lastIndex) index++; drag.snapTo(0f) } }
+                        .press(shrink = true) { forward() }
                         .clip(CircleShape).background(Ella.purple).testTag("next-card"),
                     contentAlignment = Alignment.Center,
                 ) { EllaIcon(EllaIcons.chevron, 20.dp, Ella.white) }
@@ -208,7 +222,7 @@ private fun DeckCard(
             .clickable(enabled = interactive && tr != null && card !is LessonCard.Example) { flipped = !flipped },
     ) {
         Column(
-            Modifier.fillMaxSize().graphicsLayer { if (back) rotationY = 180f }.verticalScroll(rememberScrollState()).padding(26.dp),
+            Modifier.fillMaxSize().graphicsLayer { if (back) rotationY = 180f }.verticalScroll(rememberScrollState()).padding(if (wide) 48.dp else 26.dp),
             verticalArrangement = Arrangement.Center,
         ) {
             if (back && tr != null) {

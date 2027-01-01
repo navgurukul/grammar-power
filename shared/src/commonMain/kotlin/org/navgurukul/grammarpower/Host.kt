@@ -59,7 +59,7 @@ interface Host {
     fun scheduleReminder(on: Boolean, hour: Int)
     /** Sets the reminder again from the saved progress (after onboarding, or when permission is given). */
     fun rearmReminder()
-    /** Shows a reminder now; false if notifications are off. */
+    /** Shows a reminder now; false if notifications are off. It may read every lesson: never call it on the main thread. */
     fun sendTestReminder(): Boolean
     fun canNotify(): Boolean
     fun openNotificationSettings()
@@ -103,8 +103,13 @@ interface Host {
     val deviceLine: String
     /** Opens the email app with a message ready to send; false if there is none. */
     fun sendEmail(to: String, subject: String, body: String): Boolean
-    /** The Baloo 2 font licence, shown under Settings > Font licences. */
+    /** The Baloo 2 font licence, shown under Settings > Licences. */
     fun fontLicence(): String
+    /**
+     * A text from the app's licences folder ("voice", "gpl-3.0"…); "" where the app has none. Only Android has them:
+     * the NavGurukul voice and its engine are only in the Android app.
+     */
+    fun licence(name: String): String = ""
 
     // ---- app updates (where the app is not updated by a store)
     /**

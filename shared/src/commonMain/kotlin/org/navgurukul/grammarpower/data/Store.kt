@@ -104,7 +104,7 @@ class Store(private val prefs: Prefs) {
     }
 
     /** The saved exam, or null if there is none or it no longer fits the lessons (see [saveExam]). */
-    fun loadExam(course: Course): Exam? = runCatching {
+    fun loadExam(course: Course): Exam? = tryOrNull {
         val f = prefs.getString("exam", null)?.split('|')?.takeIf { it.size == 6 } ?: return null
         val paper = Paper.of(f[0]) ?: return null
         val refs = f[4].split(',').map { QRef.parse(it) ?: return null }
@@ -116,5 +116,5 @@ class Store(private val prefs: Prefs) {
             }
             pos = f[3].toInt().coerceIn(0, refs.lastIndex)
         }
-    }.getOrNull()
+    }
 }

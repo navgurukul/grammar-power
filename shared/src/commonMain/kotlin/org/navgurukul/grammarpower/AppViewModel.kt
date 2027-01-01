@@ -6,7 +6,10 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.navgurukul.grammarpower.data.ContentRepo
 import org.navgurukul.grammarpower.data.Course
@@ -17,6 +20,7 @@ import org.navgurukul.grammarpower.data.Store
 import org.navgurukul.grammarpower.data.SyncResult
 import org.navgurukul.grammarpower.data.Theme
 import org.navgurukul.grammarpower.data.Topic
+import org.navgurukul.grammarpower.data.outOfMemory
 import org.navgurukul.grammarpower.domain.AppLinks
 import org.navgurukul.grammarpower.domain.CrossApps
 import org.navgurukul.grammarpower.domain.DAY_MS
@@ -68,8 +72,20 @@ class AppViewModel(val host: Host) : ViewModel() {
 
     var progress: Progress by mutableStateOf(store.load())
         private set
-    var course: Course by mutableStateOf(loadCourse())
+    /** The lessons. Empty until [ready]: reading them takes too long for the main thread, so the first screen doesn't wait. */
+    var course: Course by mutableStateOf(Course(emptyList()))
         private set
+    /** The lessons are in [course]. Until then only [Screen.Languages] and [Screen.Tour] show in full. */
+    var ready by mutableStateOf(false)
+        private set
+    /** The lessons are being read, for the first time or again. */
+    var reading by mutableStateOf(true)
+        private set
+    /** Not [ready], and the phone has too little memory to read the lessons: the learner can close other apps and try again. */
+    var noRoom by mutableStateOf(false)
+        private set
+    private val firstLoad = CompletableDeferred<Unit>()
+    private val waiting = mutableListOf<() -> Unit>()
     var contentStatus by mutableStateOf(ContentStatus(lastSync = repo.lastSync()))
         private set
 
@@ -95,8 +111,42 @@ class AppViewModel(val host: Host) : ViewModel() {
     /** Recent-events questions older than this many days are left out. */
     private fun loadCourse(): Course = repo.course(language, Days.key(now() - RECENT_DAYS * DAY_MS))
 
-    /** Builds the course again from the tabs: the web app calls it when a language's explanations arrive. */
-    fun reloadCourse() { viewModelScope.launch { course = withContext(ioDispatcher) { loadCourse() } } }
+    private val oneLoad = Mutex()
+    private var loadsAsked = 0
+
+    /**
+     * Reads the lessons into [course], off the main thread. One at a time, as each copy takes a lot of memory. Only
+     * the latest call's lessons are used: an earlier one may be in the language the learner has just changed from.
+     *
+     * Too little memory never takes away lessons that are open: they stay as they are, and the next start, which has more
+     * room as it holds no other copy, reads the new ones.
+     */
+    private suspend fun load() {
+        val mine = ++loadsAsked
+        reading = true
+        oneLoad.withLock {
+            if (mine != loadsAsked) return
+            val c = withContext(ioDispatcher) { try { loadCourse() } catch (e: Error) { if (e.outOfMemory) null else throw e } }
+            if (mine != loadsAsked) return
+            reading = false
+            noRoom = c == null && !ready
+            if (c != null && !(ready && c.partial && !course.partial)) course = c
+        }
+        if (noRoom) return
+        if (ready) return
+        ready = true
+        firstLoad.complete(Unit)
+        waiting.toList().also { waiting.clear() }.forEach { it() }
+    }
+
+    /** Does [job] now, or, while the app is still reading the lessons it needs, right after. In the order asked. */
+    private fun whenReady(job: () -> Unit) { if (ready) job() else waiting += job }
+
+    /** Returns when the lessons are in; fails if they could not be read. The web page keeps its own loading picture until then. */
+    suspend fun awaitLessons() = firstLoad.await()
+
+    /** Builds the course again from the tabs: when a language's explanations arrive (web), or to try again after [noRoom]. */
+    fun reloadCourse() { viewModelScope.launch { load() } }
     val streak: Int get() = Practice.liveStreak(progress, Days.today(now()), Days.yesterday(now()))
     val version: String = host.versionName
 
@@ -118,14 +168,17 @@ class AppViewModel(val host: Host) : ViewModel() {
         host.property("level", progress.level.toString())
         host.property("theme", progress.theme ?: "none")
         host.property("reminder", if (progress.reminderOn) "h${progress.reminderHour}" else "off")
-        // "Downloading while configuring": the first download starts on the very first screen.
-        if (repo.configured && now() - repo.lastSync() > ContentRepo.STALE_MS) refreshContent(quiet = true)
+        // After the lessons are read: a download swaps the files they are read from.
+        whenReady { if (wantsDownload && now() - repo.lastSync() > ContentRepo.STALE_MS) refreshContent(quiet = true) }
         if (progress.onboarded) host.rearmReminder()
         if (progress.onboarded) update(Growth.opened(progress))
-        if (progress.onboarded) resumeExam()
+        if (progress.onboarded) whenReady { resumeExam() }
         viewModelScope.launch {
             val found = withContext(ioDispatcher) { runCatching { Updates.available(host.fetchUpdateInfo(), host.versionName) }.getOrNull() }
             if (found != null) update = found
+        }
+        viewModelScope.launch {
+            try { load() } catch (e: Throwable) { firstLoad.completeExceptionally(e); throw e }
         }
     }
 
@@ -165,6 +218,12 @@ class AppViewModel(val host: Host) : ViewModel() {
     }
 
     // ---- content ----
+    /**
+     * The quiet download waits until the learner has finished a round. The same lessons are inside the app, and
+     * downloading behind the setup screens closed the app on phones with little memory. "Update now" always works.
+     */
+    private val wantsDownload: Boolean get() = repo.configured && progress.onboarded && progress.best.isNotEmpty()
+
     fun refreshContent(quiet: Boolean = false) {
         if (contentStatus.busy) return
         if (!repo.configured) { contentStatus = contentStatus.copy(message = "Using the lessons inside the app."); return }
@@ -175,8 +234,9 @@ class AppViewModel(val host: Host) : ViewModel() {
             val r = withContext(ioDispatcher) { repo.sync(lang, all = !quiet) }
             when (r) {
                 is SyncResult.Updated -> {
-                    course = withContext(ioDispatcher) { loadCourse() }
-                    contentStatus = ContentStatus(false, "Up to date: ${r.topics} lessons, ${r.questions} questions.", repo.lastSync())
+                    // Not enough memory to read the new copy: keep the lessons that are open; the next start reads it.
+                    load()
+                    contentStatus = ContentStatus(false, "Up to date: ${course.topics.size} lessons, ${course.questionCount} questions.", repo.lastSync())
                     host.event("content_sync", "ok" to true, "topics" to r.topics)
                 }
                 is SyncResult.Failed -> {
@@ -197,8 +257,8 @@ class AppViewModel(val host: Host) : ViewModel() {
         if (changed) {
             // Explanations for every question come from that language's tab: reload, and fetch it if it's not here yet.
             viewModelScope.launch {
-                course = withContext(ioDispatcher) { loadCourse() }
-                if (repo.configured) refreshContent(quiet = true)
+                load()
+                if (wantsDownload) refreshContent(quiet = true)
             }
         }
         if (again) back() else replaceTop(Screen.Tour)
@@ -294,9 +354,13 @@ class AppViewModel(val host: Host) : ViewModel() {
     /** A `grammarpower://lesson/<id>` link from Word Power: opens the lesson, unless the learner is in the middle of something. */
     fun openLink(uri: String?) {
         val id = AppLinks.lesson(uri) ?: return
+        whenReady { openLinked(id, AppLinks.source(uri)) }
+    }
+
+    private fun openLinked(id: String, source: String) {
         val busy = screen is Screen.Quiz || screen is Screen.ExamPaper || screen is Screen.PlacementTest || !progress.onboarded
         val known = course.topic(id) != null
-        host.event("link_open", "source" to AppLinks.source(uri), "lesson" to id, "opened" to (known && !busy))
+        host.event("link_open", "source" to source, "lesson" to id, "opened" to (known && !busy))
         if (busy || !known) return
         tab(Tab.LEARN); openLesson(id)
     }
@@ -304,8 +368,10 @@ class AppViewModel(val host: Host) : ViewModel() {
     /** Launcher shortcut "Today's practice": straight into the daily round once onboarding is done. */
     fun openFromShortcut() {
         if (!progress.onboarded) return
-        host.event("shortcut_open", "kind" to "daily")
-        tab(Tab.LEARN); startDaily()
+        whenReady {
+            host.event("shortcut_open", "kind" to "daily")
+            tab(Tab.LEARN); startDaily()
+        }
     }
 
     fun startDaily() = startRound(Mode.DAILY, null, Practice.daily(course, progress, now()))
@@ -429,7 +495,8 @@ class AppViewModel(val host: Host) : ViewModel() {
     /** Marks the paper: answered questions count like any first answer (wrong ones join Tricky questions). */
     /** An exam the app was closed in the middle of: back to it, or, if its time ran out meanwhile, its marks. */
     private fun resumeExam() {
-        val exam = store.loadExam(course) ?: run { store.saveExam(null); return }
+        // With fewer questions than usual ([Course.partial]) the paper may only look unusable: it stays for the next start.
+        val exam = store.loadExam(course) ?: run { if (!course.partial) store.saveExam(null); return }
         if (exam.left(now()) > 0L) go(Screen.ExamPaper(exam)) else finishExam(exam, timeUp = true)
     }
 
@@ -462,7 +529,21 @@ class AppViewModel(val host: Host) : ViewModel() {
         host.event("reminder_set", "on" to on, "hour" to hour)
         host.property("reminder", if (on) "h$hour" else "off")
     }
-    fun testReminder(): Boolean = host.sendTestReminder()
+    /** True while a test reminder is being made: the button waits, so a second tap doesn't send another. */
+    var sendingTest by mutableStateOf(false)
+        private set
+    /**
+     * Shows a reminder now, then tells [onDone] whether it could (false: notifications are off). Off the main thread:
+     * the reminder names the next lesson, so it may read every lesson first, which froze slow phones.
+     */
+    fun testReminder(onDone: (Boolean) -> Unit) {
+        if (sendingTest) return
+        sendingTest = true
+        viewModelScope.launch {
+            val shown = try { withContext(ioDispatcher) { host.sendTestReminder() } } finally { sendingTest = false }
+            onDone(shown)
+        }
+    }
     fun setAnalytics(on: Boolean) { if (!on) host.event("analytics_off"); host.setAnalyticsEnabled(on) }
     fun rateOnStore() { host.event("rate_on_store"); host.rateOnStore() }
 

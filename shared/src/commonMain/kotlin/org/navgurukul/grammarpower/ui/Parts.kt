@@ -71,7 +71,7 @@ fun Stars(count: Int, size: Int = 16) {
 @Composable
 fun TopBar(title: String, subtitle: String? = null, onBack: (() -> Unit)?, trailing: @Composable () -> Unit = {}) {
     Row(
-        Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp).padding(top = 10.dp, bottom = 6.dp),
+        Modifier.fillMaxWidth().statusBarsPadding().paned().padding(horizontal = if (wide) gutter else 16.dp).padding(top = if (wide) 24.dp else 10.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (onBack != null) {

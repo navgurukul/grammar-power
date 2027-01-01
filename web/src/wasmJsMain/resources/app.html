@@ -11,10 +11,46 @@
   <meta property="og:title" content="Grammar Power: English grammar in your language">
   <meta property="og:description" content="Free English grammar lessons and practice with explanations in your language. No sign-up, no ads.">
   <meta property="og:image" content="https://grammar.navgurukul.org/icon.png">
+  <script>
+    // The app needs WebAssembly GC (Chrome 119, Safari 18.2, Firefox 120). Ask first, with the smallest module that uses it,
+    // so an old browser gets a message (#stuck) and doesn't download the app for nothing.
+    window.appGc = false;
+    try { appGc = WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0])); } catch (e) {}
+    // Every file the app needs starts downloading now, all together. Otherwise each is only asked for once the one before
+    // it has arrived and run. The build writes the list here, [path, size in KB]: names and sizes change (build.gradle.kts).
+    window.appParts = [/*PARTS*/];
+    window.appEarly = {};
+    // Which lesson files are needed before the first screen (Main.kt asks too, WebLessons.kt). The rest come when they are
+    // used: a lesson's other questions, other languages and other themes. Progress is saved as "s<tab>language<tab>hi" lines.
+    (function () {
+      var saved = '';
+      try { saved = localStorage.getItem('grammarpower.progress') || ''; } catch (e) {}
+      function value(k) { var m = new RegExp('^s\\t' + k + '\\t(.+)$', 'm').exec(saved); return m && m[1]; }
+      var lang = value('language'), theme = value('theme');
+      window.appFirst = function (f) {
+        var m = /^content\/(?:tr_(\w+)|tr\/(\w+)\/(.+)|bank\/(.+)|examples\/(.+))\.csv$/.exec(f);
+        if (!m) return true;
+        if (m[1]) return m[1] === lang;
+        if (m[5]) return m[5] === theme;
+        return (!m[2] || m[2] === lang) && saved.indexOf(m[3] || m[4]) >= 0;
+      };
+    })();
+    if (appGc) appParts.forEach(function (p) {
+      var f = p[0];
+      if (/^content\//.test(f)) {
+        if (!appFirst(f)) { p[1] = 0; return; }
+        var r = appEarly[f] = fetch(f, { cache: 'no-cache' });
+        r.catch(function () {}); // Main.kt asks again
+      } else if (!/\.js$/.test(f)) {
+        var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l);
+      }
+    });
+  </script>
   <style>
     html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #F3F9EB; }
     /* Ella waits with the learner while the app downloads (Main.kt's hideLoader removes #loading once it draws). */
-    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    #app { position: fixed; inset: 0; }
+    #loading { position: fixed; inset: 0; z-index: 1; background: #F3F9EB; transition: opacity .2s; display: flex; flex-direction: column; align-items: center; justify-content: center;
       font: 600 18px system-ui, sans-serif; color: #262626; gap: 10px; text-align: center; padding: 24px; box-sizing: border-box; }
     #loading .ella { width: 180px; height: auto; overflow: visible; animation: ella-float 4.2s ease-in-out infinite; }
     #loading .shadow { width: 120px; height: 12px; border-radius: 50%; background: rgba(147, 71, 221, .14); margin-top: -6px;
@@ -24,19 +60,24 @@
     #loading .ear-r { animation-direction: alternate-reverse; }
     #loading .name { font-size: 22px; font-weight: 800; margin-top: 10px; }
     #loading .line { font-weight: 500; font-size: 15px; color: #555; min-height: 1.4em; transition: opacity .3s; }
-    #loading .dots { display: flex; gap: 7px; height: 14px; align-items: center; }
-    #loading .dots i { width: 9px; height: 9px; border-radius: 50%; background: #9347DD; animation: ella-dot 1.2s ease-in-out infinite; }
-    #loading .dots i:nth-child(2) { animation-delay: .15s; background: #FF3181; }
-    #loading .dots i:nth-child(3) { animation-delay: .3s; background: #FF8A00; }
+    #loading .bar { width: 200px; height: 8px; border-radius: 4px; background: #E1E8D6; overflow: hidden; margin-top: 4px; }
+    #loading .bar i { display: block; height: 100%; border-radius: 4px; background: #9347DD; transform-origin: 0 50%; transform: scaleX(.03); transition: transform .4s ease-out; }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading.stopped .ella, #loading.stopped .shadow { animation: none; }
+    #loading.stopped .line, #loading.stopped .bar, #stuck[hidden], #stuck [hidden] { display: none; }
+    #stuck { max-width: 420px; font-weight: 500; font-size: 16px; line-height: 1.5; }
+    #stuck p { margin: 6px 0; }
+    #stuck a, #stuck button { display: inline-block; margin: 8px 4px; padding: 12px 22px; border: 0; border-radius: 26px; background: #9347DD; color: #fff;
+      font: 600 16px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
     @keyframes ella-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
     @keyframes ella-shadow { 0%, 100% { transform: scaleX(1); opacity: 1; } 50% { transform: scaleX(.82); opacity: .6; } }
     @keyframes ella-blink { 0%, 92%, 100% { transform: scaleY(1); } 94.5% { transform: scaleY(.1); } }
     @keyframes ella-ear { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
-    @keyframes ella-dot { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-8px); } }
     @media (prefers-reduced-motion: reduce) { #loading *, #loading { animation: none !important; } }
   </style>
 </head>
 <body>
+  <div id="app"></div>
   <div id="loading" role="status" aria-live="polite">
     <svg class="ella" viewBox="0 -4 200 104" aria-hidden="true">
       <path class="ear-l" fill="#9347DD" d="M68 30C64 6 78-2 82 10C86 20 82 28 80 32Z"/>
@@ -50,21 +91,57 @@
     <div class="shadow"></div>
     <div class="name">Grammar Power</div>
     <div class="line" id="loading-line">Ella is getting things ready…</div>
-    <div class="dots"><i></i><i></i><i></i></div>
+    <div class="bar" id="loading-bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i></div>
     <noscript>Grammar Power needs JavaScript turned on.</noscript>
+    <!-- Shown instead of the bar when the app can't start: an old browser, or a download that failed. -->
+    <div id="stuck" role="alert" hidden>
+      <div id="stuck-old" hidden>
+        <p>Grammar Power can't run in this browser. Update your browser and open it again. On an iPhone, update iOS.</p>
+        <p lang="hi">यह ऐप इस ब्राउज़र में नहीं चलता। ब्राउज़र अपडेट करके फिर खोलिए।</p>
+        <a href="https://play.google.com/store/apps/details?id=org.navgurukul.grammarpower">Get the Android app</a>
+      </div>
+      <div id="stuck-net" hidden>
+        <p>Grammar Power couldn't load. Check your internet and try again.</p>
+        <p lang="hi">ऐप पूरा नहीं खुला। इंटरनेट देखिए और फिर कोशिश कीजिए।</p>
+        <button onclick="location.reload()">Try again</button>
+      </div>
+    </div>
   </div>
   <script>
-    // Ella's lines while the app downloads; the slow-network note comes after a few, so a first visit doesn't look stuck.
+    // Ella's lines and the bar while the app downloads. Main.kt's hideLoader ends it, once the first screen is drawn.
     (function () {
-      var lines = ["Ella is getting things ready…", "Opening your lessons…", "Warming up the practice questions…", "Almost there…", "The first visit takes a little longer. Next time it opens fast."], n = 0, el = document.getElementById('loading-line');
-      var t = setInterval(function () {
-        if (!document.getElementById('loading')) return clearInterval(t);
-        n = Math.min(n + 1, lines.length - 1);
+      var el = document.getElementById('loading-line'), box = document.getElementById('loading'), bar = document.getElementById('loading-bar');
+      var lines = ["Opening your lessons…", "Warming up the practice questions…", "Almost there…"], slow = ["The first visit takes a little longer. Next time it opens fast.", "Still downloading. Keep this page open."], n = -1;
+      var talk = setInterval(function () {
+        if (!document.getElementById('loading') || box.className) return clearInterval(talk);
+        n++;
+        var text = n < lines.length ? lines[n] : slow[((n - lines.length) >> 1) % 2];
+        if (text === el.textContent) return;
         el.style.opacity = 0;
-        setTimeout(function () { el.textContent = lines[n]; el.style.opacity = 1; }, 300);
-        if (n === lines.length - 1) clearInterval(t);
+        setTimeout(function () { el.textContent = text; el.style.opacity = 1; }, 300);
       }, 2600);
+      // The bar counts the files that have arrived, by size, and creeps towards the next one in between. The last bit is
+      // the app starting up.
+      var left = appParts.filter(function (p) { return p[1] > 0; }), all = left.reduce(function (s, p) { return s + p[1]; }, 0) || 1, shown = 3;
+      var tick = setInterval(function () {
+        if (!document.getElementById('loading') || box.className) return clearInterval(tick);
+        var got = {};
+        performance.getEntriesByType('resource').forEach(function (r) { got[decodeURI(r.name.split('?')[0])] = 1; });
+        left = left.filter(function (p) { return !got[new URL(p[0], location.href).href]; });
+        var wait = left.reduce(function (s, p) { return s + p[1]; }, 0), done = 90 * (1 - wait / all);
+        shown = Math.max(shown, done) + (Math.min(97, done + 0.85 * 90 * wait / all + 7) - Math.max(shown, done)) * 0.015;
+        bar.firstChild.style.transform = 'scaleX(' + (shown / 100).toFixed(3) + ')';
+        bar.setAttribute('aria-valuenow', Math.round(shown));
+      }, 200);
     })();
+    // Says why the app can't start.
+    window.appStuck = function (why) {
+      var l = document.getElementById('loading');
+      if (!l || l.className) return;
+      l.className = 'stopped';
+      document.getElementById('stuck').hidden = false;
+      document.getElementById(why === 'old' ? 'stuck-old' : 'stuck-net').hidden = false;
+    };
   </script>
   <script>
     // Usage stats: the "Grammar Power Web" stream of Grammar Power's Google Analytics property. The app sends its own
@@ -81,7 +158,7 @@
     // Compose 1.11's resource loader (fonts, pictures) copies bytes into a global wasmExports.memory, which Kotlin
     // 2.5's loader no longer sets: the app module (the one with _start) now imports its memory instead. Point
     // wasmExports at that memory. Remove when Compose is 1.12 or newer.
-    (function () {
+    if (window.WebAssembly) (function () {
       var s = WebAssembly.instantiateStreaming, i = WebAssembly.instantiate;
       function keep(imports) {
         return function (r) {
@@ -94,6 +171,23 @@
       WebAssembly.instantiate = function (src, imports) { return i.apply(this, arguments).then(keep(imports)); };
     })();
   </script>
-  <script src="grammarpower.js"></script>
+  <script>
+    (function () {
+      if (!appGc) return appStuck('old');
+      // A part of the app that didn't download, or WebAssembly this browser can't read. Other scripts' errors don't count.
+      function failed(e) {
+        var x = e && (e.reason || e.error), W = WebAssembly;
+        if (x instanceof W.CompileError || x instanceof W.LinkError) appStuck('old');
+        else if (e.type === 'unhandledrejection' && x instanceof TypeError) appStuck('net');
+      }
+      window.addEventListener('unhandledrejection', failed);
+      window.addEventListener('error', failed);
+      var b = document.createElement('script');
+      b.src = 'grammarpower.js';
+      b.fetchPriority = 'high'; // it starts the rest
+      b.onerror = function () { appStuck('net'); };
+      document.body.appendChild(b);
+    })();
+  </script>
 </body>
 </html>

@@ -20,8 +20,10 @@ package org.navgurukul.grammarpower.data
  */
 object Csv {
     /** RFC 4180: commas, "quoted, fields", doubled "" quotes and line breaks inside quotes. */
-    fun parse(text: String): List<List<String>> {
-        val rows = mutableListOf<List<String>>()
+    fun parse(text: String): List<List<String>> = rows(text).toList()
+
+    /** [parse], one row at a time: the big tabs are thousands of rows, and a phone with little memory can't hold them twice. */
+    private fun rows(text: String): Sequence<List<String>> = sequence {
         var row = mutableListOf<String>()
         val cell = StringBuilder()
         var quoted = false
@@ -37,21 +39,25 @@ object Csv {
                 '"' -> quoted = true
                 ',' -> { row += cell.toString(); cell.clear() }
                 '\r' -> {}
-                '\n' -> { row += cell.toString(); cell.clear(); rows += row; row = mutableListOf() }
+                '\n' -> { row += cell.toString(); cell.clear(); if (row.any { it.isNotBlank() }) yield(row); row = mutableListOf() }
                 else -> cell.append(c)
             }
             i++
         }
-        if (cell.isNotEmpty() || row.isNotEmpty()) { row += cell.toString(); rows += row }
-        return rows.filter { r -> r.any { it.isNotBlank() } }
+        if (cell.isNotEmpty() || row.isNotEmpty()) { row += cell.toString(); if (row.any { it.isNotBlank() }) yield(row) }
     }
 
     /** Rows as maps from lower-case column name to trimmed value. */
-    fun records(text: String): List<Map<String, String>> {
-        val rows = parse(text)
-        if (rows.isEmpty()) return emptyList()
-        val head = rows[0].map { it.trim().lowercase() }
-        return rows.drop(1).map { r -> head.indices.associate { head[it] to (r.getOrNull(it) ?: "").trim() } }
+    fun records(text: String): List<Map<String, String>> = each(text).toList()
+
+    /** [records], read one at a time as they are used, so that only what is made of them stays in memory. */
+    fun each(text: String): Sequence<Map<String, String>> = sequence {
+        var head: List<String>? = null
+        for (r in rows(text)) {
+            val h = head
+            if (h == null) head = r.map { it.trim().lowercase() }
+            else yield(h.indices.associate { h[it] to (r.getOrNull(it) ?: "").trim() })
+        }
     }
 }
 
@@ -230,6 +236,8 @@ class Course(
     words: List<WordNote> = emptyList(),
     /** Lesson examples set in each interest theme (app 1.2.6+), by lesson id and theme id. */
     val examples: Map<Pair<String, String>, List<ThemedExample>> = emptyMap(),
+    /** The phone had too little memory for everything: every lesson is here, with fewer questions. */
+    val partial: Boolean = false,
 ) {
     // A repeated row in the content sheet (same id, or the same verb and example) gave two list rows the same key,
     // which crashes the lists on scroll (Play vitals, 1.2.7). Keep the first of each.
@@ -322,6 +330,9 @@ data class Tabs(
     val examples: String? = null,
 )
 
+/** The big tabs' texts. Each is asked for when its turn comes and let go after it, so only one is in memory at a time. */
+class BigTabs(val bank: () -> String?, val tr: () -> String?, val examples: () -> String?)
+
 /** One verb's forms: go, went, gone, going, goes; [meaning] in each language. */
 data class VerbForm(
     val base: String,
@@ -367,7 +378,7 @@ object ContentParser {
     }.sortedBy { it.n }.ifEmpty { DEFAULT_LEVELS }
 
     fun themes(text: String?): List<Theme> {
-        val list = text?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty().mapNotNull { r ->
+        val list = text?.let { Csv.each(it) }.orEmpty().mapNotNull { r ->
             val id = r["id"].orEmpty()
             val title = r["title"].orEmpty()
             if (!ID.matches(id) || title.isBlank()) return@mapNotNull null
@@ -376,7 +387,7 @@ object ContentParser {
             val fallback = DEFAULT_THEMES.firstOrNull { it.id == id }
             Theme(id, r["emoji"].orEmpty().ifBlank { fallback?.emoji ?: "⭐" }, color ?: fallback?.color ?: 0x9347DD, title, r["blurb"].orEmpty(),
                 translations(r) { "title_${it.code}" }, translations(r) { "blurb_${it.code}" })
-        }
+        }.toList()
         return list.ifEmpty { DEFAULT_THEMES }
     }
 
@@ -386,10 +397,13 @@ object ContentParser {
 
     /**
      * [recentSince] (yyyy-MM-dd): recent-events questions dated before it are dropped, so old news doesn't linger
-     * on a phone that hasn't downloaded for a while.
+     * on a phone that hasn't downloaded for a while. [few]: only some of each lesson's questions ([inFew]).
      */
-    fun course(tabs: Tabs, problems: MutableList<String>? = null, recentSince: String? = null): Course {
-        val blocks = Csv.records(tabs.lessons).mapNotNull { r ->
+    fun course(
+        tabs: Tabs, problems: MutableList<String>? = null, recentSince: String? = null,
+        big: BigTabs = BigTabs({ tabs.bank }, { tabs.tr }, { tabs.examples }), few: Boolean = false,
+    ): Course {
+        val blocks = Csv.each(tabs.lessons).mapNotNull { r ->
             val type = r["type"].orEmpty().lowercase()
             val en = r["en"].orEmpty()
             val id = r["topic"].orEmpty()
@@ -400,11 +414,14 @@ object ContentParser {
         }.groupBy({ it.first }) { it.second to it.third }.mapValues { (_, v) -> v.sortedBy { it.first }.map { it.second } }
 
         // One language's explanations, by "topic#n".
-        val tr: Map<String, Map<String, String>> = if (tabs.tr != null && tabs.trLanguage != null && tabs.trLanguage != Language.ENGLISH) {
-            runCatching { Csv.records(tabs.tr) }.getOrDefault(emptyList()).associateBy { "${it["topic"].orEmpty()}#${it["n"].orEmpty().trim()}" }
+        class Explained(val why: String, val wrong: List<String>)
+        val tr: Map<String, Explained> = if (tabs.trLanguage != null && tabs.trLanguage != Language.ENGLISH) {
+            big.tr()?.let { Csv.each(it) }.orEmpty().filter { r -> !few || inFew(r["n"]?.trim()?.toIntOrNull() ?: 0) }.associate { r ->
+                "${r["topic"].orEmpty()}#${r["n"].orEmpty().trim()}" to Explained(r["why"].orEmpty(), LETTERS.map { r["wrong_$it"].orEmpty() })
+            }
         } else emptyMap()
 
-        fun parse(text: String?, tab: String): List<Triple<String, Int, Question>> = text?.let { Csv.records(it) }.orEmpty().mapNotNull { r ->
+        fun parse(text: String?, tab: String): List<Triple<String, Int, Question>> = text?.let { Csv.each(it) }.orEmpty().mapNotNull { r ->
             val id = r["topic"].orEmpty()
             val options = LETTERS.map { r["option_$it"].orEmpty() }
             val count = options.indexOfLast { it.isNotBlank() } + 1
@@ -417,13 +434,14 @@ object ContentParser {
                 count < 2 || options.take(count).any { it.isBlank() } || answer !in 0 until count -> { problems?.add("$tab $id/${r["n"]}: options or answer"); null }
                 q.split("___").size > 2 -> { problems?.add("$tab $id/${r["n"]}: more than one blank"); null }
                 n == null -> { problems?.add("$tab $id: no number"); null }
+                few && !inFew(n) -> null
                 recentSince != null && tab == "recent" && r["date"].orEmpty().let { it.isNotBlank() && it < recentSince } -> null
                 else -> {
                     val t = tr["$id#$n"]
                     val whyTr = translations(r) { "why_${it.code}" }.toMutableMap()
-                    t?.get("why")?.takeIf { it.isNotBlank() }?.let { whyTr[tabs.trLanguage!!] = it }
+                    t?.why?.takeIf { it.isNotBlank() }?.let { whyTr[tabs.trLanguage!!] = it }
                     val wrongTr = Language.TRANSLATED.associateWith { lang ->
-                        LETTERS.take(count).map { l -> (if (lang == tabs.trLanguage) t?.get("wrong_$l") else null)?.takeIf { it.isNotBlank() } ?: r["wrong_${l}_${lang.code}"].orEmpty() }
+                        LETTERS.take(count).mapIndexed { i, l -> (if (lang == tabs.trLanguage) t?.wrong?.get(i) else null)?.takeIf { it.isNotBlank() } ?: r["wrong_${l}_${lang.code}"].orEmpty() }
                     }.filterValues { list -> list.any { it.isNotBlank() } }
                     val theme = r["theme"].orEmpty().lowercase().ifBlank { if (tab == "recent") Theme.RECENT else "" }
                     Triple(id, n, Question(
@@ -433,10 +451,10 @@ object ContentParser {
                     ))
                 }
             }
-        }
+        }.toList()
 
         // The questions tab wins over the bank, the bank over recent events, if a number is used twice.
-        val qs = (parse(tabs.questions, "question") + parse(tabs.bank, "bank") + parse(tabs.recent, "recent"))
+        val qs = (parse(tabs.questions, "question") + parse(big.bank(), "bank") + parse(tabs.recent, "recent"))
             .groupBy({ it.first }) { it.second to it.third }
             .mapValues { (_, v) -> v.distinctBy { it.first }.sortedBy { it.first }.map { it.second } }
 
@@ -460,23 +478,30 @@ object ContentParser {
             n to QRef(r["topic"].orEmpty(), idx)
         }.groupBy({ it.first }) { it.second }
 
-        return Course(list, levels(tabs.index), place, themes(tabs.themes), verbs(tabs.verbs), words(tabs.words), examples(tabs.examples))
+        return Course(list, levels(tabs.index), place, themes(tabs.themes), verbs(tabs.verbs), words(tabs.words), examples(big.examples()), partial = few)
     }
 
+    /**
+     * Question [n] of a lesson is one of the few a phone with little memory gets: the first 15, which the level test uses,
+     * every fifth after them, and recent events. The bank has 8 questions in a row for an interest, easy to hard, so
+     * every fifth is some of every interest and difficulty.
+     */
+    private fun inFew(n: Int) = n <= 15 || n > 1000 || n % 5 == 0
+
     /** verbs.csv: base, past, pp, ing, s, group (irregular / regular), example, meaning_<lang>. Bad rows are skipped. */
-    fun verbs(text: String?): List<VerbForm> = text?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty().mapNotNull { r ->
+    fun verbs(text: String?): List<VerbForm> = text?.let { Csv.each(it) }.orEmpty().mapNotNull { r ->
         val base = r["base"].orEmpty(); val past = r["past"].orEmpty(); val pp = r["pp"].orEmpty()
         if (base.isBlank() || past.isBlank() || pp.isBlank()) return@mapNotNull null
         VerbForm(base, past, pp, r["ing"].orEmpty(), r["s"].orEmpty(), r["group"].orEmpty().lowercase() != "regular",
             r["example"].orEmpty(), translations(r) { "meaning_${it.code}" })
-    }.sortedBy { it.base.lowercase() }
+    }.sortedBy { it.base.lowercase() }.toList()
 
     /**
      * examples.csv: topic, theme, kind (example / pattern), ref (the pattern's n), en, then one column per language
      * code for an example's meaning. Bad rows are skipped.
      */
     fun examples(text: String?): Map<Pair<String, String>, List<ThemedExample>> =
-        text?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty().mapNotNull { r ->
+        text?.let { Csv.each(it) }.orEmpty().mapNotNull { r ->
             val topic = r["topic"].orEmpty().trim(); val theme = r["theme"].orEmpty().trim().lowercase()
             val kind = r["kind"].orEmpty().trim().lowercase(); val en = r["en"].orEmpty().trim()
             val ref = r["ref"]?.trim()?.toIntOrNull() ?: 0
@@ -486,7 +511,7 @@ object ContentParser {
         }.groupBy { it.topic to it.theme }
 
     /** words.csv: id, kind (pair / mistake), title, wrong, right, explain, examples (split by |), topic, explain_<lang>. */
-    fun words(text: String?): List<WordNote> = text?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty().mapNotNull { r ->
+    fun words(text: String?): List<WordNote> = text?.let { Csv.each(it) }.orEmpty().mapNotNull { r ->
         val id = r["id"].orEmpty(); val title = r["title"].orEmpty(); val explain = r["explain"].orEmpty()
         val mistake = r["kind"].orEmpty().lowercase() == "mistake"
         if (!ID.matches(id) || title.isBlank() || explain.isBlank()) return@mapNotNull null
@@ -495,7 +520,7 @@ object ContentParser {
         WordNote(id, mistake, title, r["wrong"].orEmpty(), r["right"].orEmpty(), explain,
             r["examples"].orEmpty().split('|').map { it.trim() }.filter { it.isNotBlank() }, r["topic"].orEmpty(),
             translations(r) { "explain_${it.code}" })
-    }
+    }.toList()
 
     private val HIDE = setOf("no", "n", "false", "0", "hide")
 

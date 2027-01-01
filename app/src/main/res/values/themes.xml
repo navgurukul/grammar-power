@@ -1,7 +1,14 @@
 <resources>
-    <style name="Theme.GrammarPower" parent="android:Theme.Material.Light.NoActionBar">
+    <!-- One light look. The status bar takes colorPrimaryDark (the app's background) with dark icons, even when the
+         phone is in dark mode; Android 15 and later draw the app behind a transparent bar instead, and the screens pad
+         for it. No statusBarColor or code that sets bar colours: Android 15 deprecates both. -->
+    <style name="Base.Theme.GrammarPower" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorPrimaryDark">@color/bg</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
+    <!-- Android 8.0 can't show dark navigation icons, so its navigation bar stays black (values-v27 makes it light). -->
+    <style name="Theme.GrammarPower" parent="Base.Theme.GrammarPower" />
     <color name="bg">#F3F9EB</color>
     <color name="ic_bg">#9347DD</color>
 </resources>

@@ -24,6 +24,7 @@ import org.navgurukul.grammarpower.data.Store
 import org.navgurukul.grammarpower.domain.CrossApps
 import org.navgurukul.grammarpower.domain.Share
 import java.io.File
+import java.io.IOException
 import java.lang.ref.WeakReference
 
 /** SharedPreferences as the shared code's [Prefs]: the same file, keys and encodings as before. */
@@ -55,8 +56,9 @@ object App {
 
     fun contentDir(ctx: Context) = FileDir(File(ctx.applicationContext.filesDir, "content"))
 
+    /** Null only if there is no such file. Running out of memory while reading one is passed on ([ContentRepo.course] handles it). */
     fun bundled(ctx: Context, name: String): String? =
-        runCatching { ctx.applicationContext.assets.open("content/$name").bufferedReader().use { it.readText() } }.getOrNull()
+        try { ctx.applicationContext.assets.open("content/$name").use { it.readBytes() }.decodeToString() } catch (e: IOException) { null }
 
     fun repo(ctx: Context): ContentRepo = repo ?: synchronized(this) {
         repo ?: ContentRepo(contentDir(ctx), bundled = { bundled(ctx, it) }, indexUrl = BuildConfig.CONTENT_URL).also { repo = it }
@@ -142,6 +144,8 @@ class AndroidHost(private val app: Application) : Host {
     }
 
     override fun fontLicence(): String = app.assets.open("licences/baloo2-ofl.txt").bufferedReader().use { it.readText() }
+    override fun licence(name: String): String =
+        runCatching { app.assets.open("licences/$name.txt").bufferedReader().use { it.readText() } }.getOrDefault("")
 
     override fun event(name: String, vararg params: Pair<String, Any>) = Analytics.event(name, *params)
     override fun screen(name: String) = Analytics.screen(name)

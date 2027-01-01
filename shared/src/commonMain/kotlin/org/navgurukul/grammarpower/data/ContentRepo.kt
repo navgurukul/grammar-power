@@ -5,7 +5,7 @@ import kotlin.time.Clock
 /** What happened when the app tried to download the lessons. */
 sealed interface SyncResult {
     /** Every tab was downloaded, checked and saved. */
-    data class Updated(val topics: Int, val questions: Int) : SyncResult
+    data class Updated(val topics: Int) : SyncResult
     /** No download address is set in this build: the lessons inside the app are used. */
     data object NotConfigured : SyncResult
     /** The download failed (no internet, or a tab didn't pass the checks): the lessons already on the phone are kept. */
@@ -38,14 +38,14 @@ class ContentRepo(
 
     val configured: Boolean get() = indexUrl.isNotBlank()
 
-    fun read(name: String): String? = runCatching { dir.read(name) }.getOrNull() ?: bundled(name)
+    fun read(name: String): String? = tryOrNull { dir.read(name) } ?: bundled(name)
 
     /**
      * [read], plus for the question bank and its explanation tabs the bundled rows the downloaded copy doesn't have
      * yet: questions added in an app update show before the sheet gets them. Rows are matched by "topic,n,".
      */
     private fun readWithAppRows(name: String): String? {
-        val saved = runCatching { dir.read(name) }.getOrNull() ?: return bundled(name)
+        val saved = tryOrNull { dir.read(name) } ?: return bundled(name)
         if (name != BANK && !name.startsWith("tr_")) return saved
         val app = bundled(name) ?: return saved
         return withMissingRows(saved, app)
@@ -54,30 +54,39 @@ class ContentRepo(
     /**
      * The course from the files on the phone, with explanations in [lang]; falls back to the bundled copy if the
      * saved one can't be read. Recent-events questions older than [recentSince] (yyyy-MM-dd) are left out.
+     *
+     * A phone with too little memory for everything gets every lesson with fewer questions ([Course.partial]). If there
+     * is no room for that either, this throws: running out of memory must never look like lessons that don't exist.
      */
-    fun course(lang: Language = Language.ENGLISH, recentSince: String? = null): Course {
-        val saved = build(::readWithAppRows, lang, recentSince).let {
-            Course(withRuleLinks(it.topics), it.levels, it.placement, it.themes, it.verbs, it.words, it.examples)
+    fun course(lang: Language = Language.ENGLISH, recentSince: String? = null): Course =
+        try { course(lang, recentSince, few = false) } catch (e: Error) {
+            if (!e.outOfMemory) throw e
+            course(lang, recentSince, few = true)
         }
-        if (saved.topics.size < MIN_TOPICS) return build(bundled, lang, recentSince)
+
+    private fun course(lang: Language, recentSince: String?, few: Boolean): Course {
+        val saved = build(::readWithAppRows, lang, recentSince, few).let {
+            Course(withRuleLinks(it.topics), it.levels, it.placement, it.themes, it.verbs, it.words, it.examples, few)
+        }
+        if (saved.topics.size < MIN_TOPICS) return build(bundled, lang, recentSince, few)
         // Lessons that ship in the app but aren't in the downloaded sheet yet (added in an app update before the
         // sheet) still show. Hiding one in the sheet (show = no) keeps its row, so it stays hidden.
-        val inSheet = read(TOPICS)?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty().map { it["id"].orEmpty() }.toSet()
-        val inApp = bundled(TOPICS)?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty().map { it["id"].orEmpty() }.toSet()
+        val inSheet = read(TOPICS)?.let { Csv.each(it) }.orEmpty().map { it["id"].orEmpty() }.toSet()
+        val inApp = bundled(TOPICS)?.let { Csv.each(it) }.orEmpty().map { it["id"].orEmpty() }.toSet()
         val verbs = saved.verbs.ifEmpty { ContentParser.verbs(bundled(VERBS)) }
         val words = saved.words.ifEmpty { ContentParser.words(bundled(WORDS)) }
         val examples = saved.examples.ifEmpty { ContentParser.examples(bundled(EXAMPLES)) }
         val missing = inApp - inSheet
-        if (missing.isEmpty()) return Course(saved.topics, saved.levels, saved.placement, saved.themes, verbs, words, examples)
+        if (missing.isEmpty()) return Course(saved.topics, saved.levels, saved.placement, saved.themes, verbs, words, examples, few)
         // Parse only the missing lessons' rows of the app's copy: the big tabs are thousands of rows.
         val only = { name: String -> bundled(name)?.let { keepTopics(it, missing) } }
-        val app = build(only, lang, recentSince)
-        val extra = app.topics.filter { it.id in missing }
+        val app = build(only, lang, recentSince, few)
+        val added = app.topics.filter { it.id in missing }
         return Course(
-            topics = (saved.topics + extra).sortedWith(compareBy({ it.level }, { it.order })),
+            topics = (saved.topics + added).sortedWith(compareBy({ it.level }, { it.order })),
             levels = (saved.levels + app.levels.filter { a -> saved.levels.none { it.n == a.n } }).sortedBy { it.n },
-            placement = app.placement.filterKeys { n -> extra.any { it.level == n } } + saved.placement,
-            themes = saved.themes, verbs = verbs, words = words, examples = examples,
+            placement = app.placement.filterKeys { n -> added.any { it.level == n } } + saved.placement,
+            themes = saved.themes, verbs = verbs, words = words, examples = examples, partial = few,
         )
     }
 
@@ -87,7 +96,7 @@ class ContentRepo(
      */
     private fun withRuleLinks(topics: List<Topic>): List<Topic> {
         if (topics.any { t -> t.lesson.any { it.type == "example" && it.rule > 0 } }) return topics
-        val app = bundled(LESSONS)?.let { runCatching { Csv.records(it) }.getOrNull() }.orEmpty()
+        val app = bundled(LESSONS)?.let { Csv.each(it) }.orEmpty()
             .filter { it["type"].orEmpty().lowercase() == "example" }
             .mapNotNull { r -> r["rule"]?.trim()?.toIntOrNull()?.let { (r["topic"].orEmpty() to r["en"].orEmpty().trim()) to it } }
             .toMap()
@@ -97,17 +106,15 @@ class ContentRepo(
         }
     }
 
-    private fun build(src: (String) -> String?, lang: Language, recentSince: String?): Course = runCatching {
+    private fun build(src: (String) -> String?, lang: Language, recentSince: String?, few: Boolean): Course = tryOrNull {
         ContentParser.course(
             Tabs(
                 src(INDEX), src(TOPICS).orEmpty(), src(LESSONS).orEmpty(), src(QUESTIONS).orEmpty(), src(PLACEMENT),
-                bank = src(BANK), recent = src(RECENT), themes = src(THEMES),
-                tr = if (lang == Language.ENGLISH) null else src(tr(lang)), trLanguage = lang,
-                verbs = src(VERBS), words = src(WORDS), examples = src(EXAMPLES),
+                recent = src(RECENT), themes = src(THEMES), trLanguage = lang, verbs = src(VERBS), words = src(WORDS),
             ),
-            recentSince = recentSince,
+            recentSince = recentSince, few = few, big = BigTabs({ src(BANK) }, { src(tr(lang)) }, { src(EXAMPLES) }),
         )
-    }.getOrElse { Course(emptyList()) }
+    } ?: Course(emptyList())
 
     /**
      * The header and the rows of [text] that belong to [ids] (rows start with their lesson id, as the build writes
@@ -132,6 +139,10 @@ class ContentRepo(
     /**
      * Downloads the tabs: every small tab, and the big ones ([BANK], the explanations in [lang]) when they are
      * missing, a week old or [all] is set. Blocking: call it off the main thread.
+     *
+     * A big tab goes to a file as soon as it arrives and is not kept in memory: all of them together (about 16 MB of
+     * text, more once parsed) closed the app on phones with little memory. Nothing replaces the learner's lessons
+     * until every tab is here. If a big tab turns out to be unusable, [course] falls back to the app's own copy.
      */
     fun sync(lang: Language = Language.ENGLISH, all: Boolean = false): SyncResult {
         if (!configured) return SyncResult.NotConfigured
@@ -141,6 +152,7 @@ class ContentRepo(
             if (rows.none { it["key"].orEmpty().isNotBlank() }) return SyncResult.Failed("The index tab is empty or has no 'key' column.")
             fun row(name: String) = rows.firstOrNull { it["key"].equals(name.removeSuffix(".csv"), ignoreCase = true) }
             val got = mutableMapOf(INDEX to index)
+            val onDisk = mutableListOf<String>()
             fun get(name: String): Boolean {
                 val text = fetch(urlFor(row(name), name))
                 if (text.trimStart().startsWith("<")) return false
@@ -156,23 +168,22 @@ class ContentRepo(
                 if (row(name) == null) continue // an older sheet without this tab: keep what the phone has
                 if (name in big && !all && dir.exists(name) && now - stamp(name) < BIG_STALE_MS) continue
                 if (!get(name)) return SyncResult.Failed("$name came back as a web page, not CSV.")
+                if (name in big) { dir.write("$name.tmp", got.getValue(name)); got.remove(name); onDisk += name }
             }
             val problems = mutableListOf<String>()
-            val src = { name: String -> got[name] ?: read(name) }
+            // The check needs only the small tabs: the lessons and their first questions.
             val course = ContentParser.course(
                 Tabs(got[INDEX], got.getValue(TOPICS), got.getValue(LESSONS), got.getValue(QUESTIONS), got[PLACEMENT],
-                    bank = src(BANK), recent = src(RECENT), themes = src(THEMES),
-                    tr = if (lang == Language.ENGLISH) null else src(tr(lang)), trLanguage = lang,
-                    verbs = src(VERBS), words = src(WORDS), examples = src(EXAMPLES)),
+                    recent = got[RECENT], themes = got[THEMES]),
                 problems,
             )
             if (course.topics.size < MIN_TOPICS) return SyncResult.Failed("Only ${course.topics.size} usable lessons (${problems.take(3).joinToString("; ")}).")
             got.forEach { (name, text) -> dir.write("$name.tmp", text) }
-            got.keys.forEach { name -> dir.replace("$name.tmp", name) }
-            got.keys.filter { it in big }.forEach { dir.write("$it.at", now.toString()) }
+            (got.keys + onDisk).forEach { name -> dir.replace("$name.tmp", name) }
+            onDisk.forEach { dir.write("$it.at", now.toString()) }
             dir.write(STAMP, now.toString())
-            SyncResult.Updated(course.topics.size, course.questionCount)
-        } catch (e: Exception) {
+            SyncResult.Updated(course.topics.size)
+        } catch (e: Throwable) { // Throwable: running out of memory is an Error, and must not close the app
             SyncResult.Failed(e.message ?: e::class.simpleName ?: "error")
         }
     }
@@ -237,6 +248,12 @@ class ContentRepo(
         }
     }
 }
+
+/** [block]'s result, or null if it fails. Errors, such as running out of memory, are passed on: they don't mean "not there". */
+internal inline fun <T> tryOrNull(block: () -> T): T? = try { block() } catch (e: Throwable) { if (e is Error) throw e else null }
+
+/** By name, as shared code doesn't know the JVM's class. */
+internal val Error.outOfMemory: Boolean get() = this::class.simpleName == "OutOfMemoryError"
 
 /** The folder the downloaded tabs are kept in. */
 interface ContentDir {

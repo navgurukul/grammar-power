@@ -124,17 +124,17 @@ fun QuizScreen(vm: AppViewModel, round: Round) {
             RoundButton(EllaIcons.close, "Stop") { vm.back() }
         }
         val progress = round.progress // read here, so each answer redraws the bar
-        Bar(progress, Modifier.padding(horizontal = Dims.gutter).padding(top = 4.dp), height = 10.dp)
+        Bar(progress, Modifier.paned().padding(horizontal = gutter).padding(top = 4.dp), height = 10.dp)
         val scroll = rememberScrollState()
         val hint = round.hint
         val showHint = answered != null && (hint is Pace.Hint.MoveOn || hint is Pace.Hint.EasierLevel)
         LaunchedEffect(showHint) { if (showHint) { kotlinx.coroutines.delay(350); scroll.animateScrollTo(scroll.maxValue) } }
         androidx.compose.runtime.CompositionLocalProvider(LocalThemeLabel provides { qq -> vm.course.theme(qq.theme.ifBlank { null })?.title }) {
-        Column(Modifier.weight(1f).verticalScroll(scroll).padding(horizontal = Dims.gutter, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(Modifier.weight(1f).verticalScroll(scroll).paned().padding(horizontal = gutter, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             // The question on one white card, as Word Power sets it.
             val card = RoundedCornerShape(Dims.bigCardRadius)
             Column(
-                Modifier.fillMaxWidth().clip(card).background(Ella.white).border(1.5.dp, Ella.hairline, card).padding(18.dp),
+                Modifier.fillMaxWidth().clip(card).background(Ella.white).border(1.5.dp, Ella.hairline, card).padding(if (wide) 32.dp else 18.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
             ) {
                 when (format) {
@@ -152,8 +152,9 @@ fun QuizScreen(vm: AppViewModel, round: Round) {
             }
         }
         }
-        Column(Modifier.navigationBarsPadding().padding(horizontal = Dims.gutter, vertical = 14.dp)) {
+        Column(Modifier.navigationBarsPadding().paned().padding(horizontal = gutter, vertical = 14.dp)) {
             // With Ella's pace hint showing, its own two buttons replace Continue.
+            if (answered != null && !showHint) OnKey { key -> (key == "Enter").also { if (it) vm.next(round) } }
             if (answered != null && !showHint) PrimaryButton("Continue", Modifier.testTag("continue")) { vm.next(round) }
         }
     }
@@ -205,20 +206,21 @@ fun ChooseQuestion(q: Question, answered: Any?, choose: (Int) -> Unit) {
     val picked = (answered as? Answered)?.choice
     val done = answered != null
     QuestionHead(q)
-    q.options.forEachIndexed { i, opt ->
+    Choices(q.options.indices.toList(), enabled = !done, choose) { i, _, m ->
+        val opt = q.options[i]
         val state = when {
             !done -> OptState.IDLE
             i == q.answer -> OptState.RIGHT
             i == picked -> OptState.WRONG
             else -> OptState.OTHER
         }
-        OptionRow(i, opt, state, enabled = !done, Modifier.testTag("option_$i")) { choose(i) }
+        OptionRow(i, opt, state, enabled = !done, m, Modifier.testTag("option_$i")) { choose(i) }
     }
 }
 
 /** One answer to choose: a lettered white row; after the answer, green with a tick or pink with a cross. */
 @Composable
-private fun OptionRow(i: Int, text: String, state: OptState, enabled: Boolean, modifier: Modifier, onClick: () -> Unit) {
+private fun OptionRow(i: Int, text: String, state: OptState, enabled: Boolean, cell: Modifier, modifier: Modifier, onClick: () -> Unit) {
     val (bg, edge) = when (state) {
         OptState.RIGHT -> Ella.doneWash to Ella.doneText
         OptState.WRONG -> Ella.missWash to Ella.missText
@@ -227,7 +229,7 @@ private fun OptionRow(i: Int, text: String, state: OptState, enabled: Boolean, m
     val marked = state == OptState.RIGHT || state == OptState.WRONG
     val shape = RoundedCornerShape(18.dp)
     Row(
-        Modifier.fillMaxWidth().press(enabled, onClick = onClick).clip(shape).background(bg)
+        cell.fillMaxWidth().press(enabled, onClick = onClick).clip(shape).background(bg)
             .border(if (marked) 2.dp else 1.5.dp, edge, shape).padding(horizontal = 14.dp, vertical = 13.dp).then(modifier),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -393,7 +395,7 @@ fun ResultScreen(vm: AppViewModel, round: Round, before: Int, badges: List<Miles
     Column(Modifier.fillMaxSize().background(Ella.bg)) {
         TopBar(name, null, onBack = { vm.back() })
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 16.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).paned().padding(horizontal = gutter, vertical = 16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             EllaSays(if (pokes == 0) EllaLines.result(pct) else EllaLines.pick(EllaLines.poke, pokes), Modifier.fillMaxWidth(), mood, size = 120.dp, hop = pokes) { pokes++ }
@@ -444,7 +446,7 @@ fun ResultScreen(vm: AppViewModel, round: Round, before: Int, badges: List<Miles
             WordsInWordPower(vm, vm.wordPowerTopicFor(topic?.id), wordPowerWhy(vm, topic), place)
             SecondaryButton("Share my score", icon = EllaIcons.share) { share(Growth.result(name, pct, stars, vm.streak)) }
         }
-        Column(Modifier.navigationBarsPadding().padding(horizontal = Dims.gutter, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(Modifier.navigationBarsPadding().paned().padding(horizontal = gutter, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             val next = if (round.mode == Mode.TOPIC && pct >= Practice.PASS) Practice.nextTopic(vm.course, vm.progress)?.takeIf { it.id != topic?.id } else null
             val more = if (round.short && topic != null) minOf(Practice.MORE_SIZE, topic.questions.size - round.total) else 0
             if (round.mode == Mode.TOPIC && topic != null && pct < Practice.PASS) {

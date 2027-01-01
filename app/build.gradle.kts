@@ -1,5 +1,3 @@
-import java.net.URI
-import java.security.MessageDigest
 import java.util.Properties
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
@@ -32,8 +30,9 @@ android {
         minSdk = 26
         targetSdk = 36
         // CI passes -PversionCode=<one more than Play has seen> (see .github/workflows/play-internal.yml).
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         versionCode = (project.findProperty("versionCode") as String?)?.toInt() ?: 1
-        versionName = "1.2.12"
+        versionName = "1.2.14"
         // One version for every platform: appVersion in gradle.properties (the Windows app) must match. The literal stays
         // here because play-internal.yml reads it from this line.
         check(versionName == project.findProperty("appVersion")) { "versionName ($versionName) and appVersion in gradle.properties differ: change both." }
@@ -62,8 +61,9 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true; buildConfig = true }
-    // NavGurukul's own voice comes in its own Play asset pack, right after install (voicepack/build.gradle.kts).
-    assetPacks += listOf(":voicepack")
+    // NavGurukul's own voice and its engine: a Play module, downloaded only when no other app of ours on the phone has
+    // it (docs/shared-voice.md).
+    dynamicFeatures += ":voice"
     // Robolectric runs the app's screens as plain unit tests, with no emulator (LaunchSmokeTest).
     // 1 GB: every test class shares one process, many load all the lessons, and the usual 512 MB ran out once on main.
     testOptions { unitTests { isIncludeAndroidResources = true; all { it.maxHeapSize = "1g" } } }
@@ -71,33 +71,13 @@ android {
 
 kotlin { compilerOptions { jvmTarget.set(JvmTarget.JVM_17) } }
 
-// sherpa-onnx 1.13.8 (Apache-2.0, k2-fsa) reads NavGurukul's Piper voice on the phone. It must stay 1.13.x: 2.0.0
-// removed the espeak-ng step Piper voices need. Not on Maven Central, so the official release AAR is fetched into
-// app/libs (gitignored) and checked against its SHA-256, by a task, so desktop and web builds never download it.
-val sherpaAar: File = file("libs/sherpa-onnx-static-link-onnxruntime-1.13.8.aar")
-val fetchSherpa = tasks.register("fetchSherpaOnnx") {
-    val sha = "b22c3fc1b6a45666d28892bb2f7694beeb77a8362d7ebd77c1a5431ec9435471"
-    outputs.file(sherpaAar)
-    doLast {
-        fun sum(x: File) = MessageDigest.getInstance("SHA-256").digest(x.readBytes()).joinToString("") { b -> "%02x".format(b) }
-        if (sherpaAar.exists() && sum(sherpaAar) == sha) return@doLast
-        sherpaAar.parentFile.mkdirs()
-        val tmp = File(sherpaAar.path + ".part")
-        URI("https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.13.8/sherpa-onnx-static-link-onnxruntime-1.13.8.aar")
-            .toURL().openStream().use { input -> tmp.outputStream().use { out -> input.copyTo(out) } }
-        check(sum(tmp) == sha) { "sherpa-onnx AAR checksum mismatch" }
-        check(tmp.renameTo(sherpaAar)) { "Could not move the sherpa-onnx AAR into app/libs" }
-    }
-}
-
 dependencies {
     // Every screen and the learning logic live in :shared (Kotlin Multiplatform).
     implementation(project(":shared"))
 
     implementation("androidx.core:core-ktx:1.15.0")
-    implementation(files(sherpaAar).builtBy(fetchSherpa))
-    // Asks Play for the voice pack and tells the app when it has arrived.
-    implementation("com.google.android.play:asset-delivery:2.3.0")
+    // Brings the module :voice from Play when it is needed.
+    implementation("com.google.android.play:feature-delivery:2.1.0")
     implementation("com.google.android.play:review-ktx:2.0.2")
     // Play Services pulls in fragment 1.1.0, which Play flags as outdated (SDK issues on release 13): ask for a current one.
     implementation("androidx.fragment:fragment:1.8.9")
@@ -115,4 +95,7 @@ dependencies {
     testImplementation("androidx.test:core-ktx:1.6.1")
     testImplementation("androidx.test.ext:junit:1.2.1")
     testImplementation("org.json:json:20240303") // Android's org.json is a stub in local unit tests (SpeechTextTest)
+    // SharedVoiceOnPhoneTest: both apps on one phone (docs/shared-voice.md).
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test:runner:1.6.2")
 }

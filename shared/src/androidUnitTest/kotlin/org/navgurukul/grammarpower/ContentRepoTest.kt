@@ -1,10 +1,12 @@
 package org.navgurukul.grammarpower
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
+import org.navgurukul.grammarpower.data.ContentDir
 import org.navgurukul.grammarpower.data.ContentRepo
 import org.navgurukul.grammarpower.data.Language
 import org.navgurukul.grammarpower.data.SyncResult
@@ -106,9 +108,67 @@ class ContentRepoTest {
         assertEquals(SyncResult.Failed("offline"), repo.sync())
     }
 
+    @Test fun runningOutOfMemoryIsAFailureNotACrash() {
+        val repo = ContentRepo(FileDir(tmp.root), ::bundled, index, fetch = sheet { name, t -> if (name == "tr_hi") throw OutOfMemoryError() else t })
+        assertTrue(repo.sync(Language.HINDI) is SyncResult.Failed)
+        // The bank had already arrived: it must not be used on its own.
+        assertTrue(!File(tmp.root, "bank.csv").exists() && !File(tmp.root, "topics.csv").exists())
+        assertEquals(0L, repo.lastSync())
+        assertEquals(lessons, repo.course(Language.HINDI).topics.size)
+    }
+
+    @Test fun theDownloadedBankIsUsed() {
+        val marked = "A marked question for the test"
+        val repo = ContentRepo(FileDir(tmp.root), ::bundled, index, fetch = sheet { name, t ->
+            if (name == "bank") "$t\n# $marked" else t
+        })
+        assertTrue(repo.sync(Language.HINDI) is SyncResult.Updated)
+        assertTrue(File(tmp.root, "bank.csv").readText().contains(marked))
+        assertTrue(!File(tmp.root, "bank.csv.tmp").exists())
+        assertEquals(lessons, repo.course(Language.HINDI).topics.size)
+    }
+
     @Test fun tabsCanAlsoSitNextToTheIndexFile() {
         val repo = ContentRepo(FileDir(tmp.root), ::bundled, "https://example.org/gp/index.csv")
         assertEquals("https://example.org/gp/lessons.csv", repo.urlFor(mapOf("key" to "lessons"), "lessons.csv"))
         assertEquals("https://x.org/q.csv", repo.urlFor(mapOf("key" to "questions", "url" to "https://x.org/q.csv"), "questions.csv"))
+    }
+
+    /** [short] files fail for lack of memory the first [times] they are read. */
+    private fun lowOnMemory(short: String, times: Int): ContentRepo {
+        var left = times
+        return ContentRepo(FileDir(tmp.root), { n -> if (n == short && left-- > 0) throw OutOfMemoryError() else bundled(n) }, "")
+    }
+
+    @Test fun littleMemoryMeansFewerQuestionsNotFewerLessons() {
+        val all = ContentRepo(FileDir(tmp.root), ::bundled, "").course(Language.HINDI)
+        val few = lowOnMemory("bank.csv", 1).course(Language.HINDI)
+        assertTrue(few.partial && !all.partial)
+        assertEquals(all.topics.map { it.id to it.lesson }, few.topics.map { it.id to it.lesson })
+        assertTrue("${few.questionCount} of ${all.questionCount}", few.questionCount < all.questionCount / 3)
+        for (t in few.topics) {
+            val whole = all.topic(t.id)!!.questions
+            assertEquals(t.id, whole.map { it.theme }.toSet(), t.questions.map { it.theme }.toSet())
+            assertEquals(t.id, whole.map { it.difficulty }.toSet(), t.questions.map { it.difficulty }.toSet())
+            assertTrue(t.id, t.questions.all { q -> q == whole.first { it.n == q.n } })
+        }
+        for (refs in all.placement.values) for (r in refs) assertEquals("level test $r", all.question(r), few.question(r))
+    }
+
+    @Test fun noFileIsEverLeftOutForLackOfMemory() {
+        for (name in File(assets, ".").list()!!.filter { it.endsWith(".csv") && (!it.startsWith("tr_") || it == "tr_hi.csv") }) {
+            assertTrue(name, lowOnMemory(name, 1).course(Language.HINDI).partial)
+            assertThrows(name, OutOfMemoryError::class.java) { lowOnMemory(name, Int.MAX_VALUE).course(Language.HINDI) }
+        }
+    }
+
+    @Test fun aDownloadedFileThatDoesNotFitInMemoryIsNotReplacedQuietly() {
+        val full = object : ContentDir { // nothing downloaded, and no memory to find that out
+            override fun read(name: String): String? = throw OutOfMemoryError()
+            override fun write(name: String, text: String) {}
+            override fun exists(name: String) = true
+            override fun replace(from: String, to: String) {}
+        }
+        assertThrows(OutOfMemoryError::class.java) { ContentRepo(full, ::bundled, "").course() }
     }
 }

@@ -18,6 +18,8 @@ __pycache__/
 # Generated inputs handed to the themed-content writers (large; the outputs in content-work/v3/out are kept).
 content-work/v3/in/
 app/libs/
+voice/libs/
+voice/build/
 
 # Synonym may not be passed on: tools/get_fonts.sh gets it, the build copies it
 fonts/brand/
