@@ -102,10 +102,13 @@ for _ in range(40):  # Until the test has seen enough to place the learner.
         break
     time.sleep(0.5)
 find("Start lesson", scroll=True); step("2-home", "the level test, then home")
-tap("Start lesson", scroll=True); tap("Next card"); step("3-lesson", "a lesson, its second card")
+tap("Start lesson", scroll=True); find("Next card"); first = screen(); tap("Next card"); time.sleep(2)
+if screen() == first:
+    fail("the next card did not come")
+step("3-lesson", "a lesson, its second card")
 keys("BACK"); find("Learn")
-for tab in ("Practice", "Look up", "Progress"):
-    tap(tab); time.sleep(1); step(f"4-{tab.lower().replace(' ', '-')}", f"the {tab} tab")
+for tab, shows in (("Practice", "Tricky questions.*"), ("Look up", "since, went.*"), ("Progress", ".*-day streak.*")):
+    tap(tab); find(shows); step(f"4-{tab.lower().replace(' ', '-')}", f"the {tab} tab")
 tap("Learn"); find("Start lesson", scroll=True)
 
 if crashed():
